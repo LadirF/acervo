@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados (versão em texto completa)
 
-Decisões catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 475 decisões, da mais recente para a mais antiga (por data de publicação).
+Decisões catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 841 decisões, da mais recente para a mais antiga (por data de publicação).
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -21,7 +21,3238 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## Decisões
 
-## 1. AgRg no AREsp nº 3244476 / SP (STJ)
+## 1. AREsp nº 3401819 / SP (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Execução penal
+- Resumo: A mãe de criança de até 12 anos tem direito à prisão domiciliar mesmo em execução definitiva e regime fechado, com os cuidados maternos presumidos (arts. 117, III, da LEP e 318, V, do CPP), salvo situação excepcionalíssima; 50 kg de pasta-base, já valorados na dosimetria, não bastaram para afastá-la; recurso provido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3401819.pdf
+- Ementa oficial:
+  > EXECUÇÃO PENAL. AGRAVO EM RECURSO ESPECIAL. CONDENAÇÃO POR TRÁFICO DE DROGAS. REGIME FECHADO. 50KG DE PASTA-BASE DE COCAÍNA ENCONTRADOS EM VEÍCULO NA VIA PÚBLICA. SENTENCIADA MÃE DE CRIANÇA DE 1 ANO. PEDIDO DE PRISÃO DOMICILIAR INDEFERIDO POR AUSÊNCIA DE PROVA DE DESAMPARO DOS FILHOS. QUESTÃO JURÍDICA SOBRE FATOS INCONTROVERSOS. SÚMULA N. 7/STJ AFASTADA. ART. 117, III, DA LEP E ART. 318, V, DO CPP. INTERPRETAÇÃO EXTENSIVA À EXECUÇÃO DEFINITIVA DA PENA. IMPRESCINDIBILIDADE DOS CUIDADOS MATERNOS PRESUMIDA. QUANTIDADE DE DROGA JÁ VALORADA NA DOSIMETRIA E NO REGIME INICIAL. SITUAÇÃO EXCEPCIONALÍSSIMA NÃO CONFIGURADA. JULGAMENTO DA CAUSA PELO STJ. PRIORIDADE ABSOLUTA DA CRIANÇA. PRISÃO DOMICILIAR CONCEDIDA. PROVIMENTO.
+  > I. Caso em exame
+  > 1. Agravo em recurso especial interposto pela sentenciada contra decisão que inadmitiu o recurso especial pela Súmula n. 7/STJ. A agravante cumpre pena de 5 (cinco) anos de reclusão, em regime fechado, por tráfico de drogas que envolveu 50 kg de cocaína em forma de pasta-base. É mãe de criança de 1 ano de idade. O Tribunal de origem manteve o indeferimento da prisão domiciliar. Considerou taxativo o art. 117 da LEP e inaplicável o art. 318 do CPP à execução definitiva. Reputou não comprovada a imprescindibilidade da presença materna e invocou, como reforço, a gravidade concreta do delito.
+  > II. Questão em discussão
+  > 2. Há três questões em discussão: (i) saber se a pretensão recursal exige reexame de provas; (ii) saber se a mãe de criança menor de 12 anos que cumpre pena em regime fechado deve comprovar a imprescindibilidade dos cuidados maternos para obter a prisão domiciliar; e (iii) saber se a gravidade concreta do delito, revelada pela quantidade de droga, configura situação excepcionalíssima apta a afastar o benefício.
+  > III. Razões de decidir
+  > 3. O agravo impugnou o único fundamento da decisão de inadmissão. Demonstrou que o recurso especial versa sobre a interpretação dos arts. 117, III, da LEP e 318, V, do CPP. Não incide a Súmula n. 182/STJ.
+  > 4. Os fatos relevantes são incontroversos: a maternidade de criança de 1 ano e a ausência de violência ou grave ameaça no crime. Definir o critério jurídico aplicável a esses fatos é revaloração, e não reexame de provas.
+  > 5. A Terceira Seção do STJ dá interpretação extensiva ao HC n. 143.641/ SP do STF e ao art. 318-A do CPP. Admite a prisão domiciliar na execução provisória ou definitiva da pena, ainda que em regime fechado. A Quinta Turma reafirma que a imprescindibilidade dos cuidados maternos é presumida e independe do regime.
+  > 6. O acórdão recorrido exigiu prova do desamparo das crianças e da inexistência de outro responsável. Afastou a medida também por se tratar de execução definitiva em regime fechado. Contrariou, assim, os arts. 117, III, da LEP e 318, V, do CPP.
+  > 7. A gravidade do delito foi invocada apenas como reforço da premissa equivocada. Os fatos estão delineados na sentença e no acórdão, e a sua qualificação jurídica permite a esta Corte Superior julgar desde logo a causa, aplicando o direito à espécie, solução que a prioridade absoluta da criança de 1 ano recomenda.
+  > 8. A quantidade de droga, 50 kg de pasta-base de cocaína, já foi valorada para negar a minorante do tráfico privilegiado e fixar o regime fechado e, isoladamente, não configura situação excepcionalíssima. A pena-base foi fixada no mínimo legal, a sentenciada respondeu ao processo em liberdade, a droga foi encontrada em veículo na via pública, e não na residência, e não houve condenação por associação para o tráfico ou integração a organização criminosa.
+  > IV. Dispositivo
+  > 9. Agravo conhecido para dar provimento ao recurso especial e conceder à agravante a prisão domiciliar.
+  > (AREsp n. 3.401.819/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
+
+## 2. AREsp nº 3336024 / SP (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Dosimetria
+- Resumo: Natureza e quantidade de pouco mais de 67 g de drogas (10,4 g de cocaína e crack) não justificam elevar a pena-base sem reprovabilidade acima da inerente ao tipo (art. 42 da Lei 11.343/2006); pena-base ao mínimo, mantido o regime fechado pela reincidência.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3336024.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. TRÁFICO DE DROGAS. APREENSÃO DE 96 PORÇÕES DE MACONHA E DE COCAÍNA EM PÓ E EM PEDRA. MASSA LÍQUIDA TOTAL DE 67G. PENA-BASE ELEVADA EM 1/6 PELA NATUREZA E PELA QUANTIDADE DOS ENTORPECENTES. REVALORAÇÃO JURÍDICA DE PREMISSAS INCONTROVERSAS. ÓBICE DA SÚMULA N. 7/STJ AFASTADO. VOLUME NÃO EXPRESSIVO. EXASPERAÇÃO DESPROPORCIONAL. RETORNO AO MÍNIMO LEGAL. REGIME FECHADO MANTIDO PELA REINCIDÊNCIA. PROVIMENTO.
+  > I. Caso em exame
+  > 1. Agravo em recurso especial interposto pelo réu contra decisão que inadmitiu o recurso especial pela Súmula n. 7/STJ. O recurso especial impugna acórdão que manteve a condenação por tráfico de drogas à pena de 5 (cinco) anos e 10 (dez) meses de reclusão, em regime inicial fechado, e 583 (quinhentos e oitenta e três) dias-multa. A pena-base foi elevada em 1/6 pela natureza e pela quantidade das drogas apreendidas: 30 pinos de cocaína, 19 pedras de crack e 47 porções de maconha, com massa líquida total de pouco mais de 67 g.
+  > II. Questão em discussão
+  > 2. A questão em discussão consiste em saber (i) se o agravo impugnou especificamente a Súmula n. 7/STJ e se o óbice alcança a tese do recurso especial; e (ii) se a natureza e a quantidade das drogas apreendidas justificam a exasperação da pena-base.
+  > III. Razões de decidir
+  > 3. O agravo impugnou especificamente a Súmula n. 7/STJ. Indicou a premissa fática incontroversa da tese, a quantidade de droga apreendida, e demonstrou que a controvérsia se restringe à sua valoração jurídica na dosimetria.
+  > 4. A pretensão não exige reexame de provas. Busca a revaloração jurídica da natureza e da quantidade das drogas, dados fixados no acórdão recorrido e não controvertidos.
+  > 5. A natureza e a quantidade da droga (art. 42 da Lei n. 11.343/2006) somente justificam a elevação da pena-base quando revelam reprovabilidade superior à inerente ao tipo. No Tema n. 1.262/STJ, a Terceira Seção reputou desproporcional a majoração quando a quantidade é ínfima, independentemente da natureza da droga. A Quinta Turma também afasta a exasperação quando o volume apreendido não é expressivo.
+  > 6. No caso, a apreensão de pouco mais de 67 g de entorpecentes, dos quais apenas 10,4 g de cocaína e de crack, não constitui volume expressivo. O acórdão não apontou circunstância concreta que elevasse a reprovabilidade da conduta. A pena-base retorna ao mínimo legal, e a pena definitiva fica em 5 (cinco) anos de reclusão e 500 (quinhentos) dias-multa.
+  > 7. O regime inicial fechado é mantido, porque o réu é reincidente e a pena supera 4 (quatro) anos (art. 33, § 2º, "b", do Código Penal).
+  > IV. Dispositivo
+  > 8. Agravo conhecido para dar provimento ao recurso especial.
+  > (AREsp n. 3.336.024/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
+
+## 3. AREsp nº 3315972 / MG (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
+- Resumo: Quantidade não expressiva (82,65 g de maconha e 0,25 g de cocaína), ainda que não ínfima, não extrapola o tipo e não autoriza elevar a pena-base pelo art. 42 da Lei 11.343/2006; pena-base ao mínimo, mantidos o regime aberto e a substituição.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3315972.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. CONDENAÇÃO POR TRÁFICO PRIVILEGIADO. APREENSÃO DE 82G DE MACONHA E 0,25G DE COCAÍNA. PENA-BASE ELEVADA COM APOIO NO ART. 42 DA LEI N. 11.343/2006. VOLUME NÃO EXPRESSIVO DE ENTORPECENTES. EXASPERAÇÃO DESPROPORCIONAL. REVALORAÇÃO JURÍDICA DE PREMISSAS INCONTROVERSAS. REPRIMENDA INICIAL RECONDUZIDA AO MÍNIMO LEGAL. PROVIMENTO.
+  > I. Caso em exame
+  > 1. Agravo em recurso especial interposto pelo réu contra decisão que inadmitiu o recurso especial pela incidência da Súmula n. 83/STJ. O agravante foi condenado por tráfico privilegiado à pena de 1 (um) ano, 11 (onze) meses e 10 (dez) dias de reclusão, em regime aberto, substituída por restritivas de direitos, e 195 (cento e noventa e cinco) dias-multa. A pena-base foi elevada em razão da apreensão de 82,65g de maconha e 0,25g de cocaína. O Tribunal de origem manteve a exasperação, por maioria, e rejeitou os embargos infringentes.
+  > II. Questão em discussão
+  > 2. A questão em discussão consiste em saber se a apreensão de 82,65g de maconha e 0,25g de cocaína autoriza a exasperação da pena-base com fundamento no art. 42 da Lei n. 11.343/2006.
+  > III. Razões de decidir
+  > 3. A natureza e a quantidade da droga estão fixadas pelas instâncias ordinárias. Sua repercussão na pena-base é matéria de revaloração jurídica de fatos incontroversos, que não esbarra na Súmula n. 7/STJ.
+  > 4. No Tema n. 1.262/STJ, a Terceira Seção fixou que a majoração da pena-base é desproporcional quando a droga apreendida for de ínfima quantidade, independentemente de sua natureza. A tese não autoriza o aumento sempre que a quantidade não seja ínfima. A jurisprudência da Quinta Turma exige quantidade expressiva, que extrapole o tipo penal.
+  > 5. A quantidade apreendida não é expressiva. A porção de 0,25g de cocaína não confere gravidade concreta à conduta. O acórdão recorrido diverge da orientação desta Corte Superior, o que afasta a Súmula n. 83/STJ.
+  > 6. Pena-base fixada no mínimo legal. Mantida a redução de 2/3 pelo tráfico privilegiado, a pena fica redimensionada para 1 (um) ano e 8 (oito) meses de reclusão e 166 (cento e sessenta e seis) dias-multa. Mantidos o regime aberto e a substituição da pena.
+  > IV. Dispositivo
+  > 7. Agravo conhecido para dar provimento ao recurso especial.
+  > (AREsp n. 3.315.972/MG, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
+
+## 4. AREsp nº 3339193 / MS (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · ANPP
+- Resumo: Declaração do réu na fase policial, não repetida em juízo nem corroborada, não prova integração a facção para negar o tráfico privilegiado (arts. 155 do CPP e 33, § 4º, da Lei 11.343/2006); minorante aplicada em 1/2, regime aberto, pena substituída e autos remetidos ao MP para exame do ANPP.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3339193.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. TRÁFICO DE DROGAS. 1,4KG DE MACONHA E 8,1G DE CRACK TRANSPORTADOS EM ÔNIBUS. MINORANTE DO TRÁFICO PRIVILEGIADO NEGADA POR SUPOSTA INTEGRAÇÃO A FACÇÃO CRIMINOSA. ÚNICO SUPORTE EM DECLARAÇÃO DO RÉU NA FASE POLICIAL. REVALORAÇÃO DE PREMISSA INCONTROVERSA QUE AFASTA A SÚMULA N. 7/STJ. ELEMENTO INFORMATIVO NÃO REPETIDO EM JUÍZO NEM CORROBORADO. VIOLAÇÃO DO ART. 155 DO CPP. INQUÉRITOS EM CURSO INIDÔNEOS NOS TERMOS DO TEMA N. 1.139/STJ. QUANTIDADE APREENDIDA QUE APENAS MODULA A FRAÇÃO. REDUÇÃO DE 1/2. REGIME ABERTO E PENA SUBSTITUÍDA. REMESSA AO MINISTÉRIO PÚBLICO PARA EXAME DO ANPP. PARCIAL PROVIMENTO.
+  > I. Caso em exame
+  > 1. Agravo em recurso especial interposto pelo réu contra decisão que inadmitiu o recurso especial pela Súmula n. 7/STJ. O recurso especial impugna acórdão que manteve a condenação por tráfico de drogas, em razão do transporte de 1.386 g de maconha e 8,1 g de crack em micro-ônibus intermunicipal, à pena de 5 (cinco) anos de reclusão, em regime semiaberto, e 500 (quinhentos) dias-multa. As instâncias ordinárias negaram a minorante do art. 33, § 4º, da Lei n. 11.343/2006 com base na declaração do réu, no interrogatório policial, de que integraria facção criminosa.
+  > II. Questão em discussão
+  > 2. Há quatro questões em discussão: (i) saber se o recurso especial é tempestivo e se a pretensão esbarra na Súmula n. 7/STJ; (ii) saber se a declaração extrajudicial do réu, não repetida em juízo nem corroborada na instrução, basta para afastar a minorante do tráfico privilegiado; (iii) definir a fração de redução, o regime inicial e a substituição da pena; e (iv) saber se cabe a remessa dos autos ao Ministério Público para exame do acordo de não persecução penal.
+  > III. Razões de decidir
+  > 3. O recurso especial é tempestivo. A vista eletrônica à Defensoria Pública foi enviada em 6/3/2026, e a intimação tácita ocorreu em 16/3/2026. O prazo de 30 dias corridos encerrou-se em 15/4/2026, e o recurso foi interposto em 14/4/2026.
+  > 4. A controvérsia dispensa o reexame de provas. As instâncias ordinárias assentaram que o único elemento contrário à minorante foi a declaração do réu na fase policial, e a pretensão recursal consiste na revaloração jurídica dessa premissa incontroversa.
+  > 5. O art. 155 do CPP impede que a decisão se funde exclusivamente nos elementos informativos da investigação, admitidos apenas quando repetidos em juízo ou corroborados na instrução. A integração em organização criminosa exige prova de envolvimento estável e permanente com o grupo. No caso, a declaração não foi confirmada em juízo nem amparada por outra prova.
+  > 6. Inquéritos e ações penais em curso não impedem a aplicação da minorante (Tema n. 1.139/STJ). A quantidade e a natureza da droga, por si sós, não a afastam e podem apenas modular a fração, se não valoradas na primeira fase. O réu é primário e sem antecedentes, e a pena-base foi fixada no mínimo legal. A quantidade de 1.386 g de maconha e a maior nocividade do crack justificam a redução de 1/2.
+  > 7. A pena fica redimensionada para 2 (dois) anos e 6 (seis) meses de reclusão e 250 (duzentos e cinquenta) dias-multa. Fixa-se o regime aberto (art. 33, § 2º, "c", do CP), e a pena privativa de liberdade é substituída por duas penas restritivas de direitos (art. 44 do CP). O tráfico privilegiado não se considera hediondo ou equiparado (art. 112, § 5º, da LEP).
+  > 8. Com a minorante, a pena mínima cominada torna-se inferior a 4 anos. O pedido de acordo de não persecução penal não está precluso, porque o requisito objetivo somente se configurou nesta instância, e cabe a remessa dos autos ao Ministério Público para o seu exame (art. 28-A do CPP).
+  > IV. Dispositivo
+  > 9. Agravo conhecido para dar parcial provimento ao recurso especial.
+  > (AREsp n. 3.339.193/MS, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
+
+## 5. AgRg no AREsp nº 3151025 / RO (STJ)
+- Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Apropriação indébita · Confissão espontânea · Dosimetria
+- Resumo: A confissão parcial ou qualificada incide como atenuante (art. 65, III, d, do CP; Tema 1.194/STJ) e, em fato anterior à modulação do tema, compensa-se integralmente com a reincidência; pena redimensionada, mantida a conduta social negativa.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3151025.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL. APROPRIAÇÃO INDÉBITA MAJORADA. ATENUANTE DA CONFISSÃO ESPONTÂNEA. TEMA 1.194/STJ COM MODULAÇÃO. COMPENSAÇÃO INTEGRAL COM REINCIDÊNCIA. REDIMENSIONAMENTO DA PENA. AGRAVO PARCIALMENTE PROVIDO.
+  > I. CASO EM ExAME
+  > 1. Agravo regimental interposto contra decisão que, ao conhecer do agravo em recurso especial, deixou de conhecer do recurso especial, em razão da incidência da Súmula n. 7/STJ, da ausência de prequestionamento de pontos específicos e da deficiência na demonstração de dissídio jurisprudencial.
+  > 2. Fato relevante. Condenação por apropriação indébita majorada (art. 168, § 1º, III, do Código Penal), com pena-base exasperada por vetores do art. 59 do Código Penal e reconhecimento da reincidência, tendo o Tribunal de origem afastado a atenuante da confissão parcial sob fundamento jurídico.
+  > 3. Pedido principal. Pretensão de afastar o óbice da Súmula n. 7/STJ quanto ao capítulo da confissão, reconhecer a atenuante do art. 65, III, d, do Código Penal à luz do Tema n. 1.194/STJ (com modulação), compensá-la integralmente com a reincidência (Tema n. 585/STJ) e redimensionar a pena; subsidiariamente, requer habeas corpus de ofício para igual resultado ou para afastar a valoração negativa de personalidade e conduta social (Tema n. 1.077/STJ).
+  > II. QUESTÃO EM DISCUSSÃO
+  > 4. A questão em discussão consiste em saber se a atenuante da confissão espontânea (art. 65, III, d, do Código Penal) incide quando a confissão é parcial e acompanhada de justificativas defensivas, independentemente de sua utilização na formação do convencimento, conforme o Tema n. 1.194/ STJ.
+  > 5. A questão em discussão consiste em saber se a modulação de efeitos do Tema n. 1.194/STJ impede a aplicação de restrição de proporcionalidade para fatos anteriores à sua publicação, autorizando, na hipótese, a compensação integral da atenuante da confissão com a agravante da reincidência, nos termos do entendimento jurisprudencial mais benéfico (Tema n. 585/STJ).
+  > 6. A questão em discussão consiste em saber se a valoração negativa da conduta social encontra-se apoiada em elementos concretos extrapenais, autônomos, idôneos para exasperar a pena-base, e se seu reexame é inviável na via especial pela Súmula n. 7/STJ, à luz do Tema n. 1.077/STJ.
+  > 7. A questão em discussão consiste em saber se o dissídio jurisprudencial foi adequadamente demonstrado mediante cotejo analítico, nos termos do art. 1.029, § 1º, do Código de Processo Civil e do art. 255, § 1º, do RISTJ, e se há prequestionamento suficiente das alegadas violações ao art. 59 do Código Penal. III. RAzõES DE DECIDIR
+  > 8. A atenuante da confissão espontânea incide quando há admissão, ainda que parcial ou qualificada, da prática dos fatos, independentemente de ter sido utilizada na formação do convencimento, conforme o Tema n. 1.194/STJ; ao negar a atenuante por razões exclusivamente jurídicas, tendo reconhecido a admissão de uso de valores, o acórdão recorrido violou o art. 65, III, d, do Código Penal.
+  > 9. A modulação de efeitos do Tema n. 1.194/ STJ impede a retroatividade de efeitos prejudiciais aos réus; como os fatos ocorreram em 2022, preserva-se o entendimento jurisprudencial mais benéfico, admitindo-se a compensação integral entre a confissão espontânea e a reincidência (Tema n. 585/STJ), ausente multirreincidência e sem bis in idem.
+  > 10. Redimensionada a pena, as sanções na segunda fase estabilizam-se em 1 ano e 10 meses de reclusão e 18 dias-multa, mantidas na pena provisória em razão da compensação integral entre atenuante e agravante; diante da continuidade delitiva (Súmula n. 659/STJ), eleva-se em 1/5, fixando-se a pena definitiva em 2 anos, 2 meses e 12 dias de reclusão e 21 dias-multa, mantido o regime inicial semiaberto (art. 33, § 3º, do Código Penal).
+  > 11. A valoração negativa da conduta social foi lastreada em elementos concretos extrapenais relativos ao comportamento do agente nas relações profissionais e comerciais, autônomos e não confundidos com condenações pretéritas; seu afastamento demandaria revolvimento fático-probatório, inviável em recurso especial (Súmula n. 7/STJ), e a orientação do Tema n. 1.077/STJ veda o uso de condenações anteriores para desabonar personalidade ou conduta social.
+  > 12. O dissídio jurisprudencial não foi demonstrado por cotejo analítico, nos termos do art. 1.029, § 1º, do Código de Processo Civil e do art. 255, § 1º, do RISTJ, e a ausência de prequestionamento impede o conhecimento de alegada violação ao art. 59 do Código Penal quanto a vetores não debatidos na instância ordinária.
+  > IV. DISPOSITIVO E TESE
+  > 6. Resultado do Julgamento: Agravo regimental parcialmente provido para conhecer parcialmente do recurso especial e, nessa extensão, dar-lhe parcial provimento, reconhecendo a atenuante da confissão espontânea (art. 65, III, d, do Código Penal), com compensação integral com a agravante da reincidência, redimensionando a pena para 2 anos, 2 meses e 12 dias de reclusão e 21 dias-multa, mantidos o regime inicial semiaberto e os demais fundamentos.
+  > Tese de julgamento:
+  > 1. A confissão espontânea, ainda que parcial ou qualificada e não utilizada na formação do convencimento, incide como atenuante do art. 65, III, d, do Código Penal, conforme o Tema n. 1.194/STJ.
+  > 2. Os efeitos prejudiciais do Tema n. 1.194/STJ não retroagem, permitindo, para fatos anteriores à sua publicação, a ultratividade do entendimento mais benéfico de compensação integral entre a atenuante da confissão e a agravante da reincidência.
+  > 3. A valoração negativa da conduta social pode ser mantida quando fundada em elementos concretos extrapenais, sendo inviável seu reexame em recurso especial pela Súmula n. 7/STJ, vedado o uso de condenações anteriores para desabonar personalidade ou conduta social (Tema n. 1.077/STJ).
+  > 4. O dissídio jurisprudencial exige cotejo analítico com identidade fática e jurídica, nos termos do art. 1.029, § 1º, do Código de Processo Civil e do art. 255, § 1º, do RISTJ.
+  > (AgRg no AREsp n. 3.151.025/RO, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
+
+## 6. REsp nº 2251469 / MG (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio · Posse ilegal de arma de fogo
+- Resumo: A entrada domiciliar sem mandado para apurar suposto descumprimento de medida protetiva, crime instantâneo, exige fundadas razões de crime permanente no local, e a fuga do acusado para fora do imóvel não basta; provas ilícitas e absolvição, por habeas corpus de ofício (art. 386, VII, do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2251469.pdf
+- Ementa oficial:
+  > PENAL E PROCESSUAL PENAL. RECURSO ESPECIAL. TRÁFICO DE DROGAS E POSSE IRREGULAR DE MUNIÇÃO DE USO PERMITIDO. VIOLAÇÃO DO ART. 619 DO CPP. ALEGAÇÃO GENÉRICA DE OMISSÃO E CONTRADIÇÃO. DEFICIÊNCIA DE FUNDAMENTAÇÃO. SÚMULA 284/STF, POR ANALOGIA. QUEBRA DE CADEIA DE CUSTÓDIA (ART. 158-A DO CPP). ELEMENTO NÃO JUNTADO AOS AUTOS. AUSÊNCIA DE PREJUÍZO. NULIDADE A QUE A PRÓPRIA DEFESA CONCORREU. ART. 565 DO CPP. VIOLAÇÃO DO ART. 564, IV, DO CPP. AUSÊNCIA DE INDICAÇÃO DAS FORMALIDADES SUPRIMIDAS. SÚMULA 284/STF. BUSCA DOMICILIAR SEM MANDADO. FUNDAMENTO CONSTITUCIONAL AUTÔNOMO NÃO IMPUGNADO POR RECURSO EXTRAORDINÁRIO. SÚMULA 126/STJ. CONCESSÃO DE HABEAS CORPUS DE OFÍCIO. DILIGÊNCIA DESTINADA À APURAÇÃO DE CRIME INSTANTÂNEO. AUSÊNCIA DE FUNDADAS RAZÕES PARA O INGRESSO DOMICILIAR. ILICITUDE DA PROVA. ABSOLVIÇÃO. PARECER ACOLHIDO.
+  > 1. A alegação de violação do art. 619 do CPP, quando deduzida de forma genérica, sem a individualização dos pontos do julgado reputados omissos ou contraditórios, não supre o ônus de demonstração específica do vício, atraindo, por analogia, o óbice da Súmula 284/STF.
+  > 2. Não se verifica quebra da cadeia de custódia (art. 158-A do CPP) quanto a elemento que nem sequer ingressou formalmente nos autos do inquérito ou da ação penal, sobretudo quando a própria defesa, podendo requerer sua juntada, absteve-se de fazê-lo, incidindo, nessa hipótese, a vedação do art. 565 do CPP.
+  > 3. A indicação de violação do art. 564, IV, do CPP, desacompanhada de dispositivo que versa sobre a formalidade essencial tida como suprimida, configura fundamentação deficiente, atraindo o óbice da Súmula 284/STF.
+  > 4. Tendo a Corte de origem decidido a controvérsia sobre a licitude da busca domiciliar com fundamento constitucional autônomo (art. 144, § 5º, da CF) não impugnado mediante recurso extraordinário, incide o óbice da Súmula 126/STJ.
+  > 5. Constatada flagrante ilegalidade, impõe-se a concessão de habeas corpus de ofício para reconhecer a ilicitude da prova obtida em busca domiciliar (sem mandado) quando a diligência policial, destinada exclusivamente à apuração de suposto descumprimento de medidas protetivas — delito de natureza instantânea —, não é precedida de elementos objetivos indicativos da prática de crime permanente no local da busca. Conclusão que se harmoniza com o parecer ministerial.
+  > 6. Recurso especial parcialmente conhecido e, nessa extensão, improvido; habeas corpus concedido de ofício, para reconhecer a ilicitude das provas obtidas mediante ingresso domiciliar sem mandado judicial e absolver o recorrente, nos termos do art. 386, VII, do CPP.
+  > (REsp n. 2.251.469/MG, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
+
+## 7. AgRg no AREsp nº 3252289 / PE (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Estupro · Dosimetria
+- Resumo: Em recurso exclusivo da defesa, não se mantém a pena-base com fundamentos novos após afastar circunstâncias negativas (arts. 617 do CPP e 59 do CP; Tema 1.214/STJ); pena reduzida a 8 anos, mantidos a condenação e o regime fechado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3252289.pdf
+- Ementa oficial:
+  > AGRAVO REGIMENTAL EM AGRAVO EM RECURSO ESPECIAL. ESTUPRO QUALIFICADO. PRETENSÃO ABSOLUTÓRIA. INSUFICIÊNCIA PROBATÓRIA. SÚMULA 7/STJ. ART. 155 DO CPP. VIOLAÇÃO NÃO CONFIGURADA. DOSIMETRIA. RECURSO EXCLUSIVO DA DEFESA. AFASTAMENTO DE CIRCUNSTÂNCIAS JUDICIAIS NEGATIVAS. MANUTENÇÃO DA PENA-BASE COM FUNDAMENTOS NOVOS. REFORMATIO IN PEJUS. ART. 617 DO CPP. TEMA N. 1.214/STJ. REDUÇÃO PROPORCIONAL DA PENA-BASE. REDIMENSIONAMENTO DA REPRIMENDA. REGIME INICIAL FECHADO MANTIDO.
+  > 1. A revisão da conclusão das instâncias ordinárias acerca da autoria delitiva e da suficiência probatória demanda revolvimento do conjunto fático-probatório, providência vedada pela Súmula 7/STJ.
+  > 2. Não há ofensa ao art. 155 do CPP quando a condenação se apoia em provas produzidas sob o contraditório judicial.
+  > 3. Configura reformatio in pejus a manutenção da pena-base, em recurso exclusivo da defesa, mediante agregação de fundamentos novos às vetoriais remanescentes após o afastamento de circunstâncias judiciais negativas anteriormente reconhecidas.
+  > 4. Nos termos do Tema Repetitivo n. 1.214/STJ, é obrigatória a redução proporcional da pena-base quando afastadas circunstâncias judiciais desfavoráveis em recurso exclusivo da defesa.
+  > 5. Pena redimensionada para 8 anos de reclusão e 10 dias-multa. Mantido o regime inicial fechado em razão das circunstâncias judiciais desfavoráveis remanescentes e das peculiaridades concretas do delito.
+  > 6. Agravo regimental parcialmente provido para reconsiderar a decisão agravada e, consequentemente, conhecer parcialmente do recurso especial e, nessa extensão, dar-lhe parcial provimento para reconhecer a ocorrência de reformatio in pejus na primeira fase da dosimetria e promover o redimensionamento da pena.
+  > (AgRg no AREsp n. 3.252.289/PE, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
+
+## 8. REsp nº 2101270 / SC (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Crimes contra as relações de consumo · Organização criminosa · Receptação · Furto
+- Resumo: Os crimes do art. 7º, II e IX, da Lei 8.137/1990 deixam vestígios e exigem perícia (art. 158 do CPP); sem laudo não há materialidade e os réus são absolvidos desse crime, por maioria, mantidas as condenações por furto, receptação e organização criminosa.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2101270.pdf
+- Ementa oficial:
+  > RECURSOS ESPECIAIS. PENAL E PROCESSUAL PENAL. FURTO QUALIFICADO PELO CONCURSO DE AGENTES E ABUSO DE CONFIANÇA, RECEPTAÇÃO SIMPLES E QUALIFICADA, CRIME CONTRA AS RELAÇÕES DE CONSUMO E ORGANIZAÇÃO CRIMINOSA. RESP DE ROBSON MARCONI DOS SANTOS. VIOLAÇÃO DOS ARTS. 155 DO CPP, 158 DO CPP E 7º, IX, DA LEI N. 8.137/1990. CRIME CONTRA AS RELAÇÕES DE CONSUMO (ART. 7º, II E IX, DA LEI N. 8.137/1990). PLEITO DE ABSOLVIÇÃO. ALEGAÇÃO DE AUSÊNCIA DE PERÍCIA VÁLIDA. VERIFICAÇÃO. OCORRÊNCIA. MATERIALIDADE DELITIVA NÃO DEMONSTRADA. JURISPRUDÊNCIA DO STJ. PEDIDO DE GRATUIDADE DA JUSTIÇA. INVIABILIDADE NA VIA ELEITA. VERIFICAÇÃO DE MISERABILIDADE. EXAME QUE DEVE SER FEITO PELO JUÍZO DA EXECUÇÃO. PRECEDENTES. RESP DE LUIS MATHEUS JAYMES PENNA. VIOLAÇÃO DOS ARTS. 564, IV, DO CPP; 155 DO CPP; 41 E 395, I E III, DO CPP; E 158 DO CPP. TESE DE NULIDADE DO ACÓRDÃO. ALEGAÇÃO DE QUEBRA DE SIGILO TELEFÔNICO QUE NÃO FOI AUTORIZADA JUDICIALMENTE. IMPROCEDÊNCIA. MATÉRIA ARGUIDA EM SEDE DE EMBARGOS DE DECLARAÇÃO. INOVAÇÃO RECURSAL. PRECLUSÃO. PRESENÇA DE OUTROS ELEMENTOS PROVA VÁLIDOS E INDEPENDENTES. ALEGAÇÃO DE AUSÊNCIA DE JUSTA CAUSA. INÉPCIA DA DENÚNCIA. SUPERAÇÃO PELA SUPERVENIÊNCIA DE SENTENÇA CONDENATÓRIA. PREENCHIMENTO DOS REQUISITOS NECESSÁRIOS AO INÍCIO DA PERSECUÇÃO PENAL E À GARANTIA DO PLENO EXERCÍCIO DA DEFESA. VERIFICAÇÃO. OCORRÊNCIA. PLEITO DE ABSOLVIÇÃO POR ATIPICIDADE DELITIVA E AUSÊNCIA DE PROVAS. PARCIAL PROCEDÊNCIA. CONJUNTO PROBATÓRIO QUE COMPROVOU O FURTO REITERADO E SEU MODUS OPERANDI, BEM COMO A ORGANIZAÇÃO CRIMINOSA COM DIVISÃO DE TAREFAS E ESTABILIDADE. INVIABILIDADE DE REVISÃO. SÚMULA 7/STJ. CRIME CONTRA A RELAÇÃO DE CONSUMO. ABSOLVIÇÃO. ADOTADOS OS FUNDAMENTOS COLACIONADOS NO RESP DE ROBSON MARCONI DOS SANTOS. RESP DE ANTÔNIO CARLOS DA SILVA, DELCIR ANTÔNIO DA SILVA, MAIKON DOUGLAS DA SILVA DE PAULA, MICHEL DE LIMA FERREIRA E UILITON DENIS GOMES DE SOUZA. VIOLAÇÃO DOS ARTS. 158 DO CPP; 1º, § 1º, DA LEI N. 12.850/2013; 33, § 3º, DO CP; E 85 DA LEI N. 7.210/1984. CRIME CONTRA A RELAÇÃO DE CONSUMO. ABSOLVIÇÃO. ADOTADOS OS FUNDAMENTOS COLACIONADOS NO RESP DE ROBSON MARCONI DOS SANTOS. DISSÍDIO JURISPRUDENCIAL. PREJUDICIALIDADE. PLEITO DE DETRAÇÃO PENAL AO RECORRENTE ANTÔNIO. CARÊNCIA DE PREQUESTIONAMENTO. NÃO OPOSIÇÃO DE EMBARGOS DE DECLARAÇÃO. ÓBICE DA SÚMULA 211/STJ. PEDIDO DE DESCLASSIFICAÇÃO DO CRIME DE ORGANIZAÇÃO CRIMINOSA PARA ASSOCIAÇÃO CRIMINOSA. NÃO CABIMENTO. ELEMENTARES DO ART. 1º, § 1º, DA LEI N. 12.850/2013 COMPROVADAS E REQUISITO OBJETIVO DE INFRAÇÕES COM PENA MÁXIMA SUPERIOR A 4 ANOS ATENDIDO. INVIABILIDADE DE ALTERAÇÃO. SÚMULA 7/STJ. PEDIDO DE ABRANDAMENTO DO REGIME PRISIONAL. ALEGAÇÃO DA POSSIBILIDADE DE INTERPRETAÇÃO EXTENSIVA DO ART. 33, § 3º, DO CP. COMPENSAÇÃO DE VETORES NEGATIVADOS COM OUTROS FAVORÁVEIS AO RECORRENTE. PRÁTICA NÃO ADMITIDA PELA JURISPRUDÊNCIA DO STJ. PEDIDO DE APLICAÇÃO DO REGIME SEMIABERTO HARMONIZADO. INSTÂNCIA ORDINÁRIA QUE NÃO TRATOU DA CAPACIDADE CARCERÁRIA OU DOS PARÂMETROS DA EXECUÇÃO PENAL. MATÉRIA PROPOSTA NÃO APRECIADA PELO TRIBUNAL DE ORIGEM SOB O ENFOQUE APRESENTADO PELOS RECORRENTES. NÃO CONHECIMENTO. AUSÊNCIA DE INDICAÇÃO DE VIOLAÇÃO DO ART. 619 DO CPP. PREQUESTIONAMENTO FICTO. INAPLICABILIDADE. INCIDÊNCIA DA SÚMULA 211/STJ. Recurso especial de Robson Marconi dos Santos parcialmente provido nos termos do dispositivo. Recursos especiais de Luis Matheus Jaymes Penna, Antônio Carlos da Silva, Delcir Antônio da Silva, Maikon Douglas da Silva de Paula, Michel de Lima Ferreira e Uiliton Denis Gomes de Souza parcialmente conhecidos e, nessa extensão, providos, em parte, nos termos do dispositivo.
+  > (REsp n. 2.101.270/SC, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
+
+## 9. REsp nº 2249684 / MT (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Fundada suspeita · Busca e apreensão
+- Resumo: Nervosismo, mudança de direção ao avistar a viatura e local conhecido pelo tráfico não constituem fundada suspeita para a busca pessoal (arts. 157 e 244 do CPP); provas ilícitas e absolvição, por maioria, com extensão ao corréu.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2249684.pdf
+- Ementa oficial:
+  > RECURSO ESPECIAL. LEGISLAÇÃO EXTRAVAGANTE. TRÁFICO DE DROGAS. DISSÍDIO JURISPRUDENCIAL E VIOLAÇÃO DOS ARTS. 157, CAPUT E § 1º, E 244, AMBOS DO CPP. NULIDADE. PROVAS ILÍCITAS. TEORIA DOS FRUTOS DA ÁRVORE ENVENENADA. BUSCA PESSOAL. ABORDAGEM POLICIAL SEM A APRESENTAÇÃO DE FUNDADAS RAZÕES. VERIFICAÇÃO. OCORRÊNCIA. SUPORTE NA DEMONSTRAÇÃO DE NERVOSISMO DO RECORRENTE E NO FATO DE O LOCAL SER CONHECIDO PELO COMÉRCIO DE DROGAS. NULIDADE DAS PROVAS OBTIDAS. ABSOLVIÇÃO QUE SE IMPÕE. SENTENÇA RESTABELECIDA. Recurso especial provido nos termos do dispositivo.
+  > (REsp n. 2.249.684/MT, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
+
+## 10. AREsp nº 3300183 / MS (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
+- Resumo: Ingresso domiciliar sem mandado fundado em narrativa policial inverossímil é ilegal, com exclusão das provas derivadas (art. 157 do CPP); acusados absolvidos.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3300183.pdf
+
+## 11. REsp nº 2281324 / PA (STJ)
+- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico
+- Resumo: Sem apreensão nem laudo da droga, interceptações e depoimentos não provam a materialidade do tráfico (art. 386, II, do CPP; HC 686.312/MS, Terceira Seção); absolvição do tráfico, mantida a condenação por associação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2281324.pdf
+
+## 12. AgRg no AREsp nº 3212948 / GO (STJ)
+- Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Crimes contra a ordem tributária
+- Resumo: A absolvição por ausência de dolo no art. 1º, I, da Lei 8.137/1990 não é revista em recurso especial do MP (Súmula 7/STJ); agravo ministerial desprovido, mantida a absolvição.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3212948.pdf
+- Ementa oficial:
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL. OFENSA AO ART. 619 DO CPP. NEGATIVA DE PRESTAÇÃO JURISDICIONAL. INEXISTÊNCIA. CRIME CONTRA A ORDEM TRIBUTÁRIA (ART. 1º, I, DA LEI 8.137/1990). DOLO GENÉRICO INEXISTENTE. REEXAME DE PROVAS. SÚMULA N. 7 DO STJ. AGRAVO REGIMENTAL DESPROVIDO.
+  > I. Caso em exame
+  > 1. Agravo regimental interposto pelo órgão acusador estadual contra decisão monocrática que conheceu do agravo para conhecer parcialmente do recurso especial e negar-lhe provimento com fundamento na Súmula n. 568/STJ.
+  > 2. Nas instâncias ordinárias foi mantida a absolvição por ausência de dolo genérico na conduta imputada no art. 1º, I, da Lei n. 8.137/1990.
+  > 3. Ofensa ao art. 619 do CPP por suposta omissão no enfrentamento de: (i) análise de documentos de gestão; (ii) ônus da prova do elemento subjetivo (art. 156 do CPP); e (iii) suficiência do dolo genérico para os crimes contra a ordem tributária, com afronta ao art. 315, § 2º, III e IV, do CPP e ao art. 93, IX, da CF. Sustentação de que a condição de sócia-administradora, a prática de atos de gestão e a assinatura de documentos bastariam à subsunção ao art. 1º, I, da Lei n. 8.137/1990, sem exigir “efetiva vontade de fraudar o fisco”. Pleito de afastamento dos óbices das Súmulas n. 7 e 568 do STJ, condenação da recorrida, reconhecimento do prequestionamento ficto (art. 1.025 do CPC c/c art. 3º do CPP) e, subsidiariamente, nulidade dos segundos embargos de declaração por violação ao art. 619 do CPP, com retorno dos autos ao Tribunal de origem.
+  > II. Questão em discussão
+  > 4. Há quatro questões em discussão: (i) saber se houve negativa de prestação jurisdicional por omissão no acórdão dos embargos de declaração (CPP, art. 619; CF, art. 93, IX; CPP, art. 315, § 2º, III e IV); (ii) saber se o dolo genérico é suficiente para a condenação pelo art. 1º, I, da Lei n. 8.137/1990 e se houve inversão indevida do ônus da prova quanto ao elemento subjetivo (CPP, art. 156); (iii) saber se é possível a revaloração jurídica de dados tidos como incontroversos sem incidir o óbice da Súmula n. 7/STJ; e (iv) saber se é aplicável a Súmula n. 568/STJ ao caso, bem como o reconhecimento do prequestionamento ficto (CPC, art. 1.025 c/c CPP, art. 3º) e, subsidiariamente, a nulidade por violação ao art. 619 do CPP.
+  > III. Razões de decidir
+  > 5. Inexistência de omissão. O acórdão estadual examinou de modo suficiente as teses suscitadas, expondo as razões para manter a absolvição pela ausência de dolo genérico, o que afasta a violação ao art. 619 do CPP. Entendimento contrário ao interesse da parte não se confunde com omissão (CF, art. 93, IX; CPP, art. 315, § 2º, III e IV).
+  > 6. A reforma da absolvição para condenar demandaria o reexame do conjunto fático-probatório quanto à existência de dolo genérico na conduta descrita no art. 1º, I, da Lei n. 8.137/1990, providência vedada pela Súmula n. 7/STJ.
+  > 7. A decisão monocrática se ampara em jurisprudência dominante, autorizando a aplicação da Súmula n. 568/STJ e o pedido subsidiário de nulidade por violação ao art. 619 do CPP é rejeitado, diante da motivação suficiente e do enfrentamento das teses nas instâncias ordinárias.
+  > IV. Dispositivo e tese
+  > 8. Resultado do Julgamento: Agravo regimental desprovido. Teses de julgamento:
+  > 1. A ausência de omissão no acórdão afasta a violação ao art. 619 do CPP quando as teses são enfrentadas com motivação suficiente.
+  > 2. A condenação pelo art. 1º, I, da Lei n. 8.137/1990 exige prova do dolo genérico, cujo reexame na via especial é vedado pela Súmula n. 7/STJ.
+  > 3. É cabível a aplicação da Súmula n. 568/STJ para negar provimento a recurso especial em consonância com entendimento jurisprudencial dominante.
+  > (AgRg no AREsp n. 3.212.948/GO, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
+
+## 13. AgRg no REsp nº 2259092 / RS (STJ)
+- Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Porte ilegal de munição · Dosimetria
+- Resumo: Munições apreendidas com petrechos do tráfico, com nexo finalístico, são absorvidas pelo tráfico e atraem a majorante do art. 40, IV, da Lei 11.343/2006, e não crime autônomo (Tema 1.259/STJ); agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2259092.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NO RECURSO ESPECIAL. TRÁFICO DE DROGAS. POSSE DE MUNIÇÕES DE USO RESTRITO. CONSUNÇÃO. MAJORANTE DO ART. 40, IV, DA LEI 11.343/2006. TEMA 1.259/STJ. AUSÊNCIA DE PREQUESTIONAMENTO QUANTO AO ART. 33, § 4º, DA LEI DE DROGAS. AGRAVO REGIMENTAL NÃO PROVIDO.
+  > I. CASO EM EXAME
+  > 1. Agravo regimental interposto contra decisão monocrática que conheceu em parte do recurso especial e, nessa extensão, negou-lhe provimento.
+  > II. QUESTÃO EM DISCUSSÃO
+  > 2. Saber se a apreensão de munições, no mesmo contexto fático da traficância e vinculadas à proteção e garantia da atividade criminosa, autoriza a consunção do crime do art. 16, caput, da Lei 10.826/2003, com incidência da majorante do art. 40, IV, da Lei 11.343/2006, conforme o Tema 1.259/STJ.
+  > 3. Saber se há prequestionamento idôneo para revisar a fração da causa de diminuição do art. 33, § 4º, da Lei de Drogas, à luz das Súmulas 282 e 356/STF e 211/STJ, e da necessidade de suscitar negativa de prestação jurisdicional e violação ao art. 619 do CPP.
+  > III. RAZÕES DE DECIDIR
+  > 4. O Tema 1.259/STJ estabelece o critério do nexo finalístico entre artefatos bélicos e o tráfico de drogas para fins de consunção. A apreensão de munições ao lado de balança de precisão e demais petrechos típicos do comércio ilícito evidencia instrumentalidade concreta para assegurar a empreitada criminosa, atraindo a causa de aumento do art. 40, IV, da Lei 11.343/2006 e afastando o concurso material com o art. 16, caput, da Lei 10.826/2003.
+  > 5. A alegação de que o repetitivo alcança apenas arma de fogo não prospera. A vinculação finalística dos artefatos bélicos apreendidos ao tráfico, ainda que consistam em munições, absorve a conduta correlata para evitar dupla punição pela mesma realidade criminosa, inexistindo autonomia fática do delito de armas na espécie.
+  > 6. Inexiste prequestionamento específico quanto à modulação da fração do art. 33, § 4º, da Lei 11.343/2006, pois o acórdão de origem limitou-se a corrigir o bis in idem da sentença sem debater os elementos invocados no recurso especial. A ausência de suscitação de negativa de prestação jurisdicional e de violação ao art. 619 do CPP impede o conhecimento da matéria, incidindo as Súmulas 282 e 356/STF e 211/STJ; o art. 1.025 do CPC não supre a falta de debate na origem sob o enfoque deduzido.
+  > IV. DISPOSITIVO E TESE
+  > 7. Resultado do Julgamento: Agravo regimental conhecido e não provido.
+  > (AgRg no REsp n. 2.259.092/RS, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
+
+## 14. AREsp nº 3396980 / SC (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Corrupção passiva · Corrupção ativa · Crimes contra a Administração Pública · Prescrição
+- Resumo: Afastada em definitivo a majorante do art. 84, § 2º, da Lei 8.666/1993, a pena máxima do art. 90 (4 anos) regula a prescrição (8 anos, art. 109, IV, do CP): extinta de ofício a punibilidade de um réu quanto aos crimes licitatórios, mantidas as condenações por corrupção; os demais agravos, não conhecidos ou desprovidos.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3396980.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVOS EM RECURSO ESPECIAL. CORRUPÇÃO PASSIVA E ATIVA MAJORADAS, FRAUDE À LICITAÇÃO E FRUSTRAÇÃO DO CARÁTER COMPETITIVO DO CERTAME. OPERAÇÃO PATROLA III. PREGÕES DIRECIONADOS PARA A COMPRA DE ROLO COMPACTADOR E ESCAVADEIRA POR MUNICÍPIO. PROPINAS DE R$ 22 MIL E R$ 40 MIL. ÓBICES DA DECISÃO DE INADMISSÃO NÃO IMPUGNADOS POR DOIS RECORRENTES. PEDIDO DE ABSOLVIÇÃO DO EX-PREFEITO. SUFICIÊNCIA DA CORROBORAÇÃO DA DELAÇÃO. REVISÃO VEDADA PELA SÚMULA N. 7/STJ. CULPABILIDADE DO VENDEDOR DESFAVORÁVEL PELA ATUAÇÃO CONCRETA NA NEGOCIAÇÃO. CONSEQUÊNCIAS NEGATIVADAS PELO EXAURIMENTO DO CRIME. FUNDAMENTAÇÃO IDÔNEA. PRESCRIÇÃO DO CRIME DO ART. 90 DA LEI N. 8.666/1993 ATRIBUÍDO AO EX-SECRETÁRIO. MAJORANTE DO ART. 84, § 2º, DA LEI N. 8.666/1993 AFASTADA. PRAZO DE 8 ANOS VENCIDO ANTES DO RECEBIMENTO DA DENÚNCIA. DESPROVIMENTO. EXTINÇÃO DA PUNIBILIDADE.
+  > I. Caso em exame
+  > 1. Agravos em recurso especial interpostos por quatro réus da Operação Patrola III contra decisões que inadmitiram os recursos especiais. ONEIDES e ADELCIO, gerente e vendedor da empresa fornecedora, foram condenados por corrupção ativa majorada e fraude à licitação. EGIDIO, ex-prefeito do Município de Itá/SC, e VITOR, ex-secretário de Administração e Fazenda, foram condenados por corrupção passiva majorada e fraude à licitação. VITOR foi condenado também por frustração do caráter competitivo de licitação. Os pregões para a compra de um rolo compactador de R$ 365.000,00 e de uma escavadeira hidráulica de R$ 520.000,00 foram direcionados à empresa mediante propinas de R$ 22.000,00 e R$ 40.000,00.
+  > II. Questão em discussão
+  > 2. Há quatro questões em discussão: (i) saber se os agravos impugnaram especificamente os fundamentos das decisões de inadmissão; (ii) saber se a absolvição de EGIDIO e a anulação do acórdão podem ser examinadas sem reexame de provas; (iii) saber se a culpabilidade de ADELCIO e as consequências dos crimes de EGIDIO foram validamente valoradas e se cabe o abatimento da reparação mínima; e (iv) saber se está prescrita a pretensão punitiva quanto aos crimes do art. 90 da Lei n. 8.666/1993 atribuídos a VITOR.
+  > III. Razões de decidir
+  > 3. O agravo de ONEIDES não impugnou as Súmulas n. 282 e 356/STF nem a Súmula n. 284/STF. Atacou a Súmula n. 7/STJ com argumento próprio da prevenção e combateu óbices que a decisão não aplicou. Incide a Súmula n. 182/STJ.
+  > 4. O agravo de VITOR não infirmou a Súmula n. 83/STJ. A distinção entre procedimento investigatório do Ministério Público e inquérito policial é irrelevante, pois os precedentes da decisão de inadmissão tratam exatamente de denúncia precedida de procedimento investigatório. O agravo não trouxe julgado contemporâneo em sentido contrário.
+  > 5. A conclusão de que a colaboração de ADELCIO foi corroborada por documentos dos certames, fichas internas com a rubrica “FRETE 3”, comparecimento exclusivo da empresa e outros depoimentos não se revê sem reexame de provas. Incide a Súmula n. 7/STJ quanto à absolvição de EGIDIO e ao pedido subsidiário de anulação.
+  > 6. O acórdão já assegurou o abatimento dos valores pagos a idêntico título no acordo de colaboração. Carece ADELCIO de interesse recursal no ponto, e a verificação de que o pagamento global cobriu o dano ao Município de Itá/SC exigiria reexame de provas.
+  > 7. A culpabilidade de ADELCIO foi negativada por dados concretos da sua atuação na negociação e na entrega da propina. Além disso, a confissão reconduziu a pena intermediária ao mínimo legal, e a pena global decorre do limite do acordo de colaboração.
+  > 8. O recebimento da vantagem por VITOR, em divisão de tarefas, exauriu a corrupção passiva praticada também por EGIDIO. O exaurimento não integra o tipo formal e autoriza o desvalor das consequências, com fundamentação concreta.
+  > 9. A prescrição é matéria de ordem pública. A majorante do art. 84, § 2º, da Lei n. 8.666/1993, imputada na denúncia, não foi aplicada a VITOR nos crimes do art. 90 da mesma lei, e a acusação não recorreu. O prazo regula-se pela pena máxima de 4 (quatro) anos de detenção e é de 8 (oito) anos. Entre os fatos, de 19/4/2011 e 15/2/2012, e o recebimento da denúncia, em 1º/9/2022, esse prazo se esgotou. Fica prejudicado o exame da dosimetria desses crimes.
+  > IV. Dispositivo
+  > 10. Agravo de ONEIDES não conhecido. Agravo de VITOR não conhecido, com ordem concedida de ofício para declarar extinta a punibilidade quanto aos crimes do art. 90 da Lei n. 8.666/1993. Agravos de ADELCIO e EGIDIO conhecidos para conhecer em parte dos recursos especiais e, nessa extensão, negar-lhes provimento.
+  > (AREsp n. 3.396.980/SC, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
+
+## 15. AgRg no AREsp nº 3330605 / RS (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Furto · Princípio da insignificância
+- Resumo: A insignificância pode ser aplicada excepcionalmente ao furto tentado de bens de R$ 145,28 (abaixo de 10% do salário mínimo) por réu primário e sem maus antecedentes, sem prejuízo à vítima, embora a reiteração em regra a impeça (art. 155 do CP); agravo do MP desprovido, mantida a absolvição.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3330605.pdf
+- Ementa oficial:
+  > PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. FURTO. PRINCÍPIO DA INSIGNIFICÂNCIA. INCIDÊNCIA. AGRAVO REGIMENTAL NÃO PROVIDO.
+  > 1. A lei penal não deve ser invocada para atuar em hipóteses desprovidas de significação social, razão pela qual os princípios da insignificância e da intervenção mínima surgem para atuar como instrumentos de interpretação restrita do tipo penal. Entretanto, a ideia não pode ser aceita sem restrições, sob pena de o Estado dar margem a situações de perigo, na medida em que qualquer cidadão poderia se valer de tal princípio para justificar a prática de pequenos ilícitos, incentivando, por certo, condutas que atentem contra a ordem social.
+  > 2. Assim, o princípio da insignificância deve ser analisado em conexão com os postulados da fragmentariedade e da intervenção mínima do Estado em matéria penal, no sentido de excluir ou afastar a própria tipicidade penal, observando-se a presença de "certos vetores, como (a) a mínima ofensividade da conduta do agente, (b) a nenhuma periculosidade social da ação, (c) o reduzidíssimo grau de reprovabilidade do comportamento e (d) a inexpressividade da lesão jurídica provocada" (HC n. 98.152/MG, Relator Ministro CELSO DE MELLO, Segunda Turma, DJe 5/6/2009).
+  > 3. Salienta-se que, quanto ao tema, o Plenário do eg. Supremo Tribunal Federal, ao examinar, conjuntamente, o HC n. 123.108/MG, o HC n. 123.533/SP e o HC n. 123.734/MG, todos de relatoria do Ministro ROBERTO BARROSO, definiu que a incidência do princípio da insignificância deve ser feita caso a caso (Informativo n. 793/STF).
+  > 4. Nessa linha, a Terceira Seção desta Corte, no julgamento do EREsp n. 221.999/RS, de MINHA RELATORIA, DJe 10/12/2015, estabeleceu que a reiteração criminosa inviabiliza a aplicação do princípio da insignificância, ressalvada a possibilidade de, no caso concreto, a verificação que a medida é socialmente recomendável, como no presente caso.
+  > 5. Ainda, a jurisprudência desta Corte Superior de Justiça firmou-se no sentido de ser incabível a aplicação do princípio da insignificância quando o montante do valor da res furtiva superar o percentual de 10% do salário mínimo vigente à época dos fatos.
+  > 6. Na hipótese em análise, o entendimento das instâncias de origem deve ser afastado, tendo em vista que se trata de situação que atrai a incidência excepcional do Princípio da Insignificância, uma vez que, além do acusado ser primário e não possuir maus antecedentes, o valor dos bens envolvidos (1 pedaço de carne, capa de coxão mole, marca BEST BEEF; e uma 1 garrafa de bebida alcoólica, KOSTEN STEINHAEGER, 980ml - avaliados em R$ 145,28) não ultrapassa o percentual de 10% do salário mínimo vigente ao tempo dos fatos (R$ 1518,00 — 2025), as circunstâncias do delito, com a ausência de prejuízo da vítima e a inexistências de qualquer ato mais grave configuram a mínima ofensividade e o reduzido grau de reprovabilidade do comportamento do envolvido.
+  > 7. Agravo regimental não provido.
+  > (AgRg no AREsp n. 3.330.605/RS, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
+
+## 16. AREsp nº 3444165 / SP (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Associação para o tráfico · Organização criminosa · Dosimetria
+- Resumo: Erro de cálculo na segunda fase da dosimetria (aumento declarado de 1/6 aplicado como 1/3) é ilegalidade flagrante, corrigível por habeas corpus de ofício (art. 654, § 2º, do CPP) mesmo com o agravo não conhecido; pena reduzida de 13 anos e 8 meses para 12 anos e 10 meses, mantidos a condenação e o regime fechado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3444165.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. ASSOCIAÇÃO PARA O TRÁFICO E ORGANIZAÇÃO CRIMINOSA MAJORADA PELO EMPREGO DE ARMA DE FOGO. RÉU LIGADO AO PCC QUE MANTINHA PONTO DE VENDA DE DROGAS. ÓBICE DA SÚMULA N. 7/STJ ATACADO DE FORMA GENÉRICA. MERO APELO À REVALORAÇÃO JURÍDICA SEM INDICAÇÃO DE PREMISSAS FÁTICAS INCONTROVERSAS. ERRO DE CÁLCULO NA SEGUNDA FASE DA DOSIMETRIA. AUMENTO DECLARADO DE 1/6 APLICADO COMO 1/3. ILEGALIDADE FLAGRANTE EM PREJUÍZO DO RÉU. NÃO CONHECIMENTO. ORDEM CONCEDIDA DE OFÍCIO.
+  > I. Caso em exame
+  > 1. Agravo em recurso especial interposto pelo réu contra decisão que inadmitiu o recurso especial pela incidência da Súmula n. 283/STF e da Súmula n. 7/STJ. O agravante foi condenado pela prática dos crimes de associação para o tráfico e de organização criminosa majorada pelo emprego de arma de fogo, à pena de 13 (treze) anos e 8 (oito) meses de reclusão, em regime inicial fechado, e ao pagamento de 1.235 (mil duzentos e trinta e cinco) dias-multa. As instâncias ordinárias concluíram que ele mantinha ponto de venda de drogas e vínculo com o Primeiro Comando da Capital (PCC), apurados em investigação baseada em interceptações telefônicas.
+  > 2. O recurso especial alegou nulidade da produção antecipada da prova oral, ausência de estabilidade associativa e de integração à organização criminosa, descabimento da majorante do emprego de arma de fogo e excesso na dosimetria.
+  > II. Questão em discussão
+  > 3. A questão em discussão consiste em saber se o agravo impugnou de forma específica os fundamentos da decisão de inadmissão e se há ilegalidade flagrante na dosimetria que autorize a concessão de habeas corpus de ofício.
+  > III. Razões de decidir
+  > 4. Não se conhece do agravo que deixa de impugnar, de forma específica, todos os fundamentos da decisão de inadmissão, que não se decompõe em capítulos autônomos (art. 932, III, do CPC; art. 253, parágrafo único, I, do RISTJ; Súmula n. 182/STJ).
+  > 5. A impugnação da Súmula n. 7/STJ não se satisfaz com a afirmação de que o recurso busca a revaloração jurídica de fatos incontroversos. O agravo não indicou as premissas fáticas do acórdão que, revaloradas, levariam à nulidade, à absolvição, ao afastamento da majorante ou à redução das penas. O próprio recurso especial pediu a absolvição por insuficiência de prova.
+  > 6. A sentença fixou a pena-base do crime de associação para o tráfico em 5 (cinco) anos de reclusão e declarou aumentá-la em 1/6 pela reincidência, mas chegou a 6 (seis) anos e 8 (oito) meses de reclusão, resultado do acréscimo de 1/3. O erro de cálculo, mantido pelo Tribunal de origem, é patente e prejudica o réu.
+  > 7. Corrigida a operação, a pena desse crime fica em 5 (cinco) anos e 10 (dez) meses de reclusão. A pena total passa a 12 (doze) anos e 10 (dez) meses de reclusão e 1.235 (mil duzentos e trinta e cinco) dias-multa, mantido o regime inicial fechado.
+  > IV. Dispositivo
+  > 8. Agravo em recurso especial não conhecido. Ordem concedida de ofício para corrigir erro de cálculo na segunda fase da dosimetria.
+  > (AREsp n. 3.444.165/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
+
+## 17. AgRg no AREsp nº 3354163 / GO (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado
+- Resumo: Cerca de 850 g de maconha, balanças e caderno de anotações não afastam, por si, o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006; Temas 1.154 e 1.241/STJ) sem alto profissionalismo ou estrutura complexa, e guardar a droga para terceiro não basta; agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3354163.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. TRÁFICO DE DROGAS. APREENSÃO DE CERCA DE 850G DE MACONHA. DUAS BALANÇAS DE PRECISÃO E CADERNO DE ANOTAÇÕES. ACUSADA PRIMÁRIA QUE GUARDAVA O ENTORPECENTE PARA TERCEIRO. PEDIDO DE AFASTAMENTO DA MINORANTE DO ART. 33, § 4º, DA LEI N. 11.343/2006. QUANTIDADE NÃO EXPRESSIVA E APETRECHOS COMUNS À MERCANCIA. INEXISTÊNCIA DE ALTO GRAU DE PROFISSIONALISMO OU DE ESTRUTURA COMPLEXA. ELEMENTOS EXIGIDOS PELOS TEMAS N. 1.154 E 1.241/STJ. OBJETOS QUE A RÉ ATRIBUIU AO DONO DA DROGA. VERSÃO NÃO DESCONSTITUÍDA PELA ACUSAÇÃO. CONCLUSÃO DIVERSA QUE EXIGE REEXAME DE PROVAS VEDADO PELA SÚMULA N. 7/STJ. PRECEDENTES INVOCADOS PELO MINISTÉRIO PÚBLICO INAPLICÁVEIS À ESPÉCIE. DESPROVIMENTO.
+  > I. Caso em exame
+  > 1. Agravo regimental interposto pelo Ministério Público Federal contra decisão que conheceu do agravo do Ministério Público estadual e negou provimento ao recurso especial, mantido o reconhecimento da minorante do art. 33, § 4º, da Lei n. 11.343/2006 em favor de ré denunciada por tráfico de drogas. Foram apreendidas porções de 78,910 g, 53,927 g e 715 g de maconha, duas balanças de precisão e um caderno com anotações. O Tribunal de origem registrou que a ré, primária e de bons antecedentes, guardava a droga para terceiro.
+  > 2. O agravante sustenta que a pretensão se limita à revaloração das premissas fixadas no acórdão recorrido e que a quantidade de droga, os apetrechos e a guarda para terceiro, em conjunto, revelam dedicação a atividades criminosas, o que distinguiria o caso dos precedentes citados na decisão agravada.
+  > II. Questão em discussão
+  > 3. A questão em discussão consiste em saber se as premissas fáticas fixadas no acórdão recorrido autorizam afastar a minorante do tráfico privilegiado por dedicação da ré a atividades criminosas.
+  > III. Razões de decidir
+  > 4. Segundo a tese firmada nos Temas n. 1.154 e 1.241/STJ, a quantidade de droga somente afasta, por si, a minorante quando incompatível com a figura do pequeno traficante. Fora dessa hipótese, deve estar associada a elementos como alto grau de profissionalismo, sofisticada logística de transporte ou complexa estrutura de armazenamento.
+  > 5. A maconha apreendida não alcança quantidade expressiva a esse ponto. Balanças de precisão e caderno de anotações são apetrechos comuns ao comércio de drogas e, no caso, não revelam profissionalismo nem estrutura complexa. A guarda da droga para terceiro, isoladamente, também não basta para afastar o benefício.
+  > 6. O Tribunal de origem concluiu que a versão da ré, que atribuiu o caderno e as balanças ao dono da droga, não foi desconstituída por outra prova da acusação. Afirmar a habitualidade da guarda ou o uso desses objetos pela ré exigiria reexame de provas, vedado pela Súmula n. 7/STJ.
+  > 7. Os precedentes invocados no agravo regimental, em sua maioria proferidos em habeas corpus contra o afastamento da minorante pelas instâncias ordinárias, ou relativos à quantidade associada à variedade de drogas, não se aplicam à espécie, na qual o cerne está na valoração dos elementos de prova.
+  > IV. Dispositivo
+  > 8. Agravo regimental desprovido.
+  > (AgRg no AREsp n. 3.354.163/GO, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
+
+## 18. AgRg no AREsp nº 3355752 / GO (STJ)
+- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Homicídio qualificado · Fraude processual · Tribunal do Júri · Pronúncia · Testemunho indireto
+- Resumo: A pronúncia não se sustenta em relatos indiretos, sem fonte originária identificável nem elemento material independente, nem em mero possível motivo (arts. 155 e 413 do CPP); agravo do MP desprovido, mantida a impronúncia da ré.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3355752.pdf
+- Ementa oficial:
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL. PRONÚNCIA. FUNDAMENTAÇÃO EXCLUSIVA EM ELEMENTOS DO INQUÉRITO E TESTEMUNHOS INDIRETOS. AUSÊNCIA DE INDÍCIOS SUFICIENTES DE AUTORIA. AGRAVO IMPROVIDO.
+  > I. Caso em exame
+  > 1. Agravo regimental interposto pela acusação contra decisão monocrática que conheceu de agravo para dar provimento ao recurso especial da defesa e afastar a pronúncia por insuficiência de lastro probatório.
+  > II. Questão em discussão
+  > 2. Há duas questões em discussão: (i) saber se a decisão de pronúncia pode se apoiar exclusivamente em elementos informativos do inquérito policial e em testemunhos indiretos; e (ii) saber se, no caso concreto, o conjunto probatório atinge o standard exigido pelo art. 413 do CPP para submeter os acusados ao Tribunal do Júri pelos delitos de homicídio qualificado e fraude processual conexa.
+  > III. Razões de decidir
+  > 3. A pronúncia demanda alta probabilidade baseada em indícios suficientes de autoria e prova da materialidade, não se admitindo fundamentação exclusiva em elementos informativos do inquérito policial, ressalvadas as provas cautelares, não repetíveis e antecipadas (CPP, art. 155).
+  > 4. O conjunto probatório é composto por relatos indiretos, sem fonte originária identificável ou elementos materiais independentes que vinculem os acusados à execução dos crimes, não alcançando o standard probatório exigido nesta etapa (CPP, art. 413).
+  > 5. A existência de possível motivo ou desavenças prévia não se confunde com prova de autoria, sendo insuficiente, por si só, para sustentar a pronúncia, conforme a jurisprudência.
+  > IV. Dispositivo
+  > 6. Resultado do Julgamento: Agravo regimental improvido.
+  > (AgRg no AREsp n. 3.355.752/GO, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
+
+## 19. AgRg no AREsp nº 3325532 / MG (STJ)
+- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Estupro de vulnerável · Continuidade delitiva
+- Resumo: A pluralidade de vítimas não impede, por si só, a continuidade delitiva quando as circunstâncias objetivas e subjetivas a autorizam (art. 71 do CP); agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3325532.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL. ESTUPRO DE VULNERÁVEL. CONTINUIDADE DELITIVA ENTRE VÍTIMAS DISTINTAS. AGRAVO REGIMENTAL IMPROVIDO.
+  > I. Caso em exame
+  > 1. O recurso. Agravo regimental interposto pela acusação contra decisão monocrática que, seguindo o parecer do MPF, deu provimento ao recurso especial defensivo para reconhecer a continuidade delitiva (art. 71 do Código Penal) entre crimes praticados contra vítimas distintas.
+  > 2. Fato relevante. O acórdão de origem consignou a prática de condutas similares, em condições semelhantes de tempo, modo de execução e lugar, contra três vítimas diferentes, reconheceu os requisitos objetivos da continuidade delitiva, mas afastou o art. 71 do Código Penal por inferir o descumprimento do requisito subjetivo apenas a partir da pluralidade de vítimas e da alegada habitualidade.
+  > II. Questão em discussão
+  > 3. Há duas questões em discussão: (i) saber se a pluralidade de vítimas impede o reconhecimento da continuidade delitiva, à luz do art. 71 do Código Penal, em delitos de estupro de vulnerável praticados em ambiente familiar; e (ii) saber se incide a Súmula 7/STJ para obstar a revaloração dos fatos incontroversos delineados no acórdão de origem na aplicação do art. 71 do Código Penal.
+  > III. Razões de decidir
+  > 4. A pluralidade de vítimas, por si só, não afasta o reconhecimento do crime continuado quando presentes os requisitos objetivos e subjetivos do art. 71 do Código Penal; para afastar a continuidade, é indispensável indicar fatos concretos que evidenciem a quebra da unidade de desígnios, o que não ocorreu.
+  > 5. O decurso do tempo entre as condutas, em crimes sexuais, não impede necessariamente o reconhecimento da continuidade delitiva quando demonstradas semelhantes condições de tempo, lugar e modo de execução, conforme orientação firmada no Tema repetitivo n. 1.202/STJ.
+  > 6. Não incide a Súmula 7/STJ, pois a conclusão resulta da revaloração jurídica de fatos incontroversos expressamente delineados nas instâncias ordinárias, sem reexame de prova, nos termos da jurisprudência da Corte.
+  > IV. Dispositivo
+  > 7. Resultado do Julgamento: Agravo regimental improvido, mantida a decisão monocrática que reconheceu a continuidade delitiva.
+  > (AgRg no AREsp n. 3.325.532/MG, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
+
+## 20. AgRg no AREsp nº 3366599 / SP (STJ)
+- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Roubo · Dosimetria
+- Resumo: Condenação com punibilidade extinta cerca de 13 anos antes do novo crime pode deixar de ser valorada como maus antecedentes (art. 59 do CP; Tema 150/STF), mantida a pena-base no mínimo; agravo do MPF desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3366599.pdf
+- Ementa oficial:
+  > DIREITO PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. DOSIMETRIA DA PENA. MAUS ANTECEDENTES. DIREITO AO ESQUECIMENTO. REVALORAÇÃO DE FATOS INCONTROVERSOS. AGRAVO REGIMENTAL IMPROVIDO.
+  > I. Caso em exame
+  > 1. O recurso. Agravo regimental interposto pelo Ministério Público Federal contra decisão monocrática que conheceu do agravo para dar provimento ao recurso especial defensivo, afastando a valoração negativa dos antecedentes e redimensionando a pena.
+  > 2. Fato relevante. Extinção da punibilidade da condenação pretérita em 22.8.2011 e prática do delito em 2.12.2024, com lapso temporal superior a dez anos.
+  > 3. As decisões anteriores. A decisão agravada afastou os maus antecedentes e fixou a pena-base no mínimo legal, com aplicação do direito ao esquecimento.
+  > II. Questão em discussão
+  > 4. Há duas questões em discussão: (i) saber se condenação anterior, com lapso superior a dez anos entre a extinção da punibilidade e o novo delito, pode configurar maus antecedentes para exasperar a pena-base; (ii) saber se o afastamento dos maus antecedentes demanda reexame de provas vedado pela Súmula 7 do STJ ou se consiste em revaloração de fatos incontroversos.
+  > III. Razões de decidir
+  > 5. O reconhecimento de maus antecedentes não se submete ao prazo depurador da reincidência (CP, art. 64, I), conforme a tese do Tema 150 do STF, podendo o julgador, fundamentadamente, deixar de promover incremento da pena-base quando condenações pretéritas forem desimportantes ou demasiadamente distanciadas no tempo, nos termos do art. 59 do CP.
+  > 6. A jurisprudência prevê a aplicação do direito ao esquecimento para afastar a valoração negativa de antecedentes muito antigos, em observância aos princípios da proporcionalidade e razoabilidade.
+  > 7. O exame realizado na via especial limita-se à revaloração de fatos incontroversos (datas da extinção da punibilidade e da prática delitiva), dispensando revolvimento do conjunto fático-probatório e afastando a incidência da Súmula 7 do STJ.
+  > IV. Dispositivo
+  > 8. Resultado do Julgamento: Agravo regimental improvido.
+  > (AgRg no AREsp n. 3.366.599/SP, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
+
+## 21. AgRg no AREsp nº 3243251 / PA (STJ)
+- Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Fundada suspeita · Busca e apreensão
+- Resumo: A busca pessoal fundada só em nervosismo e em local conhecido pelo tráfico carece de fundada suspeita (art. 244 do CPP) e gera prova ilícita; agravo do MP desprovido (Súmulas 7 e 83/STJ), mantida a absolvição.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3243251.pdf
+- Ementa oficial:
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. RECURSO DA ACUSAÇÃO. TRÁFICO DE DROGAS. ABSOLVIÇÃO NA ORIGEM. BUSCA PESSOAL. AUSÊNCIA DE FUNDADA SUSPEITA. NERVOSISMO E LOCAL DE TRÁFICO. PROVAS ILÍCITAS. SÚMULAS 7 E 83/STJ. AGRAVO REGIMENTAL DESPROVIDO.
+  > I. CASO EM EXAME
+  > 1. Agravo regimental interposto pelo órgão acusador contra decisão que conheceu do agravo para não conhecer do recurso especial, mantendo acórdão que reconheceu a ilicitude da prova obtida mediante busca pessoal por ausência de fundada suspeita e absolveu o réu.
+  > II. QUESTÃO EM DISCUSSÃO
+  > 2. Há duas questões em discussão: (i) saber se busca pessoal realizada com base em nervosismo do abordado e na localização em área de tráfico de drogas configura fundada suspeita apta a legitimar a prova, nos termos do art. 244 do CPP; e (ii) saber se o acolhimento da pretensão recursal demandaria reexame do conjunto fático-probatório, atraindo os óbices das Súmulas 7 e 83/STJ e prejudicando o conhecimento pela alínea “c”.
+  > III. RAZÕES DE DECIDIR
+  > 5. A fundada suspeita exigida pelo art. 244 do CPP deve apoiar-se em elementos objetivos e concretos; o mero nervosismo do abordado e a circunstância de o local ser conhecido pelo tráfico não bastam para legitimar a revista pessoal.
+  > 6. A prova obtida por revista pessoal sem fundada suspeita é ilícita e contamina as provas dela derivadas (art. 157, § 1º, do CPP), impondo a absolvição na ausência de elementos independentes suficientes (art. 386, VII, do CPP).
+  > 7. O acórdão de origem está em consonância com a jurisprudência desta Corte Superior, incidindo a Súmula 83/STJ e afastando o conhecimento do recurso especial.
+  > 8. A pretensão de validar a abordagem demanda reexame de fatos e provas, providência vedada em recurso especial pela Súmula 7/STJ, o que também prejudica o conhecimento pela alínea “c”.
+  > IV. DISPOSITIVO
+  > 9. Agravo regimental desprovido.
+  > (AgRg no AREsp n. 3.243.251/PA, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
+
+## 22. EDcl no AgRg no REsp nº 2247536 / AL (STJ)
+- Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Porte ilegal de munição · Fundada suspeita · Busca e apreensão
+- Resumo: Referências genéricas a nervosismo, comportamento anormal ou atitude suspeita não legitimam a busca pessoal (CPP, arts. 240, § 2º, e 244) e contaminam as provas derivadas; embargos do MP rejeitados, mantida a absolvição.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2247536.pdf
+- Ementa oficial:
+  > DIREITO PROCESSUAL PENAL. EMBARGOS DE DECLARAÇÃO NO AGRAVO REGIMENTAL NO RECURSO ESPECIAL. BUSCA PESSOAL SEM FUNDADA SUSPEITA. PROVAS ILÍCITAS POR DERIVAÇÃO. PREQUESTIONAMENTO. MATÉRIA CONSTITUCIONAL. IMPOSSIBILIDADE. EMBARGOS REJEITADOS.
+  > I. Caso em exame
+  > 1. Embargos de declaração opostos contra acórdão que negou provimento ao agravo regimental interposto em recurso especial provido para reconhecer a nulidade da busca pessoal e das provas dela derivadas, com consequente absolvição pelo art. 14 da Lei n. 10.826/2003.
+  > II. Questão em discussão
+  > 2. As questões em discussão consistem em: (i) saber se o acórdão embargado padece de ambiguidade, obscuridade, contradição, omissão ou erro material (CPP, art. 619), de modo a justificar o acolhimento dos embargos de declaração; (ii) saber se a busca pessoal foi legitimada por fundada suspeita baseada em elementos objetivos e verificáveis (CPP, arts. 240, § 2º, e 244), ou se se trata de diligência amparada apenas em impressões subjetivas e (iii) saber se é possível o prequestionamento de matéria constitucional em sede de recurso especial e de seus consectários, sem usurpar a competência do Supremo Tribunal Federal (CF/1988, art. 102, III).
+  > III. Razões de decidir
+  > 3. Ausência de vícios do art. 619 do CPP. O acórdão embargado enfrentou de forma suficiente as questões pertinentes, inexistindo ambiguidade, obscuridade, contradição, omissão ou erro material. Os embargos de declaração não se prestam à rediscussão do mérito.
+  > 4. O julgador não está obrigado a enfrentar exaustivamente todas as teses quando já encontrado fundamento suficiente para decidir, não se configurando omissão.
+  > 5. A revista pessoal sem mandado exige fundada suspeita baseada em dados objetivos e verificáveis (CPP, arts. 240, § 2º, e 244). Referências genéricas a “nervosismo”, “comportamento anormal” ou “atitude suspeita” não legitimam a medida, por ausência de indicação concreta de posse de arma proibida ou de objetos que constituam corpo de delito.
+  > 6. Reconhecida a ilegalidade da busca pessoal, os elementos obtidos e suas derivadas devem ser afastados, nos termos do art. 157, caput e § 1º, do CPP, permanecendo a absolvição.
+  > 7. É inviável, em recurso especial ou em seus consectários, o exame ou o prequestionamento de dispositivos constitucionais, sob pena de usurpação da competência do Supremo Tribunal Federal (CF/1988, art. 102, III).
+  > IV. Dispositivo
+  > 8. Resultado do Julgamento: Embargos de declaração rejeitados.
+  > (EDcl no AgRg no REsp n. 2.247.536/AL, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
+
+## 23. AgRg no AREsp nº 3370491 / SP (STJ)
+- Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
+- Resumo: Primariedade, bons antecedentes, ausência de elementos autônomos de habitualidade e pequena quantidade afastam a dedicação criminosa e autorizam o tráfico privilegiado em 2/3 (art. 33, § 4º, da Lei 11.343/2006); agravo da defesa improvido (Súmula 182/STJ), mas ordem de ofício: 1 ano e 8 meses, regime aberto e substituição.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3370491.pdf
+- Ementa oficial:
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. AUSÊNCIA DE IMPUGNAÇÃO ESPECÍFICA. SÚMULA 182/STJ. ÓBICES DAS SÚMULAS 7/STJ E 283/STF. TRÁFICO DE DROGAS. ART. 33, § 4º, LEI 11.343/2006. REDUTOR EM 2/3. REGIME INICIAL ABERTO. SUBSTITUIÇÃO DA PENA. AGRAVO REGIMENTAL IMPROVIDO; ORDEM CONCEDIDA DE OFÍCIO.
+  > I. Caso em exame
+  > 1. Agravo regimental interposto contra decisão da Presidência que não conheceu do agravo em recurso especial por ausência de impugnação específica dos fundamentos de inadmissibilidade, consistentes na incidência da Súmula 7/STJ, na ausência de prequestionamento e na Súmula 283/STF.
+  > 2. A parte agravante afirma ter impugnado diretamente a incidência da Súmula 7/STJ e sustenta que o recurso especial versa apenas sobre questões de direito, sem necessidade de reexame de provas.
+  > 3. O Ministério Público Federal pugna pela concessão de ordem de habeas corpus de ofício para reconhecer a causa de diminuição do art. 33, § 4º, da Lei 11.343/2006 na fração de 2/3, fixar o regime inicial aberto e substituir a pena privativa de liberdade por restritivas de direitos.
+  > 4. O Tribunal de origem afastou o tráfico privilegiado sob o fundamento de habitualidade na prática do tráfico.
+  > II. Questão em discussão
+  > 5. Há duas questões em discussão: (i) saber se a impugnação apresentada enfrenta adequadamente os óbices fundados nas Súmulas 7/STJ e 283/STF e na ausência de prequestionamento; e (ii) saber se, à luz do art. 33, § 4º, da Lei 11.343/2006, estão presentes os requisitos para o reconhecimento, de ofício, da causa especial de diminuição na fração máxima, com consequente fixação de regime inicial aberto e substituição da pena privativa de liberdade por restritivas de direitos.
+  > III. Razões de decidir
+  > 6. A decisão de inadmissibilidade do recurso especial é um ato único e incindível, impondo à parte agravante o ônus de refutar, específica e integralmente, todos os fundamentos que obstaram a subida do apelo nobre; a impugnação genérica não atende ao requisito de dialeticidade recursal (CPC/2015, art. 932), incidindo, por analogia, a Súmula 182/STJ.
+  > 7. No caso, o agravo em recurso especial não rebateu, de forma adequada e específica, os óbices das Súmulas 7/STJ e 283/ STF, limitando-se a alegações genéricas, o que impõe a manutenção da decisão agravada que não conheceu do agravo em recurso especial.
+  > 8. Em análise de ofício, a primariedade e os bons antecedentes, somados à ausência de elementos autônomos de habitualidade delitiva e à quantidade apreendida, autorizam o reconhecimento do tráfico privilegiado (Lei 11.343/2006, art. 33, § 4º) na fração máxima de 2/3.
+  > 9. A interpretação restritiva do requisito “dedicação a atividades criminosas” demanda estabilidade e permanência, não se caracterizando por episódio isolado sem lastro probatório adicional de inserção duradoura em organização delitiva.
+  > 10. Aplicada a minorante do art. 33, § 4º, da Lei 11.343/2006 na fração de 2/3, a reprimenda é redimensionada para 1 ano e 8 meses de reclusão e 167 dias-multa, com fixação do regime inicial aberto (CP, art. 33, § 2º, c, e § 3º) e substituição da pena privativa de liberdade por duas restritivas de direitos (CP, art. 44, III).
+  > IV. Dispositivo
+  > 11. Agravo regimental improvido, com concessão de ordem de ofício para aplicar a causa de diminuição do art. 33, § 4º, da Lei 11.343/2006, na fração de 2/3, redimensionando a pena para 1 ano e 8 meses de reclusão e 167 dias-multa, fixando o regime inicial aberto e substituindo a pena privativa de liberdade por duas restritivas de direitos.
+  > (AgRg no AREsp n. 3.370.491/SP, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
+
+## 24. AgRg no REsp nº 2292131 / RS (STJ)
+- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado
+- Resumo: Quantidade, natureza e balança, sem elementos adicionais de profissionalismo ou dedicação estável, não afastam o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006); agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2292131.pdf
+- Ementa oficial:
+  > DIREITO PENAL. AGRAVO REGIMENTAL NO RECURSO ESPECIAL. TRÁFICO DE DROGAS. TRÁFICO PRIVILEGIADO (§ 4º DO ART. 33 DA LEI 11.343/2006). QUANTIDADE E NATUREZA DA DROGA. AUSÊNCIA DE ELEMENTOS ADICIONAIS INDICATIVOS DE DEDICAÇÃO CRIMINOSA. AGRAVO REGIMENTAL IMPROVIDO.
+  > I. Caso em exame
+  > 1. Agravo regimental interposto pelo Ministério Público Estadual contra decisão que negou provimento ao recurso especial, mantendo a aplicação da causa de diminuição prevista no § 4º do art. 33 da Lei 11.343/2006.
+  > II. Questão em discussão
+  > 2. A questão em discussão consiste em saber se a quantidade e a natureza das drogas apreendidas, somadas à apreensão de uma balança de precisão, autorizam o afastamento da causa de diminuição do tráfico privilegiado, reconhecida pelas instâncias ordinárias.
+  > III. Razões de decidir
+  > 3. Os Tribunais Superiores admitem a valoração da quantidade e da natureza da droga apreendida para a fixação da pena-base e para a modulação da causa de diminuição do § 4º do art. 33 da Lei 11.343/2006, inclusive quando sejam os únicos elementos considerados, desde que não utilizados na primeira fase da dosimetria.
+  > 4. O afastamento da minorante do tráfico privilegiado exige a conjugação da quantidade e natureza da droga com outras circunstâncias do caso concreto que indiquem, de forma segura, dedicação do agente a atividades criminosas ou integração a organização criminosa.
+  > 5. No caso concreto, o Tribunal de origem considerou que a quantidade de drogas, aliada à apreensão de uma balança de precisão, não evidenciaram, por si sós, alto grau de profissionalismo, logística estruturada, condutas repetidas ou complexa organização apta a afastar a benesse.
+  > 6. À míngua de elementos probatórios adicionais que demonstrem dedicação estável à atividade criminosa, impõe-se a manutenção do redutor previsto no § 4º do art. 33 da Lei 11.343/2006, como consignado pelas instâncias ordinárias.
+  > IV. Dispositivo
+  > 7. Resultado do Julgamento: Agravo regimental improvido.
+  > (AgRg no REsp n. 2.292.131/RS, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
+
+## 25. AgRg no AREsp nº 3345860 / SP (STJ)
+- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Confissão espontânea · Dosimetria
+- Resumo: A confissão qualificada compensa integralmente com a reincidência específica quando não há multirreincidência (arts. 65, III, “d”, e 67 do CP); agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3345860.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. DOSIMETRIA DA PENA. CONFISSÃO QUALIFICADA. COMPENSAÇÃO INTEGRAL COM REINCIDÊNCIA ESPECÍFICA. TRÁFICO ILÍCITO DE ENTORPECENTES. REDIMENSIONAMENTO. AGRAVO REGIMENTAL IMPROVIDO.
+  > I. Caso em exame
+  > 1. O recurso. Agravo regimental interposto contra decisão monocrática que conheceu do agravo da Defesa para dar parcial provimento ao recurso especial e redimensionar a pena, reconhecendo a confissão qualificada e compensando-a integralmente com a reincidência específica.
+  > 2. Fato relevante. Condenação pelo crime do art. 33, caput, da Lei 11.343/2006, com incidência da majorante do art. 40, III, da mesma lei; pena originalmente fixada em 7 anos, 11 meses e 8 dias de reclusão e 793 dias-multa, em regime inicial fechado, reduzida para 6 anos, 9 meses e 20 dias de reclusão e 681 dias-multa.
+  > 3. Pedido do agravante. Pretensão de afastar a compensação integral entre a confissão qualificada e a reincidência específica, com majoração da pena, na segunda fase, em 1/12; alegação de que o Tema 1.194 impede conferir à confissão qualificada os efeitos da atenuante genérica do art. 65, III, d, do Código Penal; pedido subsidiário de aplicação da atenuante em fração de 1/12.
+  > II. Questão em discussão
+  > 4. A questão em discussão consiste em saber se, ausente multirreincidência, é possível compensar integralmente a atenuante da confissão qualificada com a agravante da reincidência específica, neutralizando o aumento da pena na segunda fase da dosimetria.
+  > 5. A questão em discussão consiste em saber se a confissão qualificada deve incidir em menor proporção, à luz do Tema 1.194, quando recair sobre fato de menor gravidade, e se isso afasta a compensação integral com a reincidência específica.
+  > III. Razões de decidir
+  > 6. A orientação consolidada admite a compensação integral da atenuante da confissão com a agravante da reincidência, inclusive quando específica, reservando a compensação proporcional aos casos de multirreincidência.
+  > 7. Reconhecida apenas uma condenação definitiva apta a caracterizar a reincidência específica, impõe-se a compensação integral, afastando-se a exasperação de 1/6 na segunda fase.
+  > IV. Dispositivo
+  > 8. Resultado do Julgamento: Agravo regimental improvido.
+  > (AgRg no AREsp n. 3.345.860/SP, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
+
+## 26. AgRg no REsp nº 2283831 / AL (STJ)
+- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Homicídio no trânsito · Tribunal do Júri
+- Resumo: Embriaguez e excesso de velocidade, sem circunstâncias concretas de assentimento ao resultado morte, não bastam para o dolo eventual; veredito condenatório cassado por manifesta contrariedade às provas (art. 593, III, d, e § 3º, do CPP), com novo júri; agravo do MPF desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2283831.pdf
+- Ementa oficial:
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL NO RECURSO ESPECIAL. HOMICÍDIO NA DIREÇÃO DE VEÍCULO AUTOMOTOR. DOLO EVENTUAL. PRONÚNCIA E VEREDITO. CONTROLE PROBATÓRIO. SÚMULA 7/STJ. AGRAVO REGIMENTAL IMPROVIDO.
+  > I. Caso em exame
+  > 1. O recurso. Agravo regimental interposto pela acusação contra decisão monocrática que deu provimento ao recurso especial defensivo para cassar o veredito condenatório por manifesta contrariedade às provas e determinar a submissão do réu a novo julgamento pelo Tribunal do Júri (CPP, art. 593, III, “d”, e § 3º).
+  > 2. Fato relevante. Colisão automobilística com resultado morte, embriaguez do acusado comprovada e alegação de excesso de velocidade como suporte para a imputação de dolo eventual.
+  > II. Questão em discussão
+  > 3. Há três questões em discussão: (i) saber se embriaguez e suposto excesso de velocidade, somados a argumento contextual genérico, constituem prova suficiente de dolo eventual capaz de sustentar a pronúncia e o veredito condenatório do Júri; (ii) saber se a cassação do veredito por manifesta contrariedade às provas usurpa a competência do Tribunal do Júri; e (iii) saber se a revaloração de fatos incontroversos delineados no acórdão atrai a vedação da Súmula 7/STJ.
+  > III. Razões de decidir
+  > 4. A embriaguez, ainda que acompanhada de alegado excesso de velocidade, não autoriza, por si só, concluir pela presença de dolo eventual, exigindo-se circunstâncias concretas adicionais aptas a evidenciar o assentimento do agente ao resultado morte
+  > 5. O controle probatório dos veredictos é cabível, nos termos do art. 593, III, “d”, e § 3º, do CPP, podendo o tribunal cassar a decisão do Júri quando manifestamente contrária às provas, sem usurpar a competência do Tribunal do Júri.
+  > 6. A Súmula 7/STJ não obsta a revaloração de fatos incontroversos expressamente delineados no acórdão, quando dispensado o reexame do conteúdo probatório, permitindo conclusão jurídica diversa.
+  > IV. Dispositivo e tese
+  > 7. Resultado do Julgamento: Agravo regimental improvido, mantida a decisão monocrática que cassou o veredito por manifesta contrariedade às provas e determinou novo julgamento pelo Tribunal do Júri.
+  > (AgRg no REsp n. 2.283.831/AL, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
+
+## 27. AgRg no REsp nº 2191442 / PB (STJ)
+- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Crimes contra a Administração Pública
+- Resumo: Acórdão não unânime que condena em apelação do MP, com voto vencido sobre a suficiência da prova, admite embargos infringentes da defesa (art. 609, parágrafo único, do CPP; Súmula 207/STJ); agravo do MPF desprovido, com retorno à origem para julgá-los.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2191442.pdf
+- Ementa oficial:
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL NO RECURSO ESPECIAL. EMBARGOS INFRINGENTES. NÃO CONHECIMENTO. VOTO VENCIDO SOBRE O MÉRITO PENAL. VIOLAÇÃO DO ART. 609, PARÁGRAFO ÚNICO, DO CPP. INTEMPESTIVIDADE DO RECURSO ESPECIAL AFASTADA. AGRAVO DO MPF IMPROVIDO.
+  > I. Caso em exame
+  > 1. O recurso. Agravo regimental interposto contra decisão monocrática que deu parcial provimento ao recurso especial, para reconhecer ofensa ao art. 609, parágrafo único, do CPP e determinar o retorno dos autos à origem para julgamento do mérito dos embargos infringentes opostos pelas defesas.
+  > 2. Fato relevante. O MPF sustenta a intempestividade do recurso especial, sob o argumento de que a oposição de embargos infringentes não conhecidos não suspende ou interrompe o prazo para a interposição de recursos subsequentes, afirmando, ainda, que os embargos infringentes opostos na origem seriam manifestamente incabíveis.
+  > II. Questão em discussão
+  > 3. A questão em discussão consiste em saber se o recurso especial interposto pela defesa é intempestivo em razão de os embargos infringentes opostos na origem não terem sido conhecidos.
+  > III. Razões de decidir
+  > 4. O STJ possui consolidado entendimento no sentido de que a oposição de embargos infringentes, quando não conhecidos, não interrompe ou suspende o prazo para interposição do recurso especial, cujo termo inicial equivale à intimação do acórdão embargado.
+  > 5. Hipótese em que os embargos infringentes foram opostos contra acórdão não unânime desfavorável à defesa, especificamente quanto à matéria objeto de controvérsia (existência de elementos de prova suficientes para justificar a condenação pela prática de crime licitatório).
+  > 6. Diante de julgado não unânime quanto ao mérito penal, consistia em ônus processual da defesa a oposição dos embargos infringentes, sob pena de restar inviabilizado o acesso à instância recursal extraordinária, nos termos da Súmula n. 207/STJ, segundo a qual: "É inadmissível recurso especial quando cabíveis embargos infringentes contra o acórdão proferido no tribunal de origem".
+  > 7. Não pode a defesa, portanto, ser penalizada por ter cumprido o que orienta a jurisprudência. Diante de votação não unânime sobre ponto central da ação penal (existência ou não de elementos suficientes para condenar réus pela prática de crime licitatório), não apenas era faculdade, mas verdadeiro ônus processual, a oposição de embargos infringentes, não conhecidos pela Corte Regional em desacordo com o art. 609, parágrafo único, do CPP.
+  > 8. No âmbito do recurso especial, não cabe pronunciamento sobre eventual violação constitucional, ainda que para fins de prequestionamento, sob pena de usurpação da competência exclusiva do STF.
+  > IV. Dispositivo
+  > 9. Resultado do Julgamento: Agravo regimental improvido.
+  > (AgRg no REsp n. 2.191.442/PB, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
+
+## 28. AgRg no AREsp nº 3388591 / SP (STJ)
+- Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Dosimetria
+- Resumo: Natureza e quantidade da droga não justificam exasperar a pena-base quando a quantidade não é relevante (48,88 g de cocaína; arts. 42 da Lei 11.343/2006 e 59 do CP); agravo da defesa desprovido (Súmula 182/STJ), mas ordem de ofício redimensionou as penas.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3388591.pdf
+- Ementa oficial:
+  > AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. AUSÊNCIA DE IMPUGNAÇÃO ESPECÍFICA NO AGRAVO EM RECURSO ESPECIAL. SÚMULA 182/STJ. PRECLUSÃO CONSUMATIVA. HABEAS CORPUS DE OFÍCIO. TRÁFICO DE DROGAS. DOSIMETRIA. AFASTAMENTO DA DESVALORAÇÃO DA NATUREZA/QUANTIDADE DA DROGA. AGRAVO REGIMENTAL DESPROVIDO. HABEAS CORPUS CONCEDIDO DE OFÍCIO.
+  > I. CASO EM EXAME
+  > 1. Agravo regimental interposto contra decisão da presidência desta Corte, que não conheceu de agravo em recurso especial, ante a incidência da Súmula 182/STJ por ausência de impugnação específica aos óbices de inadmissão (Súmula 7/STJ e, por analogia, Súmula 283/STF).
+  > 2. Nas razões do agravo em recurso especial, os agravantes limitaram-se a impugnação genérica à aplicação da Súmula 7/STJ, afirmando desnecessidade de reexame probatório, sem demonstrar que a controvérsia poderia ser resolvida exclusivamente com base nas premissas fáticas fixadas nas instâncias ordinárias.
+  > 3. Mantida a decisão de não conhecimento do agravo em recurso especial. O Ministério Público Federal opinou pelo desprovimento do agravo regimental e pela concessão de habeas corpus de ofício para afastar a valoração negativa da natureza e da quantidade da droga na primeira fase da dosimetria do crime do art. 33, caput, da Lei 11.343/2006.
+  > II. QUESTÃO EM DISCUSSÃO
+  > 4. A questão em discussão consiste em: (i) saber se o agravo em recurso especial que não impugna especificamente todos os fundamentos da decisão de inadmissão (Súmula 7/STJ e Súmula 283/STF) deve ser conhecido, à luz do art. 932, III, do CPC e do art. 253, parágrafo único, I, do RISTJ, bem como do princípio da dialeticidade; e (ii) saber se é cabível a concessão de habeas corpus de ofício para corrigir ilegalidade manifesta na dosimetria do crime de tráfico de drogas, afastando a desvaloração da natureza/quantidade da droga quando a quantidade apreendida (48,88g de cocaína) não se mostra relevante, com consequente redimensionamento das penas.
+  > III. RAZÕES DE DECIDIR
+  > 5. O agravo em recurso especial deve impugnar especificamente todos os fundamentos da decisão agravada, nos termos do art. 932, III, do CPC e do art. 253, parágrafo único, I, do RISTJ; a decisão de inadmissibilidade possui dispositivo único, impondo o enfrentamento integral dos óbices.
+  > 6. A impugnação genérica à aplicação da Súmula 7/STJ não satisfaz o princípio da dialeticidade; é indispensável demonstrar que a controvérsia é estritamente jurídica e solúvel com base nas premissas fáticas fixadas, sem revolvimento probatório, incidindo, por analogia, a Súmula 182/STJ.
+  > 7. A superação tardia dos óbices de admissibilidade apenas em agravo regimental não sana a deficiência do agravo em recurso especial não conhecido, em razão da preclusão consumativa.
+  > 8. É cabível a concessão de habeas corpus de ofício para afastar ilegalidade patente na dosimetria, notadamente a valoração negativa da natureza/quantidade da droga quando a quantidade apreendida (48,88g de cocaína) não evidencia maior reprovabilidade, devendo a pena-base ser fixada sem esse vetor, com redimensionamento das reprimendas segundo os demais elementos (art. 42 da Lei 11.343/2006 e art. 59 do CP).
+  > 9. Redimensionadas as penas: para um paciente, fixação da pena final em 6 anos, 9 meses e 20 dias de reclusão, e 680 dias-multa, mantidos maus antecedentes e reincidência; para o outro paciente, aplicação da causa de diminuição do tráfico privilegiado em 2/3 e fixação da pena final em 1 ano e 8 meses de reclusão, e 166 dias-multa, mantido o acórdão condenatório no mais.
+  > IV. DISPOSITIVO
+  > 10. Agravo regimental desprovido; concedido, de ofício, habeas corpus, para afastar a valoração negativa da natureza e da quantidade da droga na primeira fase da dosimetria e redimensionar as penas.
+  > (AgRg no AREsp n. 3.388.591/SP, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
+
+## 29. AgRg no REsp nº 2263554 / PB (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Roubo · Reconhecimento de pessoa · Testemunho indireto
+- Resumo: Reconhecimento fotográfico feito sem observar o art. 226 do CPP não é convalidado pela ratificação em juízo (Tema 1.258/STJ), e elementos inquisitoriais não reproduzidos em juízo e testemunhos indiretos não sustentam a autoria; agravo do MPF desprovido, mantida a absolvição.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2263554.pdf
+- Ementa oficial:
+  > PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NO RECURSO ESPECIAL. ROUBO MAJORADO. RECONHECIMENTO FOTOGRÁFICO REALIZADO SEM OBSERVÂNCIA DO ART. 226 DO CPP. EXIBIÇÃO DE FOTOGRAFIAS DO SUSPEITO, OBTIDAS EM REDE SOCIAL, APÓS DENÚNCIAS ANÔNIMAS. TEMA REPETITIVO 1.258/STJ. RATIFICAÇÃO JUDICIAL QUE NÃO CONVALIDA O ATO VICIADO. INAPLICABILIDADE DA EXCEÇÃO DO ITEM 6 DA TESE. VÍTIMA QUE NÃO CONHECIA O ACUSADO. ELEMENTOS INDICIÁRIOS COLHIDOS EXCLUSIVAMENTE NO INQUÉRITO E NÃO REPRODUZIDOS EM JUÍZO. INSUFICIÊNCIA PROBATÓRIA. REVALORAÇÃO JURÍDICA DE PREMISSAS FÁTICAS DELINEADAS NO ACÓRDÃO. SÚMULA 7/STJ. NÃO INCIDÊNCIA. AGRAVO REGIMENTAL DESPROVIDO.
+  > 1. Segundo o Tema Repetitivo 1.258/STJ, as regras do art. 226 do CPP são de observância obrigatória. O reconhecimento inválido não pode lastrear a condenação. Por ser prova irrepetível, sua ratificação posterior, ainda que em juízo, não afasta a contaminação da memória do reconhecedor (itens 1 e 3). A autoria, contudo, pode ser afirmada a partir de provas independentes, sem relação de causa e efeito com o ato viciado (item 4).
+  > 2. Conforme o acórdão de origem, a vítima recebeu ligações anônimas apontando o acusado como autor. Em seguida, viu fotografias dele no Facebook e, no mesmo dia, foram-lhe exibidas na delegacia reproduções fotográficas do próprio investigado, obtidas na mesma rede social, sem alinhamento com pessoas semelhantes. O vício é incontroverso e reconhecido pelo próprio Tribunal local.
+  > 3. Não se trata, portanto, de identificação de pessoa já conhecida do depoente. A circunstância de o agente ter retirado o capuz durante o crime diz respeito à oportunidade de percepção. Isso não dispensa o procedimento legal: é justamente a hipótese de memória visual de pessoa desconhecida que o art. 226 do CPP disciplina.
+  > 4. Os elementos tidos como autônomos não sustentam a autoria. A posse de cédulas em casa de jogo e os relatos sobre suposta venda de joias foram colhidos apenas na fase inquisitorial. Em juízo, esses dados aparecem somente como "comentários" e informações de terceiros. Nenhum deles vincula objetivamente valores ou bens à res furtiva.
+  > 5. Afastado o reconhecimento viciado e sua ratificação contaminada, restam apenas elementos inquisitoriais não confirmados em juízo e testemunhos indiretos. Nesse quadro, a dúvida razoável sobre a autoria impõe a absolvição, nos termos do art. 386, VII, do CPP, nos moldes da sentença. A conclusão, no caso, decorre da revaloração jurídica de premissas fáticas expressamente delineadas no acórdão recorrido, sem reexame de provas. Não se verifica, no contexto, a incidência do óbice da Súmula 7/STJ.
+  > 6. Agravo regimental desprovido.
+  > (AgRg no REsp n. 2.263.554/PB, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
+
+## 30. AgRg no AREsp nº 3146414 / MG (STJ)
+- Decisão colegiada. Relator: Min. Carlos Pires Brandão; redator do acórdão: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Contrabando · Confissão espontânea · Dosimetria
+- Resumo: Confissão parcial e extrajudicial usada pela sentença para formar o convencimento gera a atenuante do art. 65, III, d, do CP; recurso especial não conhecido (falta de prequestionamento), mas habeas corpus concedido de ofício, por maioria, para readequar a pena do contrabando.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3146414.pdf
+- Ementa oficial:
+  > AGRAVO REGIMENTAL EM AGRAVO EM RECURSO ESPECIAL. CONTRABANDO. RECURSO ESPECIAL NÃO CONHECIDO. AUSÊNCIA DE PREQUESTIONAMENTO. ÓBICE PROCESSUAL MANTIDO. CONFISSÃO ESPONTÂNEA, PARCIAL E EXTRAJUDICIAL. UTILIZAÇÃO COMO ELEMENTO DE CONVENCIMENTO PARA A CONDENAÇÃO. ART. 65, III, D, DO CP. ILEGALIDADE FLAGRANTE. HABEAS CORPUS CONCEDIDO DE OFÍCIO. READEQUAÇÃO DA PENA.
+  > 1. Mantém-se a decisão que não conheceu do recurso especial quando ausente o indispensável prequestionamento da tese relativa ao reconhecimento da atenuante da confissão espontânea.
+  > 2. A despeito do óbice processual que impede o exame do mérito recursal, admite-se a concessão de habeas corpus de ofício quando evidenciada ilegalidade flagrante verificável a partir da moldura fática delineada nas instâncias ordinárias.
+  > 3. A atenuante prevista no art. 65, III, d, do Código Penal incide quando a confissão do acusado, ainda que parcial, qualificada, extrajudicial ou posteriormente retratada, revela admissão da autoria e é considerada para a formação do convencimento judicial, em consonância com a jurisprudência consolidada do Superior Tribunal de Justiça.
+  > 4. Hipótese em que a sentença condenatória expressamente consignou que a operação ilícita foi parcialmente confirmada pelos próprios réus, utilizando a confissão como elemento de corroboração da dinâmica delitiva.
+  > 5. Sendo a pena-base fixada acima do mínimo legal, o reconhecimento da atenuante produz efeitos concretos na dosimetria da pena, afastando eventual alegação de ausência de interesse prático.
+  > 6. Agravo regimental improvido. Habeas corpus concedido, de ofício, para reconhecer a atenuante da confissão espontânea no delito de contrabando e determinar a readequação da pena, mantidos os demais parâmetros fixados pelas instâncias ordinárias.
+  > (AgRg no AREsp n. 3.146.414/MG, relator Ministro Carlos Pires Brandão, redator do acórdão Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 29/10/2026, DJEN de 24/11/2026.)
+
+## 31. AgRg no AREsp nº 3368861 / SP (STJ)
+- Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
+- Resumo: Registros infracionais extintos e sem contemporaneidade com o crime não afastam o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006); ordem concedida de ofício e penas redimensionadas (2/3 para três réus; 1/3 para um deles, pela quantidade de droga), agravo desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3368861.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. PRINCÍPIO DA DIALETICIDADE RECURSAL. AUSÊNCIA DE IMPUGNAÇÃO ESPECÍFICA. ÓBICE DA SÚMULA N. 182/STJ. FLAGRANTE ILEGALIDADE. AFASTAMENTO DO TRÁFICO PRIVILEGIADO. FUNDAMENTAÇÃO INIDÔNEA. AGRAVO REGIMENTAL DESPROVIDO. ORDEM CONCEDIDA DE OFÍCIO.
+  > I. Caso em exame
+  > 1. Agravo regimental interposto contra decisão da Presidência do STJ que não conheceu do agravo em recurso especial, com fundamento nos arts. 932, inciso III, do CPC, e 253, parágrafo único, inciso I, do RISTJ, e na Súmula n. 182/STJ.
+  > II. Questão em discussão
+  > 2. A questão em discussão consiste em saber se o agravo em recurso especial pode ser conhecido e se é cabível a concessão de habeas corpus de ofício.
+  > III. Razões de decidir
+  > 3. O princípio da dialeticidade recursal impõe a parte agravante o ônus de impugnar, concreta e especificamente, todos os fundamentos da decisão agravada; a ausência de impugnação específica atrai a incidência dos arts. 932, III, do CPC, e 253, parágrafo único, I, do RISTJ, e da Súmula n. 182/STJ, impedindo o conhecimento do agravo em recurso especial.
+  > 4. O afastamento do óbice da Súmula n. 7/STJ exige cotejo analítico entre as premissas fático-probatórias fixadas no acórdão recorrido e as teses recursais, demonstrando que a controvérsia é exclusivamente jurídica e não demanda reexame de provas; alegações genéricas de revaloração jurídica não são suficientes, mantendo-se hígido o fundamento de inadmissibilidade.
+  > 5. Para superar o óbice da Súmula n. 83/STJ, incumbe à parte demonstrar, de forma analítica e fundamentada, a inadequação dos precedentes aplicados na origem, seja pela comprovação de overruling por julgados supervenientes, seja pelo distinguishing em relação às peculiaridades do caso, o que não ocorreu.
+  > 6. Constatada flagrante ilegalidade, é cabível a concessão de habeas corpus de ofício, nos termos do art. 647-A, parágrafo único, do CPP.
+  > 7. É vedada a utilização de ações penais em curso para afastar a minorante do art. 33, § 4º, da Lei n. 11.343/2006. O histórico infracional, por sua vez, somente pode justificar a negativa do benefício mediante fundamentação idônea que demonstre a gravidade dos atos pretéritos, devidamente documentados nos autos, e a razoável proximidade temporal com o crime em apuração. No caso, os registros dos réus, todos extintos, datam de 2019 e 2020, sem contemporaneidade com o delito praticado em 2023. Inidônea, portanto, a fundamentação adotada pelas instâncias ordinárias.
+  > IV. Dispositivo Agravo regimental desprovido. Ordem concedida de ofício para aplicar a minorante do art. 33, § 4º, da Lei n. 11.343/2006 e redimensionar as penas.
+  > (AgRg no AREsp n. 3.368.861/SP, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 10/11/2026, DJEN de 24/11/2026.)
+
+## 32. AgRg no AREsp nº 3302394 / MG (STJ)
+- Decisão colegiada. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado
+- Resumo: A quantidade de droga, ainda que expressiva, não afasta automaticamente o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006; Temas 1.154 e 1.241); mantida a minorante em 2/3 porque a origem concluiu, pela prova, que os réus eram "mulas" de atuação pontual, e rever isso esbarra na Súmula 7/STJ; agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3302394.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. TRÁFICO DE DROGAS. CAUSA DE DIMINUIÇÃO DO ART. 33, § 4º, DA LEI N. 11.343/2006. DEDICAÇÃO A ATIVIDADES CRIMINOSAS DECLARADA NÃO DEMONSTRADA PELAS INSTÂNCIAS ORDINÁRIAS. TEMAS N. 1.154 E 1.241. REVALORAÇÃO JURÍDICA NÃO CONFIGURADA. SÚMULA N. 7/STJ. RECURSO DESPROVIDO.
+  > I. Caso em exame
+  > 1. Agravo regimental interposto pelo Ministério Público Federal contra decisão monocrática que conheceu do agravo para negar provimento ao recurso especial do Ministério Público do Estado de Minas Gerais, em processo no qual os agravados foram condenados pela prática do crime previsto no art. 33, caput, c/c o art. 40, V, da Lei n. 11.343/2006, com a incidência da minorante do art. 33, § 4º, do mesmo diploma na fração de 2/3 (dois terços), à pena de 2 (dois) anos, 3 (três) meses e 6 (seis) dias de reclusão, em regime inicial aberto, substituída por duas restritivas de direitos.
+  > II. Questão em discussão
+  > 2. A questão em discussão consiste em saber se a apreensão de 5,286kg (cinco quilos e duzentos e oitenta e seis gramas) de pasta base de cocaína, transportada em percurso interestadual, oculta no tanque de combustível de veículo e mediante pagamento, autoriza esta Corte a afastar a causa de diminuição do art. 33, § 4º, da Lei n. 11.343/2006, por simples revaloração jurídica de fatos incontroversos, sem reexame do conjunto probatório.
+  > III. Razões de decidir
+  > 3. As teses firmadas nos Temas Repetitivos n. 1.154 e 1.241 não autorizam o afastamento automático da minorante pela quantidade de droga. A primeira vertente da tese 5 exige juízo concreto de incompatibilidade entre a dimensão da apreensão e a figura do traficante eventual, e a segunda exige a conjugação do binômio natureza e quantidade com outros elementos reveladores de profissionalismo ou de estrutura, juízos que são formulados pelas instâncias ordinárias a partir da prova.
+  > 4. O Tribunal de origem, de modo expresso e motivado, concluiu que os autores do fato delituoso atuaram como “mulas” do tráfico e que a traficância por eles praticada foi pontual. A pretensão de que esta Corte afirme a dedicação a atividades criminosas que a origem declarou não demonstrada consiste em atribuir às mesmas circunstâncias significado probatório diverso, providência que encontra o óbice da Súmula n. 7/STJ.
+  > 5. A revaloração jurídica pressupõe fatos incontroversos assentados no voto condutor do acórdão recorrido. A locação do veículo e a divisão de tarefas entre os agentes não constam do acórdão; o valor da carga é mencionado apenas no voto vencido; e o transporte interestadual mediante pagamento com ocultação da droga não foi qualificado pela origem como logística sofisticada, de modo que extrair dessas circunstâncias o profissionalismo dos agentes importaria construir premissa fática nova nesta instância.
+  > 6. A circunstância de a Terceira Seção ter afastado a minorante, no caso representativo da controvérsia, diante da apreensão de 1,934kg de cocaína, não fixou parâmetro quantitativo a partir do qual a incompatibilidade com o tráfico eventual se presuma, e as Turmas que integram a Terceira Seção continuam a tratar a atuação como “mula” de grande quantidade de droga como circunstância que, por si, não impede a incidência do redutor.
+  > 7. Os precedentes invocados pela primeira vez no agravo regimental constituem inovação recursal e, de todo modo, não guardam similitude com o caso, pois cuidou de hipótese em que as instâncias ordinárias reconheceram a dedicação criminosa a partir da apreensão de cerca de 145kg de cocaína em veículo com assoalho falso, conclusão fática que esta Corte preservou pelo mesmo motivo pelo qual preserva, aqui, a conclusão contrária.
+  > 8. Ficam prejudicados os pedidos de redimensionamento das penas, de fixação do regime inicial fechado e de revogação da substituição da pena privativa de liberdade, todos dependentes do afastamento da minorante.
+  > IV. Dispositivo
+  > 9. Agravo regimental desprovido.
+  > (AgRg no AREsp n. 3.302.394/MG, relatora Ministra Nilsoni de Freitas (Desembargadora Convocada do TJDFT), Sexta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
+
+## 33. AgRg no AREsp nº 3336215 / CE (STJ)
+- Decisão colegiada. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Fundada suspeita · Busca e apreensão
+- Resumo: Nervosismo, "atitude suspeita" e volumes nas vestes, sem investigação prévia, não configuram fundada suspeita para a busca pessoal (arts. 240, § 2º, e 244 do CPP); a ilicitude contamina as provas derivadas; agravo do MP desprovido e absolvição mantida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3336215.pdf
+- Ementa oficial:
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL NO RECURSO ESPECIAL. BUSCA PESSOAL SEM MANDADO. FUNDADA SUSPEITA. PROVAS ILÍCITAS E POR DERIVAÇÃO. ABSOLVIÇÃO MANTIDA. AGRAVO DESPROVIDO.
+  > I. Caso em exame
+  > 1. Agravo regimental interposto pelo órgão acusatório estadual contra decisão monocrática que negou provimento ao recurso especial ministerial e manteve acórdão que reconheceu a nulidade da busca pessoal e absolveu a acusada por ausência de provas válidas da materialidade.
+  > 2. Abordagem policial em via pública motivada por “atitude suspeita”, nervosismo diante da presença policial e volumes nas vestes, com apreensão de substância entorpecente; posterior localização de balança de precisão na residência.
+  > 3. Sentença condenatória; provimento da apelação pelo Tribunal de origem para reconhecer a ilicitude das provas e absolver a agravada. Parecer do Ministério Público Federal pelo desprovimento. Decisão agravada mantida.
+  > II. Questão em discussão
+  > 4. Há duas questões em discussão: (i) saber se os elementos apontados — nervosismo, “atitude suspeita” e volumes nas vestes, somados a informações policiais — configuram fundada suspeita (justa causa) nos termos dos arts. 240, § 2º, e 244 do CPP, a justificar busca pessoal sem mandado; e (ii) saber se, ausente justa causa, deve ser reconhecida a ilicitude das provas obtidas e por derivação, com manutenção da absolvição por ausência de materialidade válida.
+  > III. Razões de decidir
+  > 5. O art. 244 do CPP exige fundada suspeita, objetivamente aferível e referida à posse de arma proibida ou de objetos ou papéis que constituam corpo de delito, conferindo à busca pessoal finalidade probatória e não preventiva.
+  > 6. Meras intuições ou impressões subjetivas, nervosismo diante da presença policial e a referência genérica a volumes nas vestes não satisfazem, por si sós, o standard probatório de justa causa exigido pelos arts. 240, § 2º, e 244 do CPP, ausentes atividade investigativa prévia e indícios concretos.
+  > 7. A descoberta posterior de objeto ilícito não convalida a ilegalidade antecedente da revista, devendo ser excluídas as provas obtidas e as delas decorrentes, à luz da teoria dos frutos da árvore envenenada.
+  > 8. Correta a conclusão do Tribunal de origem ao reconhecer a ilegalidade da busca pessoal e a nulidade das provas, impondo absolvição por ausência de materialidade válida. O agravo regimental não demonstra violação aos arts. 240, § 2º, e 244 do CPP, impondo-se a manutenção da decisão agravada.
+  > IV. Dispositivo
+  > 9. Agravo regimental desprovido.
+  > (AgRg no AREsp n. 3.336.215/CE, relatora Ministra Nilsoni de Freitas (Desembargadora Convocada do TJDFT), Sexta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
+
+## 34. AgRg no AREsp nº 3339147 / SP (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Roubo · Corrupção de menores
+- Resumo: Há concurso formal (art. 70 do CP), e não material, entre roubo e corrupção de menores quando o crime patrimonial é praticado com o adolescente em unidade de ação; a revaloração jurídica dos fatos fixados na origem não esbarra na Súmula 7/STJ; agravo do MP desprovido, mantido o provimento do recurso da defesa.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3339147.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL EM AGRAVO EM RECURSO ESPECIAL. ROUBO TENTADO MAJORADO E CORRUPÇÃO DE MENORES. CONCURSO FORMAL. CONTEXTO FÁTICO ÚNICO. REVALORAÇÃO JURÍDICA DAS PREMISSAS FÁTICAS. SÚMULA 7/STJ. INAPLICABILIDADE.
+  > 1. A jurisprudência desta Corte admite o concurso formal quando a corrupção de menores decorre da prática, em unidade de ação, do delito patrimonial, sendo suficiente a moldura fática fixada pelo acórdão de origem para a conclusão jurídica adotada.
+  > 2. A controvérsia foi solucionada por revaloração jurídica de premissas fáticas expressamente reconhecidas pelas instâncias ordinárias – atuação conjunta com adolescente previamente ajustada e voltada à prática do roubo –, sem revolvimento do conjunto probatório, razão pela qual não incide a Súmula 7/STJ.
+  > 3. Agravo regimental improvido.
+  > (AgRg no AREsp n. 3.339.147/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
+
+## 35. EDcl no AgRg no AREsp nº 3226711 / GO (STJ)
+- Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Homicídio · Tribunal do Júri · Pronúncia
+- Resumo: Despronúncia mantida: a pronúncia exige indícios mínimos de autoria em prova judicializada, não bastando elementos inquisitoriais ou testemunho indireto não confirmado em juízo (Tema 1.260/STJ); rever a conclusão esbarra na Súmula 7/STJ; embargos do MP rejeitados.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3226711.pdf
+- Ementa oficial:
+  > DIREITO PROCESSUAL PENAL. EMBARGOS DE DECLARAÇÃO NO AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. HOMICÍDIO. DESPRONÚNCIA. INSUFICIÊNCIA DE INDÍCIOS DE AUTORIA. SÚMULA Nº 7/STJ. ALEGADA OMISSÃO QUANTO À POSSIBILIDADE DE REVALORAÇÃO JURÍDICA DAS PROVAS E AO PADRÃO PROBATÓRIO EXIGIDO PARA A PRONÚNCIA. INEXISTÊNCIA. FUNDAMENTAÇÃO SUFICIENTE. REDISCUSSÃO DA MATÉRIA. EMBARGOS DE DECLARAÇÃO REJEITADOS.
+  > I. CASO EM EXAME
+  > 1. Embargos de declaração opostos pelo Ministério Público contra acórdão que negou provimento ao agravo regimental, mantendo decisão monocrática que conheceu do agravo para conhecer em parte do recurso especial e, nessa extensão, negar-lhe provimento, diante da incidência da Súmula nº 7/STJ sobre a pretensão de restabelecimento da pronúncia dos acusados.
+  > II. QUESTÃO EM DISCUSSÃO
+  > 2. A questão em discussão consiste em saber se o acórdão embargado incorreu em omissão quanto à possibilidade de revaloração jurídica dos elementos probatórios e à suficiência dos indícios de autoria para a pronúncia, à luz do art. 413 do Código de Processo Penal e do Tema Repetitivo nº 1.260/STJ.
+  > III. RAZÕES DE DECIDIR
+  > 3. Os embargos de declaração destinam-se a sanar os vícios previstos no art. 619 do Código de Processo Penal, não se prestando à rediscussão de matéria já decidida.
+  > 4. O acórdão embargado examinou expressamente a suficiência dos indícios de autoria para a pronúncia, destacando a ausência de elementos probatórios mínimos, idôneos e judicializados que justificassem a submissão dos acusados ao Tribunal do Júri.
+  > 5. Inexiste omissão quanto à possibilidade de revaloração jurídica das provas, pois o acórdão embargado concluiu que, diante das premissas estabelecidas pelo Tribunal de origem, o reconhecimento da suficiência dos indícios de autoria exigiria nova apreciação do conjunto fático-probatório, vedada pela Súmula nº 7/STJ.
+  > 6. Também não há omissão quanto ao padrão probatório exigido para a pronúncia, pois o acórdão embargado examinou a necessidade de indícios mínimos de autoria e a insuficiência de elementos exclusivamente inquisitoriais ou depoimentos indiretos não corroborados em juízo, em consonância com a orientação desta Corte Superior.
+  > 7. A ausência de vícios no julgado evidencia pretensão de rediscussão da matéria, incompatível com a natureza integrativa dos embargos de declaração.
+  > IV. DISPOSITIVO
+  > 8. Embargos de declaração rejeitados.
+  > (EDcl no AgRg no AREsp n. 3.226.711/GO, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
+
+## 36. AgRg no AREsp nº 3204667 / CE (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Organização criminosa · Prisão e medidas cautelares
+- Resumo: Não cabe em recurso especial rever a conclusão da origem de que cautelares diversas bastam e faltam elementos individualizados de periculosidade para a preventiva (Súmula 7/STJ); agravo do MP desprovido, mantidas as cautelares do art. 319 do CPP.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3204667.pdf
+- Ementa oficial:
+  > AGRAVO REGIMENTAL EM AGRAVO EM RECURSO ESPECIAL. DECISÃO MANTIDA POR SEUS PRÓPRIOS FUNDAMENTOS. PENAL. PROCESSO PENAL. ORGANIZAÇÃO CRIMINOSA. PRISÃO PREVENTIVA. MEDIDAS CAUTELARES DIVERSAS. PRETENSÃO DE RESTABELECIMENTO DA CUSTÓDIA. TRIBUNAL DE ORIGEM QUE RECONHECEU A SUFICIÊNCIA DAS CAUTELARES ALTERNATIVAS E A AUSÊNCIA DE ELEMENTOS CONCRETOS INDIVIDUALIZADOS DE PERICULOSIDADE. REEXAME DO ACERVO FÁTICO-PROBATÓRIO. SÚMULA 7/STJ.
+  > 1. Não há como abrigar agravo regimental que não logra desconstituir o fundamento da decisão atacada.
+  > 2. O Tribunal de origem concluiu que, embora presentes indícios de participação do investigado em organização criminosa, inexistiam elementos concretos individualizados aptos a demonstrar risco efetivo à ordem pública ou probabilidade concreta de reiteração delitiva, reputando adequadas e suficientes as medidas cautelares diversas da prisão.
+  > 3. A pretensão ministerial de restabelecimento da prisão preventiva demanda a revisão da conclusão alcançada pela instância ordinária quanto à configuração do periculum libertatis e à insuficiência das cautelares substitutivas.
+  > 4. Não se trata de simples revaloração jurídica de fatos incontroversos, mas de providência que pressupõe incursão no contexto fático-probatório examinado pelo Tribunal local. Incidência da Súmula 7/STJ.
+  > 5. Agravo regimental improvido.
+  > (AgRg no AREsp n. 3.204.667/CE, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
+
+## 37. EDcl no AgRg no REsp nº 2240664 / RS (STJ)
+- Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Confissão espontânea · Dosimetria
+- Resumo: A confissão qualificada, em que o réu admite o fato mas nega o dolo, autoriza a atenuante da confissão espontânea (art. 65, III, d, do CP; Tema 1.194/STJ e Súmula 545/STJ revisada), bastando no júri que a tese seja debatida em plenário; embargos do MP rejeitados.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2240664.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. EMBARGOS DE DECLARAÇÃO NO AGRAVO REGIMENTAL NO RECURSO ESPECIAL. CONFISSÃO QUALIFICADA. ATENUANTE DA CONFISSÃO ESPONTÂNEA. PRECEDENTES DO SUPREMO TRIBUNAL FEDERAL. ALEGADA OMISSÃO. INEXISTÊNCIA. REDISCUSSÃO DO MÉRITO. EMBARGOS DE DECLARAÇÃO REJEITADOS.
+  > I. CASO EM EXAME
+  > 1. Embargos de declaração opostos pelo Ministério Público estadual contra acórdão que negou provimento ao agravo regimental, mantendo decisão que reconheceu a atenuante da confissão espontânea em hipótese de confissão qualificada, com fundamento no Tema Repetitivo n. 1.194/STJ e na Súmula n. 545/STJ.
+  > 2. O embargante sustenta omissão quanto ao exame de precedentes do Supremo Tribunal Federal que afastariam a incidência da atenuante em casos de confissão qualificada, alegando deficiência de fundamentação à luz do art. 315, § 2º, VI, do Código de Processo Penal.
+  > II. QUESTÃO EM DISCUSSÃO
+  > 3. A questão em discussão consiste em saber se a ausência de exame individualizado dos precedentes do Supremo Tribunal Federal invocados pelo Ministério Público configura omissão no acórdão embargado.
+  > III. RAZÕES DE DECIDIR
+  > 4. Nos termos do art. 619 do Código de Processo Penal, os embargos de declaração destinam-se à correção de omissão, contradição, obscuridade ou erro material, não se prestando à rediscussão de matéria já decidida.
+  > 5. O acórdão embargado enfrentou expressamente a controvérsia acerca da confissão qualificada, aplicando a orientação firmada no Tema Repetitivo n. 1.194/STJ e consolidada na redação revisada da Súmula n. 545/STJ.
+  > 6. A ausência de exame individualizado dos precedentes invocados não configura, por si só, omissão, quando o acórdão apresenta fundamentação suficiente para a solução da controvérsia, mediante aplicação de precedente qualificado desta Corte Superior.
+  > 7. A alegação de violação direta a dispositivos constitucionais também foi examinada, tendo o colegiado ressaltado a impossibilidade de apreciação dessa matéria em recurso especial, por se tratar de competência do Supremo Tribunal Federal.
+  > 8. A pretensão ministerial revela inconformismo com a orientação jurídica adotada, buscando rediscutir matéria já apreciada, sem demonstrar vício que justifique a integração do julgado.
+  > IV. DISPOSITIVO
+  > 9. Embargos de declaração rejeitados.
+  > (EDcl no AgRg no REsp n. 2.240.664/RS, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
+
+## 38. AgRg no AREsp nº 3167152 / MG (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Dosimetria
+- Resumo: Por maioria, bar sem divertimento coletivo não integra o rol da majorante do art. 40, III, da Lei 11.343/2006 (interpretação restritiva); agravo do MP desprovido e majorante decotada, pena de 5 anos e 10 meses em regime fechado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3167152.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL EM AGRAVO EM RECURSO ESPECIAL. TRÁFICO DE DROGAS. CAUSA DE AUMENTO APLICADA EM BAR. INTERPRETAÇÃO RESTRITIVA DO ROL DE LOCAIS. ESTABELECIMENTO COMERCIAL SEM DIVERTIMENTO COLETIVO. MOLDURA FÁTICA DAS INSTÂNCIAS ORDINÁRIAS. DECOTE DA MAJORANTE. READEQUAÇÃO DA PENA. LEITURA TELEOLÓGICA AMPLA TRAZIDA NAS RAZÕES DO AGRAVO REGIMENTAL QUE NÃO INFIRMA A CONCLUSÃO. NATUREZA OBJETIVA DA MAJORANTE INSUFICIENTE.
+  > 1. Assentado na decisão ora agravada que o rol do art. 40, III, da Lei n. 11.343/2006 deve ser interpretado de maneira restritiva, o que não inclui estabelecimentos comerciais destinados ao consumo de bebidas e alimentos, desprovidos de divertimento coletivo.
+  > 2. Os argumentos do agravo regimental, apoiados em interpretação teleológica abrangente e na suposta natureza objetiva da causa de aumento, mostram-se incapazes de desconstituir o entendimento jurídico de que bar não se inclui nas categorias protegidas pela legislação.
+  > 3. Agravo regimental improvido.
+  > (AgRg no AREsp n. 3.167.152/MG, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
+
+## 39. REsp nº 2268392 / AM (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Uso de documento falso
+- Resumo: Por maioria, é materialmente atípico usar certificado de ensino médio falso para curso de vigilante, pois a lei exige só a 4ª série do ensino fundamental e o documento não tem potencialidade lesiva à fé pública (arts. 304 e 297 do CP); recurso do MP desprovido e absolvição sumária mantida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2268392.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. RECURSO ESPECIAL. USO DE DOCUMENTO FALSO. ART. 304, C/C O ART. 297 DO CP. APRESENTAÇÃO DE CERTIFICADO DE CONCLUSÃO DO ENSINO MÉDIO FALSO PARA MATRÍCULA EM CURSO DE FORMAÇÃO DE VIGILANTE. EXIGÊNCIA LEGAL DE ESCOLARIDADE LIMITADA AO ENSINO FUNDAMENTAL. LEI N. 7.102/1983. AUSÊNCIA DE POTENCIALIDADE LESIVA DO DOCUMENTO. INEXISTÊNCIA DE OFENSA AO BEM JURÍDICO TUTELADO. ATIPICIDADE MATERIAL DA CONDUTA. ABSOLVIÇÃO SUMÁRIA MANTIDA. ART. 397, III, DO CPP. ACÓRDÃO RECORRIDO EM CONSONÂNCIA COM A JURISPRUDÊNCIA DO SUPERIOR TRIBUNAL DE JUSTIÇA.
+  > 1. A configuração do crime de uso de documento falso exige, além da adequação típica formal, a demonstração de efetiva lesão ou potencialidade lesiva ao bem jurídico tutelado, consistente na fé pública.
+  > 2. A apresentação de documento ideologicamente inócuo, incapaz de influenciar a atuação da Administração Pública ou de produzir efeitos juridicamente relevantes, afasta a tipicidade material da conduta.
+  > 3. Hipótese em que o recorrido apresentou certificado de conclusão do Ensino Médio falso perante a Polícia Federal para fins de homologação de curso de formação de vigilante.
+  > 4. Nos termos do art. 16, III, da Lei n. 7.102/1983, o exercício da atividade de vigilante exige apenas a conclusão da 4ª série do Ensino Fundamental, sendo juridicamente irrelevante a comprovação de escolaridade em Nível Médio.
+  > 5. Inexistente aptidão concreta do documento para induzir em erro o órgão fiscalizador ou comprometer a fé pública, revela-se correta a absolvição sumária fundada no art. 397, III, do Código de Processo Penal.
+  > 6. Recurso especial improvido.
+  > (REsp n. 2.268.392/AM, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
+
+## 40. AREsp nº 3298908 / RJ (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Roubo · Reconhecimento de pessoa · Revisão criminal
+- Resumo: Reconhecimentos fotográficos feitos sem observar o art. 226 do CPP não sustentam condenação sem prova independente de autoria (art. 155 do CPP; Tema 1.258/STJ); agravo não conhecido, mas HC concedido de ofício para anular o julgamento da revisão criminal e determinar novo julgamento.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3298908.pdf
+
+## 41. AgRg no REsp nº 2295135 / PA (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Roubo · Reconhecimento de pessoa
+- Resumo: Reconhecimento pessoal feito sem as formalidades do art. 226 do CPP e apenas ratificado em juízo, sem prova independente de autoria, não sustenta condenação por roubo majorado; reconsiderada a decisão agravada e absolvido o réu (art. 386, VII, do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2295135.pdf
+
+## 42. AREsp nº 3221014 / BA (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Homicídio qualificado · Dosimetria
+- Resumo: A aplicação da causa de diminuição da tentativa (art. 14, II, do CP) exige fundamentação concreta da fração; anulada parcialmente a dosimetria e determinado novo cálculo pelo Tribunal de origem.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3221014.pdf
+
+## 43. AREsp nº 3401804 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Dosimetria
+- Resumo: Pena-base não pode ser elevada pela natureza da droga quando a quantidade é ínfima (6,21 g de cocaína; art. 42 da Lei 11.343/2006; Tema 1.262/STJ); ordem de ofício afasta a vetorial, corrige a multa e fixa o regime semiaberto, mantida a condenação por associação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3401804.pdf
+
+## 44. AREsp nº 3369383 / RS (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
+- Resumo: Quantidade e variedade de droga, já valoradas na pena-base, e o concurso de agentes com adolescente, sem dado de habitualidade ou organização, não afastam o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006); agravo não conhecido, com ordem de ofício e redutor de 2/3.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3369383.pdf
+
+## 45. AREsp nº 3219429 / SC (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Corrupção ativa
+- Resumo: Na corrupção ativa, o "ato de ofício" é elementar expressa do art. 333 do CP e deve estar na competência funcional do servidor visado; réu absolvido por atipicidade (decisão monocrática, com precedente da Sexta Turma em sentido contrário).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3219429.pdf
+
+## 46. AREsp nº 3054753 / AL (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tribunal do Júri · Pronúncia
+- Resumo: O Tribunal deve enfrentar a alegação defensiva de que a pronúncia se baseou em suposições e testemunho indireto (art. 619 do CPP); anulado o acórdão dos embargos para novo julgamento.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3054753.pdf
+
+## 47. REsp nº 2292951 / TO (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Dano
+- Resumo: No dano simples a ação é privada (art. 167 do CP): o comparecimento da vítima à polícia não substitui a queixa nem legitima a denúncia do MP, e a falta de queixa em seis meses extingue a punibilidade (arts. 103 do CP e 38 do CPP); sentença anulada e decadência reconhecida de ofício.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2292951.pdf
+
+## 48. EDcl nos RHC nº 202138 / MS (STJ)
+- Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Quebra de sigilo · Acesso da defesa às provas
+- Resumo: Se a validade da prova depende de decisão judicial anterior cujo teor não foi franqueado à defesa, esta tem direito de acessá-la (SV 14); embargos acolhidos com efeitos infringentes para dar parcial provimento ao RHC e determinar a juntada, sem declarar a ilicitude da prova.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-202138.pdf
+- Ementa oficial:
+  > EMBARGOS DE DECLARAÇÃO NO RECURSO ORDINÁRIO EM HABEAS CORPUS. OPERAÇÃO LAMA ASFÁLTICA. ACESSO A DADOS FISCAIS E BANCÁRIOS. REDISCUSSÃO DO JULGADO QUANTO À ILICITUDE DA PROVA. INVIABILIDADE. DILIGÊNCIAS DA DEFESA PARA OBTER A DECISÃO JUDICIAL AUTORIZADORA. DIREITO DE ACESSO AOS ELEMENTOS DOCUMENTADOS. OMISSÃO RECONHECIDA. EMBARGOS PARCIALMENTE ACOLHIDOS, COM EFEITOS INFRINGENTES, PARA DAR PARCIAL PROVIMENTO AO RECURSO E CONCEDER PARCIALMENTE A ORDEM.
+  > 1. Os embargos de declaração destinam-se a sanar ambiguidade, obscuridade, contradição, omissão ou erro material, não constituindo meio adequado para rediscutir a causa.
+  > 2. Não há contradição ou omissão no acórdão que reconhece a ausência de decisão autorizadora em um dos processos examinados, mas afasta a conclusão de inexistência de ordem judicial em outros autos, diante da complexidade da cadeia processual e da ausência de prova pré-constituída suficiente.
+  > 3. A cronologia documental e os procedimentos relacionados foram considerados, não sendo possível o exame exauriente da controvérsia diante da existência de processos conexos, derivados, desmembrados, apensos, sigilosos e dotados de remissões cruzadas, o que demandaria dilação probatória, inviável na via estreita do habeas corpus.
+  > 4. As alegações relativas a erro de premissa fática, ao conteúdo da informação fiscal, às informações prestadas pela Receita Federal e à suposta inversão do ônus da prova não alteram a conclusão adotada, fundada na insuficiência do acervo documental para demonstrar, de plano, a ilicitude da prova.
+  > 5. A discussão das normas invocadas foi realizada de modo suficiente nas instâncias ordinárias e consideradas no julgamento do recurso ordinário, não cabendo ao órgão julgador examinar aspectos desnecessários para a conclusão final.
+  > 6. O pedido subsidiário formulado pela defesa não visa à produção de prova nova, mas à exibição de decisão judicial cuja existência é afirmada pelos próprios órgãos estatais e cujo teor não foi franqueado à defesa. Essa circunstância, relevante para a solução da controvérsia, não foi enfrentada de modo suficiente no acórdão embargado, devendo-se reconhecer a existência de omissão.
+  > 7. Se a validade do elemento informativo é sustentada pela existência de decisão judicial anterior, cujo teor não foi disponibilizado à defesa, o devido processo legal, o contraditório e o direito de acesso aos elementos já documentados (Súmula Vinculante n. 14) é cabível a exibição deste ato, providência que não implica pronunciamento, nesta via, sobre a ilicitude da prova, a ser reapreciada pelo Juízo de origem.
+  > 8. Ausentes os vícios do art. 619 do CPP quanto às demais alegações, são incabíveis os efeitos infringentes para o reconhecimento da ilicitude da prova, não se justificando o acolhimento dos embargos apenas para fins de prequestionamento.
+  > 9. Embargos de declaração parcialmente acolhidos, com efeitos infringentes, para dar parcial provimento ao recurso em habeas corpus e conceder a ordem em menor extensão, a fim de determinar a adoção, pelas instâncias de origem, das providências necessárias para promover para fazer juntar aos autos da ação penal originária a decisão que teria autorizado o acesso aos dados fiscais e bancários de Rodolfo Pinheiro Holsback e Jodascil da Silva Lopes.
+  > (EDcl nos RHC n. 202.138/MS, relator Ministro Og Fernandes, Sexta Turma, julgado em 10/11/2026, DJEN de 24/11/2026.)
+
+## 49. HC nº 1119724 / PR (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Homicídio qualificado · Ocultação de cadáver · Corrupção de menores · Prisão e medidas cautelares
+- Resumo: A prisão preventiva exige risco concreto e atual (art. 312 do CPP); gravidade abstrata e antecedentes remotos não bastam, e o tribunal não pode decretá-la, em recurso do MP, contra decisão de 1º grau que a negou sem apontar fatos novos; ordem concedida para restabelecer as cautelares diversas.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1119724.pdf
+- Ementa oficial:
+  > PENAL E PROCESSUAL PENAL. HABEAS CORPUS. HOMICÍDIO QUALIFICADO. OCULTAÇÃO DE CADÁVER. CORRUPÇÃO DE MENOR. PRISÃO PREVENTIVA DECRETADA PELO TRIBUNAL DE ORIGEM EM RECURSO EM SENTIDO ESTRITO. AUSÊNCIA DE FUNDAMENTAÇÃO CONCRETA. INEXISTÊNCIA DE ELEMENTOS ATUAIS A DEMONSTRAR O PERICULUM LIBERTATIS. GRAVIDADE ABSTRATA DOS DELITOS. FUNDAMENTO INSUFICIENTE. MEDIDAS CAUTELARES DIVERSAS. OBSERVÂNCIA INTEGRAL. AUSÊNCIA DE DESCUMPRIMENTO. ANTECEDENTES REMOTOS E SEM RELAÇÃO COM OS FATOS APURADOS. FALTA DE CONTEMPORANEIDADE. INEXISTÊNCIA DE FATOS NOVOS SUPERVENIENTES.
+  > 1. A prisão preventiva exige demonstração concreta e individualizada da presença dos requisitos previstos no art. 312 do Código de Processo Penal, não sendo suficiente a mera referência à gravidade dos delitos imputados ou à repercussão natural dos fatos investigados.
+  > 2. Hipótese em que o Tribunal de origem reformou decisão de primeiro grau que havia indeferido a custódia cautelar e imposto medidas cautelares diversas da prisão, sem apontar fatos novos ou circunstâncias supervenientes aptos a evidenciar a inadequação das medidas anteriormente estabelecidas.
+  > 3. Comparecimento espontâneo do investigado à autoridade policial, existência de residência fixa, vínculos familiares e laborais, inexistência de indícios de fuga, de interferência na instrução criminal ou de descumprimento das cautelares impostas.
+  > 4. Antecedentes criminais relativos a condenações antigas, com penas integralmente cumpridas, e ação penal em curso por delito sem vínculo com os fatos investigados, circunstâncias insuficientes, no caso concreto, para demonstrar risco atual de reiteração delitiva ou periculosidade acentuada.
+  > 5. Ausência de elementos contemporâneos reveladores de risco efetivo à ordem pública, à instrução criminal ou à aplicação da lei penal, enfraquecendo a premissa de urgência indispensável à decretação da medida extrema.
+  > 6. Custódia preventiva fundada, substancialmente, na gravidade do fato e em juízos abstratos de periculosidade, sem demonstração concreta do periculum libertatis, em desconformidade com a jurisprudência consolidada do Superior Tribunal de Justiça.
+  > 7. Ordem concedida nos termos do dispositivo.
+  > (HC n. 1.119.724/PR, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
+
+## 50. AgRg no HC nº 1097297 / SP (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Roubo · Reconhecimento de pessoa
+- Resumo: Reconhecimento feito sem as cautelas do art. 226 do CPP não nulifica por si, mas não sustenta sozinho a condenação; sem prova independente de autoria (a moto e a chave ligavam só o corréu), agravo provido para absolver o paciente (art. 386, VII), apesar do trânsito em julgado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1097297.pdf
+- Ementa oficial:
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL EM HABEAS CORPUS. ROUBO MAJORADO. CONDENAÇÃO TRANSITADA EM JULGADO. WRIT INDEFERIDO LIMINARMENTE. POSTERIOR JUNTADA DE DOCUMENTO FALTANTE. SUPERAÇÃO DA DEFICIÊNCIA DE INSTRUÇÃO. VIOLAÇÃO DO ART. 226 DO CPP. OCORRÊNCIA. AUSÊNCIA DE PROVA INDEPENDENTE DE AUTORIA. ELEMENTOS CORROBORADORES RELACIONADOS EXCLUSIVAMENTE AO CORRÉU. EXISTÊNCIA DE FLAGRANTE CONSTRANGIMENTO ILEGAL.
+  > 1. A juntada posterior da sentença condenatória permite o reexame dos fundamentos da decisão monocrática e a aferição da existência de flagrante ilegalidade, apta a justificar o conhecimento excepcional do habeas corpus, não obstante o trânsito em julgado da condenação.
+  > 2. O reconhecimento realizado sem observância das cautelas previstas no art. 226 do Código de Processo Penal não autoriza, por si só, a condenação, exigindo-se provas independentes de corroboração da autoria. Hipótese em que as vítimas afirmaram que o autor dos roubos utilizava máscara e boné ou capuz, com identificação por fotografias, amparada em características genéricas, como o olhar, a cor da pele e o porte físico.
+  > 3. Os elementos apontados pelas instâncias antecedentes como corroboradores da imputação limitam-se à localização da motocicleta utilizada nos delitos, posteriormente vinculada ao corréu, e à apreensão da respectiva chave em seu poder, circunstâncias que não constituem prova independente apta a identificar o agravante como o executor dos roubos.
+  > 4. Agravo regimental provido.
+  > (AgRg no HC n. 1.097.297/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
+
+## 51. HC nº 1133637 / RS (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Tráfico privilegiado
+- Resumo: A condenação por associação para o tráfico exige prova concreta de vínculo estável e permanente (art. 35 da Lei 11.343/2006); sem delimitação temporal nem reiteração além de 18 a 22/9/2023, absolvidos os quatro pacientes desse crime, com redutor de 2/3 a três deles; condenações por tráfico mantidas e Alexandre sem redutor.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1133637.pdf
+
+## 52. HC nº 1140701 / RJ (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Tráfico privilegiado · Dosimetria
+- Resumo: Sem vínculo estável e permanente não há associação para o tráfico (art. 35 da Lei 11.343/2006); absolvidos os pacientes desse crime, cai o único fundamento que negava o tráfico privilegiado (art. 33, § 4º), aplicado em 2/3, e a pena-base volta ao mínimo (art. 617 do CPP, Tema 1.214/STJ); busca veicular mantida como lícita.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1140701.pdf
+
+## 53. REsp nº 2283200 / AL (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Estupro de vulnerável · Dosimetria
+- Resumo: A fração da majorante pela gravidez exige fundamentação concreta que exceda as elementares e circunstâncias já valoradas (art. 234-A, III, do CP); reduzida ao mínimo legal.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2283200.pdf
+
+## 54. AgRg no REsp nº 2262216 / PE (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Porte ilegal de arma de fogo · Inépcia da denúncia
+- Resumo: A denúncia por porte ou transporte de arma (art. 14 da Lei 10.826/2003, norma penal em branco) deve apontar a norma complementar violada (art. 41 do CPP), e a condição de CAC do réu não supre a omissão; inépcia reconhecida e processo anulado desde a denúncia, ressalvada nova denúncia.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2262216.pdf
+
+## 55. AgRg no HC nº 1088167 / AM (STJ)
+- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Homicídio qualificado · Pronúncia · Testemunho indireto
+- Resumo: Pronúncia não pode se apoiar em testemunho indireto sem suporte suficiente para autoria (art. 413 do CPP); desprovido o agravo do MP e mantida a impronúncia.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1088167.pdf
+- Ementa oficial:
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL NO HABEAS CORPUS. PRONÚNCIA. TESTEMUNHO INDIRETO. INSUFICIÊNCIA. AGRAVO REGIMENTAL IMPROVIDO.
+  > I. Caso em exame
+  > 1. O agravo regimental foi interposto pelo agravante contra decisão monocrática que, sem conhecer do habeas corpus, concedeu ordem de ofício para cassar o acórdão do Recurso em Sentido Estrito e impronunciar o agravado e o corréu, nos termos do art. 580 do CPP.
+  > II. Questão em discussão
+  > 2. A questão em discussão consiste em saber se, à luz do art. 413 do CPP, há indícios suficientes de autoria produzidos sob contraditório judicial que autorizem a pronúncia, ou se a fundamentação apoiada exclusivamente em testemunhos indiretos é juridicamente idônea.
+  > III. Razões de decidir
+  > 3. A pronúncia encerra juízo de admissibilidade e exige comprovação da materialidade e indícios suficientes de autoria ou participação, os quais devem ser robustos e concretamente demonstrados.
+  > 4. Motivação atribuída ao crime não se confunde com autoria e, isoladamente, não constitui indício suficiente para submeter o acusado ao Tribunal do Júri.
+  > 5. No caso, inexistem testemunhas presenciais, e os depoimentos colhidos em juízo se limitam a relatos indiretos de terceiros, o que não satisfaz a exigência de indícios suficientes de autoria sob o crivo do contraditório.
+  > 6. A pronúncia não pode se fundamentar exclusivamente em testemunhos indiretos, sob pena de violação ao art. 155 do CPP; ausentes indícios suficientes, impõe-se a impronúncia.
+  > IV. Dispositivo
+  > 7. Resultado do Julgamento: Agravo regimental improvido.
+  > (AgRg no HC n. 1.088.167/AM, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
+
+## 56. AgRg no RHC nº 232568 / BA (STJ)
+- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Homicídio · Prisão e medidas cautelares · Excesso de prazo
+- Resumo: A suspensão cautelar da permissão para dirigir mantida por mais de oito anos, sem previsão de julgamento pelo júri, perde o caráter precário e instrumental e viola a duração razoável do processo (art. 5º, LXXVIII, da CF); agravo do MPF desprovido e medida revogada.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-232568.pdf
+- Ementa oficial:
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL NO RECURSO EM HABEAS CORPUS. HOMICÍDIOS CONSUMADO E TENTADO. SUSPENSÃO DA PERMISSÃO PARA DIRIGIR VEÍCULO AUTOMOTOR. EXCESSO DE PRAZO. AGRAVO REGIMENTAL IMPROVIDO.
+  > I. Caso em exame
+  > 1. O agravo regimental foi interposto contra decisão que deu provimento a recurso em habeas corpus para revogar a medida cautelar de suspensão da permissão para dirigir veículo automotor, ao fundamento de excesso de prazo.
+  > 2. O recorrido foi pronunciado pela suposta prática de homicídio simples e tentativa de homicídio simples, decorrente de delito de trânsito, estando suspenso o direito de dirigir desde 17/7/2018. O recurso em sentido estrito contra a pronúncia está em processamento no Tribunal de origem.
+  > 3. O recorrente alega a contemporaneidade do risco à ordem pública e de fatos supervenientes (flagrante por embriaguez ao volante e condenação em primeiro grau por porte ilegal de arma de fogo em contexto de discussão e colisão no trânsito), além de afirmação de que a delonga decorreria da atuação recursal defensiva, sem prejuízo ao exercício profissional do recorrido.
+  > II. Questão em discussão
+  > 4. A questão em discussão consiste em saber se a manutenção, por mais de oito anos, da medida cautelar de suspensão da permissão para dirigir veículo automotor, imposta no curso da ação penal por crime de trânsito, configura excesso de prazo e constrangimento ilegal, à luz do princípio da duração razoável do processo, a justificar sua revogação.
+  > III. Razões de decidir
+  > 5. A aferição de excesso de prazo em medidas cautelares penais observa os princípios da razoabilidade e da proporcionalidade, consideradas as particularidades do caso, não se limitando à soma aritmética de prazos processuais.
+  > 6. A suspensão da permissão para dirigir veículo automotor, mantida desde 17/07/2018, ou seja, por período superior a oito anos, desnatura o caráter precário e instrumental da cautelar, evidenciando constrangimento ilegal à luz do art. 5º, LXXVIII, da Constituição da República, ainda mais quando não há previsão da ocorrência da sessão plenária.
+  > IV. Dispositivo
+  > 7. Resultado do Julgamento: Agravo regimental improvido.
+  > (AgRg no RHC n. 232.568/BA, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
+
+## 57. AgRg no HC nº 1067636 / AM (STJ)
+- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas
+- Resumo: A intimação do advogado não supre a intimação pessoal do réu para a audiência em que será interrogado, e a revelia (art. 367 do CPP) exige não localização imputável ao acusado; no caso, com tentativa frustrada por não localização do número do imóvel e quase quatro anos entre as audiências, anulado o processo desde a segunda audiência e agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1067636.pdf
+- Ementa oficial:
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL EM HABEAS CORPUS. TRÁFICO DE DROGAS. AUDIÊNCIA DE INSTRUÇÃO E JULGAMENTO. AUSÊNCIA DE INTIMAÇÃO PESSOAL DO RÉU. DECRETAÇÃO DE REVELIA. CERCEAMENTO DE DEFESA. NULIDADE A PARTIR DA SEGUNDA AUDIÊNCIA. AGRAVO IMPROVIDO.
+  > I. Caso em exame
+  > 1. O recurso. Agravo regimental interposto pelo órgão acusador contra decisão monocrática que, em habeas corpus, concedeu ordem de ofício para declarar a nulidade do processo a partir da segunda audiência de instrução e julgamento, com anulação dos atos subsequentes, inclusive da decisão que decretou a revelia, e determinação de renovação dos atos com a devida intimação do réu.
+  > 2. Fato relevante. Condenação do agravado pelo art. 33, caput, da Lei n. 11.343/2006, com pena redimensionada em apelação. Primeira audiência realizada com a presença do réu requisitado do estabelecimento prisional e da Defensoria Pública em 5/11/2019. Posterior constituição de advogado particular. Tentativa de intimação pessoal para a audiência de continuação frustrada por não localização do número do imóvel no endereço indicado. Audiência não realizada dia 22/11/2022. Realização da audiência em 28/2/2023 sem nova tentativa de intimação pessoal do réu, apenas do advogado, com decretação de revelia e dispensa do interrogatório. Inércia do advogado constituído e atuação da Defensoria Pública nas alegações finais, ocasião em que foi arguida a nulidade.
+  > 3. As decisões anteriores. Tribunal estadual afastou a nulidade ao fundamento de que, sendo réu solto, seria dele a obrigação de manter o endereço atualizado; bastaria a intimação do patrono e que a revelia seria autorizada pelo art. 367 do CPP. Decisão agravada reconheceu peculiaridades do caso, declarou a nulidade a partir da segunda audiência e determinou a renovação dos atos processuais com intimação pessoal do réu.
+  > II. Questão em discussão
+  > 4. A questão em discussão consiste em saber se a realização da audiência de instrução e julgamento sem intimação pessoal do réu, com decretação de revelia após tentativa única frustrada por não localização do número do imóvel e sem esgotamento dos meios de localização, configura cerceamento de defesa e enseja nulidade dos atos a partir da segunda audiência.
+  > 5. A questão em discussão consiste em saber se a intimação do advogado de réu solto supre a intimação pessoal do acusado para a audiência de instrução e julgamento, especialmente quanto ao interrogatório, e se houve demonstração de prejuízo nos termos do art. 563 do CPP.
+  > III. Razões de decidir
+  > 6. A intimação pessoal do acusado para a audiência de instrução e julgamento é obrigatória (CPP, art. 399), não sendo suprida pela intimação exclusiva do patrono quando o ato envolve interrogatório, por se tratar de expressão direta da autodefesa.
+  > 7. A revelia prevista no art. 367 do CPP pressupõe mudança de endereço não comunicada ou não localização por culpa do acusado, o que não se verifica quando a tentativa se frustra pela não localização do número do imóvel, impondo-se, no caso particular, o esgotamento dos meios razoáveis de localização do réu antes da decretação, notadamente diante do lapso temporal significativo entre as audiências (mais de quatro anos) e a primeira cientificação do réu ter sido feita no estabelecimento prisional.
+  > 8. O prejuízo é evidente e intrínseco à supressão do interrogatório, ato de defesa, atraindo a nulidade nos termos do art. 563 do CPP, por violação ao contraditório e à ampla defesa.
+  > 9. As peculiaridades do caso — lapso temporal significativo entre as audiências, inexistência de diligência para localização do réu, ausência de intimação pessoal do réu para a segunda audiência — reforçam a ilegalidade da revelia e a necessidade de renovação da instrução.
+  > IV. Dispositivo
+  > 10. Resultado do Julgamento: Agravo regimental improvido.
+  > (AgRg no HC n. 1.067.636/AM, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
+
+## 58. AgRg no HC nº 1125638 / RS (STJ)
+- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: O recolhimento domiciliar noturno e nos dias de folga cumprido como cautelar deve ser detraído da pena (art. 42 do CP; Tema 1.155/STJ), sem exigir homogeneidade com o regime fixado; agravo do MP desprovido e mantida a detração.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1125638.pdf
+- Ementa oficial:
+  > EXECUÇÃO PENAL. AGRAVO REGIMENTAL NO HABEAS CORPUS. DETRAÇÃO PENAL. RECOLHIMENTO DOMICILIAR NOTURNO E NOS DIAS DE FOLGA. AGRAVO REGIMENTAL IMPROVIDO.
+  > I. Caso em exame
+  > 1. Trata-se de agravo regimental interposto pelo Ministério Público contra decisão monocrática que concedeu parcialmente a ordem, de ofício, para restabelecer a decisão de primeiro grau que havia concedido a detração do período cumprido em medida cautelar de recolhimento domiciliar noturno e nos dias de folga.
+  > II. Questão em discussão
+  > 2. A questão em discussão consiste em saber se o período de recolhimento domiciliar noturno deve ser considerado para fins de detração penal.
+  > III. Razões de decidir
+  > 3. O art. 42 do Código Penal admite interpretação extensiva e in bonam partem para reconhecer, como período detraído, o lapso de recolhimento domiciliar noturno e nos dias de folga, por comprometer o status libertatis, conforme teses do Tema Repetitivo n. 1.155/STJ.
+  > 4. A jurisprudência desta Corte Superior, ao aplicar o Tema repetitivo n. 1.155, tem ressaltado a impossibilidade de condicionar a detração à necessidade de homogeneidade entre a medida cautelar de recolhimento domiciliar obrigatório e o regime prisional fixado na sentença ou, ainda, à submissão prévia do sentenciado a regime aberto ou a livramento condicional.
+  > 5. O reconhecimento de repercussão geral pelo Supremo Tribunal Federal (Tema n. 1.454) não suspende a aplicação da tese firmada no Tema repetitivo 1.155/STJ, na ausência de decisão vinculante em sentido contrário.
+  > IV. Dispositivo
+  > 6. Resultado do Julgamento: Agravo regimental improvido.
+  > (AgRg no HC n. 1.125.638/RS, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
+
+## 59. AgRg no HC nº 1077752 / SP (STJ)
+- Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Homicídio qualificado · Dosimetria · Confissão espontânea
+- Resumo: A confissão qualificada usada para condenar autoriza a atenuante do art. 65, III, "d", do CP (Súmula 545 e Tema 1.194/STJ), em fração menor que 1/6 (aqui 1/12); mantida a majorante da presença de descendente, agravo do MP desprovido por maioria e pena reduzida de 22 anos, 9 meses e 10 dias para 20 anos, 10 meses e 17 dias.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1077752.pdf
+- Ementa oficial:
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL EM HABEAS CORPUS. DOSIMETRIA DA PENA. CONFISSÃO ESPONTÂNEA QUALIFICADA. FEMINICÍDIO NA PRESENÇA DE DESCENDENTE. CAUSA DE AUMENTO MANTIDA. RECONHECIMENTO DA ATENUNATE DA CONFISSÃO. AGRAVO DESPROVIDO.
+  > I. CASO EM ExAME
+  > 1. O recurso. Agravo regimental interposto pela parte agravante contra decisão que não conheceu do habeas corpus, mas concedeu a ordem, parcialmente e de ofício, para reconhecer a atenuante da confissão espontânea qualificada e redimensionar a pena do paciente.
+  > 2. Fato relevante. A decisão agravada aplicou a atenuante do art. 65, III, d, do Código Penal com redução em 1/12, fixando a reprimenda em 20 anos, 10 meses e 17 dias de reclusão, mantendo a causa de aumento do art. 121, § 7º, III, do Código Penal e o regime inicial fechado.
+  > 3. As decisões anteriores. O Conselho de Sentença reconheceu a incidência da causa de aumento relativa à prática do crime na presença de descendente, conclusão mantida pelo Tribunal de origem. O Ministério Público Federal opinou pelo conhecimento e não provimento do agravo regimental, sustentando a adequação da decisão agravada à jurisprudência desta Corte Superior.
+  > II. QUESTÃO EM DISCUSSÃO
+  > 4. Há três questões em discussão: (i) saber se, não conhecido o habeas corpus por inadequação da via eleita, é juridicamente possível conceder a ordem de ofício diante de constrangimento ilegal manifesto na dosimetria; (ii) saber se a confissão espontânea qualificada, utilizada para formar o convencimento condenatório, autoriza a incidência da atenuante do art. 65, III, d e (iii) saber se subsiste a causa de aumento do art. 121, § 7º, III, do Código Penal quando o descendente percebe sensorialmente o contexto de agressões, à luz do reconhecimento pelo Conselho de Sentença e da inviabilidade de reexame probatório em habeas corpus. III. RAzõES DE DECIDIR
+  > 5. O habeas corpus não se presta como sucedâneo de recurso próprio; contudo, a Corte deve verificar eventual constrangimento ilegal flagrante e pode conceder a ordem de ofício para sanar ilegalidade evidente na dosimetria, sem revalorar provas.
+  > 6. A confissão espontânea qualificada, ainda que acompanhada de tese defensiva, autoriza a incidência da atenuante do art. 65, III, d, quando utilizada para fundamentar a condenação, conforme a Súmula 545/STJ e o Tema Repetitivo 1.194/STJ.
+  > 7. A causa de aumento do art. 121, § 7º, III, do Código Penal se mantém, porquanto a “presença” do descendente abrange a percepção sensorial do evento delituoso, entendimento acolhido pelas instâncias ordinárias e soberanamente reconhecido pelo Conselho de Sentença, sendo inviável sua revisão em habeas corpus.
+  > 8. Redimensiona-se a pena: pena-base fixada em 17 anos e 1 mês; na segunda fase, aplica-se a atenuante da confissão qualificada com redução de 1/12; na terceira fase, mantém-se o aumento de 1/3 do art. 121, § 7º, III, resultando na pena definitiva de 20 anos, 10 meses e 17 dias de reclusão, preservado o regime inicial fechado.
+  > IV. DISPOSITIVO E TESE
+  > 9. Resultado do Julgamento: Agravo regimental desprovido, mantida a concessão parcial da ordem de ofício para reconhecer a atenuante da confissão espontânea qualificada e o redimensionamento da pena.
+  > Tese de julgamento:
+  > 1. A confissão espontânea qualificada utilizada para fundamentar a condenação autoriza a aplicação da atenuante do art. 65, III, d, do Código Penal, com redução inferior ao patamar de 1/6, podendo ser fixada em 1/12.
+  > 2. É possível conceder, de ofício, ordem em habeas corpus não conhecido para sanar constrangimento ilegal manifesto na dosimetria, sem reexame do conjunto probatório.
+  > 3. A causa de aumento do art. 121, § 7º, III, do Código Penal incide quando o delito é praticado na presença de descendente entendida como percepção sensorial do evento, sendo suficiente o reconhecimento pelo Conselho de Sentença e pelas instâncias ordinárias.
+  > (AgRg no HC n. 1.077.752/SP, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
+
+## 60. AgRg no HC nº 1121437 / RS (STJ)
+- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Porte de drogas para consumo pessoal
+- Resumo: Condenação por tráfico fundada só em depoimento policial isolado sobre confissão informal, negada em juízo, com apreensão de 34,3 g de maconha, não se sustenta (in dubio pro reo; CPP, art. 386, VII); mantida a desclassificação para o art. 28 da Lei 11.343/2006.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1121437.pdf
+- Ementa oficial:
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL NO HABEAS CORPUS. TRÁFICO DE DROGAS. PROVA INSUFICIENTE. QUANTIDADE DE DROGA PEQUENA. IN DUBIO PRO REO. DESCLASSIFICAÇÃO PARA POSSE DE DROGAS PARA USO PRÓPRIO. AGRAVO REGIMENTAL IMPROVIDO.
+  > I. Caso em exame
+  > 1. O recurso. Agravo regimental interposto pelo agravante contra decisão que não conheceu do habeas corpus, mas concedeu, de ofício, a ordem para desclassificar a conduta imputada ao agravado para a de porte de drogas para uso próprio (art. 28 da Lei n. 11.343/2006).
+  > 2. Fato relevante. Abordagem em via pública após prévia denúncia anônima sobre comercialização de entorpecentes por funcionários de um bar; revista pessoal; apreensão de 1 cigarro de maconha (1,5g) e outra porção de 5,8g; restante de 27g recolhidos em casa; confissão informal relatada por policial quanto à entrega a terceiro, negada em juízo pelo agravado, que afirmou posse para consumo próprio.
+  > 3. As decisões anteriores. Sentença absolutória reformada em apelação para condenação pelo art. 33 da Lei n. 11.343/2006, com base em testemunhos policiais; decisão monocrática, em sede de habeas corpus, desclassificou a conduta para o art. 28; agravo regimental sustenta utilização indevida do habeas corpus como sucedâneo recursal, alegado reexame de provas e suficiência probatória para tráfico, postulando o restabelecimento da condenação.
+  > II. Questão em discussão
+  > 4. Há três questões em discussão: (i) saber se é possível, na via do habeas corpus, reapreciar, de forma excepcional, a moldura fática delineada no acórdão das instâncias ordinárias, sem reexame de provas, para sanar ilegalidade; (ii) saber se a condenação por tráfico de drogas pode subsistir quando assentada em depoimento isolado de policial sobre a suposta confissão da traficância, diante da pequena quantidade de droga apreendida e da negativa do réu; e (iii) saber se se impõe a desclassificação da conduta para posse de drogas para uso próprio, à luz do princípio in dubio pro reo e do art. 386, VII, do CPP.
+  > III. Razões de decidir
+  > 5. O habeas corpus não se presta ao revolvimento fático-probatório nem à absolvição ou desclassificação como sucedâneo recursal, mas admite, excepcionalmente, a reapreciação da moldura fática delineada no acórdão, sem ingresso na prova, para corrigir ilegalidade patente.
+  > 6. A condenação por tráfico amparada exclusivamente em depoimento policial isolado e não corroborado em juízo evidencia fragilidade intransponível da prova da autoria do delito do art. 33 da Lei n. 11.343/2006, notadamente quando se trata da apreensão de apenas 34,3g de maconha e o réu sempre afirmou a posse de droga para uso próprio.
+  > 7. Diante do cenário de dúvida relevante sobre a destinação da droga, incide o princípio in dubio pro reo, impondo a desclassificação da conduta para o art. 28 da Lei n. 11.343/2006.
+  > 8. Não há violação ao art. 5º, LIII e LXVIII, da Constituição, nem extrapolação dos limites cognitivos do habeas corpus, porquanto a desclassificação decorre de controle de legalidade sem reexame de provas, e a concessão de ofício visa prevenir constrangimento ilegal.
+  > IV. Dispositivo
+  > 9. Resultado do Julgamento: Agravo regimental improvido, mantida a desclassificação da conduta para o art. 28 da Lei n. 11.343/2006.
+  > (AgRg no HC n. 1.121.437/RS, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
+
+## 61. AgRg no HC nº 1127202 / SP (STJ)
+- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Dosimetria · Tráfico privilegiado
+- Resumo: Natureza e quantidade da droga são vetor judicial único (art. 42 da Lei 11.343/2006): usada a quantidade na terceira fase, a natureza sai da pena-base; reconhecido o tráfico privilegiado na fração de 1/6, pena de 4 anos e 2 meses em regime semiaberto; agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1127202.pdf
+- Ementa oficial:
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL NO HABEAS CORPUS. TRÁFICO DE DROGAS. DOSIMETRIA. NATUREZA E QUANTIDADE DA DROGA COMO VETOR ÚNICO. BIS IN IDEM. APLICAÇÃO DO REDUTOR DO ART. 33, § 4º, DA LEI DE DROGAS. DECISÃO MANTIDA. AGRAVO IMPROVIDO.
+  > I. Caso em exame
+  > 1. Agravo regimental interposto pelo Ministério Público do Estado de São Paulo contra decisão monocrática que não conheceu do habeas corpus, mas concedeu a ordem de ofício para reduzir a pena-base e fazer incidir a causa de diminuição do art. 33, § 4º, da Lei n. 11.343/2006 na fração de 1/6, fixando a pena em 4 anos e 2 meses de reclusão, mais 416 dias-multa, em regime inicial semiaberto.
+  > II. Questão em discussão
+  > 2. A questão em discussão consiste em (i) saber se há flagrante ilegalidade na dosimetria por utilização concomitante da natureza e da quantidade/variedade das drogas em fases distintas do cálculo, caracterizando bis in idem; e (ii) saber se, presentes os requisitos do art. 33, § 4º, da Lei n. 11.343/2006, é cabível a aplicação da minorante e em qual fração, à luz do art. 42 da Lei de Drogas e do art. 59 do Código Penal.
+  > III. Razões de decidir
+  > 3. A revisão da dosimetria em habeas corpus, com concessão de ofício, é admissível diante de flagrante ilegalidade verificada na aplicação dos critérios legais, sem necessidade de revolvimento aprofundado de provas.
+  > 4. A natureza e a quantidade de drogas constituem vetor judicial único (art. 42 da Lei n. 11.343/2006) e não podem ser cindidas para aumentar a pena em fases diversas da dosimetria, sob pena de bis in idem; usado o vetor na terceira fase para modular/o redutor do art. 33, § 4º, deve ser excluído da primeira fase.
+  > 5. A falta de ocupação lícita, por si só, não constitui fundamento idôneo para afastar a minorante do tráfico privilegiado, impondo-se a exigência de elementos concretos de dedicação criminosa.
+  > 6. Reconhecidas a primariedade e os bons antecedentes, e ausentes elementos concretos de dedicação criminosa, impõe-se a aplicação da causa de diminuição do art. 33, § 4º, na fração de 1/6, considerando a quantidade e variedade de entorpecentes apreendidos.
+  > 7. As atenuantes da confissão espontânea e da menoridade relativa não reduzem a pena abaixo do mínimo legal, nos termos da Súmula 231/STJ.
+  > 8. Mantida a readequação: pena definitiva em 4 anos e 2 meses de reclusão, 416 dias-multa, regime inicial semiaberto (art. 33, § 2º, b, do Código Penal).
+  > IV. Dispositivo
+  > 9. Resultado do Julgamento: Agravo regimental improvido.
+  > (AgRg no HC n. 1.127.202/SP, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
+
+## 62. AgRg no HC nº 1129788 / MS (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Associação para o tráfico · Prova digital
+- Resumo: A nulidade das decisões de interceptação, por fundamentação meramente remissiva (vício do próprio ato judicial), estende-se ao corréu em situação idêntica (CPP, art. 580), mesmo sem trânsito em julgado do acórdão paradigma; agravo do MPF desprovido, com retorno à origem para ver o que subsiste.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1129788.pdf
+- Ementa oficial:
+  > PROCESSUAL PENAL. AGRAVO REGIMENTAL MINISTERIAL NO HABEAS CORPUS. TRÁFICO INTERNACIONAL DE DROGAS E ASSOCIAÇÃO PARA O TRÁFICO. "OPERAÇÃO MATERELLO". INTERCEPTAÇÕES TELEFÔNICAS E TELEMÁTICAS. NULIDADE DAS DECISÕES DA MEDIDA CAUTELAR RECONHECIDA PELA TURMA NO AGRG NO ARESP N. 2.714.514/SP. EXTENSÃO. ART. 580 DO CPP. IDENTIDADE FÁTICO-PROCESSUAL. VÍCIO DO PRÓPRIO ATO JUDICIAL. AUSÊNCIA DE TRÂNSITO EM JULGADO DO ACÓRDÃO PARADIGMA. DESNECESSIDADE. AGRAVO REGIMENTAL NÃO PROVIDO.
+  > 1. A decisão agravada, embora não conhecendo do habeas corpus substitutivo, concedeu a ordem de ofício para estender ao paciente os efeitos do acórdão proferido no AgRg no AREsp n. 2.714.514/SP, por constatar que o terminal a ele atribuído foi incluído e mantido no monitoramento pelos mesmos atos decisórios, sob a mesma fórmula, em que figuram os terminais do corréu beneficiado, e que o Tribunal de origem afastou a nulidade, nos dois feitos, pelo mesmo fundamento. Tratando-se de vício do próprio ato judicial, incide o art. 580 do CPP. A identidade fático-processual não é controvertida no agravo.
+  > 2. O recurso extraordinário interposto contra o acórdão paradigma não impede a aplicação do art. 580 do CPP. O julgado, enquanto vigente, produz efeitos e comporta extensão aos corréus em idêntica situação, sendo dispensável o trânsito em julgado para o efeito extensivo.
+  > 3. Agravo regimental não provido.
+  > (AgRg no HC n. 1.129.788/MS, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
+
+## 63. AgRg no RHC nº 228643 / AL (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas  ·  Fundada suspeita  ·  Prisão e medidas cautelares
+- Resumo: Nervosismo e aceleração dos passos ao sair de terreno baldio, sem outro dado objetivo (local de tráfico, denúncia prévia), não configuram fundada suspeita para a busca pessoal (CPP, art. 244); prova derivada ilícita; agravo do MP desprovido, por maioria (3 x 2).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-228643.pdf
+- Ementa oficial:
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL EM RECURSO EM HABEAS CORPUS. TRÁFICO DE DROGAS. BUSCA PESSOAL. NERVOSISMO E ACELERAÇÃO DOS PASSOS. FUNDADA SUSPEITA NÃO CONFIGURADA. AUSÊNCIA DE OUTROS ELEMENTOS CONCRETOS. DECISÃO MONOCRÁTICA MANTIDA. Agravo regimental improvido.
+  > (AgRg no RHC n. 228.643/AL, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
+
+## 64. EDcl no AgRg no HC nº 832735 / RS (STJ)
+- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
+- Resumo: Testemunho indireto de policial sobre confissão extrajudicial de corréu, que silenciou em juízo, não basta para a pronúncia (CPP, art. 413; Tema 1.260/STJ); embargos do MP rejeitados, mantida a despronúncia.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-832735.pdf
+- Ementa oficial:
+  > EMBARGOS DE DECLARAÇÃO NO AGRAVO REGIMENTAL NO HABEAS CORPUS. HOMICÍDIO QUALIFICADO. DESPRONÚNCIA. OMISSÕES. NÃO OCORRÊNCIA. COMPETÊNCIA CONSTITUCIONAL DO TRIBUNAL DO JÚRI, TESTEMUNHO INDIRETO DE POLICIAL E CONFISSÃO EXTRAJUDICIAL DE CORRÉU. MATÉRIAS EXPRESSAMENTE EXAMINADAS. PRETENSÃO DE REJULGAMENTO. EMBARGOS DE DECLARAÇÃO REJEITADOS.
+  > 1. Consoante o disposto no art. 619 do Código de Processo Penal, a oposição de embargos de declaração enseja, em síntese, o aprimoramento da prestação jurisdicional, por meio da retificação do julgado que se apresenta omisso, ambíguo, contraditório ou com erro material. São inadmissíveis, portanto, quando, a pretexto da necessidade de esclarecimento, aprimoramento ou complemento da decisão embargada, objetivam, em essência, o rejulgamento do caso.
+  > 2. O acórdão embargado não foi omisso quanto à competência do Tribunal do Júri. Ele assentou que a soberania dos veredictos não dispensa a primeira fase do procedimento bifásico, que funciona como filtro destinado a submeter ao Conselho de Sentença apenas acusações lastreadas em indícios suficientes de autoria colhidos sob o contraditório judicial. Despronunciar o acusado por ausência desse lastro não usurpa a competência dos jurados; ao contrário, é o exercício da função que a lei atribui ao juiz togado nessa etapa.
+  > 3. Também não há omissão quanto ao depoimento do policial que participou da investigação. O julgado examinou esse relato e concluiu que o agente se limitou a reproduzir o que ouviu do corréu na fase policial. A indicação da fonte não confere autonomia probatória ao testemunho indireto quando essa mesma fonte, ouvida em juízo, permanece em silêncio e não confirma a versão atribuída a ela. Nessa hipótese, o depoimento do policial não corrobora a confissão extrajudicial, apenas a repete, de modo que os indícios de autoria continuam a provir exclusivamente do inquérito.
+  > 4. A conclusão está em consonância com as teses firmadas pela Terceira Seção no Tema Repetitivo n. 1.260, segundo as quais a pronúncia não pode basear-se exclusivamente em elementos informativos do inquérito, ressalvadas as provas cautelares, não repetíveis e antecipadas, e o testemunho indireto, ainda que produzido em juízo, não é suficiente, por si só, para atingir o standard probatório exigido para a pronúncia.
+  > 5. A reiteração, nos embargos, dos mesmos fundamentos deduzidos no agravo regimental evidencia mero inconformismo com o resultado do julgamento, finalidade estranha ao recurso integrativo. Ademais, não compete ao Superior Tribunal de Justiça analisar suposta ofensa a dispositivos constitucionais, ainda que para fins de prequestionamento, a teor do art. 102, III, da Constituição Federal.
+  > 6. Embargos de declaração rejeitados.
+  > (EDcl no AgRg no HC n. 832.735/RS, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 10/11/2026, DJEN de 24/11/2026.)
+
+## 65. EDcl no AgRg no HC nº 947367 / PE (STJ)
+- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
+- Resumo: Testemunho de ouvir dizer sem confirmação da fonte originária e relatos do inquérito não ratificados em juízo não bastam para a pronúncia (CPP, art. 413); embargos do MPF rejeitados, mantida a despronúncia.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-947367.pdf
+- Ementa oficial:
+  > EMBARGOS DE DECLARAÇÃO NO AGRAVO REGIMENTAL NO HABEAS CORPUS. TENTATIVA DE HOMICÍDIO QUALIFICADO. DESPRONÚNCIA. OMISSÃO. VÍCIO NÃO CONSTATADO. MERO INCONFORMISMO DA PARTE COM O RESULTADO DO JULGAMENTO. FATO NÃO SUSCITADO NO AGRAVO REGIMENTAL. PREQUESTIONAMENTO DE DISPOSITIVO CONSTITUCIONAL. DESCABIMENTO. EMBARGOS DE DECLARAÇÃO REJEITADOS.
+  > 1. Os embargos de declaração são destinados a sanar omissão, ambiguidade, contradição ou obscuridade no julgado. A assertiva, no entanto, não pode ser confundida com o mero inconformismo da parte com a conclusão alcançada pelo julgador, que, a despeito das teses aventadas, lança mão de fundamentação idônea e suficiente para a formação do seu convencimento.
+  > 2. Na espécie, o acórdão embargado não foi omisso, porquanto, de maneira clara e devidamente motivada, concluiu: a) que a competência constitucional do Tribunal do Júri pressupõe a prévia filtragem da acusação pelo juiz togado, na forma do art. 413 do CPP; b) que, examinado o conjunto dos elementos invocados pelo Tribunal de origem, o único relato judicial que menciona o réu é testemunho de "ouvir dizer" sem confirmação da fonte originária, e os demais relatos inquisitoriais partiram de fontes desconhecidas ou não foram confirmados em juízo; e c) que, enquanto não extinta a punibilidade, poderá ser formulada outra denúncia se houver prova nova (art. 414, parágrafo único, do CPP).
+  > 3. O que se percebe é que o embargante objetiva, na verdade, reverter decisão contrária à sua pretensão, a despeito da aplicação da jurisprudência dominante desta Corte sobre os temas discutidos, o que não se coaduna com a via dos embargos de declaração.
+  > 4. Não há omissão quanto a fato não submetido ao órgão julgador nas razões do agravo regimental – no caso, a condenação de corréus pelo Tribunal do Júri em processo desmembrado –, cuja apreciação extrapola os limites do recurso integrativo.
+  > 5. Este Superior Tribunal não admite o manejo de embargos de declaração com o intuito de analisar suposta violação de dispositivos constitucionais, mesmo com o cunho de prequestionamento, por ser matéria reservada à competência do Supremo Tribunal Federal, nos termos do art. 102, III, da Constituição Federal.
+  > 6. Embargos de declaração rejeitados.
+  > (EDcl no AgRg no HC n. 947.367/PE, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 10/11/2026, DJEN de 24/11/2026.)
+
+## 66. EDcl no AgRg no HC nº 1056111 / RS (STJ)
+- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: A aprovação parcial no ENEM é fato gerador autônomo de remição por estudo, distinto da remição por frequência e sem bis in idem, mesmo com vínculo a ensino regular (LEP, art. 126; Res. CNJ 391/2021); mantidos 40 dias remidos, embargos do MP rejeitados.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1056111.pdf
+- Ementa oficial:
+  > EMBARGOS DE DECLARAÇÃO NO AGRAVO REGIMENTAL NO HABEAS CORPUS. OMISSÃO E CONTRADIÇÃO. VÍCIO NÃO CONSTATADO. REMIÇÃO POR ESTUDO. APROVAÇÃO PARCIAL NO ENEM COMO FATO GERADOR AUTÔNOMO. EMBARGOS DE DECLARAÇÃO REJEITADOS.
+  > 1. Os embargos de declaração são destinados a sanar omissão, ambiguidade, contradição ou obscuridade no julgado. A assertiva, no entanto, não pode ser confundida com o mero inconformismo da parte com a conclusão alcançada pelo julgador, que, a despeito das teses aventadas, lança mão de fundamentação idônea e suficiente para a formação do seu convencimento.
+  > 2. Não constitui omissão a ausência de análise do mérito recursal em virtude da constatação de óbice ao seu conhecimento.
+  > 3. A jurisprudência desta Corte Superior não admite o manejo de embargos de declaração com o intuito analisar suposta violação de dispositivos constitucionais, mesmo com o cunho de prequestionamento, por ser matéria reservada à competência do Supremo Tribunal Federal, nos termos do art. 102, III, da Constituição Federal.
+  > 4. Na espécie, o acórdão embargado não foi omisso, porquanto, de maneira clara e devidamente motivada, negou provimento ao agravo regimental e manteve a concessão da ordem para declarar remidos 40 dias da pena em razão da aprovação parcial no ENEM/2024, como fato gerador autônomo em relação à remição por frequência em curso preparatório, sem configuração de bis in idem. O que se percebe é que o embargante pretende, na verdade, o rejulgamento do agravo a fim de que seja denegada a ordem, a despeito do enfrentamento expresso da tese de identidade de fato gerador, o que não se coaduna com a via dos embargos de declaração.
+  > 5. Embargos de declaração rejeitados.
+  > (EDcl no AgRg no HC n. 1.056.111/RS, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 10/11/2026, DJEN de 24/11/2026.)
+
+## 67. AgRg na PET no RHC nº 224937 / BA (STJ)
+- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Estupro de vulnerável · Prisão e medidas cautelares
+- Resumo: Prisão preventiva decretada cerca de dez anos após os fatos exige fato novo ou contemporâneo que mostre risco atual; o temor genérico da vítima e a não localização do réu não bastam (CPP, arts. 312 e 315); agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-224937.pdf
+- Ementa oficial:
+  > AGRAVO REGIMENTAL NA PETIÇÃO NO RECURSO EM HABEAS CORPUS. ESTUPRO DE VULNERÁVEL. PRISÃO PREVENTIVA. CRIME COMETIDO HÁ CERCA DE 10 ANOS. OFENSA AO PRINCÍPIO DA CONTEMPORANEIDADE. AGRAVO REGIMENTAL NÃO PROVIDO.
+  > 1. A prisão preventiva é compatível com a presunção de não culpabilidade do acusado desde que não assuma natureza de antecipação da pena e não decorra, automaticamente, do caráter abstrato do crime ou do ato processual praticado (art. 313, § 2º, CPP). Além disso, a decisão judicial deve apoiar-se em motivos e fundamentos concretos, relativos a fatos novos ou contemporâneos, dos quais se possa extrair o perigo que a liberdade plena do investigado ou réu representa para os meios ou os fins do processo penal (arts. 312 e 315 do CPP).
+  > 2. No caso, apesar da gravidade concreta das condutas descritas na inicial, os crimes ocorreram entre os anos de 2010 e 2015, e a prisão preventiva foi decretada em 19/5/2025, aproximadamente 10 anos depois dos fatos, sem que houvesse registro de novidades fáticas que justificassem a decretação da custódia cautelar, por meio da demonstração de persistente risco à ordem pública, à conveniência da instrução criminal ou para assegurar a aplicação da lei penal, o que ofende o princípio da contemporaneidade.
+  > 3. Embora o Juízo de primeira instância mencione que a vítima foi ameaçada durante muitos anos e vive em constante medo, ele não descreveu, com base em elementos concretos dos autos, as ocasiões em que as ameaças ocorreram, a fim de permitir situá-las no tempo, e a forma como elas foram feitas, de modo que a redação do decreto prisional faz crer que se trata de ilação. A simples alusão ao temor da agredida, obviedade em crimes dessa natureza, não caracteriza fato novo apto a justificar a segregação cautelar.
+  > 4. É dever do magistrado explicitar o seu convencimento quanto à necessidade da segregação cautelar. Tal fundamentação somente será, a seu turno, válida se forem indicados os motivos concretos pelos quais se decreta ou se mantém a prisão. Precedentes.
+  > 5. A jurisprudência desta Corte é firme em assinalar que a urgência intrínseca às cautelares, sobretudo à mais severa, exige a contemporaneidade dos fatos justificadores dos riscos que se pretende com ela evitar. Todavia, as decisões prolatadas nos autos não demonstraram a existência de perigo atual gerado pelo estado de liberdade do denunciado.
+  > 6. A simples não localização do réu para responder ao chamamento judicial ou o fato de ele encontrar-se em local incerto e não sabido não constitui motivação suficiente para o encarceramento provisório, quando dissociado de qualquer outro elemento real que indique a sua condição de foragido. Não cabe deduzir que, frustrada a notificação ou a citação editalícia no processo penal, o acusado estaria evadido. Precedentes.
+  > 7. Agravo regimental não provido.
+  > (AgRg na PET no RHC n. 224.937/BA, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 10/11/2026, DJEN de 24/11/2026.)
+
+## 68. EDcl no AgRg no HC nº 1095096 / SC (STJ)
+- Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Execução penal  ·  Prisão e medidas cautelares
+- Resumo: A detração penal alcança o período de recolhimento domiciliar noturno e nos dias de folga cumprido como medida cautelar (CP, art. 42; Tema repetitivo 1.155/STJ, segundo o acórdão embargado); embargos do MP rejeitados, mantida a detração.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1095096.pdf
+- Ementa oficial:
+  > DIREITO PROCESSUAL PENAL. EMBARGOS DE DECLARAÇÃO. OMISSÃO PARA PREQUESTIONAMENTO CONSTITUCIONAL. LIMITES DO ART. 619 DO CPP. MANIFESTAÇÃO EXPRESSA SOBRE NORMAS CONSTITUCIONAIS. INVIABILIDADE. EMBARGOS REJEITADOS.
+  > I. Caso em exame
+  > 1. Embargos de declaração opostos contra acórdão que negou provimento ao agravo regimental, mantendo decisão monocrática que concedeu habeas corpus para determinar ao Juízo das Execuções a realização da detração penal referente ao período em que o paciente esteve submetido a medida cautelar de recolhimento domiciliar noturno e nos dias de folga.
+  > II. Questão em discussão
+  > 2. Há duas questões em discussão: (i) saber se há omissão, contradição, obscuridade ou ambiguidade aptas à integração do julgado, nos termos do art. 619 do CPP; (ii) saber se é imprescindível a menção expressa e numérica aos dispositivos constitucionais indicados pelas partes para fins de prequestionamento, inclusive quanto aos princípios da separação dos poderes, igualdade, legalidade estrita e individualização da pena.
+  > III. Razões de decidir
+  > 3. Os embargos de declaração possuem fundamentação restrita às hipóteses de ambiguidade, obscuridade, contradição, omissão ou erro material no julgado (CPP, art. 619), não se prestando à rediscussão do mérito ou à reapreciação de matéria já decidida.
+  > 4. Inexistente omissão: o acórdão embargado enfrentou de modo claro e explícito as teses suscitadas, afastando as alegações de violação à legalidade, à isonomia e à individualização da pena, com motivação suficiente; é prescindível a menção pormenorizada e numérica de todos os dispositivos constitucionais quando a controvérsia foi integralmente solucionada.
+  > 5. Para fins de prequestionamento, não incumbe ao Superior Tribunal de Justiça manifestar-se expressamente sobre normas de cunho constitucional, sendo desnecessária a indicação literal dos dispositivos da Constituição Federal, conforme orientação consolidada da Terceira Seção.
+  > IV. Dispositivo Embargos de declaração rejeitados.
+  > (EDcl no AgRg no HC n. 1.095.096/SC, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 10/11/2026, DJEN de 24/11/2026.)
+
+## 69. EDcl no AgRg no HC nº 1126004 / RS (STJ)
+- Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado
+- Resumo: A dedicação a atividades criminosas é aferida ao tempo do fato: condenação transitada em julgado por fato posterior não afasta o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006); mantido o redutor de 2/3 (2,2 g de crack e 18,4 g de cocaína); embargos do MPF rejeitados.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1126004.pdf
+- Ementa oficial:
+  > DIREITO PROCESSUAL PENAL. EMBARGOS DE DECLARAÇÃO NO AGRAVO REGIMENTAL EM HABEAS CORPUS. OMISSÃO. VÍCIO NÃO CONFIGURADO. EMBARGOS REJEITADOS.
+  > I. CASO EM EXAME
+  > 1. Embargos de declaração opostos pelo Ministério Público Federal contra acórdão que, por unanimidade, negou provimento a agravo regimental interposto contra decisão que não conheceu do habeas corpus, mas concedeu a ordem, de ofício, para reconhecer a causa de diminuição de pena prevista no art. 33, § 4º, da Lei n. 11.343/2006.
+  > 2. Nesta insurgência, alega o embargante a ocorrência de omissão no julgamento colegiado quanto à tese de violação dos arts. 5º, caput e inciso XLIII, 144 e 196 da Constituição Federal.
+  > II. QUESTÃO EM DISCUSSÃO
+  > 3. A questão em discussão consiste em saber se há omissão no acórdão embargado apta a ensejar integração do julgado, nos termos do art. 619 do CPP.
+  > III. RAZÕES DE DECIDIR
+  > 4. Os embargos de declaração possuem fundamentação restrita às hipóteses do art. 619 do CPP e não se prestam à rediscussão do mérito ou à reapreciação de matéria já decidida.
+  > 5. Na hipótese, a tese ministerial parte da premissa de que haveria elementos concretos indicativos de dedicação a atividades criminosas. O acórdão embargado afastou expressamente essa premissa, de modo que a manifestação acerca dos dispositivos constitucionais não seria capaz de influenciar o resultado do julgamento.
+  > 6. O órgão julgador não está adstrito a responder a todas as teses suscitadas, bastando motivação idônea e suficiente para o deslinde da controvérsia.
+  > IV. DISPOSITIVO Embargos de declaração rejeitados.
+  > (EDcl no AgRg no HC n. 1.126.004/RS, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 10/11/2026, DJEN de 24/11/2026.)
+
+## 70. AgRg no HC nº 1112627 / SP (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: A apreensão de drogas e munições em casa não impede, por si só, a prisão domiciliar da mãe de criança menor de 12 anos (art. 318, V, do CPP), quando o crime não teve violência e não há exceção concreta; preventiva mantida, cumprida em domiciliar, e agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1112627.pdf
+- Ementa oficial:
+  > AGRAVO REGIMENTAL EM HABEAS CORPUS CONCEDIDO PARCIALMENTE. TRÁFICO DE DROGAS E POSSE DE MUNIÇÕES. APREENSÃO DE UM TIJOLO DE COCAÍNA, 4 TIJOLOS DE CRACK, UM DE MACONHA E DUAS PORÇÕES DE HAXIXE (TOTAL DE 5.322,75 G). MUNIÇÕES (8 DE CALIBRE .32, 34 DE CALIBRE .38 E 15 DE CALIBRE .40). PRISÃO PREVENTIVA. SUBSTITUIÇÃO POR PRISÃO DOMICILIAR À MÃE DE CRIANÇA MENOR DE 12 ANOS. CABIMENTO.
+  > 1. Agravo regimental interposto pelo órgão ministerial contra decisão monocrática que, em habeas corpus, manteve a prisão preventiva por gravidade concreta e substituiu a custódia por prisão domiciliar com fundamento no art. 318, V, do Código de Processo Penal, em favor de paciente mãe de criança menor de 12 anos.
+  > 2. O crime imputado não envolveu violência ou grave ameaça, não foi praticado contra descendente, não há, por ora, indícios de comércio no local – apenas depósito –, e a paciente demonstrou colaboração, circunstâncias que afastam motivos concretos, de natureza excepcional, para negar a prisão domiciliar.
+  > 3. A apreensão de entorpecentes, apetrechos e munições no lar não impede, por si só, a concessão do benefício, devendo prevalecer a proteção integral e a primazia do melhor interesse da criança, nos termos do art. 318, V, do Código de Processo Penal.
+  > 4. Agravo regimental improvido.
+  > (AgRg no HC n. 1.112.627/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
+
+## 71. AgRg no HC nº 1059725 / RS (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: A quantidade e a variedade de drogas, sem outro elemento concreto, não bastam para manter a preventiva de ré primária por crime sem violência (10,5 kg de maconha e 356 g de cocaína); por maioria, mantida a substituição por medidas alternativas e desprovido o agravo do MP.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1059725.pdf
+- Ementa oficial:
+  > PENAL. AGRAVO REGIMENTAL EM HABEAS CORPUS. TRÁFICO DE DROGAS E ASSOCIAÇÃO PARA O MESMO FIM. PRISÃO PREVENTIVA. FUNDAMENTAÇÃO. REFERÊNCIA APENAS À NATUREZA E QUANTIDADE DE DROGA APREENDIDA (10,50 KG DE MACONHA E 356 G DE COCAÍNA). CIRCUNSTÂNCIAS PESSOAIS E DO CRIME (PRIMARIEDADE E DELITO SEM VIOLÊNCIA) QUE DEMONSTRAM A ADEQUAÇÃO E PROPORCIONALIDADE DA IMPOSIÇÃO DE MEDIDAS ALTERNATIVAS. MANUTENÇÃO DA CONCESSÃO LIMINAR DA ORDEM QUE SE IMPÕE.
+  > 1. Deve ser mantida a decisão monocrática na qual se concede liminarmente a ordem quando evidenciado constrangimento ilegal manifesto à liberdade de locomoção.
+  > 2. Caso em que o Magistrado singular se limitou a considerar a quantidade de droga apreendida (10,5 kg de maconha e 356 g de cocaína) para justificar a imposição da prisão preventiva, sem trazer nenhum outro elemento concreto que justificasse a imposição da medida extrema.
+  > 3. Este Superior Tribunal tem entendido que determinadas quantidades de entorpecentes, embora não possam ser consideradas inexpressivas, não autorizam, isoladamente, a conclusão de que a prisão preventiva é a única medida cautelar adequada.
+  > 4. Evidenciada a primariedade da agravada, a inexistência de indícios de que integre organização criminosa ou se dedique a atividades delitivas, além de se tratar de crime cometido sem violência ou grave ameaça à pessoa, mostra-se suficiente a substituição da segregação cautelar por medidas alternativas. Precedente.
+  > 5. Agravo regimental improvido.
+  > (AgRg no HC n. 1.059.725/RS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
+
+## 72. AgRg no HC nº 1082452 / RS (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Fundada suspeita · Busca e apreensão · Justa causa
+- Resumo: A busca pessoal apoiada só na abordagem em local conhecido pelo tráfico, sem elementos objetivos individualizados, não configura fundada suspeita (art. 244 do CPP); prova ilícita, mantida a rejeição da denúncia por falta de justa causa, e desprovido o agravo do MP (por maioria).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1082452.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL EM HABEAS CORPUS. TRÁFICO DE DROGAS. BUSCA PESSOAL SEM FUNDADA SUSPEITA. ABORDAGEM EM LOCAL CONHECIDO POR TRÁFICO. PARÂMETROS SUBJETIVOS. ILICITUDE DA PROVA. AUSÊNCIA DE JUSTA CAUSA. RESTABELECIMENTO DA DECISÃO DE PRIMEIRO GRAU QUE REJEITOU A DENÚNCIA.
+  > 1. A validade da busca pessoal está condicionada à existência de fundadas suspeitas, amparadas em situação fática que denote, diante das peculiaridades e dinâmica dos acontecimentos próprios da diligência policial, clareza e objetividade quanto à posse, por parte do investigado, de objeto que constitua corpo de delito.
+  > 2. No caso, a busca pessoal careceu de fundada suspeita concreta, pois se apoiou em parâmetros subjetivos de abordagem em local conhecido pela prática de tráfico, sem elementos objetivos individualizados, por exemplo, descrição de gestos, condutas ou circunstâncias objetivamente verificáveis.
+  > 3. Reconhecida a ilicitude da prova, impõe-se manter o restabelecimento da decisão de primeiro grau que rejeitou a denúncia por ausência de justa causa.
+  > 4. Agravo regimental improvido.
+  > (AgRg no HC n. 1.082.452/RS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
+
+## 73. REsp nº 2286098 / PA (STJ)
+- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Furto · Dosimetria
+- Resumo: REsp não conhecido por falta de prequestionamento, mas HC de ofício: o repouso noturno (art. 155, § 1º, do CP) não incide no furto qualificado (Tema 1.087/STJ), e premeditação, horário e consequências genéricas, sem motivação concreta, não elevam a pena-base (art. 59); pena reduzida de 4 para 2 anos.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2286098.pdf
+
+## 74. AREsp nº 3427391 / TO (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Estupro de vulnerável · Dosimetria · Violência psicológica contra a mulher
+- Resumo: Culpabilidade lastreada no ambiente doméstico duplica a agravante do art. 61, II, "f", do CP, e consequências genéricas não elevam a pena-base (art. 59); HC de ofício reduziu a pena de 30 anos, 6 meses e 20 dias para 27 anos, 8 meses e 20 dias (AREsp não conhecido; condenação e regime fechado mantidos).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3427391.pdf
+
+## 75. HC nº 1144299 / SP (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Furto · Princípio da insignificância · Cabimento do HC
+- Resumo: Em caráter excepcional, o furto de duas peças de alambrado, de valor não significativo e restituídas à vítima, é materialmente atípico (insignificância), ainda que a regra seja não aplicá-la com reiteração ou valor acima de 10% do salário mínimo; HC não conhecido, ordem concedida de ofício e paciente absolvido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144299.pdf
+
+## 76. AgRg no HC nº 1095772 / SE (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Quebra de sigilo
+- Resumo: A quebra de sigilos bancário e fiscal exige fundamentação concreta sobre a pertinência e a necessidade em relação a cada pessoa atingida, e não pode ser suprida retrospectivamente por dado conhecido só na execução (função de tesoureira); nulidade só quanto à paciente, sem prejuízo de novo pedido fundamentado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1095772.pdf
+
+## 77. HC nº 1144826 / PB (STJ)
+- Decisão monocrática. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Dosimetria
+- Resumo: Natureza da droga (cocaína) sem quantidade expressiva (25,10 g de maconha e 7,10 g de cocaína) não justifica negativar a culpabilidade nem elevar a pena-base (art. 42 da Lei 11.343/2006); pena reduzida de ofício para 8 anos e 9 meses, mantido o regime fechado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144826.pdf
+
+## 78. HC nº 1146154 / MG (STJ)
+- Decisão monocrática. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Estelionato · Dosimetria
+- Resumo: Afastados vetores negativos da pena-base em recurso exclusivo da defesa, a pena-base deve ser reduzida proporcionalmente (Tema 1.214/STJ), mesmo em habeas corpus após o trânsito em julgado; pena reduzida de ofício para 8 anos, 1 mês e 6 dias, mantido o regime fechado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1146154.pdf
+
+## 79. HC nº 1145060 / PI (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Homicídio qualificado · Prisão e medidas cautelares
+- Resumo: Pronúncia e “efetividade do controle estatal” não bastam, sem fatos novos, para acrescentar monitoração eletrônica a cautelares cumpridas por anos (arts. 282, § 5º, e 319, IX, do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145060.pdf
+
+## 80. HC nº 1127760 / SP (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Homicídio qualificado · Dosimetria · Confissão espontânea
+- Resumo: Confissão parcial, acompanhada de versão defensiva, não afasta a atenuante do art. 65, III, "d", do CP (Tema 1.194/STJ), aplicada na fração de 1/12; ordem parcialmente concedida, mantidas a pena-base e as qualificadoras.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1127760.pdf
+
+## 81. HC nº 1140244 / RJ (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Associação para o tráfico · Tráfico de drogas · Prova digital
+- Resumo: O acesso policial aos dados do celular apreendido em flagrante, sem autorização judicial, torna ilícita a prova e os atos dela decorrentes; a ilicitude, porém, não trancou o processo nem afastou a preventiva, mantida por elementos independentes.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1140244.pdf
+
+## 82. HC nº 1123875 / SP (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Confissão espontânea · Dosimetria · Colaboração premiada
+- Resumo: Colaboração do réu essencial para localizar as drogas ocultas enseja a causa de diminuição do art. 41 da Lei 11.343/2006, cumulável com a atenuante da confissão (compensada proporcionalmente com a multirreincidência); pena reduzida para 5 anos, 5 meses e 10 dias.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1123875.pdf
+
+## 83. HC nº 1125545 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Importunação sexual · Dosimetria · Confissão espontânea
+- Resumo: Menoridade relativa (a ressalva da Lei 15.160/2025 não retroage) e confissão usada na condenação são atenuantes obrigatórias, limitadas ao mínimo legal (Súmula 231/STJ); pena reduzida de ofício para 1 ano e 2 meses, mantida a condenação por importunação sexual.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1125545.pdf
+
+## 84. HC nº 1129864 / SP (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Violência doméstica · Perseguição · Prisão e medidas cautelares
+- Resumo: A preventiva mantida na sentença só para "viabilizar a execução da pena", após absolvição pelo crime que a motivou, é ilegal; o tribunal não pode supri-la com fundamentos inéditos em habeas corpus exclusivo da defesa, e o semiaberto é incompatível com a custódia plena; preventiva revogada e substituída por cautelares diversas.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1129864.pdf
+
+## 85. HC nº 1124956 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Roubo · Prisão e medidas cautelares
+- Resumo: Mantida a preventiva, a custódia deve ser compatibilizada com o regime semiaberto fixado na sentença, para não impor ao réu situação mais gravosa; ordem concedida de ofício só nesse ponto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1124956.pdf
+
+## 86. HC nº 1105657 / PA (STJ)
+- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
+- Resumo: Quantidade não expressiva de droga (99 porções de oxi, cerca de 24,5 g, e R$ 50,00) não justifica fração inferior a 2/3 no tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006); pena reduzida de ofício para 1 ano e 8 meses, em regime aberto e com substituição por restritivas.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1105657.pdf
+
+## 87. RHC nº 240665 / BA (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Violência doméstica · Excesso de prazo · Prisão e medidas cautelares
+- Resumo: Preso há quase um ano sem início da instrução, por demora atribuível ao aparato estatal (mais de 3 meses à espera de defensor), o acusado tem a preventiva relaxada por excesso de prazo (art. 129, § 13, do CP); recurso provido, facultadas medidas protetivas e cautelares do art. 319 do CPP.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-240665.pdf
+
+## 88. AgRg no HC nº 1130118 / SP (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
+- Resumo: Quantidade e variedade de drogas, sem prova direta de dedicação estável ao tráfico nem de vínculo com organização criminosa, não afastam o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006) de réu primário e de bons antecedentes; reduzida a pena a 1 ano, 11 meses e 10 dias, em regime semiaberto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1130118.pdf
+
+## 89. HC nº 1138964 / SP (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Dosimetria
+- Resumo: Reincidência específica como único fundamento só justifica aumento superior a 1/6 em casos excepcionais e com fundamentação concreta (Tema 1.172); reduzido o aumento de 1/3 para 1/6, a pena cai de 10 anos para 8 anos e 9 meses, mantido o regime fechado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1138964.pdf
+
+## 90. HC nº 1123916 / CE (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Homicídio qualificado · Associação criminosa · Tribunal do Júri · Pronúncia · Testemunho indireto
+- Resumo: Pronúncia fundada só em elementos do inquérito (confissão extrajudicial retratada) e em testemunho indireto de policial não atinge o standard probatório (arts. 413 e 414 do CPP; Tema 1.260/STJ); impronúncia concedida de ofício, com extensão ao corréu.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1123916.pdf
+
+## 91. HC nº 1146211 / MS (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Organização criminosa · Peculato · Continuidade delitiva · Dosimetria
+- Resumo: O aumento da continuidade delitiva acompanha o número de infrações (de 1/6 para 2 até 2/3 para 7 ou mais); reduzida a fração aplicada ao peculato de cinco crimes (1/2), a pena total cai de 13 anos, 4 meses e 26 dias para 10 anos, 8 meses e 11 dias de reclusão.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1146211.pdf
+
+## 92. HC nº 1110292 / PE (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Estupro · Dosimetria
+- Resumo: O mesmo dado concreto não pode negativar mais de uma circunstância judicial, nem circunstância judicial e causa de aumento, sob pena de bis in idem; afastadas as vetoriais de dois crimes, a pena cai de 24 anos e 9 meses para 23 anos e 3 meses de reclusão, mantido o regime fechado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1110292.pdf
+
+## 93. HC nº 1111302 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Estelionato · Apropriação indébita · Lavagem de dinheiro · Prescrição · Continuidade delitiva · Dosimetria
+- Resumo: A majorante da lavagem (art. 1º, § 4º, da Lei 9.613/1998) não se cumula com a continuidade delitiva quando ambas valoram a mesma reiteração (bis in idem), e a hipótese de ativo virtual não retroage a fatos anteriores à Lei 14.478/2022; afastada a majorante, penas reduzidas e extinta a punibilidade de sete estelionatos por prescrição.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1111302.pdf
+
+## 94. HC nº 1119854 / PR (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Roubo · Dosimetria
+- Resumo: Lei posterior mais gravosa não retroage: a majorante do emprego de arma de fogo do art. 157, § 2º-A, I (2/3, Lei 13.654/2018) não se aplica a roubo de 2017; mantida a arma de fogo pelo § 2º, I, antigo, com aumento único de 1/2 (art. 68, parágrafo único, do CP), a pena cai de 13 anos e 9 meses para 9 anos de reclusão.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1119854.pdf
+
+## 95. HC nº 1128793 / RS (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Lavagem de dinheiro · Organização criminosa · Acesso da defesa às provas · Prova digital
+- Resumo: A seleção do material pela polícia delimita o que sustenta a acusação, mas não o que a defesa pode conhecer: assegurado o acesso à integralidade do material apreendido e dos dados extraídos e analisados, inclusive mídias sem relatório, sob cautelas fixadas pelo juízo, com reabertura do prazo da resposta à acusação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1128793.pdf
+
+## 96. RHC nº 253346 / MG (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Adulteração de sinal identificador de veículo · Prisão e medidas cautelares
+- Resumo: A preventiva exige fundamentação concreta e não se sustenta em gravidade abstrata nem em ação penal anterior encerrada por ANPP; recurso provido para responder solto, sem prejuízo de nova prisão com fundamento concreto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-253346.pdf
+
+## 97. REsp nº 2264263 / SP (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Organização criminosa · Lavagem de dinheiro · Dosimetria · Continuidade delitiva
+- Resumo: A continuidade delitiva (art. 71 do CP) não se cumula com a majorante do art. 1º, § 4º, da Lei 9.613/1998 quando ambas se apoiam nos mesmos fatos de lavagem, prevalecendo a majorante; penas a redimensionar, mantida a condenação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2264263.pdf
+
+## 98. REsp nº 2304992 / SP (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Adulteração de sinal identificador de veículo · Dosimetria
+- Resumo: Prisão em flagrante por fato posterior, em outro processo ainda sem desfecho, não é fundamento idôneo para negar a substituição da pena por restritivas de direitos (art. 44 do CP); recurso provido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2304992.pdf
+
+## 99. REsp nº 2296586 / PA (STJ)
+- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Furto
+- Resumo: O furto não se consuma quando o agente é detido ainda no interior do estabelecimento, antes de o bem sair da esfera de vigilância da vítima: falta a inversão da posse (arts. 14, II, e 155 do CP; distinguishing do Tema 934/STJ); tentativa reconhecida, pena de 8 meses.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2296586.pdf
+
+## 100. RHC nº 253096 / SC (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: Ainda que fundada em reiteração delitiva (reincidência específica), a preventiva por tráfico pode ser substituída por cautelares do art. 319 do CPP quando a conduta é de baixa gravidade (16 g de maconha), sem violência ou grave ameaça e sem envolvimento atual com grupo criminoso; recurso parcialmente provido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-253096.pdf
+
+## 101. REsp nº 2297484 / RS (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Violência doméstica · Dosimetria
+- Resumo: Na lesão corporal qualificada do art. 129, § 13, do CP, a agravante do art. 61, II, "f", não incide, sob pena de bis in idem; o Tema 1.197/STJ (paradigma do § 9º) não se aplica por distinguishing; recurso do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2297484.pdf
+
+## 102. HC nº 1144176 / RS (STJ)
+- Decisão monocrática. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
+- Resumo: Apreensão de 79 g de maconha e uma muda não justifica a fração mínima do tráfico privilegiado, mas balança, máquina de cartão e dinheiro afastam os 2/3; fixada a fração de 1/2, mantidos o semiaberto e a vedação de restritivas.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144176.pdf
+
+## 103. HC nº 1121085 / RS (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: Faltas e atrasos ao trabalho externo sempre justificados e ligados a doença afastam o dolo e não configuram falta grave, mesmo sem atestado médico oficial; restabelecida a decisão do juízo da execução que acolheu a justificativa.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1121085.pdf
+
+## 104. HC nº 1145845 / SP (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: A preventiva exige necessidade concreta (CPP, art. 312); posse de 379,93 g de maconha e fuga na abordagem, em réu primário com emprego lícito, não a justificam; substituída por cautelares.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145845.pdf
+
+## 105. HC nº 1144786 / SP (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Prisão e medidas cautelares
+- Resumo: A preventiva decretada na sentença contra quem respondeu solto, sob cautelares sem descumprimento, exige fato novo ou concreto (CPP, arts. 312 e 387, § 1º); indício genérico de fuga e falta de emprego e residência fixos não bastam. Revogada, com cautelares.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144786.pdf
+
+## 106. HC nº 1089009 / PA (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Lesão corporal grave · Confissão espontânea · Dosimetria
+- Resumo: A confissão qualificada (art. 65, III, d, do CP), com alegação de legítima defesa, é atenuante; HC não conhecido, mas ordem concedida de ofício e pena reduzida em 1/6, mantidos regime aberto e restritivas.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1089009.pdf
+
+## 107. RHC nº 253516 / BA (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Fátima Maranhão (TJPB). Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Furto · Prisão e medidas cautelares
+- Resumo: Os arts. 312 e 315 do CPP exigem risco cautelar contemporâneo; condenação anterior, sem fatos novos, não sustenta preventiva decretada só na sentença contra réu que respondeu solto; cautelares diversas substituem a prisão.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-253516.pdf
+
+## 108. AgRg no HC nº 1135442 / RJ (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Associação para o tráfico
+- Resumo: O art. 35 da Lei 11.343/2006 exige vínculo estável e permanente demonstrado por elementos concretos; absolvição da associação concedida de ofício.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1135442.pdf
+
+## 109. HC nº 1138744 / SP (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Roubo · Dosimetria
+- Resumo: O simulacro é inerente à grave ameaça do roubo e não eleva pena-base nem regime; a reincidência específica, sem fundamentação excepcional, não passa de 1/6 (Tema 1.172/STJ); ordem de ofício reduz as penas e fixa o semiaberto para um paciente, mantido o fechado ao outro.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1138744.pdf
+
+## 110. HC nº 1099186 / PB (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Receptação · Dosimetria
+- Resumo: A culpabilidade não se eleva pela ciência da origem ilícita (elementar da receptação, art. 180, caput, do CP), pela natureza pública do bem nem por prejuízo desmentido pela recuperação do equipamento; pena-base ao mínimo de ofício, mantidos o regime aberto e a substituição.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1099186.pdf
+
+## 111. HC nº 1108037 / PB (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Homicídio qualificado · Dosimetria
+- Resumo: Conduta social e personalidade não podem ser negativadas com o rótulo genérico de "índole violenta", extraído das declarações da vítima e do próprio crime, quando esses mesmos fatos já foram tidos por inidôneos para a culpabilidade e os motivos; HC não conhecido, ordem de ofício para reduzir a pena a 8 anos e fixar o semiaberto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1108037.pdf
+
+## 112. HC nº 1146104 / SP (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Revisão criminal · Cabimento do HC · Roubo
+- Resumo: A rejeição liminar de revisão criminal, mantida em agravo interno sem enfrentar especificamente as teses defensivas, é negativa de prestação jurisdicional; HC não conhecido, ordem de ofício para anular o acórdão e determinar novo exame fundamentado, sem antecipar o mérito.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1146104.pdf
+
+## 113. HC nº 1107912 / SP (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Dosimetria
+- Resumo: A reincidência específica como único fundamento só justifica aumento superior a 1/6 em caso excepcional e com fundamentação concreta detalhada (Tema 1.172/STJ, aplicado, não fixado aqui); HC não conhecido, ordem de ofício para reduzir a agravante a 1/6, mantido o regime fechado e afastada a tese de bis in idem.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1107912.pdf
+
+## 114. HC nº 1092218 / RJ (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Homicídio qualificado · Dosimetria
+- Resumo: O mesmo fato (entrada na casa da vítima de madrugada) não pode negativar as circunstâncias do crime e ainda agravar pela qualificadora do recurso que dificultou a defesa (bis in idem); HC não conhecido, ordem de ofício só para afastar essa vetorial e reduzir a pena a 32 anos, mantidas culpabilidade, consequências e regime fechado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1092218.pdf
+
+## 115. HC nº 1146332 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Roubo · Corrupção de menores
+- Resumo: Roubo e corrupção de menores praticados numa só abordagem, sem desígnios autônomos demonstrados, configuram concurso formal próprio (art. 70, 1ª parte, do CP), e não material; mesmo havendo desígnios autônomos, seria formal impróprio. HC não conhecido, ordem de ofício para reduzir a pena a 7 anos, 6 meses e 21 dias.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1146332.pdf
+
+## 116. HC nº 1122159 / ES (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Homicídio qualificado · Dosimetria
+- Resumo: A elevação da pena-base por circunstância desfavorável acima de 1/8 do intervalo da pena (ou 1/6 da mínima) exige fundamentação concreta e específica; HC não conhecido, ordem de ofício para fixar as penas-base em 16 anos e 6 meses, mantidas as valorações negativas, com extensão ao corréu.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1122159.pdf
+
+## 117. HC nº 1144253 / MS (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Revisão criminal · Cabimento do HC · Falsidade ideológica · Corrupção passiva
+- Resumo: O tribunal que não conhece da revisão criminal sem apreciar o pedido incorre em negativa de prestação jurisdicional; HC indeferido liminarmente, ordem de ofício para que o TJMS aprecie o mérito da revisão.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144253.pdf
+
+## 118. HC nº 1146251 / SP (STJ)
+- Decisão monocrática (liminar). Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: A preventiva não pode ser decretada de ofício pelo juiz quando o Ministério Público pediu só medidas cautelares diversas (arts. 311 e 282, § 4º, do CPP); liminar para revogar a prisão, cabendo ao juiz de origem fixar cautelares.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1146251.pdf
+
+## 119. HC nº 1144246 / MG (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Corrupção passiva · Continuidade delitiva · Dosimetria
+- Resumo: A continuidade delitiva específica do art. 71, parágrafo único, do CP exige violência ou grave ameaça à pessoa e não alcança a corrupção passiva; ordem concedida em parte para aplicar a continuidade comum, refazer a dosimetria com fundamento concreto e suspender a execução até lá.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144246.pdf
+
+## 120. HC nº 1136599 / RJ (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Receptação  ·  Adulteração de sinal identificador de veículo  ·  Prisão e medidas cautelares
+- Resumo: O risco de reiteração extraído de processo em andamento, embora fundamento idôneo, não basta em juízo de proporcionalidade para manter a preventiva quando o delito não envolve violência ou grave ameaça e há cautelares suficientes; ordem concedida para substituí-la por cautelares, inclusive monitoração eletrônica.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1136599.pdf
+
+## 121. HC nº 1131916 / MG (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Adulteração de sinal identificador de veículo  ·  Embriaguez ao volante  ·  Prisão e medidas cautelares
+- Resumo: O risco de reiteração deduzido de condenação anterior (reincidência), embora fundamento idôneo, não basta em juízo de proporcionalidade para manter a preventiva quando os delitos não envolvem violência ou grave ameaça à pessoa e há cautelares suficientes; ordem concedida para substituir a prisão, com monitoração eletrônica.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1131916.pdf
+
+## 122. HC nº 1141692 / BA (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Homicídio qualificado · Prisão e medidas cautelares
+- Resumo: A prisão domiciliar da mãe de criança menor de 12 anos (CPP, art. 318, V) existe em favor da criança e não pode ser negada porque há outros cuidadores nem pela gravidade da imputação, mesmo de crime com violência, sem demonstração individualizada de risco aos filhos; ordem concedida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1141692.pdf
+
+## 123. HC nº 1145806 / SP (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: Preventiva por tráfico de 97 g de maconha, sem violência, é desproporcional mesmo com reincidência específica e decreto fundamentado, bastando cautelares do art. 319 do CPP; ordem parcial (nulidade da busca não conhecida).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145806.pdf
+
+## 124. HC nº 1145873 / PI (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: A preventiva por tráfico de 2,6 g, sem violência e com antecedentes também sem violência, é desproporcional, bastando cautelares do art. 319 do CPP, mesmo reconhecido o periculum libertatis e afastada a tese de decretação de ofício; ordem para substituir.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145873.pdf
+
+## 125. HC nº 1140654 / MG (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Estelionato · Dosimetria · Cabimento do HC
+- Resumo: A reincidência exige trânsito em julgado da condenação anterior antes do novo crime (art. 63 do CP); HC não conhecido (sucedâneo de revisão criminal), mas ordem de ofício para afastá-la, reduzir a pena e fixar o semiaberto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1140654.pdf
+
+## 126. HC nº 1098965 / SP (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: A Lei 14.843/2024 (exame criminológico obrigatório) não alcança crime anterior à sua vigência, e gravidade abstrata e pena longa não bastam para negar progressão a quem tem bom comportamento e requisito temporal cumprido; ordem para restabelecer o semiaberto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1098965.pdf
+
+## 127. HC nº 1146228 / PR (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: Comutações anteriores não impedem, por si sós, nova comutação pelo Decreto 8.380/2014 (art. 3º lido com o art. 2º, § 2º); ordem para o juízo da execução reexaminar o pedido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1146228.pdf
+
+## 128. HC nº 1139423 / BA (STJ)
+- Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Organização criminosa · Lavagem de dinheiro · Prisão e medidas cautelares
+- Resumo: A mãe de criança menor de 12 anos, acusada de crime sem violência ou grave ameaça nem contra o filho, tem direito à domiciliar no lugar da preventiva (art. 318-A do CPP), ainda que apontada em núcleo financeiro de organização criminosa; ordem concedida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1139423.pdf
+
+## 129. HC nº 1145298 / PA (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Furto · Prisão e medidas cautelares
+- Resumo: É flagrantemente desproporcional a preventiva por furto simples de alimentos (5 pacotes de charque), sem violência, apoiada em uma anotação anterior por furto ainda sem condenação, bastando cautelares; HC não conhecido, ordem de ofício para restabelecer a liberdade provisória.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145298.pdf
+
+## 130. HC nº 1132856 / PR (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Dosimetria
+- Resumo: Droga em quantidade ínfima (4,7 g de cocaína) não autoriza elevar a pena-base pelo art. 42 da Lei 11.343/2006, nem pela natureza (Tema 1.262/STJ); HC não conhecido, ordem de ofício para reduzir a pena do tráfico (total 14a6m27d, regime fechado mantido).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1132856.pdf
+
+## 131. HC nº 1134095 / PE (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: A prisão por novo crime cometido durante o livramento condicional não desloca a data-base dos benefícios da execução (Tema 1.006/STJ; art. 88 do CP e art. 142 da LEP); HC não conhecido, ordem de ofício para refazer o cálculo.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1134095.pdf
+
+## 132. HC nº 1145618 / SP (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Roubo · Dosimetria
+- Resumo: Reincidência específica, sem fundamentação concreta, não justifica fração superior a 1/6 (Tema 1.172/STJ), e o mero número de majorantes não autoriza aumento acima do mínimo (Súmula 443/STJ); HC não conhecido, ordem de ofício, pena refeita para 7a3m3d.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145618.pdf
+
+## 133. RHC nº 253657 / BA (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: A sentença condenatória proferida mais de dois anos depois da liberdade provisória não justifica, sem fato contemporâneo, decretar preventiva; recurso provido para restabelecer liberdade com cautelares.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-253657.pdf
+
+## 134. RHC nº 235783 / MT (STJ)
+- Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Organização criminosa · Falsidade ideológica · Crimes contra a ordem tributária · Prisão e medidas cautelares
+- Resumo: A prisão mantida só pelo não pagamento de fiança é desproporcional quando outras cautelares do art. 319 bastam; recurso provido para aguardar em liberdade, sem pagamento prévio da fiança.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-235783.pdf
+
+## 135. RHC nº 250239 / RJ (STJ)
+- Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: Sem elementos concretos de risco de fuga, reiteração ou obstrução, a prisão preventiva é desproporcional para réu primário e cautelares bastam; recurso provido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-250239.pdf
+
+## 136. RHC nº 253163 / MG (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Ameaça · Falsa identidade · Vias de fato · Violência doméstica · Prisão e medidas cautelares
+- Resumo: Em crimes de pena máxima somada até 4 anos, a preventiva do art. 313, III, do CPP, em regra, exige descumprimento prévio de medida protetiva; prisão revogada, com cautelares e medidas protetivas.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-253163.pdf
+
+## 137. RHC nº 253214 / CE (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Organização criminosa · Prisão e medidas cautelares
+- Resumo: A mera falta de sala de Estado-Maior não impõe prisão domiciliar ao advogado, mas a acomodação deve ser condigna; recurso parcialmente provido para o juízo verificar a cela em 15 dias, com transferência ou, sem vaga, domiciliar se inadequada, mantida a preventiva.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-253214.pdf
+
+## 138. HC nº 1144936 / MG (STJ)
+- Decisão monocrática (liminar). Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: A negativa de comutação baseada só na "Linha do Tempo" do SEEU exige memória de cálculo e critérios explícitos, sendo vedada a segmentação das penas da mesma execução; ordem concedida em parte, liminarmente, para novo exame fundamentado (Decreto 11.846/2023).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144936.pdf
+
+## 139. HC nº 1115852 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: A restrição do art. 1º, § 3º, I, do Decreto 12.338/2024 exige liderança ou participação relevante em facção, provada por elementos objetivos; registro genérico de "envolvimento" e faltas graves anteriores ao período do art. 6º não bastam para negar a comutação; HC não conhecido, ordem concedida de ofício para novo exame pelo juízo da execução.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1115852.pdf
+
+## 140. HC nº 1124294 / ES (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Estupro · Lesão corporal grave · Execução penal
+- Resumo: A medida de segurança não pode ultrapassar a pena máxima abstrata do delito, ainda que persista periculosidade; ordem declarou extinta a medida, sem impedir continuidade do tratamento na rede pública de saúde.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1124294.pdf
+
+## 141. HC nº 1145031 / ES (STJ)
+- Decisão monocrática (liminar). Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Cannabis medicinal
+- Resumo: O cultivo de Cannabis para fins medicinais pode ser protegido por salvo-conduto quando laudos médicos e laudo agronômico comprovam a necessidade; ordem concedida liminarmente para até 116 plantas e 232 sementes por ano, enquanto durar o tratamento, vedada a comercialização.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145031.pdf
+
+## 142. HC nº 1145604 / RS (STJ)
+- Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: Na execução de penas unificadas de reclusão, vale a ordem cronológica das condenações e não a gravidade da pena, hedionda ou comum (art. 76 do CP é irrelevante); HC não conhecido, ordem concedida de ofício para o juízo da execução reexaminar indulto/comutação (Decreto 12.790/2025).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145604.pdf
+
+## 143. HC nº 1146100 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Execução penal
+- Resumo: A Lei 14.843/2024 (exame criminológico obrigatório) não retroage a fatos anteriores, e reincidência, gravidade abstrata e saldo de pena não justificam o exame; ordem de ofício determinou nova análise da progressão, sem o exame.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1146100.pdf
+
+## 144. HC nº 1146629 / RJ (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Extorsão · Associação criminosa · Execução penal
+- Resumo: Gravidade abstrata e longa pena não bastam para cassar progressão ao aberto ou livramento condicional; ordem de ofício restabeleceu ambos os benefícios.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1146629.pdf
+
+## 145. AREsp nº 3047366 / MG (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Receptação · Adulteração de sinal identificador de veículo · Dosimetria
+- Resumo: Em apelação exclusiva da defesa, o tribunal não pode elevar a multa do tráfico, ainda que reduza a reclusão (art. 617 do CPP); agravo não conhecido, ordem de ofício só para restabelecer 689 dias-multa, mantida a pena de 14 anos em regime fechado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3047366.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. TRÁFICO DE DROGAS, ASSOCIAÇÃO PARA O TRÁFICO, RECEPTAÇÃO E ADULTERAÇÃO DE SINAL IDENTIFICADOR DE VEÍCULO AUTOMOTOR. SÍTIO DO CASAL UTILIZADO COMO LABORATÓRIO CLANDESTINO. APREENSÃO DE MAIS DE 1,8KG DE ENTORPECENTES. ÓBICE DA SÚMULA N. 7/STJ IMPUGNADO DE FORMA GENÉRICA. ALEGAÇÃO DE MERA REVALORAÇÃO SEM INDICAÇÃO DE PREMISSAS FÁTICAS INCONTROVERSAS. INCIDÊNCIA DA SÚMULA N. 182/STJ. PETIÇÃO AVULSA DE AGRAVANTE ESTRANGEIRA. ARGUIDA NULIDADE POR AUSÊNCIA DE NOTIFICAÇÃO CONSULAR. MATÉRIA INÉDITA NAS INSTÂNCIAS ORDINÁRIAS E NO RECURSO ESPECIAL. PEDIDO DA INTERESSADA EXIGIDO PELO ART. 36 DA CONVENÇÃO DE VIENA SOBRE RELAÇÕES CONSULARES. PREJUÍZO NÃO DEMONSTRADO. APELAÇÃO EXCLUSIVA DA DEFESA. SANÇÃO PECUNIÁRIA DO TRÁFICO ELEVADA DE 689 PARA 700 DIAS-MULTA. REFORMATIO IN PEJUS VEDADA PELO ART. 617 DO CPP. NÃO CONHECIMENTO. ORDEM CONCEDIDA DE OFÍCIO.
+  > I. Caso em exame
+  > 1. Agravo em recurso especial interposto pelos réus contra decisão que inadmitiu o recurso especial pela incidência da Súmula n. 7/STJ. Os agravantes, casal que mantinha laboratório de preparo de drogas em sítio no Município de Coração de Jesus/MG, foram condenados pelos crimes de tráfico de drogas, associação para o tráfico, receptação e adulteração de sinal identificador de veículo automotor. A sentença fixou a pena de cada um em 16 (dezesseis) anos, 7 (sete) meses e 15 (quinze) dias de reclusão e 1.496 (mil quatrocentos e noventa e seis) dias-multa. Em apelação exclusiva da defesa, o Tribunal de origem redimensionou-a para 14 (quatorze) anos de reclusão e 1.420 (mil quatrocentos e vinte) dias-multa.
+  > 2. Depois da interposição do agravo, a agravante, de nacionalidade tcheca, requereu a declaração de nulidade do processo por ausência de notificação consular e a expedição de alvará de soltura.
+  > II. Questão em discussão
+  > 3. A questão em discussão consiste em saber se (i) o agravo impugnou especificamente o fundamento da decisão de inadmissão; (ii) a ausência de notificação consular, alegada em petição avulsa, acarreta a nulidade do processo; e (iii) há ilegalidade flagrante que autorize a concessão de habeas corpus de ofício.
+  > III. Razões de decidir
+  > 4. Não se conhece do agravo que deixa de impugnar especificamente todos os fundamentos da decisão de inadmissão (art. 932, III, do CPC; art. 253, parágrafo único, I, do RISTJ; Súmula n. 182/STJ). A impugnação da Súmula n. 7/STJ exige a demonstração, tese a tese, de que a solução prescinde do reexame de provas, com a indicação das premissas fáticas incontroversas do acórdão recorrido.
+  > 5. O agravo limitou-se a afirmar que as teses do recurso especial seriam jurídicas e buscariam apenas o enquadramento jurídico dos fatos, sem relacionar esse argumento a nenhuma premissa fática do acórdão recorrido.
+  > 6. A nulidade por ausência de notificação consular não foi suscitada nas instâncias ordinárias nem no recurso especial, e o prequestionamento é exigido mesmo nas matérias de ordem pública. Tampouco há ilegalidade flagrante. O art. 36, 1, "b", da Convenção de Viena sobre Relações Consulares condiciona a comunicação à repartição consular ao pedido do interessado, que não consta dos autos. A agravante esteve assistida por advogado e por intérprete, sem demonstração de prejuízo (art. 563 do CPP).
+  > 7. Em apelação exclusiva da defesa, o Tribunal de origem reduziu a pena privativa de liberdade do crime de tráfico de drogas, mas elevou a multa desse crime de 689 (seiscentos e oitenta e nove) para 700 (setecentos) dias-multa. O agravamento viola o art. 617 do CPP e não se compensa com a redução da multa de outro crime, pois, no concurso material, as penas de cada delito são aplicadas isoladamente.
+  > IV. Dispositivo
+  > 8. Agravo em recurso especial não conhecido. Ordem concedida de ofício. Pedido de declaração de nulidade e de expedição de alvará de soltura indeferido.
+  > (AREsp n. 3.047.366/MG, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
+
+## 146. AREsp nº 2598964 / RS (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Dosimetria
+- Resumo: Anulada a sentença em recurso exclusivo da defesa e transitada em julgado para a acusação, o novo julgamento não pode dar peso maior ao mesmo fato em cada fase da dosimetria (art. 617 do CPP); pena-base reduzida, mantida a condenação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2598964.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. ATENTADO VIOLENTO AO PUDOR TENTADO. VÍTIMA COLOCADA À FORÇA EM VEÍCULO E SEGURADA PELO CORRÉU. ARGUIDA ILEGITIMIDADE DO MINISTÉRIO PÚBLICO. VIOLÊNCIA REAL. AÇÃO PENAL PÚBLICA INCONDICIONADA NOS TERMOS DA SÚMULA N. 608/STF. HIPOSSUFICIÊNCIA DA OFENDIDA AFERIDA PELAS PROVAS. SUPOSTA OMISSÃO QUANTO A PRECEDENTES NÃO VINCULANTES. PEDIDO DE DESCLASSIFICAÇÃO PARA IMPORTUNAÇÃO SEXUAL. TIPO SUBSIDIÁRIO DO ART. 215-A DO CP INAPLICÁVEL AO ATO LIBIDINOSO MEDIANTE CONSTRANGIMENTO FÍSICO. CONCURSO DE AGENTES COMO CIRCUNSTÂNCIA JUDICIAL NEGATIVA. FUNDAMENTO CONCRETO. SENTENÇA ANULADA EM RECURSO EXCLUSIVO DA DEFESA. PENA-BASE ELEVADA NO NOVO JULGAMENTO PELO MESMO FATO. REFORMATIO IN PEJUS INDIRETA CONFIGURADA. PARCIAL PROVIMENTO.
+  > I. Caso em exame
+  > 1. Agravo em recurso especial interposto pelo réu contra decisão que inadmitiu o recurso especial fundado no art. 105, III, "a", da Constituição Federal. O agravante foi condenado como incurso no art. 214 do Código Penal, na redação anterior à Lei n. 12.015/2009, c/c o art. 14, II, do mesmo Código, porque, em 9/7/2005, com o corréu, forçou a vítima a ingressar em seu veículo e, enquanto o comparsa a segurava, passou-lhe as mãos por todo o corpo e tentou despi-la, ação que somente cessou com a chegada da polícia.
+  > 2. A primeira sentença, que o condenara pelo crime consumado à pena de 6 (seis) anos e 6 (seis) meses de reclusão, com a pena-base elevada em 6 (seis) meses pelo concurso de agentes, foi anulada no julgamento de apelação exclusiva da defesa e transitou em julgado para a acusação. A nova sentença fixou a pena de 2 (dois) anos e 4 (quatro) meses de reclusão, a partir do mínimo legal equivocado de 2 (dois) anos, e o Tribunal de origem, ao prover a apelação do Ministério Público, fixou a pena-base em 8 (oito) anos pelo concurso de agentes e a pena definitiva em 5 (cinco) anos e 4 (quatro) meses de reclusão, em regime semiaberto.
+  > II. Questão em discussão
+  > 3. A questão em discussão consiste em saber se (i) o Ministério Público tinha legitimidade para a ação penal; (ii) o acórdão deixou de enfrentar precedentes invocados pela defesa e se a conduta deve ser desclassificada para o crime do art. 215-A do Código Penal; (iii) o concurso de agentes autoriza a valoração negativa da culpabilidade; e (iv) o novo julgamento podia fixar a pena-base acima daquela estabelecida na sentença anulada em recurso exclusivo da defesa.
+  > III. Razões de decidir
+  > 4. A violência real empregada contra a vítima, fixada pelas instâncias ordinárias, torna pública incondicionada a ação penal por atentado violento ao pudor praticado antes da Lei n. 12.015/2009 (Súmula n. 608/STF), o que basta para afirmar a legitimidade do Ministério Público. Ademais, a hipossuficiência da ofendida foi aferida a partir de elementos concretos, e sua revisão exigiria o reexame de provas (Súmula n. 7/STJ).
+  > 5. O Tribunal de origem afastou a desclassificação de forma fundamentada no julgamento dos embargos de declaração, e o dever de demonstrar distinção ou superação alcança somente os precedentes vinculantes. Os julgados invocados pela defesa, ademais, tratam de ato libidinoso praticado sem violência ou grave ameaça.
+  > 6. O crime de importunação sexual é subsidiário e pressupõe ato libidinoso sem violência ou grave ameaça. Colocada a vítima à força no veículo e segurada pelo corréu enquanto o agravante a tocava, a conduta não se amolda ao art. 215-A do Código Penal.
+  > 7. A atuação conjunta, em que o corréu imobilizava a vítima enquanto o agravante praticava os atos libidinosos, é dado concreto que eleva a reprovação da conduta e autoriza a valoração negativa da culpabilidade.
+  > 8. Anulada a sentença em recurso exclusivo da defesa e transitada em julgado para a acusação, a pena nela fixada limita o novo julgamento em cada fase da dosimetria, ainda que a pena final resulte inferior, e o recurso do Ministério Público contra a nova sentença não supera esse limite. O deslocamento do concurso de agentes das circunstâncias do crime para a culpabilidade não agrava a situação do réu, nos termos do Tema n. 1.214/STJ, mas o aumento de 2 (dois) anos atribuído ao mesmo fato excede os 6 (seis) meses da sentença anulada. Pena-base reduzida para 6 (seis) anos e 6 (seis) meses e pena definitiva, com a fração de 1/3 da tentativa, redimensionada para 4 (quatro) anos e 4 (quatro) meses de reclusão, mantido o regime semiaberto. Ficam prejudicadas as teses de reformatio in pejus direta e de desproporção do aumento.
+  > 9. Para a pena redimensionada, o prazo prescricional é de 12 (doze) anos (art. 109, III, do Código Penal). Entre o recebimento da denúncia e a publicação da sentença, descontada a suspensão do art. 366 do Código de Processo Penal, decorreram 11 (onze) anos, 6 (seis) meses e 21 (vinte e um) dias, e o acórdão condenatório interrompeu o prazo, sem que tenha havido prescrição.
+  > IV. Dispositivo
+  > 10. Agravo conhecido para dar parcial provimento ao recurso especial.
+  > (AREsp n. 2.598.964/RS, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
+
+## 147. AREsp nº 3388565 / CE (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Roubo · Reconhecimento de pessoa
+- Resumo: Reconhecimento realizado em desconformidade com o art. 226 do CPP, sem prova independente de autoria, não sustenta condenação; réu absolvido, com extensão ao corréu.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3388565.pdf
+
+## 148. AREsp nº 3228331 / MG (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
+- Resumo: Condenação do júri apoiada só em testemunhos indiretos ("ouvir dizer") e em relatórios do inquérito, sem prova judicializada de autoria, não se sustenta; processo anulado desde a pronúncia e réu despronunciado (arts. 155 e 414 do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3228331.pdf
+
+## 149. AgRg no AgRg no AREsp nº 3035331 / AL (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Disparo de arma de fogo · Testemunho indireto
+- Resumo: Depoimento de policial que só repete o que populares não ouvidos em juízo lhe disseram é testemunho indireto e não sustenta condenação (art. 155 do CPP), e a apreensão da arma no local indicado prova só a materialidade; agravo do MP desprovido, mantida a absolvição.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3035331.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. DISPARO DE ARMA DE FOGO. AUTORIA ATRIBUÍDA AO RÉU POR POPULARES NÃO OUVIDOS EM JUÍZO. ÚNICA TESTEMUNHA JUDICIAL SEM CONHECIMENTO DIRETO DOS FATOS. REVALORAÇÃO JURÍDICA DE PREMISSAS FIXADAS NO ACÓRDÃO. SÚMULA N. 7/STJ AFASTADA. TESTEMUNHO INDIRETO INSUFICIENTE PARA A CONDENAÇÃO. VIOLAÇÃO DO ART. 155 DO CPP. PRETENSA CORROBORAÇÃO PELA APREENSÃO DO ARTEFATO NO LOCAL INDICADO. ELEMENTO QUE CONFIRMA APENAS A MATERIALIDADE MAS NÃO A AUTORIA. DESPROVIMENTO.
+  > I. Caso em exame
+  > 1. Agravo regimental interposto pelo Ministério Público estadual contra decisão que, em juízo de reconsideração, conheceu do agravo e deu provimento ao recurso especial para absolver o réu da imputação do art. 15 da Lei n. 10.826/2003. O réu havia sido condenado à pena de 3 (três) anos de reclusão, em regime inicial aberto, substituída por duas restritivas de direitos. Segundo o acórdão recorrido, a única testemunha ouvida em juízo foi a policial que atendeu à ocorrência. Ela não presenciou o disparo e encontrou o réu já sem a arma. Soube por pessoas presentes no local onde estaria o artefato e quem teria efetuado o disparo.
+  > 2. O agravante sustenta que a apreensão da arma no ponto indicado pelas testemunhas corroboraria os depoimentos policiais e constituiria indício de autoria, nos termos do art. 239 do CPP. Afirma, ainda, que a versão exculpatória do réu permaneceu isolada.
+  > II. Questão em discussão
+  > 3. A questão em discussão consiste em saber se o depoimento judicial de policial que apenas reproduz o relato de populares não ouvidos em juízo, somado à apreensão da arma no local por eles indicado, basta à condenação diante do art. 155 do CPP.
+  > III. Razões de decidir
+  > 4. A suficiência, para a condenação, do quadro probatório descrito no próprio acórdão é questão de direito. Resolve-se pela revaloração jurídica de fatos incontroversos, sem incidência da Súmula n. 7/STJ.
+  > 5. O testemunho indireto não supre a exigência de prova produzida em contraditório judicial, porque priva a defesa do confronto com a fonte da informação. A Terceira Seção, no Tema n. 1.260/STJ, firmou que ele não basta, isoladamente, sequer para a pronúncia. Com maior razão, não sustenta a condenação.
+  > 6. A apreensão da arma no local indicado pelos populares confirma a materialidade, mas não revela quem efetuou o disparo. O vínculo entre o réu e o artefato depende do mesmo relato indireto, que a apreensão não corrobora de forma autônoma.
+  > 7. O réu foi revel e não foi interrogado em juízo. A ausência de versão defensiva não supre a inexistência de prova judicial da autoria, cujo ônus é da acusação.
+  > IV. Dispositivo
+  > 8. Agravo regimental desprovido.
+  > (AgRg no AgRg no AREsp n. 3.035.331/AL, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
+
+## 150. AgRg no AREsp nº 3043517 / GO (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Estupro de vulnerável · Prescrição
+- Resumo: Citação por edital ordenada de plano, sem diligências para localizar o réu, é nula, e a suspensão do prazo prescricional (art. 366 do CPP) nela apoiada perde a base legal, sem convalidação pelo comparecimento posterior; agravo do MP desprovido, mantida a prescrição.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3043517.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. ESTUPRO DE VULNERÁVEL E ATENTADO VIOLENTO AO PUDOR. CRIMES SUPOSTAMENTE PRATICADOS CONTRA DUAS FILHAS. EDITAL EXPEDIDO NO RECEBIMENTO DA DENÚNCIA. UMA ÚNICA DILIGÊNCIA PRÉVIA NA FASE INQUISITORIAL. NULIDADE E PRESCRIÇÃO RECONHECIDAS PELO TRIBUNAL ESTADUAL. ALEGADA VIOLAÇÃO DO ART. 619 DO CPP. FUNDAMENTO SUFICIENTE ADOTADO NA ORIGEM. PRETENSA VALIDADE DA CITAÇÃO FICTA. FUGA NÃO DEMONSTRADA SEGUNDO AS INSTÂNCIAS ORDINÁRIAS. REVISÃO QUE EXIGE REEXAME DE PROVAS VEDADO PELA SÚMULA N. 7/STJ. ACÓRDÃO ALINHADO À JURISPRUDÊNCIA DO STJ NOS TERMOS DA SÚMULA N. 83/STJ. ARGUIDA AUSÊNCIA DE PREJUÍZO. SUSPENSÃO DO PRAZO PRESCRICIONAL APOIADA EM ATO NULO. COMPARECIMENTO POSTERIOR DO ACUSADO QUE NÃO A CONVALIDA. DESPROVIMENTO.
+  > I. Caso em exame
+  > 1. Agravo regimental interposto pelo Ministério Público contra decisão que conheceu do agravo para conhecer em parte do recurso especial e, nessa extensão, negar-lhe provimento. O Tribunal de origem anulou a citação por edital de réu condenado a 17 (dezessete) anos e 6 (seis) meses de reclusão por estupros de vulnerável e atentados violentos ao pudor praticados contra duas filhas. Afastou a suspensão do prazo prescricional e declarou extinta a punibilidade pela prescrição retroativa.
+  > 2. O edital foi ordenado no recebimento da denúncia, em 22/8/2003, precedido de uma única diligência na fase inquisitorial. O réu foi preso em 14/5/2022 e sentenciado em 24/9/2024. O agravante sustenta que a pretensão se limita à revaloração das premissas do acórdão. Aponta omissão sobre o saneamento do vício pelo comparecimento do réu e nega que a suspensão do art. 366 do CPP possa caracterizar prejuízo.
+  > II. Questão em discussão
+  > 3. Há três questões em discussão: (i) saber se a tese de validade da citação por edital pode ser examinada sem reexame de provas e se o acórdão recorrido diverge da jurisprudência do STJ; (ii) saber se o acórdão dos embargos de declaração incorreu em omissão; e (iii) saber se a suspensão do prazo prescricional decorrente de edital nulo configura prejuízo, apesar do comparecimento posterior do réu.
+  > III. Razões de decidir
+  > 4. O Tribunal de origem assentou que houve uma única diligência na fase inquisitorial, que o edital foi expedido de plano no recebimento da denúncia e que a fuga não ficou demonstrada. Afirmar que a certidão policial bastava e que os elementos contrários não merecem crédito exige atribuir às provas peso diverso. Incide a Súmula n. 7/STJ.
+  > 5. A partir dessas premissas, o acórdão está alinhado à orientação do STJ de que a condição de foragido não se presume por uma única tentativa frustrada de localização. Os precedentes invocados pelo agravante pressupõem acusado foragido ou ausência de endereço nos autos. Incide a Súmula n. 83/STJ.
+  > 6. A tese de atendimento dos requisitos do art. 365 do CPP não guarda pertinência com o fundamento do acórdão, que não reconheceu vício formal do edital. Aplica-se a Súmula n. 284/STF.
+  > 7. Não há omissão. O acórdão adotou fundamento suficiente: a ausência de qualquer diligência após a denúncia. Ao situar o prejuízo na suspensão do prazo prescricional, respondeu à tese de saneamento pelo comparecimento do réu.
+  > 8. A suspensão do processo e do prazo prescricional é efeito do edital válido. Anulado o edital, a suspensão nele apoiada perde a base legal. O prejuízo concreto consiste na paralisação da prescrição por quase duas décadas. O comparecimento posterior do acusado supre a ausência de citação para o prosseguimento do processo, mas não convalida retroativamente essa suspensão. A indicação dos arts. 566 e 570 do CPP somente no agravo regimental constitui inovação recursal.
+  > IV. Dispositivo
+  > 9. Agravo regimental desprovido.
+  > (AgRg no AREsp n. 3.043.517/GO, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
+
+## 151. AREsp nº 2572087 / MS (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Quebra de sigilo
+- Resumo: Decisões que autorizam e prorrogam interceptações apenas mencionando ofício policial, relatório de inteligência e parecer do MP, sem reproduzir, ratificar ou motivar, são nulas (art. 5º da Lei 9.296/1996), e a nulidade alcança corréus na mesma situação (art. 580 do CPP); agravos não conhecidos, ordem concedida de ofício e prova desentranhada, cabendo ao juízo verificar se subsiste base para a ação penal.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2572087.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVOS EM RECURSO ESPECIAL. TRÁFICO INTERNACIONAL DE DROGAS E ASSOCIAÇÃO PARA O TRÁFICO. OPERAÇÃO MATERELLO. REMESSA DE COCAÍNA À EUROPA EM CONTÊINERES EMBARCADOS NO PORTO DE SANTOS. ÓBICE DA SÚMULA N. 7/STJ IMPUGNADO DE FORMA GENÉRICA. INTERCEPTAÇÕES TELEFÔNICAS E TELEMÁTICAS. DECISÕES LIMITADAS A MENCIONAR PEÇAS POLICIAIS E MANIFESTAÇÃO MINISTERIAL. NULIDADE DECLARADA PELA QUINTA TURMA EM PROCESSO DESMEMBRADO. EFEITOS JÁ ESTENDIDOS A DOIS AGRAVANTES. TERMINAIS DOS DEMAIS RECORRENTES INCLUÍDOS NOS MESMOS ATOS. VÍCIO DO PRÓPRIO PRONUNCIAMENTO JUDICIAL. IDENTIDADE FÁTICO-PROCESSUAL. ART. 580 DO CPP. NÃO CONHECIMENTO. ORDEM CONCEDIDA DE OFÍCIO.
+  > I. Caso em exame
+  > 1. Agravos em recurso especial interpostos por PETERSON, por JOSSEMAR e, em petição conjunta, por MÁRCIO e FELIPE contra decisão que inadmitiu os recursos especiais. No Tribunal de origem, MÁRCIO ficou condenado por dois tráficos internacionais de drogas à pena de 21 (vinte e um) anos, 4 (quatro) meses e 20 (vinte) dias de reclusão. FELIPE ficou condenado por um tráfico internacional à pena de 11 (onze) anos e 8 (oito) meses de reclusão. JOSSEMAR e PETERSON ficaram condenados por associação para o tráfico internacional à pena de 5 (cinco) anos e 10 (dez) meses de reclusão.
+  > 2. Segundo o acórdão, o grupo importava cocaína pela fronteira com o Paraguai e a remetia à Europa em contêineres embarcados no Porto de Santos/SP. Entre as apreensões, constam 269kg de cocaína ocultados em contêiner de amendoim em 29/5/2013. As condenações apoiaram-se nas mensagens obtidas em 46 pedidos de interceptação deferidos entre 2011 e 2014 na mesma medida cautelar, corroboradas por depoimentos de policiais.
+  > 3. Na pendência destes agravos, a Quinta Turma declarou a nulidade das decisões dessa medida cautelar no AgRg no AREsp n. 2.714.514/SP, e os efeitos do julgado foram estendidos a MÁRCIO e FELIPE em pedido de extensão, com desentranhamento das provas desta ação penal. Corréus que não recorreram pediram o levantamento de fiança e a baixa de restrições cautelares.
+  > II. Questão em discussão
+  > 4. A questão em discussão consiste em saber se os agravos impugnaram de forma específica os fundamentos da decisão de inadmissão e se a nulidade reconhecida pela Quinta Turma alcança JOSSEMAR e PETERSON, a autorizar a concessão da ordem de ofício.
+  > III. Razões de decidir
+  > 5. A decisão de inadmissão não se decompõe em capítulos autônomos. A ausência de impugnação específica de qualquer de seus fundamentos impede o conhecimento do agravo, nos termos da Súmula n. 182/STJ. Os agravos limitaram-se a afirmar que se busca a revaloração da prova, sem indicar premissas fáticas incontroversas. MÁRCIO e FELIPE não enfrentaram concretamente a Súmula n. 7/STJ quanto à competência, à dosimetria, à minorante e à continuidade delitiva.
+  > 6. A Quinta Turma assentou que não configura fundamentação per relationem a mera menção ao ofício policial, ao relatório de inteligência e à manifestação ministerial, sem reprodução, ratificação ou motivação própria. Declarou nulas as decisões da medida cautelar n. 0003792-96.2011.4.03.6000, ilícitas as provas delas obtidas e derivadas e determinou ao juízo natural verificar a subsistência de elementos para o prosseguimento da ação penal.
+  > 7. Os efeitos desse julgamento já foram estendidos a MÁRCIO e FELIPE, com determinação de desentranhamento das provas desta ação penal. Nada há a acrescentar quanto a eles, prejudicado o pedido avulso que formularam nestes autos.
+  > 8. Os terminais de JOSSEMAR e de PETERSON foram incluídos e mantidos no monitoramento pelas decisões de 2/9/2013, 10/10/2013 e 14/11/2013, que adotam a mesma fórmula e abrangem os terminais do corréu beneficiado pela ordem. O vício é do próprio ato judicial, e não de circunstância pessoal, e as condenações apoiaram-se nas mensagens interceptadas. Impõe-se a mesma solução, nos termos do art. 580 do CPP.
+  > 9. Os pedidos dos corréus que não recorreram não integram o objeto dos agravos e devem ser apreciados pelo juízo de primeiro grau, a quem se encaminham.
+  > IV. Dispositivo
+  > 10. Agravos em recurso especial não conhecidos. Ordem concedida de ofício em favor de PETERSON e JOSSEMAR.
+  > (AREsp n. 2.572.087/MS, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
+
+## 152. AREsp nº 3189539 / MG (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Estupro de vulnerável
+- Resumo: Reclusão imposta a crime punido com detenção (art. 243 do ECA) é erro material patente, corrigível de ofício mesmo com o agravo não conhecido; espécie da pena retificada, sem alterar a quantidade nem o regime fechado, e ordem estendida aos corréus (art. 580 do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3189539.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. ESTUPROS DE VULNERÁVEL MAJORADOS PELO CONCURSO DE AGENTES E FORNECIMENTO DE BEBIDA ALCOÓLICA E DE COCAÍNA A ADOLESCENTES. DUAS VÍTIMAS DE 14 ANOS LEVADAS A MOTÉIS. INCAPACIDADE DE RESISTÊNCIA PROVOCADA PELOS ACUSADOS. INADMISSÃO PELA SÚMULA N. 7/STJ. ÓBICE ATACADO DE FORMA GENÉRICA. REITERAÇÃO DO MÉRITO E MENÇÃO A TESES ESTRANHAS AO CASO. INCIDÊNCIA DA SÚMULA N. 182/STJ. PENA DE RECLUSÃO IMPOSTA AO CRIME DO ART. 243 DO ECA. PRECEITO SECUNDÁRIO QUE COMINA DETENÇÃO. ERRO MATERIAL EVIDENTE. EXTENSÃO AOS CORRÉUS. NÃO CONHECIMENTO. ORDEM CONCEDIDA DE OFÍCIO.
+  > I. Caso em exame
+  > 1. Agravo em recurso especial interposto pelo réu contra decisão que inadmitiu o recurso especial pela incidência da Súmula n. 7/STJ.
+  > 2. O agravante foi condenado pela prática de dois crimes de estupro de vulnerável majorados pelo concurso de agentes, em concurso formal, e do crime do art. 243 do Estatuto da Criança e do Adolescente, à pena de 14 (quatorze) anos, 8 (oito) meses e 10 (dez) dias de reclusão, em regime inicial fechado, e 15 (quinze) dias-multa. Segundo o acórdão, ele e dois corréus forneceram álcool e cocaína a duas adolescentes de 14 anos e, já sem capacidade de resistência, levaram-nas a motéis, onde praticaram os atos sexuais.
+  > 3. O recurso especial buscava a absolvição, o afastamento do concurso formal, o reconhecimento de suposto bis in idem entre a agravante do art. 61, II, "f", e a majorante do art. 226, IV, "a", do Código Penal e o decote da condenação pelo crime do art. 243 do Estatuto da Criança e do Adolescente.
+  > II. Questão em discussão
+  > 4. A questão em discussão consiste em saber se o agravo impugnou de forma específica a incidência da Súmula n. 7/STJ e se há ilegalidade flagrante que autorize a concessão de habeas corpus de ofício.
+  > III. Razões de decidir
+  > 5. A decisão de inadmissão não se decompõe em capítulos autônomos e deve ser impugnada em sua integralidade, conforme firmou a Corte Especial no EAREsp n. 746.775/PR.
+  > 6. A impugnação da Súmula n. 7/STJ exige que a parte demonstre, à luz de cada tese do recurso especial, que a solução prescinde do reexame de provas, com a indicação das premissas fáticas incontroversas do acórdão. O agravo limitou-se a afirmar que a controvérsia é de direito, invocou teses estranhas ao caso, como pena-base, reincidência e qualificadoras do homicídio, e reiterou o mérito do recurso especial. Incide a Súmula n. 182/STJ.
+  > 7. O art. 243 do Estatuto da Criança e do Adolescente comina pena de detenção, mas a sentença, mantida pelo acórdão, impôs ao réu 2 (dois) anos e 3 (três) meses de reclusão por esse crime. O erro material é patente e desfavorável ao condenado, porque a espécie da pena repercute na execução. Retifica-se a espécie, sem alteração da quantidade da pena nem do regime inicial fechado, que decorre da pena de reclusão superior a 8 (oito) anos imposta pelos crimes sexuais.
+  > 8. Os corréus receberam pena idêntica pelo mesmo crime, em situação objetivamente igual, e a ordem lhes é estendida, nos termos do art. 580 do Código de Processo Penal.
+  > IV. Dispositivo
+  > 9. Agravo em recurso especial não conhecido. Ordem concedida de ofício.
+  > (AREsp n. 3.189.539/MG, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
+
+## 153. AREsp nº 3183852 / PI (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Estupro de vulnerável · Dosimetria
+- Resumo: Aplicar em apelação exclusiva da defesa agravante que a sentença não aplicara configura reformatio in pejus (art. 617 do CPP); ordem de ofício concedida e recurso do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3183852.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVOS EM RECURSO ESPECIAL. ESTUPRO DE VULNERÁVEL MAJORADO EM CONTINUIDADE DELITIVA. ABUSOS PRATICADOS PELO PAI CONTRA A FILHA DURANTE ANOS. FUNDAMENTOS DA DECISÃO DE INADMISSÃO NÃO IMPUGNADOS PELO RÉU. PLEITO MINISTERIAL DE RESTABELECIMENTO DA CULPABILIDADE NEGATIVA. RÉU QUE SE APROVEITAVA DOS MOMENTOS A SÓS COM A VÍTIMA. CLANDESTINIDADE INERENTE AOS CRIMES SEXUAIS. AGRAVANTE DO ART. 61, II, "F", DO CP NÃO APLICADA NA SENTENÇA. INCIDÊNCIA PELO TRIBUNAL EM APELAÇÃO EXCLUSIVA DA DEFESA. REFORMATIO IN PEJUS CONFIGURADA. DESPROVIMENTO. ORDEM CONCEDIDA DE OFÍCIO.
+  > I. Caso em exame
+  > 1. Agravos em recurso especial interpostos pelo Ministério Público do Estado do Piauí e por J. J. DA S. contra decisões que inadmitiram os recursos especiais. O réu foi condenado por estupro de vulnerável majorado em continuidade delitiva, praticado contra a própria filha desde os 8 (oito) anos de idade. A sentença fixou a pena de 37 (trinta e sete) anos e 6 (seis) meses de reclusão. Reconheceu a agravante do art. 61, II, "f", do Código Penal, mas não a aplicou porque a pena-base já estava no máximo.
+  > 2. Em apelação exclusiva da defesa, o Tribunal de origem afastou a culpabilidade negativa e reduziu a pena-base. Aplicou, então, a agravante. A pena ficou em 33 (trinta e três) anos, 6 (seis) meses e 15 (quinze) dias de reclusão. O Ministério Público pretende restabelecer a culpabilidade negativa. A defesa alega nulidade pela ausência de interrogatório e impugna a pena-base, a fração de aumento e a agravante.
+  > II. Questão em discussão
+  > 3. Há três questões em discussão: (i) saber se os agravos impugnaram especificamente os fundamentos das decisões de inadmissão; (ii) saber se o aproveitamento dos momentos a sós com a vítima justifica a valoração negativa da culpabilidade; e (iii) saber se o Tribunal de origem podia aplicar, em apelação exclusiva da defesa, agravante que a sentença deixara de aplicar.
+  > III. Razões de decidir
+  > 4. O agravo de J. J. DA S. não impugnou o óbice da Súmula n. 282/STF, relativo à fração de 1/8. A impugnação da Súmula n. 7/STJ limitou-se à afirmação genérica de que se buscava a revaloração das provas. Contra a negativa de seguimento fundada no Tema n. 1.215/STJ, o recurso cabível era o agravo interno na origem. Incide a Súmula n. 182/STJ.
+  > 5. O agravo do Ministério Público indicou a premissa fática fixada pelas instâncias ordinárias e discutiu apenas sua qualificação jurídica. Cuida-se de revaloração jurídica de fato incontroverso, o que afasta a Súmula n. 7/STJ.
+  > 6. Aproveitar-se dos momentos a sós com a vítima é modo ordinário de execução dos crimes sexuais, praticados em regra na clandestinidade. A confiança de que o réu dispunha decorria da condição de pai, que já fundamenta a majorante do art. 226, II, do Código Penal. O acórdão que afastou a culpabilidade negativa não violou o art. 59 do Código Penal.
+  > 7. Em apelação exclusiva da defesa, o tribunal não pode agravar a situação do réu em fase da dosimetria, ainda que a pena final seja reduzida (art. 617 do Código de Processo Penal). A incidência de agravante que a sentença deixara de aplicar neutralizou parte da redução obtida pela defesa e configura reformatio in pejus. Afastada a agravante, a pena fica em 28 (vinte e oito) anos e 9 (nove) meses de reclusão, mantido o regime inicial fechado.
+  > IV. Dispositivo
+  > 8. Agravo de J. J. DA S. não conhecido. Ordem concedida de ofício para afastar a agravante do art. 61, II, "f", do Código Penal. Agravo do Ministério Público do Estado do Piauí conhecido para negar provimento ao recurso especial.
+  > (AREsp n. 3.183.852/PI, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
+
+## 154. AgRg no REsp nº 2224718 / CE (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Estupro · Revisão criminal · Dosimetria
+- Resumo: Afastada circunstância judicial negativa em revisão criminal, a pena-base deve ser reduzida proporcionalmente (Tema 1.214/STJ e art. 617 do CPP); agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2224718.pdf
+- Ementa oficial:
+  > PROCESSO PENAL. AGRAVO REGIMENTAL DO MINISTÉRIO PÚBLICO NO RECURSO ESPECIAL. REVISÃO CRIMINAL PARCIALMENTE ACOLHIDA PARA REDUZIR A PENA. DOSIMETRIA. ADEQUAÇÃO AO TEMA 1.214/STJ. DECOTE DE CIRCUNSTÂNCIAS JUDICIAIS. REDUÇÃO PROPORCIONAL DA PENA-BASE OBRIGATÓRIA. REFORÇO QUALITATIVO DE FUNDAMENTAÇÃO. INEXISTÊNCIA DE RETROATIVIDADE INDEVIDA. CRITÉRIO DE RECÁLCULO SEM REEXAME DE PROVAS. ADMISSIBILIDADE. AGRAVO REGIMENTAL NÃO PROVIDO.
+  > 1. É aplicável à revisão criminal, ação de iniciativa exclusiva da defesa, a tese firmada no Tema 1.214/STJ, segundo a qual é obrigatória a redução proporcional da pena-base quando o Tribunal, em recurso exclusivo defensivo, afasta circunstância judicial negativa (REsp n. 2.058.970/MG, relator Ministro Sebastião Reis Júnior, Terceira Seção, DJe de 12/9/2024; AgRg no HC n. 1.033.626/PE, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, DJEN de 12/11/2025).
+  > 2. Não há falar em reforço qualitativo de fundamentação para manter inalterada a pena-base quando o Tribunal de Justiça local promoveu o efetivo decote de circunstâncias judiciais negativas e manteve inalterada a pena-base. Nessa hipótese, impõe-se a redução proporcional, sob pena de violação ao art. 617 do CPP.
+  > 3. Não se cuida de retroatividade de precedente para desfazer coisa julgada, mas de aplicação de entendimento jurisprudencial uniforme em recurso especial conhecido e parcialmente provido, já sufragado anteriormente pela Terceira Seção; ademais, o acórdão recorrido estava pendente de julgamento nesta instância.
+  > 4. O recálculo da reprimenda, a partir do quantum de aumento anteriormente atribuído por cada vetor remanescente constitui adequação jurídica às premissas fáticas já assentadas, sem necessidade de revolvimento probatório. Precedentes.
+  > 5. Agravo regimental não provido.
+  > (AgRg no REsp n. 2.224.718/CE, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
+
+## 155. REsp nº 2259547 / SC (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia
+- Resumo: Acórdão que mantém pronúncia e qualificadoras com premissas fáticas estranhas aos autos (coautor "Felipe", arma branca, laudo cadavérico) é nulo por falta de fundamentação (arts. 93, IX, da CF e 413, § 1º, do CPP); recurso provido para novo julgamento do RESE, sem anular a pronúncia.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2259547.pdf
+
+## 156. REsp nº 1883592 / SC (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Abuso de autoridade · Lesão corporal grave · Disparo de arma de fogo · Confissão espontânea · Prescrição · Dosimetria
+- Resumo: A confissão qualificada atenua a pena e, em fatos anteriores à modulação do Tema 1.194/STJ, compensa-se integralmente com o motivo fútil (art. 65, III, "d", do CP); declarada de ofício a prescrição de quatro delitos e reduzida a pena do disparo de arma para 3 anos, em regime aberto, mantidas a condenação e a perda do cargo.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-1883592.pdf
+
+## 157. REsp nº 2303996 / RS (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Extorsão · Dosimetria
+- Resumo: A reincidência, sem fundamentação concreta e excepcional, não autoriza agravamento acima de 1/6 (art. 61, I, do CP; Tema 1.172/STJ); pena da extorsão reduzida de 5 anos e 4 meses para 5 anos e 3 meses, mantida a condenação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2303996.pdf
+
+## 158. AREsp nº 3423779 / RS (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria · ANPP
+- Resumo: Quantidade não expressiva de droga não justifica o redutor do tráfico privilegiado no mínimo; aplicada a fração de 1/2 (art. 33, § 4º, da Lei 11.343/2006), com regime aberto e restritivas, e remetidos os autos ao MP para avaliar motivadamente o ANPP (art. 28-A do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3423779.pdf
+
+## 159. REsp nº 2294268 / PA (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria · ANPP
+- Resumo: Ação penal em curso não afasta o tráfico privilegiado (Tema 1.139/STJ); aplicada a fração de 2/3 (art. 33, § 4º, da Lei 11.343/2006) e remetidos os autos ao MP para avaliar ANPP, sem exigir confissão no inquérito (Tema 1.303/STJ); condenação mantida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2294268.pdf
+
+## 160. AREsp nº 3232176 / SP (STJ)
+- Decisão monocrática. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Homicídio qualificado · Dosimetria · Confissão espontânea · Violência doméstica
+- Resumo: Fração de aumento por agravante acima de 1/6 exige fundamentação concreta e não pode reutilizar elementos já valorados, e a confissão compensa integralmente uma agravante (arts. 61, 65, III, "d", e 67 do CP); recurso especial improvido quanto à pena-base, mas pena reduzida de 27 para 24 anos por habeas corpus de ofício.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3232176.pdf
+
+## 161. HC nº 1145717 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Fundada suspeita · Busca e apreensão
+- Resumo: Local conhecido como ponto de tráfico e pessoa sentada em escada com uma bolsa não configuram fundada suspeita para busca pessoal (art. 244 do CPP); provas ilícitas, sem fonte independente, e paciente absolvida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145717.pdf
+
+## 162. REsp nº 2191924 / PR (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
+- Resumo: A fração do tráfico privilegiado inferior a 2/3 exige fundamentação concreta; a referência genérica a "local e condições da ação", num caso de 22 g de cocaína, não basta (art. 33, § 4º, da Lei 11.343/2006); aplicada a fração de 2/3, pena de 1 ano e 8 meses.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2191924.pdf
+
+## 163. AgRg no HC nº 1128972 / SP (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Estelionato · Associação criminosa · Execução penal
+- Resumo: Na execução definitiva, a mãe de criança de 10 anos, condenada sem violência ou grave ameaça, pode cumprir a pena em prisão domiciliar humanitária (art. 117, III, da LEP, e art. 318, V, do CPP), sem que isso seja progressão per saltum (Súmula 491/STJ); agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1128972.pdf
+- Ementa oficial:
+  > PROCESSO PENAL. AGRAVO REGIMENTAL DO MINISTÉRIO PÚBLICO NO HABEAS CORPUS. WRIT SUBSTITUTIVO DE RECURSO PRÓPRIO. NÃO CONHECIMENTO. CONSTRANGIMENTO ILEGAL CONFIGURADO. ORDEM CONCEDIDA DE OFÍCIO. PRISÃO DOMICILIAR HUMANITÁRIA. MÃE DE CRIANÇA DE 10 ANOS. CRIMES SEM VIOLÊNCIA OU GRAVE AMEAÇA. EXECUÇÃO DEFINITIVA. PROGRESSÃO PER SALTUM. INOCORRÊNCIA. AGRAVO REGIMENTAL NÃO PROVIDO.
+  > 1. O habeas corpus impetrado como sucedâneo de recurso próprio não comporta conhecimento. Contudo, evidenciada a flagrante ilegalidade, é possível a concessão de ordem de ofício, a fim de resguardar a liberdade de locomoção.
+  > 2. Ordem concedida de ofício. A condição de mãe de criança de 10 anos, aliada à ausência de excepcionalidade impeditiva e à condenação por delitos sem violência ou grave ameaça, autoriza, em caráter humanitário, a substituição do encarceramento por prisão domiciliar, com base nos arts. 117, III, da Lei de Execução Penal, e 318, V, do Código de Processo Penal, sem confundir-se com progressão de regime. A Súmula 491/STJ não incide na hipótese.
+  > 3. A decisão agravada está devidamente fundamentada na proteção integral da criança e no exame individualizado das circunstâncias do caso, inclusive com referência à documentação comprobatória da maternidade, sendo certo que eventual indeferimento do benefício exigiria motivação excepcional específica.
+  > 4. Agravo regimental não provido.
+  > (AgRg no HC n. 1.128.972/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
+
+## 164. AgRg no HC nº 1115441 / SC (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Execução penal · Tráfico de drogas
+- Resumo: A aprovação no ENCCEJA em nível distinto do já remido (médio e depois fundamental) gera nova remição, pois não reitera o fato gerador já utilizado (Tema 1.357/STJ); agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1115441.pdf
+- Ementa oficial:
+  > EXECUÇÃO PENAL. AGRAVO REGIMENTAL NO HABEAS CORPUS. REMIÇÃO DE PENA POR ESTUDO. APROVAÇÃO NO ENCCEJA/2024 (ENSINO MÉDIO) E NO ENCCEJA/2025 (ENSINO FUNDAMENTAL). NÍVEIS DE ENSINO DISTINTOS. FATO GERADOR NÃO UTILIZADO EM REMIÇÃO ANTERIOR. BIS IN IDEM NÃO CONFIGURADO. TEMA 1.357/STJ. MATÉRIA CONSTITUCIONAL. EXAME INVIÁVEL, AINDA QUE PARA FINS DE PREQUESTIONAMENTO. AGRAVO REGIMENTAL NÃO PROVIDO.
+  > 1. No julgamento do REsp n. 2.072.985/DF, sob o rito dos recursos repetitivos (Tema 1.357), a Terceira Seção fixou a tese de que "[n]ão é cabível nova remição de pena quando o fato gerador educacional - aprovação em exame ou conclusão de nível de ensino - já tiver sido integralmente utilizado para remição anteriormente concedida na mesma execução penal, configurando-se, na hipótese, indevido bis in idem", e assentou que configura duplicidade a reiteração do mesmo exame, no mesmo nível de ensino e nas mesmas áreas de conhecimento.
+  > 2. Em hipótese idêntica à dos autos - aprovação no ENCCEJA de nível fundamental por apenado que já possuía certificação do ensino médio obtida pelo mesmo exame -, esta Quinta Turma, aplicando o Tema 1.357, afastou a alegada duplicidade, por corresponderem os exames a níveis distintos de ensino, incidindo a vedação ao bis in idem apenas quando o mesmo fato gerador educacional já tiver sido integralmente utilizado para remição anteriormente concedida (AgRg no RHC n. 233.930/SC). No caso, a remição pelo ENCCEJA/2025 (ensino fundamental) não recai sobre o fato gerador já utilizado na remição pelo ENCCEJA/2024 (ensino médio).
+  > 3. A alegada ausência de lei que ampare a remição é superada pela interpretação extensiva e in bonam partem do art. 126 da Lei de Execução Penal, conjugada com o art. 3º, parágrafo único, da Resolução CNJ n. 391/2021, que prevê a remição pela aprovação nos exames nacionais que certificam a conclusão do ensino fundamental ou médio, nos termos do Tema 1.357.
+  > 4. É inviável a apreciação de matéria constitucional por esta Corte Superior, ainda que para fins de prequestionamento, por se tratar de competência reservada ao Supremo Tribunal Federal (art. 102, III, da CF).
+  > 5. Agravo regimental não provido.
+  > (AgRg no HC n. 1.115.441/SC, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
+
+## 165. AgRg no HC nº 1127129 / SP (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Furto · Execução penal
+- Resumo: A assistência pela Defensoria presume hipossuficiência para o indulto e dispensa a reparação do dano nos termos do Decreto 12.790/2025, cabendo ao MP afastar essa presunção.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1127129.pdf
+- Ementa oficial:
+  > PROCESSO PENAL. AGRAVO REGIMENTAL NO HABEAS CORPUS. INDULTO COLETIVO. CRIME CONTRA O PATRIMÔNIO SEM VIOLÊNCIA OU GRAVE AMEAÇA. PRESUNÇÃO LEGAL DE HIPOSSUFICIÊNCIA ECONÔMICA (ART. 12, § 2º, DO DECRETO N. 12.790/2025). DISPENSA DA REPARAÇÃO DO DANO. TEMA 931/STJ INAPLICÁVEL PARA CRIAR REQUISITOS NÃO PREVISTOS NO DECRETO. ÔNUS PROBATÓRIO DO MINISTÉRIO PÚBLICO PARA INFIRMAR A PRESUNÇÃO LEGAL. AGRAVO REGIMENTAL NÃO PROVIDO.
+  > 1. O Decreto n. 12.790/2025, em seu art. 9º, XV, excepciona, de forma expressa, a exigência de reparação do dano como condição para o indulto quando configurada qualquer das hipóteses do art. 12, § 2º, inclusive a assistência pela Defensoria Pública, dispensando comprovação adicional de hipossuficiência.
+  > 2. Verificada a assistência pela Defensoria Pública e ausentes elementos concretos a indicar capacidade econômica do condenado, não se admite recriar requisito não previsto no decreto para restringir a graça coletiva; incumbe ao Ministério Público demonstrar, de modo específico, elementos que infirmem a presunção legal.
+  > 3. A utilização do Tema n. 931/STJ é compatível apenas para orientar a distribuição do ônus probatório em situações de hipossuficiência afirmada ou presumida, não se prestando a alterar o regime jurídico do indulto coletivo previsto no decreto presidencial.
+  > 4. Agravo regimental não provido.
+  > (AgRg no HC n. 1.127.129/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
+
+## 166. AgRg no HC nº 1096599 / DF (STJ)
+- Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: O impedimento ao indulto por falta grave exige suporte fático mínimo e não pode ser presumido sem indícios de falta disciplinar.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1096599.pdf
+- Ementa oficial:
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL. EXECUÇÃO PENAL. INDULTO. FALTA GRAVE. TEMA N. 1.195 DO STJ. CRITÉRIO FINALÍSTICO E DE EFICIÊNCIA. AUSÊNCIA DE INDÍCIOS DE FALTA DISCIPLINAR. AGRAVO REGIMENTAL IMPROVIDO.
+  > 1. A redefinição do Tema n. 1.195 do STJ estabelece critério finalístico e de eficiência, segundo o qual a falta grave obsta à concessão do benefício independentemente da data de sua apuração, desde que inexistente inércia ou mora injustificada estatal. Tal orientação não autoriza presumir falta disciplinar sem suporte fático mínimo.
+  > 2. Os elementos concretos afastam a configuração de falta disciplinar no interstício: os descumprimentos não atingiram 60 dias de atraso, parâmetro administrativo utilizado para certificação do descumprimento e marcação de audiência de advertência, e houve pagamento compensatório, inexistindo sanção disciplinar no período de 12 meses.
+  > 3. Inexistentes indícios de falta grave e ausente inércia ou mora estatal, mostra-se impertinente a exigência de apuração prévia para obstar o indulto.
+  > 4. Agravo regimental improvido.
+  > (AgRg no HC n. 1.096.599/DF, relator Ministro Og Fernandes, Sexta Turma, julgado em 12/11/2026, DJEN de 23/11/2026.)
+
+## 167. AREsp nº 3390208 / AM (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
+- Resumo: A condenação transitada em julgado por fato posterior, como único fundamento, não basta para afastar o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006); minorante aplicada em 2/3, com regime aberto e restritivas.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3390208.pdf
+
+## 168. HC nº 1092083 / ES (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
+- Resumo: A pronúncia exige vínculo concreto entre o acusado e o homicídio: a posição na hierarquia da facção e testemunhos indiretos, sem corroboração da fonte ou colhidos só no inquérito, não bastam (arts. 155 e 413 do CPP); impronúncia restabelecida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1092083.pdf
+
+## 169. HC nº 1129004 / CE (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
+- Resumo: Testemunho de ouvir dizer cuja fonte originária não foi identificada nem ouvida, somado a confissão extrajudicial de corréu não ratificada em juízo, não alcança o standard da pronúncia (arts. 155 e 414 do CPP); paciente despronunciado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1129004.pdf
+
+## 170. HC nº 1095765 / RS (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia
+- Resumo: Nas infrações que deixam vestígios, a falta de exame de corpo de delito, quando possível, impede a pronúncia: a materialidade deve estar demonstrada antes (art. 413 do CPP) e não se supre por promessa de prova na fase do art. 422; paciente impronunciado, sem restabelecer a condenação por lesão corporal.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1095765.pdf
+
+## 171. HC nº 1144798 / TO (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: A variedade de drogas e o material de acondicionamento, em apreensão de cerca de 13 g, sem arma, balança, compradores ou reiteração, não fundamentam a preventiva por garantia da ordem pública, pois traduzem gravidade abstrata (arts. 313, § 2º, e 315, § 2º, III, do CPP); prisão revogada, sem exame do ingresso domiciliar e da cadeia de custódia.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144798.pdf
+
+## 172. HC nº 1144169 / RJ (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Dosimetria
+- Resumo: Domínio territorial por facção, fama do imóvel e apreensão de drogas e arma não demonstram vínculo estável e permanente para a associação (art. 35 da Lei 11.343/2006), e as majorantes do art. 40 acima de 1/6 exigem motivação concreta, não bastando o número de incisos; absolvição restabelecida e pena do tráfico reduzida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144169.pdf
+
+## 173. HC nº 1036474 / ES (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
+- Resumo: Testemunho indireto de fonte desconhecida não sustenta pronúncia mesmo quando a testemunha que o prestou faleceu (art. 413 do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1036474.pdf
+
+## 174. HC nº 1125480 / SP (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Organização criminosa · Quebra de sigilo · Prova digital
+- Resumo: Condenação que usou quebra de sigilo telemático já declarada ilegal pelo STJ e o depoimento de agente da promotoria é anulada quando demonstrado o prejuízo, com desentranhamento das provas e verificação de prova autônoma; efeitos estendidos a quatro corréus em situação idêntica (art. 580 do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1125480.pdf
+
+## 175. HC nº 1135398 / CE (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Homicídio qualificado · Organização criminosa · Tribunal do Júri · Pronúncia · Testemunho indireto
+- Resumo: Pronúncia apoiada em testemunhos indiretos de policiais, em vítima retratada em juízo e em depoimento só do inquérito não atinge o standard do art. 413 do CPP; impronunciado o paciente (apontado como mandante), cessa a competência do Júri para o crime conexo de organização criminosa, remetido ao juízo singular, que reavalia a preventiva (arts. 155, 414 e 81, parágrafo único, do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1135398.pdf
+
+## 176. HC nº 1097932 / PE (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Reconhecimento de pessoa · Pronúncia · Testemunho indireto
+- Resumo: Reconhecimento fotográfico inválido e relatos indiretos sem fonte identificada não sustentam pronúncia (arts. 155 e 413 do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1097932.pdf
+
+## 177. HC nº 1124590 / CE (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
+- Resumo: Pronúncia não se sustenta em delação de corréu colhida só no inquérito e sem corroboração quanto ao paciente (arts. 155 e 413 do CPP); o acerto do delator sobre um executor não transfere credibilidade à parte que atribui ao paciente a ordem do crime; despronunciado, sem prejuízo de nova denúncia com prova nova.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1124590.pdf
+
+## 178. HC nº 1106782 / RS (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
+- Resumo: Pronúncia de suposto mandante fundada em relato policial de segundo grau, em delação de coautora não ratificada em juízo e na fama de chefe de facção não atinge o standard do art. 413 (arts. 155 e 413 do CPP; Tema 1.260/STJ); despronunciado, sem extensão aos corréus.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1106782.pdf
+
+## 179. HC nº 1106281 / RJ (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Reconhecimento de pessoa · Testemunho indireto
+- Resumo: O art. 226 do CPP exige suas formalidades no reconhecimento de pessoa, e reconhecimento fotográfico inquisitorial inválido, somado a testemunhos indiretos, não sustenta pronúncia; réu despronunciado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1106281.pdf
+
+## 180. HC nº 1119333 / RS (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
+- Resumo: Testemunho indireto de fonte nunca identificada, ainda que judicializado em processo desmembrado de outro corréu, não basta para pronunciar o suposto mandante, mesmo em contexto de facção (art. 155 do CPP; Tema 1.260/STJ, itens 2 e 3); despronunciado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1119333.pdf
+
+## 181. HC nº 1144727 / SP (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Dosimetria
+- Resumo: A exasperação da pena-base pela quantidade e natureza da droga (art. 42 da Lei 11.343/2006) tem de ser proporcional; 575,95 g (467,91 g de crack) não autorizam 1/4, reduzido a 1/6, e a pena cai de 6 anos e 3 meses para 5 anos e 10 meses; mantidos o regime fechado e a validade do ingresso domiciliar.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144727.pdf
+
+## 182. HC nº 1145347 / AL (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
+- Resumo: Quantidade pouco expressiva de droga, sem outra circunstância desfavorável, e réu primário e de bons antecedentes autorizam o tráfico privilegiado em 2/3 (art. 33, § 4º, da Lei 11.343/2006); a presença de adolescentes não pode agravar a pena-base e a majorante do art. 40, VI (bis in idem), que fica em 1/6; pena de 8 anos e 9 meses reduzida a 1 ano, 11 meses e 10 dias, em semiaberto, com ingresso domiciliar validado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145347.pdf
+
+## 183. HC nº 1144208 / GO (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Crimes contra a ordem tributária · Falsidade ideológica · Dosimetria
+- Resumo: O art. 12, I, da Lei 8.137/1990 não pode ser aplicado com os mesmos fatos já usados nas consequências do crime, sem circunstância autônoma, sob pena de bis in idem; majorante afastada e pena reduzida a 4 anos e 10 meses, mantido o semiaberto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144208.pdf
+
+## 184. HC nº 1146120 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Prisão e medidas cautelares
+- Resumo: A preventiva por tráfico exige perigo concreto: quantidade reduzida de droga, sem violência e com réu primário não a sustentam, e o tribunal não pode agregar fundamento ausente da decisão de origem; revogada com cautelares diversas, estendida ao corréu.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1146120.pdf
+
+## 185. HC nº 1145700 / RJ (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Furto · Dosimetria
+- Resumo: Fração de 1/2 pelos maus antecedentes foi reduzida a 1/3 (art. 59 do CP), mas o direito ao esquecimento não alcança condenações com menos de 10 anos da extinção da pena; pena reduzida para 1 ano, 11 meses e 3 dias, mantido o regime fechado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145700.pdf
+
+## 186. HC nº 1144378 / AL (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Violência doméstica · Ameaça · Prisão e medidas cautelares · Excesso de prazo
+- Resumo: A preventiva, válida ao ser decretada por descumprimento de medida protetiva, torna-se excessiva quando a instrução não começa por inércia estatal (art. 5º, LXXVIII, da CF); substituída por cautelares, mantidas as protetivas.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144378.pdf
+
+## 187. HC nº 1145713 / PE (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Furto · Prisão e medidas cautelares · Excesso de prazo
+- Resumo: A preventiva por furto qualificado simples, sem complexidade e com atraso atribuível só ao Estado, torna-se excessiva mesmo com reiteração delitiva (art. 5º, LXXVIII, da CF); relaxada com cautelares diversas.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145713.pdf
+
+## 188. REsp nº 2298520 / PE (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Homicídio qualificado · Dosimetria
+- Resumo: Em recurso exclusivo da defesa, o tribunal não pode negativar vetor neutro na sentença nem criar agravante nova (art. 617 do CPP; Tema 1.214/STJ); pena reduzida a 8 anos, regime semiaberto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2298520.pdf
+
+## 189. RHC nº 252652 / CE (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Prisão e medidas cautelares · Excesso de prazo
+- Resumo: A omissão do juízo por mais de seis meses em decidir as diligências do art. 402 do CPP não se debita ao preso, e a Súmula 52/STJ não a cobre (art. 5º, LXXVIII, da CF); preventiva substituída por cautelares.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-252652.pdf
+
+## 190. REsp nº 2300437 / SP (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Furto · Dosimetria
+- Resumo: Regime mais gravoso que o da pena exige fundamento concreto (art. 33, §§ 2º e 3º, do CP); ação penal em curso e horário do furto não bastam, e pena de 8 meses, sem circunstância negativa, cumpre-se em regime aberto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2300437.pdf
+
+## 191. REsp nº 2295567 / SC (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: O art. 126 da LEP permite remição pela aprovação no ENEM mesmo após remição anterior pelo ENCCEJA; reconhecidos 20 dias por área aprovada.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2295567.pdf
+
+## 192. RHC nº 220490 / SP (STJ)
+- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Busca e apreensão · Quebra de sigilo
+- Resumo: Busca e apreensão e quebra de sigilos exigem motivação concreta e individualizada (art. 93, IX, da CF); decisões genéricas, que nem citavam o investigado, foram anuladas quanto ao recorrente.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-220490.pdf
+
+## 193. RHC nº 253270 / MG (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: A preventiva exige fundamentos concretos (art. 312 do CPP); gravidade abstrata, reincidência afastada pelo TJ e cerca de 9 g de crack não bastam, e o recorrente responde solto, sem prejuízo de nova custódia fundamentada ou de cautelares; o ingresso no domicílio foi mantido como regular.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-253270.pdf
+
+## 194. EDcl nos AREsp nº 3185399 / PE (STJ)
+- Decisão monocrática. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Receptação · Prescrição
+- Resumo: Embargos rejeitados, mas a prescrição da pretensão executória, matéria de ordem pública, é reconhecida de ofício: pelo art. 112, I, do CP e pela modulação do Tema 788/STF, o prazo de 8 anos (art. 109, IV) correu do trânsito em julgado para a acusação (3/11/2017); punibilidade extinta.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3185399.pdf
+
+## 195. HC nº 1084304 / RS (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Homicídio qualificado · Ocultação de cadáver · Tribunal do Júri · Pronúncia · Testemunho indireto
+- Resumo: Pronúncia apoiada só em testemunho indireto, sem ratificação da fonte originária ouvida em juízo, não alcança o standard probatório (art. 414 do CPP; Tema 1.260/STJ, citado); paciente despronunciada, ressalvada nova denúncia.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1084304.pdf
+
+## 196. HC nº 1127157 / SP (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Crimes contra a Administração Pública · Quebra de sigilo · Prova digital
+- Resumo: Condenação fundada em quebra de sigilo telemático sem fundamentação idônea e em depoimento de agente de promotoria, já declarados nulos pelo STJ em HC de outra ação da mesma investigação, é nula; efeitos estendidos aos corréus (art. 580 do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1127157.pdf
+
+## 197. HC nº 1089020 / RS (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
+- Resumo: Ouvir dizer cuja fonte identificada não foi ouvida em juízo, supostas confissões relatadas só por desafetos e a mera desavença não alcançam o standard da pronúncia, vedado o in dubio pro societate (art. 414 do CPP; Tema 1.260/STJ, citado); impronúncia restabelecida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1089020.pdf
+
+## 198. HC nº 1114531 / PB (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Roubo · Dosimetria
+- Resumo: A personalidade não pode ser negativada com base em fama de criminoso, relatos e fatos sem condenação transitada (Súmula 444/STJ; Tema 1.077/STJ, a fortiori); HC não conhecido, ordem de ofício para afastar a vetorial e fixar o regime semiaberto, mantida a pena.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1114531.pdf
+
+## 199. HC nº 1145583 / SP (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
+- Resumo: Quantidade e variedade de drogas em porções individuais, sem indício de profissionalismo ou logística complexa, não demonstram dedicação criminosa (art. 33, § 4º, da Lei 11.343/2006; Temas 1.154 e 1.241/STJ, citados); minorante restabelecida de ofício, em HC não conhecido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145583.pdf
+
+## 200. HC nº 1145161 / SP (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria · Revisão criminal
+- Resumo: Tráfico praticado dentro do presídio não evidencia, por si só, dedicação criminosa sem elemento de habitualidade nem relação com as condutas anteriores (art. 33, § 4º, da Lei 11.343/2006); minorante aplicada em 2/3, pena reduzida e regime aberto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145161.pdf
+
+## 201. HC nº 1143541 / SC (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Posse ilegal de arma de fogo · Dosimetria
+- Resumo: Natureza e diversidade da droga não bastam para exasperar a pena-base do tráfico (art. 42 da Lei 11.343/2006) quando a quantidade é não expressiva (cerca de 37 g no total); pena-base reduzida ao mínimo, mantidos os demais capítulos, inclusive a associação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1143541.pdf
+
+## 202. HC nº 1143627 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Dosimetria
+- Resumo: Regime mais gravoso exige motivação idônea e coerente com a dosimetria (art. 33, §§ 2º e 3º, do CP; SV 59/STF); fixado o regime aberto a paciente não reincidente, com pena de 4 anos, pena-base no mínimo e tráfico privilegiado mantido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1143627.pdf
+
+## 203. HC nº 1059305 / RJ (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · ANPP
+- Resumo: Reconhecido o tráfico privilegiado só na apelação, o MP deve avaliar o ANPP (art. 28-A do CPP), pois o excesso de acusação não prejudica o réu e a negativa de autoria no interrogatório não impede o acordo; ordem de ofício para remessa ao MP, sem garantir o acordo.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1059305.pdf
+
+## 204. AgRg no HC nº 1134651 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: O art. 118, § 2º, da LEP exige oitiva judicial prévia para a regressão definitiva, e a oitiva administrativa não basta; anulada a homologação da falta grave e restabelecido o semiaberto, ressalvada a regressão cautelar fundamentada.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1134651.pdf
+
+## 205. REsp nº 2299730 / MG (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Furto
+- Resumo: O art. 155, § 2º, do CP reconhece o furto privilegiado quando o réu é primário e o valor não supera o salário mínimo da época; redução de 2/3 aplicada.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2299730.pdf
+
+## 206. RHC nº 248833 / SP (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Organização criminosa · Lavagem de dinheiro · Prisão e medidas cautelares
+- Resumo: O art. 312 do CPP exige perigo atual demonstrado; neutralizado o aparato empresarial, a posição de comando e o prognóstico abstrato de recomposição não sustentam a preventiva, substituída por cautelares diversas (arts. 319 e 320 do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-248833.pdf
+
+## 207. RHC nº 253452 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: O art. 312 do CPP exige risco concreto; a gravidade abstrata do tráfico, menos de 4 g de crack e atos infracionais já extintos de réu primário não sustentam a preventiva, revogada com cautelares diversas.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-253452.pdf
+
+## 208. HC nº 1144956 / PR (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Lavagem de dinheiro · Organização criminosa · Prisão e medidas cautelares
+- Resumo: A mãe de criança de até 12 anos, acusada sem violência ou grave ameaça, tem direito à prisão domiciliar (art. 318, V, do CPP) sem prova da imprescindibilidade dos cuidados maternos, que é presumida, salvo situação excepcionalíssima concretamente fundamentada; preventiva mantida como idônea, substituída por domiciliar com cautelares e monitoração.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144956.pdf
+
+## 209. HC nº 1136223 / DF (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Execução penal · Roubo · Corrupção de menores
+- Resumo: Quando a sentença fixou a pena de cada crime antes de aplicar o concurso formal (art. 70 do CP), a pena "correspondente ao crime impeditivo" (art. 7º, parágrafo único, do Decreto 12.790/2025) é a individual, e não a unificada; ordem para o juízo da execução refazer o cálculo da comutação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1136223.pdf
+
+## 210. HC nº 1114128 / ES (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Homicídio qualificado · Associação para o tráfico · Dosimetria
+- Resumo: Envolvimento com o tráfico, elemento do tipo, não pode negativar a conduta social na associação para o tráfico (art. 35 da Lei 11.343/2006); HC não conhecido, ordem de ofício para reduzir a pena desse crime, mantidas as vetoriais dos homicídios tentados.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1114128.pdf
+
+## 211. HC nº 1145797 / SP (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Execução penal
+- Resumo: O recolhimento domiciliar noturno e nos dias de folga, imposto como cautelar, é detraído da pena (art. 42 do CP; Tema 1.155/STJ), mas não vale para fins de benefícios; ordem concedida em parte só para retificar o cálculo, em regime fechado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145797.pdf
+
+## 212. AgRg no HC nº 1133425 / SC (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
+- Resumo: Contatos com terceiros, ocultação, fracionamento e conhecimento policial prévio não formalizado, em monitoramento de um dia e com 2,08 g de crack, não provam dedicação criminosa (art. 33, § 4º, da Lei 11.343/2006), e condenação por fato posterior não é maus antecedentes (Súm. 444/STJ); HC não conhecido, ordem de ofício para aplicar o redutor de 2/3 (1 ano, 11 meses e 10 dias, regime aberto).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1133425.pdf
+
+## 213. HC nº 1135042 / BA (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
+- Resumo: Intimação feita em nome do advogado substabelecente, sem considerar o substabelecimento sem reservas aos patronos que apresentaram as razões da apelação, é nulidade com prejuízo à defesa; ordem concedida para anular o trânsito em julgado e o julgamento, com nova intimação da defesa constituída.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1135042.pdf
+
+## 214. HC nº 1145862 / SC (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: No tráfico sem violência, a diversidade da droga e o local da abordagem, sem elemento concreto de risco atual e sem exame individualizado das cautelares do art. 319 do CPP, não sustentam a preventiva, sobretudo com réu primário de 18 anos; HC não conhecido, ordem de ofício para substituí-la por cautelares.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145862.pdf
+
+## 215. HC nº 1145783 / MG (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Prisão e medidas cautelares
+- Resumo: A gestante e mãe de criança de 9 anos, no tráfico sem violência, tem direito à prisão domiciliar (CPP, arts. 318-A e 318-B; HC coletivo 143.641/SP); entregar sacola de drogas à filha adolescente para escapar do flagrante, sem prova de participação dela, não é situação excepcionalíssima, e a presença de outro familiar não afasta o benefício; HC não conhecido, ordem de ofício.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145783.pdf
+
+## 216. HC nº 1134512 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Furto · Confissão espontânea · Dosimetria
+- Resumo: A confissão espontânea compensa integralmente a reincidência na segunda fase da dosimetria, específica ou não, salvo multirreincidência (Tema 585/STJ); HC não conhecido, ordem de ofício para reduzir a pena de furto de 1 ano e 2 meses para 1 ano.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1134512.pdf
+
+## 217. HC nº 1100706 / MT (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Lavagem de dinheiro · Organização criminosa · Execução penal
+- Resumo: A guia de execução definitiva deve ser expedida independentemente do cumprimento do mandado de prisão, para a defesa pedir ao juízo da execução o cálculo e a detração (precedentes do STF); HC não conhecido, ordem de ofício apenas para isso, sem suspender o mandado de prisão.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1100706.pdf
+
+## 218. HC nº 1142142 / DF (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Parcelamento irregular do solo · Dosimetria
+- Resumo: A reincidência, sem dado concreto além da sua constatação, não justifica aumento superior a 1/6 na segunda fase (Tema 1.172/STJ); HC não conhecido, ordem de ofício para reduzir a pena de 1 ano e 6 meses para 1 ano e 2 meses, mantida a negativa de substituição por restritivas de direitos.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1142142.pdf
+
+## 219. AgRg no RHC nº 243648 / SC (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: Mesmo reconhecida a gravidade concreta da conduta (150 g de cocaína, fuga), a preventiva pode ser substituída por cautelas do art. 319 do CPP por proporcionalidade (primário, sem violência, evasão isolada não prova risco à aplicação da lei); agravo regimental provido em retratação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-243648.pdf
+
+## 220. RHC nº 253258 / CE (STJ)
+- Decisão monocrática. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Cannabis medicinal
+- Resumo: Salvo-conduto para cultivo medicinal de cannabis (Lei 11.343/2006, art. 2º, parágrafo único), com necessidade comprovada por relatório e receituário idôneos, sem exigir especialidade médica específica nem prazo mínimo de acompanhamento; limitado a 104 plantas por ano, vedada a comercialização; recurso provido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-253258.pdf
+
+## 221. RHC nº 247761 / MG (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Organização criminosa · Lavagem de dinheiro · Prisão e medidas cautelares
+- Resumo: Novo ato coator e fatos supervenientes afastam o não conhecimento do HC por mera reiteração e exigem exame atual e individualizado da preventiva (arts. 312, 315 e 316 do CPP); recurso provido em menor extensão para cassar o acórdão e determinar novo julgamento na origem, sem revogar a prisão.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-247761.pdf
+
+## 222. RHC nº 252568 / DF (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: Mesmo com atos infracionais anteriores que em tese indicam habitualidade, a ínfima quantidade de droga (0,32 g de crack), a primariedade e a ausência de violência ou grave ameaça tornam cabíveis cautelares do art. 319 do CPP no lugar da preventiva; recurso provido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-252568.pdf
+
+## 223. RHC nº 253551 / TO (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: A preventiva sem fundamentação individualizada sobre o risco atual e a insuficiência de cautelares menos gravosas (arts. 312, 315 e 282, § 6º, do CPP) deve ser substituída por medidas do art. 319, em tráfico sem violência, mesmo com cerca de 59 g de cocaína e 88 g de maconha apreendidos; recurso provido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-253551.pdf
+
+## 224. RHC nº 227446 / AL (STJ)
+- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Estelionato · Prisão e medidas cautelares
+- Resumo: Mesmo idônea a preventiva decretada pela fuga do distrito da culpa, a mudança superveniente (endereço atualizado, vínculo de emprego formal, citação por WhatsApp) reduz o risco à aplicação da lei penal e torna suficientes cautelares do art. 319 do CPP; recurso provido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-227446.pdf
+
+## 225. HC nº 1144898 / RS (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria · Revisão criminal
+- Resumo: Ação penal em curso, por si só, não afasta o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006); ordem concedida para aplicar o redutor de 2/3, com pena de 1 ano e 8 meses em regime aberto e substituição por restritivas.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144898.pdf
+
+## 226. AgRg no HC nº 1140265 / RS (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Contrabando · Organização criminosa · Prisão e medidas cautelares
+- Resumo: A fiança não pode impedir o cumprimento de prisão domiciliar humanitária já deferida quando o réu não tem condições de pagá-la; ordem para efetivação sem pagamento.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1140265.pdf
+
+## 227. AgRg no HC nº 1125870 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Estupro de vulnerável · Execução penal
+- Resumo: Em crime anterior à Lei 14.843/2024, o exame criminológico rege-se pela Súmula 439/STJ e não se sustenta na gravidade nem na hediondez do delito, só em fatos da execução; HC de ofício para cassar a exigência e mandar apreciar a progressão ao regime aberto sem o exame.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1125870.pdf
+
+## 228. AgRg no HC nº 1137134 / SP (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: Mesmo com reincidência específica, a apreensão de 0,92 g de crack em crime sem violência pode bastar para substituir a preventiva por cautelares (art. 282, § 6º, do CPP); ordem concedida em reconsideração.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1137134.pdf
+
+## 229. HC nº 1145442 / SP (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: Os cuidados maternos na ala materno-infantil podem gerar remição (art. 126 da LEP; HC 920.980/SP, Terceira Seção); ordem parcial para o juízo da execução reexaminar o pedido, sem fixar o desconto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145442.pdf
+
+## 230. HC nº 1145354 / SP (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: Os cuidados e a amamentação do filho na ala materno-infantil equivalem a trabalho para fins de remição (LEP, art. 126), conforme a Terceira Seção (HC 920.980/SP); ordem concedida para nova análise do pedido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145354.pdf
+
+## 231. HC nº 1078333 / SP (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Ato infracional (ECA) · Estupro de vulnerável
+- Resumo: A internação, mesmo fundada em grave ameaça (ECA, art. 122, I), deve ser proporcional e individualizada (art. 112, § 1º); participação sem a relação sexual, primariedade e tempo decorrido justificam meio aberto; ordem parcial, mantida a responsabilização.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1078333.pdf
+
+## 232. HC nº 1137061 / SP (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: A aprovação em apenas uma área do Encceja (ensino médio) gera remição de 20 dias, ainda que não atingida a nota mínima de redação (LEP, art. 126, § 1º, I); HC não conhecido, ordem concedida de ofício.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1137061.pdf
+
+## 233. HC nº 1087512 / MG (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: A aprovação no Encceja e a frequência escolar no mesmo nível de ensino são fatos geradores distintos, e as remições se cumulam sem bis in idem (LEP, art. 126); ordem de ofício para reconhecer 177 dias pela conclusão do ensino fundamental, mantidos os 33 da frequência.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1087512.pdf
+
+## 234. HC nº 1108731 / SP (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: O art. 126 da LEP permite cumular remição pela conclusão do ensino médio via ENCCEJA e pela frequência escolar no mesmo nível, por serem fatos geradores distintos; ordem de ofício restabeleceu ambas.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1108731.pdf
+
+## 235. AgRg no HC nº 1061541 / DF (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Peculato · Dosimetria · Continuidade delitiva
+- Resumo: Argumentos inerentes ao peculato não sustentam a negativação das circunstâncias e das consequências do crime (CP, art. 59), e seis crimes em continuidade comportam 1/2, não 2/3 (art. 71); culpabilidade e fração de 1/8 mantidas; pena reduzida a 4 anos, 10 meses e 15 dias, semiaberto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1061541.pdf
+
+## 236. HC nº 1146055 / PA (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Roubo · Dosimetria
+- Resumo: O art. 65, I, do CP exige fundamentação para reduzir a pena em fração inferior a 1/6 pela menoridade relativa; ordem de ofício aplicou a fração e redimensionou a pena.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1146055.pdf
+
+## 237. HC nº 1143693 / SC (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: A remição pela frequência escolar e a remição pela aprovação no Encceja se cumulam, mesmo no mesmo nível de ensino, por terem fatos geradores distintos (LEP, art. 126); ordem de ofício para restabelecer 5 dias pelo CEJA, mantida a remição do Encceja.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1143693.pdf
+
+## 238. HC nº 1146464 / MG (STJ)
+- Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: A preventiva exige elementos concretos de periculosidade, fuga ou reiteração (CPP, arts. 312 e 282, § 6º); sem eles, em tráfico sem violência e com réu primário de bons antecedentes, bastam cautelares do art. 319; ordem concedida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1146464.pdf
+
+## 239. HC nº 1146238 / PB (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Posse ilegal de arma de fogo · Dosimetria
+- Resumo: Vetoriais já afastadas em julgados transitados (personalidade no HC 859.651/PB e natureza da droga na revisão criminal) devem ser observadas no recálculo da pena; ordem de ofício corrigiu erro material e reduziu o tráfico para 5 anos, 2 meses e 15 dias, mantida a dosimetria da posse de arma (1 ano e 3 meses).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1146238.pdf
+
+## 240. HC nº 1145950 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: Em habeas corpus da defesa, o tribunal não pode suprir com fundamentos novos o decreto que não motivou o periculum libertatis (CPP, arts. 312 e 315, § 2º, III); HC não conhecido, ordem de ofício revogou a preventiva do paciente Emerson, com cautelares do art. 319, sem impedir nova decisão motivada.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145950.pdf
+
+## 241. HC nº 1146403 / RS (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Cannabis medicinal
+- Resumo: O cultivo artesanal de Cannabis para fins medicinais não preenche a tipicidade material da Lei 11.343/2006 quando há prescrição e laudo agronômico; HC não conhecido, salvo-conduto concedido de ofício nos limites da prescrição médica e do laudo.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1146403.pdf
+
+## 242. RHC nº 253547 / BA (STJ)
+- Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Furto · Prisão e medidas cautelares
+- Resumo: A preventiva exige demonstração concreta de periculosidade e de necessidade (CPP, arts. 312 e 282, § 6º); réu primário, sem risco de fuga e sem notícia de descumprimento de medidas protetivas, comporta as cautelas do art. 319; recurso provido para revogar a prisão.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-253547.pdf
+
+## 243. HC nº 1144784 / SP (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Furto · Receptação · Execução penal
+- Resumo: O indulto da pena de multa (art. 12 do Decreto 12.338/2024) não depende do cumprimento da pena privativa nem se confunde com o Tema 931/STJ; já o indulto da pena privativa por crime patrimonial (art. 9º, XV) exige arrependimento tempestivo, que a presunção de hipossuficiência não supre. Ordem parcial: restabelecida só a extinção da multa; indulto da pena privativa negado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144784.pdf
+
+## 244. HC nº 1145121 / SP (STJ)
+- Decisão monocrática. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: O exame criminológico exige fatos concretos ocorridos na execução; reincidência, gravidade abstrata e longo saldo de pena não bastam; ordem de ofício cassou o acórdão e restabeleceu a progressão ao semiaberto, sem exame.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145121.pdf
+
+## 245. HC nº 1145385 / SP (STJ)
+- Decisão monocrática. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Adulteração de sinal identificador de veículo · Execução penal
+- Resumo: O art. 42 do CP e o Tema 1.155/STJ permitem detração das horas de recolhimento domiciliar noturno, convertidas em dias; ordem determinou refazer os cálculos.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145385.pdf
+
+## 246. HC nº 1111949 / SP (STJ)
+- Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Peculato · Execução penal
+- Resumo: A ressalva do art. 1º, XII, do Decreto 12.790/2025 (pena não superior a quatro anos) vale também para o crime correspondente do CPM (art. 1º, XIX); ordem de ofício cassou o acórdão e determinou novo exame do indulto, sem reconhecê-lo desde logo.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1111949.pdf
+
+## 247. HC nº 1143361 / SP (STJ)
+- Decisão monocrática. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: A vedação ao livramento condicional do art. 112, VI, "a", da LEP atinge só o lapso da progressão: ao reincidente genérico condenado por crime hediondo com resultado morte aplica-se a fração de 50% e o livramento pode ser requerido depois, com base no art. 83, V, do CP (Tema 1.196/STJ); ordem de ofício restabeleceu o cálculo da execução.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1143361.pdf
+
+## 248. HC nº 1144476 / SP (STJ)
+- Decisão monocrática (liminar). Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Cannabis medicinal
+- Resumo: O cultivo de Cannabis para tratamento médico comprovado (laudo médico, cadastro na Anvisa, laudo agronômico) pode ser amparado por salvo-conduto em habeas corpus preventivo; concedida liminar para 65 plantas por ano e importação de até 98 sementes por ano, enquanto durar o tratamento, vedada a comercialização.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144476.pdf
+
+## 249. HC nº 1144384 / RS (STJ)
+- Decisão monocrática (liminar). Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: A falta de vaga em estabelecimento adequado ao regime aberto não autoriza mantê-lo em regime mais gravoso (SV 56), e a ausência de mérito não muda isso; liminar parcial restabeleceu a prisão domiciliar monitorada até nova deliberação do juízo, que pode impor condições de proteção à vítima e decidir a regressão.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144384.pdf
+
+## 250. HC nº 1140480 / SP (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: Cumprido o requisito objetivo, é ilegal exigir maior vivência no regime semiaberto para progredir ao aberto, e a reincidência já foi considerada nos percentuais do art. 112 da LEP; ordem parcial determinou que o juízo reavalie a progressão.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1140480.pdf
+
+## 251. HC nº 1145595 / SP (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: A Lei 14.843/2024 não retroage e exame criminológico exige elementos concretos da execução; ordem restabeleceu a progressão ao semiaberto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145595.pdf
+
+## 252. HC nº 1145495 / SP (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: Não se pode exigir passagem ou permanência em regime intermediário para o livramento condicional (art. 83 do CP); ordem concedida em parte para o Juízo da execução reavaliar o pedido, sem conceder o benefício.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145495.pdf
+
+## 253. HC nº 1145379 / SP (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: O período de recolhimento domiciliar noturno deve ser detraído da pena, com conversão das horas em dias, mesmo sem monitoramento eletrônico (Tema 1.155/STJ); ordem concedida liminarmente para retificar os cálculos.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145379.pdf
+
+## 254. HC nº 1143173 / SP (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Posse ilegal de arma de fogo · Execução penal
+- Resumo: A jurisprudência do STJ admite, excepcionalmente, expedir a guia de execução definitiva antes do recolhimento ao cárcere quando a exigência for ônus excessivo ao sentenciado; ordem liminar determinou a guia para condenada que alega ser mãe de criança em amamentação, sem decidir a prisão domiciliar.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1143173.pdf
+
+## 255. HC nº 1145692 / SP (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Receptação · Execução penal
+- Resumo: O art. 9º, XV, do Decreto 12.790/2025 dispensa a reparação do dano quando presumida a incapacidade econômica (art. 12, § 2º), sem exigir arrependimento, voluntariedade ou prova adicional; HC não conhecido, ordem de ofício restabeleceu o indulto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145692.pdf
+
+## 256. AgRg no HC nº 1026386 / MG (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: A prática de novo crime durante o período de prova do livramento condicional não configura falta grave nem gera seus consectários (regramento próprio: arts. 86 a 88 do CP e 145 da LEP); em retratação, HC não conhecido e ordem de ofício afastou a falta grave.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1026386.pdf
+
+## 257. HC nº 1132395 / MG (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Associação para o tráfico · Execução penal
+- Resumo: O art. 112, §§ 3º e 4º, da LEP não impede progressão especial por associação para o tráfico, unificação de penas ou regime fechado quando ausentes os impedimentos legais; ordem determinou nova análise.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1132395.pdf
+
+## 258. HC nº 1126090 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: A Lei 14.843/2024, que tornou obrigatório o exame criminológico, não retroage a quem já cumpria pena por fatos anteriores, e faltas graves muito antigas, reincidência e gravidade abstrata não justificam o exame; HC não conhecido, ordem de ofício restabeleceu a progressão ao regime aberto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1126090.pdf
+
+## 259. RHC nº 242948 / SE (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Peculato · Lavagem de dinheiro · Execução penal
+- Resumo: Em situação excepcional, a jurisprudência do STJ admite expedir a guia de execução antes do recolhimento ao cárcere quando a exigência impede o acesso ao Juízo da execução, sem antecipar o mérito da prisão domiciliar humanitária; recurso provido, mantido o mandado de prisão.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-242948.pdf
+
+## 260. AgRg no REsp nº 2064836 / PA (STJ)
+- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Roubo · Dosimetria
+- Resumo: Em recurso exclusivo da defesa, é vedado substituir fundamentos da pena-base por novas razões mais gravosas, ainda que o quantum não mude (art. 617 do CPP); pena-base reduzida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2064836.pdf
+- Ementa oficial:
+  > AGRAVO REGIMENTAL NO RECURSO ESPECIAL. ROUBO MAJORADO TENTADO. DOSIMETRIA. PENA-BASE. REFORMATIO IN PEJUS QUALITATIVA. INOVAÇÃO DE FUNDAMENTOS DOSIMÉTRICOS EM RECURSO EXCLUSIVO DA DEFESA. VEDAÇÃO. CONFIGURAÇÃO. FUNDAMENTOS GENÉRICOS. USO DE ARMA BRANCA E PRÁTICA EM PRAÇA PÚBLICA. INSUFICIÊNCIA. REDUÇÃO DA PENA-BASE AO MÍNIMO LEGAL. FRAÇÃO DE REDUÇÃO PELA TENTATIVA. MANUTENÇÃO DA FRAÇÃO MÍNIMA DE 1/3. REEXAME DO QUADRO FÁTICO-PROBATÓRIO. INVIABILIDADE. SÚMULA N. 7 DO STJ. AGRAVO REGIMENTAL PARCIALMENTE PROVIDO.
+  > 1. A jurisprudência do Supremo Tribunal Federal, acolhida por esta Corte, é firme de que a vedação da reformatio in pejus não se restringe ao aspecto quantitativo da pena, alcança também sua dimensão qualitativa. O Tribunal ad quem, em recurso exclusivo da defesa, não pode inovar os fundamentos dosimétricos em desfavor do réu, ainda que o resultado numérico final permaneça inalterado. Ao fazê-lo, o órgão recursal cria nova e mais gravosa censura judicial sobre a conduta do condenado, compromete seu interesse recursal e seu direito à ampla defesa.
+  > 2. Esta Corte admite a revisão dos fundamentos dosimétricos em apelo exclusivo da defesa, desde que o resultado numérico não seja agravado. Cuida-se, pois, de orientação que autoriza a correção de fundamentos inidôneos, como a substituição de motivação abstrata por motivação concreta, mas não a inovação qualitativa que introduza novos elementos de censura não contemplados na sentença.
+  > 3.Embora o Tema n. 1.110 dos Recursos Repetitivos desta Corte (REsp n. 1.921.190/MG) autorize, após a Lei n. 13.654/2018, a utilização do emprego de arma branca como circunstância judicial na primeira fase, o julgador continua obrigado a apresentar fundamentação concreta e individualizada para tanto. A mera menção ao instrumento empregado, sem análise de sua especificidade no caso concreto, configura motivação genérica insuficiente a amparar a exasperação da pena-base. No que concerne à prática em praça pública em horário de grande movimentação, essa circunstância não revela, por si só, elemento de especial reprovabilidade que transcenda o tipo penal. O crime de roubo, por sua própria natureza, tende a ser praticado em espaços de acesso coletivo; a referência ao local público e ao horário de movimento, sem demonstração de que isso gerou efetivo dano adicional ou criou risco especialmente elevado às vítimas ou a terceiros, constitui valoração genérica vedada pela jurisprudência pacífica desta Corte Superior (HC n. 345.010/PE, rel. Ministro Sebastião Reis Júnior, 6ª T., DJe 4/11/2016).
+  > 4. No caso concreto, os agravantes foram condenados pela prática do crime do art. 157, § 2°, I e II, do CP, e a pena final foi fixada, após parcial provimento de suas apelações, em 4 anos, 10 meses e 20 dias de reclusão, em regime inicial semiaberto, mais multa. A defesa insurgiu-se contra dois pontos da decisão agravada: a manutenção da pena-base acima do mínimo legal, sob o argumento de que o Tribunal de origem incorreu em reformatio in pejus qualitativa ao substituir os fundamentos da sentença por novos vetores desfavoráveis — uso de arma branca e prática em praça pública —, além de ter se valido de fundamentos genéricos e inerentes ao próprio tipo penal; e a manutenção da fração de redução pela tentativa no patamar mínimo de 1/3, quando a execução do delito teria sido interrompida em fase inicial, a justificar a aplicação da fração máxima de 2/3.
+  > 5. No que toca à pena-base, o Tribunal de origem foi além da mera correção: reconheceu os erros da sentença e, em lugar de reduzi-la ao mínimo ou de corrigir os vetores já utilizados, substituiu os fundamentos por outros mais gravosos (uso de arma branca e local público), e manteve artificialmente o mesmo quantum. Isso configura, a um só tempo, violação do art. 617 do CPP e desrespeito ao dever de motivação das decisões judiciais (art. 93, IX, da CF). Afastados os novos fundamentos introduzidos pelo acórdão em grau de apelação, e reconhecida a inidoneidade dos fundamentos remanescentes da sentença que, como expressamente admitido pelo próprio Tribunal de origem, continham "equívocos", impõe-se a redução da pena-base ao mínimo legal de 4 anos de reclusão e 10 dias-multa.
+  > 6. No que toca à fração de redução pela tentativa, o acórdão não reconheceu sua interrupção em fase inicial do iter criminis. Ao contrário, concluiu que houve consumação plena e que a fração de 1/3 somente foi mantida em razão da vedação de reformatio in pejus. Rever essa conclusão, para fixar a tentativa em 2/3, demandaria necessariamente o reexame do quadro fático-probatório, providência vedada em recurso especial por força da Súmula n. 7 deste Superior Tribunal.
+  > 7. Agravo regimental parcialmente provido. Determinada a redução da pena dos agravantes para 3 anos, 6 meses e 20 dias de reclusão, em regime inicial aberto, e 9 dias-multa, fixados no mínimo legal de 1/30 do salário-mínimo vigente à época do delito, mantidos os demais termos da condenação.
+  > (AgRg no REsp n. 2.064.836/PA, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 12/11/2026, DJEN de 19/11/2026.)
+
+## 261. AREsp nº 3338643 / SP (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Furto · Princípio da insignificância
+- Resumo: A reincidência não afasta, por si só, a insignificância em furto qualificado de produtos de limpeza de R$ 120,00 restituídos de imediato; recurso provido para absolver (art. 386, III, do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3338643.pdf
+
+## 262. AgRg no AREsp nº 3346194 / PA (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Associação criminosa · Justa causa
+- Resumo: O crime do art. 288 do CP exige demonstração mínima de estabilidade e permanência do vínculo, que não decorre de pluralidade de agentes nem de episódio isolado; restabelecida a rejeição da denúncia só quanto à associação criminosa, com a ação seguindo pelo roubo.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3346194.pdf
+
+## 263. AREsp nº 3291314 / ES (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Tráfico de drogas · Posse ilegal de arma de fogo · Dosimetria · Tráfico privilegiado
+- Resumo: Reconhecida a majorante do art. 40, IV, da Lei 11.343/2006, a condenação autônoma pela mesma arma (art. 16, § 1º, I, da Lei 10.826/2003) é indevida (Tema 1.259/STJ), e o tráfico privilegiado sem elementos concretos vai à fração de 2/3; REsp não conhecido, ordem concedida de ofício e pena reduzida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3291314.pdf
+
+## 264. HC nº 1140142 / SP (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Receptação · Fundada suspeita · Busca e apreensão
+- Resumo: Nervosismo ou "atitude suspeita" genérica, sem descrever como se manifestou nem sua ligação com crime em curso, não configura fundada suspeita para a busca pessoal (arts. 240, § 2º, e 244 do CPP); provas ilícitas e ação penal trancada.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1140142.pdf
+
+## 265. AgRg no HC nº 981452 / MG (STJ)
+- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
+- Resumo: A apreensão de droga na via pública, sem indício concreto de uso da casa para o tráfico, não autoriza o ingresso domiciliar (art. 5º, XI, da CF; Tema 280/STF); anuladas as provas da residência e as derivadas, ressalvada a apreensão na via, e desprovido o agravo do MP.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-981452.pdf
+- Ementa oficial:
+  > AGRAVO REGIMENTAL NO HABEAS CORPUS. TRÁFICO DE DROGAS. DIREÇÃO PERIGOSA. RESISTÊNCIA. DESOBEDIÊNCIA. POSSE DE MUNIÇÕES. BUSCA PESSOAL E/ OU VEICULAR. INVASÃO DOMICILIAR. JUSTA CAUSA (ART. 244 DO CPP). INVIOLABILIDADE DE DOMICÍLIO (ART. 5º, XI, CF; RE 603.616/RO). LICITUDE DA BUSCA PESSOAL/VEICULAR. ILICITUDE DO INGRESSO DOMICILIAR E DAS PROVAS DERIVADAS. AUSÊNCIA DE ELEMENTOS PRÉVIOS CONCRETOS SOBRE USO DA RESIDÊNCIA PARA O TRÁFICO. FUNDADAS RAZÕES NÃO CONFIGURADAS. AGRAVO REGIMENTAL NÃO PROVIDO.
+  > 1. A Constituição da República, em seu art. 5º, LVI, repudia as provas originalmente ilícitas, bem como as que delas derivarem, como parte de uma política criminal inibidora do uso, pelo Estado, de meios ilegais para a obtenção de provas incriminatórias.
+  > 2. Diante de flagrante ilegalidade, é possível a concessão de habeas corpus de ofício, de modo que não se sustenta a alegação de que o trânsito em julgado impediria a análise da impetração.
+  > 3. Segundo o disposto no art. 244 do CPP, “A busca pessoal independerá de mandado, no caso de prisão ou quando houver fundada suspeita de que a pessoa esteja na posse de arma proibida ou de objetos ou papéis que constituam corpo de delito, ou quando a medida for determinada no curso de busca domiciliar”. Em julgamento sobre o tema, a Sexta Turma do STJ estabeleceu critérios para a medida: “1. Exige-se, em termos de standard probatório para busca pessoal ou veicular sem mandado judicial, a existência de fundada suspeita (justa causa) […]
+  > 2. Entretanto, a normativa constante do art. 244 do CPP não se limita a exigir que a suspeita seja fundada. É preciso, também, que esteja relacionada à ‘posse de arma proibida ou de objetos ou papéis que constituam corpo de delito’ […]
+  > 3. Não satisfazem a exigência legal, por si sós, meras informações de fonte não identificada […]
+  > 4. O fato de haverem sido encontrados objetos ilícitos […] após a revista não convalida a ilegalidade prévia […]
+  > 5. A violação dessas regras e condições legais para busca pessoal resulta na ilicitude das provas obtidas […]” (RHC n. 158.580/BA, Rel. Ministro Rogerio Schietti, 6ª T., DJe 25/4/2022).
+  > 4. Com relação à busca veicular, a Corte equipara-a à busca pessoal, reafirmando que o art. 244 do CPP rege a atuação: “[…] com relação à busca veicular, sabe-se que esta Corte Superior a equipara à busca pessoal, e o art. 244 do CPP assevera que ‘a busca pessoal independerá de mandado, no caso de prisão ou quando houver fundada suspeita […]’” (HC n. 691.441/SP, Rel. Ministro Antonio Saldanha Palheiro, 6ª T., DJe 26/4/2022).
+  > 5. No caso concreto, o Ministério Público narrou que, em 12/3/2020, o denunciado desobedeceu ordem de parada, empreendeu fuga em alta velocidade, arremessou objeto posteriormente identificado como pino de cocaína, foi contido após perseguição e busca pessoal sem apreensão de ilícitos, tendo os policiais se dirigido à residência “por haver suspeitas de que pudesse haver mais substância entorpecente”, onde localizaram expressiva quantidade de drogas, munições e apetrechos.
+  > 6. A abordagem não decorreu de subjetivismo policial: os elementos indicaram fundadas suspeitas de posse de objeto que constitui corpo de delito, notadamente a desobediência à ordem de parada, a direção perigosa e a ausência de habilitação, o que evidencia justa causa para a busca pessoal e veicular.
+  > 7. Quanto à inviolabilidade de domicílio, o STF, no RE n. 603.616/RO (Tema 280), fixou que “a entrada forçada em domicílio sem mandado judicial só é lícita, mesmo em período noturno, quando amparada em fundadas razões, devidamente justificadas a posteriori, que indiquem que dentro da casa ocorre situação de flagrante delito […]” (Rel. Ministro Gilmar Mendes, DJe 10/5/2016). As fundadas razões devem ser anteriores ao ingresso, não se admitindo que a constatação posterior de flagrância justifique a medida.
+  > 8. O STJ, ao dar concretude às “fundadas razões” extraídas do art. 240, § 1º, do CPP, tem exigido elementos prévios e concretos que indiquem crime no interior do imóvel (REsp n. 1.574.681/RS, Rel. Ministro Rogerio Schietti, DJe 30/5/2017).
+  > 9. No caso, a mera apreensão de um pino de cocaína em via pública não autoriza, por si, busca no interior da residência, ausentes indicativos concretos de que a casa estivesse sendo usada como base para o tráfico naquele momento.
+  > 10. Diante disso, verifica-se que a descoberta a posteriori de situação de flagrante decorreu de ingresso ilícito na moradia, em violação ao direito fundamental à inviolabilidade de domicílio, o que torna imprestáveis as provas obtidas e as delas derivadas.
+  > 11. No agravo regimental, a acusação não trouxe elementos concretos adicionais capazes de alterar os fundamentos, sendo assente que o agravo deve apresentar novos argumentos aptos a modificar o entendimento.
+  > 12. Agravo regimental não provido.
+  > (AgRg no HC n. 981.452/MG, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 12/11/2026, DJEN de 19/11/2026.)
+
+## 266. AgRg no HC nº 957032 / PE (STJ)
+- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Organização criminosa · Tráfico de drogas · Lavagem de dinheiro · Posse ilegal de arma de fogo · Busca e apreensão
+- Resumo: A busca e apreensão exige indícios de autoria, fundadas razões e necessidade concreta; despacho genérico que não adota fundamentos por remissão é inválido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-957032.pdf
+- Ementa oficial:
+  > AGRAVO REGIMENTAL NO HABEAS CORPUS. ORGANIZAÇÃO CRIMINOSA, TRÁFICO DE DROGAS, LAVAGEM DE CAPITAIS, POSSE/PORTE DE ARMA DE FOGO, USURA E SONEGAÇÃO FISCAL. BUSCA DOMICILIAR. FUNDAMENTAÇÃO. TÉCNICA DE FUNDAMENTAÇÃO PER RELATIONEM. PROVAS ILÍCITAS E DERIVADAS. ADEQUAÇÃO DO HABEAS CORPUS. NULIDADE. AGRAVO REGIMENTAL NÃO PROVIDO.
+  > 1. O habeas corpus é a via adequada para pleitear a nulidade de provas, como no caso em apreço, pois ainda que não se revele imediata ameaça ao direito de locomoção, a continuidade das investigações baseada em prova ilícita pode gerar início da persecução penal e, consequentemente, eventual futura restrição à liberdade da parte.
+  > 2. Consoante imposição do art. 93, IX, primeira parte, da Constituição da República de 1988, “todos os julgamentos dos órgãos do Poder Judiciário serão públicos, e fundamentadas todas as decisões, sob pena de nulidade”, exigência que funciona como garantia da atuação imparcial e secundum legis (sentido lato) do órgão julgador.
+  > 3. À luz do referido comando constitucional, é necessária fundamentação idônea a justificar a medida de busca e apreensão, mediante demonstração da presença de indícios de autoria e da existência de fundadas razões (art. 240, § 1º, do CPP), a fim de evidenciar a necessidade da medida naquele estágio da persecução penal.
+  > 4. Conforme visto, não houve fundamentação concreta e idônea a justificar a medida de busca e apreensão, porquanto o Juízo singular não demonstrou nem a presença de indícios de autoria, nem a existência de fundadas razões (art. 240, § 1º, do CPP), muito menos a necessidade da medida, evidenciando-se, assim, o caráter genérico da decisão.
+  > 5. Não se desconhece que esta Corte Superior admite o emprego da técnica de fundamentação per relationem. Contudo, no caso, nem sequer se pode falar que haja sido utilizada essa técnica de fundamentação, porquanto o Magistrado não afirmou que adotava como seus os fundamentos do pedido da autoridade policial; na verdade, limitou-se a deferi-lo com menções genéricas à observância do disposto nos arts. 240 e seguintes do CPP.
+  > 6. Ausentes fatos novos ou teses jurídicas diversas que permitam a análise do caso sob outro enfoque, deve ser mantida a decisão agravada. “É assente nesta Corte Superior de Justiça que o agravo regimental deve trazer novos argumentos capazes de alterar o entendimento anteriormente firmado, sob pena de ser mantida a r. decisão vergastada pelos próprios fundamentos” (AgRg no HC n. 749.888/RS, Rel. Ministro Jesuíno Rissato (Desembargador Convocado do TJDFT), 5ª T., DJe 26/8/2022).
+  > 7. Agravo regimental não provido.
+  > (AgRg no HC n. 957.032/PE, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 12/11/2026, DJEN de 19/11/2026.)
+
+## 267. HC nº 1145357 / MS (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Tráfico de drogas · Porte de drogas para consumo pessoal
+- Resumo: Quantidade ínfima (8 g de maconha e 1 g de pasta-base), sem balança, anotações, compradores ou flagrante de venda, em acusados primários e usuário com internações, gera dúvida sobre a mercancia e impõe a desclassificação para o art. 28 da Lei 11.343/2006 (art. 156 do CPP); ordem concedida de ofício.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145357.pdf
+
+## 268. HC nº 1143961 / RJ (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Dosimetria
+- Resumo: A natureza da droga (art. 42 da Lei 11.343/2006) não justifica elevar a pena-base quando a quantidade (19,65 g de cocaína) não é expressiva; pena-base ao mínimo, mantidas as condenações por tráfico e associação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1143961.pdf
+
+## 269. HC nº 1113446 / CE (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Homicídio qualificado · Prisão e medidas cautelares · Excesso de prazo
+- Resumo: A Súmula 21/STJ admite superação excepcional quando a prisão se prolonga sem previsão de júri (preso há mais de 4 anos, pronunciado há cerca de 2) por demora não imputável só à defesa; preventiva substituída por cautelares a fixar pelo juízo de origem.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1113446.pdf
+
+## 270. REsp nº 2304652 / RS (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Execução penal · Competência
+- Resumo: A unicidade da execução penal e o art. 51 do CP levam a multa cumulada com pena privativa cumprida em presídio estadual ao juízo estadual da execução, mesmo em condenação da Justiça Federal; recurso especial provido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2304652.pdf
+
+## 271. RHC nº 252685 / RN (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: A preventiva exige risco individualizado: a reiteração apontada era só do corréu, e 515,91 g de maconha e 19,44 g de cocaína, embora com indícios de mercancia, não são quantidade expressiva para prender réu primário; preventiva revogada, ressalvadas cautelares.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-252685.pdf
+
+## 272. HC nº 1128021 / PR (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Homicídio qualificado · Lesão corporal grave · Tribunal do Júri · Dosimetria
+- Resumo: No Júri, a reincidência só incide se alegada nos debates (art. 492, I, b, do CPP); a menção do réu à condenação anterior no interrogatório não supre a omissão da acusação; agravante afastada e pena reduzida para 17 anos e 8 meses.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1128021.pdf
+
+## 273. HC nº 1117415 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: A falta grave exige prova concreta da autoria ou participação do apenado; o vínculo afetivo com a visitante que tenta introduzir droga não a presume (responsabilidade pessoal, art. 5º, XLV, da CF); restabelecida a absolvição na falta.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1117415.pdf
+
+## 274. REsp nº 2286350 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Estupro de vulnerável
+- Resumo: Nega seguimento ao recurso do MP (Súmula 83/STJ): a absolvição por atipicidade material do art. 217-A do CP, por distinguishing do Tema 918/STJ em relacionamento consentido, com ciência da família e filho em comum, está de acordo com a jurisprudência do STJ para fatos anteriores à Lei 15.353/2026; absolvição mantida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2286350.pdf
+
+## 275. REsp nº 2205536 / RS (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Furto · Dosimetria
+- Resumo: O art. 617 do CPP impede agravar qualitativamente pena substitutiva em recurso exclusivo da defesa; restabelecida a prestação pecuniária da sentença.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2205536.pdf
+
+## 276. HC nº 1145721 / SP (STJ)
+- Decisão monocrática (liminar). Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: Preventiva fundada em cerca de 10 g de cocaína e antecedente de 2014 é desproporcional (art. 282 do CPP); substituída liminarmente por comparecimento periódico e proibição de ausentar-se da comarca (art. 319, I e IV).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145721.pdf
+
+## 277. RHC nº 251170 / CE (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Organização criminosa · Corrupção ativa · Excesso de prazo · Prisão e medidas cautelares
+- Resumo: Encerrada a instrução, a Súmula 52/STJ não legitima demora desarrazoada para sentenciar réu preso; mantida a preventiva (ação complexa, dezenas de réus), recurso negado, mas ordem de ofício para sentença em até 60 dias.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-251170.pdf
+
+## 278. RHC nº 250743 / MG (STJ)
+- Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Violência doméstica · Prisão e medidas cautelares
+- Resumo: Quadro grave de saúde mental (ideação suicida com planejamento) sem psiquiatra nem tratamento contínuo na unidade prisional justifica a prisão domiciliar humanitária (art. 318, II, do CPP), com monitoração e medidas protetivas à vítima; recurso provido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-250743.pdf
+
+## 279. RHC nº 250482 / PR (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: Mesmo presentes os requisitos da preventiva, cautelares do art. 319 do CPP podem ser suficientes e adequadas, por proporcionalidade, quando a droga apreendida é pouca (8 g de cocaína) e o réu é primário; recurso provido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-250482.pdf
+
+## 280. HC nº 1144599 / CE (STJ)
+- Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Tráfico de drogas · Dosimetria
+- Resumo: Pequena quantidade de droga (40 g de maconha e 7 pinos de cocaína), mesmo com variedade, não justifica elevar a pena-base do art. 33 com base no art. 42 da Lei 11.343/2006; HC não conhecido, ordem de ofício fixou a pena-base no mínimo legal e determinou o redimensionamento, mantidos os demais termos.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144599.pdf
+
+## 281. HC nº 1089050 / SP (STJ)
+- Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: A aprovação parcelada em vários exames do ENCCEJA gera remição (Res. CNJ 391/2021 e EREsp 1.979.591/SP, Terceira Seção), na base de 1.600 horas do ensino fundamental, 1 dia a cada 12 horas, com acréscimo de 1/3 pela conclusão; ordem de ofício determinou a remição de 177 dias, sujeita à conferência das notas pelo juízo.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1089050.pdf
+
+## 282. HC nº 1131723 / MA (STJ)
+- Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Execução penal
+- Resumo: O art. 7º, VI, do Decreto 11.302/2022 excepciona o tráfico privilegiado da vedação ao indulto, sem que a pena abstrata do tráfico simples impeça o benefício; ordem de ofício afastou esse óbice para exame dos demais requisitos.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1131723.pdf
+
+## 283. HC nº 1125328 / SP (STJ)
+- Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Execução penal
+- Resumo: O art. 112, § 3º, V, da LEP exige condenação por organização criminosa (Lei 12.850/2013) e não alcança associação para o tráfico (Tema 1.374/STJ, aplicado); ordem de ofício afastou o óbice e remeteu ao juízo da execução os demais requisitos, mantido o indeferimento da prisão domiciliar.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1125328.pdf
+
+## 284. HC nº 1145338 / RJ (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Homicídio qualificado · Tráfico de drogas · Execução penal
+- Resumo: A negativa de progressão apoiada em evasão remota (2011) exige motivação individualizada que enfrente a evolução posterior (comportamento excepcional, trabalho), embora o histórico integral possa ser considerado e o requisito objetivo não gere direito automático; ordem de ofício cassou o acórdão e mandou o juízo reapreciar, sem conceder a progressão.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145338.pdf
+
+## 285. HC nº 1145879 / DF (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Cannabis medicinal
+- Resumo: O cultivo artesanal de Cannabis para fins medicinais não preenche a tipicidade material da Lei 11.343/2006 quando comprovada a necessidade médica; HC não conhecido, salvo-conduto concedido de ofício nos limites da prescrição médica.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145879.pdf
+
+## 286. HC nº 1114313 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: Gravidade abstrata dos crimes, reincidência, longa pena e falta grave antiga (2018) não bastam para negar o livramento condicional, ainda que se considere todo o histórico prisional (Tema 1.161/STJ); ordem de ofício cassou o acórdão e mandou o juízo da execução conceder o livramento, salvo novos impedimentos.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1114313.pdf
+
+## 287. HC nº 1114288 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Furto · Execução penal
+- Resumo: O art. 12, § 2º, do Decreto 12.790/2025 presume hipossuficiência do assistido pela Defensoria e dispensa reparação do dano para o indulto; ordem determinou novo exame dos demais requisitos.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1114288.pdf
+
+## 288. HC nº 1115617 / PR (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: A portaria que regula a inserção do atestado de trabalho no sistema não pode impedir o exame da remição (art. 126 da LEP) quando a própria administração descumpre o art. 129; HC não conhecido, ordem de ofício para o juízo da execução verificar a autenticidade do atestado e examinar o pedido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1115617.pdf
+
+## 289. HC nº 1145587 / PR (STJ)
+- Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Contrabando  ·  Prisão e medidas cautelares  ·  Superação da Súmula 691
+- Resumo: Não se mantém preso quem só não pagou a fiança, havendo cautelares do art. 319 do CPP suficientes; superada a Súmula 691, ordem concedida para aguardar o processo em liberdade, sem pagamento prévio da fiança, que continua fixada.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145587.pdf
+
+## 290. HC nº 1145208 / RS (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Cannabis medicinal
+- Resumo: O plantio de maconha para fins medicinais não preenche a tipicidade material da Lei 11.343/2006 e autoriza salvo-conduto para cultivo e importação de sementes, comprovada a necessidade médica; HC não conhecido, ordem concedida de ofício nos limites do laudo agronômico e da prescrição.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145208.pdf
+
+## 291. HC nº 1144527 / SP (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: O art. 9º, XV, do Decreto 12.790/2025 dispensa a reparação do dano quando presumida a incapacidade econômica (art. 12, § 2º, I: assistência pela Defensoria Pública), sem exigir voluntariedade ou arrependimento; HC não conhecido, ordem de ofício para o Juízo da execução prosseguir na análise do indulto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144527.pdf
+
+## 292. HC nº 1117613 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Roubo · Receptação · Execução penal
+- Resumo: A Lei 14.843/2024 não retroage para exigir exame criminológico por fatos anteriores, e gravidade ou saldo de pena não bastam; ordem restabeleceu a progressão sem exame.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1117613.pdf
+
+## 293. HC nº 1116802 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: A perda de dias remidos por falta grave exige fundamentação concreta (arts. 57 e 127 da LEP), e fração máxima de 1/3 com motivação genérica é ilegal; ordem de ofício cassou a perda para nova decisão, mantidas a falta grave, a regressão e a data-base.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1116802.pdf
+
+## 294. RHC nº 253240 / SP (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Cannabis medicinal
+- Resumo: Cabe salvo-conduto (HC preventivo) para cultivo doméstico de Cannabis e importação de sementes com fins medicinais, quando há laudo médico, autorização da ANVISA e laudo agronômico; recurso provido para conceder 133 plantas e 152 sementes por ano.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-253240.pdf
+
+## 295. REsp nº 2260696 / PA (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Tráfico de drogas · Fundada suspeita · Busca e apreensão
+- Resumo: Dispersar-se de grupo e gerar impressão subjetiva dos policiais, sem dado objetivo anterior, não configura fundada suspeita para busca pessoal (art. 244 do CPP); sentença absolutória restabelecida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2260696.pdf
+- Ementa oficial:
+  > RECURSO ESPECIAL. PENAL. PROCESSUAL PENAL. TRÁFICO DE DROGAS. BUSCA PESSOAL. AUSÊNCIA DE FUNDADA SUSPEITA. PATRULHAMENTO DE ROTINA. DISPERSÃO DE GRUPO. IMPRESSÃO SUBJETIVA DOS AGENTES. AUSÊNCIA DE CÂMERAS CORPORAIS, DENÚNCIA ANÔNIMA PRÉVIA, CAMPANA OU OPERAÇÃO POLICIAL DIRIGIDA. ILICITUDE DAS PROVAS. TEORIA DOS FRUTOS DA ÁRVORE ENVENENADA. RESTABELECIMENTO DA SENTENÇA ABSOLUTÓRIA.
+  > 1. Trata-se de recurso especial interposto contra acórdão que, ao dar provimento à apelação do Ministério Público, reformou sentença absolutória e condenou a recorrente à pena de 4 anos e 2 meses de reclusão, em regime semiaberto, e 420 dias-multa, como incursa no art. 33, caput, c/c o § 4º, da Lei n. 11.343/2006.
+  > 2. A questão em discussão consiste em definir se a busca pessoal realizada durante patrulhamento ostensivo de rotina, motivada unicamente pela dispersão de grupo ao avistar a viatura policial, sem investigação prévia, denúncia anônima especificada, campana, operação policial dirigida, câmeras corporais ou qualquer outro elemento objetivo e verificável, preenche o requisito de fundada suspeita previsto no art. 244 do Código de Processo Penal.
+  > 3. O art. 244 do Código de Processo Penal condiciona a realização de busca pessoal sem mandado judicial à existência de fundada suspeita, baseada em elementos objetivos, concretos e verificáveis que indiquem, no momento da abordagem, que o indivíduo oculta consigo arma proibida, drogas ou objetos que constituam corpo de delito. Impressões subjetivas dos agentes, tirocínio policial e a percepção de conduta suspeita genérica não preenchem esse standard probatório.
+  > 4. No caso, a abordagem decorreu de patrulhamento ostensivo de rotina em que os policiais avistaram um grupo de pessoas reunidas em via pública e, ao se aproximarem, viram os integrantes se dispersar. Não havia denúncia anônima especificada sobre o local ou sobre a recorrente, nenhuma operação policial prévia direcionada ao endereço, nenhuma campana, nem qualquer informação de inteligência policial. A dispersão do grupo foi o único elemento utilizado para justificar a revista.
+  > 5. Não há registro nos autos de que os policiais utilizavam câmeras corporais durante a diligência, o que impede qualquer controle objetivo sobre as circunstâncias da abordagem. Igualmente, não se registrou qualquer comportamento evasivo individualizado da recorrente, tentativa de fuga, ato de arremessar ou ocultar objeto, nem nenhuma outra conduta concreta que, referida especificamente a ela, pudesse gerar suspeita fundada de que portava entorpecentes.
+  > 6. A circunstância de o companheiro da recorrente ser conhecido da polícia por suposto envolvimento criminoso não se projeta automaticamente sobre ela. A suspeita há de recair sobre a pessoa efetivamente abordada, com base em dados objetivos relativos à sua conduta no momento da diligência, e não sobre vínculos pessoais ou familiares com terceiros investigados. Admitir o contrário equivaleria a validar uma forma de responsabilidade por associação incompatível com as garantias do Estado Democrático de Direito.
+  > 7. O local da abordagem é uma via pública. O acórdão recorrido não registrou que o endereço fosse reconhecido, à época, como ponto de tráfico de entorpecentes de forma estável e notória. Ainda que assim fosse, a simples permanência em localidade associada ao tráfico também não configura, por si só, fundada suspeita apta a legitimar a revista pessoal de qualquer indivíduo presente no lugar.
+  > 8. A eventual coerência dos depoimentos dos policiais militares entre si não supre a ausência de justa causa para a busca pessoal. O standard probatório exigido pelo art. 244 do Código de Processo Penal deve ser aferido com base no que existia antes da diligência, e não retroativamente validado pelo encontro fortuito de substância ilícita. A descoberta do entorpecente não convalida a revista realizada sem fundada suspeita prévia.
+  > 9. Reconhecida a ilicitude da busca pessoal, todas as provas dela decorrentes são igualmente nulas, nos termos do art. 157, § 1º, do Código de Processo Penal, pela teoria dos frutos da árvore envenenada. Sem as provas obtidas por derivação do ato ilegal, a materialidade delitiva não se sustenta, impondo-se o restabelecimento da sentença absolutória.
+  > 10. Recurso especial provido.
+  > (REsp n. 2.260.696/PA, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
+
+## 296. REsp nº 2151118 / PR (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
+- Resumo: Denúncia anônima sem investigação prévia e anuência do morador não documentada não justificam busca domiciliar (art. 157 do CPP); provas ilícitas e absolvição.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2151118.pdf
+- Ementa oficial:
+  > PENAL E PROCESSUAL PENAL. RECURSO ESPECIAL. TRÁFICO DE DROGAS. BUSCA DOMICILIAR SUBSIDIADA EM DENÚNCIA ANÔNIMA. AUSÊNCIA DE PRÉVIA INVESTIGAÇÃO OU CAMPANA. NULIDADE. AUSÊNCIA DE REGISTRO DA ANUÊNCIA DO MORADOR. ABSOLVIÇÃO.
+  > 1. Hipótese em que a prova decorrente do ingresso policial no domicílio deve ser reputada ilícita, porque conforme consta na sentença e no acórdão, os policiais teriam se dirigido à residência do acusado, em razão de denúncia anônima, sem nenhuma notícia de prévia investigação ou campana que justificassem as fundadas razões para a medida.
+  > 2. Embora as instâncias ordinárias tenham asseverado que o acesso dos policiais ao domicílio do acusado foi franqueado, não há comprovação de que tal acesso tenha ocorrido nos moldes delimitados no julgamento do HC n. 598.051/SP.
+  > 3. Recurso especial provido.
+  > (REsp n. 2.151.118/PR, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
+
+## 297. AgRg no REsp nº 1860570 / MT (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Corrupção passiva · Lavagem de dinheiro
+- Resumo: Receber ou repassar vantagem por interposta pessoa, como exaurimento da corrupção, não configura lavagem sem atos autônomos de ocultação ou dissimulação (art. 1º da Lei 9.613/1998); absolvição restabelecida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-1860570.pdf
+- Ementa oficial:
+  > AGRAVO REGIMENTAL EM RECURSO ESPECIAL. CORRUPÇÃO PASSIVA. LAVAGEM DE CAPITAIS. TRANSFERÊNCIA DE VALORES POR INTERPOSTA PESSOA. MERO EXAURIMENTO DO DELITO ANTECEDENTE. AUSÊNCIA DE ATOS AUTÔNOMOS DE OCULTAÇÃO OU DISSIMULAÇÃO. PRECEDENTE DO SUPREMO TRIBUNAL FEDERAL (AP 644). ABSOLVIÇÃO RESTABELECIDA.
+  > 1. O simples recebimento ou repasse de vantagem indevida por intermédio de interposta pessoa, quando inserido na própria dinâmica do delito antecedente, não configura, por si só, o crime de lavagem de capitais.
+  > 2. A caracterização do delito previsto no art. 1º da Lei n. 9.613/1998 exige a demonstração de atos autônomos de ocultação, dissimulação ou reintegração de bens, direitos ou valores, distintos daqueles necessários à consumação ou ao exaurimento da infração penal antecedente.
+  > 3. Hipótese em que a moldura fática delineada pelas instâncias ordinárias evidencia que a utilização da parte agravante como interposta pessoa se destinou exclusivamente a viabilizar o recebimento da vantagem indevida pelo parlamentar, sem a prática de condutas autônomas aptas a caracterizar a lavagem de capitais.
+  > 4. Agravo regimental provido para restabelecer a absolvição da parte agravante quanto ao delito de lavagem de capitais.
+  > (AgRg no REsp n. 1.860.570/MT, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
+
+## 298. AREsp nº 3403456 / SC (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Roubo · Reconhecimento de pessoa
+- Resumo: Reconhecimentos sem observância do art. 226 do CPP, e depoimentos que apenas os reiteram, não são prova independente (Tema 1.258/STJ); sem outra base, absolvição (art. 386, VII, do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3403456.pdf
+
+## 299. AREsp nº 3101127 / DF (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Tortura · Reconhecimento de pessoa
+- Resumo: A inobservância do art. 226 do CPP invalida o reconhecimento como prova da autoria (Tema 1.258/STJ); cassada a condenação do recorrente, para o Tribunal reexaminar se há prova independente.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3101127.pdf
+
+## 300. REsp nº 2236562 / RS (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Tráfico de drogas · Porte ilegal de arma de fogo · Fundada suspeita · Busca e apreensão
+- Resumo: Infração administrativa de trânsito, sem comportamento suspeito prévio, não constitui fundada suspeita para busca pessoal e veicular (arts. 240, § 2º, e 244 do CPP); mantida a absolvição.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2236562.pdf
+- Ementa oficial:
+  > RECURSO ESPECIAL. PENAL. PROCESSO PENAL. TRÁFICO DE DROGAS. PORTE ILEGAL DE ARMA DE FOGO. BUSCA PESSOAL E VEICULAR. AUSÊNCIA DE FUNDADA SUSPEITA. ILICITUDE DAS PROVAS. ABSOLVIÇÃO MANTIDA.
+  > 1. Trata-se de recurso especial interposto contra acórdão que absolveu o réu, de ofício, em razão da nulidade da busca pessoal e veicular por ausência de fundada suspeita.
+  > 2. A questão controvertida consiste em definir se a abordagem motivada unicamente por infração administrativa de trânsito (placa de identificação dobrada), sem comportamento suspeito prévio do agente, autoriza a busca pessoal e a subsequente revista no baú da motocicleta sob alegada confissão informal.
+  > 3. Nos termos do art. 240, § 2º, e do art. 244, ambos do Código de Processo Penal, a busca pessoal sem mandado judicial exige fundada suspeita de que o indivíduo oculte consigo armas ou objetos ilícitos, não bastando a mera constatação de irregularidade administrativa de trânsito.
+  > 4. A suposta confissão informal do réu sobre a posse de drogas e arma no baú do veículo, logo após busca pessoal infrutífera, carece de verossimilhança e de comprovação idônea por meio de registro audiovisual, cujo ônus probatório incumbe ao Estado.
+  > 5. Recurso especial improvido.
+  > (REsp n. 2.236.562/RS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
+
+## 301. REsp nº 2185167 / GO (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Estupro de vulnerável
+- Resumo: Recurso do MP não conhecido por falta de impugnação específica e reexame de prova; mantida a extinção da ação penal por coisa julgada (segunda denúncia sobre fato já julgado, sem aditamento).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2185167.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. RECURSO ESPECIAL. ESTUPRO DE VULNERÁVEL. AÇÃO PENAL EXTINTA NO JULGAMENTO DA APELAÇÃO. COISA JULGADA MATERIAL RECONHECIDA PELO TRIBUNAL DE ORIGEM. DUPLA PERSECUÇÃO PELOS MESMOS FATOS. SEGUNDA DENÚNCIA ALCANÇANDO O MESMO EVENTO JÁ ABRANGIDO NA PRIMEIRA AÇÃO PENAL. EXTENSÃO TEMPORAL DOS ABUSOS APURADA NA PRIMEIRA INSTRUÇÃO. NECESSIDADE DE ADITAMENTO DA DENÚNCIA. IMPUGNAÇÃO RECURSAL GENÉRICA. INOBSERVÂNCIA DA DIALETICIDADE RECURSAL. INCIDÊNCIA DA SÚMULA 283/STF. PRETENSÃO QUE DEMANDA REVOLVIMENTO DA MOLDURA FÁTICO-PROBATÓRIA. INCIDÊNCIA DA SÚMULA 7/STJ. Recurso especial não conhecido.
+  > (REsp n. 2.185.167/GO, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
+
+## 302. REsp nº 2256155 / MG (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Violência doméstica
+- Resumo: Segundo a premissa fixada pelo TJMG, o consentimento da vítima para contato sobre a guarda da filha, sem dolo de perturbá-la, afasta a tipicidade do art. 24-A da Lei 11.340/2006; recurso do MP desprovido por maioria (Súmula 7/STJ) e mantida a absolvição.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2256155.pdf
+- Ementa oficial:
+  > RECURSO ESPECIAL. DIREITO PENAL E PROCESSUAL PENAL. AMEAÇA E DESCUMPRIMENTO DE MEDIDAS PROTETIVAS. VIOLAÇÃO DO ART. 24-A DA LEI N. 11.340/2006. CONSENTIMENTO DA VÍTIMA. CONTATOS PARA TRATAR DA GUARDA DA FILHA. ANUÊNCIA RECONHECIDA PELO ACÓRDÃO. AUSÊNCIA DE DOLO DE PERTURBAR A INTEGRIDADE. ATIPICIDADE DA CONDUTA. ABSOLVIÇÃO COM FUNDAMENTO NO ART. 386, III, DO CPP. PRECEDENTES DO STJ. TESE DE RESTABELECIMENTO DA CONDENAÇÃO. ÓBICE DA SÚMULA 7/STJ. NECESSIDADE DE REEXAME FÁTICO-PROBATÓRIO.
+  > 1. No que se refere à tese recursal sobre o consentimento da vítima e a tipicidade do art. 24-A da Lei n. 11.340/2006, o voto condutor absolveu o recorrido com base em duas premissas essenciais: (i) anuência da vítima no contato mantido com o recorrido, exclusivamente para decidirem sobre questões atinentes à guarda da filha que possuem em comum; e (ii) ausência de dolo de perturbar a integridade física ou psíquica da ofendida, pois ele queria, tão somente, buscar a filha para passear e, assim que o fez, logo saiu do local.
+  > 2. Nos termos da jurisprudência desta Corte Superior, o consentimento da vítima para aproximação afasta ameaça ou lesão ao bem jurídico tutelado pelo art. 24-A, o que impõe o reconhecimento da atipicidade da conduta e absolvição com fundamento no art. 386, III, do Código de Processo Penal. Precedente.
+  > 3. Embora o recurso pretenda afastar a premissa de anuência da vítima no contato fixada no acórdão, à luz do voto vencido que registrou a não autorização para aproximação à residência; e redefinir o dolo do art. 24-A a partir do conhecimento e da voluntariedade do descumprimento. O acórdão recorrido, idoneamente, firmou a absolvição com base em consentimento para contatos strictu sensu ligados à guarda da filha e na ausência de intenção de importunar – qualificando a conduta como atípica –, em consonância com precedentes desta Corte que afastam a tipicidade do art. 24-A quando comprovado o consentimento da vítima.
+  > 4. O acórdão recorrido fixou, como premissa fática, que houve anuência da vítima para contatos exclusivamente atinentes à guarda da filha comum, bem como que a aproximação do recorrido teve a finalidade de buscar a criança e, após, se retirar. A tese recursal – de que o consentimento não pode ser presumido e de que jamais houve autorização para aproximação à residência – pretende afastar essa premissa, apoiando-se inclusive em trechos do voto vencido, o que demandaria reavaliação do conjunto fático-probatório para redefinir o alcance e a extensão do alegado consentimento, providência vedada na via especial.
+  > 5. Recurso especial improvido.
+  > (REsp n. 2.256.155/MG, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
+
+## 303. AREsp nº 3402258 / SP (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Direito ao silêncio · Dosimetria
+- Resumo: A ausência de confissão não restringe a minorante do tráfico privilegiado, sob pena de punir o exercício da não autoincriminação, e natureza e quantidade não expressivas, sem fundamentação concreta adicional, não justificam fração inferior a 2/3 (art. 33, § 4º, da Lei 11.343/2006); agravo não conhecido, mas concedido habeas corpus de ofício para aplicar 2/3.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3402258.pdf
+
+## 304. AREsp nº 3367964 / MT (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Tráfico de drogas · Testemunho indireto · Dosimetria
+- Resumo: A majorante do art. 40, VI, da Lei 11.343/2006 não se sustenta apenas em declarações extrajudiciais do adolescente, não confirmadas em juízo, e no testemunho policial que as repete (art. 155 do CPP); afastado o aumento e restabelecida a pena da sentença.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3367964.pdf
+
+## 305. REsp nº 2289287 / SC (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
+- Resumo: Quantidade de droga não exacerbada (14,5 g de MDMA e 5,1 g de cocaína), ainda que de natureza altamente deletéria, não justifica limitar a minorante a 1/3; aplicada a fração de 2/3 (art. 33, § 4º, da Lei 11.343/2006).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2289287.pdf
+
+## 306. AREsp nº 3397208 / ES (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Tráfico de drogas · Dosimetria
+- Resumo: Natureza da droga e quantia apreendida, usadas para afastar o tráfico privilegiado, não podem exasperar também a pena-base como circunstâncias do crime; decotada a vetorial, pena reduzida para 5 anos e 1 mês, mantidos o regime fechado e a condenação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3397208.pdf
+
+## 307. REsp nº 2289854 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria · Ato infracional (ECA)
+- Resumo: Registro de ato infracional análogo ao tráfico, sem contextualização temporal nem das circunstâncias, não evidencia dedicação a atividades criminosas; reconhecido o tráfico privilegiado em 2/3 (15,94 g de crack), com regime aberto e restritivas (SV 59); mantida a majorante do art. 40, III.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2289854.pdf
+
+## 308. AREsp nº 3428403 / SC (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Homicídio · Incêndio · Dosimetria
+- Resumo: Concurso de crimes não motiva a culpabilidade negativa em outro delito, pois o réu já responde pelo concurso material; excluída a vetorial, a pena do incêndio cai para 4 anos (art. 59 do CP), mantida a dosimetria do homicídio.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3428403.pdf
+
+## 309. AREsp nº 3386451 / MG (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria · ANPP
+- Resumo: Quantidade de droga (360,21 g de cocaína e 10 buchas de maconha) não justifica o redutor do tráfico privilegiado no mínimo; aplicada a fração de 1/2 (art. 33, § 4º, da Lei 11.343/2006), com regime aberto e restritivas, e remetidos os autos ao MP para avaliar motivadamente o ANPP (art. 28-A do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3386451.pdf
+
+## 310. AgRg no RHC nº 202378 / RJ (STJ)
+- Decisão colegiada. Relator: Min. Joel Ilan Paciornik; redator do acórdão: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Corrupção ativa · Crimes contra a Administração Pública · Competência · Quebra de sigilo
+- Resumo: A teoria do juízo aparente exige dúvida objetiva sobre a competência no momento do ato; se o elemento da competência federal já constava dos anexos da denúncia, a ratificação não convalida (arts. 564, I, e 567 do CPP); anulados os atos decisórios e as provas derivadas, sem trancamento da ação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-202378.pdf
+- Ementa oficial:
+  > PROCESSO PENAL. AGRAVO REGIMENTAL NO RECURSO EM HABEAS CORPUS. 1. CORRUPÇÃO ATIVA E FRUSTRAÇÃO DO CARÁTER COMPETITIVO DE LICITAÇÃO. VERBAS DO SUS REPASSADAS FUNDO A FUNDO. COMPETÊNCIA DA JUSTIÇA FEDERAL INCONTROVERSA. 2. TEORIA DO JUÍZO APARENTE. EXIGÊNCIA DE DÚVIDA OBJETIVA SOBRE A COMPETÊNCIA NO MOMENTO DO ATO. 3. ORIGEM FEDERAL DOS RECURSOS DEMONSTRADA EM DOCUMENTO ANEXADO À DENÚNCIA. RATIFICAÇÃO PELO JUÍZO FEDERAL. IMPOSSIBILIDADE QUANDO O ELEMENTO REVELADOR DA COMPETÊNCIA JÁ CONSTAVA DOS AUTOS. 4. NULIDADE DOS ATOS DECISÓRIOS DO JUÍZO ESTADUAL. ILICITUDE DAS PROVAS. PROSSEGUIMENTO DA AÇÃO PENAL NO JUÍZO FEDERAL. 5. AGRAVO REGIMENTAL PROVIDO.
+  > 1. A competência da Justiça Federal é incontroversa, pois o próprio Juízo Federal a reconheceu com base no art. 109, IV, da CF, por se tratar de recursos do SUS repassados ao Município na modalidade fundo a fundo. A controvérsia se restringe às consequências da incompetência sobre os atos praticados pelo Juízo estadual. Seu exame não demanda revolvimento fático-probatório, pois cuida-se de atribuir qualificação jurídica a fatos descritos nas próprias decisões das instâncias ordinárias.
+  > 2. A teoria do juízo aparente permite aproveitar atos praticados por juízo então tido por competente, quando a causa modificadora da competência somente se revela depois. O critério é temporal e objetivo: importa o que os autos revelavam no momento da decisão, e não o que o julgador efetivamente percebeu. A ratificação pelo juízo competente não cria retroativamente jurisdição inexistente e pressupõe dúvida objetiva no momento originário, sob pena de converter a teoria em cláusula geral de convalidação de incompetências absolutas.
+  > 3. No caso, quando a denúncia foi recebida e as medidas cautelares foram decretadas, já constava dos anexos da peça acusatória o extrato do Portal da Transparência que registrava transferências fundo a fundo de recursos federais do SUS à empresa contratada. Esse documento foi utilizado pelo próprio Ministério Público estadual e serviu de fundamento para o Juízo Federal afirmar sua competência. A ausência de remissão especial no corpo da denúncia e o erro escusável do magistrado, invocados pelas instâncias ordinárias, deslocam o critério para a percepção subjetiva do julgador, em descompasso com o princípio do juiz natural.
+  > 4. Afastada a teoria do juízo aparente, são nulos os atos decisórios do Juízo estadual, nos termos dos arts. 564, I, e 567 do CPP. Isso inclui o recebimento da denúncia e as medidas cautelares pessoais e patrimoniais, e são ilícitas as provas obtidas por meio das medidas invasivas e as delas derivadas (art. 157 do CPP e art. 5º, LVI, da CF). A nulidade não conduz ao trancamento da ação penal, cabendo ao Juízo Federal deliberar sobre a denúncia e eventuais cautelares com base em elementos autônomos.
+  > 5. Agravo regimental provido para dar provimento ao recurso em habeas corpus, a fim de cassar a decisão de ratificação e declarar a nulidade dos atos decisórios praticados pelo Juízo da 2ª Vara Criminal de Rio das Ostras/RJ, com o reconhecimento da ilicitude das provas deles decorrentes.
+  > (AgRg no RHC n. 202.378/RJ, relator Ministro Joel Ilan Paciornik, redator do acórdão Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 3/11/2026, DJEN de 18/11/2026.)
+
+## 311. HC nº 1057641 / RN (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Roubo · Execução penal
+- Resumo: A vedação do § 1º do art. 1º do Decreto 11.846/2023, que só menciona o indulto coletivo (inclusive para custodiado do sistema penitenciário federal), não alcança a comutação; ordem concedida para o juízo da execução reanalisar o pedido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1057641.pdf
+- Ementa oficial:
+  > DIREITO PENAL E EXECUÇÃO PENAL. HABEAS CORPUS. COMUTAÇÃO DE PENA. VEDAÇÃO DO § 1º, III, DO ART. 1º DECRETO N. 11.846/2023. INTERPRETAÇÃO RESTRITIVA. COMPETÊNCIA PRESIDENCIAL. ORDEM CONCEDIDA.
+  > I. Caso em exame
+  > 1. Habeas corpus impetrado em favor de condenado por crimes de roubo (art. 157, § 2º, do Código Penal), em execução de pena na Penitenciária Federal de Mossoró/RN, contra decisão do Tribunal Regional Federal da 5ª Região que negou provimento ao agravo em execução penal, mantendo a interpretação de que a vedação do art. 1º, § 1º, III, do Decreto n. 11.846/2023, dirigida ao indulto coletivo, também se aplica à comutação de pena.
+  > II. Questão em discussão
+  > 2. A questão em discussão consiste em saber se a vedação prevista no art. 1º, § 1º, III, do Decreto n. 11.846/2023, que restringe a concessão de indulto coletivo aos custodiados no Sistema Penitenciário Federal, estende-se também à comutação de pena, considerando os limites da competência presidencial estabelecida no art. 84, XII, da Constituição Federal.
+  > III. Razões de decidir
+  > 3. A comutação de pena é uma espécie de indulto parcial, operando como redução ou substituição da sanção penal por outra menos gravosa, e decorre da mesma prerrogativa constitucional prevista no art. 84, XII, da Constituição Federal.
+  > 4. O Decreto n. 11.846/2023 trata de forma distinta os institutos do indulto e da comutação, mencionando-os individualmente em diversos dispositivos, o que evidencia a intenção de excluir a comutação das vedações previstas no § 1º do art. 1º.
+  > 5. A interpretação restritiva dos decretos de indulto é necessária para evitar a invasão da competência exclusiva da Presidência da República, conforme jurisprudência do Superior Tribunal de Justiça.
+  > 6. A redação do § 1º do art. 1º do Decreto n. 11.846/2023, ao mencionar apenas o indulto coletivo, exclui a comutação de forma intencional, permitindo a concessão da comutação mesmo nas hipóteses elencadas.
+  > 7. A interpretação extensiva do § 1º do art. 1º do Decreto n. 11.846/2023 para incluir a comutação de pena configura afronta ao princípio da legalidade e à competência exclusiva da Presidência da República.
+  > IV. Dispositivo e tese
+  > 8. Ordem concedida.
+  > Tese de julgamento:
+  > 1. A comutação de pena é uma espécie de indulto parcial, operando como redução ou substituição da sanção penal por outra menos gravosa, e decorre da mesma prerrogativa constitucional prevista no art. 84, XII, da Constituição Federal.
+  > 2. A interpretação dos decretos de indulto deve ser restritiva, para evitar a invasão da competência exclusiva da Presidência da República.
+  > 3. A redação do § 1º do art. 1º do Decreto n. 11.846/2023, ao mencionar apenas o indulto coletivo, exclui a comutação de forma intencional.
+  > 4. A interpretação extensiva do § 1º do art. 1º do Decreto n. 11.846/2023 para incluir a comutação de pena configura afronta ao princípio da legalidade e à competência exclusiva da Presidência da República.
+  > (HC n. 1.057.641/RN, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
+
+## 312. RHC nº 235425 / RS (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: Presumida a imprescindibilidade dos cuidados da mãe de menor de 12 anos (art. 117, III, da LEP), não cabe limitar a prisão domiciliar a prazo para reavaliações periódicas; afastado o prazo de 6 meses.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-235425.pdf
+- Ementa oficial:
+  > HABEAS CORPUS. EXECUÇÃO PENAL. PRISÃO DOMICILIAR. ART. 117, III, DA LEP. ALEGAÇÃO DE SER MÃE DE MENORES DE 12 ANOS. PRESUNÇÃO DA IMPRESCINDIBILIDADE DOS CUIDADOS. FIXAÇÃO DE PRAZO.
+  > 1. Nos termos da jurisprudência deste Tribunal Superior, possível a extensão do benefício da prisão domiciliar às mães de crianças menores de 12 anos, condenadas em regime semiaberto ou fechado, sem a demonstração da imprescindibilidade de seus cuidados aos infantes, eis que presumido, desde que obedecidos os seguintes requisitos: a) não ter cometido delito com violência ou grave ameaça; b) não ter sido o crime praticado contra seus filhos; c) ausência de situação excepcional a contraindicar a medida (precedente) – (AgRg no RHC n. 185.640/SC, Ministro Ribeiro Dantas, Quinta Turma, DJe 27/10/2023).
+  > 2. Considerando que a imprescindibilidade dos cuidados é presumida, não faz sentido condicionar a prisão domiciliar a termo, para que se façam reavaliações periódicas. A fiscalização das condições de cumprimento pelos órgãos da execução pode ocorrer independentemente da fixação de prazo.
+  > 3. Recurso ordinário provido para afastar o prazo de duração da prisão domiciliar.
+  > (RHC n. 235.425/RS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
+
+## 313. HC nº 1077998 / MS (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Organização criminosa · Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: Mesmo em organização criminosa estruturada (PCC), a preventiva de investigado possivelmente primário, sem violência ou grave ameaça e sem risco concreto, é desproporcional e cede a cautelares do art. 319 (art. 282, §§ 4º e 6º, do CPP); substituída por monitoramento eletrônico e proibição de contato.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1077998.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. HABEAS CORPUS. ORGANIZAÇÃO CRIMINOSA. PRISÃO PREVENTIVA. AUSÊNCIA DE DEMONSTRAÇÃO CONCRETA DE PERICULUM LIBERTATIS. AGENTE PRIMÁRIO. CRIME SEM VIOLÊNCIA OU GRAVE AMEAÇA. PROPORCIONALIDADE E PROGRESSIVIDADE DAS CAUTELAS. SUFICIÊNCIA DE MEDIDAS ALTERNATIVAS. SUBSTITUIÇÃO POR MEDIDAS CAUTELARES (MONITORAMENTO ELETRÔNICO E PROIBIÇÃO DE CONTATO). PRECEDENTES.
+  > 1. É desproporcional a constrição corpórea quando ausente a demonstração de risco concreto à instrução processual ou à ordem pública decorrente da liberdade do acusado. Ainda mais quando se trata de agente primário e de delito praticado sem violência ou grave ameaça.
+  > 2. A prisão preventiva é excepcional e só se admite quando não for possível substituí-la por cautelar menos gravosa.
+  > 3. Ordem concedida nos termos do dispositivo.
+  > (HC n. 1.077.998/MS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
+
+## 314. HC nº 1134566 / SP (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Homicídio qualificado · Ocultação de cadáver · Tribunal do Júri · Pronúncia · Testemunho indireto
+- Resumo: Pronúncia não pode se apoiar apenas em elementos inquisitoriais e testemunhos indiretos sem corroboração judicial (arts. 155 e 413, § 1º, do CPP); paciente despronunciado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1134566.pdf
+- Ementa oficial:
+  > PENAL E PROCESSUAL PENAL. HABEAS CORPUS. HOMICÍDIO QUALIFICADO E OCULTAÇÃO DE CADÁVER. PRONÚNCIA. IMPOSSIBILIDADE DE FUNDAMENTAÇÃO EXCLUSIVA EM ELEMENTOS INFORMATIVOS DO INQUÉRITO E EM TESTEMUNHOS INDIRETOS (DE OUVIR DIZER). NECESSIDADE DE INDÍCIOS JUDICIALIZADOS DA AUTORIA DELITIVA. INADMISSIBILIDADE DE SUPERAÇÃO PELA MÁXIMA DO IN DUBIO PRO SOCIETATE.
+  > 1. A sentença de pronúncia baseou-se apenas em relatos indiretos das testemunhas, ambos de “ouvir dizer”, sem corroboração por provas produzidas sob contraditório judicial, o que não satisfaz o standard mínimo exigido para o juízo de admissibilidade da acusação (art. 413, § 1º, do Código de Processo Penal).
+  > 2. A jurisprudência do Superior Tribunal de Justiça veda a pronúncia exclusivamente fundada em elementos informativos colhidos na fase inquisitorial e em testemunhos indiretos, por configurar violação do art. 155 do Código de Processo Penal, exigindo lastro probatório judicializado mínimo de autoria.
+  > 3. O princípio do in dubio pro societate não supre a ausência de indícios produzidos em juízo e é incompatível com a presunção de inocência quando inexistem provas idôneas sob contraditório; na falta de provas judiciais independentes, impõe-se a despronúncia.
+  > 4. Ordem concedida para despronunciar o paciente e determinar a imediata expedição de alvará de soltura, salvo se por outro motivo estiver preso.
+  > (HC n. 1.134.566/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
+
+## 315. HC nº 1111226 / SP (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: A resenha de filme exibido em projeto chancelado pela unidade prisional vale para remição, por analogia à remição pela leitura (art. 126 da LEP; Res. CNJ 391/2021); restabelecida a remição de 4 dias.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1111226.pdf
+- Ementa oficial:
+  > HABEAS CORPUS. EXECUÇÃO PENAL. REMIÇÃO DA PENA. PRÁTICAS SOCIAIS EDUCATIVAS NÃO ESCOLARES. RESENHA DE FILME. INTERPRETAÇÃO EXTENSIVA EM BENEFÍCIO DO APENADO. PROJETO A ARTE ENSINA A VIDA. VALIDAÇÃO PELA COMISSÃO TÉCNICA. FINALIDADE RESSOCIALIZADORA COMPROVADA. DISTINÇÃO ENTRE MERO ENTRETENIMENTO E ATIVIDADE PEDAGÓGICA.
+  > 1. O art. 126 da Lei de Execução Penal determina que o condenado que cumpre a pena em regime fechado ou semiaberto poderá remir, por trabalho ou por estudo, parte do tempo de execução da pena.
+  > 2. A normatização do Conselho Nacional de Justiça admite a remição por atividades escolares, práticas sociais educativas não escolares e leitura, exigindo comprovação da natureza pedagógica, integração a projeto político-pedagógico e validação por comissão competente.
+  > 3. É admissível interpretação extensiva e analogia in bonam partem para alcançar atividades ressocializadoras de cunho educativo, desde que haja demonstração objetiva de estruturação e acompanhamento da prática.
+  > 4. Considerando a interpretação ampliativa dada ao art. 126 da Lei de Execução Penal e a finalidade ressocializadora da atividade, a resenha de filmes exibidos em projetos chancelados pela unidade prisional deve ser válida para fins de remição, à semelhança da remição pela leitura.
+  > 5. Ordem concedida.
+  > (HC n. 1.111.226/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 10/11/2026, DJEN de 18/11/2026.)
+
+## 316. HC nº 1116474 / PE (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Ameaça · Coação no curso do processo · Prisão e medidas cautelares · Excesso de prazo
+- Resumo: O monitoramento eletrônico não pode ser mantido indefinidamente; após 16 meses, sem descumprimento e sem início da instrução, o juízo de provisoriedade o afasta de paciente idosa e primária, mantidas as demais cautelares.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1116474.pdf
+- Ementa oficial:
+  > PROCESSUAL PENAL. HABEAS CORPUS. AMEAÇA E COAÇÃO NO CURSO DO PROCESSO. PRISÃO PREVENTIVA SUBSTITUÍDA POR CAUTELAR DE MONITORAMENTO ELETRÔNICO, DENTRE OUTRAS. DECURSO DE 16 MESES DESDE A SUBSTITUIÇÃO DA PRISÃO POR MONITORAMENTO ELETRÔNICO. AUSÊNCIA DE DESCUMPRIMENTO DAS MEDIDAS CAUTELARES IMPOSTAS. PACIENTE IDOSA. EXCESSO DE PRAZO. EXISTÊNCIA.
+  > 1. Habeas corpus impetrado contra a manutenção da medida cautelar de monitoramento eletrônico, imposta à paciente em substituição à prisão preventiva, decorrente do prolongamento do uso da tornozeleira eletrônica, sem notícias de descumprimentos das medidas cautelares.
+  > 2. Hipótese em que a paciente é idosa, primária, permanece submetida ao uso de tornozeleira eletrônica há 16 meses, sem que a instrução processual tenha sido iniciada.
+  > 3. O decurso de tempo da substituição da prisão por medidas cautelares restritivas da liberdade, em especial o monitoramento eletrônico, sem notícia de descumprimento, diante do atual cenário, tem se mostrado determinante para a configuração do constrangimento ilegal, pois a medida está sendo mantida indefinidamente.
+  > 4. Assim como a segregação cautelar, a manutenção das cautelares alternativas não pode ocorrer de forma indefinida, de modo a transmudar-se em sanção penal sem sentença condenatória, razão pela qual o momento se mostra adequado para realizar o afastamento do monitoramento eletrônico, pois, não só em se tratando de prisão preventiva, mas de qualquer medida cautelar, deve ser observado o princípio da provisoriedade. Precedentes.
+  > 5. Ordem concedida nos termos do dispositivo.
+  > (HC n. 1.116.474/PE, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 10/11/2026, DJEN de 18/11/2026.)
+
+## 317. AREsp nº 3281894 / SP (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Porte ilegal de arma de fogo · Direito ao silêncio
+- Resumo: O silêncio do acusado no interrogatório policial não pode ser usado contra a credibilidade da versão defensiva (art. 186, parágrafo único, do CPP); agravo não conhecido, mas anulada de ofício a apelação apenas no capítulo da manutenção da condenação, para novo julgamento.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3281894.pdf
+
+## 318. HC nº 1107480 / PR (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Tráfico de drogas
+- Resumo: A materialidade do tráfico exige apreensão da droga e laudo toxicológico (ao menos preliminar), que interceptações, prova oral e confissão não suprem (arts. 158 e 386, II, do CPP); HC não conhecido, ordem de ofício e paciente absolvido do tráfico, com extensão pelo art. 580 do CPP.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1107480.pdf
+
+## 319. HC nº 1051594 / SP (STJ)
+- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Peculato · Prescrição · Continuidade delitiva · Dosimetria
+- Resumo: No crime continuado a prescrição é calculada pela pena de cada delito, sem o acréscimo do art. 71 do CP (art. 119 do CP; Súmula 497/STF); HC não conhecido, mas ordem de ofício para redimensionar a pena-base e reconhecer a prescrição retroativa do peculato e da fraude à licitação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1051594.pdf
+
+## 320. HC nº 1113447 / MG (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
+- Resumo: O ingresso domiciliar apoiado só em denúncia anônima exige consentimento do morador demonstrado pelo Estado; com versões conflitantes sobre a autorização e sem registro, as provas são ilícitas (art. 157, § 1º, do CPP); HC não conhecido, ordem de ofício e absolvição.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1113447.pdf
+
+## 321. REsp nº 2284431 / SC (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Receptação · Dosimetria
+- Resumo: O prazo depurador de cinco anos não vale para maus antecedentes (Tema 150/STF), mas condenações com penas extintas há mais de dez anos antes do novo crime podem ser afastadas por desproporção (art. 59 do CP); afastadas duas das quatro, pena-base reduzida de 1/3 para 1/5.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2284431.pdf
+
+## 322. RHC nº 246301 / MG (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Violência doméstica · Excesso de prazo · Justa causa
+- Resumo: A demora excepcional e injustificada de investigação de baixa complexidade (7 anos e 7 meses até a denúncia) afasta a justa causa (art. 395, III, do CPP), e o recebimento da denúncia não a sana; RHC provido e ação penal trancada.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-246301.pdf
+
+## 323. AgRg no HC nº 1109242 / CE (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Homicídio qualificado · Organização criminosa · Tribunal do Júri · Pronúncia · Testemunho indireto
+- Resumo: A pronúncia não pode se apoiar só em elementos do inquérito e testemunhos indiretos (arts. 155 e 414 do CPP); sem prova judicializada mínima, impronúncia concedida de ofício e agravos do MP desprovidos, por maioria.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1109242.pdf
+- Ementa oficial:
+  > PROCESSO PENAL. AGRAVOS REGIMENTAIS EM HABEAS CORPUS. TRIBUNAL DO JÚRI. HOMICÍDIO QUALIFICADO E ORGANIZAÇÃO CRIMINOSA ARMADA. PRONÚNCIA FUNDADA EXCLUSIVAMENTE EM ELEMENTOS INQUISITORIAIS E EM TESTEMUNHOS INDIRETOS (OUVIR DIZER). PROVA JUDICIALIZADA INSUFICIENTE. ARTIGOS 155 E 414 DO CPP. INEXISTÊNCIA DE REVOLVIMENTO FÁTICO-PROBATÓRIO. TEMA N. 1392/STF. AUSENTE SUPORTE MÍNIMO PRODUZIDO SOB CONTRADITÓRIO. COMPETÊNCIA DO CONSELHO DE SENTENÇA NÃO USURPADA. DECISÃO AGRAVADA MANTIDA. AGRAVOS REGIMENTAIS NÃO PROVIDOS.
+  > 1. A decisão de pronúncia deve estar fundamentada em prova produzida sob contraditório, sendo vedada a sustentação exclusiva em elementos do inquérito policial e em testemunhos indiretos, por ouvir dizer (art. 155 do CPP).
+  > 2. No caso, o acórdão estadual assentou a “real fragilidade” dos elementos judicializados e registrou que a testemunha presencial afastou a participação do agravado, de modo que inexiste suporte mínimo apto a legitimar a pronúncia, impondo-se a impronúncia (art. 414 do CPP).
+  > 3. A conclusão pela ilegalidade não demanda revolvimento fático-probatório, mas revaloração jurídica das premissas fixadas pelo Tribunal de origem; o apontado reconhecimento fotográfico não afasta a inconsistência da prova judicializada reconhecida no acórdão.
+  > 4. O Tema n. 1392/STF condiciona a preservação da competência do Júri à existência de suporte probatório mínimo produzido sob contraditório; ausente esse patamar, não há usurpação do Conselho de Sentença.
+  > 5. Agravos regimentais não providos.
+  > (AgRg no HC n. 1.109.242/CE, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 10/11/2026, DJEN de 18/11/2026.)
+
+## 324. AgRg no HC nº 1047858 / RS (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia
+- Resumo: A pronúncia e a condenação do Júri não se sustentam só em elementos do inquérito (art. 155 do CPP), e o depoimento inquisitorial de ofendido que não compareceu ao plenário não é prova irrepetível; agravo do MP desprovido, por maioria.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1047858.pdf
+- Ementa oficial:
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL EM HABEAS CORPUS. TRIBUNAL DO JÚRI. PRONÚNCIA E CONDENAÇÃO FUNDADAS EXCLUSIVAMENTE EM ELEMENTOS DO INQUÉRITO POLICIAL. PROVA IRREPETÍVEL. ART. 155 DO CPP. SOBERANIA DOS VEREDICTOS. DECISÃO MANTIDA.
+  > 1. A jurisprudência do Superior Tribunal de Justiça, em matéria de Tribunal do Júri, afirma que a pronúncia e a condenação não podem apoiar-se exclusivamente em elementos colhidos na fase extrajudicial, sendo imprescindível a produção de provas em contraditório judicial aptas a demonstrar a autoria delitiva.
+  > 2. No caso concreto, o acórdão de apelação evidencia que não há prova produzida em juízo capaz de fundamentar a condenação: a vítima ouvida em juízo negou a autoria atribuída ao réu e indicou terceiro como autor dos disparos; as testemunhas judiciais não presenciaram os fatos nem os corroboraram; outro ofendido não foi ouvido em juízo por desistência de sua inquirição, homologada judicialmente; e o acusado negou a imputação.
+  > 3. A condenação apoiou-se exclusivamente em declarações prestadas por um dos ofendidos na fase inquisitorial, consideradas pelo voto vencedor como prova irrepetível, embora a ata da sessão do Júri registre que o ofendido foi devidamente intimado, não compareceu e o Ministério Público desistiu de sua oitiva, com anuência da defesa, o que afasta a premissa fática de impossibilidade de sua inquirição judicial.
+  > 4. Ainda que inexistisse tal erro fático, a dificuldade de localização de vítimas ou testemunhas para depor em juízo, por si só, não basta para caracterizar seus depoimentos inquisitoriais como prova irrepetível, não sendo possível excepcionar, nessa hipótese, a regra do art. 155 do CPP que veda a condenação fundada exclusivamente em elementos informativos do inquérito policial.
+  > 5. Demonstrada a existência de provas judicializadas que apontam para a negativa de autoria e desconstituem o conteúdo da prova inquisitorial, bem como a inexistência de provas judicializadas que indiquem a autoria delitiva, impõe-se, em sede de habeas corpus, a desconstituição da pronúncia e da condenação, sem violação da soberania dos veredictos, por ausência de suporte probatório mínimo produzido sob contraditório.
+  > 6. Agravo regimental improvido.
+  > (AgRg no HC n. 1.047.858/RS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
+
+## 325. AgRg no HC nº 1096980 / SP (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Tráfico de drogas · Fundada suspeita
+- Resumo: Mudar de direção ao avistar viatura, sem outro dado objetivo, não constitui fundada suspeita para busca pessoal (art. 244 do CPP), e o agravo do MP foi desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1096980.pdf
+- Ementa oficial:
+  > AGRAVO REGIMENTAL EM HABEAS CORPUS. TRÁFICO DE DROGAS. BUSCA PESSOAL. AUSÊNCIA DE FUNDADA SUSPEITA. FATOS INCONTROVERSOS, TAL COMO DESCRITOS NO PRÓPRIO ACÓRDÃO IMPUGNADO. REVALORAÇÃO JURÍDICA, E NÃO REEXAME PROBATÓRIO. MERA MUDANÇA DE DIREÇÃO ANTE A APROXIMAÇÃO DA VIATURA. ELEMENTO INSUFICIENTE PARA CARACTERIZAR FUNDADA SUSPEITA. LEGITIMAÇÃO A POSTERIORI PELO RESULTADO DA DILIGÊNCIA. IMPOSSIBILIDADE. ILICITUDE DA PROVA E DAS DELAS DERIVADAS MANTIDA.
+  > 1. A busca pessoal, nos termos do art. 244 do CPP, exige fundada suspeita lastreada em elementos objetivos prévios à abordagem, não bastando a percepção subjetiva dos agentes quanto a comportamento ambíguo do indivíduo.
+  > 2. A mera separação ou mudança de direção de dois indivíduos ao notarem a aproximação da viatura, desacompanhada de qualquer outro dado objetivo anterior à diligência, não caracteriza fundada suspeita apta a legitimar a revista pessoal.
+  > 3. A legalidade da busca pessoal deve ser aferida a partir dos elementos de que dispunham os agentes no momento da abordagem, sendo inadmissível sua convalidação a posteriori pelo simples resultado exitoso da diligência.
+  > 4. Agravo regimental improvido.
+  > (AgRg no HC n. 1.096.980/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
+
+## 326. AREsp nº 3448614 / RJ (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Organização criminosa · Dosimetria
+- Resumo: Circunstâncias do crime, motivos, conduta social e personalidade não podem ser negativados com fundamentos genéricos, inerentes ao tipo ou já usados em outra vetorial (art. 59 do CP); pena reduzida de ofício para 3 anos e 8 meses, mantidos o semiaberto e a negativa de restritivas, com recurso especial não conhecido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3448614.pdf
+
+## 327. AREsp nº 3342192 / BA (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Peculato · Corrupção passiva · Dosimetria
+- Resumo: A majorante do emprego de arma (art. 40, IV, da Lei 11.343/2006) exige nexo finalístico entre a arma e o tráfico (Tema 1.259/STJ); afastada de ofício nos crimes de cultivo e associação, com a pena reduzida para 16 anos e 15 dias, regime fechado mantido, e recurso especial não conhecido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3342192.pdf
+
+## 328. REsp nº 2304386 / PI (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Tráfico de drogas · Dosimetria
+- Resumo: Tráfico em ambiente doméstico, com companheira gestante, não extrapola por si o tipo e não justifica negativar as circunstâncias do crime (art. 59 do CP), à vista das premissas do acórdão local; recurso especial do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2304386.pdf
+
+## 329. HC nº 1116671 / SP (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Homicídio qualificado · Prisão e medidas cautelares
+- Resumo: O art. 312, § 2º, do CPP exige fatos novos e contemporâneos para a preventiva; cautelares cumpridas por seis anos sem intercorrências afastaram a necessidade da prisão.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1116671.pdf
+
+## 330. HC nº 1143980 / SP (STJ)
+- Decisão monocrática. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Prisão e medidas cautelares
+- Resumo: Primariedade e quantidade não expressiva de droga (cerca de 20 g) tornam proporcionais e suficientes as cautelas do art. 319 do CPP, em lugar da preventiva por tráfico; ordem concedida em parte.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1143980.pdf
+
+## 331. HC nº 1142779 / SE (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: A preventiva não se sustenta na mera presunção de dedicação ao tráfico (art. 312 do CPP), e 90 g de cocaína não bastam, por si, para prender agente primária; ordem concedida para responder em liberdade, sem prejuízo de nova custódia fundamentada.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1142779.pdf
+
+## 332. HC nº 1107325 / PE (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Dosimetria
+- Resumo: Anulado o júri por iniciativa exclusiva da defesa, a pena do novo julgamento não pode superar a da sentença anulada (vedação à reformatio in pejus indireta), ainda que o novo Conselho de Sentença afaste o privilégio; pena reduzida de 12 anos e 6 meses para 12 anos.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1107325.pdf
+
+## 333. HC nº 1144067 / SC (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Tráfico de drogas
+- Resumo: A omissão do tribunal sobre tese defensiva relevante, deduzida na apelação e reiterada nos embargos, é flagrante ilegalidade; anulado o julgamento dos embargos para novo exame, sem afastar a condenação e rejeitada a quebra da cadeia de custódia.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144067.pdf
+
+## 334. HC nº 1144287 / SC (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
+- Resumo: Natureza e quantidade da droga devem ser vistas em conjunto ao modular a minorante do art. 33, § 4º, e 8,1 g de cocaína é montante inerente ao tipo; fração elevada a 2/3 de ofício, mantida a condenação por tráfico.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144287.pdf
+
+## 335. HC nº 1134947 / CE (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
+- Resumo: A pronúncia não se sustenta só em elementos do inquérito e em testemunho indireto, mesmo ratificado em juízo (CPP, arts. 155 e 413; Tema 1.260/STJ); paciente impronunciado de ofício.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1134947.pdf
+
+## 336. HC nº 1130211 / SP (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Organização criminosa · Crimes contra a saúde pública · Prisão e medidas cautelares · Excesso de prazo
+- Resumo: A demora estatal em citar o réu preso (CPP, art. 360), sem relação com a complexidade da causa, configura excesso de prazo (CF, art. 5º, LXXVIII); preventiva relaxada e substituída por cautelares.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1130211.pdf
+
+## 337. RHC nº 231846 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Corrupção passiva
+- Resumo: A sustentação oral é assegurada por lei federal (Lei 8.906/1994, art. 7º, § 2º-B, VI) no agravo contra decisão monocrática que não conhece de habeas corpus, e o regimento local não a afasta; anulado o julgamento do agravo para novo, com intimação da defesa.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-231846.pdf
+
+## 338. HC nº 1145096 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Furto · Prisão e medidas cautelares
+- Resumo: A preventiva não se sustenta em escalada (qualificadora do furto), antecedentes remotos, fuga imediata ao flagrante e situação de rua e dependência química (arts. 312, § 4º, e 282, § 6º, do CPP); revogada de ofício, com cautelares diversas.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145096.pdf
+
+## 339. HC nº 1144312 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Furto · Execução penal
+- Resumo: Se o tribunal não determina a guia de execução provisória, a defesa fica impedida de pedir detração e benefícios ao juízo da execução; HC não conhecido, mas concedida ordem de ofício para expedi-la com urgência (detração e regime não apreciados).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144312.pdf
+
+## 340. HC nº 1132979 / SP (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Roubo · Associação criminosa · Corrupção de menores · Reconhecimento de pessoa · Revisão criminal
+- Resumo: Reconhecimento viciado (art. 226 do CPP) e sua repetição em juízo não bastam como prova independente da autoria sem exame de regularidade (Tema 1.258/STJ); cassado o acórdão que indeferiu a revisão criminal, para novo julgamento, sem absolvição imediata.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1132979.pdf
+
+## 341. HC nº 1131542 / SP (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
+- Resumo: A pronúncia não pode se apoiar só em elementos do inquérito e em testemunho indireto (art. 155 do CPP), e motivo ou relacionamento não indicam autoria; cassado o acórdão do RESE e impronunciado o paciente.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1131542.pdf
+
+## 342. HC nº 1107987 / AM (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Organização criminosa · Cabimento do HC · Prisão e medidas cautelares
+- Resumo: O tribunal deve examinar habeas corpus contra decreto preventivo sem exigir pedido prévio de revogação ao juízo que o expediu; determinada análise do mérito.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1107987.pdf
+
+## 343. HC nº 1127658 / SP (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Organização criminosa · Lavagem de dinheiro · Prisão e medidas cautelares
+- Resumo: Trocar cautelares diversas já cumpridas por prisão exige fato superveniente (art. 282, §§ 5º e 6º, do CPP), e não releitura de fatos anteriores; revogada de ofício a preventiva, com cautelares diversas, pois o risco ligado a cargo extinto foi neutralizado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1127658.pdf
+
+## 344. HC nº 1144928 / RS (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
+- Resumo: Quantidade não expressiva de droga, com réu primário e de bons antecedentes, não justifica fração menor que 2/3 no redutor do tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006); HC não conhecido, ordem de ofício para aplicar 2/3 (pena de 1 ano e 8 meses).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144928.pdf
+
+## 345. HC nº 1144110 / SP (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Cannabis medicinal
+- Resumo: Comprovada a necessidade terapêutica e indicada a quantidade em laudo agronômico, cabe salvo-conduto para cultivo e importação de sementes de cannabis medicinal; ordem de ofício.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144110.pdf
+
+## 346. HC nº 1143777 / SP (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: O recolhimento domiciliar noturno e nos dias de folga, por comprometer o status libertatis, deve ser detraído da pena, com horas convertidas em dias (CP, art. 42; Tema 1.155/STJ), mesmo com tese pendente no Tema 1.454/STF; ordem de ofício para restabelecer a detração deferida pela execução.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1143777.pdf
+
+## 347. HC nº 1131172 / RJ (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Excesso de prazo · Lesão corporal no trânsito
+- Resumo: Inquérito de baixa complexidade sem denúncia por anos, com investigado solto, é excesso de prazo sanável de ofício, mas sem trancamento: prazo improrrogável de 30 dias para concluir e, depois, remessa ao MP mesmo com laudos pendentes.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1131172.pdf
+
+## 348. RHC nº 252240 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: Quantidade não exorbitante de droga, fuga momentânea e atos infracionais pretéritos, somados e sem violência, não demonstram risco que exija prisão (CPP, art. 312, § 4º); recurso provido para revogar a preventiva, ressalvadas cautelares diversas.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-252240.pdf
+
+## 349. RHC nº 252485 / BA (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Organização criminosa · Lavagem de dinheiro · Prisão e medidas cautelares
+- Resumo: A participação em organização criminosa e a natureza permanente do crime não bastam, sem elemento concreto e atual de periculosidade (CPP, art. 312, § 4º), quando afastada a premissa de fuga e soltos corréus de papel igual ou maior; recurso provido para substituir a preventiva por cautelares.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-252485.pdf
+
+## 350. RHC nº 252916 / SC (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Ameaça  ·  Violência doméstica  ·  Vias de fato  ·  Prisão e medidas cautelares
+- Resumo: Descumprimento de cautelar sem fato posterior concreto de violência não demonstra que apenas a prisão possa proteger a vítima; recurso provido para substituição por cautelares.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-252916.pdf
+
+## 351. HC nº 1143649 / PR (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: Presume-se a necessidade dos cuidados maternos da condenada mãe de menor de 12 anos, e o art. 117, III, da LEP, aplicado com o art. 318, V, do CPP, autoriza a prisão domiciliar sem prova adicional de imprescindibilidade, quando não há violência, ligação com organização criminosa ou falta disciplinar; ordem de ofício concedeu domiciliar monitorada.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1143649.pdf
+
+## 352. HC nº 1113967 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: A aprovação parcial no ENEM gera remição por estudo (art. 126 da LEP) ainda que o ensino médio já tenha sido concluído antes da pena, mas sem o acréscimo de 1/3 do § 5º; ordem de ofício determinou o deferimento de 80 dias.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1113967.pdf
+
+## 353. HC nº 1112558 / GO (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Roubo · Execução penal
+- Resumo: O art. 112 da LEP exige aplicar a fração de progressão sobre a pena total e depois computar a prisão provisória como pena cumprida; ordem determinou retificação do cálculo e análise dos demais requisitos.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1112558.pdf
+
+## 354. HC nº 1144475 / MS (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Organização criminosa  ·  Corrupção ativa  ·  Prisão e medidas cautelares
+- Resumo: A preventiva decretada em recurso do MP exige fato novo ou contemporâneo: sem elemento posterior a 2024 e baseada só no acesso funcional a sistemas, não se sustenta, e a suspensão da função pública (art. 319, VI, do CPP) basta para conter o risco; ordem concedida, com cautelares a fixar pelo juízo de primeiro grau.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144475.pdf
+
+## 355. HC nº 1144484 / MA (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: A preventiva é, em regra, incompatível com o regime inicial semiaberto, salvo fundamentação concreta excepcional (reiteração, violência de gênero); sem ela, e com primariedade e tráfico privilegiado, ordem de ofício revogou a custódia, admitidas cautelares do art. 319.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144484.pdf
+
+## 356. HC nº 1142766 / RS (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Tráfico de drogas  ·  Prisão e medidas cautelares
+- Resumo: A preventiva é desproporcional para paciente jovem e primário, com quantidade não exacerbada de droga e descumprimento pontual de monitoramento, bastando as cautelares do art. 319 do CPP (art. 282, §§ 4º e 6º); ordem concedida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1142766.pdf
+
+## 357. RHC nº 252311 / PI (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: A prisão preventiva é desproporcional, mesmo com fundamentação sobre o periculum libertatis, quando o réu não é reincidente, há só processo em curso e a droga apreendida é ínfima (0,04 g); recurso provido para substituir a prisão por tornozeleira e outras cautelares do art. 319 do CPP.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-252311.pdf
+
+## 358. HC nº 1145234 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Cannabis medicinal
+- Resumo: O plantio de Cannabis para fins medicinais não preenche a tipicidade material da Lei 11.343/2006, e cabe salvo-conduto desde que comprovada a necessidade médica; ordem concedida (HC substitutivo de REsp) para cultivo e importação de sementes nos limites do laudo agronômico e da prescrição.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145234.pdf
+
+## 359. HC nº 1145430 / DF (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Cannabis medicinal
+- Resumo: O plantio de Cannabis para fins medicinais não preenche a tipicidade material da Lei 11.343/2006, e cabe salvo-conduto desde que comprovada a necessidade médica; ordem concedida (HC substitutivo de REsp) para cultivo e importação de sementes nos limites do laudo agronômico e da prescrição, cassando a decisão do TRF1.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145430.pdf
+
+## 360. RHC nº 252596 / SC (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Roubo · Prisão e medidas cautelares
+- Resumo: A prisão preventiva não pode subsistir sem fundamentação excepcional quando a sentença fixa regime semiaberto; recurso provido para revogar a custódia até o trânsito em julgado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-252596.pdf
+
+## 361. RHC nº 252967 / MG (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Adulteração de sinal identificador de veículo · Prisão e medidas cautelares
+- Resumo: Mesmo com decreto fundamentado no risco de reiteração, a preventiva é desproporcional quando o crime não envolve violência ou grave ameaça nem gravidade concreta exacerbada (art. 282, § 6º, do CPP); recurso provido para substituir a prisão por cautelares do art. 319 do CPP.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-252967.pdf
+
+## 362. HC nº 1128916 / PR (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: Só há reincidência (art. 63 do CP) se o novo crime for posterior ao trânsito em julgado da condenação anterior; o Tema 1.208/STJ não dispensa esse pressuposto; ordem afastou a fração de reincidente no livramento condicional, sem prejuízo dos demais requisitos.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1128916.pdf
+
+## 363. HC nº 1144173 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Tráfico de drogas · Execução penal
+- Resumo: A Lei 14.843/2024 (exame criminológico obrigatório) não retroage para crime anterior, e o exame exige elemento concreto da execução, não gravidade abstrata; ordem de ofício determinou nova análise da progressão, sem exame.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144173.pdf
+
+## 364. HC nº 1144460 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Furto · Execução penal
+- Resumo: O art. 9º, XV, do Decreto 12.338/2024 dispensa a reparação do dano quando incide a presunção de incapacidade econômica do art. 12, § 2º (como a assistência pela Defensoria Pública); ordem de ofício restabeleceu o indulto em furto qualificado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144460.pdf
+
+## 365. HC nº 1144393 / SP (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: Exame criminológico não pode ser exigido com base na gravidade abstrata do crime nem apenas porque a progressão é ao regime aberto; ordem de ofício restabeleceu a progressão ao aberto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144393.pdf
+
+## 366. HC nº 1141069 / SP (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Estupro de vulnerável · Competência
+- Resumo: Na comarca sem vara especializada em crimes contra criança e adolescente, o art. 23, parágrafo único, da Lei 13.431/2017 atribui a violência contra criança ao juízo de violência doméstica, qualquer que seja o sexo da vítima; ordem declarou competente esse juízo em ação por estupro de vulnerável.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1141069.pdf
+
+## 367. AgRg no AREsp nº 3244476 / SP (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 17/11/2026.
 - Crime / Tema: Roubo · Furto · Dosimetria · Confissão espontânea
 - Resumo: A sentença que concede indulto é declaratória: a extinção da punibilidade retroage à data do decreto, que marca o início do período depurador da reincidência (art. 64, I, do CP). Passados 5 anos até o novo fato, caem a reincidência e a negativação das circunstâncias baseada na condenação anterior. Agravo parcialmente provido para refazer a pena; mantidas a condenação e as demais teses (Súmula 7).
@@ -49,7 +3280,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. Em recurso especial, é vedado o reexame do acervo fático-probatório (Súmula n. 7/STJ), mantendo-se a orientação da Súmula n. 582/STJ quanto à consumação do crime de roubo.
   > (AgRg no AREsp n. 3.244.476/SP, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 10/11/2026, DJEN de 17/11/2026.)
 
-## 2. REsp nº 2188500 / SP (STJ)
+## 368. REsp nº 2188500 / SP (STJ)
 - Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 17/11/2026.
 - Crime / Tema: Adulteração de sinal identificador de veículo
 - Resumo: Mudar a cor do veículo (envelopamento) não é adulterar sinal identificador: a cor não está entre os sinais dos arts. 114 e 115 do CTB, e a conduta é atípica para o art. 311 do CP. Recurso provido.
@@ -61,7 +3292,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 3. Recurso especial provido.
   > (REsp n. 2.188.500/SP, relator Ministro Og Fernandes, Sexta Turma, julgado em 10/11/2026, DJEN de 17/11/2026.)
 
-## 3. EDcl no AREsp nº 3109758 / GO (STJ)
+## 369. EDcl no AREsp nº 3109758 / GO (STJ)
 - Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 17/11/2026.
 - Crime / Tema: Homicídio no trânsito
 - Resumo: Homicídio culposo no trânsito (art. 302 do CTB) exige previsibilidade: se a própria origem reconhece que a vítima, sem habilitação, tentou ultrapassar o caminhão pela direita perto de um cruzamento, e não aponta o que tornaria a manobra previsível ao réu, a dúvida sobre a culpa impõe absolvição. Requalificar os fatos não esbarra na Súmula 7. Embargos acolhidos com efeitos infringentes.
@@ -79,7 +3310,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 9. Embargos de declaração acolhidos, com efeitos infringentes, para conhecer do agravo e dar provimento ao recurso especial.
   > (EDcl no AREsp n. 3.109.758/GO, relator Ministro Og Fernandes, Sexta Turma, julgado em 10/11/2026, DJEN de 17/11/2026.)
 
-## 4. AgRg no AREsp nº 3113806 / MG (STJ)
+## 370. AgRg no AREsp nº 3113806 / MG (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 17/11/2026.
 - Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
 - Resumo: A confissão informal do preso na viatura, sem outros elementos, não é fundada razão para entrar em domicílio sem mandado, e cabe ao Estado provar o consentimento da moradora, que, sem registro e negado em juízo, não vale (o mandado era para a casa do corréu). Provas ilícitas e absolvição do tráfico mantidas. Agravo do MP desprovido.
@@ -111,7 +3342,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 5. Reconhecida a ilicitude do ingresso domiciliar, as provas dele derivadas são ilícitas, nos termos do art. 157, § 1º, do CPP.
   > (AgRg no AREsp n. 3.113.806/MG, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 10/11/2026, DJEN de 17/11/2026.)
 
-## 5. AgRg no AREsp nº 3181415 / CE (STJ)
+## 371. AgRg no AREsp nº 3181415 / CE (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 17/11/2026.
 - Crime / Tema: Homicídio qualificado · Continuidade delitiva · Dosimetria
 - Resumo: A pluralidade de vítimas não afasta, por si, a continuidade delitiva (art. 71 do CP): no ataque único e coordenado, com mesmo local, modo de execução e unidade de desígnios, sem distinção concreta entre os eventos, o homicídio consumado e os tentados admitem crime continuado no lugar do concurso material. Revalorar fatos assentados não esbarra na Súmula 7. Agravo do MP desprovido.
@@ -140,7 +3371,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. Na ausência de diferenciação concreta de tempo, lugar e execução entre os eventos, é juridicamente possível aplicar o art. 71 do Código Penal.
   > (AgRg no AREsp n. 3.181.415/CE, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 10/11/2026, DJEN de 17/11/2026.)
 
-## 6. AgRg no AREsp nº 3220337 / PA (STJ)
+## 372. AgRg no AREsp nº 3220337 / PA (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 17/11/2026.
 - Crime / Tema: Inserção de dados falsos em sistema de informações · Direito ao silêncio
 - Resumo: Documentos de procedimento administrativo (sindicância, comissão processante) não são prova cautelar nem irrepetível: sem confirmação em juízo, não sustentam condenação (art. 155 do CPP), e a confissão administrativa, com silêncio em juízo, não basta. Absolvição por inserção de dados falsos (art. 313-A do CP) mantida. Agravo do MPF desprovido.
@@ -161,7 +3392,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 8. Agravo regimental não provido. Corrigido, de ofício, erro material da decisão agravada, sem alteração de seus fundamentos.
   > (AgRg no AREsp n. 3.220.337/PA, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 10/11/2026, DJEN de 17/11/2026.)
 
-## 7. AgRg no AREsp nº 3341185 / RN (STJ)
+## 373. AgRg no AREsp nº 3341185 / RN (STJ)
 - Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 17/11/2026.
 - Crime / Tema: Execução penal
 - Resumo: Falta grave antiga e isolada, sem novas intercorrências, não impede o livramento condicional, e a gravidade abstrata dos crimes e o longo saldo de pena não bastam para negá-lo; rever o requisito subjetivo é reexame de prova (Súmula 7/STJ). Agravo do MP desprovido.
@@ -174,7 +3405,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. Agravo regimental improvido.
   > (AgRg no AREsp n. 3.341.185/RN, relator Ministro Og Fernandes, Sexta Turma, julgado em 10/11/2026, DJEN de 17/11/2026.)
 
-## 8. AREsp nº 2970824 / RO (STJ)
+## 374. AREsp nº 2970824 / RO (STJ)
 - Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 17/11/2026.
 - Crime / Tema: Homicídio qualificado
 - Resumo: Entender o caráter ilícito do fato não impede a inimputabilidade (art. 26 do CP) se a doença aboliu a capacidade de autodeterminação, e a falta de registros médicos da época não impede reconstruir o quadro por outras provas. Recurso especial não conhecido (Súmulas 7 e 211); por HC de ofício, inimputabilidade reconhecida e condenação afastada, com as providências do art. 151 do CPP.
@@ -191,7 +3422,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 5. Recurso especial não conhecido. Habeas corpus concedido de ofício para reconhecer a inimputabilidade do recorrente ao tempo do fato e afastar a condenação.
   > (AREsp n. 2.970.824/RO, relator Ministro Og Fernandes, Sexta Turma, julgado em 10/11/2026, DJEN de 17/11/2026.)
 
-## 9. AgRg no AREsp nº 3320587 / SP (STJ)
+## 375. AgRg no AREsp nº 3320587 / SP (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 17/11/2026.
 - Crime / Tema: Roubo · Dosimetria
 - Resumo: Cumular majorantes do roubo na terceira fase exige fundamentação concreta; sem ela, aplica-se só o maior aumento (2/3, arma de fogo), e a pena cai para 7 anos, 9 meses e 10 dias, mantido o regime inicial fechado. Agravo do MP desprovido.
@@ -204,7 +3435,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. Agravo regimental improvido.
   > (AgRg no AREsp n. 3.320.587/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 17/11/2026.)
 
-## 10. AgRg no AREsp nº 3195253 / MT (STJ)
+## 376. AgRg no AREsp nº 3195253 / MT (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 17/11/2026.
 - Crime / Tema: Prescrição · Continuidade delitiva
 - Resumo: Prescrição retroativa reconhecida de ofício: o aumento da continuidade delitiva não entra no cálculo, feito pela pena de cada crime (Súmula 497/STF). Agravo da defesa não conhecido por falta de impugnação específica (Súmula 182/STJ); punibilidade do agravante extinta por HC de ofício.
@@ -218,7 +3449,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 5. Agravo regimental não conhecido. Habeas corpus concedido de ofício, nos termos do dispositivo.
   > (AgRg no AREsp n. 3.195.253/MT, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 17/11/2026.)
 
-## 11. AgRg no RHC nº 218925 / RS (STJ)
+## 377. AgRg no RHC nº 218925 / RS (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 17/11/2026.
 - Crime / Tema: Tráfico de drogas · Organização criminosa · Prova digital · Cabimento do HC
 - Resumo: Cabe habeas corpus para discutir a validade de prova digital (backups em nuvem Apple e Google) quando não há revolvimento de provas (art. 648, VI, do CPP). O RHC não cabe contra acórdão que não conhece do HC, mas o agravo foi parcialmente provido para o TRF4 examinar a validade das provas.
@@ -233,7 +3464,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 6. Agravo regimental parcialmente provido, para, afastando o óbice do não conhecimento do habeas corpus impetrado na origem, determinar o retorno dos autos ao Tribunal Regional Federal da 4ª Região, a fim de que, prosseguindo no exame do HC n. 5008574-98.2025.4.04.0000/RS, examine a validade das provas questionadas pela defesa (provas digitais obtidas dos backups das nuvens Apple e Google), como entender de direito.
   > (AgRg no RHC n. 218.925/RS, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 12/11/2026, DJEN de 17/11/2026.)
 
-## 12. AgRg no HC nº 1123819 / SP (STJ)
+## 378. AgRg no HC nº 1123819 / SP (STJ)
 - Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 17/11/2026.
 - Crime / Tema: Homicídio · Prisão e medidas cautelares
 - Resumo: Preventiva exige perigo concreto e atual: premeditação e modo de execução (art. 312, § 3º, I, do CPP) não bastam sem fatos contemporâneos, e clamor público, credibilidade da Justiça, recebimento da denúncia e mera mudança de endereço não a justificam. Mantida a revogação da preventiva. Agravo do MP desprovido.
@@ -266,7 +3497,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 6. A necessidade de assegurar a aplicação da lei penal demanda elementos concretos de risco de evasão, sendo insuficiente a mera mudança de endereço.
   > (AgRg no HC n. 1.123.819/SP, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 12/11/2026, DJEN de 17/11/2026.)
 
-## 13. AgRg nos EDcl no HC nº 1100891 / RS (STJ)
+## 379. AgRg nos EDcl no HC nº 1100891 / RS (STJ)
 - Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 17/11/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado
 - Resumo: Embargos de declaração com efeitos infringentes exigem intimação prévia da defesa para contrarrazões; a intimação da pauta não supre a falta. Anulado o acórdão que, nos embargos do MP, afastou o tráfico privilegiado, com novo julgamento após ouvir a defesa. Agravo do MP desprovido.
@@ -287,7 +3518,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 8. Agravo regimental não provido.
   > (AgRg nos EDcl no HC n. 1.100.891/RS, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 12/11/2026, DJEN de 17/11/2026.)
 
-## 14. HC nº 982476 / SC (STJ)
+## 380. HC nº 982476 / SC (STJ)
 - Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 17/11/2026.
 - Crime / Tema: Roubo · Reconhecimento de pessoa
 - Resumo: O reconhecimento pessoal é prova irrepetível (Tema 1.258/STJ): sem outra prova independente de autoria e com dúvida concreta sobre o ato (o corréu reconhecido foi absolvido por álibi), absolve-se pelo in dubio pro reo. HC não conhecido (substitutivo de REsp contra revisão criminal); ordem concedida de ofício.
@@ -300,7 +3531,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. Habeas Corpus não conhecido. Ordem concedida de ofício.
   > (HC n. 982.476/SC, relator Ministro Og Fernandes, Sexta Turma, julgado em 10/11/2026, DJEN de 17/11/2026.)
 
-## 15. AgRg no HC nº 1086133 / SP (STJ)
+## 381. AgRg no HC nº 1086133 / SP (STJ)
 - Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 17/11/2026.
 - Crime / Tema: Roubo · Exercício arbitrário das próprias razões
 - Resumo: Sem a intenção de ter a coisa para si (animus rem sibi habendi), tomar com violência bem que o agente julga ser seu é exercício arbitrário das próprias razões (art. 345 do CP), não roubo. Agravo desprovido, mas desclassificação concedida por HC de ofício, com remessa para refazer a pena.
@@ -316,85 +3547,85 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 7. Agravo regimental improvido. Ordem de habeas corpus concedida de ofício para desclassificar a conduta do crime de roubo para o delito de exercício arbitrário das próprias razões, determinando-se a remessa dos autos ao Juízo de origem para readequação das penas e análise dos institutos aplicáveis da Lei n. 9.099/1995.
   > (AgRg no HC n. 1.086.133/SP, relator Ministro Og Fernandes, Sexta Turma, julgado em 10/11/2026, DJEN de 17/11/2026.)
 
-## 16. Rcl nº 100.735 / MG (STF)
+## 382. Rcl nº 100.735 / MG (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 16/11/2026.
 - Crime / Tema: Execução penal
 - Resumo: Pavilhão chamado de semiaberto, mas com rotina de regime fechado (sem trabalho nem estudo), viola a SV 56. Juízo da execução tem 5 dias para nova decisão: vaga adequada ou medidas do RE 641.320, inclusive domiciliar monitorada. Revogação da preventiva não acolhida.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-100735.pdf
 
-## 17. AREsp nº 3312803 / ES (STJ)
+## 383. AREsp nº 3312803 / ES (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 16/11/2026.
 - Crime / Tema: Tráfico de drogas · Associação para o tráfico · Dosimetria
 - Resumo: Associação para o tráfico exige prova do vínculo estável e permanente; absolvição do art. 35 da Lei 11.343/2006 e redução da fração das majorantes do art. 40, IV e VI.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3312803.pdf
 
-## 18. REsp nº 2298966 / CE (STJ)
+## 384. REsp nº 2298966 / CE (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 16/11/2026.
 - Crime / Tema: Tráfico de drogas · Associação para o tráfico · Prova digital
 - Resumo: Sem prova de atos de traficância do próprio réu, impõe-se a absolvição do tráfico, ainda que mantida a condenação por associação. Recurso parcialmente provido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2298966.pdf
 
-## 19. REsp nº 2090913 / RN (STJ)
+## 385. REsp nº 2090913 / RN (STJ)
 - Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 16/11/2026.
 - Crime / Tema: Crimes de responsabilidade de prefeito
 - Resumo: Os crimes do art. 1º, IV e V, do Decreto-Lei 201/1967 exigem dolo específico; reconhecido só o dolo genérico na origem, o ex-prefeito é absolvido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2090913.pdf
 
-## 20. RE nº 1.621.808 / CE (STF)
+## 386. RE nº 1.621.808 / CE (STF)
 - Decisão monocrática. Relator: Min. Alexandre de Moraes. Primeira Turma. Publicado em 16/11/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia
 - Resumo: RE do MP sem seguimento (repercussão geral não demonstrada, ofensa reflexa e Súmula 279/STF): fica a impronúncia concedida pelo STJ em HC, por falta de indícios de participação de quem só emprestou a caçamba usada na emboscada.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1621808.pdf
 
-## 21. ARE nº 1.632.960 / RO (STF)
+## 387. ARE nº 1.632.960 / RO (STF)
 - Decisão monocrática. Relator: Min. Luiz Fux. Segunda Turma. Publicado em 16/11/2026.
 - Crime / Tema: Crimes contra a Administração Pública · Prescrição
 - Resumo: Agravo do MPF desprovido: saber se houve abolitio criminis da majorante do art. 84, § 2º, da Lei 8.666/1993, revogada pela Lei 14.133/2021, é matéria infraconstitucional. O STF não decide a tese; fica o acórdão do STJ que decotou a majorante e declarou a prescrição retroativa.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1632960.pdf
 
-## 22. Rcl nº 102.180 / SP (STF)
+## 388. Rcl nº 102.180 / SP (STF)
 - Decisão monocrática. Relator: Min. Dias Toffoli. Segunda Turma. Publicado em 16/11/2026.
 - Crime / Tema: Execução penal
 - Resumo: Reclamação do MP sem seguimento: o STJ não afronta a SV 26 ao dispensar o exame criminológico exigido só por gravidade abstrata, pena longa e falta antiga já reabilitada. O relator segue a Segunda Turma, com ressalva pessoal. Mantida a progressão de regime.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-102180.pdf
 
-## 23. HC nº 277.901 / SP (STF)
+## 389. HC nº 277.901 / SP (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 16/11/2026.
 - Crime / Tema: Tráfico de drogas · Execução penal
 - Resumo: Em caso excepcional, a mãe condenada ao semiaberto, com quatro filhos menores de 12 anos (um bebê em amamentação, com acompanhamento médico) e sem outra pessoa apta a cuidar deles, pode cumprir a pena em domiciliar humanitária, por extensão das razões dos arts. 318 e 318-A do CPP. Ordem concedida de ofício, superado o óbice da decisão monocrática do STJ.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-277901.pdf
 
-## 24. HC nº 278.535 / RJ (STF)
+## 390. HC nº 278.535 / RJ (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 16/11/2026.
 - Crime / Tema: Crimes contra a ordem tributária · Dosimetria
 - Resumo: A reincidência não leva, por si, ao regime fechado (Súmula 719/STF): com a pena de 4 anos, 6 meses e 13 dias fixada pelo STJ, o regime mais grave exige motivação concreta; fixado o semiaberto. Rejeitada a reformatio in pejus: o STJ só deslocou circunstância já valorada, sem agravar a pena. Ordem parcialmente concedida.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-278535.pdf
 
-## 25. SL nº 1.967 / RS (STF)
+## 391. SL nº 1.967 / RS (STF)
 - Decisão monocrática. Relator: Ministro Presidente. Presidência. Publicado em 16/11/2026.
 - Crime / Tema: Homicídio qualificado · Prisão e medidas cautelares
 - Resumo: Suspensão de liminar é, em regra, incabível contra decisão em habeas corpus penal; só em caso excepcionalíssimo, e nunca como sucedâneo recursal do MP. Pedido sem seguimento; mantida a prisão domiciliar de réu pronunciado, cuja revisão exigiria reexame de fatos.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-sl-1967.pdf
 
-## 26. Rcl nº 100.846 / SP (STF)
+## 392. Rcl nº 100.846 / SP (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 16/11/2026.
 - Crime / Tema: Organização criminosa · Furto · Prisão e medidas cautelares
 - Resumo: Gestante presa preventivamente por crime sem violência ou grave ameaça: a regra é a prisão domiciliar (HC coletivo 143.641/STF), afastada só por situação excepcional fundamentada; gestação sem alto risco e pré-natal no presídio não bastam. Reclamação procedente.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-100846.pdf
 
-## 27. RHC nº 279.704 / SP (STF)
+## 393. RHC nº 279.704 / SP (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 16/11/2026.
 - Crime / Tema: Organização criminosa · Associação para o tráfico · Cabimento do HC
 - Resumo: HC de próprio punho do preso, levado à DPU pelo acordo de cooperação com o STJ, deve ter o mérito examinado pelo STJ, ainda que funcione como substitutivo de revisão criminal, para não esvaziar o acordo. RHC parcialmente provido; o STF não examinou o mérito e a condenação segue.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-279704.pdf
 
-## 28. HC nº 278.867 / SP (STF)
+## 394. HC nº 278.867 / SP (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 16/11/2026.
 - Crime / Tema: Receptação · Dosimetria
 - Resumo: Reincidência e maus antecedentes, sem explicar por que exigem regime mais rigoroso, não sustentam o fechado para pena de 1 ano, 4 meses e 24 dias (Súmula 719/STF). Restabelecida a sentença (regime aberto) por HC de ofício, superada a supressão de instância.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-278867.pdf
 
-## 29. AREsp nº 3214098 / MG (STJ)
+## 395. AREsp nº 3214098 / MG (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 13/11/2026.
 - Crime / Tema: Uso de documento falso · Prescrição
 - Resumo: Prescrição retroativa pela pena concreta (2 anos) consumada entre a sentença e o acórdão condenatório, depois do trânsito para a acusação; a tese, deduzida na apelação e enfrentada na origem, está prequestionada. Punibilidade extinta.
@@ -415,7 +3646,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 8. Agravo conhecido para dar provimento ao recurso especial. Punibilidade extinta pela prescrição retroativa.
   > (AREsp n. 3.214.098/MG, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 10/11/2026, DJEN de 13/11/2026.)
 
-## 30. AREsp nº 3355942 / RS (STJ)
+## 396. AREsp nº 3355942 / RS (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 13/11/2026.
 - Crime / Tema: Peculato · Execução penal · Competência
 - Resumo: A pena em regime semiaberto imposta pela Justiça Federal é executada pela Justiça Estadual, a quem cabe aferir vagas e aplicar a SV 56. Recurso provido.
@@ -437,7 +3668,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 9. Agravo conhecido para dar provimento ao recurso especial.
   > (AREsp n. 3.355.942/RS, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 10/11/2026, DJEN de 13/11/2026.)
 
-## 31. AREsp nº 3425934 / SC (STJ)
+## 397. AREsp nº 3425934 / SC (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 13/11/2026.
 - Crime / Tema: Lesão corporal grave · Dosimetria
 - Resumo: Erro material na pena-base da lesão corporal grave (mínimo do art. 129, § 1º, do CP tomado como 2 anos, quando é 1) corrigido de ofício: pena de cada réu reduzida de 2 anos para 1 ano. Condenação mantida (Súmula 7/STJ).
@@ -458,7 +3689,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 8. Agravos conhecidos para conhecer em parte do recurso especial e, nessa extensão, negar-lhe provimento. Ordem concedida de ofício para redimensionar a pena de cada agravante para 1 (um) ano de reclusão.
   > (AREsp n. 3.425.934/SC, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 10/11/2026, DJEN de 13/11/2026.)
 
-## 32. AREsp nº 3255904 / RO (STJ)
+## 398. AREsp nº 3255904 / RO (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 13/11/2026.
 - Crime / Tema: Execução penal
 - Resumo: O requisito do art. 7º, parágrafo único, do Decreto 12.338/2024 considera o tempo total de pena cumprida, sem exigir ordem cronológica das guias. Indulto restabelecido.
@@ -478,7 +3709,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 7. Agravo conhecido para dar provimento ao recurso especial.
   > (AREsp n. 3.255.904/RO, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 10/11/2026, DJEN de 13/11/2026.)
 
-## 33. AREsp nº 3372006 / SP (STJ)
+## 399. AREsp nº 3372006 / SP (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 13/11/2026.
 - Crime / Tema: Violência doméstica · Dosimetria
 - Resumo: A reincidência específica, como único fundamento, não justifica aumento acima de 1/6 sem fundamentação concreta e excepcional (Tema 1.172/STJ). Pena da lesão corporal reduzida; condenação e regime mantidos.
@@ -498,7 +3729,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 7. Agravo conhecido para dar provimento ao recurso especial.
   > (AREsp n. 3.372.006/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 10/11/2026, DJEN de 13/11/2026.)
 
-## 34. AREsp nº 3226434 / AL (STJ)
+## 400. AREsp nº 3226434 / AL (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 13/11/2026.
 - Crime / Tema: Organização criminosa · Falsidade ideológica · Prescrição · Dosimetria
 - Resumo: No concurso de crimes, a prescrição incide sobre a pena de cada um (art. 119 do CP): extinta de ofício a da falsidade ideológica do líder. Afastada a soma das penas, regime aberto e restritivas de direitos para as penas remanescentes de réus sem antecedentes e com pena-base mínima. Condenação por organização criminosa mantida.
@@ -522,7 +3753,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 11. Agravo de SILVÂNIO não conhecido. Agravo de VICTOR conhecido e recurso especial não conhecido. Agravo de SÉRGIO conhecido e recurso especial conhecido em parte e, nessa extensão, desprovido. Ordem concedida de ofício aos três agravantes.
   > (AREsp n. 3.226.434/AL, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 10/11/2026, DJEN de 13/11/2026.)
 
-## 35. AREsp nº 3121786 / DF (STJ)
+## 401. AREsp nº 3121786 / DF (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 13/11/2026.
 - Crime / Tema: Organização criminosa · Falsificação de documento público · Dosimetria
 - Resumo: Aliciamento e adesão ao grupo já valorados não podem pesar de novo na pena-base ou na agravante do art. 62, IV, do CP (bis in idem); no crime continuado, a multa segue o art. 71, e não o art. 72. Agravos não conhecidos; penas de três rés corrigidas de ofício, com extensão da multa a corréu.
@@ -544,7 +3775,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 9. Agravos de PAULO e GLEIDIANE não conhecidos. Agravos de JESSICA, ELIANE e LOUHANY não conhecidos, com ordem concedida de ofício para redimensionar as penas. Efeitos estendidos a WELLINGTON quanto à pena de multa.
   > (AREsp n. 3.121.786/DF, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 10/11/2026, DJEN de 13/11/2026.)
 
-## 36. AREsp nº 3323852 / MG (STJ)
+## 402. AREsp nº 3323852 / MG (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 13/11/2026.
 - Crime / Tema: Roubo · Dosimetria
 - Resumo: Perda de celular de cerca de R$ 1 mil, não recuperado, é consequência ordinária do roubo e não autoriza negativar as consequências (art. 59 do CP): o prejuízo patrimonial só eleva a pena-base quando exacerbado. Agravo não conhecido; pena reduzida de ofício, regime fechado mantido.
@@ -566,7 +3797,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 9. Agravo em recurso especial não conhecido. Ordem concedida de ofício.
   > (AREsp n. 3.323.852/MG, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 10/11/2026, DJEN de 13/11/2026.)
 
-## 37. AgRg no AREsp nº 3365478 / AP (STJ)
+## 403. AgRg no AREsp nº 3365478 / AP (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 13/11/2026.
 - Crime / Tema: Estelionato
 - Resumo: A citação por WhatsApp só vale com identificação segura do destinatário e ciência inequívoca, aferidas pela finalidade e pela falta de prejuízo; a ausência de contato entre a Defensoria e o réu demonstrou o prejuízo. Nulidade da citação mantida; agravo do MP desprovido.
@@ -580,60 +3811,60 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 5. Agravo regimental não provido.
   > (AgRg no AREsp n. 3.365.478/AP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 10/11/2026, DJEN de 13/11/2026.)
 
-## 38. ARE nº 1.632.516 / CE (STF)
+## 404. ARE nº 1.632.516 / CE (STF)
 - Decisão monocrática. Relator: Min. Dias Toffoli. Segunda Turma. Publicado em 13/11/2026.
 - Crime / Tema: Tribunal do Júri · Pronúncia · Reconhecimento de pessoa
 - Resumo: Recurso do MP contra a impronúncia sem seguimento, por exigir reexame de provas (Súmula 279/STF); mantido o acórdão do TJCE, que impronunciou por reconhecimento extrajudicial inválido e falta de prova autônoma judicializada.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1632516.pdf
 
-## 39. HC nº 278.724 / DF (STF)
+## 405. HC nº 278.724 / DF (STF)
 - Decisão monocrática. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 13/11/2026.
 - Crime / Tema: Prisão e medidas cautelares · Excesso de prazo
 - Resumo: Quase 2 anos de monitoramento eletrônico sem denúncia e sem demonstração concreta e atual de sua imprescindibilidade tornam a medida desproporcional: revogado o monitoramento, mantidas as demais cautelares, sem extensão automática a outros investigados. Ordem concedida.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-278724.pdf
 
-## 40. Extn na Rcl nº 100.103 / SP (STF)
+## 406. Extn na Rcl nº 100.103 / SP (STF)
 - Decisão monocrática. Relator: Min. Dias Toffoli. Segunda Turma. Publicado em 12/11/2026.
 - Crime / Tema: Direito ao silêncio
 - Resumo: Convocado à CPI como testemunha, mas tratado na prática como investigado, pode deixar de comparecer e não é obrigado a firmar compromisso sobre fatos que possam incriminá-lo. Quarta extensão concedida, com salvo-conduto.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-100103.pdf
 
-## 41. RE nº 1.631.265 / RS (STF)
+## 407. RE nº 1.631.265 / RS (STF)
 - Decisão monocrática. Relator: Min. Nunes Marques. Segunda Turma. Publicado em 12/11/2026.
 - Crime / Tema: Roubo · Execução penal
 - Resumo: A hediondez superveniente ao fato não impede o indulto: o TRF4 deve reanalisar o pedido de indulto da multa sem esse óbice. Recurso provido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1631265.pdf
 
-## 42. ARE nº 1.628.737 / SP (STF)
+## 408. ARE nº 1.628.737 / SP (STF)
 - Decisão monocrática. Relator: Min. Nunes Marques. Segunda Turma. Publicado em 12/11/2026.
 - Resumo: Agravo do MP em RE negado por falta de prequestionamento (Súmulas 282 e 356/STF); mantido o acórdão do STJ que restabeleceu a absolvição pelo júri.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1628737.pdf
 
-## 43. ARE nº 1.630.299 / PR (STF)
+## 409. ARE nº 1.630.299 / PR (STF)
 - Decisão monocrática. Relator: Min. Nunes Marques. Segunda Turma. Publicado em 12/11/2026.
 - Crime / Tema: Peculato
 - Resumo: Agravo do MP em RE negado por falta de prequestionamento (Súmula 282/STF); mantido o acórdão do TJPR que cassou a sentença por se basear em interceptação e quebra de sigilo declaradas ilícitas em HC de corréu, com nova sentença sem essa prova.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1630299.pdf
 
-## 44. ARE nº 1.630.300 / RS (STF)
+## 410. ARE nº 1.630.300 / RS (STF)
 - Decisão monocrática. Relator: Min. Nunes Marques. Segunda Turma. Publicado em 12/11/2026.
 - Crime / Tema: Execução penal
 - Resumo: Recurso do MP contra a progressão em prisão domiciliar sem monitoramento eletrônico desprovido, por falta de prequestionamento e reexame de fatos (Súmulas 282 e 279/STF); mantido o acórdão do TJRS.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1630300.pdf
 
-## 45. AgRg no HC nº 1127688 / SP (STJ)
+## 411. AgRg no HC nº 1127688 / SP (STJ)
 - Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 11/11/2026.
 - Crime / Tema: Estupro de vulnerável · Revisão criminal · Testemunho indireto
 - Resumo: Retratação judicial da vítima, coerente com boletim de ocorrência da época, e falta de prova independente (os demais depoimentos só repetiam o relato dela) geram dúvida razoável. Condenado a 13 anos e 4 meses por estupro de vulnerável absolvido por HC de ofício.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1127688.pdf
 
-## 46. HC nº 1136349 / SC (STJ)
+## 412. HC nº 1136349 / SC (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 11/11/2026.
 - Crime / Tema: Execução penal
 - Resumo: Automutilação e recusa de alimentação, sem incitação dos demais presos a movimento de indisciplina, não configuram a falta grave do art. 50, I, da LEP, ainda que causem agitação. Restabelecida a decisão que não homologou a falta.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1136349.pdf
 
-## 47. EREsp nº 2211037 / SP (STJ)
+## 413. EREsp nº 2211037 / SP (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Terceira Seção. Publicado em 11/11/2026.
 - Resumo: Em recurso especial criminal, alegar negativa de prestação jurisdicional com base nos arts. 489, § 1º, e 1.022 do CPC não atrai, por si só, a Súmula 284/STF: o primeiro tem comando idêntico ao do art. 315, § 2º, do CPP e o segundo se aplica supletivamente ao art. 619 do CPP. Embargos providos; autos voltam à Sexta Turma, sem reconhecer omissão.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-eresp-2211037.pdf
@@ -650,7 +3881,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. Embargos de divergência providos para afastar o óbice da Súmula 284/STF no capítulo relativo à negativa de prestação jurisdicional e determinar o retorno dos autos à Sexta Turma, com a fixação da seguinte tese: "Em recurso especial criminal, a alegação de negativa de prestação jurisdicional fundada nos arts. 489, § 1º, e 1.022 do Código de Processo Civil não atrai, por si só, o óbice da Súmula 284/STF, porquanto o primeiro veicula comando idêntico ao do art. 315, § 2º, do Código de Processo Penal, e o segundo aplica-se supletivamente ao processo penal, por força do art. 3º deste diploma, para densificar o conceito de omissão previsto em seu art. 619".
   > (EREsp n. 2.211.037/SP, relator Ministro Reynaldo Soares da Fonseca, Terceira Seção, julgado em 5/11/2026, DJEN de 11/11/2026.)
 
-## 48. AgRg no AREsp nº 3331551 / SP (STJ)
+## 414. AgRg no AREsp nº 3331551 / SP (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 11/11/2026.
 - Crime / Tema: Estelionato · Prescrição
 - Resumo: Esgotado o limite da suspensão do prazo prescricional pelo art. 366 do CPP (máximo da pena cominada, Súmula 415/STJ), a prescrição volta a correr e, pela pena em concreto, consumou-se antes da sentença. Agravo intempestivo; punibilidade extinta de ofício.
@@ -664,7 +3895,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 5. Agravo regimental não provido. Habeas corpus concedido de ofício para declarar extinta a punibilidade do agravante, pela prescrição da pretensão punitiva, nos termos do art. 107, IV, do Código Penal.
   > (AgRg no AREsp n. 3.331.551/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 3/11/2026, DJEN de 11/11/2026.)
 
-## 49. RE nº 1.612.829 / SP (STF)
+## 415. RE nº 1.612.829 / SP (STF)
 - Decisão colegiada. Relator: Min. André Mendonça. Segunda Turma. Publicado em 11/11/2026.
 - Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
 - Resumo: Denúncia anônima isolada, sem investigação prévia, e autorização de ingresso negada pela mãe do réu não configuram fundadas razões (Tema 280/STF). Absolvição mantida por maioria; recurso do MPF desprovido.
@@ -677,25 +3908,25 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > IV. DISPOSITIVO E TESE Recurso extraordinário ao qual se nega provimento.
   > (STF, RE n. 1.612.829/SP, relator Ministro André Mendonça, Segunda Turma, julgado em 19/10/2026, DJe de 11/11/2026.)
 
-## 50. ARE nº 1.607.672 / CE (STF)
+## 416. ARE nº 1.607.672 / CE (STF)
 - Decisão monocrática. Relator: Min. André Mendonça. Segunda Turma. Publicado em 11/11/2026.
 - Crime / Tema: Homicídio qualificado · Prisão e medidas cautelares · Excesso de prazo
 - Resumo: Recurso do MP contra a substituição da preventiva por cautelares, após cerca de 7 anos e meio sem júri, sem seguimento: matéria infraconstitucional e Súmula 279/STF.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1607672.pdf
 
-## 51. RE nº 1.630.580 / SC (STF)
+## 417. RE nº 1.630.580 / SC (STF)
 - Decisão monocrática. Relator: Min. Luiz Fux. Segunda Turma. Publicado em 11/11/2026.
 - Crime / Tema: Associação para o tráfico · ANPP
 - Resumo: Em processo sem trânsito em julgado, cabe ao MP avaliar, motivadamente, o ANPP (HC 185.913/MS): RE de um réu provido e autos à PGR. Agravo do corréu desprovido: transcrição integral e perícia de voz das interceptações dispensáveis e Súmula 279/STF quanto à associação.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1630580.pdf
 
-## 52. HC nº 1142060 / SP (STJ)
+## 418. HC nº 1142060 / SP (STJ)
 - Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 10/11/2026.
 - Crime / Tema: Execução penal
 - Resumo: A regressão definitiva por falta grave exige prévia oitiva do apenado em juízo (art. 118, § 2º, da LEP); a oitiva no PAD não basta. Regressão cassada; a falta grave em si (bateria da tornozeleira) não foi afastada.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1142060.pdf
 
-## 53. REsp nº 2286191 / RJ (STJ)
+## 419. REsp nº 2286191 / RJ (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 10/11/2026.
 - Crime / Tema: Violência doméstica · Dosimetria
 - Resumo: A agravante do art. 61, II, f, do CP não se cumula com a qualificadora do art. 129, § 13 (bis in idem); o Tema 1.197/STJ só alcança o § 9º. Recurso provido.
@@ -708,7 +3939,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. Recurso especial provido para decotar a agravante do art. 61, II, f, do Código Penal e redimensionar a pena.
   > (REsp n. 2.286.191/RJ, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 5/11/2026, DJEN de 10/11/2026.)
 
-## 54. RHC nº 243744 / DF (STJ)
+## 420. RHC nº 243744 / DF (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 10/11/2026.
 - Crime / Tema: Lavagem de dinheiro · Inépcia da denúncia
 - Resumo: Autolavagem exige atos autônomos de ocultação; denúncia que descreve só o exaurimento do crime antecedente é inepta. Processo trancado quanto à lavagem, sem prejuízo de nova denúncia.
@@ -721,7 +3952,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. Recurso ordinário provido.
   > (RHC n. 243.744/DF, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 3/11/2026, DJEN de 10/11/2026.)
 
-## 55. AgRg no REsp nº 2194927 / RS (STJ)
+## 421. AgRg no REsp nº 2194927 / RS (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 10/11/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
 - Resumo: A “lei do silêncio” não autoriza pronúncia só com depoimento policial retratado em juízo e relatos indiretos, sem outro elemento judicializado que corrobore (art. 155 do CPP). Despronúncia mantida; agravo do MP desprovido.
@@ -737,7 +3968,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 7. Agravo regimental não provido.
   > (AgRg no REsp n. 2.194.927/RS, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 3/11/2026, DJEN de 10/11/2026.)
 
-## 56. AgRg no AgRg no AREsp nº 3019476 / RN (STJ)
+## 422. AgRg no AgRg no AREsp nº 3019476 / RN (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 10/11/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
 - Resumo: Fama de traficante no meio policial e dados de celular declarados ilícitos não afastam o tráfico privilegiado; prova ilícita não serve nem na dosimetria. Minorante em 2/3 reconhecida no tráfico de insumo (art. 33, § 1º, I). Agravo provido.
@@ -751,7 +3982,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 5. Agravo regimental provido.
   > (AgRg no AgRg no AREsp n. 3.019.476/RN, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 3/11/2026, DJEN de 10/11/2026.)
 
-## 57. HC nº 1113006 / PR (STJ)
+## 423. HC nº 1113006 / PR (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 10/11/2026.
 - Crime / Tema: Execução penal · Excesso de prazo
 - Resumo: A demora irrazoável do Estado em realizar o exame criminológico obrigatório (Lei 14.843/2024) é constrangimento ilegal: o apenado não pode ficar em regime mais gravoso por falta de estrutura, situação muito similar à da SV 56. Ordem concedida para restaurar a progressão.
@@ -765,7 +3996,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 5. Ordem concedida. Agravo regimental prejudicado.
   > (HC n. 1.113.006/PR, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 3/11/2026, DJEN de 10/11/2026.)
 
-## 58. REsp nº 2265953 / PR (STJ)
+## 424. REsp nº 2265953 / PR (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 10/11/2026.
 - Crime / Tema: Ameaça · Violência doméstica
 - Resumo: Repetir na apelação as teses das alegações finais não viola a dialeticidade quando elas atacam os fundamentos da sentença. Autos voltam ao TJ para julgar o mérito.
@@ -778,7 +4009,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. Recurso especial provido para determinar o retorno dos autos ao Tribunal de origem, a fim de que conheça da apelação e prossiga no julgamento do mérito.
   > (REsp n. 2.265.953/PR, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 5/11/2026, DJEN de 10/11/2026.)
 
-## 59. REsp nº 2271088 / PR (STJ)
+## 425. REsp nº 2271088 / PR (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 10/11/2026.
 - Crime / Tema: Homicídio qualificado · Dosimetria
 - Resumo: O sofrimento de familiares e testemunhas, sem repercussão extraordinária, é inerente ao homicídio e não negativa as consequências do crime. Culpabilidade mantida (premeditação concreta, Tema 1.318/STJ, e múltiplos disparos). Recurso parcialmente provido; pena de 11 anos e 8 meses.
@@ -792,25 +4023,25 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 5. Recurso especial parcialmente provido.
   > (REsp n. 2.271.088/PR, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 5/11/2026, DJEN de 10/11/2026.)
 
-## 60. RHC nº 279.404 / SC (STF)
+## 426. RHC nº 279.404 / SC (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 10/11/2026.
 - Crime / Tema: Furto · Dosimetria
 - Resumo: Regime inicial fechado é ilegítimo para pena de 3 anos, sem violência ou grave ameaça, em reincidente por furto qualificado: fixado o semiaberto de ofício. Insignificância afastada e condenação mantida.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-279404.pdf
 
-## 61. HC nº 1142230 / AL (STJ)
+## 427. HC nº 1142230 / AL (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/11/2026.
 - Crime / Tema: Homicídio no trânsito · Execução penal
 - Resumo: A guia de execução definitiva deve ser expedida sem esperar o cumprimento do mandado de prisão, para a defesa pedir os benefícios ao juízo da execução. Ordem concedida de ofício.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1142230.pdf
 
-## 62. RHC nº 277.484 / GO (STF)
+## 428. RHC nº 277.484 / GO (STF)
 - Decisão monocrática. Relator: Min. André Mendonça. Segunda Turma. Publicado em 09/11/2026.
 - Crime / Tema: Roubo · Corrupção de menores
 - Resumo: Condenação baseada só em depoimento extrajudicial retratado em juízo não se sustenta. Absolvição do roubo majorado e da corrupção de menores (art. 386, VII, do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-277484.pdf
 
-## 63. AgRg no AREsp nº 3250597 / RJ (STJ)
+## 429. AgRg no AREsp nº 3250597 / RJ (STJ)
 - Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 09/11/2026.
 - Crime / Tema: Prescrição
 - Resumo: Decisão da Corte IDH não afasta prescrição já consumada nem cria imprescritibilidade retroativa (art. 5º, XL, da CF); no caso, consumada em 2010, antes da denúncia e dos pronunciamentos internacionais. Agravo do MP desprovido.
@@ -846,7 +4077,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 3. A qualificação de delitos como crimes contra a humanidade não afasta, por si só, a prescrição segundo o direito brasileiro; a prescritibilidade ou imprescritibilidade depende de previsão interna, ressalvadas as hipóteses do art. 5º, XLII e XLIV, da Constituição Federal.
   > (AgRg no AREsp n. 3.250.597/RJ, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 3/11/2026, DJEN de 9/11/2026.)
 
-## 64. AgRg no REsp nº 2282565 / MG (STJ)
+## 430. AgRg no REsp nº 2282565 / MG (STJ)
 - Decisão colegiada. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 09/11/2026.
 - Crime / Tema: Tráfico de drogas · Dosimetria
 - Resumo: Em recurso exclusivo da defesa, a multa não pode subir, mesmo com redução da pena corporal (art. 617 do CPP). Agravo provido só nesse ponto; pena-base mantida (Súmula 7/STJ).
@@ -867,7 +4098,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 8. Agravo regimental parcialmente provido.
   > (AgRg no REsp n. 2.282.565/MG, relatora Ministra Nilsoni de Freitas (Desembargadora Convocada do TJDFT), Sexta Turma, julgado em 5/11/2026, DJEN de 9/11/2026.)
 
-## 65. AgRg nos EDcl no REsp nº 2220379 / SP (STJ)
+## 431. AgRg nos EDcl no REsp nº 2220379 / SP (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 09/11/2026.
 - Crime / Tema: Lesão corporal no trânsito
 - Resumo: Tese julgada prejudicada na origem não é inovação recursal: os autos voltam ao TJ para examinar dosimetria e regime, que o STJ não aprecia direto, para não suprimir instância. Agravo parcialmente provido.
@@ -882,7 +4113,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 6. Agravo regimental parcialmente provido.
   > (AgRg nos EDcl no REsp n. 2.220.379/SP, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 5/11/2026, DJEN de 9/11/2026.)
 
-## 66. AgRg no AREsp nº 3282191 / DF (STJ)
+## 432. AgRg no AREsp nº 3282191 / DF (STJ)
 - Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 09/11/2026.
 - Crime / Tema: Justa causa
 - Resumo: Examinar materialidade e indícios de autoria, sem antecipar culpa, cabe no HC, e sem justa causa pode-se trancar a investigação (art. 648, I, do CPP). Mantido o trancamento pelo TRF1; agravo do MP desprovido.
@@ -905,19 +4136,19 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 2. A ausência de indícios suficientes de autoria e materialidade caracteriza falta de justa causa e autoriza o trancamento do procedimento investigatório ou da ação penal, nos termos do CPP, art. 648, I.
   > (AgRg no AREsp n. 3.282.191/DF, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 3/11/2026, DJEN de 9/11/2026.)
 
-## 67. AREsp nº 3378457 / SC (STJ)
+## 433. AREsp nº 3378457 / SC (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/11/2026.
 - Crime / Tema: Tráfico internacional de arma de fogo · Execução penal
 - Resumo: Semiaberto fixado só pelo tempo de pena (4 anos e 2 meses): descontada a prisão cautelar, a pena fica abaixo de 4 anos e cabe o regime aberto, mesmo com circunstância negativa na pena-base (art. 387, § 2º, do CPP). Recurso provido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3378457.pdf
 
-## 68. REsp nº 2292117 / RS (STJ)
+## 434. REsp nº 2292117 / RS (STJ)
 - Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 09/11/2026.
 - Crime / Tema: Estelionato
 - Resumo: Embargos de declaração que não enfrentam teses defensivas relevantes (art. 619 do CPP) levam à cassação do acórdão dos embargos e a novo julgamento; a condenação segue por ora. Recurso provido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2292117.pdf
 
-## 69. AgRg no AREsp nº 3271753 / SC (STJ)
+## 435. AgRg no AREsp nº 3271753 / SC (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 06/11/2026.
 - Crime / Tema: Tráfico de drogas
 - Resumo: Cabe apelação adesiva da defesa, por analogia ao art. 997, § 2º, do CPC (art. 3º do CPP), e da recusa em recebê-la cabe RESE (art. 581, XV, do CPP). Agravo do MP desprovido.
@@ -937,7 +4168,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 7. Resultado do Julgamento: Agravo regimental improvido.
   > (AgRg no AREsp n. 3.271.753/SC, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 3/11/2026, DJEN de 6/11/2026.)
 
-## 70. AgRg no AgRg no AREsp nº 3105882 / AP (STJ)
+## 436. AgRg no AgRg no AREsp nº 3105882 / AP (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 06/11/2026.
 - Crime / Tema: Execução penal
 - Resumo: Restituídos os bens e sem perda patrimonial da vítima, não há dano a reparar para o indulto do art. 2º, XV, do Decreto 11.846/2023, ainda que a recuperação tenha sido pela polícia. Agravo do MP desprovido.
@@ -956,7 +4187,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 6. Agravo regimental improvido.
   > (AgRg no AgRg no AREsp n. 3.105.882/AP, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 3/11/2026, DJEN de 6/11/2026.)
 
-## 71. AgRg no AREsp nº 3211511 / PE (STJ)
+## 437. AgRg no AREsp nº 3211511 / PE (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 06/11/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
 - Resumo: A pronúncia não se apoia só em inquérito e testemunho indireto, nem em temor presumido da testemunha sem dado concreto (arts. 155 e 413 do CPP). Agravo do MP desprovido.
@@ -975,7 +4206,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 6. Resultado do Julgamento: Agravo regimental improvido.
   > (AgRg no AREsp n. 3.211.511/PE, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 3/11/2026, DJEN de 6/11/2026.)
 
-## 72. AgRg no AREsp nº 3137829 / RN (STJ)
+## 438. AgRg no AREsp nº 3137829 / RN (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 06/11/2026.
 - Crime / Tema: Furto · Execução penal
 - Resumo: Violação do monitoramento não homologada como falta grave é falta média e não impede a progressão; o exame criminológico da Lei 14.843/2024 não alcança crime anterior à sua vigência (art. 112, § 1º, da LEP). Agravo do MP não provido.
@@ -991,31 +4222,31 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 7. Agravo regimental não provido.
   > (AgRg no AREsp n. 3.137.829/RN, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 20/10/2026, DJEN de 6/11/2026.)
 
-## 73. AREsp nº 3342895 / SP (STJ)
+## 439. AREsp nº 3342895 / SP (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 06/11/2026.
 - Crime / Tema: Roubo · Reconhecimento de pessoa
 - Resumo: Retirado o reconhecimento fotográfico fora do art. 226 do CPP, sem prova autônoma de autoria, não resta base para a condenação (Tema 1.258/STJ). Réu absolvido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3342895.pdf
 
-## 74. AgRg no AREsp nº 3269997 / GO (STJ)
+## 440. AgRg no AREsp nº 3269997 / GO (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 06/11/2026.
 - Crime / Tema: Estupro de vulnerável · Prescrição
 - Resumo: Citação por edital sem esgotar as diligências (mandado dirigido a outra comarca, não ao endereço dos autos) é inválida; cai a suspensão do art. 366 do CPP e a prescrição corre desde o recebimento da denúncia. Punibilidade extinta.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3269997.pdf
 
-## 75. HC nº 279.244 / PR (STF)
+## 441. HC nº 279.244 / PR (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 06/11/2026.
 - Crime / Tema: Contrabando
 - Resumo: Para multirreincidente condenado a pena baixíssima, inferior a quatro anos, o regime fechado é excessivo no caso concreto. Fixado o semiaberto, sem prejuízo de agravamento na unificação de penas.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-279244.pdf
 
-## 76. HC nº 1129246 / MS (STJ)
+## 442. HC nº 1129246 / MS (STJ)
 - Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 05/11/2026.
 - Crime / Tema: Organização criminosa · Dosimetria
 - Resumo: A função de batedor, já usada para demonstrar a integração à organização criminosa, não sustenta a culpabilidade negativa sem circunstância concreta e individualizada. HC não conhecido; ordem de ofício: pena de 3 anos, 7 meses e 15 dias e 53 dias-multa; mantidos a condenação e o semiaberto.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1129246.pdf
 
-## 77. REsp nº 2257858 / GO (STJ)
+## 443. REsp nº 2257858 / GO (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 05/11/2026.
 - Crime / Tema: Estupro de vulnerável · Revisão criminal
 - Resumo: Na justificação criminal, o áudio atribuído à vítima pode ser apurado por perícia e oitiva de terceiros, sem exigir retratação; a vítima só é ouvida se consentir e só sobre o áudio. Recurso do MP desprovido.
@@ -1031,7 +4262,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 7. Recurso especial improvido.
   > (REsp n. 2.257.858/GO, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 29/10/2026, DJEN de 5/11/2026.)
 
-## 78. REsp nº 2259915 / RS (STJ)
+## 444. REsp nº 2259915 / RS (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 05/11/2026.
 - Crime / Tema: Ato infracional (ECA) · Prescrição
 - Resumo: Liberdade assistida com prazo certo prescreve pela medida fixada, com a redução legal, e não pelo limite de três anos (arts. 109, VI, e 115 do CP). Recurso provido.
@@ -1044,7 +4275,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. Recurso especial provido para reconhecer a prescrição da pretensão punitiva da liberdade assistida.
   > (REsp n. 2.259.915/RS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 29/10/2026, DJEN de 5/11/2026.)
 
-## 79. REsp nº 2241472 / MG (STJ)
+## 445. REsp nº 2241472 / MG (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 05/11/2026.
 - Crime / Tema: Vias de fato · Violência doméstica
 - Resumo: Nas contravenções, fixar o sursis acima do mínimo exige motivação concreta (art. 11 da LCP). Recurso provido para fixar um ano; condenação mantida.
@@ -1057,13 +4288,13 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. Recurso especial provido para fixar o sursis pelo prazo de 1 ano, em condições que serão oportunamente estabelecidas pelo juízo competente para execução.
   > (REsp n. 2.241.472/MG, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 29/10/2026, DJEN de 5/11/2026.)
 
-## 80. REsp nº 2289130 / SP (STJ)
+## 446. REsp nº 2289130 / SP (STJ)
 - Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 05/11/2026.
 - Crime / Tema: Roubo · Confissão espontânea · Dosimetria
 - Resumo: Na multirreincidência, a confissão se compensa de forma proporcional, não integral (arts. 65, III, d, e 67 do CP; Tema 585/STJ). Recurso provido; pena reduzida e regime fechado mantido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2289130.pdf
 
-## 81. ARE nº 1.619.064 / PR (STF)
+## 447. ARE nº 1.619.064 / PR (STF)
 - Decisão colegiada. Relator: Min. André Mendonça; redator do acórdão: Min. Luiz Fux. Segunda Turma. Publicado em 05/11/2026.
 - Crime / Tema: Tráfico internacional de arma de fogo · Execução penal
 - Resumo: A hediondez que afasta benefício na execução se afere pela lei da data do fato, não pela do decreto. ARE provido para reanalisar o indulto.
@@ -1082,49 +4313,49 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 6. Recurso provido.
   > (STF, ARE n. 1.619.064/PR, relator Ministro André Mendonça, redator do acórdão Ministro Luiz Fux, Segunda Turma, julgado em 19/10/2026, DJe de 5/11/2026.)
 
-## 82. ARE nº 1.315.025 / ES (STF)
+## 448. ARE nº 1.315.025 / ES (STF)
 - Decisão monocrática. Relator: Min. Alexandre de Moraes. Primeira Turma. Publicado em 05/11/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri
 - Resumo: Negado seguimento ao agravo do MP contra acórdão que anulou o júri por qualificadora (art. 121, § 2º, IV, do CP) contrária à prova: sem repercussão geral demonstrada, ofensa reflexa e Súmula 279/STF. Anulação mantida.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1315025.pdf
 
-## 83. HC nº 278.460 / SP (STF)
+## 449. HC nº 278.460 / SP (STF)
 - Decisão monocrática. Relator: Min. André Mendonça. Segunda Turma. Publicado em 05/11/2026.
 - Crime / Tema: Homicídio qualificado · Ocultação de cadáver · Continuidade delitiva
 - Resumo: A continuidade específica do art. 71, parágrafo único, do CP não alcança a ocultação de cadáver, sem violência à pessoa; aplica-se a comum. Ordem parcial, mantida a dosimetria dos homicídios.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-278460.pdf
 
-## 84. HC nº 278.718 / PR (STF)
+## 450. HC nº 278.718 / PR (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 04/11/2026.
 - Crime / Tema: Descaminho
 - Resumo: A prestação pecuniária pode ser parcelada se comprovada a dificuldade financeira, a ser apurada pelo juízo; a redução do valor não foi acolhida. Ordem parcial.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-278718.pdf
 
-## 85. RHC nº 278.722 / AL (STF)
+## 451. RHC nº 278.722 / AL (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 04/11/2026.
 - Crime / Tema: Furto · Princípio da insignificância
 - Resumo: Reiteração ou antecedentes não afastam, por si sós, a insignificância: furto de alimentos e guloseimas de valor irrisório, sem violência e com restituição integral, é atípico. Paciente absolvida.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-278722.pdf
 
-## 86. HC nº 279.064 / SP (STF)
+## 452. HC nº 279.064 / SP (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 04/11/2026.
 - Crime / Tema: Tráfico de drogas · Posse ilegal de arma de fogo · Prisão e medidas cautelares
 - Resumo: A preventiva é, em regra, incompatível com o regime semiaberto ou aberto fixado na sentença, salvo crime com violência ou grave ameaça. Prisão revogada, com cautelares do art. 319 do CPP. Ordem de ofício.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-279064.pdf
 
-## 87. HC nº 278.903 / SP (STF)
+## 453. HC nº 278.903 / SP (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 04/11/2026.
 - Crime / Tema: Posse ilegal de arma de fogo · Porte ilegal de arma de fogo
 - Resumo: A reincidência, por si só, não impede a substituição por restritivas ao reincidente não específico (art. 44, § 3º, do CP), e o juízo deve avaliá-la fundamentadamente. Ordem parcial, de ofício; mantido o semiaberto.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-278903.pdf
 
-## 88. HC nº 278.451 / SP (STF)
+## 454. HC nº 278.451 / SP (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 04/11/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado
 - Resumo: Quantidade e natureza da droga, dinheiro e mensagens sobre "produto não especificado" não bastam, por si sós, para provar dedicação ao crime e afastar o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006). Ordem de ofício para aplicar o redutor, em fração motivada.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-278451.pdf
 
-## 89. AgRg no HC nº 1029565 / ES (STJ)
+## 455. AgRg no HC nº 1029565 / ES (STJ)
 - Decisão colegiada. Relator: Min. Joel Ilan Paciornik; redator do acórdão: Min. Messod Azulay Neto. Quinta Turma. Publicado em 04/11/2026.
 - Crime / Tema: Corrupção passiva · Quebra da cadeia de custódia · Prova digital
 - Resumo: A senha surgida no celular e a falta de lacre durante a custódia estatal tornam imprestável a prova digital extraída em outro processo e usada contra terceiro, pois a perícia não pode mais ser repetida sob contraditório; o ônus de provar a integridade é do Estado, e o hash da extração original não supre a falha posterior (art. 158 do CPP). Agravo parcialmente provido por maioria; ordem concedida para vedar o uso da prova.
@@ -1152,7 +4383,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. A certificação por hash na extração originária não supre falhas posteriores de custódia nem afasta dúvidas sobre autenticidade e comparabilidade do conteúdo em contexto diverso.
   > (AgRg no HC n. 1.029.565/ES, relator Ministro Joel Ilan Paciornik, relator para acórdão Ministro Messod Azulay Neto, Quinta Turma, julgado em 13/10/2026, DJEN de 4/11/2026.)
 
-## 90. RHC nº 244387 / PE (STJ)
+## 456. RHC nº 244387 / PE (STJ)
 - Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 04/11/2026.
 - Crime / Tema: Estupro de vulnerável · Ameaça
 - Resumo: A decisão que confirma o recebimento da denúncia deve enfrentar, ainda que de forma sucinta, as teses da resposta à acusação; despacho genérico que só designa audiência é nulo (art. 93, IX, da CF). RHC provido; ação anulada desde essa decisão.
@@ -1165,43 +4396,43 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. Recurso em habeas corpus provido para anular a ação penal a partir da decisão que confirmou o recebimento da denúncia e determinar a prolação de nova decisão, com apreciação das teses defensivas, como se entender de direito.
   > (RHC n. 244.387/PE, relator Ministro Og Fernandes, Sexta Turma, julgado em 29/10/2026, DJEN de 4/11/2026.)
 
-## 91. HC nº 1124087 / RJ (STJ)
+## 457. HC nº 1124087 / RJ (STJ)
 - Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 04/11/2026.
 - Crime / Tema: Receptação · Inviolabilidade de domicílio · Prisão e medidas cautelares
 - Resumo: Declaração de terceiro em outra investigação, sem diligência prévia, não autoriza ingresso domiciliar, nem em crime permanente (Tema 280/STF; art. 157 do CPP). Provas ilícitas desentranhadas e preventiva revogada; a ação segue, para sentença só com prova autônoma.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1124087.pdf
 
-## 92. HC nº 1089695 / SP (STJ)
+## 458. HC nº 1089695 / SP (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 04/11/2026.
 - Crime / Tema: Ato infracional (ECA) · Roubo · Reconhecimento de pessoa
 - Resumo: Reconhecimento sem as formalidades do art. 226 do CPP (show-up, fotos mostradas antes) é inválido e não serve nem como prova suplementar, também no ato infracional (Tema 1.258/STJ). Ordem parcial para novo julgamento sem os reconhecimentos, podendo a medida se sustentar em prova independente.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1089695.pdf
 
-## 93. AgRg no HC nº 1089770 / DF (STJ)
+## 459. AgRg no HC nº 1089770 / DF (STJ)
 - Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 04/11/2026.
 - Crime / Tema: Crimes contra a ordem tributária · Cabimento do HC
 - Resumo: Ser sócio-administrador não basta para condenar por sonegação: é preciso demonstrar a contribuição dolosa individual (art. 1º, II, da Lei 8.137/1990), e o domínio do fato não supre essa prova. Mesmo após o trânsito em julgado, HC de ofício (art. 647-A do CPP) absolve.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1089770.pdf
 
-## 94. HC nº 1083969 / SP (STJ)
+## 460. HC nº 1083969 / SP (STJ)
 - Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 04/11/2026.
 - Crime / Tema: Tráfico de drogas · Fundada suspeita · Busca e apreensão · Prisão e medidas cautelares
 - Resumo: Ser "conhecido no meio policial" por tráfico não é fundada suspeita para busca pessoal (art. 244 do CPP), e o encontro posterior da droga não convalida a diligência. HC concedido de ofício para trancar a ação penal e revogar a prisão.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1083969.pdf
 
-## 95. HC nº 1123210 / RJ (STJ)
+## 461. HC nº 1123210 / RJ (STJ)
 - Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 04/11/2026.
 - Crime / Tema: Roubo · Reconhecimento de pessoa
 - Resumo: Reconhecimento por exibição isolada (show-up), sem alinhamento nem prova independente, é nulo e contamina os depoimentos em juízo, e o tribunal não pode anular a absolvição para "sanar" o vício com novo reconhecimento (art. 226 do CPP). Ordem de ofício; absolvição restabelecida.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1123210.pdf
 
-## 96. HC nº 1129431 / AL (STJ)
+## 462. HC nº 1129431 / AL (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 03/11/2026.
 - Crime / Tema: Estupro de vulnerável · Corrupção de menores · Revisão criminal
 - Resumo: A retratação da vítima depois do trânsito em julgado autoriza a justificação criminal para instruir futura revisão, sem que o juízo antecipe o valor da prova. Ordem concedida para processar a justificação e ouvir a ofendida, com as cautelas dos arts. 201 e 400-A do CPP; condenação mantida.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1129431.pdf
 
-## 97. AgRg no AREsp nº 3175114 / RS (STJ)
+## 463. AgRg no AREsp nº 3175114 / RS (STJ)
 - Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 03/11/2026.
 - Crime / Tema: Tráfico de drogas · Fundada suspeita · Busca e apreensão
 - Resumo: Nervosismo do condutor e estar parado em local conhecido pelo tráfico não são fundada suspeita para busca veicular (arts. 240, § 2º, e 244 do CPP), e a apreensão posterior não convalida a diligência. Agravo do MP desprovido, por maioria; absolvição por tráfico mantida.
@@ -1224,25 +4455,25 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 3. A apreensão posterior de entorpecentes não convalida a ilegalidade prévia da busca, devendo o controle judicial recair sobre os elementos ex ante da medida.
   > (AgRg no AREsp n. 3.175.114/RS, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 6/10/2026, DJEN de 3/11/2026.)
 
-## 98. AREsp nº 3349933 / MG (STJ)
+## 464. AREsp nº 3349933 / MG (STJ)
 - Decisão monocrática. Relator: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 03/11/2026.
 - Crime / Tema: Tráfico de drogas · Fundada suspeita · Busca e apreensão · Inviolabilidade de domicílio
 - Resumo: Denúncia anônima, mesmo com nome e endereço, sem diligência prévia que a confirme, não é fundada suspeita para busca pessoal (art. 244 do CPP), e a ilicitude contamina a entrada no domicílio que veio depois. HC de ofício absolve o réu.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3349933.pdf
 
-## 99. AREsp nº 3321210 / SP (STJ)
+## 465. AREsp nº 3321210 / SP (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 03/11/2026.
 - Crime / Tema: Roubo · Reconhecimento de pessoa
 - Resumo: Reconhecimento feito só na delegacia, sem as regras do art. 226 do CPP e apenas reafirmado pela vítima em juízo, não prova a autoria sem outra prova independente (Tema 1.258/STJ). REsp da defesa provido para absolver, com extensão ao corréu (art. 580 do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3321210.pdf
 
-## 100. AREsp nº 3266856 / SP (STJ)
+## 466. AREsp nº 3266856 / SP (STJ)
 - Decisão monocrática. Relator: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 03/11/2026.
 - Crime / Tema: Receptação · Fundada suspeita · Busca e apreensão
 - Resumo: Mudar de direção ou atravessar a rua ao avistar a polícia, sem outro dado objetivo, não é fundada suspeita para busca pessoal (art. 244 do CPP); a apreensão do celular e a consulta do IMEI são ilícitas por derivação. REsp da defesa provido; réu absolvido de receptação.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3266856.pdf
 
-## 101. AgRg no AREsp nº 3244311 / MG (STJ)
+## 467. AgRg no AREsp nº 3244311 / MG (STJ)
 - Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 03/11/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · ANPP
 - Resumo: Reconhecido o tráfico privilegiado, a redução entra no cálculo da pena mínima para o ANPP (art. 28-A do CPP), e a recusa do MP baseada só na gravidade abstrata do crime é inválida. Agravo do MP desprovido; autos voltam para o MP examinar o acordo de forma motivada.
@@ -1268,7 +4499,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 3. Havendo possível excesso de acusação decorrente da desclassificação para tráfico privilegiado, os autos devem retornar à origem para que o Ministério Público examine, de forma motivada, a proposta de ANPP.
   > (AgRg no AREsp n. 3.244.311/MG, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 6/10/2026, DJEN de 3/11/2026.)
 
-## 102. AgRg no AREsp nº 3270585 / BA (STJ)
+## 468. AgRg no AREsp nº 3270585 / BA (STJ)
 - Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 03/11/2026.
 - Crime / Tema: Roubo · Dosimetria
 - Resumo: No concurso formal próprio, o aumento vai de 1/6 a 1/2 conforme o número de crimes: com 6 ou mais, aplica-se 1/2, nunca 2/3 (art. 70 do CP). Agravo da defesa desprovido (Súmula 284/STF), mas HC de ofício reduz a pena dos três réus.
@@ -1294,7 +4525,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 3. A fração de aumento pelo concurso formal de crimes deve observar os limites do art. 70 do CP, aplicando-se 1/2 quando praticadas 6 ou mais infrações, vedada a majoração acima desse patamar.
   > (AgRg no AREsp n. 3.270.585/BA, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 6/10/2026, DJEN de 3/11/2026.)
 
-## 103. AgRg no AREsp nº 3248667 / PA (STJ)
+## 469. AgRg no AREsp nº 3248667 / PA (STJ)
 - Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 03/11/2026.
 - Crime / Tema: Crimes ambientais
 - Resumo: No crime do art. 50-A da Lei 9.605/1998, a natureza pública ou devoluta da área deve estar certificada antes do desmatamento; com a demarcação da terra indígena suspensa, a dúvida sobre a área e sobre o dolo leva à absolvição. Agravo do MPF desprovido (Súmula 7/STJ).
@@ -1317,31 +4548,31 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 2. Persistindo dúvida razoável sobre a natureza jurídica da área e sobre o dolo, a absolvição deve ser mantida com fundamento no CPP, Art. 386, VII.
   > (AgRg no AREsp n. 3.248.667/PA, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 6/10/2026, DJEN de 3/11/2026.)
 
-## 104. HC nº 279.008 / SP (STF)
+## 470. HC nº 279.008 / SP (STF)
 - Decisão monocrática. Relator: Min. Alexandre de Moraes. Primeira Turma. Publicado em 03/11/2026.
 - Crime / Tema: Tráfico de drogas · Porte de drogas para consumo pessoal
 - Resumo: Pequena quantidade de maconha (9,89 g), sem flagrante de venda nem petrechos de comércio, não sustenta a condenação por tráfico: aplica-se a presunção de uso do Tema 506/STF (RE 635.659). HC concedido após o trânsito em julgado para absolver (art. 386, III, do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-279008.pdf
 
-## 105. ARE nº 1.630.118 / GO (STF)
+## 471. ARE nº 1.630.118 / GO (STF)
 - Decisão monocrática. Relator: Ministro Presidente. Presidência. Publicado em 03/11/2026.
 - Crime / Tema: Perturbação do sossego
 - Resumo: A perturbação do sossego (art. 42, III, da LCP) exige atingir uma multiplicidade de pessoas; o incômodo a uma só vítima não configura a contravenção. O STF negou seguimento ao ARE do MP (Súmula 279/STF e ofensa reflexa) e manteve a absolvição.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1630118.pdf
 
-## 106. RHC nº 278.721 / ES (STF)
+## 472. RHC nº 278.721 / ES (STF)
 - Decisão monocrática. Relator: Min. André Mendonça. Segunda Turma. Publicado em 03/11/2026.
 - Crime / Tema: Tráfico de drogas · Ato infracional (ECA)
 - Resumo: No procedimento do ECA, o adolescente deve ser notificado pessoalmente para a audiência e ouvido como último ato da instrução (arts. 184 e 187 do ECA; art. 400 do CPP); a falta de oitiva é nulidade absoluta, que a defesa técnica não supre. RHC provido para anular a instrução e a sentença.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-278721.pdf
 
-## 107. AgRg no HC nº 1126685 / SP (STJ)
+## 473. AgRg no HC nº 1126685 / SP (STJ)
 - Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 29/10/2026.
 - Crime / Tema: Execução penal
 - Resumo: Prévio recolhimento à prisão dispensado, em caso excepcional, para analisar a transferência da execução (art. 105 da LEP): o paciente reside com a família em outro estado. Agravo provido; ordem concedida.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1126685.pdf
 
-## 108. AgRg no REsp nº 2265602 / MG (STJ)
+## 474. AgRg no REsp nº 2265602 / MG (STJ)
 - Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 29/10/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
 - Resumo: Condenação com punibilidade extinta há mais de 10 anos antes do novo crime não serve como maus antecedentes, ainda que o crime anterior seja grave (art. 59 do CP). Sem outros elementos, 68 g de crack e uma balança não justificam fração menor que 2/3 no tráfico privilegiado. Agravo do MP desprovido.
@@ -1363,7 +4594,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 9. Agravo regimental não provido.
   > (AgRg no REsp n. 2.265.602/MG, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 22/10/2026, DJEN de 29/10/2026.)
 
-## 109. AgRg no REsp nº 2243946 / MG (STJ)
+## 475. AgRg no REsp nº 2243946 / MG (STJ)
 - Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 29/10/2026.
 - Crime / Tema: Tráfico de drogas · Execução penal
 - Resumo: O apenado assistido pela Defensoria tem presunção relativa de hipossuficiência; cabe ao MP provar que ele pode pagar a multa (art. 51 do CP; Tema 931/STJ), e a ADI 7.032/STF não muda isso. Agravo do MP desprovido; mantida a extinção da punibilidade sem o pagamento da multa.
@@ -1384,7 +4615,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 8. Agravo regimental desprovido.
   > (AgRg no REsp n. 2.243.946/MG, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 22/10/2026, DJEN de 29/10/2026.)
 
-## 110. AgRg no REsp nº 2210727 / SC (STJ)
+## 476. AgRg no REsp nº 2210727 / SC (STJ)
 - Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 29/10/2026.
 - Crime / Tema: Furto · Dosimetria
 - Resumo: Afastada a majorante do repouso noturno no furto qualificado (Tema 1.087/STJ), levá-lo para a pena-base é faculdade do juiz e exige fundamentação concreta; não é automático (art. 59 do CP). Agravo do MP desprovido.
@@ -1406,19 +4637,19 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 9. Agravo regimental não provido.
   > (AgRg no REsp n. 2.210.727/SC, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 22/10/2026, DJEN de 29/10/2026.)
 
-## 111. HC nº 279.042 / ES (STF)
+## 477. HC nº 279.042 / ES (STF)
 - Decisão monocrática. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 29/10/2026.
 - Crime / Tema: Roubo · Confissão espontânea · Dosimetria · Revisão criminal
 - Resumo: Reconhecida a confissão espontânea (art. 65, III, d, do CP), reduzir menos de 1/6 exige fundamentação concreta na sentença, mesmo que a confissão seja qualificada; a motivação dada depois pelas instâncias revisoras não supre a falta. HC concedido para o juízo da execução aplicar 1/6.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-279042.pdf
 
-## 112. REsp nº 2234241 / SC (STJ)
+## 478. REsp nº 2234241 / SC (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 28/10/2026.
 - Crime / Tema: Crimes contra a ordem tributária
 - Resumo: Deixar de recolher ICMS declarado só é crime se houver contumácia e dolo de apropriação, demonstrados por elementos concretos (art. 2º, II, da Lei 8.137/1990; RHC 163.334/STF). HC de ofício absolve por atipicidade (art. 386, III, do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2234241.pdf
 
-## 113. AgRg no REsp nº 2288472 / SP (STJ)
+## 479. AgRg no REsp nº 2288472 / SP (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 28/10/2026.
 - Crime / Tema: Estupro de vulnerável · Dosimetria
 - Resumo: Réu primário com pena-base no mínimo não pode receber regime mais severo que o indicado pela pena sem fundamento concreto além da gravidade do próprio crime (art. 33, §§ 2º e 3º, do CP). Agravo do MP desprovido; mantido o regime semiaberto para pena de 8 anos.
@@ -1438,7 +4669,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 1. A imposição de regime inicial mais gravoso do que o indicado pelo art. 33, § 2º, do Código Penal exige fundamentação concreta baseada em circunstâncias judiciais desfavoráveis.
   > (AgRg no REsp n. 2.288.472/SP, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 22/10/2026, DJEN de 28/10/2026.)
 
-## 114. AgRg no AREsp nº 3196600 / AP (STJ)
+## 480. AgRg no AREsp nº 3196600 / AP (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 28/10/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
 - Resumo: A pronúncia não pode se apoiar só em confissões extrajudiciais e testemunhos indiretos (arts. 155 e 413 do CPP); sem fonte identificada nem prova de que era impossível produzir a prova em juízo, não se aplica a exceção do Tema 1.260/STJ. Agravo do MP desprovido; despronúncia mantida.
@@ -1457,7 +4688,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 6. Resultado do Julgamento: Agravo regimental improvido, mantida a despronúncia.
   > (AgRg no AREsp n. 3.196.600/AP, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 20/10/2026, DJEN de 28/10/2026.)
 
-## 115. AgRg no REsp nº 2276538 / RS (STJ)
+## 481. AgRg no REsp nº 2276538 / RS (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 28/10/2026.
 - Crime / Tema: Roubo · Reconhecimento de pessoa
 - Resumo: Reconhecimento fotográfico feito só na polícia, sem as formalidades do art. 226 do CPP, não confirmado em juízo e sem prova independente, não sustenta condenação (Tema 1.258/STJ). Agravo do MP desprovido; absolvição por roubo mantida.
@@ -1481,55 +4712,55 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 2. O reconhecimento fotográfico realizado na fase policial, sem observância do art. 226 do CPP, não confirmado em juízo e desacompanhado de provas independentes robustas, não sustenta a condenação, impondo a manutenção da absolvição por in dubio pro reo.
   > (AgRg no REsp n. 2.276.538/RS, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 22/10/2026, DJEN de 28/10/2026.)
 
-## 116. AREsp nº 3366575 / SP (STJ)
+## 482. AREsp nº 3366575 / SP (STJ)
 - Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 28/10/2026.
 - Crime / Tema: Posse ilegal de arma de fogo · Inviolabilidade de domicílio · Busca e apreensão
 - Resumo: Mandado de prisão não autoriza vasculhar a casa: a arma achada debaixo do colchão revela busca exploratória, e permitir a entrada para a prisão não é consentir com busca geral (art. 5º, XI, da CF; art. 157 do CPP). REsp da defesa provido; absolvição restabelecida.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3366575.pdf
 
-## 117. REsp nº 2266241 / SC (STJ)
+## 483. REsp nº 2266241 / SC (STJ)
 - Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 28/10/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
 - Resumo: Natureza e quantidade da droga se valoram em conjunto: é inidônea a fração de 1/2 no tráfico privilegiado fundada só na natureza da droga (art. 33, § 4º, da Lei 11.343/2006; Temas 1.154 e 1.241/STJ). REsp da defesa provido para nova dosimetria.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2266241.pdf
 
-## 118. ARE nº 1.628.735 / SP (STF)
+## 484. ARE nº 1.628.735 / SP (STF)
 - Decisão monocrática. Relator: Min. Luiz Fux. Segunda Turma. Publicado em 28/10/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Direito ao silêncio
 - Resumo: Mantida a decisão do STJ segundo a qual o silêncio do acusado e o lucro, inerente ao tráfico, não afastam nem reduzem o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006). O STF negou provimento ao ARE do MP (ofensa reflexa e Súmula 279/STF), e ficou mantida a fração de 2/3.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1628735.pdf
 
-## 119. RHC nº 277.683 / SC (STF)
+## 485. RHC nº 277.683 / SC (STF)
 - Decisão monocrática. Relator: Min. André Mendonça. Segunda Turma. Publicado em 28/10/2026.
 - Crime / Tema: Furto · Dosimetria
 - Resumo: O furto privilegiado (art. 155, § 2º, do CP) é compatível com qualquer qualificadora, inclusive a subjetiva do abuso de confiança, em sentido contrário à Súmula 511/STJ. A escusa do art. 181, II, não alcança padrasto e enteado. RHC parcialmente provido para redimensionar a pena.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-277683.pdf
 
-## 120. HC nº 1139031 / SP (STJ)
+## 486. HC nº 1139031 / SP (STJ)
 - Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 27/10/2026.
 - Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
 - Resumo: Entrada em domicílio sem mandado, com consentimento não documentado, sem as imagens das câmeras corporais que os policiais disseram existir e só com denúncia anônima, é ilícita; a grande quantidade de droga não convalida a busca. Absolvição restabelecida.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1139031.pdf
 
-## 121. HC nº 278.547 / SP (STF)
+## 487. HC nº 278.547 / SP (STF)
 - Decisão monocrática. Relator: Min. Alexandre de Moraes. Primeira Turma. Publicado em 27/10/2026.
 - Crime / Tema: Tráfico de drogas · Ato infracional (ECA) · Prisão e medidas cautelares · Superação da Súmula 691
 - Resumo: A internação provisória (art. 108, parágrafo único, do ECA) exige necessidade imperiosa e uma das hipóteses do art. 122; ato análogo ao tráfico, sem violência nem reiteração, não a autoriza. HC concedido, superada a Súmula 691/STF, para substituí-la por medida em meio aberto.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-278547.pdf
 
-## 122. HC nº 278.717 / MS (STF)
+## 488. HC nº 278.717 / MS (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 27/10/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
 - Resumo: A condição de “mula”, sem prova concreta de vínculo com organização criminosa, não justifica aplicar o redutor do tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006) no mínimo de 1/6. HC concedido para restabelecer a sentença, que aplicou 1/2.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-278717.pdf
 
-## 123. HC nº 277.559 / MG (STF)
+## 489. HC nº 277.559 / MG (STF)
 - Decisão monocrática. Relator: Min. André Mendonça. Segunda Turma. Publicado em 27/10/2026.
 - Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
 - Resumo: O juiz não pode impor a preventiva na sentença contra o pedido expresso do MP para o réu recorrer em liberdade (arts. 282, §§ 2º e 4º, e 311 do CPP); a reavaliação de ofício do art. 316 não alcança esse caso. Em reconsideração, ordem concedida de ofício para restabelecer o comparecimento mensal em juízo.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-277559.pdf
 
-## 124. REsp nº 2294353 / PR (STJ)
+## 490. REsp nº 2294353 / PR (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 27/10/2026.
 - Crime / Tema: Furto
 - Resumo: No furto privilegiado, o pequeno valor considera só a coisa furtada, sem somar o custo de reparar obstáculo danificado (art. 155, § 2º, do CP). Minorante reconhecida; REsp da defesa parcialmente provido.
@@ -1546,7 +4777,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 8. Recurso especial parcialmente provido para reconhecer a incidência da causa de diminuição prevista no art. 155, § 2º, do Código Penal e determinar o retorno dos autos ao Tribunal de origem para aplicação da minorante e consequente redimensionamento da pena, mantidos os demais termos do acórdão recorrido.
   > (REsp n. 2.294.353/PR, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 22/10/2026, DJEN de 27/10/2026.)
 
-## 125. AgRg no REsp nº 2294354 / SC (STJ)
+## 491. AgRg no REsp nº 2294354 / SC (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 27/10/2026.
 - Crime / Tema: Violência doméstica · Dosimetria
 - Resumo: A agravante do art. 61, II, “f”, do CP não se soma à qualificadora do art. 129, § 13, quando ambas se baseiam na violência contra a mulher: é bis in idem (distinção do Tema 1.197/STJ). Agravo do MP desprovido.
@@ -1570,7 +4801,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 3. A tese firmada no Tema 1.197/STJ não se aplica às hipóteses do art. 129, § 13, do Código Penal, em que a condição de mulher e a violência de gênero já integram o tipo qualificado.
   > (AgRg no REsp n. 2.294.354/SC, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 20/10/2026, DJEN de 27/10/2026.)
 
-## 126. AgRg no AgRg no REsp nº 2246840 / MG (STJ)
+## 492. AgRg no AgRg no REsp nº 2246840 / MG (STJ)
 - Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 27/10/2026.
 - Crime / Tema: Tráfico de drogas
 - Resumo: A reparação mínima por dano moral coletivo exige pedido expresso, indicação do valor e instrução específica sobre o dano (art. 387, IV, do CPP). Agravo do MP desprovido.
@@ -1591,7 +4822,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 1. A fixação de danos morais coletivos, com base no art. 387, IV, do CPP, exige pedido expresso, indicação do montante pretendido e instrução probatória específica para assegurar contraditório e ampla defesa.
   > (AgRg no AgRg no REsp n. 2.246.840/MG, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 15/10/2026, DJEN de 27/10/2026.)
 
-## 127. AgRg no AREsp nº 3246028 / RS (STJ)
+## 493. AgRg no AREsp nº 3246028 / RS (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 27/10/2026.
 - Crime / Tema: Crimes contra a saúde pública · Dosimetria
 - Resumo: Importar anabolizantes sem registro na Anvisa se enquadra no art. 273, § 1º-B, I, do CP, com a pena anterior repristinada (Tema 1.003/STF). Agravo do MPF desprovido.
@@ -1605,7 +4836,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 5. Agravo regimental a que se nega provimento.
   > (AgRg no AREsp n. 3.246.028/RS, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 20/10/2026, DJEN de 27/10/2026.)
 
-## 128. AgRg no AREsp nº 3364974 / DF (STJ)
+## 494. AgRg no AREsp nº 3364974 / DF (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 27/10/2026.
 - Crime / Tema: Receptação · Dosimetria
 - Resumo: Fato anterior ao trânsito em julgado de outra condenação não eleva a culpabilidade como se cometido durante o cumprimento de pena. Agravo desprovido, mas ordem concedida de ofício: pena redimensionada, regime aberto e substituição.
@@ -1625,7 +4856,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 7. Agravo regimental desprovido. Habeas corpus concedido de ofício para fixar a pena em 3 (três) anos de reclusão e 10 (dez) dias-multa, em regime aberto, substituída a pena privativa de liberdade por duas restritivas de direitos.
   > (AgRg no AREsp n. 3.364.974/DF, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 20/10/2026, DJEN de 27/10/2026.)
 
-## 129. AgRg no REsp nº 2280820 / MG (STJ)
+## 495. AgRg no REsp nº 2280820 / MG (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 27/10/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri · Confissão espontânea
 - Resumo: No Júri, a atenuante da confissão pode ser reconhecida mesmo sem debate em plenário, se a confissão consta dos autos, ainda que qualificada (Tema 1.194/STJ). Agravo do MP desprovido.
@@ -1643,7 +4874,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 7. Agravo regimental não provido.
   > (AgRg no REsp n. 2.280.820/MG, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 20/10/2026, DJEN de 27/10/2026.)
 
-## 130. AgRg no AREsp nº 3177789 / RS (STJ)
+## 496. AgRg no AREsp nº 3177789 / RS (STJ)
 - Decisão colegiada. Relator: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 27/10/2026.
 - Crime / Tema: Homicídio · Tribunal do Júri
 - Resumo: No Júri, as séries de quesitos de vítimas distintas são autônomas e podem ter respostas diferentes; feita nova votação (art. 490 do CPP), prevalece a absolvição reafirmada. Agravo do MP desprovido.
@@ -1664,13 +4895,13 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > IV. Agravo regimental desprovido.
   > (AgRg no AREsp n. 3.177.789/RS, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 20/10/2026, DJEN de 27/10/2026.)
 
-## 131. AREsp nº 2939207 / MG (STJ)
+## 497. AREsp nº 2939207 / MG (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 27/10/2026.
 - Crime / Tema: Abuso de autoridade · Posse ilegal de arma de fogo
 - Resumo: Policial sem atribuição para instaurar investigação ou ação penal não comete o crime do art. 30 da Lei 13.869/2019. REsp parcialmente provido: absolvição nesse crime.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2939207.pdf
 
-## 132. AgRg no HC nº 1124375 / SP (STJ)
+## 498. AgRg no HC nº 1124375 / SP (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 27/10/2026.
 - Crime / Tema: Descaminho · Corrupção ativa · Associação criminosa · Dosimetria
 - Resumo: Fato posterior e autônomo não agrava a culpabilidade, e prejuízo tributário não individualizado não eleva as consequências do crime. Dosimetria corrigida; agravo do MPF desprovido.
@@ -1687,7 +4918,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 8. Agravo regimental improvido.
   > (AgRg no HC n. 1.124.375/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 22/10/2026, DJEN de 27/10/2026.)
 
-## 133. REsp nº 2253748 / MG (STJ)
+## 499. REsp nº 2253748 / MG (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 27/10/2026.
 - Crime / Tema: Homicídio qualificado · Homicídio · Dosimetria
 - Resumo: A pena-base do homicídio simples tentado não pode igualar a do qualificado consumado sem fundamento concreto para o acréscimo. REsp parcialmente provido: pena redimensionada.
@@ -1700,7 +4931,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. Recurso especial parcialmente provido.
   > (REsp n. 2.253.748/MG, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 22/10/2026, DJEN de 27/10/2026.)
 
-## 134. REsp nº 2239370 / PE (STJ)
+## 500. REsp nº 2239370 / PE (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 27/10/2026.
 - Crime / Tema: Excesso de prazo
 - Resumo: Os prazos do art. 131, I, do CPP não são peremptórios, mas o sequestro de bens mantido por mais de 2 anos sem denúncia contra os investigados é excesso de prazo. REsp do MPF desprovido.
@@ -1714,31 +4945,31 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 5. Recurso especial parcialmente conhecido e, nessa extensão, improvido.
   > (REsp n. 2.239.370/PE, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 22/10/2026, DJEN de 27/10/2026.)
 
-## 135. HC nº 1119746 / SP (STJ)
+## 501. HC nº 1119746 / SP (STJ)
 - Decisão monocrática. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 27/10/2026.
 - Crime / Tema: Homicídio no trânsito · Tribunal do Júri · Prisão e medidas cautelares
 - Resumo: A execução imediata da pena do Júri (Tema 1.068/STF) pode ser suspensa até a apelação quando há plausibilidade concreta de nulidade ou de decisão contrária à prova. Ordem concedida de ofício.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1119746.pdf
 
-## 136. HC nº 1140133 / SP (STJ)
+## 502. HC nº 1140133 / SP (STJ)
 - Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 27/10/2026.
 - Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
 - Resumo: Anulada a condenação e comprovada a materialidade só de parte das drogas, conjecturas sobre reiteração ou fuga não mantêm a preventiva de réu primário. Ordem concedida: preventiva revogada.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1140133.pdf
 
-## 137. HC nº 1139230 / TO (STJ)
+## 503. HC nº 1139230 / TO (STJ)
 - Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 27/10/2026.
 - Crime / Tema: Porte de drogas para consumo pessoal
 - Resumo: Pouca maconha, sem balança nem material de fracionamento, não presume tráfico, e confissão informal não confirmada em juízo não prova a mercancia. Ordem concedida: desclassificação para o art. 28 restabelecida.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1139230.pdf
 
-## 138. RHC nº 247075 / RJ (STJ)
+## 504. RHC nº 247075 / RJ (STJ)
 - Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 27/10/2026.
 - Crime / Tema: Adulteração de sinal identificador de veículo · Justa causa
 - Resumo: A simples falta da placa, com regularização iniciada antes da abordagem, sem outro sinal adulterado, não indica dolo de suprimir o sinal identificador (art. 311 do CP). RHC provido: ação penal trancada.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-247075.pdf
 
-## 139. AgRg no HC nº 1120748 / CE (STJ)
+## 505. AgRg no HC nº 1120748 / CE (STJ)
 - Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 26/10/2026.
 - Crime / Tema: Organização criminosa · Prisão e medidas cautelares
 - Resumo: A preventiva exige fundamentação concreta e individualizada: estar em grupo de WhatsApp da facção e ter chave PIX ligada ao telefone não demonstram, isoladamente, atuação criminosa (art. 312, § 4º, do CPP). Preventiva revogada, sem prejuízo de nova decretação fundamentada.
@@ -1753,7 +4984,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 6. Agravo regimental provido para revogar a prisão preventiva, sem prejuízo de nova decretação ou da imposição de medidas cautelares diversas, desde que lastreadas em fundamentação concreta e individualizada.
   > (AgRg no HC n. 1.120.748/CE, relator Ministro Og Fernandes, Sexta Turma, julgado em 22/10/2026, DJEN de 26/10/2026.)
 
-## 140. AgRg no HC nº 277.418 / RJ (STF)
+## 506. AgRg no HC nº 277.418 / RJ (STF)
 - Decisão colegiada. Relator: Min. Dias Toffoli. Segunda Turma. Publicado em 26/10/2026.
 - Crime / Tema: Tráfico de drogas · Posse ilegal de arma de fogo · Prisão e medidas cautelares
 - Resumo: A prisão preventiva é incompatível com o regime semiaberto fixado na condenação, por ofender a proporcionalidade. A Segunda Turma, por maioria, negou provimento ao agravo do MPF e manteve a revogação da preventiva concedida de ofício.
@@ -1765,7 +4996,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 3. Agravo ao qual se nega provimento.
   > (STF, AgRg no HC n. 277.418/RJ, relator Ministro Dias Toffoli, Segunda Turma, julgado em 19/10/2026, DJe de 26/10/2026.)
 
-## 141. REsp nº 2245806 / MG (STJ)
+## 507. REsp nº 2245806 / MG (STJ)
 - Decisão colegiada. Relator: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 26/10/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
 - Resumo: Natureza e quantidade da droga, sem outros dados concretos, não justificam fração do privilégio abaixo de 2/3 (art. 33, § 4º, da Lei 11.343/2006). REsp da defesa provido.
@@ -1778,7 +5009,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. Recurso especial conhecido e provido para aplicar a fração de 2/3 e redimensionar a pena para 1 ano e 8 meses de reclusão, mantido o regime aberto e a substituição por penas restritivas de direitos.
   > (REsp n. 2.245.806/MG, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 22/10/2026, DJEN de 26/10/2026.)
 
-## 142. AREsp nº 3137169 / RS (STJ)
+## 508. AREsp nº 3137169 / RS (STJ)
 - Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 26/10/2026.
 - Crime / Tema: Abandono de posto (CPM) · ANPP
 - Resumo: O ANPP pode ser analisado no processo penal militar, mesmo após condenação confirmada em 2º grau. Recurso especial provido: autos ao MP para avaliar o acordo.
@@ -1792,13 +5023,13 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 5. Agravo conhecido. Recurso especial provido a fim de que o Tribunal de origem adote as providências necessárias para possibilitar a discussão do acordo de não persecução penal entre as partes da ação penal.
   > (AREsp n. 3.137.169/RS, relator Ministro Og Fernandes, Sexta Turma, julgado em 20/10/2026, DJEN de 26/10/2026.)
 
-## 143. AREsp nº 3371938 / RJ (STJ)
+## 509. AREsp nº 3371938 / RJ (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 26/10/2026.
 - Crime / Tema: Violência doméstica
 - Resumo: Negar assistente técnico para contraditar o laudo oficial é cerceamento de defesa. Recurso especial provido: processo anulado desde o indeferimento.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3371938.pdf
 
-## 144. AgRg no REsp nº 2265973 / AL (STJ)
+## 510. AgRg no REsp nº 2265973 / AL (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 26/10/2026.
 - Crime / Tema: Homicídio qualificado · Dosimetria
 - Resumo: “Dolo intenso” e “desprezo pela vítima” são fundamentos genéricos e não elevam a pena-base pela culpabilidade. Agravo do MP desprovido.
@@ -1810,7 +5041,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 2. Agravo regimental não provido.
   > (AgRg no REsp n. 2.265.973/AL, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 22/10/2026, DJEN de 26/10/2026.)
 
-## 145. AgRg no AREsp nº 3317291 / RN (STJ)
+## 511. AgRg no AREsp nº 3317291 / RN (STJ)
 - Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 26/10/2026.
 - Crime / Tema: Execução penal
 - Resumo: Exame criminológico favorável ampara a progressão de regime; o MP não pode rediscutir essa avaliação em recurso especial. Agravo do MP desprovido.
@@ -1824,7 +5055,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 5. Agravo regimental improvido.
   > (AgRg no AREsp n. 3.317.291/RN, relator Ministro Og Fernandes, Sexta Turma, julgado em 20/10/2026, DJEN de 26/10/2026.)
 
-## 146. AgRg no AREsp nº 3279467 / PE (STJ)
+## 512. AgRg no AREsp nº 3279467 / PE (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 26/10/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri
 - Resumo: A absolvição pelos jurados que acolhe a negativa de autoria, com suporte probatório mínimo, deve ser preservada (soberania dos veredictos). Agravo do MP desprovido.
@@ -1837,7 +5068,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. Agravo regimental não provido.
   > (AgRg no AREsp n. 3.279.467/PE, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 20/10/2026, DJEN de 26/10/2026.)
 
-## 147. AgRg no AREsp nº 2029364 / SP (STJ)
+## 513. AgRg no AREsp nº 2029364 / SP (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 26/10/2026.
 - Crime / Tema: Homicídio qualificado
 - Resumo: A Lei de Anistia (Lei 6.683/1979, ADPF 153/STF) impede a persecução dos fatos que abrange, e não se tipifica retroativamente crime contra a humanidade sem lei anterior. Rejeição da denúncia mantida; agravo do MP desprovido.
@@ -1850,7 +5081,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. Agravo regimental não provido.
   > (AgRg no AREsp n. 2.029.364/SP, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 20/10/2026, DJEN de 26/10/2026.)
 
-## 148. EDcl no AgRg no REsp nº 2231348 / RS (STJ)
+## 514. EDcl no AgRg no REsp nº 2231348 / RS (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 26/10/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia
 - Resumo: Sem indícios mínimos de autoria, mantém-se a despronúncia. Embargos de declaração do MP rejeitados.
@@ -1862,7 +5093,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 3. Embargos de declaração rejeitados.
   > (EDcl no AgRg no REsp n. 2.231.348/RS, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 20/10/2026, DJEN de 26/10/2026.)
 
-## 149. AgRg no AREsp nº 2495761 / BA (STJ)
+## 515. AgRg no AREsp nº 2495761 / BA (STJ)
 - Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 26/10/2026.
 - Crime / Tema: Estupro de vulnerável · Dosimetria
 - Resumo: A agravante do art. 61, II, “h”, do CP no estupro de vulnerável é bis in idem, e acrescentá-la em recurso só da defesa é reformatio in pejus. Agravo do MP desprovido.
@@ -1875,7 +5106,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. Agravo regimental improvido.
   > (AgRg no AREsp n. 2.495.761/BA, relator Ministro Og Fernandes, Sexta Turma, julgado em 20/10/2026, DJEN de 26/10/2026.)
 
-## 150. AgRg no AREsp nº 3317228 / SP (STJ)
+## 516. AgRg no AREsp nº 3317228 / SP (STJ)
 - Decisão colegiada. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 23/10/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
 - Resumo: Informante, drogas variadas em pouca quantidade e dinheiro achado com o corréu não provam dedicação a atividades criminosas, e ação penal em curso também não (Tema 1.139/STJ). Agravo desprovido, mas HC de ofício: redutor de 2/3, regime aberto e penas restritivas.
@@ -1895,19 +5126,19 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 7. Agravo regimental desprovido. Habeas corpus concedido de ofício.
   > (AgRg no AREsp n. 3.317.228/SP, relatora Ministra Nilsoni de Freitas (Desembargadora Convocada do TJDFT), Sexta Turma, julgado em 20/10/2026, DJEN de 23/10/2026.)
 
-## 151. HC nº 1139236 / RJ (STJ)
+## 517. HC nº 1139236 / RJ (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/10/2026.
 - Crime / Tema: Estupro de vulnerável · Abuso sexual infantojuvenil (ECA) · Prova digital · Quebra da cadeia de custódia
 - Resumo: A confiabilidade da prova digital (capturas de tela de conta em nuvem) é questão distinta da licitude do acesso: cabe ao Estado demonstrar a integridade da prova, sem exigir da defesa prova de adulteração. Ordem concedida de ofício: novo julgamento da apelação.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1139236.pdf
 
-## 152. AREsp nº 2352634 / BA (STJ)
+## 518. AREsp nº 2352634 / BA (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/10/2026.
 - Crime / Tema: Tráfico de drogas · Fundada suspeita · Justa causa
 - Resumo: “Atitude suspeita” e pouca droga, sem sinal de mercancia, não dão justa causa para a ação penal por tráfico. Restabelecida a absolvição sumária.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2352634.pdf
 
-## 153. AgRg no AREsp nº 3352058 / SP (STJ)
+## 519. AgRg no AREsp nº 3352058 / SP (STJ)
 - Decisão colegiada. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 23/10/2026.
 - Crime / Tema: Adulteração de sinal identificador de veículo · Dosimetria
 - Resumo: Condenação anterior extinta há mais de 5 anos (art. 64, I, do CP) não gera reincidência. Agravo desprovido, mas ordem concedida de ofício para redimensionar a pena.
@@ -1930,25 +5161,25 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 10. Agravo regimental desprovido. Habeas corpus concedido de ofício.
   > (AgRg no AREsp n. 3.352.058/SP, relatora Ministra Nilsoni de Freitas (Desembargadora Convocada do TJDFT), Sexta Turma, julgado em 20/10/2026, DJEN de 23/10/2026.)
 
-## 154. ARE nº 1.628.157 / SP (STF)
+## 520. ARE nº 1.628.157 / SP (STF)
 - Decisão monocrática. Relatora: Min.ª Cármen Lúcia. Primeira Turma. Publicado em 23/10/2026.
 - Crime / Tema: Importunação sexual · Competência
 - Resumo: Onde não há vara especializada em crimes contra crianças e adolescentes, compete ao juizado de violência doméstica julgá-los (art. 23, par. único, da Lei 13.431/2017). ARE do MP com seguimento negado: mantida a decisão de origem.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1628157.pdf
 
-## 155. Extn na Rcl nº 98.355 / SP (STF)
+## 521. Extn na Rcl nº 98.355 / SP (STF)
 - Decisão monocrática. Relator: Min. Dias Toffoli. Segunda Turma. Publicado em 23/10/2026.
 - Crime / Tema: Direito ao silêncio
 - Resumo: Quem é convocado à CPI como testemunha, mas está de fato na posição de investigado, pode não comparecer e não prestar compromisso. Sétima extensão concedida, com salvo-conduto.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-98355.pdf
 
-## 156. HC nº 278.774 / AM (STF)
+## 522. HC nº 278.774 / AM (STF)
 - Decisão monocrática. Relator: Min. André Mendonça. Segunda Turma. Publicado em 23/10/2026.
 - Crime / Tema: Inserção de dados falsos em sistema de informações · ANPP
 - Resumo: Na Justiça Militar, o ANPP não pode ser recusado por vedação abstrata: o juiz examina só a legalidade e a voluntariedade do acordo. Ordem concedida para novo exame da homologação.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-278774.pdf
 
-## 157. Ext nº 1.995 / DF (STF)
+## 523. Ext nº 1.995 / DF (STF)
 - Decisão colegiada. Relator: Min. Flávio Dino. Primeira Turma. Publicado em 23/10/2026.
 - Resumo: A extradição exige que o pedido descreva, para cada crime, a conduta do extraditando; imputação genérica não atende o art. 82, II, da Lei 13.445/2017. Extradição indeferida.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-ext-1995.pdf
@@ -1961,25 +5192,25 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 5. Extradição indeferida. Pedido de prisão preventiva julgado prejudicado.
   > (STF, Ext n. 1.995/DF, relator Ministro Flávio Dino, Primeira Turma, julgado em 19/10/2026, DJe de 23/10/2026.)
 
-## 158. Rcl nº 59.431 / DF (STF)
+## 524. Rcl nº 59.431 / DF (STF)
 - Decisão monocrática. Relator: Min. André Mendonça. Segunda Turma. Publicado em 23/10/2026.
 - Crime / Tema: Crimes contra a honra · Competência
 - Resumo: Cabe ao STF decidir se a manifestação do parlamentar tem relação com o mandato, para definir o foro. Reclamação procedente: competência do STF para a queixa-crime contra senador.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-59431.pdf
 
-## 159. REsp nº 2286601 / SP (STJ)
+## 525. REsp nº 2286601 / SP (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 22/10/2026.
 - Crime / Tema: Dano qualificado · Execução penal
 - Resumo: Romper a tornozeleira para fugir não configura dano qualificado (art. 163, par. único, III, do CP) sem a intenção de causar prejuízo ao patrimônio (animus nocendi). REsp provido; réu absolvido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2286601.pdf
 
-## 160. RHC nº 250052 / GO (STJ)
+## 526. RHC nº 250052 / GO (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 21/10/2026.
 - Crime / Tema: Falsidade ideológica · Justa causa · Revisão criminal
 - Resumo: Retratação da vítima por escritura pública, sem eficácia probatória própria, não tem potencial lesivo para configurar falsidade ideológica (art. 299 do CP). RHC parcialmente provido: investigação trancada.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-250052.pdf
 
-## 161. AgRg no AREsp nº 3298877 / PI (STJ)
+## 527. AgRg no AREsp nº 3298877 / PI (STJ)
 - Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 21/10/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri
 - Resumo: A absolvição pelo quesito genérico pode acolher a clemência sustentada em plenário e registrada em ata, com apoio nas circunstâncias do caso. Veredito mantido; agravo do MP desprovido.
@@ -1998,31 +5229,31 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 6. Agravo regimental desprovido.
   > (AgRg no AREsp n. 3.298.877/PI, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 15/10/2026, DJEN de 21/10/2026.)
 
-## 162. RHC nº 278.575 / DF (STF)
+## 528. RHC nº 278.575 / DF (STF)
 - Decisão monocrática. Relator: Min. Dias Toffoli. Segunda Turma. Publicado em 21/10/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado
 - Resumo: Ato infracional anterior, sozinho, não afasta o tráfico privilegiado. RHC parcialmente provido para nova dosimetria.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-278575.pdf
 
-## 163. RHC nº 278.498 / PR (STF)
+## 529. RHC nº 278.498 / PR (STF)
 - Decisão monocrática. Relator: Min. André Mendonça. Segunda Turma. Publicado em 21/10/2026.
 - Crime / Tema: Execução penal
 - Resumo: Comutação anterior não impede nova comutação pelo Decreto 11.846/2023: os arts. 3º e 4º tratam de hipóteses distintas. RHC provido para reexame do pedido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-278498.pdf
 
-## 164. HC nº 1138222 / MS (STJ)
+## 530. HC nº 1138222 / MS (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 21/10/2026.
 - Crime / Tema: Organização criminosa · Prisão e medidas cautelares · Superação da Súmula 691
 - Resumo: Prisão temporária por crime fora do rol legal e com as diligências já cumpridas é ilegal. Custódia relaxada de ofício, superada a Súmula 691/STF.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1138222.pdf
 
-## 165. RE nº 1.623.966 / SC (STF)
+## 531. RE nº 1.623.966 / SC (STF)
 - Decisão monocrática. Relator: Min. Luiz Fux. Segunda Turma. Publicado em 21/10/2026.
 - Crime / Tema: Crimes contra as relações de consumo · ANPP
 - Resumo: O ANPP cabe em processo sem trânsito em julgado, mesmo com denúncia recebida antes da Lei 13.964/2019 e condenação já em grau de recurso (HC 185.913/STF). RE da defesa provido: autos ao MP para avaliar o acordo.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1623966.pdf
 
-## 166. AgRg no REsp nº 2224434 / SP (STJ)
+## 532. AgRg no REsp nº 2224434 / SP (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 20/10/2026.
 - Crime / Tema: Execução penal
 - Resumo: A aprovação no ENEM gera remição mesmo para quem já tem diploma de curso superior: o estudo atual é fato gerador autônomo. Agravo da defesa provido; autos voltam para o cálculo.
@@ -2035,7 +5266,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. Agravo regimental provido para dar provimento ao recurso especial e, ao reformar o acórdão do Tribunal de Justiça do Estado de São Paulo, reconhecer o direito do agravante à remição de pena com base na aprovação parcial no ENEM, determinando-se o retorno dos autos ao Juízo da execução para o devido cômputo da remição correspondente.
   > (AgRg no REsp n. 2.224.434/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 13/10/2026, DJEN de 20/10/2026.)
 
-## 167. REsp nº 2265467 / PR (STJ)
+## 533. REsp nº 2265467 / PR (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 20/10/2026.
 - Crime / Tema: Tráfico de drogas · Execução penal
 - Resumo: A hipossuficiência declarada se presume verdadeira: cabe ao MP provar que o condenado pode pagar a multa para barrar a reabilitação (art. 94 do CP; Tema 931/STJ). REsp da defesa provido.
@@ -2051,7 +5282,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 7. Recurso especial provido nos termos do dispositivo.
   > (REsp n. 2.265.467/PR, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 13/10/2026, DJEN de 20/10/2026.)
 
-## 168. AgRg no AREsp nº 3233531 / BA (STJ)
+## 534. AgRg no AREsp nº 3233531 / BA (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 20/10/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia
 - Resumo: Qualificadora sem prova judicial que a sustente deve ser afastada já na pronúncia. Mantida a exclusão; agravo do MP desprovido.
@@ -2070,7 +5301,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 6. Resultado do Julgamento: Agravo regimental improvido, mantida a decisão monocrática que excluiu as qualificadoras.
   > (AgRg no AREsp n. 3.233.531/BA, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 13/10/2026, DJEN de 20/10/2026.)
 
-## 169. AgRg no AgRg no AREsp nº 3321341 / RJ (STJ)
+## 535. AgRg no AgRg no AREsp nº 3321341 / RJ (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 20/10/2026.
 - Crime / Tema: Tráfico de drogas · Associação para o tráfico
 - Resumo: Prisão em área de facção, droga e rádio comunicador, sem prova de vínculo estável e permanente, não sustentam a associação para o tráfico (art. 35 da Lei 11.343/2006). Absolvição mantida; agravo do MP desprovido.
@@ -2092,7 +5323,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 9. Resultado do Julgamento: Agravo regimental improvido.
   > (AgRg no AgRg no AREsp n. 3.321.341/RJ, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 13/10/2026, DJEN de 20/10/2026.)
 
-## 170. AgRg no AREsp nº 3331286 / CE (STJ)
+## 536. AgRg no AREsp nº 3331286 / CE (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 20/10/2026.
 - Crime / Tema: Receptação · Posse ilegal de arma de fogo
 - Resumo: Arma com numeração suprimida não basta para condenar por receptação: a acusação tem de provar que ela é produto de crime. Agravo do MP desprovido.
@@ -2105,7 +5336,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. Agravo regimental não provido.
   > (AgRg no AREsp n. 3.331.286/CE, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 13/10/2026, DJEN de 20/10/2026.)
 
-## 171. AgRg no AREsp nº 2532255 / GO (STJ)
+## 537. AgRg no AREsp nº 2532255 / GO (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 20/10/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri
 - Resumo: Imagens históricas do Google Maps exibidas em plenário, sem juntada no prazo do art. 479 do CPP, são prova surpresa. Júri anulado; agravo do MP desprovido.
@@ -2119,7 +5350,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 5. Agravo regimental não provido.
   > (AgRg no AREsp n. 2.532.255/GO, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 13/10/2026, DJEN de 20/10/2026.)
 
-## 172. AgRg no AREsp nº 2858086 / DF (STJ)
+## 538. AgRg no AREsp nº 2858086 / DF (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 20/10/2026.
 - Crime / Tema: Crimes contra o sistema financeiro · Justa causa
 - Resumo: Gestão temerária exige dolo e não admite responsabilidade penal objetiva; sem descrição concreta da conduta, mantido o trancamento da ação penal. Agravo do MP desprovido.
@@ -2136,7 +5367,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 7.Agravo regimental não provido.
   > (AgRg no AREsp n. 2.858.086/DF, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 13/10/2026, DJEN de 20/10/2026.)
 
-## 173. AgRg no REsp nº 1939308 / DF (STJ)
+## 539. AgRg no REsp nº 1939308 / DF (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 20/10/2026.
 - Crime / Tema: Roubo · Prova digital · Quebra da cadeia de custódia
 - Resumo: Acessar os dados do celular apreendido no flagrante sem ordem judicial nem consentimento é ilícito (Tema 977/STF), e a confissão em juízo, obtida só porque o réu foi identificado por essa devassa, é prova derivada e também ilícita. Sentença cassada para nova análise sem essas provas; agravo do MP desprovido.
@@ -2150,37 +5381,37 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 5. Agravo regimental não provido.
   > (AgRg no REsp n. 1.939.308/DF, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 15/10/2026, DJEN de 20/10/2026.)
 
-## 174. RE nº 1.616.000 / SP (STF)
+## 540. RE nº 1.616.000 / SP (STF)
 - Decisão monocrática. Relator: Min. André Mendonça. Segunda Turma. Publicado em 20/10/2026.
 - Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
 - Resumo: Entrada na casa só por denúncia anônima, com consentimento do morador não documentado e contestado em juízo, é ilícita (Tema 280/STF). Mantida a absolvição concedida pelo STJ; RE do MP com seguimento negado.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1616000.pdf
 
-## 175. ARE nº 1.623.674 / GO (STF)
+## 541. ARE nº 1.623.674 / GO (STF)
 - Decisão monocrática. Relator: Min. Flávio Dino. Primeira Turma. Publicado em 20/10/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri
 - Resumo: Gravação inaudível da sessão plenária do Júri, por defeito técnico, prejudica a defesa e anula o julgamento a partir do plenário, como decidiu o TJGO. ARE do MP com seguimento negado.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1623674.pdf
 
-## 176. RE nº 1.629.803 / SP (STF)
+## 542. RE nº 1.629.803 / SP (STF)
 - Decisão monocrática. Relator: Min. Flávio Dino. Primeira Turma. Publicado em 20/10/2026.
 - Crime / Tema: Execução penal
 - Resumo: O exame criminológico obrigatório para a progressão, trazido pela Lei 14.843/2024, é norma mais gravosa e não retroage; o juiz pode exigi-lo só por decisão fundamentada no caso concreto (SV 26). RE do MP com seguimento negado.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1629803.pdf
 
-## 177. AREsp nº 3018538 / SP (STJ)
+## 543. AREsp nº 3018538 / SP (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 19/10/2026.
 - Crime / Tema: Tráfico de drogas · Dosimetria
 - Resumo: Anulada a sentença por HC da defesa, sem apelação do MP contra ela, a pena não pode subir depois (reformatio in pejus indireta, art. 617 do CPP). Restabelecida a pena de 8 anos e 2 meses; as demais teses do recurso foram rejeitadas.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3018538.pdf
 
-## 178. ARE nº 1.600.909 / RS (STF)
+## 544. ARE nº 1.600.909 / RS (STF)
 - Decisão monocrática. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 19/10/2026.
 - Crime / Tema: Tráfico de drogas · Posse ilegal de arma de fogo · Tráfico privilegiado
 - Resumo: Ações penais em andamento, sozinhas, não afastam o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006). RE do MP desprovido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1600909.pdf
 
-## 179. AgRg no AREsp nº 3101436 / ES (STJ)
+## 545. AgRg no AREsp nº 3101436 / ES (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 19/10/2026.
 - Crime / Tema: Roubo · Reconhecimento de pessoa
 - Resumo: Reconhecimento por show up (só o suspeito é mostrado), sem as regras do art. 226 do CPP, com vítimas inseguras em juízo e sem outra prova, não sustenta a condenação (Tema 1.258/STJ). Revaloração jurídica afasta a Súmula 7. Réu absolvido.
@@ -2193,7 +5424,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. Agravo regimental provido para conhecer do agravo e dar provimento ao recurso especial.
   > (AgRg no AREsp n. 3.101.436/ES, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 6/10/2026, DJEN de 19/10/2026.)
 
-## 180. AgRg no HC nº 1061845 / SP (STJ)
+## 546. AgRg no HC nº 1061845 / SP (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 19/10/2026.
 - Crime / Tema: Excesso de prazo
 - Resumo: A duração razoável do processo vale também para a investigação: procedimento do MP aberto há quase 7 anos, sem avanço concreto quanto ao investigado, foi trancado. A complexidade não justifica prazo indefinido. O juízo reavalia a devolução dos valores apreendidos.
@@ -2220,7 +5451,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 14. Agravo regimental desprovido.
   > (AgRg no HC n. 1.061.845/SP, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 15/10/2026, DJEN de 19/10/2026.)
 
-## 181. AgRg no REsp nº 2282869 / SP (STJ)
+## 547. AgRg no REsp nº 2282869 / SP (STJ)
 - Decisão colegiada. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 19/10/2026.
 - Crime / Tema: Execução penal
 - Resumo: Faltas graves antigas e já reabilitadas não podem impedir para sempre o livramento condicional (Tema 1.161/STJ), e o exame criminológico não vincula o juiz. Mais de 5 anos sem falta e o livramento cumprido sem problemas mostram o mérito. Agravo do MP desprovido.
@@ -2241,7 +5472,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 8. Resultado do Julgamento: Agravo regimental desprovido.
   > (AgRg no REsp n. 2.282.869/SP, relatora Ministra Nilsoni de Freitas (Desembargadora Convocada do TJDFT), Sexta Turma, julgado em 15/10/2026, DJEN de 19/10/2026.)
 
-## 182. HC nº 1104329 / PE (STJ)
+## 548. HC nº 1104329 / PE (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 19/10/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia
 - Resumo: A pronúncia exige indícios de autoria produzidos em juízo; o in dubio pro societate não supre a falta deles. O TJ restaurou a pronúncia com elementos do inquérito, contra a impronúncia baseada em falta de reconhecimento, ERB compatível com o álibi e ausência de perícia na arma. Impronúncia restabelecida de ofício.
@@ -2255,7 +5486,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 5. Habeas corpus não conhecido. Ordem concedida de ofício.
   > (HC n. 1.104.329/PE, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 13/10/2026, DJEN de 19/10/2026.)
 
-## 183. AgRg no HC nº 1099090 / RS (STJ)
+## 549. AgRg no HC nº 1099090 / RS (STJ)
 - Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 19/10/2026.
 - Crime / Tema: Homicídio qualificado · Dosimetria
 - Resumo: Frieza, promessas de morte e extensão dos ferimentos são inerentes ao homicídio e não elevam a culpabilidade; sofrimento da família e vítima de 29 anos tratada como de tenra idade não pesam nas consequências. O AREsp barrado na admissibilidade não impede o HC. Agravo do MP desprovido.
@@ -2284,7 +5515,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. A negativação das consequências do crime demanda prova de efeitos extraordinários que transcendam o resultado típico, não sendo idôneos, por si, o sofrimento dos familiares e a qualificação de vítima de 29 anos como de tenra idade.
   > (AgRg no HC n. 1.099.090/RS, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 8/10/2026, DJEN de 19/10/2026.)
 
-## 184. AgRg no REsp nº 2230033 / MG (STJ)
+## 550. AgRg no REsp nº 2230033 / MG (STJ)
 - Decisão colegiada. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 19/10/2026.
 - Crime / Tema: Tráfico de drogas · Dosimetria
 - Resumo: Afastada uma circunstância judicial em recurso só da defesa, a pena-base deve cair proporcionalmente (Tema 1.214/STJ), sem frações matemáticas fixas. Redução feita pelo TJ mantida; agravo do MP desprovido.
@@ -2308,7 +5539,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 6. Resultado do Julgamento: Agravo regimental desprovido.
   > (AgRg no REsp n. 2.230.033/MG, relator Ministro Messod Azulay Neto, Quinta Turma, julgado em 8/10/2026, DJEN de 19/10/2026.)
 
-## 185. AgRg nos EDcl no REsp nº 2117444 / RS (STJ)
+## 551. AgRg nos EDcl no REsp nº 2117444 / RS (STJ)
 - Decisão colegiada. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 19/10/2026.
 - Crime / Tema: Corrupção passiva · Falsidade ideológica · ANPP · Prescrição
 - Resumo: O ANPP cabe em processos em curso até o trânsito em julgado, sem confissão prévia, e a recusa do MP tem de ser motivada e revista internamente (aqui foi). Reconhecida a prescrição superveniente da corrupção passiva privilegiada; mantida a falsidade ideológica.
@@ -2332,61 +5563,61 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 11. Agravo regimental parcialmente provido para declarar extinta a punibilidade do agravante quanto ao crime do art. 317, § 2º, do Código Penal, pela prescrição da pretensão punitiva superveniente, mantida a condenação pelo art. 299, parágrafo único, do Código Penal.
   > (AgRg nos EDcl no REsp n. 2.117.444/RS, relatora Ministra Nilsoni de Freitas (Desembargadora Convocada do TJDFT), Sexta Turma, julgado em 15/10/2026, DJEN de 19/10/2026.)
 
-## 186. HC nº 1134069 / SP (STJ)
+## 552. HC nº 1134069 / SP (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 19/10/2026.
 - Crime / Tema: Furto · Prisão e medidas cautelares
 - Resumo: O juiz não pode decretar a preventiva de ofício, sem pedido do MP ou representação da polícia (art. 311 do CPP; Súmula 676/STJ). Preventiva anulada num furto de 8 latas de Pringles, avaliadas em R$ 72.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1134069.pdf
 
-## 187. HC nº 1109888 / SP (STJ)
+## 553. HC nº 1109888 / SP (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 19/10/2026.
 - Crime / Tema: Tribunal do Júri
 - Resumo: Para o desaforamento basta dúvida fundada sobre a imparcialidade do Júri (art. 427 do CPP): cidade de 20 mil habitantes, grande repercussão e o poder público local tomando partido, com parecer favorável da Procuradoria de Justiça. Júri anulado e desaforado.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1109888.pdf
 
-## 188. HC nº 1114459 / PR (STJ)
+## 554. HC nº 1114459 / PR (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 19/10/2026.
 - Crime / Tema: Violência doméstica
 - Resumo: Lesão corporal culposa (art. 129, § 6º, do CP) exige a demonstração da violação do dever objetivo de cuidado e da previsibilidade; a dinâmica descrita era a de um acidente com o veículo. Réu absolvido por atipicidade (art. 386, III, do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1114459.pdf
 
-## 189. HC nº 1112935 / ES (STJ)
+## 555. HC nº 1112935 / ES (STJ)
 - Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 19/10/2026.
 - Crime / Tema: Lavagem de dinheiro
 - Resumo: Sem atos de ocultação ou dissimulação da origem ilícita dos valores, a conduta descrita não é lavagem de dinheiro (art. 1º da Lei 9.613/1998). Ação penal trancada quanto à paciente por atipicidade.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1112935.pdf
 
-## 190. HC nº 942619 / GO (STJ)
+## 556. HC nº 942619 / GO (STJ)
 - Decisão monocrática. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 19/10/2026.
 - Crime / Tema: Tráfico de drogas · ANPP
 - Resumo: Negar o ANPP por falta de confissão no inquérito é inválido: a confissão pode ser formalizada na assinatura do acordo (Tema 1.303/STJ). Autos devolvidos para o MP examinar a proposta, com recusa fundamentada se for o caso.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-942619.pdf
 
-## 191. AREsp nº 3274597 / TO (STJ)
+## 557. AREsp nº 3274597 / TO (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 19/10/2026.
 - Crime / Tema: Ameaça · Violência doméstica · Testemunho indireto
 - Resumo: A declaração da vítima só na delegacia e o testemunho de quem apenas a repete em juízo vêm da mesma fonte e não se corroboram (art. 155 do CPP). Sem prova judicial autônoma, réu absolvido da ameaça (art. 386, VII).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3274597.pdf
 
-## 192. HC nº 1137700 / SP (STJ)
+## 558. HC nº 1137700 / SP (STJ)
 - Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 19/10/2026.
 - Crime / Tema: Tráfico de drogas · Busca e apreensão
 - Resumo: Mandado de busca deferido apenas 'considerando os documentos' e o parecer do MP, sem fundamentação própria, é nulo; não se trata nem de fundamentação per relationem. A droga achada depois não convalida a busca. Provas ilícitas, preventiva revogada e justa causa a reexaminar na origem.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1137700.pdf
 
-## 193. HC nº 1115285 / SP (STJ)
+## 559. HC nº 1115285 / SP (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 19/10/2026.
 - Crime / Tema: Prova digital · Busca e apreensão
 - Resumo: Celulares apreendidos durante o cumprimento de mandado de prisão contra outra pessoa, sem mandado de busca, flagrante ou consentimento, são prova ilícita; a autorização posterior para extrair os dados não corrige a apreensão. O juízo delimita as provas derivadas e reavalia a preventiva.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1115285.pdf
 
-## 194. HC nº 1111126 / RS (STJ)
+## 560. HC nº 1111126 / RS (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 19/10/2026.
 - Crime / Tema: Homicídio qualificado · Excesso de prazo · Prisão e medidas cautelares
 - Resumo: Preso preventivamente desde 2021 e pronunciado em 2023, sem previsão de Júri: o excesso de prazo na formação da culpa torna a prisão ilegal. Preventiva relaxada, com cautelares do art. 319 do CPP.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1111126.pdf
 
-## 195. AgRg no RHC nº 210983 / DF (STJ)
+## 561. AgRg no RHC nº 210983 / DF (STJ)
 - Decisão colegiada. Relator: Min. Og Fernandes; redator do acórdão: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 16/10/2026.
 - Crime / Tema: Organização criminosa · Acesso da defesa às provas
 - Resumo: A defesa tem direito de acessar todo o procedimento investigatório do MP já documentado, mesmo antes de a investigação terminar (Súmula Vinculante 14). Só as diligências em curso podem ser restringidas, e o risco de 'frustrar o trabalho' não justifica negar o acesso.
@@ -2399,7 +5630,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. Agravo regimental provido para dar provimento ao recurso em habeas corpus, a fim de determinar que o Juízo de Direito da 1ª Vara Criminal de Brasília/DF permita o acesso da defesa do recorrente às diligências já documentadas no Procedimento n. 0721056-73.2023.8.07.0001.
   > (AgRg no RHC n. 210.983/DF, relator Ministro Og Fernandes, relator para acórdão Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 1/10/2026, DJEN de 16/10/2026.)
 
-## 196. AgRg no RHC nº 238817 / MG (STJ)
+## 562. AgRg no RHC nº 238817 / MG (STJ)
 - Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 16/10/2026.
 - Crime / Tema: Posse ilegal de arma de fogo · Inviolabilidade de domicílio · Prisão e medidas cautelares
 - Resumo: Notícia de disparos, fama de envolvimento em brigas, nervosismo e fuga na área externa não são fundadas razões para entrar na casa (Tema 280/STF). Consentimento e confissão informal apoiados só no relato policial não provam a legalidade da entrada: o ônus é do Estado. Provas ilícitas e preventiva revogada; agravo do MP desprovido.
@@ -2420,7 +5651,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 8. Agravo regimental desprovido.
   > (AgRg no RHC n. 238.817/MG, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 8/10/2026, DJEN de 16/10/2026.)
 
-## 197. AgRg no REsp nº 2052674 / MG (STJ)
+## 563. AgRg no REsp nº 2052674 / MG (STJ)
 - Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 16/10/2026.
 - Crime / Tema: Inserção de dados falsos em sistema de informações
 - Resumo: Absolvição pelo art. 313-A do CP mantida: o TJ reconheceu a falta de dolo específico e a fragilidade da prova, e rever isso exige reexame de provas (Súmula 7). Perda da função pública não prequestionada; agravo do MP desprovido.
@@ -2440,49 +5671,49 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 7. Agravo regimental não provido.
   > (AgRg no REsp n. 2.052.674/MG, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 8/10/2026, DJEN de 16/10/2026.)
 
-## 198. AREsp nº 3317207 / SP (STJ)
+## 564. AREsp nº 3317207 / SP (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 16/10/2026.
 - Crime / Tema: Receptação · Fundada suspeita
 - Resumo: Abordagem do motorista só pelo nervosismo, sem elemento objetivo, é ilegal (art. 244 do CPP). A descoberta posterior do veículo adulterado não convalida a busca, e as provas derivadas são ilícitas. Réu absolvido da receptação (art. 386, II, do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3317207.pdf
 
-## 199. RHC nº 237625 / PA (STJ)
+## 565. RHC nº 237625 / PA (STJ)
 - Decisão monocrática. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 16/10/2026.
 - Crime / Tema: Usurpação de bem da União · Inépcia da denúncia
 - Resumo: Denúncia inepta quanto aos crimes da Lei 8.176/1991 (ouro e combustível), por não descrever a conduta. E ordem de desocupação não é 'suspensão de direito': enquadrá-la no art. 359 do CP seria interpretação extensiva contra o réu. Ação penal trancada nesses pontos; segue quanto aos demais crimes.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-237625.pdf
 
-## 200. PExt no AREsp nº 2714514 / SP (STJ)
+## 566. PExt no AREsp nº 2714514 / SP (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 16/10/2026.
 - Crime / Tema: Quebra de sigilo
 - Resumo: A nulidade das interceptações reconhecida para corréus se estende a quem está na mesma situação (art. 580 do CPP), mesmo em processo desmembrado e com recurso extraordinário pendente contra o acórdão-paradigma. Provas desentranhadas; o juízo de origem verifica as fontes independentes (Operação Materello).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2714514.pdf
 
-## 201. HC nº 1133453 / SP (STJ)
+## 567. HC nº 1133453 / SP (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 16/10/2026.
 - Crime / Tema: Contrabando · Prisão e medidas cautelares
 - Resumo: Tornozeleira e recolhimento domiciliar noturno mantidos por longo período, sem motivação concreta, são desproporcionais. Revogados, mantidas as demais cautelares de ônus reduzido (caso de contrabando).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1133453.pdf
 
-## 202. HC nº 1136779 / BA (STJ)
+## 568. HC nº 1136779 / BA (STJ)
 - Decisão monocrática (liminar). Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 16/10/2026.
 - Crime / Tema: Violência doméstica · Prisão e medidas cautelares · Superação da Súmula 691
 - Resumo: Quem recebe liberdade provisória com fiança e continua preso por não poder pagar, assistido pela Defensoria, não pode ficar preso por pobreza (art. 350 do CPP; HC coletivo 568.693/ES). Fiança dispensada, mantidas as protetivas e cautelares; Súmula 691 superada.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1136779.pdf
 
-## 203. HC nº 1128385 / PR (STJ)
+## 569. HC nº 1128385 / PR (STJ)
 - Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 16/10/2026.
 - Crime / Tema: Furto · Execução penal
 - Resumo: No indulto do Decreto 12.338/2024 (art. 9º, XV), a assistência pela Defensoria presume a incapacidade econômica (art. 12, § 2º) e dispensa a reparação do dano, sem exigir arrependimento posterior. Indulto restabelecido nas condenações por furto.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1128385.pdf
 
-## 204. HC nº 1114885 / BA (STJ)
+## 570. HC nº 1114885 / BA (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 16/10/2026.
 - Crime / Tema: Roubo · Reconhecimento de pessoa
 - Resumo: Reconhecimento feito sem as cautelas do art. 226 do CPP, só confirmado em juízo, sem flagrante, apreensão de bens ou outra prova independente, não sustenta a condenação (Tema 1.258/STJ). Réu absolvido de roubo e importunação sexual (art. 386, VII, do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1114885.pdf
 
-## 205. ApCrim nº 0204142-84.2025.8.06.0312 (TJCE)
+## 571. ApCrim nº 0204142-84.2025.8.06.0312 (TJCE)
 - Decisão colegiada. Relatora: Des.ª Lira Ramos de Oliveira. 1ª Câmara Criminal. Publicado em 16/10/2026.
 - Crime / Tema: Tráfico de drogas · Porte ilegal de munição · Fundada suspeita · Inviolabilidade de domicílio
 - Resumo: Busca pessoal só porque o réu 'olhava para trás e parecia nervoso', sem elemento objetivo, é ilícita (art. 244 do CPP), assim como o ingresso na casa que dela decorreu. Local ermo e notícias genéricas de tráfico na região não suprem a falta de fundada suspeita. Sem outras provas, réu absolvido de tráfico e porte de munição (art. 386, VII, do CPP).
@@ -2518,25 +5749,25 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > Tese de julgamento: "1. A busca pessoal sem mandado judicial exige fundada suspeita objetiva e concreta, não sendo suficientes para sua legitimação meras percepções subjetivas, comportamentos ambíguos ou o simples o fato de se encontrar em local conhecido pelo intenso tráfico de drogas. 2. Quando a busca pessoal é realizada sem fundada suspeita, em violação ao art. 244 do CPP, as provas dela decorrentes são ilícitas e devem ser desentranhadas do processo, conforme art. 157 do CPP e art. 5º, LVI, da Constituição Federal. 3. O fato de terem sido encontradas drogas após a revista ilegal não convalida a ilegalidade prévia, sendo necessário que o elemento "fundada suspeita" seja aferido com base nas circunstâncias anteriores à diligência."
   > (TJCE, Apelação Criminal n. 0204142-84.2025.8.06.0312, relatora Desembargadora Lira Ramos de Oliveira, 1ª Câmara Criminal, julgado em 6/10/2026, publicado em 16/10/2026.)
 
-## 206. AREsp nº 3352144 / SP (STJ)
+## 572. AREsp nº 3352144 / SP (STJ)
 - Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/10/2026.
 - Crime / Tema: Porte de drogas para consumo pessoal
 - Resumo: Porte de 0,9 g de cocaína para consumo pessoal, sem ofensividade penalmente relevante, é materialmente atípico (art. 28 da Lei 11.343/2006). Agravo não conhecido, mas HC de ofício: restabelecida a rejeição da denúncia (art. 395, II, do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3352144.pdf
 
-## 207. RHC nº 277.819 / SC (STF)
+## 573. RHC nº 277.819 / SC (STF)
 - Decisão monocrática. Relator: Min. André Mendonça. Segunda Turma. Publicado em 15/10/2026.
 - Crime / Tema: Roubo · Dosimetria
 - Resumo: Frações sucessivas sobre resultados parciais na primeira fase da dosimetria geram efeito cascata: devem incidir sobre a pena mínima. Ordem parcialmente concedida para redimensionar a pena.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-277819.pdf
 
-## 208. ARE nº 1.627.640 / RJ (STF)
+## 574. ARE nº 1.627.640 / RJ (STF)
 - Decisão monocrática. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 15/10/2026.
 - Crime / Tema: Extorsão · Execução penal
 - Resumo: A hediondez que impede indulto ou comutação é aferida pela lei vigente na data dos fatos (irretroatividade da lei penal mais gravosa). RE da defesa provido para reexame do benefício.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1627640.pdf
 
-## 209. RE nº 1.621.705 / MG (STF)
+## 575. RE nº 1.621.705 / MG (STF)
 - Decisão colegiada. Relator: Min. André Mendonça. Segunda Turma. Publicado em 15/10/2026.
 - Crime / Tema: Tráfico de drogas
 - Resumo: Absolvição por tráfico sem apreensão nem perícia da droga, só com interceptações sobre a negociação, mantida: a Segunda Turma negou seguimento ao RE do MP, porque a suficiência da prova da materialidade é questão infraconstitucional (Súmulas 282 e 356/STF).
@@ -2556,13 +5787,13 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 7. Recurso com seguimento negado.
   > (STF, RE n. 1.621.705/MG, relator Ministro André Mendonça, Segunda Turma, julgado em 2/10/2026, DJe de 15/10/2026.)
 
-## 210. ARE nº 1.621.303 / GO (STF)
+## 576. ARE nº 1.621.303 / GO (STF)
 - Decisão monocrática. Relator: Min. Flávio Dino. Primeira Turma. Publicado em 15/10/2026.
 - Crime / Tema: Homicídio · Excesso de prazo · Justa causa
 - Resumo: Mantido o trancamento de ofício de inquérito por homicídio, pela demora excessiva do MP em denunciar e pela falta de indícios mínimos de autoria; a investigação pode ser reaberta com prova nova. ARE do MP com seguimento negado.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1621303.pdf
 
-## 211. REsp nº 2246666 / SP (STJ)
+## 577. REsp nº 2246666 / SP (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/10/2026.
 - Crime / Tema: Violência doméstica
 - Resumo: Há controvérsia séria sobre o recurso cabível contra decisão sobre medidas protetivas de urgência (agravo de instrumento ou RESE). Por isso, usar o recurso 'errado' não é erro grosseiro, e ele deve ser aproveitado pela fungibilidade recursal (art. 579 do CPP).
@@ -2576,7 +5807,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 5. Recurso especial provido nos termos do dispositivo.
   > (REsp n. 2.246.666/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 8/10/2026, DJEN de 15/10/2026.)
 
-## 212. HC nº 1111206 / RJ (STJ)
+## 578. HC nº 1111206 / RJ (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/10/2026.
 - Crime / Tema: Furto · Princípio da insignificância
 - Resumo: Reincidência e habitualidade não impedem, por si sós, a insignificância quando o caso é excepcional: desodorante de R$ 17,99, restituído, e réu tecnicamente primário. Ação penal trancada.
@@ -2589,7 +5820,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. Ordem concedida para determinar o trancamento da ação penal.
   > (HC n. 1.111.206/RJ, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 8/10/2026, DJEN de 15/10/2026.)
 
-## 213. AgRg no REsp nº 2257004 / AL (STJ)
+## 579. AgRg no REsp nº 2257004 / AL (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 15/10/2026.
 - Crime / Tema: Furto · Dosimetria
 - Resumo: No furto de cabos, a referência genérica a 'prejuízo à coletividade' e o laudo que só mede a res furtiva não elevam a pena-base pelas consequências do crime: é preciso demonstrar impacto concreto e extraordinário ao serviço público. Agravo do MP desprovido.
@@ -2602,7 +5833,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. Agravo regimental não provido.
   > (AgRg no REsp n. 2.257.004/AL, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 6/10/2026, DJEN de 15/10/2026.)
 
-## 214. AgRg no HC nº 1077013 / RS (STJ)
+## 580. AgRg no HC nº 1077013 / RS (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 15/10/2026.
 - Crime / Tema: Violência psicológica contra a mulher · Prisão e medidas cautelares
 - Resumo: A preventiva decretada em grau de recurso exige risco concreto e atual. O réu ficou mais de 4 meses solto cumprindo cautelares rigorosas, sem descumprimento: gravidade das imputações, repercussão social e posição acadêmica e profissional não bastam. Medidas do art. 319 do CPP mantidas; agravo do MP desprovido, por maioria.
@@ -2617,7 +5848,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 6. Agravo regimental não provido.
   > (AgRg no HC n. 1.077.013/RS, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 8/9/2026, DJEN de 15/10/2026.)
 
-## 215. AgRg no HC nº 1121609 / RS (STJ)
+## 581. AgRg no HC nº 1121609 / RS (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/10/2026.
 - Crime / Tema: Execução penal
 - Resumo: A exigência de exame criminológico para toda progressão, trazida pela Lei 14.843/2024 ao art. 112, § 1º, da LEP, é norma mais gravosa e não retroage (art. 5º, XL, da CF, e art. 2º do CP). Agravo do MP desprovido.
@@ -2629,7 +5860,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 3. Agravo regimental improvido.
   > (AgRg no HC n. 1.121.609/RS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 8/10/2026, DJEN de 15/10/2026.)
 
-## 216. REsp nº 2265744 / RJ (STJ)
+## 582. REsp nº 2265744 / RJ (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/10/2026.
 - Crime / Tema: Corrupção ativa · Corrupção passiva
 - Resumo: Coisa julgada (art. 110, § 2º, do CPP): absolvido por atipicidade, o réu não pode ser denunciado de novo pelo mesmo fato principal, ainda que com outra capitulação (non bis in idem). Trancamento mantido no caso Casa da Moeda/SICPA; REsp do MPF desprovido.
@@ -2644,43 +5875,43 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 6. Recurso especial parcialmente conhecido e, nessa extensão, improvido.
   > (REsp n. 2.265.744/RJ, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 8/10/2026, DJEN de 15/10/2026.)
 
-## 217. HC nº 1136529 / SP (STJ)
+## 583. HC nº 1136529 / SP (STJ)
 - Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 15/10/2026.
 - Crime / Tema: Execução penal
 - Resumo: Falta grave por droga enviada por terceiro ao preso exige prova de que ele a pediu ou teve contato com ela. Punir só pelo destino da encomenda é responsabilidade objetiva (intranscendência da pena, art. 5º, XLV, da CF). Falta grave afastada.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1136529.pdf
 
-## 218. AgRg no HC nº 1105944 / SP (STJ)
+## 584. AgRg no HC nº 1105944 / SP (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 15/10/2026.
 - Crime / Tema: Associação para o tráfico
 - Resumo: Divisão de tarefas, drogas com embalagens iguais e abastecimento do mesmo ponto mostram coautoria no tráfico, não o vínculo estável e permanente da associação (art. 35 da Lei 11.343/2006). Revaloração jurídica dos fatos, sem reexame de prova. Absolvição, com extensão aos corréus.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1105944.pdf
 
-## 219. HC nº 1136754 / SP (STJ)
+## 585. HC nº 1136754 / SP (STJ)
 - Decisão monocrática (liminar). Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 15/10/2026.
 - Crime / Tema: Tráfico de drogas · Associação para o tráfico · Execução penal
 - Resumo: Mãe de crianças menores de 12 anos, presa em regime fechado por crime sem violência, pode ter prisão domiciliar mesmo fora das hipóteses do art. 117 da LEP. Falta de previsão legal e de prova de dependência exclusiva dos filhos não bastam para negar. Domiciliar concedida.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1136754.pdf
 
-## 220. HC nº 1132401 / ES (STJ)
+## 586. HC nº 1132401 / ES (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 15/10/2026.
 - Crime / Tema: Organização criminosa · Lavagem de dinheiro · Falsidade ideológica · Prisão e medidas cautelares
 - Resumo: Se o fato novo que motivou o restabelecimento da preventiva (suposto descumprimento de cautelares empresariais) foi desmentido pela própria Fazenda, o restante do decreto, que era só reforço, não sustenta a prisão. Cautelares restabelecidas; nova reavaliação exige contraditório prévio (art. 282, § 3º, do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1132401.pdf
 
-## 221. RE nº 1.624.621 / RS (STF)
+## 587. RE nº 1.624.621 / RS (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 14/10/2026.
 - Crime / Tema: Execução penal
 - Resumo: Prisão domiciliar sem monitoração eletrônica para quem progrediu ao regime aberto, por falta de vagas, é compatível com a SV 56 e o Tema 423/RG: a tornozeleira se destina sobretudo ao semiaberto. RE do MP com seguimento negado, mantida a decisão do TJRS.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1624621.pdf
 
-## 222. ARE nº 1.521.716 / PR (STF)
+## 588. ARE nº 1.521.716 / PR (STF)
 - Decisão monocrática. Relatora: Min.ª Cármen Lúcia. Primeira Turma. Publicado em 14/10/2026.
 - Crime / Tema: Apologia de crime
 - Resumo: A fala na tribuna da Assembleia, em debate político, está coberta pela imunidade material do deputado; mantida a rejeição do pedido de investigação por apologia de crime (art. 287 do CP). ARE do MP com seguimento negado.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1521716.pdf
 
-## 223. AgRg no HC nº 232.300 / PE (STF)
+## 589. AgRg no HC nº 232.300 / PE (STF)
 - Decisão colegiada. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 14/10/2026.
 - Crime / Tema: Excesso de prazo · Justa causa · Colaboração premiada
 - Resumo: Excesso de prazo e falta de corroboração das declarações do colaborador justificam trancar o inquérito. Terceiro agravo do MPF desprovido, por maioria.
@@ -2700,19 +5931,19 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 8. Agravo regimental desprovido.
   > (STF, HC n. 232.300 AgR-terceiro/PE, relator Ministro Gilmar Mendes, Segunda Turma, julgado em 14/9/2026, DJe de 14/10/2026.)
 
-## 224. HC nº 1114927 / RJ (STJ)
+## 590. HC nº 1114927 / RJ (STJ)
 - Decisão monocrática. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 14/10/2026.
 - Crime / Tema: Organização criminosa · Estelionato · Lavagem de dinheiro · Assistente de acusação · Prisão e medidas cautelares
 - Resumo: O assistente de acusação não pode recorrer da revogação de medidas cautelares, fora das hipóteses legais. Ordem concedida: revogadas as cautelares restabelecidas por recurso dele.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1114927.pdf
 
-## 225. REsp nº 2286390 / SP (STJ)
+## 591. REsp nº 2286390 / SP (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 14/10/2026.
 - Crime / Tema: Execução penal
 - Resumo: A visita com contato direto não pode ser negada de forma genérica só pela condição penal da visitante. REsp provido: autorizada a visita da companheira.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2286390.pdf
 
-## 226. AgRg no HC nº 1109495 / SP (STJ)
+## 592. AgRg no HC nº 1109495 / SP (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 14/10/2026.
 - Crime / Tema: Colaboração premiada
 - Resumo: As informações que o advogado obteve pela relação de confiança com o cliente continuam protegidas pelo sigilo profissional, mesmo que ele também seja investigado. A colaboração premiada do advogado que delatou o antigo cliente é inválida quanto a este, preservadas as provas de fonte autônoma. O Tema 1.441/STF não muda a jurisprudência aplicável.
@@ -2730,7 +5961,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 9. Agravo regimental não provido.
   > (AgRg no HC n. 1.109.495/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 6/10/2026, DJEN de 14/10/2026.)
 
-## 227. AgRg no AREsp nº 2373732 / RS (STJ)
+## 593. AgRg no AREsp nº 2373732 / RS (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 14/10/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri · Imparcialidade do juiz
 - Resumo: Depois dos debates, o juiz presidente não pode dizer aos jurados que as qualificadoras se aplicam 'ao caso' nem citar decisão anterior: o esclarecimento do art. 480, §§ 1º e 2º, do CPP se limita a questões de fato. A interferência compromete a imparcialidade do Conselho de Sentença, e o prejuízo ficou demonstrado (art. 563 do CPP). Júri anulado.
@@ -2743,7 +5974,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. Agravo regimental não provido.
   > (AgRg no AREsp n. 2.373.732/RS, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 6/10/2026, DJEN de 14/10/2026.)
 
-## 228. AREsp nº 3146788 / AP (STJ)
+## 594. AREsp nº 3146788 / AP (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 14/10/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · ANPP
 - Resumo: A recusa do MP em oferecer o ANPP precisa ser fundamentada. Recusada sem motivo, a defesa tem direito à remessa ao órgão revisor do MP (art. 28-A, § 14, do CPP), inclusive na fase recursal, com a execução da pena suspensa até lá. O caso era de tráfico privilegiado.
@@ -2776,7 +6007,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. Diante de recusa imotivada em termos concretos, o Poder Judiciário não pode impor diretamente a celebração do acordo de não persecução penal, devendo determinar a remessa dos autos ao órgão revisor do Ministério Público, na forma do art. 28-A, § 14, c/ c art. 28 do CPP, com sobrestamento da execução da pena até a decisão revisional.
   > (AREsp n. 3.146.788/AP, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 6/10/2026, DJEN de 14/10/2026.)
 
-## 229. AgRg no AREsp nº 3241389 / SC (STJ)
+## 595. AgRg no AREsp nº 3241389 / SC (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 14/10/2026.
 - Crime / Tema: Crimes contra a ordem tributária
 - Resumo: Ser sócio-administrador da empresa devedora não basta para condenar por sonegação: presumir a autoria pelo cargo é responsabilidade penal objetiva. Sem prova individualizada, o réu foi absolvido por HC de ofício, e a Súmula 7 não impede revalorar fatos incontroversos do acórdão.
@@ -2799,7 +6030,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 1. A condição de sócio-administrador é penalmente atípica e não autoriza, por si só, a presunção de autoria delitiva.
   > (AgRg no AREsp n. 3.241.389/SC, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 6/10/2026, DJEN de 14/10/2026.)
 
-## 230. AgRg no RHC nº 245514 / CE (STJ)
+## 596. AgRg no RHC nº 245514 / CE (STJ)
 - Decisão colegiada. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 14/10/2026.
 - Crime / Tema: Corrupção passiva · Justa causa
 - Resumo: A denúncia por corrupção passiva precisa de suporte probatório mínimo do núcleo 'solicitar'. Boletim de ocorrência, declaração da noticiante e um protocolo administrativo não bastam. Sem justa causa material (art. 395, III, do CPP), a ação penal foi trancada.
@@ -2820,7 +6051,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > IV. Dispositivo Resultado do Julgamento: Agravo regimental provido para determinar o trancamento da ação penal n. 0201305-07.2025.8.06.0296.
   > (AgRg no RHC n. 245.514/CE, relator Ministro Messod Azulay Neto, Quinta Turma, julgado em 8/10/2026, DJEN de 14/10/2026.)
 
-## 231. AgRg no AREsp nº 3274327 / SP (STJ)
+## 597. AgRg no AREsp nº 3274327 / SP (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 14/10/2026.
 - Crime / Tema: Homicídio qualificado · Dosimetria
 - Resumo: Condenação antiga, com pena extinta mais de 10 anos antes do novo fato, pode deixar de gerar maus antecedentes, pelo direito ao esquecimento, em juízo de proporcionalidade. Maus antecedentes afastados, e pena redimensionada.
@@ -2837,7 +6068,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 8. Agravo regimental parcialmente provido para afastar os maus antecedentes, redimensionando a pena final do acusado para 23 anos, 2 meses e 20 dias de reclusão.
   > (AgRg no AREsp n. 3.274.327/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 6/10/2026, DJEN de 14/10/2026.)
 
-## 232. AgRg no AgRg no HC nº 1066102 / MG (STJ)
+## 598. AgRg no AgRg no HC nº 1066102 / MG (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 14/10/2026.
 - Crime / Tema: Homicídio no trânsito · Tribunal do Júri · Pronúncia
 - Resumo: Embriaguez ao volante, mesmo com velocidade excessiva, não basta para indicar dolo eventual: são precisos elementos concretos de que o motorista aceitou o resultado morte. Desclassificação dos homicídios para culposos mantida, sem usurpar a competência do Júri.
@@ -2859,7 +6090,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 2. A desclassificação de homicídio doloso para crime culposo, quando ausentes circunstâncias concretas robustas de assentimento ao resultado morte, não usurpa a competência do Tribunal do Júri.
   > (AgRg no AgRg no HC n. 1.066.102/MG, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 6/10/2026, DJEN de 14/10/2026.)
 
-## 233. AgRg no AREsp nº 3062314 / ES (STJ)
+## 599. AgRg no AREsp nº 3062314 / ES (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 14/10/2026.
 - Crime / Tema: Furto · Princípio da insignificância
 - Resumo: O princípio da insignificância vale mesmo no furto qualificado pelo concurso de agentes: dois chocolates de R$ 55, restituídos, sem violência. Atipicidade material e absolvição (art. 386, III, do CPP).
@@ -2888,7 +6119,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 3. A subtração, sem violência ou grave ameaça, de bem de ínfimo valor, restituído à vítima, é materialmente atípica e autoriza a absolvição com base no art. 386, III, do Código de Processo Penal.
   > (AgRg no AREsp n. 3.062.314/ES, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 6/10/2026, DJEN de 14/10/2026.)
 
-## 234. AgRg no AREsp nº 3216337 / RN (STJ)
+## 600. AgRg no AREsp nº 3216337 / RN (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 14/10/2026.
 - Crime / Tema: Execução penal
 - Resumo: Se o Estado não tem tornozeleira e o apenado fica em recolhimento domiciliar noturno, esse período entra na detração (art. 42 do CP). A falha estatal não pode prejudicar o sentenciado; agravo do MP desprovido.
@@ -2910,7 +6141,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 9. Agravo regimental desprovido.
   > (AgRg no AREsp n. 3.216.337/RN, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 6/10/2026, DJEN de 14/10/2026.)
 
-## 235. AgRg no HC nº 1124320 / RJ (STJ)
+## 601. AgRg no HC nº 1124320 / RJ (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 14/10/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Prisão e medidas cautelares
 - Resumo: Preventiva e regime semiaberto são incompatíveis, em regra (entendimento do STF), salvo reiteração ou violência. Réu primário, condenado por tráfico privilegiado na fração máxima: prisão revogada, com cautelares do art. 319 do CPP; agravo do MPF desprovido.
@@ -2923,13 +6154,13 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. Agravo regimental não provido.
   > (AgRg no HC n. 1.124.320/RJ, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 6/10/2026, DJEN de 14/10/2026.)
 
-## 236. ARE nº 1.628.158 / CE (STF)
+## 602. ARE nº 1.628.158 / CE (STF)
 - Decisão monocrática. Relator: Ministro Presidente. Presidência. Publicado em 13/10/2026.
 - Crime / Tema: Execução penal
 - Resumo: O trabalho externo não pode ser negado pela gravidade abstrata dos crimes, pelo saldo de pena ou por ser “prematuro”. ARE do MP com seguimento negado: mantida a reavaliação com base em elementos concretos.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1628158.pdf
 
-## 237. AgRg no AgRg no HC nº 938203 / RO (STJ)
+## 603. AgRg no AgRg no HC nº 938203 / RO (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 13/10/2026.
 - Crime / Tema: Organização criminosa · Competência · Quebra de sigilo
 - Resumo: Cautelares invasivas (interceptações e quebra de sigilos bancário, fiscal e de dados) decretadas por vara federal sem competência, quando a investigação já apontava organização criminosa e lavagem, da competência de vara especializada, são nulas. A teoria do juízo aparente não as salva. Provas derivadas desentranhadas; agravo do MPF desprovido.
@@ -2955,7 +6186,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 13. Agravo regimental conhecido e desprovido, mantida a decisão que declarou a nulidade dos atos decisórios praticados pelo Juízo da 7ª Vara Federal a partir de 12/04/2021 e determinou o desentranhamento das provas diretamente derivadas, com preservação do exame pelo juízo competente quanto a fontes independentes e ausência de nexo causal.
   > (AgRg no AgRg no HC n. 938.203/RO, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 8/10/2026, DJEN de 13/10/2026.)
 
-## 238. AgRg no REsp nº 2263423 / MG (STJ)
+## 604. AgRg no REsp nº 2263423 / MG (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 13/10/2026.
 - Crime / Tema: Tráfico de drogas
 - Resumo: Só pedir que alguém leve droga ao presídio, sem a entrega efetiva, é ato preparatório impunível. Absolvição pelo tráfico (art. 33 da Lei 11.343/2006) mantida; agravo do MPF desprovido.
@@ -2974,7 +6205,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > Tese de julgamento: A mera solicitação de entrega de entorpecente, sem a efetiva entrega no estabelecimento prisional, configura ato preparatório e é impunível.
   > (AgRg no REsp n. 2.263.423/MG, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 8/10/2026, DJEN de 13/10/2026.)
 
-## 239. REsp nº 2234555 / AC (STJ)
+## 605. REsp nº 2234555 / AC (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 13/10/2026.
 - Crime / Tema: Prescrição
 - Resumo: Pena definitiva de até 2 anos prescreve em 4 anos (art. 109, V, do CP). Passados mais de 4 anos desde o acórdão da apelação, ocorreu a prescrição intercorrente. Punibilidade extinta.
@@ -2983,7 +6214,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > RECURSO ESPECIAL. PEDIDO DE DECLARAÇÃO DA EXTINÇÃO DE PUNIBILIDADE. PRESCRIÇÃO DA PRETENSÃO PUNITIVA INTERCORRENTE. VERIFICAÇÃO. OCORRÊNCIA. PENA DEFINITIVA DISPOSTA EM PATAMAR IGUAL OU INFERIOR A 2 ANOS DE RECLUSÃO. TRANSCURSO DE PRAZO SUPERIOR A 4 ANOS DESDE O JULGAMENTO DO ACÓRDÃO DA APELAÇÃO CRIMINAL. APLICAÇÃO DO ART. 109, V, DO CP. Recurso especial provido nos termos do dispositivo.
   > (REsp n. 2.234.555/AC, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 6/10/2026, DJEN de 13/10/2026.)
 
-## 240. HC nº 1109575 / MS (STJ)
+## 606. HC nº 1109575 / MS (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 13/10/2026.
 - Crime / Tema: Organização criminosa · Corrupção ativa · Prisão e medidas cautelares
 - Resumo: As cautelas devem ser progressivas (art. 282, §§ 4º e 6º, do CPP). Diante de fatos novos (denúncia rejeitada em outro processo e suspensão da OAB negada), ré primária, crime sem violência e instrução demorada, a domiciliar foi substituída por medidas do art. 319 do CPP.
@@ -2997,7 +6228,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 5. Ordem concedida nos termos do dispositivo.
   > (HC n. 1.109.575/MS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 6/10/2026, DJEN de 13/10/2026.)
 
-## 241. HC nº 1128832 / CE (STJ)
+## 607. HC nº 1128832 / CE (STJ)
 - Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 13/10/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri
 - Resumo: Errar a alínea do art. 593, III, do CPP no termo da apelação contra o Júri é mera irregularidade se as razões delimitam os pedidos. Recusar-se a julgar a apelação por isso é negativa de prestação jurisdicional. Ordem de ofício para o TJ julgar.
@@ -3010,19 +6241,19 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. Impetração não conhecida. Ordem concedida de ofício.
   > (HC n. 1.128.832/CE, relator Ministro Og Fernandes, Sexta Turma, julgado em 6/10/2026, DJEN de 13/10/2026.)
 
-## 242. ARE nº 1.627.894 / SP (STF)
+## 608. ARE nº 1.627.894 / SP (STF)
 - Decisão monocrática. Relator: Min. Dias Toffoli. Segunda Turma. Publicado em 09/10/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado
 - Resumo: Quantidade e natureza da droga, sozinhas, não afastam o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006). Recurso da defesa parcialmente provido para o TJSP aplicar o redutor e fundamentar a fração (cultivo de cerca de 480 pés de maconha).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1627894.pdf
 
-## 243. RHC nº 248906 / BA (STJ)
+## 609. RHC nº 248906 / BA (STJ)
 - Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 09/10/2026.
 - Crime / Tema: Tráfico de drogas · Dosimetria
 - Resumo: A detração do art. 387, § 2º, do CPP tem de ser feita já na sentença para fixar o regime inicial; não pode ser deixada para a Vara de Execuções. Descontada a prisão provisória, a pena de 9 anos caía abaixo de 8, e o tribunal se recusou a examinar isso. Autos devolvidos ao TJBA para refazer o regime, com reflexo na preventiva.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-248906.pdf
 
-## 244. ARE nº 1.600.294 / RJ (STF)
+## 610. ARE nº 1.600.294 / RJ (STF)
 - Decisão colegiada (repercussão geral). Relator: Ministro Presidente. Plenário. Publicado em 08/10/2026.
 - Crime / Tema: Estupro de vulnerável · Repercussão geral
 - Resumo: Tema 1.485/STF (repercussão geral reconhecida, mérito pendente). Vai decidir se é constitucional absolver por estupro de vulnerável (art. 217-A do CP), contra vítima menor de 14 anos, por erro de tipo baseado no consentimento ou comportamento da vítima e na declaração do réu de que desconhecia a idade, e qual o padrão de prova para reconhecer esse erro.
@@ -3039,7 +6270,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. Repercussão geral reconhecida para as seguintes questões constitucionais: (i) a possibilidade de afastamento da condenação penal no crime previsto no art. 217-A do Código Penal mediante o reconhecimento de erro de tipo invencível fundamentado no consentimento da vítima e na declaração do ofensor de desconhecimento da idade real da ofendida; (ii) o padrão probatório exigido para o reconhecimento de erro de tipo sobre a idade da vítima no crime de estupro de vulnerável.
   > (STF, ARE n. 1.600.294 RG/RJ, relator Ministro Presidente, Tribunal Pleno, julgado em 25/9/2026, DJe de 8/10/2026.)
 
-## 245. AgRg no RHC nº 218928 / GO (STJ)
+## 611. AgRg no RHC nº 218928 / GO (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas; redator do acórdão: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 08/10/2026.
 - Crime / Tema: Tráfico de drogas · Corrupção de menores · Fundada suspeita · Inviolabilidade de domicílio · Justa causa
 - Resumo: Ficar numa praça não é fundada suspeita para revistar adolescente (art. 244 do CPP). As provas derivadas, inclusive as do ingresso na casa do réu, sem fundadas razões e sem consentimento documentado, são ilícitas. O tráfico ser crime permanente não basta. Sem justa causa restante, ação penal trancada. Vencidos a relatora e o Min. Messod Azulay Neto.
@@ -3067,25 +6298,25 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. Removidas as provas ilícitas e derivadas, ausente justa causa, impõe-se o trancamento da ação penal.
   > (AgRg no RHC n. 218.928/GO, relatora Ministra Maria Marluce Caldas, relator para acórdão Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 8/9/2026, DJEN de 8/10/2026.)
 
-## 246. HC nº 277.922 / MG (STF)
+## 612. HC nº 277.922 / MG (STF)
 - Decisão monocrática. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 07/10/2026.
 - Crime / Tema: Furto · Prisão e medidas cautelares
 - Resumo: Preventiva por furto de bens de cerca de R$ 100 exige risco concreto (art. 312 do CPP). Prisão revogada, com possibilidade de cautelares diversas.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-277922.pdf
 
-## 247. REsp nº 2220958 / RS (STJ)
+## 613. REsp nº 2220958 / RS (STJ)
 - Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 07/10/2026.
 - Crime / Tema: Estelionato
 - Resumo: O “estelionato judicial” (enganar o juiz no processo) é atípico; afastadas essas condenações, fica só a do fato 2, com pena reduzida. REsp parcialmente provido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2220958.pdf
 
-## 248. HC nº 1111235 / DF (STJ)
+## 614. HC nº 1111235 / DF (STJ)
 - Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 07/10/2026.
 - Crime / Tema: Revisão criminal · Cabimento do HC
 - Resumo: Negar a justificação criminal para ouvir testemunhas que podem ser prova nova impede preparar a revisão criminal. HC não conhecido, mas ordem concedida de ofício para realizá-la.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1111235.pdf
 
-## 249. HC nº 275.289 / SP (STF)
+## 615. HC nº 275.289 / SP (STF)
 - Decisão colegiada. Relator: Min. Luiz Fux. Segunda Turma. Publicado em 07/10/2026.
 - Crime / Tema: Crimes contra a ordem tributária · Dosimetria
 - Resumo: Pena reduzida abaixo de 4 anos sem fundamentação para regime mais grave impõe o regime aberto. Ordem concedida de ofício (sonegação de contribuição previdenciária, art. 337-A do CP), com análise da substituição por restritivas de direitos e extensão ao corréu.
@@ -3101,7 +6332,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 7. Habeas corpus não conhecido. Ordem concedida de ofício, nos termos da manifestação do Ministério Público Federal, para confirmar a medida liminar anteriormente deferida pela Presidência desta Corte, fixando o regime inicial aberto e determinando ao Juízo da Execução que analise a possibilidade de substituição da pena privativa de liberdade por penas restritivas de direitos, estendendo-se os efeitos da decisão ao corréu.
   > (STF, HC n. 275.289/SP, relator Ministro Luiz Fux, Segunda Turma, julgado em 2/10/2026, DJe de 7/10/2026.)
 
-## 250. AgRg no REsp nº 2271906 / RS (STJ)
+## 616. AgRg no REsp nº 2271906 / RS (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 07/10/2026.
 - Crime / Tema: Tráfico de drogas · Fundada suspeita
 - Resumo: Denúncia anônima com descrição que bate com o abordado, somada à mera presença em ponto de venda de drogas, sem elemento objetivo verificável na hora, não é fundada suspeita (arts. 240, § 2º, e 244 do CPP). Provas nulas e absolvição mantida; agravo do MP desprovido.
@@ -3124,7 +6355,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 10. Resultado do Julgamento: Agravo regimental desprovido.
   > (AgRg no REsp n. 2.271.906/RS, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 1/10/2026, DJEN de 7/10/2026.)
 
-## 251. AgRg no HC nº 1104246 / SP (STJ)
+## 617. AgRg no HC nº 1104246 / SP (STJ)
 - Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 07/10/2026.
 - Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
 - Resumo: Com denúncia restrita a 8,28 g de cocaína (a parte da maconha foi arquivada), réu primário e crime sem violência, a preventiva não se sustenta. Medidas cautelares do art. 319, I e IV, do CPP são suficientes. Agravo do MP desprovido.
@@ -3145,7 +6376,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 8. Agravo regimental não provido.
   > (AgRg no HC n. 1.104.246/SP, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 1/10/2026, DJEN de 7/10/2026.)
 
-## 252. AgRg no HC nº 1117308 / GO (STJ)
+## 618. AgRg no HC nº 1117308 / GO (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 07/10/2026.
 - Crime / Tema: Estupro de vulnerável · Dosimetria · Continuidade delitiva · Cabimento do HC
 - Resumo: Culpabilidade e motivo valorados com elementos genéricos do tipo não elevam a pena-base; já abuso de confiança e dano psíquico à vítima de tenra idade elevam. Fração de 1/3 pela continuidade mantida (Súmula 659/STJ). Teses não examinadas na origem esbarram em supressão de instância e reiteração. Pena redimensionada.
@@ -3170,31 +6401,31 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 6. Resultado do Julgamento: Agravo regimental parcialmente provido para redimensionar a pena para 10 anos e 10 meses de reclusão, preservado o regime inicial, mantendo-se o não conhecimento dos demais pontos por supressão de instância e reiteração de pedidos.
   > (AgRg no HC n. 1.117.308/GO, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 1/10/2026, DJEN de 7/10/2026.)
 
-## 253. Rp nº 1001943-80.2026.8.26.0048 (TJSP)
+## 619. Rp nº 1001943-80.2026.8.26.0048 (TJSP)
 - Sentença. Juiz de Direito: Leonardo Marzola Colombini. 3ª Vara Criminal de Atibaia. Publicado em 07/10/2026.
 - Crime / Tema: Crimes contra a honra · Prova digital
 - Resumo: Crimes contra a honra exigem dolo específico de ofender. Postagens sarcásticas criticando a nomeação e o salário de servidora comissionada (animus criticandi, com dados do Portal da Transparência) e excessos de linguagem em mensagens privadas, no calor de desavenças antigas, não são crime: a reparação é na esfera cível. Prova digital por ata notarial com hash e blockchain validada. Querelada absolvida (art. 386, III, do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rp-1001943-80-2026.pdf
 
-## 254. HC nº 276.485 / RS (STF)
+## 620. HC nº 276.485 / RS (STF)
 - Decisão monocrática. Relator: Min. André Mendonça. Segunda Turma. Publicado em 06/10/2026.
 - Crime / Tema: Homicídio qualificado · Corrupção de menores · Dosimetria
 - Resumo: Atos infracionais não servem para valorar negativamente a conduta social na pena-base. Ordem parcialmente concedida para redimensionar a pena.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-276485.pdf
 
-## 255. HC nº 277.643 / MA (STF)
+## 621. HC nº 277.643 / MA (STF)
 - Decisão monocrática. Relatora: Min.ª Cármen Lúcia. Primeira Turma. Publicado em 06/10/2026.
 - Crime / Tema: Telecomunicação clandestina · Princípio da insignificância
 - Resumo: Rádio comunitária sem prova de interferência efetiva nos serviços de telecomunicação pode ser materialmente insignificante (art. 183 da Lei 9.472/1997). Ordem concedida; absolvição restabelecida.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-277643.pdf
 
-## 256. AREsp nº 3363707 / DF (STJ)
+## 622. AREsp nº 3363707 / DF (STJ)
 - Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 06/10/2026.
 - Crime / Tema: Estelionato · Manipulação de resultado esportivo
 - Resumo: A omissão do TJ sobre teses da defesa nos embargos de declaração exige novo julgamento. Acórdão dos embargos cassado; REsp provido em parte.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3363707.pdf
 
-## 257. AgRg no AgRg no HC nº 1089351 / BA (STJ)
+## 623. AgRg no AgRg no HC nº 1089351 / BA (STJ)
 - Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 06/10/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia
 - Resumo: A pronúncia não pode se apoiar só em elementos do inquérito não confirmados em juízo (art. 155 do CPP), e o in dubio pro societate não supre a falta de indícios suficientes de autoria (art. 413). Impronúncia restabelecida por HC de ofício; agravo do MP desprovido.
@@ -3220,7 +6451,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 3. Ausentes indícios suficientes de autoria confirmados em juízo, deve ser proferida a impronúncia, nos termos do art. 414 do CPP.
   > (AgRg no AgRg no HC n. 1.089.351/BA, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 1/10/2026, DJEN de 6/10/2026.)
 
-## 258. AgRg no AREsp nº 2854199 / TO (STJ)
+## 624. AgRg no AREsp nº 2854199 / TO (STJ)
 - Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 06/10/2026.
 - Crime / Tema: Estupro de vulnerável
 - Resumo: O erro de tipo quanto à idade da vítima exclui o dolo do estupro de vulnerável. A irrelevância do consentimento (Súmula 593 e Tema 918/STJ) não impede discutir se o agente sabia que ela tinha menos de 14 anos. A absolvição do TJTO, baseada em mentira sobre a idade e aparente maturidade, não se revê em REsp (Súmula 7); agravo do MP desprovido.
@@ -3234,7 +6465,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 5. Agravo regimental improvido.
   > (AgRg no AREsp n. 2.854.199/TO, relator Ministro Og Fernandes, Sexta Turma, julgado em 1/10/2026, DJEN de 6/10/2026.)
 
-## 259. AgRg no HC nº 1118254 / SP (STJ)
+## 625. AgRg no HC nº 1118254 / SP (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 06/10/2026.
 - Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
 - Resumo: Mãe de filhos menores de 12 anos tem direito à domiciliar no lugar da preventiva (arts. 318, V, e 318-A do CPP). O cuidado materno é presumido, e o tráfico interestadual sem violência não é situação excepcionalíssima. Substituição condicionada à indicação de endereço no Brasil; agravo do MP desprovido.
@@ -3250,7 +6481,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 7. Agravo regimental não provido
   > (AgRg no HC n. 1.118.254/SP, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 1/10/2026, DJEN de 6/10/2026.)
 
-## 260. AgRg no AgRg no HC nº 1099318 / RS (STJ)
+## 626. AgRg no AgRg no HC nº 1099318 / RS (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 06/10/2026.
 - Crime / Tema: Execução penal
 - Resumo: O monitoramento eletrônico no regime aberto ou domiciliar é possível (arts. 115, 116 e 146-B, IV, da LEP), mas exige motivação concreta e proporcional. A referência genérica à situação do sistema prisional não basta para impô-lo contra a decisão individualizada do juízo da execução; agravo do MPF desprovido.
@@ -3263,7 +6494,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. Agravo regimental improvido.
   > (AgRg no AgRg no HC n. 1.099.318/RS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 1/10/2026, DJEN de 6/10/2026.)
 
-## 261. AgRg no HC nº 1055445 / SP (STJ)
+## 627. AgRg no HC nº 1055445 / SP (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 06/10/2026.
 - Crime / Tema: Execução penal
 - Resumo: Para negar a progressão (art. 112 da LEP), o juiz precisa apontar fato concreto da execução que mostre falta de aptidão subjetiva; gravidade do crime e pena longa não servem. O juízo repetiu, agora para negar o benefício, os fundamentos que o STJ já tinha rejeitado para exigir exame criminológico (HC 1.034.654/SP). Constrangimento ilegal; agravo do MP desprovido.
@@ -3277,7 +6508,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 5. Agravo regimental não provido.
   > (AgRg no HC n. 1.055.445/SP, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 1/10/2026, DJEN de 6/10/2026.)
 
-## 262. AgRg no HC nº 1056515 / SP (STJ)
+## 628. AgRg no HC nº 1056515 / SP (STJ)
 - Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 06/10/2026.
 - Crime / Tema: Estupro de vulnerável · Dosimetria · Cabimento do HC
 - Resumo: HC não substitui revisão criminal. Mas regime fechado fixado só pela gravidade abstrata do crime viola as Súmulas 440/STJ e 718 e 719/STF. Réus primários, com pena-base no mínimo: regime semiaberto concedido de ofício (art. 33, § 2º, b, do CP).
@@ -3290,7 +6521,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. Agravo regimental improvido. Ordem concedida de ofício para alterar o regime de cumprimento de pena para o semiaberto.
   > (AgRg no HC n. 1.056.515/SP, relator Ministro Og Fernandes, Sexta Turma, julgado em 1/10/2026, DJEN de 6/10/2026.)
 
-## 263. AgRg no HC nº 1060844 / SP (STJ)
+## 629. AgRg no HC nº 1060844 / SP (STJ)
 - Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 06/10/2026.
 - Crime / Tema: Execução penal
 - Resumo: Cabe remição pela aprovação no ENCCEJA mesmo se o preso já tinha o certificado do mesmo nível ao entrar no sistema: a aprovação é esforço educacional autônomo (Tema 1.357/STJ). Ordem de ofício mantida; agravo do MPF desprovido.
@@ -3302,7 +6533,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 3. Agravo regimental improvido.
   > (AgRg no HC n. 1.060.844/SP, relator Ministro Og Fernandes, Sexta Turma, julgado em 1/10/2026, DJEN de 6/10/2026.)
 
-## 264. AgRg no PExt no RHC nº 219617 / RS (STJ)
+## 630. AgRg no PExt no RHC nº 219617 / RS (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 06/10/2026.
 - Crime / Tema: Organização criminosa · Prisão e medidas cautelares
 - Resumo: Agravo regimental não serve para impugnar acórdão colegiado. De ofício, foi flexibilizada a cautelar que proibia a ré, primária, de visitar o companheiro preso, porque a medida já durava mais de um ano. Ela pode levar o filho de 2 anos para ver o pai, com agendamento e acompanhamento de assistente social (proporcionalidade e vínculos familiares).
@@ -3314,7 +6545,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 3. Agravo regimental não conhecido. Ordem concedida de ofício, nos termos do dispositivo.
   > (AgRg no PExt no RHC n. 219.617/RS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 1/10/2026, DJEN de 6/10/2026.)
 
-## 265. REsp nº 2245812 / MG (STJ)
+## 631. REsp nº 2245812 / MG (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 06/10/2026.
 - Crime / Tema: Tráfico de drogas · Prova digital
 - Resumo: Policial que atende ligação no celular do abordado, sem consentimento nem ordem judicial, produz prova ilícita. A apreensão posterior de 54,27 g de cocaína com o adolescente que ligou deriva disso, sem fonte independente nem descoberta inevitável. Condenação anulada.
@@ -3328,25 +6559,25 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 5. Recurso especial provido.
   > (REsp n. 2.245.812/MG, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 1/10/2026, DJEN de 6/10/2026.)
 
-## 266. HC nº 1134665 / SP (STJ)
+## 632. HC nº 1134665 / SP (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 06/10/2026.
 - Crime / Tema: Homicídio qualificado · Execução penal
 - Resumo: A lei não exige passagem pelo regime semiaberto para o livramento condicional (art. 83 do CP). Negar o benefício para "observar" o condenado no regime intermediário cria requisito que a lei não prevê. Ordem concedida para o juízo da execução reapreciar o pedido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1134665.pdf
 
-## 267. RHC nº 277.840 / SC (STF)
+## 633. RHC nº 277.840 / SC (STF)
 - Decisão monocrática. Relatora: Min.ª Cármen Lúcia. Primeira Turma. Publicado em 05/10/2026.
 - Crime / Tema: Furto
 - Resumo: Reincidência e habitualidade, sozinhas, não justificam regime mais gravoso do que o proporcional à pena e às circunstâncias judiciais. Fixado o regime inicial aberto.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-277840.pdf
 
-## 268. REsp nº 2291906 / SP (STJ)
+## 634. REsp nº 2291906 / SP (STJ)
 - Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 05/10/2026.
 - Crime / Tema: Contrabando · Dosimetria
 - Resumo: Contrabando cometido em abril de 2014, antes da Lei 13.008/2014 (que criou o art. 334-A, com pena de 2 a 5 anos), segue a pena do antigo art. 334 do CP (1 a 4 anos): a lei mais grave não retroage. Pena reduzida de 2 para 1 ano; sursis processual negado por condenação anterior.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2291906.pdf
 
-## 269. AgRg no HC nº 1109944 / RJ (STJ)
+## 635. AgRg no HC nº 1109944 / RJ (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 05/10/2026.
 - Crime / Tema: Tráfico de drogas · Fundada suspeita
 - Resumo: Mudar de rota ao avistar a viatura, em patrulhamento de rotina, não é fundada suspeita para busca pessoal (art. 244 do CPP), e o flagrante descoberto depois não convalida a revista. Prova ilícita (radiotransmissor) e absolvição do "olheiro" (art. 37 da Lei 11.343/2006) mantida; agravo do MP desprovido.
@@ -3373,7 +6604,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. Reconhecida a ilicitude da busca, as provas apreendidas e as derivadas devem ser desentranhadas, impondo-se a absolvição (CPP, art. 386, VII).
   > (AgRg no HC n. 1.109.944/RJ, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 1/10/2026, DJEN de 5/10/2026.)
 
-## 270. AgRg no HC nº 956700 / SP (STJ)
+## 636. AgRg no HC nº 956700 / SP (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 05/10/2026.
 - Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
 - Resumo: Guarda municipal pode fazer policiamento ostensivo, mas não atividade de polícia judiciária (Tema 656/STF). Ver o réu entregar uma sacola à corré, que morava numa barraca, não é flagrante que autorize os guardas a entrar ali. Provas ilícitas e absolvição de ambos (art. 386, II, do CPP) mantidas; agravo do MP desprovido.
@@ -3394,7 +6625,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > Tese de julgamento: "As guardas municipais não possuem atribuições de polícia judiciária, sendo-lhes vedada a entrada em domicílios fora dos limites do flagrante delito."
   > (AgRg no HC n. 956.700/SP, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 1/10/2026, DJEN de 5/10/2026.)
 
-## 271. AgRg no AgRg no HC nº 1071161 / SP (STJ)
+## 637. AgRg no AgRg no HC nº 1071161 / SP (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 05/10/2026.
 - Crime / Tema: Organização criminosa · Prisão e medidas cautelares
 - Resumo: Tempo de prisão, medidas patrimoniais e suspensão das empresas esvaziaram o risco de reiteração. Sem fundamento atual (art. 312 do CPP), a preventiva dá lugar a cautelares alternativas, numa organização criminosa de adulteração de combustíveis; agravo do MP desprovido.
@@ -3416,7 +6647,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 1. O decurso do tempo e a desarticulação das atividades ilícitas atribuídas à organização criminosa esvaziam o periculum libertatis e autorizam a substituição da prisão preventiva por medidas cautelares alternativas.
   > (AgRg no AgRg no HC n. 1.071.161/SP, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 1/10/2026, DJEN de 5/10/2026.)
 
-## 272. AgRg no HC nº 1118236 / CE (STJ)
+## 638. AgRg no HC nº 1118236 / CE (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 05/10/2026.
 - Crime / Tema: Homicídio qualificado · Corrupção de menores · Dosimetria
 - Resumo: Condenações anteriores não usadas para a reincidência só valem como antecedentes, não para desabonar a personalidade (Tema 1.077/STJ). Usar nas circunstâncias o mesmo contexto da qualificadora é bis in idem. O HC corrige a dosimetria mesmo após o trânsito em julgado, e a liminar concedida antes do parecer do MPF não gera nulidade; agravo do MPF desprovido.
@@ -3432,7 +6663,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 7. Agravo regimental improvido.
   > (AgRg no HC n. 1.118.236/CE, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 1/10/2026, DJEN de 5/10/2026.)
 
-## 273. AgRg no HC nº 1121320 / SP (STJ)
+## 639. AgRg no HC nº 1121320 / SP (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 05/10/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
 - Resumo: A quantidade de droga, sozinha, não afasta o tráfico privilegiado: a dedicação a atividades criminosas não se presume e exige elementos concretos. Regime mais gravoso e negativa de substituição por restritivas também exigem fundamentação concreta, não bastando a natureza do crime ou a quantidade. Sentença restabelecida, com a fração de 1/2; agravos do MPSP e do MPF desprovidos.
@@ -3447,7 +6678,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 5. Agravo regimental improvido.
   > (AgRg no HC n. 1.121.320/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 1/10/2026, DJEN de 5/10/2026.)
 
-## 274. AgRg no AgRg no HC nº 1042570 / SP (STJ)
+## 640. AgRg no AgRg no HC nº 1042570 / SP (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 05/10/2026.
 - Crime / Tema: Tráfico de drogas · Execução penal
 - Resumo: Mãe de criança menor de 12 anos tem direito à prisão domiciliar, mesmo no regime semiaberto, sem precisar provar que os cuidados maternos são imprescindíveis, salvo situação excepcional. Tráfico sem violência e sem faltas disciplinares. Domiciliar com monitoramento mantida; agravo do MP desprovido.
@@ -3460,7 +6691,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. Agravo regimental não provido.
   > (AgRg no AgRg no HC n. 1.042.570/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/10/2026, DJEN de 5/10/2026.)
 
-## 275. AgRg no HC nº 1108896 / SP (STJ)
+## 641. AgRg no HC nº 1108896 / SP (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 05/10/2026.
 - Crime / Tema: Tráfico de drogas · Confissão espontânea · Dosimetria
 - Resumo: Confissão informal aos policiais, usada para condenar, gera a atenuante do art. 65, III, d, do CP. Ela se compensa integralmente com a reincidência, salvo multirreincidência. HC de ofício corrige a dosimetria; agravo do MP desprovido.
@@ -3486,7 +6717,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 3. É possível conceder habeas corpus de ofício para corrigir flagrante ilegalidade na dosimetria da pena, mesmo quando o writ não é conhecido por ser incabível como sucedâneo recursal.
   > (AgRg no HC n. 1.108.896/SP, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 1/10/2026, DJEN de 5/10/2026.)
 
-## 276. AgRg no HC nº 1123541 / PR (STJ)
+## 642. AgRg no HC nº 1123541 / PR (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 05/10/2026.
 - Crime / Tema: Estelionato · Prisão e medidas cautelares · Cabimento do HC
 - Resumo: Não há supressão de instância quando o HC no tribunal de origem ataca diretamente o decreto de preventiva: não se exige pedido prévio de revogação ao juiz que o decretou. Ordem de ofício para o TJPR examinar as teses da defesa, mas o STJ não revoga a prisão sem ilegalidade teratológica.
@@ -3501,7 +6732,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 6. Agravo regimental desprovido.
   > (AgRg no HC n. 1.123.541/PR, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/10/2026, DJEN de 5/10/2026.)
 
-## 277. REsp nº 2232648 / MG (STJ)
+## 643. REsp nº 2232648 / MG (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 05/10/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri
 - Resumo: No recurso exclusivo da defesa, o novo júri não pode alcançar fatos já desclassificados ou com punibilidade extinta. Seria reformatio in pejus indireta (art. 617 do CPP), e a soberania dos veredictos não autoriza repetir o julgamento inteiro. Novo júri limitado ao homicídio tentado remanescente.
@@ -3514,7 +6745,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. Recurso especial provido nos termos do dispositivo.
   > (REsp n. 2.232.648/MG, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 1/10/2026, DJEN de 5/10/2026.)
 
-## 278. REsp nº 2256734 / RS (STJ)
+## 644. REsp nº 2256734 / RS (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 05/10/2026.
 - Crime / Tema: Roubo · Reconhecimento de pessoa
 - Resumo: Reconhecimento fotográfico sem o art. 226 do CPP contamina o reconhecimento pessoal feito depois, porque é prova irrepetível (Tema 1.258/STJ). Condenação apoiada só nesses dois atos, sem prova independente de autoria. Sentença absolutória restabelecida.
@@ -3526,19 +6757,19 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 3. Recurso especial provido.
   > (REsp n. 2.256.734/RS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 1/10/2026, DJEN de 5/10/2026.)
 
-## 279. AgRg no RHC nº 275.857 / MS (STF)
+## 645. AgRg no RHC nº 275.857 / MS (STF)
 - Decisão monocrática. Relator: Min. Nunes Marques. Segunda Turma. Publicado em 02/10/2026.
 - Crime / Tema: Organização criminosa · Lavagem de dinheiro · Prisão e medidas cautelares
 - Resumo: O agravamento do quadro clínico do preso exige reavaliar a preventiva (art. 316, par. único, do CPP), com análise de cautelares diversas ou prisão domiciliar. Reavaliação determinada de ofício.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-275857.pdf
 
-## 280. AgRg no HC nº 1106226 / PR (STJ)
+## 646. AgRg no HC nº 1106226 / PR (STJ)
 - Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 01/10/2026.
 - Crime / Tema: Execução penal
 - Resumo: Cabe detração da prisão cautelar sofrida em processo com absolvição, ainda que simultânea ao cumprimento de pena definitiva, se o crime da pena for anterior a esse período. Ordem concedida para o juízo da execução refazer o cálculo.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1106226.pdf
 
-## 281. AgRg no HC nº 245.446 / AL (STF)
+## 647. AgRg no HC nº 245.446 / AL (STF)
 - Decisão colegiada. Relator: Min. Nunes Marques. Segunda Turma. Publicado em 01/10/2026.
 - Crime / Tema: Quebra de sigilo · Competência
 - Resumo: Surgindo indícios contra autoridade com foro (prefeito), a investigação deve ir ao tribunal competente; interceptação autorizada por juízo incompetente é nula (juiz natural). Mantida a ordem de ofício que desconstituiu o trânsito em julgado e anulou as provas; agravo do MPF desprovido, vencidos Fux e Mendonça.
@@ -3559,7 +6790,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 8. Agravo interno desprovido.
   > (STF, AgRg no HC n. 245.446/AL, relator Ministro Nunes Marques, Segunda Turma, julgado em 21/8/2026, DJe de 1/10/2026.)
 
-## 282. AgRg no HC nº 268.633 / MG (STF)
+## 648. AgRg no HC nº 268.633 / MG (STF)
 - Decisão colegiada. Relator: Min. Nunes Marques. Segunda Turma. Publicado em 01/10/2026.
 - Crime / Tema: Furto · Princípio da insignificância
 - Resumo: Furto de valor pouco relevante, sem violência ou grave ameaça, é insignificante mesmo com réu reincidente. Absolvição mantida; agravo do MPF desprovido.
@@ -3579,25 +6810,25 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 7. Agravo interno desprovido.
   > (STF, AgRg no HC n. 268.633/MG, relator Ministro Nunes Marques, Segunda Turma, julgado em 21/8/2026, DJe de 1/10/2026.)
 
-## 283. HC nº 1133535 / TO (STJ)
+## 649. HC nº 1133535 / TO (STJ)
 - Decisão monocrática (liminar). Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 01/10/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri · Prisão e medidas cautelares
 - Resumo: A defesa só soube na véspera do paradeiro da testemunha presencial arrolada como imprescindível pelas duas partes, e o adiamento foi negado em plenário. Com dúvida plausível sobre a validade do veredicto, a execução provisória baseada só no Tema 1.068/STF foi suspensa: os réus aguardam o mérito em liberdade, com cautelares.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1133535.pdf
 
-## 284. HC nº 1120948 / ES (STJ)
+## 650. HC nº 1120948 / ES (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 01/10/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri · Testemunho indireto
 - Resumo: Pronúncia baseada só em depoimento do inquérito e em testemunhos de "ouvir dizer" é nula, mesmo depois da condenação pelo Júri (art. 155 do CPP; Tema 1.260/STJ). Processo anulado desde a pronúncia e réu impronunciado de ofício.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1120948.pdf
 
-## 285. HC nº 276.580 / GO (STF)
+## 651. HC nº 276.580 / GO (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 01/10/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Cabimento do HC
 - Resumo: Reincidência em crime culposo (homicídio culposo de trânsito) não impede o tráfico privilegiado, e quantidade e natureza da droga, sozinhas, não provam dedicação ao crime (art. 33, § 4º, da Lei 11.343/06). HC substitutivo de revisão criminal não conhecido, mas redutor aplicado de ofício na fração de 2/3.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-276580.pdf
 
-## 286. HC nº 1.0000.26.509274-2/000 (TJMG)
+## 652. HC nº 1.0000.26.509274-2/000 (TJMG)
 - Decisão colegiada. Relator: Des. Alberto Deodato Neto. 1ª Câmara Criminal. Publicado em 30/09/2026.
 - Crime / Tema: Homicídio qualificado · Inépcia da denúncia
 - Resumo: Denúncia inepta: no concurso de agentes, a acusação precisa indicar ao menos uma conduta de cada denunciado e o vínculo dele com o crime (art. 41 do CPP). Ter estado reunido com o atirador e ter o celular encontrado no local não basta. Ação penal trancada quanto ao paciente e mandado de prisão recolhido. Voto vencido (V.V.): o trancamento exige ausência manifesta de justa causa; as alegações dependeriam de dilação probatória.
@@ -3607,13 +6838,13 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > V.V. Como é cediço, o trancamento do inquérito policial ou da ação penal por meio do Habeas Corpus deve ocorrer em casos excepcionais e somente quando se encontrar manifestadamente ausente justa causa para o seu prosseguimento, seja pela comprovação de existência de alguma excludente de tipicidade, extinção da punibilidade ou inexistência de prova da materialidade do crime ou indícios de sua autoria. Contudo, se as alegações defensivas demandam dilação probatória, inviável a concessão da ordem, especialmente diante da sumária instrução do Habeas Corpus.
   > (TJMG, Habeas Corpus Criminal n. 1.0000.26.509274-2/000, relator Desembargador Alberto Deodato Neto, 1ª Câmara Criminal, julgado em 29/9/2026, publicado em 30/9/2026.)
 
-## 287. HC nº 1081081 / AL (STJ)
+## 653. HC nº 1081081 / AL (STJ)
 - Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 29/09/2026.
 - Crime / Tema: Porte ilegal de arma de fogo · Fundada suspeita · Busca e apreensão
 - Resumo: Nervosismo e “atitude suspeita”, sem dado objetivo, não autorizam a busca pessoal (art. 244 do CPP); provas ilícitas e réu absolvido. Ordem concedida de ofício.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1081081.pdf
 
-## 288. AgRg no REsp nº 2266487 / MG (STJ)
+## 654. AgRg no REsp nº 2266487 / MG (STJ)
 - Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 29/09/2026.
 - Crime / Tema: Posse ilegal de arma de fogo · Inviolabilidade de domicílio · Busca e apreensão
 - Resumo: Entrar na casa para apreender o veículo furtado visto na garagem foi lícito (Tema 280/STF), mas vasculhar depois cômodo interno e armário desvia da finalidade da diligência (fishing expedition). A arma achada ali é prova ilícita: réu absolvido do art. 16, § 1º, IV, da Lei 10.826/2003. Receptação, adulteração de sinal e corrupção ativa mantidas, com prova independente.
@@ -3635,43 +6866,43 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 9. Agravo regimental parcialmente provido para reconsiderar, em parte, a decisão agravada e dar parcial provimento ao recurso especial, a fim de reconhecer a ilicitude da prova obtida no interior da residência quanto à arma de fogo apreendida, absolvendo o agravante da imputação relativa ao art. 16, § 1º, IV, da Lei nº 10.826/2003.
   > (AgRg no REsp n. 2.266.487/MG, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 24/9/2026, DJEN de 29/9/2026.)
 
-## 289. HC nº 1132260 / MS (STJ)
+## 655. HC nº 1132260 / MS (STJ)
 - Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 29/09/2026.
 - Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
 - Resumo: Denúncia anônima, sem investigação prévia, monitoramento ou venda presenciada, não autoriza o ingresso no domicílio. O suposto consentimento do morador, abordado por policiais armados, não é crível (coação ambiental), e cabia ao Estado prová-lo. Provas ilícitas e réu absolvido do tráfico (15 g de cocaína).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1132260.pdf
 
-## 290. EDcl no RHC nº 248299 / PA (STJ)
+## 656. EDcl no RHC nº 248299 / PA (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 29/09/2026.
 - Crime / Tema: Usurpação de bem da União · Prisão e medidas cautelares
 - Resumo: A manutenção de medida cautelar diversa da prisão exige demonstração concreta e atual da sua necessidade (art. 282, § 5º, do CPP). Monitoração eletrônica cassada: imposta sem fundamentação específica e mantida por mais de 6 meses sem reavaliação. A ausência de fato novo não basta para mantê-la, e o tribunal não pode suprir a falta de fundamento no julgamento do HC. Demais cautelares mantidas.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-248299.pdf
 
-## 291. HC nº 997670 / SP (STJ)
+## 657. HC nº 997670 / SP (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 29/09/2026.
 - Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
 - Resumo: Confissão informal na rua de que há droga em casa não autoriza, sozinha, o ingresso no domicílio sem indício concreto de que a casa serve ao tráfico. Provas ilícitas e réu absolvido (art. 386, II, do CPP). A abordagem pela guarda municipal foi considerada válida (flagrante aparente, art. 301 do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-997670.pdf
 
-## 292. HC nº 1113498 / MA (STJ)
+## 658. HC nº 1113498 / MA (STJ)
 - Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 25/09/2026.
 - Crime / Tema: Homicídio qualificado · Organização criminosa · Tribunal do Júri
 - Resumo: É nulo o julgamento de recurso em sentido estrito em sessão virtual sem prévia intimação do defensor constituído, que fica impedido de sustentar oralmente. Ordem concedida: trânsito em julgado desconstituído e novo julgamento do recurso contra a pronúncia.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1113498.pdf
 
-## 293. RHC nº 248048 / MG (STJ)
+## 659. RHC nº 248048 / MG (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 25/09/2026.
 - Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
 - Resumo: Preventiva por tráfico revogada: pequena quantidade de droga não justifica a prisão, ainda que a ré responda a outra ação penal por tráfico. Medidas cautelares diversas são suficientes.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-248048.pdf
 
-## 294. HC nº 1131734 / PB (STJ)
+## 660. HC nº 1131734 / PB (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 25/09/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri · Testemunho indireto
 - Resumo: Impronúncia de ofício: pronúncia baseada só em testemunhos indiretos (“ouvir dizer”) e em áudio de motorista de aplicativo não juntado aos autos.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1131734.pdf
 
-## 295. RE nº 1.615.925 / MG (STF)
+## 661. RE nº 1.615.925 / MG (STF)
 - Decisão colegiada. Relator: Min. André Mendonça. Segunda Turma. Publicado em 25/09/2026.
 - Crime / Tema: Tráfico de drogas · Fundada suspeita
 - Resumo: Andar com a mão na cintura segurando as calças e olhando para o chão é suspeita subjetiva, não fundada suspeita para busca pessoal (art. 244 do CPP). Mantida a absolvição por tráfico; RE do MP desprovido.
@@ -3690,31 +6921,31 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 6. Recurso extraordinário ao qual se nega provimento.
   > (STF, RE n. 1.615.925/MG, relator Ministro André Mendonça, Segunda Turma, julgado em 14/9/2026, DJe de 25/9/2026.)
 
-## 296. RHC nº 277.409 / ES (STF)
+## 662. RHC nº 277.409 / ES (STF)
 - Decisão monocrática. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 25/09/2026.
 - Crime / Tema: Tráfico de drogas · Falsa identidade · Cabimento do HC
 - Resumo: A unirrecorribilidade não se aplica ao HC: recurso especial ou agravo em recurso especial pendente não impede o STJ de conhecer do HC. Acórdão do STJ cassado para que julgue o mérito do HC.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-277409.pdf
 
-## 297. AREsp nº 3115056 / RS (STJ)
+## 663. AREsp nº 3115056 / RS (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/09/2026.
 - Crime / Tema: Prova digital · Quebra da cadeia de custódia
 - Resumo: Prints de WhatsApp extraídos sem perícia nem documentação da cadeia de custódia: anulado o acórdão dos embargos para o TJRS esclarecer como os dados foram arrecadados e extraídos e examinar a integridade da prova (arts. 158-A a 158-F do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3115056.pdf
 
-## 298. HC nº 1131181 / PR (STJ)
+## 664. HC nº 1131181 / PR (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/09/2026.
 - Crime / Tema: Violência doméstica · Prova digital · Quebra da cadeia de custódia
 - Resumo: Imagens digitais juntadas ao processo de violência doméstica: ordem concedida de ofício para assegurar à defesa o controle técnico delas (metadados), com desentranhamento se não forem auditáveis.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1131181.pdf
 
-## 299. ARE nº 1.623.941 / GO (STF)
+## 665. ARE nº 1.623.941 / GO (STF)
 - Decisão monocrática. Relator: Min. Flávio Dino. Primeira Turma. Publicado em 24/09/2026.
 - Crime / Tema: Homicídio qualificado · Pronúncia
 - Resumo: Impronúncia por falta de indícios suficientes de autoria mantida: rever exige reexame de provas, e a impronúncia não ofende a competência do Júri (Tema 154/STF). ARE do MP com seguimento negado.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1623941.pdf
 
-## 300. REsp nº 2270023 / SC (STJ)
+## 666. REsp nº 2270023 / SC (STJ)
 - Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 24/09/2026.
 - Crime / Tema: Peculato · Continuidade delitiva · Dosimetria
 - Resumo: "Rachadinha" (peculato-desvio): repasses mensais padronizados de servidores do mesmo gabinete configuram continuidade delitiva (art. 71 do CP), e não concurso material. A pluralidade de vítimas não afasta, por si só, o crime continuado. A habitualidade criminosa exige condutas autônomas com dolo renovado. Recurso do MP desprovido: mantidas as penas de 6 anos e 5 anos (a sentença tinha fixado 24 e 20).
@@ -3742,13 +6973,13 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 3. Em esquema de peculato-desvio praticado no mesmo gabinete, com repasses mensais padronizados e atuação conjunta, incide o art. 71 do Código Penal, afastando o concurso material do art. 69.
   > (REsp n. 2.270.023/SC, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 15/9/2026, DJEN de 24/9/2026.)
 
-## 301. AgRg no HC nº 1115674 / SP (STJ)
+## 667. AgRg no HC nº 1115674 / SP (STJ)
 - Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 24/09/2026.
 - Crime / Tema: Tráfico de drogas · Fundada suspeita
 - Resumo: Busca pessoal ilícita: blusa de frio com volume no bolso em dia quente e prévio conhecimento policial não configuram fundada suspeita. Absolvição de ofício (tráfico).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1115674.pdf
 
-## 302. AgRg no AgRg no HC nº 1066684 / BA (STJ)
+## 668. AgRg no AgRg no HC nº 1066684 / BA (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/09/2026.
 - Crime / Tema: Homicídio qualificado · Excesso de prazo · Prisão e medidas cautelares
 - Resumo: Prisão cautelar por mais de 3 anos (domiciliar desde 2024) configura excesso de prazo, ainda que a causa seja complexa. Relaxamento mantido e estendido aos corréus (art. 580 do CPP); agravos do MP desprovidos.
@@ -3775,7 +7006,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 3. Não cabe ao Superior Tribunal de Justiça apreciar dispositivos constitucionais para fins de prequestionamento.
   > (AgRg no AgRg no HC n. 1.066.684/BA, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 16/9/2026, DJEN de 23/9/2026.)
 
-## 303. AgExPen nº 9000340-23.2026.4.04.7017 / PR (TRF4)
+## 669. AgExPen nº 9000340-23.2026.4.04.7017 / PR (TRF4)
 - Decisão colegiada. Relator: Des. Fed. Luiz Carlos Canalli. 7ª Turma. Publicado em 23/09/2026.
 - Crime / Tema: Execução penal
 - Resumo: A reconversão das penas restritivas em privativa de liberdade (art. 181, § 1º, da LEP) exige descumprimento injustificado. É nula a intimação por edital feita depois de tentar a intimação pessoal em endereço errado, sem esgotar os meios de localização. Sem ocultação deliberada, não há falta grave (art. 50, II, da LEP). Reconversão e regressão ao regime fechado anuladas, e restabelecidas as penas restritivas.
@@ -3797,7 +7028,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > Tese de julgamento: 9. É nula a reconversão de penas restritivas de direitos em privativa de liberdade quando a intimação por edital é realizada de forma prematura, sem a prévia tentativa de intimação pessoal no endereço correto constante dos autos.
   > (TRF4, Agravo de Execução Penal n. 9000340-23.2026.4.04.7017/PR, relator Desembargador Federal Luiz Carlos Canalli, 7ª Turma, julgado em 25/8/2026, publicado em 23/9/2026.)
 
-## 304. REsp nº 2204206 / PE (STJ)
+## 670. REsp nº 2204206 / PE (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 22/09/2026.
 - Crime / Tema: Prova digital · Quebra da cadeia de custódia · Justa causa
 - Resumo: Sem fonte independente, a denúncia baseada só nos sistemas Drousys e My Web Day B, declarados imprestáveis pelo STF por comprometimento da cadeia de custódia, não tem justa causa. Mantida a rejeição da denúncia; REsp do MPF desprovido.
@@ -3812,43 +7043,43 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 6. Recurso especial parcialmente conhecido e, nessa extensão, improvido.
   > (REsp n. 2.204.206/PE, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 16/9/2026, DJEN de 22/9/2026.)
 
-## 305. HC nº 1125136 / PB (STJ)
+## 671. HC nº 1125136 / PB (STJ)
 - Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 22/09/2026.
 - Crime / Tema: Crimes contra a ordem tributária · Prescrição
 - Resumo: Crime tributário material (art. 1º, II, da Lei 8.137/90): a prescrição corre da constituição definitiva do crédito (SV 24), conta a pena sem o acréscimo da continuidade (Súmula 497/STF) e cai pela metade para maior de 70 anos na data do acórdão (art. 115 do CP). Prescrição reconhecida de ofício.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1125136.pdf
 
-## 306. Rcl nº 99.520 / AC (STF)
+## 672. Rcl nº 99.520 / AC (STF)
 - Decisão monocrática. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 21/09/2026.
 - Crime / Tema: Prova digital · Quebra da cadeia de custódia · Acesso da defesa às provas
 - Resumo: Súmula Vinculante 14: a defesa tem direito de copiar, em meio físico ou digital, as conversas de WhatsApp já documentadas e a documentação da cadeia de custódia dos laudos; só poder consultá-las no instituto de perícia, sem extrair, não basta. Reclamação procedente.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-99520.pdf
 
-## 307. HC nº 1129639 / SP (STJ)
+## 673. HC nº 1129639 / SP (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 21/09/2026.
 - Crime / Tema: Ameaça · Violência doméstica · Prisão e medidas cautelares
 - Resumo: Preventiva por ameaça em violência doméstica (pena máxima inferior a 4 anos): o art. 313, III, do CPP exige descumprimento prévio de medida protetiva, e o réu nem havia sido intimado dela. Prisão substituída por medidas protetivas e cautelares diversas.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1129639.pdf
 
-## 308. HC nº 1130315 / SP (STJ)
+## 674. HC nº 1130315 / SP (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 21/09/2026.
 - Crime / Tema: Tráfico de drogas · Fundada suspeita
 - Resumo: Busca pessoal em usuário por "comportamento suspeito" genérico, em patrulhamento de rotina, é ilícita (art. 244 do CPP) e contamina o que veio depois: a indicação da casa do vendedor e as apreensões feitas lá (art. 157, § 1º). A ilicitude vale mesmo com a busca feita em terceiro. Paciente e corréu absolvidos de ofício (art. 580 do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1130315.pdf
 
-## 309. PET no AREsp nº 2593373 / AM (STJ)
+## 675. PET no AREsp nº 2593373 / AM (STJ)
 - Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 21/09/2026.
 - Crime / Tema: Inserção de dados falsos em sistema de informações · ANPP
 - Resumo: ANPP retroativo (HC 185.913/STF): sem trânsito em julgado, cabe ao MP de primeiro grau avaliar o acordo, e não ao MPF no STJ. Autos remetidos à origem para o MP estadual se manifestar motivadamente sobre o ANPP (art. 28-A do CPP), com direito à revisão do § 14 se houver recusa. O relator não antecipou juízo sobre requisitos nem preclusão.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2593373.pdf
 
-## 310. HC nº 1102439 / SP (STJ)
+## 676. HC nº 1102439 / SP (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 18/09/2026.
 - Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio · Prisão e medidas cautelares
 - Resumo: A campana feita depois de informação anônima, a venda vista no portão da casa e confirmada pelo comprador abordado, e a droga achada no carro do réu formam fundadas razões para a busca domiciliar sem mandado; nulidade afastada. Mas maus antecedentes, com penas já extintas, e pouca droga (34 g de cocaína), num crime sem violência, não justificam a preventiva, substituída por medidas cautelares (art. 319 do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1102439.pdf
 
-## 311. AgRg no AREsp nº 3203005 / MT (STJ)
+## 677. AgRg no AREsp nº 3203005 / MT (STJ)
 - Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 17/09/2026.
 - Crime / Tema: Porte ilegal de munição · Fundada suspeita
 - Resumo: Busca veicular ilícita: vidros escuros, região associada ao tráfico e fiscalização de rotina não configuram fundada suspeita. Provas desentranhadas e absolvição (porte de munição).
@@ -3877,13 +7108,13 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 2. Circunstâncias genéricas como película escura nos vidros, circulação em região periférica e fiscalização de rotina não constituem justa causa para busca pessoal/veicular de natureza probatória.
   > (AgRg no AREsp n. 3.203.005/MT, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 26/8/2026, DJEN de 17/9/2026.)
 
-## 312. REsp nº 2279989 / PR (STJ)
+## 678. REsp nº 2279989 / PR (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/09/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri · Testemunho indireto · Pronúncia
 - Resumo: A pronúncia não pode se apoiar só em elementos do inquérito e em testemunho indireto (art. 155 do CPP): sem prova judicial de autoria, impõe-se a impronúncia. Restabelecida a sentença de impronúncia (homicídio qualificado).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2279989.pdf
 
-## 313. HC nº 5027157-97.2026.4.04.0000 / PR (TRF4)
+## 679. HC nº 5027157-97.2026.4.04.0000 / PR (TRF4)
 - Decisão colegiada. Relator: Des. Fed. Ângelo Roberto Ilha da Silva. 7ª Turma. Publicado em 16/09/2026.
 - Crime / Tema: Quebra de sigilo · RIF · Acesso da defesa às provas
 - Resumo: Súmula Vinculante 14: a defesa tem direito de acessar o registro, no sistema SEI-C, do pedido que originou o RIF, para verificar se já havia investigação formal instaurada quando o relatório foi solicitado ao COAF. Isso não dá acesso aos sistemas da acusação nem antecipa juízo sobre a licitude do RIF.
@@ -3894,7 +7125,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 2. No caso concreto, em que os elementos constantes dos autos não permitem identificar a data da solicitação que deu origem ao RIF nem aferir se, naquele momento, havia procedimento investigatório formalmente instaurado, mostra-se cabível assegurar à defesa o acesso ao registro da comunicação realizada por meio do Sistema Eletrônico de Intercâmbio – SEI-C. A providência não implica produção de nova prova nem importa antecipação de juízo acerca da validade ou licitude do relatório, destinando-se, nas circunstâncias específicas da hipótese, a viabilizar o controle da regularidade do compartilhamento.
   > (TRF4, HC n. 5027157-97.2026.4.04.0000/PR, relator Desembargador Federal Ângelo Roberto Ilha da Silva, 7ª Turma, julgado em 15/9/2026, publicado em 16/9/2026.)
 
-## 314. ARE nº 1.610.959 / RS (STF)
+## 680. ARE nº 1.610.959 / RS (STF)
 - Decisão colegiada. Relator: Min. André Mendonça. Segunda Turma. Publicado em 15/09/2026.
 - Crime / Tema: Tráfico de drogas · Fundada suspeita · Inviolabilidade de domicílio
 - Resumo: Contradições nos depoimentos dos policiais sobre a abordagem e a entrada na casa, sem campana nem investigação prévia, justificaram a absolvição pelo TJRS. A Segunda Turma negou provimento ao recurso do MP (Súmula 279/STF).
@@ -3913,7 +7144,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 6. Recurso extraordinário ao qual se nega seguimento.
   > (STF, ARE n. 1.610.959/RS, relator Ministro André Mendonça, Segunda Turma, julgado em 28/8/2026, DJe de 15/9/2026.)
 
-## 315. RE nº 1.608.434 / ES (STF)
+## 681. RE nº 1.608.434 / ES (STF)
 - Decisão colegiada (repercussão geral). Relator: Min. Dias Toffoli. Plenário. Publicado em 15/09/2026.
 - Crime / Tema: Quebra de sigilo · Repercussão geral
 - Resumo: Tema 1.474/STF (repercussão geral reconhecida, mérito pendente). Discute se ordem judicial pode quebrar o sigilo telemático (conteúdo de e-mail e nuvem) para subsidiar fiscalização tributária, fora da investigação criminal (art. 5º, XII, da CF).
@@ -3922,13 +7153,13 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > Repercussão geral em recurso extraordinário. Direito constitucional e tributário. Fiscalização da Administração Tributária para cobrança de tributo. Quebra de sigilo telemático por ordem judicial. Obtenção de conteúdo armazenado em conta de e-mail ou nuvem vinculada. Presença de matéria constitucional e de repercussão geral.
   > (STF, RE n. 1.608.434 RG/ES, relator Ministro Dias Toffoli, Tribunal Pleno, julgado em 24/8/2026, DJe de 15/9/2026.)
 
-## 316. RE nº 1.566.844 / MG (STF)
+## 682. RE nº 1.566.844 / MG (STF)
 - Decisão monocrática. Relatora: Min.ª Cármen Lúcia. Primeira Turma. Publicado em 14/09/2026.
 - Crime / Tema: Tráfico de drogas · Porte de drogas para consumo pessoal · Dosimetria
 - Resumo: Condenação anterior pelo art. 28 da Lei de Drogas não gera reincidência: depois do Tema 506/STF, essas sanções não têm repercussão criminal. RE da defesa provido para refazer a pena.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1566844.pdf
 
-## 317. AgRg no AREsp nº 3141827 / DF (STJ)
+## 683. AgRg no AREsp nº 3141827 / DF (STJ)
 - Decisão colegiada. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 14/09/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri · Imparcialidade do juiz
 - Resumo: Tribunal do Júri: o juiz presidente que conduz ativamente as oitivas, sugere provas ao MP, emite juízos de valor e interroga o réu de forma incisiva viola o sistema acusatório (art. 212 do CPP) e compromete a imparcialidade. Julgamento anulado, com novo júri.
@@ -3953,7 +7184,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 11. Resultado do Julgamento: Agravo regimental provido para anular o julgamento e determinar a submissão do Agravante a novo julgamento perante o Conselho de Sentença.
   > (AgRg no AREsp n. 3.141.827/DF, relator Ministro Messod Azulay Neto, Quinta Turma, julgado em 8/9/2026, DJEN de 14/9/2026.)
 
-## 318. AgRg no HC nº 1112658 / PR (STJ)
+## 684. AgRg no HC nº 1112658 / PR (STJ)
 - Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 11/09/2026.
 - Crime / Tema: Denunciação caluniosa · Perseguição · Violência psicológica contra a mulher · Prisão e medidas cautelares · Excesso de prazo · Superação da Súmula 691
 - Resumo: Excesso de prazo na perícia do incidente de insanidade mental, por mora estatal (mais de 197 dias preso): superação da Súmula 691/STF e substituição da preventiva por (i) internação provisória, (ii) proibição de acesso à internet e (iii) de contato com as vítimas.
@@ -3974,37 +7205,37 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 8. Resultado do Julgamento: Agravo regimental provido, com confirmação da decisão liminar para substituir a prisão preventiva por internação provisória e demais medidas cautelares diversas da prisão fixadas.
   > (AgRg no HC n. 1.112.658/PR, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 8/9/2026, DJEN de 11/9/2026.)
 
-## 319. HC nº 276.512 / PB (STF)
+## 685. HC nº 276.512 / PB (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 10/09/2026.
 - Crime / Tema: Estelionato · Dosimetria
 - Resumo: Culpabilidade e personalidade valoradas com juízo conjectural ('aparenta ser um mentiroso compulsivo') e com o próprio modo de execução não elevam a pena-base. Os documentos forjados como meio da fraude também não pesam nas circunstâncias, sob pena de bis in idem. Pena-base no mínimo, e o juízo de origem deve examinar a prescrição (bolsa da CAPES, art. 171, § 3º, do CP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-276512.pdf
 
-## 320. HC nº 276.724 / RS (STF)
+## 686. HC nº 276.724 / RS (STF)
 - Decisão monocrática. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 10/09/2026.
 - Crime / Tema: Cabimento do HC
 - Resumo: A unirrecorribilidade não se aplica ao habeas corpus: a interposição de recurso especial contra o mesmo acórdão não impede o conhecimento do HC. Ordem concedida para o STJ julgar o mérito do HC.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-276724.pdf
 
-## 321. REsp nº 2176719 / MG (STJ)
+## 687. REsp nº 2176719 / MG (STJ)
 - Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 10/09/2026.
 - Crime / Tema: Lavagem de dinheiro · Organização criminosa · Continuidade delitiva
 - Resumo: Continuidade delitiva na lavagem de dinheiro mantida mesmo com intervalo superior a 30 dias entre os crimes, diante da similaridade das condutas e da unidade de desígnios.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2176719.pdf
 
-## 322. RHC nº 245864 / RS (STJ)
+## 688. RHC nº 245864 / RS (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 09/09/2026.
 - Crime / Tema: Colaboração premiada · Acesso da defesa às provas
 - Resumo: Acesso tardio à colaboração premiada de corréu, só depois da resposta à acusação: anulados, quanto ao recorrente, os atos a partir da resposta, com novo prazo para apresentá-la após o efetivo acesso aos elementos já documentados.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-245864.pdf
 
-## 323. RE nº 1.203.378 / RS (STF)
+## 689. RE nº 1.203.378 / RS (STF)
 - Decisão monocrática. Relator: Min. André Mendonça. Segunda Turma. Publicado em 09/09/2026.
 - Crime / Tema: Tráfico de drogas · Fundada suspeita
 - Resumo: Revista íntima manual em visitante de presídio, sem revista mecânica prévia nem fundada suspeita, viola a intimidade e a dignidade e torna a prova ilícita. Absolvição pelo TJRS mantida; RE do MP com seguimento negado (Tema 998 inaplicável).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1203378.pdf
 
-## 324. AgRg no REsp nº 2245002 / RS (STJ)
+## 690. AgRg no REsp nº 2245002 / RS (STJ)
 - Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 09/09/2026.
 - Crime / Tema: Perseguição · Violência doméstica · Violência psicológica contra a mulher · Dosimetria
 - Resumo: A agravante do art. 61, II, 'f', do CP não incide na perseguição contra a mulher (art. 147-A, § 1º, II) nem na violência psicológica (art. 147-B): a violência contra a mulher já é elementar, e aplicá-la seria bis in idem. Distinção do Tema 1.197/STJ, que vale para a lesão do art. 129, § 9º. Agravo do MP desprovido.
@@ -4025,13 +7256,13 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 1. Não incide a agravante prevista no art. 61, II, "f", do Código Penal nos crimes de perseguição contra mulher e violência psicológica contra a mulher, pois, sob o princípio da especialidade, a violência contra a mulher já integra os elementos do tipo penal, esta incidência configura indevido bis in idem.
   > (AgRg no REsp n. 2.245.002/RS, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 2/9/2026, DJEN de 9/9/2026.)
 
-## 325. HC nº 1127513 / SP (STJ)
+## 691. HC nº 1127513 / SP (STJ)
 - Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 09/09/2026.
 - Crime / Tema: Falsidade ideológica · Alucinação de IA
 - Resumo: O relatório final de indiciamento com citações de jurisprudência inexistentes ou que não correspondem aos julgados (alucinação de IA) é nulo: deve ser desentranhado e não pode servir de fonte para a denúncia. Anulado também o recebimento da denúncia. Ordem concedida de ofício.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1127513.pdf
 
-## 326. AgRg no AREsp nº 3115023 / RS (STJ)
+## 692. AgRg no AREsp nº 3115023 / RS (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/09/2026.
 - Crime / Tema: Homicídio · Tribunal do Júri
 - Resumo: A plenitude de defesa prevalece sobre a preclusão do art. 422 do CPP quando há prejuízo concreto: a acusação explorou os pareceres da defesa sem que os assistentes técnicos fossem ouvidos em plenário. Júri anulado (médico e enfermeira acusados da morte de um recém-nascido); agravos do MPRS e do MPF desprovidos.
@@ -4046,7 +7277,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 3. Agravo regimental a que se nega provimento.
   > (AgRg no AREsp n. 3.115.023/RS, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 18/8/2026, DJEN de 9/9/2026.)
 
-## 327. REsp nº 2253784 / PA (STJ)
+## 693. REsp nº 2253784 / PA (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 08/09/2026.
 - Crime / Tema: Estupro de vulnerável
 - Resumo: Estupro de vulnerável (art. 217-A do CP): distinguishing excepcional do Tema 918/STJ e da Súmula 593/STJ. Havia relacionamento amoroso duradouro (réu com 25 anos, vítima com 12), com ciência e anuência da família, do qual nasceu uma filha reconhecida e assistida pelo réu, sem violência, coação ou exploração. Reconhecida a atipicidade material e restabelecida a sentença absolutória.
@@ -4059,7 +7290,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. Recurso especial provido para cassar o acórdão condenatório e restabelecer a sentença absolutória, em consonância com o parecer ministerial.
   > (REsp n. 2.253.784/PA, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 1/9/2026, DJEN de 8/9/2026.)
 
-## 328. REsp nº 2059576 / MG (STJ)
+## 694. REsp nº 2059576 / MG (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Terceira Seção. Publicado em 08/09/2026.
 - **Resultado desfavorável à defesa:** Recurso desprovido (vale pela tese)
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Tema repetitivo
@@ -4087,7 +7318,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > Tese de julgamento: (Temas Repetitivos n. 1214 e n. 1154): "A apreensão de quantidade de drogas de tal modo expressiva que, por sua própria dimensão, seja incompatível com a figura do traficante eventual ou de pequeno traficante, configura fundamento idôneo para afastar a minorante do art. 33, § 4º, da Lei n. 11.343/2006. Fora dessa hipótese, a natureza e a quantidade das drogas podem afastar a minorante quando associadas a outros elementos do caso concreto — como alto grau de profissionalismo, sofisticada logística de transporte ou complexa estrutura de armazenamento —, dos quais se possa inferir, mediante fundamentação concreta, a dedicação do agente a atividades criminosas ou sua integração a organização criminosa".
   > (REsp n. 2.059.576/MG, relator Ministro Ribeiro Dantas, Terceira Seção, julgado em 18/6/2026, DJEN de 8/9/2026.)
 
-## 329. REsp nº 1963433 / SP (STJ)
+## 695. REsp nº 1963433 / SP (STJ)
 - Decisão colegiada. Relator: Min. Messod Azulay Neto. Terceira Seção. Publicado em 08/09/2026.
 - **Resultado desfavorável à defesa:** Recurso desprovido (vale pela tese)
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria · Tema repetitivo
@@ -4120,7 +7351,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 5. A apreensão de quantidade de drogas de tal modo expressiva que, por sua própria dimensão, seja incompatível com a figura do traficante eventual ou de pequeno traficante, configura fundamento idôneo para afastar a minorante do art. 33, § 4º, da Lei n. 11.343/2006. Fora dessa hipótese, a natureza e a quantidade das drogas podem afastar a minorante quando associadas a outros elementos do caso concreto - como alto grau de profissionalismo, sofisticada logística de transporte ou complexa estrutura de armazenamento -, dos quais se possa inferir, mediante fundamentação concreta, a dedicação do agente a atividades criminosas ou sua integração a organização criminosa.
   > (REsp n. 1.963.433/SP, relator Ministro Messod Azulay Neto, Terceira Seção, julgado em 18/6/2026, DJEN de 8/9/2026.)
 
-## 330. REsp nº 2048687 / BA (STJ)
+## 696. REsp nº 2048687 / BA (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Terceira Seção. Publicado em 08/09/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri · Testemunho indireto · Tema repetitivo
 - Resumo: Tema 1.260/STJ — Pronúncia não pode se basear só em elementos do inquérito nem só em testemunho indireto (“ouvir dizer”), ainda que colhido em juízo. Em contextos de intimidação, facções ou silenciamento de testemunhas, o testemunho indireto qualificado pode ter maior relevo, sob controle judicial estrito.
@@ -4136,31 +7367,31 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 7. Recurso especial provido.
   > (REsp n. 2.048.687/BA, relator Ministro Reynaldo Soares da Fonseca, Terceira Seção, julgado em 12/8/2026, DJEN de 8/9/2026.)
 
-## 331. HC nº 1095439 / SP (STJ)
+## 697. HC nº 1095439 / SP (STJ)
 - Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 08/09/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado
 - Resumo: A quantidade de droga, sozinha, não afasta o tráfico privilegiado: são necessários elementos concretos de dedicação a atividades criminosas ou de integração a organização criminosa. A quantidade expressiva (86,6 kg de cocaína) só modula a fração, aplicada no mínimo (1/6). Pena reduzida para 5 anos, 2 meses e 15 dias, em regime semiaberto. Ordem concedida de ofício.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1095439.pdf
 
-## 332. HC nº 1104105 / SP (STJ)
+## 698. HC nº 1104105 / SP (STJ)
 - Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 08/09/2026.
 - Crime / Tema: Tráfico de drogas · Busca e apreensão · Inviolabilidade de domicílio
 - Resumo: Mandado de busca não possui caráter itinerante: ordem judicial não autoriza a entrada em endereço distinto daquele expressamente indicado; suposta autorização somente verbal, sem comprovação idônea. Prova ilícita, ausência de materialidade.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1104105.pdf
 
-## 333. RHC nº 243155 / SP (STJ)
+## 699. RHC nº 243155 / SP (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 02/09/2026.
 - Crime / Tema: Furto · Execução penal
 - Resumo: A guia de execução definitiva deve ser expedida independentemente do cumprimento do mandado de prisão, para que a defesa possa fazer seus pedidos no Juízo da Execução. Recurso parcialmente provido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-243155.pdf
 
-## 334. HC nº 276.144 / MS (STF)
+## 700. HC nº 276.144 / MS (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 02/09/2026.
 - Crime / Tema: Corrupção passiva · Dosimetria
 - Resumo: Desproporcionalidade na dosimetria: exasperação de quase 2/3 na pena-base baseada em única circunstância judicial negativa (culpabilidade) é excessiva; fração correta 1/6. Fixado regime aberto.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-276144.pdf
 
-## 335. AgRg no HC nº 1089462 / MG (STJ)
+## 701. AgRg no HC nº 1089462 / MG (STJ)
 - Decisão colegiada. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 01/09/2026.
 - Crime / Tema: Embriaguez ao volante · Excesso de prazo
 - Resumo: Inquérito parado há mais de três anos, sem complexidade nem justificativa, com o investigado solto, viola a duração razoável do processo; o prazo impróprio não legitima a demora. Mantido o trancamento do inquérito, que pode ser reaberto se surgirem novas provas.
@@ -4181,19 +7412,19 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 8. Agravo regimental desprovido.
   > (AgRg no HC n. 1.089.462/MG, relator Ministro Messod Azulay Neto, Quinta Turma, julgado em 26/8/2026, DJEN de 1/9/2026.)
 
-## 336. HC nº 1124321 / PR (STJ)
+## 702. HC nº 1124321 / PR (STJ)
 - Decisão monocrática. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 31/08/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri
 - Resumo: Tribunal do Júri: agravante só pode ser aplicada se alegada especificamente nos debates em plenário (art. 492, I, b, do CPP). Menções na denúncia, em depoimentos ou em laudos (ex.: idade da vítima) não suprem essa exigência. Ordem concedida de ofício para nova dosimetria.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1124321.pdf
 
-## 337. RHC nº 243213 / SP (STJ)
+## 703. RHC nº 243213 / SP (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 28/08/2026.
 - Crime / Tema: Tráfico de drogas · Quebra de sigilo
 - Resumo: Cabe HC para controle de legalidade da quebra de sigilo telemático: acórdão do TJ adotou parecer do MP, sem enfrentar as teses defensivas, cassado para novo julgamento.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-243213.pdf
 
-## 338. EDcl no AREsp nº 3028845 / PR (STJ)
+## 704. EDcl no AREsp nº 3028845 / PR (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 25/08/2026.
 - Crime / Tema: Acesso da defesa às provas
 - Resumo: Juntada tardia e incompleta das gravações ambientais sob custódia do Estado causa prejuízo concreto: a defesa perdeu oportunidades na resposta à acusação, na inquirição de testemunhas e na contraprova, e reabrir prazo só para complementar as alegações finais não recompõe essas fases. Mantida a nulidade a partir da resposta à acusação; embargos do MP rejeitados.
@@ -4221,31 +7452,31 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. A ausência de uso direto das mídias na sentença e a alegada convergência de seu conteúdo com a narrativa acusatória não afastam o direito de acesso integral e o controle defensivo sobre a íntegra da fonte probatória.
   > (EDcl no AREsp n. 3.028.845/PR, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 18/8/2026, DJEN de 25/8/2026.)
 
-## 339. HC nº 1123362 / RJ (STJ)
+## 705. HC nº 1123362 / RJ (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/08/2026.
 - Crime / Tema: Vias de fato · Ameaça · Violência doméstica · Dosimetria
 - Resumo: O aumento pela agravante do art. 61, II, 'f', do CP sem motivação deve ficar na fração usual de 1/6. Penas reduzidas: ameaça para 1 mês e 5 dias e vias de fato de 25 para 17 dias de prisão simples.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1123362.pdf
 
-## 340. HC nº 1114613 / MG (STJ)
+## 706. HC nº 1114613 / MG (STJ)
 - Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 24/08/2026.
 - Crime / Tema: Vias de fato · Confissão espontânea
 - Resumo: Quem admite a conduta das vias de fato (art. 21, § 2º, da LCP) tem direito à atenuante da confissão, compensada com a reincidência, como o próprio TJ fez quanto à lesão corporal no mesmo julgado. Pena redimensionada.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1114613.pdf
 
-## 341. HC nº 1121206 / PI (STJ)
+## 707. HC nº 1121206 / PI (STJ)
 - Decisão monocrática. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 21/08/2026.
 - Crime / Tema: Organização criminosa · Prisão e medidas cautelares
 - Resumo: Mãe solo de duas crianças (3 e 8 anos) tem direito à prisão domiciliar no lugar da preventiva: o crime (organização criminosa) não envolveu violência, grave ameaça nem os filhos, e não há situação excepcional que impeça o benefício (arts. 318, V, e 318-A do CPP; HC 143.641/STF). Domiciliar concedida de ofício.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1121206.pdf
 
-## 342. HC nº 275.317 / BA (STF)
+## 708. HC nº 275.317 / BA (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 20/08/2026.
 - Crime / Tema: Crimes contra a honra
 - Resumo: Matéria jornalística de interesse público que critica magistrados, ainda que dura, não é difamação: falta o animus diffamandi, e prevalece a liberdade de imprensa (ADPF 130). Mesmo com a condenação já transitada em julgado, o jornalista foi absolvido por atipicidade manifesta.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-275317.pdf
 
-## 343. REsp nº 2204349 / MG (STJ)
+## 709. REsp nº 2204349 / MG (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Terceira Seção. Publicado em 20/08/2026.
 - Crime / Tema: Associação para o tráfico · Execução penal · Tema repetitivo
 - Resumo: Tema 1.374/STJ — O art. 112, § 3º, V, da LEP (progressão especial para gestante, mãe ou responsável por criança ou pessoa com deficiência) se interpreta de modo restritivo: "organização criminosa" é só a condenação nos termos da Lei 12.850/2013, e não abrange associação criminosa (art. 288 do CP) nem associação para o tráfico (art. 35 da Lei 11.343/2006). Recurso provido para retificar o cálculo de pena.
@@ -4269,25 +7500,25 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 15. Recurso especial provido para determinar ao Juízo das Execuções Penais que retifique o cálculo de penas da recorrente, abstendo-se de considerar a condenação pelo crime de associação para o tráfico de drogas para fins de análise do requisito contido no art. 112, § 3º, V, da Lei n. 7.210/1984.
   > (REsp n. 2.204.349/MG, relator Ministro Sebastião Reis Júnior, Terceira Seção, julgado em 12/8/2026, DJEN de 20/8/2026.)
 
-## 344. RHC nº 244894 / MG (STJ)
+## 710. RHC nº 244894 / MG (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 19/08/2026.
 - Crime / Tema: Vias de fato · Violência doméstica · Prisão e medidas cautelares
 - Resumo: Preventiva só pela contravenção de vias de fato, contra réu sem medida protetiva anterior nem descumprimento, é excessiva: a pena máxima não autoriza a prisão (art. 313 do CPP). Preventiva revogada, com medidas cautelares.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-244894.pdf
 
-## 345. HC nº 1112820 / RJ (STJ)
+## 711. HC nº 1112820 / RJ (STJ)
 - Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 19/08/2026.
 - Crime / Tema: Vias de fato · Violência doméstica · Prisão e medidas cautelares
 - Resumo: Vias de fato contra adolescentes sem nenhuma lesão e hematomas leves na companheira não mostram gravidade concreta. Manter a preventiva fere a homogeneidade, porque a pena provável seria em regime aberto ou suspensa. Prisão substituída por cautelares, com parecer favorável do MPF.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1112820.pdf
 
-## 346. HC nº 1122510 / BA (STJ)
+## 712. HC nº 1122510 / BA (STJ)
 - Decisão monocrática (liminar). Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 19/08/2026.
 - Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares · Superação da Súmula 691
 - Resumo: Superação excepcional da Súmula 691/STF — liminar para soltura imediata, paciente mantido preso em flagrante por mais de 72h sem qualquer controle jurisdicional da custódia, sem prejuízo de nova decretação de preventiva pelo Juízo natural, se fundamentada.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1122510.pdf
 
-## 347. AgRg no AREsp nº 3136066 / MG (STJ)
+## 713. AgRg no AREsp nº 3136066 / MG (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 14/08/2026.
 - Crime / Tema: Tráfico de drogas · Associação para o tráfico · Dosimetria
 - Resumo: Afastadas, em apelação só da defesa, circunstâncias judiciais negativas, a pena-base deve ser reduzida na mesma proporção (Tema 1.214/STJ). Agravo desprovido, mas HC de ofício para refazer a dosimetria.
@@ -4296,25 +7527,25 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > AGRAVO REGIMENTAL EM AGRAVO EM RECURSO ESPECIAL. DECISÃO MANTIDA POR SEUS PRÓPRIOS FUNDAMENTOS. NÃO IMPUGNAÇÃO ESPECÍFICA DOS FUNDAMENTOS DA DECISÃO AGRAVADA. SÚMULA 7/STJ. INSURGÊNCIA GENÉRICA. APLICAÇÃO DA SÚMULA 182/STJ MANTIDA. HABEAS CORPUS DE OFÍCIO. DOSIMETRIA. TEMA 1.214/STJ. AFASTAMENTO DE CIRCUNSTÂNCIAS JUDICIAIS NEGATIVADAS NA SENTENÇA. AUSÊNCIA DE REDUÇÃO PROPORCIONAL DA PENA-BASE. ILEGALIDADE MANIFESTA. Agravo regimental improvido. Concedido habeas corpus de ofício, nos termos do dispositivo.
   > (AgRg no AREsp n. 3.136.066/MG, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 4/8/2026, DJEN de 14/8/2026.)
 
-## 348. RHC nº 224142 / SE (STJ)
+## 714. RHC nº 224142 / SE (STJ)
 - Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 13/08/2026.
 - Crime / Tema: Estelionato · Lavagem de dinheiro · Acesso da defesa às provas
 - Resumo: Laudo dos dispositivos apreendidos e dados bancários que embasaram a denúncia não franqueados à defesa: processo anulado a partir da intimação para a resposta à acusação, com juntada e acesso imediato a esse material.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-224142.pdf
 
-## 349. REsp nº 2261350 / AL (STJ)
+## 715. REsp nº 2261350 / AL (STJ)
 - Decisão monocrática. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 12/08/2026.
 - Crime / Tema: Roubo · Organização criminosa · Corrupção de menores · Reconhecimento de pessoa
 - Resumo: Reconhecimento feito pela simples exibição de oito fotos, sem alinhar pessoas parecidas, viola o art. 226 do CPP. A confirmação em juízo não o convalida, porque a memória da vítima já estava contaminada, e em juízo ela admitiu que o assaltante estava de rosto coberto e que reconheceu o réu pelo "biótipo parecido". O TJAL divergiu do Tema 1.258. Sem outras provas independentes, o réu foi absolvido (art. 386, VII, do CPP), com pena de 18 anos e 4 meses afastada.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2261350.pdf
 
-## 350. RHC nº 238535 / RS (STJ)
+## 716. RHC nº 238535 / RS (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 05/08/2026.
 - Crime / Tema: Organização criminosa · Extorsão · Prova digital · Quebra da cadeia de custódia · Acesso da defesa às provas
 - Resumo: Defesa sem acesso aos arquivos das extrações (UFDR): audiência suspensa até o acesso efetivo, com entrega das mídias e declaração formal sobre armazenamento e histórico de manipulação, para permitir o controle da cadeia de custódia.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-238535.pdf
 
-## 351. ApCrim nº 0027305-77.2022.8.12.0001 (TJMS)
+## 717. ApCrim nº 0027305-77.2022.8.12.0001 (TJMS)
 - Decisão colegiada. Relator: Des. Carlos Eduardo Contar. 2ª Câmara Criminal. Publicado em 04/08/2026.
 - Crime / Tema: Extorsão · Quebra da cadeia de custódia · Prova digital
 - Resumo: Absolvição por insuficiência de provas: prints de WhatsApp sem perícia não bastam para condenar. Ausência de integridade do material digital.
@@ -4323,13 +7554,13 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > APELAÇÃO – DIREITO PROCESSUAL PENAL – EXTORSÃO – ABSOLVIÇÃO – PROVA DIGITAL – APONTAMENTO DE SÉRIA DÚVIDA QUANTO À ORIGEM E ELABORAÇÃO – IMPOSSIBILIDADE DE AFERIÇÃO TÉCNICA DE SUA CONFIABILIDADE – ABSOLVIÇÃO POR INSUFICIÊNCIA DE PROVAS IMPOSITIVA – PROVIMENTO. Ainda que o conjunto de indícios apontem para a possível responsabilidade do acusado, não sendo possível aferir-se tecnicamente a rastreabilidade da prova digital coligida e fundamentadamente impugnada pela defesa, de rigor a absolvição, em homenagem ao princípio do in dubio pro reo. Apelação defensiva a que se dá provimento, a fim de acolher o pleito absolutório.
   > (TJMS, Apelação Criminal n. 0027305-77.2022.8.12.0001, relator Desembargador Carlos Eduardo Contar, 2ª Câmara Criminal, julgado em 31/7/2026, publicado em 4/8/2026.)
 
-## 352. HC nº 1101979 / PE (STJ)
+## 718. HC nº 1101979 / PE (STJ)
 - Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 31/07/2026.
 - Crime / Tema: Homicídio qualificado · Dosimetria · Revisão criminal
 - Resumo: A revisão criminal pode ser ajuizada a qualquer tempo (art. 622 do CPP). Dolo e consciência da ilicitude não elevam a culpabilidade, e ação penal em curso não gera maus antecedentes (Súmula 444/STJ). Ordem concedida de ofício: pena-base no mínimo legal.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1101979.pdf
 
-## 353. AgRg no AREsp nº 2781519 / GO (STJ)
+## 719. AgRg no AREsp nº 2781519 / GO (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 29/07/2026.
 - Crime / Tema: Tráfico de drogas · Fundada suspeita
 - Resumo: Histórico criminal e estar abaixado em determinado local não são fundada suspeita para busca pessoal (art. 244 do CPP). Faltavam denúncia específica, diligência prévia, fuga ou dispensa de droga. Absolvição mantida por maioria. Vencidos os Ministros Carlos Pires Brandão (voto-vista) e Og Fernandes.
@@ -4338,19 +7569,19 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > AGRAVO REGIMENTAL EM AGRAVO EM RECURSO ESPECIAL. TRÁFICO DE DROGAS. PLEITO PARA CONDENAÇÃO. BUSCA PESSOAL. VALIDADE DOS FUNDAMENTOS APRESENTADOS PELA CORTE DE ORIGEM. JUSTA CAUSA NÃO RECONHECIDA PELA INSTÂNCIA ORDINÁRIA. AUSÊNCIA DE FUNDADA SUSPEITA. JURISPRUDÊNCIA DO STJ. ABSOLVIÇÃO QUE SE IMPÕE. Agravo regimental improvido.
   > (AgRg no AREsp n. 2.781.519/GO, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 9/6/2026, DJEN de 29/7/2026.)
 
-## 354. HC nº 1100530 / SP (STJ)
+## 720. HC nº 1100530 / SP (STJ)
 - Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 20/07/2026.
 - Crime / Tema: Tráfico de drogas · Associação para o tráfico
 - Resumo: O réu preso tem de ser intimado pessoalmente da sentença; anulada a intimação feita só ao defensor, com devolução do prazo da apelação. Ordem concedida de ofício.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1100530.pdf
 
-## 355. RHC nº 239931 / MG (STJ)
+## 721. RHC nº 239931 / MG (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 30/06/2026.
 - Crime / Tema: Organização criminosa · Corrupção passiva · Acesso da defesa às provas
 - Resumo: Mídias das interceptações disponibilizadas à defesa só depois de oferecida a resposta à acusação: ação penal anulada desde o recebimento da denúncia, com novo prazo para a resposta à vista do acervo integral.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-239931.pdf
 
-## 356. REsp nº 2197493 / RS (STJ)
+## 722. REsp nº 2197493 / RS (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/06/2026.
 - Crime / Tema: Abuso sexual infantojuvenil (ECA) · Prova digital · Acesso da defesa às provas
 - Resumo: Relatórios (reports) do NCMEC que deram origem à investigação de material de abuso sexual infantil não foram entregues à defesa. Sem acesso a essa fonte primária do relatório policial, os autos voltam à origem para juntada integral e reabertura do prazo defensivo. A confissão não supre a falta.
@@ -4384,7 +7615,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 5. A confissão do acusado não supre a ausência de disponibilização da fonte primária utilizada na elaboração do relatório policial, nem afasta a necessidade de elementos externos de corroboração independentes para sustentar condenação pelo art. 241-B do ECA.
   > (REsp n. 2.197.493/RS, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 16/6/2026, DJEN de 23/6/2026.)
 
-## 357. REsp nº 2163522 / RJ (STJ)
+## 723. REsp nº 2163522 / RJ (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 22/06/2026.
 - Crime / Tema: Crimes contra o sistema financeiro · Dosimetria · Confissão espontânea
 - Resumo: A atenuante da confissão espontânea (art. 65, III, d, do CP) incide sempre que o réu admite a autoria, ainda que de forma parcial, qualificada, retratada ou sem uso na sentença. Retorno para nova dosimetria; mantidos a condenação e o concurso material (Lei 7.492/86, caso Telexfree).
@@ -4393,7 +7624,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > RECURSO ESPECIAL E AGRAVO EM RECURSO ESPECIAL. DIREITO PENAL E PROCESSUAL PENAL. OPERAÇÃO ORION. CRIMES CONTRA O SISTEMA FINANCEIRO NACIONAL. CONTRA A ECONOMIA POPULAR. CRIMES DO ART. 16 E 4º, CAPUT, AMBOS DA LEI N. 7.492/1986. GESTÃO FRAUDULENTA. OPERAÇÃO DE INSTITUIÇÃO FINANCEIRA SEM AUTORIZAÇÃO. AGRAVO INTERPOSTO EM RAZÃO DA ADMISSIBILIDADE PARCIAL DO RECURSO ESPECIAL. NÃO CABIMENTO. APLICAÇÃO ANALÓGICA DAS SÚMULAS 292 E 528, AMBAS DO STF. NEGATIVA DE PRESTAÇÃO JURISDICIONAL AFASTADA. ENFRENTAMENTO ESPECÍFICO DAS TESES NA APELAÇÃO E NOS EMBARGOS DE DECLARAÇÃO. EMENDATIO LIBELLI SEM ALTERAÇÃO FÁTICA. CONCURSO MATERIAL MANTIDO. CONDUTAS AUTÔNOMAS E COMPATÍVEIS. ATIPICIDADE REJEITADA. NECESSIDADE DE REVOLVIMENTO PROBATÓRIO. SÚMULA 7/STJ. DOSIMETRIA. FUNDAMENTAÇÃO NA CULPABILIDADE E CONSEQUÊNCIAS. REEXAME FÁTICO VEDADO. SÚMULA 7/STJ. CONFISSÃO ESPONTÂNEA. RECONHECIMENTO DA ATENUANTE DIANTE DE ADMISSÃO PARCIAL OU QUALIFICADA. ENTENDIMENTO DO STJ. LIMITAÇÃO QUANDO A PENA-BASE ESTÁ NO MÍNIMO. SÚMULA 231/STJ. FUNDAMENTO AUTÔNOMO NÃO IMPUGNADO. SÚMULA 283/STF. RETORNO DOS AUTOS PARA NOVA DOSIMETRIA. Agravo em recurso especial não conhecido. Recurso especial parcialmente conhecido e, nessa extensão, provido, em parte, nos termos do dispositivo.
   > (REsp n. 2.163.522/RJ, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 17/6/2026, DJEN de 22/6/2026.)
 
-## 358. AgRg no AREsp nº 2985235 / MT (STJ)
+## 724. AgRg no AREsp nº 2985235 / MT (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/06/2026.
 - Crime / Tema: Associação criminosa · Quebra da cadeia de custódia · Prova digital
 - Resumo: Relatórios técnicos sobre os celulares não bastam quando o acórdão não responde às impugnações da defesa sobre quem extraiu os dados, por qual método, em que data, se a extração foi integral e se a análise partiu dos aparelhos ou de um HD externo. Cabe ao Estado provar integridade, autenticidade e rastreabilidade da prova digital. Acórdão anulado para novo julgamento (Operação Capistrum).
@@ -4425,7 +7656,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. A insuficiência de fundamentação quanto à cadeia de custódia da prova digital impõe a anulação do acórdão recorrido para novo julgamento pela instância de origem.
   > (AgRg no AREsp n. 2.985.235/MT, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 9/6/2026, DJEN de 16/6/2026.)
 
-## 359. EDcl no AgRg no HC nº 1060880 / AM (STJ)
+## 725. EDcl no AgRg no HC nº 1060880 / AM (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 15/06/2026.
 - Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
 - Resumo: Denúncia anônima sobre furto pretérito e "diligências preliminares" genéricas, sem monitoramento nem movimentação típica, não são fundadas razões para entrar no domicílio. O consentimento do morador precisa de registro escrito ou audiovisual. Provas ilícitas e absolvição mantidas; embargos do MP rejeitados.
@@ -4452,7 +7683,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. A absolvição é devida quando inexistem provas válidas e independentes aptas a sustentar a condenação (CPP, art. 386, VII).
   > (EDcl no AgRg no HC n. 1.060.880/AM, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 9/6/2026, DJEN de 15/6/2026.)
 
-## 360. AgRg no HC nº 1050683 / SP (STJ)
+## 726. AgRg no HC nº 1050683 / SP (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 10/06/2026.
 - Crime / Tema: Tráfico de drogas · Prova digital
 - Resumo: Sem apreensão de droga e sem laudo toxicológico definitivo, não há materialidade do tráfico (EREsp 1.544.057/RJ). Mensagens extraídas do celular e depoimentos policiais não suprem a falta. Absolvição mantida, com extensão ao corréu; agravo do MPF desprovido.
@@ -4478,13 +7709,13 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 3. Reconhecida a ausência de materialidade, deve ser mantida a absolvição, ficando prejudicadas questões acessórias.
   > (AgRg no HC n. 1.050.683/SP, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 3/6/2026, DJEN de 10/6/2026.)
 
-## 361. HC nº 1088218 / SP (STJ)
+## 727. HC nº 1088218 / SP (STJ)
 - Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 03/06/2026.
 - Crime / Tema: Violência doméstica · Perseguição · Ameaça · Prisão e medidas cautelares
 - Resumo: A preventiva decretada só pelo descumprimento de medida protetiva perde o fundamento quando o próprio MP arquiva o inquérito desse descumprimento por atipicidade (encontro fortuito, sem dolo). Sem fato novo e contemporâneo, a condição de foragido não basta para mantê-la, e as medidas protetivas vigentes já resguardam a vítima. Preventiva revogada, facultadas as cautelares do art. 319 do CPP.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1088218.pdf
 
-## 362. AgRg no RHC nº 235625 / SP (STJ)
+## 728. AgRg no RHC nº 235625 / SP (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 01/06/2026.
 - Crime / Tema: Violência doméstica · Quebra da cadeia de custódia · Prova digital
 - Resumo: A cadeia de custódia da prova digital não é formalismo. Não houve laudo de extração, indicação de como os vídeos chegaram à polícia, hash nem registro do percurso, e a defesa só viu uma regravação da tela do sistema: a integridade não está demonstrada. Presunção de idoneidade e fé pública da servidora não suprem a falta, e não se pode exigir da defesa a prova da adulteração (prova diabólica). A questão é objetiva e cabe em HC. Vídeos inadmissíveis, ressalvada perícia nos originais. Agravo do MP desprovido.
@@ -4501,7 +7732,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 8. Agravo regimental não provido.
   > (AgRg no RHC n. 235.625/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 27/5/2026, DJEN de 1/6/2026.)
 
-## 363. EDcl no AgRg no AREsp nº 2410587 / AP (STJ)
+## 729. EDcl no AgRg no AREsp nº 2410587 / AP (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/05/2026.
 - Crime / Tema: Roubo · Reconhecimento de pessoa
 - Resumo: Embargos acolhidos para suprir omissão sobre ilegalidade flagrante: reconhecimento por foto na delegacia sem o art. 226 do CPP, confirmado só pela vítima em juízo e sem outra prova independente (Tema 1.258/STJ). HC de ofício: réu absolvido do roubo, com extensão aos corréus (art. 580 do CPP).
@@ -4511,7 +7742,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > Embargos de declaração acolhidos. Ordem concedida de ofício com extensão aos demais réus.
   > (EDcl no AgRg no AREsp n. 2.410.587/AP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/5/2026, DJEN de 18/5/2026.)
 
-## 364. HC nº 1024858 / AP (STJ)
+## 730. HC nº 1024858 / AP (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 13/05/2026.
 - Crime / Tema: Crimes ambientais · ANPP · Justa causa
 - Resumo: Sem oferta do ANPP nem recusa fundamentada do MP, o processo é nulo desde a denúncia. Ordem concedida.
@@ -4524,7 +7755,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. Ordem concedida para anular o processo desde o oferecimento da denúncia.
   > (HC n. 1.024.858/AP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 6/5/2026, DJEN de 13/5/2026.)
 
-## 365. AgRg no AREsp nº 2786040 / GO (STJ)
+## 731. AgRg no AREsp nº 2786040 / GO (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 13/05/2026.
 - Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio · Fundada suspeita
 - Resumo: A afirmação de corréus presos em flagrante de que compraram a droga na casa do acusado, sem confirmação por nenhum outro elemento, não é fundada razão para entrar sem mandado. O Estado não provou o consentimento do morador. Provas nulas e réu absolvido; a busca veicular dos corréus foi considerada válida.
@@ -4546,7 +7777,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > Tese de julgamento [na ementa oficial a tese saiu em branco; texto extraído do voto do relator, que reproduz a decisão monocrática, em que o réu era o agravante]: "os policiais se deslocaram até a residência do agravante porque foram informados pelos ocupantes do veículo de que a droga foi adquirida com aquele. Entretanto, nota-se que este fato não foi confirmado previamente por nenhum elemento probatório, mas somente sustentado na narrativa dos corréus. Destarte, a medida deveria ser precedida de mandado judicial, com melhor esclarecimento do vínculo do agravante com a venda das drogas aos corréus." […] "o ônus para comprovar o suposto consentimento do morador para a entrada dos policiais no imóvel é do Estado que o alega."
   > (AgRg no AREsp n. 2.786.040/GO, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 5/5/2026, DJEN de 13/5/2026.)
 
-## 366. AgRg no AgRg no HC nº 1041340 / RS (STJ)
+## 732. AgRg no AgRg no HC nº 1041340 / RS (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/04/2026.
 - Crime / Tema: Tráfico de drogas · Associação para o tráfico · Quebra da cadeia de custódia · Prova digital · Acesso da defesa às provas
 - Resumo: Havendo requerimento, a defesa deve poder examinar, no órgão oficial e com perito, a cópia forense integral das extrações (UFD, UFDX e UFDR) e a documentação técnica; relatórios em PDF e áudios selecionados não bastam, sobretudo diante de alegação concreta de manipulação (art. 158-A, § 6º, do CPP). Agravo do MP improvido; preliminares a reexaminar na origem.
@@ -4572,13 +7803,13 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 3. A ausência de obrigatoriedade de transcrição integral de áudios não dispensa o Estado de franquear à defesa o acesso integral ao material probatório digital subjacente, sobretudo diante de alegações específicas de manipulação ou edição da prova.
   > (AgRg no AgRg no HC n. 1.041.340/RS, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 15/4/2026, DJEN de 23/4/2026.)
 
-## 367. REsp nº 2223655 / RS (STJ)
+## 733. REsp nº 2223655 / RS (STJ)
 - Decisão monocrática. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 14/04/2026.
 - Crime / Tema: Infanticídio · Pronúncia
 - Resumo: Desclassificação para infanticídio (art. 123 do CP) na pronúncia mantida: laudo psicológico e prova testemunhal prevaleceram sobre o laudo do incidente de insanidade. REsp do MP não conhecido (Súmula 126).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2223655.pdf
 
-## 368. AgRg no HC nº 1079684 / MG (STJ)
+## 734. AgRg no HC nº 1079684 / MG (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 14/04/2026.
 - Crime / Tema: Associação criminosa · Crimes contra a Administração Pública · Lavagem de dinheiro · Quebra de sigilo · Busca e apreensão
 - Resumo: Acesso a dados telemáticos armazenados (dados estáticos) não exige prazo, como a interceptação exige, mas precisa guardar pertinência temática e temporal com os fatos investigados. A investigação de fatos de 2009 a 2015 não autoriza vasculhar dados anteriores ou posteriores, o que seria pescaria probatória. Busca e apreensão mantida, com recorte temporal.
@@ -4594,7 +7825,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 3. Agravo regimental a que se dá parcial provimento, para acolher o pedido subsidiário e, de ofício, delimitar as medidas invasivas ao período dos fatos investigados (2009-2015).
   > (AgRg no HC n. 1.079.684/MG, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 7/4/2026, DJEN de 14/4/2026.)
 
-## 369. AREsp nº 3126435 / MT (STJ)
+## 735. AREsp nº 3126435 / MT (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 13/04/2026.
 - Crime / Tema: Crimes contra a honra · Ameaça · Perseguição · Violência psicológica contra a mulher · Prova digital · Quebra da cadeia de custódia
 - Resumo: Prints unilaterais de conversa, sem perícia nem rastreabilidade, são inadmissíveis como prova. Acórdão anulado para novo julgamento.
@@ -4624,7 +7855,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 3. Depoimento isolado da vítima, desacompanhado de outros elementos probatórios idôneos, e confissão extrajudicial não reproduzida em juízo não constituem suporte suficiente para afastar a dúvida razoável e infirmar absolvição fundada no art. 386, VII, do CPP.
   > (AREsp n. 3.126.435/MT, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 7/4/2026, DJEN de 13/4/2026.)
 
-## 370. AgRg no RHC nº 228842 / MS (STJ)
+## 736. AgRg no RHC nº 228842 / MS (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 17/03/2026.
 - Crime / Tema: Organização criminosa · Crimes contra a Administração Pública · Prisão e medidas cautelares
 - Resumo: Participar de organização criminosa não torna a preventiva obrigatória, nem após a Lei 15.272/2025 (art. 312, § 3º, II, do CPP): sem fato concreto de risco à instrução, cautelares alternativas bastam para crimes ligados à função pública. Preventiva substituída, com extensão aos corréus (art. 580 do CPP); agravo do MP desprovido.
@@ -4654,7 +7885,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 2. A substituição da prisão preventiva por medidas cautelares alternativas é possível quando estas se mostram suficientes para preservar a ordem pública e evitar a reiteração delitiva.
   > (AgRg no RHC n. 228.842/MS, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 11/3/2026, DJEN de 17/3/2026.)
 
-## 371. HC nº 1048611 / RS (STJ)
+## 737. HC nº 1048611 / RS (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 17/03/2026.
 - Crime / Tema: Execução penal
 - Resumo: A remição pelo trabalho pode ser comprovada por prova testemunhal idônea, mesmo de outros presos, sobretudo quando o Estado falhou em registrar o trabalho (art. 126 da LEP). Proibir de antemão essa prova é ilegal. Ordem concedida para o juízo da execução reanalisar a remição.
@@ -4679,7 +7910,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 2. A participação do Ministério Público e da administração carcerária na produção probatória pode assegurar a idoneidade da prova testemunhal para fins de remição pelo trabalho.
   > (HC n. 1.048.611/RS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 11/3/2026, DJEN de 17/3/2026.)
 
-## 372. AgRg no REsp nº 2237192 / RJ (STJ)
+## 738. AgRg no REsp nº 2237192 / RJ (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 16/03/2026.
 - Crime / Tema: Manipulação de mercado · Imparcialidade do juiz
 - Resumo: Suspeição de juiz acionista da empresa ligada à investigação (manipulação de mercado): a parcialidade é aferível objetivamente, e o prejuízo decorre dela. Mantida a anulação de todos os atos do magistrado.
@@ -4693,7 +7924,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 3. Agravo regimental a que se nega provimento.
   > (AgRg no REsp n. 2.237.192/RJ, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 11/3/2026, DJEN de 16/3/2026.)
 
-## 373. AgRg no HC nº 1017481 / RN (STJ)
+## 739. AgRg no HC nº 1017481 / RN (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 12/03/2026.
 - Crime / Tema: Tráfico de drogas · Prova digital · Fundada suspeita · Cabimento do HC
 - Resumo: O acesso da polícia às conversas do celular do corréu sem autorização judicial é ilícito. Essa prova e as dela derivadas devem ser desentranhadas, cabendo ao juízo verificar se há prova independente que sustente a condenação. A busca pessoal, feita com fundada suspeita, foi considerada válida (art. 244 do CPP).
@@ -4719,7 +7950,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 3. Provas obtidas de forma ilícita, em violação ao direito constitucional de proteção à intimidade e ao sigilo das comunicações, bem como todas as provas delas derivadas, devem ser desentranhadas dos autos.
   > (AgRg no HC n. 1.017.481/RN, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 4/3/2026, DJEN de 12/3/2026.)
 
-## 374. RHC nº 223931 / PE (STJ)
+## 740. RHC nº 223931 / PE (STJ)
 - Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 11/03/2026.
 - Crime / Tema: Tráfico de drogas · Associação para o tráfico · Inépcia da denúncia
 - Resumo: Denúncia inepta: imputar genericamente tráfico e associação para o tráfico, sem descrever a coordenação, a divisão de tarefas ou o vínculo estável entre os réus, viola o art. 41 do CPP. Registros policiais antigos e apreensões sem data, local e circunstâncias não suprem a falta. Ação penal trancada, com extensão aos corréus (art. 580 do CPP).
@@ -4733,7 +7964,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 5. Recurso em habeas corpus provido, para determinar o trancamento da ação penal em relação ao recorrente, com extensão de efeitos aos corréus.
   > (RHC n. 223.931/PE, relator Ministro Og Fernandes, Sexta Turma, julgado em 3/3/2026, DJEN de 11/3/2026.)
 
-## 375. APn nº 927 / DF (STJ)
+## 741. APn nº 927 / DF (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Isabel Gallotti. Corte Especial. Publicado em 10/03/2026.
 - Crime / Tema: Lavagem de dinheiro · Prescrição
 - Resumo: A lavagem é crime autônomo: pode ser julgada antes do crime antecedente (corrupção e organização criminosa), bastando prova da infração antecedente, ainda que prescrita (art. 2º, II e § 1º, da Lei 9.613/1998). Na modalidade "ocultar", é permanente, e a prescrição corre da descoberta dos valores. A majorante do art. 1º, § 4º, só incide se a própria lavagem for praticada por organização criminosa. O dano moral coletivo exige ação própria. Conselheiro do TCE-RJ condenado a 13 anos e a esposa a 3 anos e 8 meses, com absolvições parciais. Vencidos quatro ministros, entre eles o revisor, que absolviam os réus.
@@ -4759,7 +7990,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 17. Ação penal julgada procedente em parte, porque: (a) absolvida a corré quanto às imputações do conjunto de fatos 1; (b) afastada a continuidade delitiva alegada quanto ao conjunto de fatos 2, beneficiando ambos os réus; (c) absolvidos ambos os réus quanto às imputações do conjunto de fatos 3.
   > (APn n. 927/DF, relatora Ministra Maria Isabel Gallotti, Corte Especial, julgado em 4/2/2026, DJEN de 10/3/2026.)
 
-## 376. REsp nº 2194002 / MS (STJ)
+## 742. REsp nº 2194002 / MS (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 04/03/2026.
 - Crime / Tema: Contrabando · Continuidade delitiva
 - Resumo: Intervalo de mais de 30 dias entre os crimes não afasta, por si, a continuidade delitiva: reconhecida entre ciclos de contrabando com o mesmo modo de agir. REsp do MPF desprovido.
@@ -4785,7 +8016,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 2. A jurisprudência do Superior Tribunal de Justiça admite, de maneira excepcional, a flexibilização do interstício temporal máximo de 30 dias entre as condutas criminosas para fins de reconhecimento da continuidade delitiva, considerando as peculiaridades do caso concreto.
   > (REsp n. 2.194.002/MS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 25/2/2026, DJEN de 4/3/2026.)
 
-## 377. AgRg no HC nº 1014212 / ES (STJ)
+## 743. AgRg no HC nº 1014212 / ES (STJ)
 - Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 20/02/2026.
 - Crime / Tema: Homicídio qualificado · Associação criminosa · Prova digital · Quebra da cadeia de custódia · Prisão e medidas cautelares
 - Resumo: Dúvida razoável sobre a integridade da prova digital exige perícia oficial; preventiva substituída por cautelares enquanto a prova é verificada. Agravo parcialmente provido.
@@ -4811,7 +8042,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 2. Quando os principais elementos probatórios de autoria consistem em dados digitais cuja fidedignidade necessita de confirmação mediante exame pericial, a proporcionalidade recomenda a substituição da prisão preventiva por medidas cautelares diversas até a conclusão da diligência técnica.
   > (AgRg no HC n. 1.014.212/ES, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 10/2/2026, DJEN de 20/2/2026.)
 
-## 378. AgRg no AREsp nº 2583516 / TO (STJ)
+## 744. AgRg no AREsp nº 2583516 / TO (STJ)
 - Decisão colegiada. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 12/02/2026.
 - Crime / Tema: Lavagem de dinheiro
 - Resumo: Mantida absolvição por lavagem de dinheiro: depósito fracionado em conta própria/terceiros, sem dolo específico de ocultar/dissimular origem ilícita nem nexo causal com o crime antecedente, não configura o delito. Reexame vedado pelas Súmulas 7 e 83/STJ.
@@ -4838,25 +8069,25 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. A Súmula 83 do STJ é aplicável quando o acórdão recorrido está em consonância com a jurisprudência consolidada do Superior Tribunal de Justiça.
   > (AgRg no AREsp n. 2.583.516/TO, relator Ministro Messod Azulay Neto, Quinta Turma, julgado em 3/2/2026, DJEN de 12/2/2026.)
 
-## 379. RHC nº 226065 / PA (STJ)
+## 745. RHC nº 226065 / PA (STJ)
 - Decisão monocrática. Relator: Min. Antonio Saldanha Palheiro. Sexta Turma. Publicado em 05/02/2026.
 - Crime / Tema: Homicídio · Tribunal do Júri · Acesso da defesa às provas
 - Resumo: Provas das medidas cautelares sigilosas (interceptações, quebras de sigilo e buscas) acessadas só tardiamente: anulados os atos desde a citação, com reabertura do prazo da resposta à acusação e acesso integral aos apensos antes de qualquer novo ato.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-226065.pdf
 
-## 380. ARE nº 1.585.074 / SP — sob segredo de justiça (STF)
+## 746. ARE nº 1.585.074 / SP — sob segredo de justiça (STF)
 - Decisão monocrática. Relator: Min. Edson Fachin (Presidente). Publicado em 02/02/2026.
 - Crime / Tema: Dosimetria
 - Resumo: Devolução do processo ao fluxo regular após pacificação do Tema 150/STF (RE 593818): maus antecedentes não prescrevem em 5 anos como a reincidência, mas o julgador pode deixar de valorá-los se irrelevantes ou muito distantes no tempo.
 - Ver andamento no STF: https://portal.stf.jus.br/processos/detalhe.asp?incidente=7467927
 
-## 381. HC nº 1047527 / TO (STJ)
+## 747. HC nº 1047527 / TO (STJ)
 - Decisão monocrática. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 22/12/2025.
 - Crime / Tema: Organização criminosa · Peculato · Quebra de sigilo · Acesso da defesa às provas
 - Resumo: Sem acesso à totalidade das provas que embasaram a denúncia (dados bancários da quebra de sigilo e conteúdo dos aparelhos), a defesa não pode responder à acusação. Anulados os atos a partir da resposta, com novo prazo.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1047527.pdf
 
-## 382. AREsp nº 2967413 / RS (STJ)
+## 748. AREsp nº 2967413 / RS (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/12/2025.
 - Crime / Tema: Organização criminosa · Quebra da cadeia de custódia · Prova digital
 - Resumo: A cadeia de custódia condiciona a confiabilidade da prova digital. Prints de aplicativo extraídos do celular de um corréu exigem documentação verificável da coleta e preservação, e o ônus de provar integridade e autenticidade é da acusação. O acórdão que só disse que a defesa não provou prejuízo inverteu esse ônus e foi anulado para novo julgamento.
@@ -4885,7 +8116,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. A ausência, no acórdão de apelação, de fundamentação específica sobre a forma de obtenção e preservação de capturas de tela utilizadas como prova central em condenação penal enseja a anulação do julgamento e a devolução dos autos ao Tribunal de origem para novo exame, com motivação expressa à luz dos arts. 157, § 1º, 158 e 158-A a 158-F do CPP.
   > (AREsp n. 2.967.413/RS, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 9/12/2025, DJEN de 16/12/2025.)
 
-## 383. REsp nº 2166900 / SP (STJ)
+## 749. REsp nº 2166900 / SP (STJ)
 - Decisão colegiada. Relator: Min. Og Fernandes. Terceira Seção. Publicado em 18/11/2025.
 - **Resultado desfavorável à defesa:** Recurso desprovido (vale pela tese)
 - Crime / Tema: Execução penal · Tema repetitivo
@@ -4908,7 +8139,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > Tese de julgamento e de solução do Tema n. 1.347 do STJ: "A regressão cautelar de regime prisional é medida de caráter provisório e está autorizada pelo poder geral de cautela do juízo da execução, podendo ser aplicada, mediante fundamentação idônea, até a apuração definitiva da falta."
   > (REsp n. 2.166.900/SP, relator Ministro Og Fernandes, Terceira Seção, julgado em 12/11/2025, DJEN de 18/11/2025.)
 
-## 384. REsp nº 2167128 / RJ (STJ)
+## 750. REsp nº 2167128 / RJ (STJ)
 - Decisão colegiada. Relator: Min. Og Fernandes. Terceira Seção. Publicado em 18/11/2025.
 - **Resultado desfavorável à defesa:** Recurso do MP provido (vale pela tese)
 - Crime / Tema: Execução penal · Tema repetitivo
@@ -4931,7 +8162,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > Tese de julgamento e de solução do Tema n. 1.347 do STJ: "A regressão cautelar de regime prisional é medida de caráter provisório e está autorizada pelo poder geral de cautela do juízo da execução, podendo ser aplicada, mediante fundamentação idônea, até a apuração definitiva da falta."
   > (REsp n. 2.167.128/RJ, relator Ministro Og Fernandes, Terceira Seção, julgado em 12/11/2025, DJEN de 18/11/2025.)
 
-## 385. AgRg no HC nº 1004144 / SP (STJ)
+## 751. AgRg no HC nº 1004144 / SP (STJ)
 - Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 30/10/2025.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
 - Resumo: Quantidade e natureza da droga, falta de prova de trabalho lícito e apreensão em ponto de tráfico não afastam, cada uma sozinha, o tráfico privilegiado. Usar a quantidade para elevar a pena-base e para negar a minorante é bis in idem. Ordem de ofício mantida; agravo do MP desprovido.
@@ -4958,7 +8189,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. A utilização da quantidade e da natureza das drogas para exasperar a pena-base e para afastar a minorante do art. 33, § 4º, da Lei nº 11.343/2006 configura indevido bis in idem.
   > (AgRg no HC n. 1.004.144/SP, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 22/10/2025, DJEN de 30/10/2025.)
 
-## 386. AgRg no REsp nº 2217162 / SC (STJ)
+## 752. AgRg no REsp nº 2217162 / SC (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 29/10/2025.
 - **Resultado desfavorável à defesa:** Agravo desprovido (vale pela tese)
 - Crime / Tema: Execução penal
@@ -4974,31 +8205,31 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 6. Agravo regimental não provido.
   > (AgRg no REsp n. 2.217.162/SC, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 22/10/2025, DJEN de 29/10/2025.)
 
-## 387. AREsp nº 3045207 / MT (STJ)
+## 753. AREsp nº 3045207 / MT (STJ)
 - Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 23/10/2025.
 - Crime / Tema: Homicídio qualificado · Ameaça · Violência doméstica · Tribunal do Júri
 - Resumo: Tentativa exige o início da execução do núcleo do tipo (teoria objetivo-formal). O réu foi armado ao local com intenção de matar, mas foi impedido de se aproximar da vítima: houve só atos preparatórios. Mantida a desclassificação para ameaça no âmbito doméstico (art. 419 do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3045207.pdf
 
-## 388. AREsp nº 2968442 / ES (STJ)
+## 754. AREsp nº 2968442 / ES (STJ)
 - Decisão monocrática. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 15/10/2025.
 - Crime / Tema: Infanticídio · Tribunal do Júri
 - Resumo: Anulação do Júri mantida, para novo julgamento com quesito de infanticídio. Fato ocorrido imediatamente após o parto faz presumir o estado puerperal, e cabe à acusação afastá-lo (perda de uma chance probatória, art. 156 do CPP). Relatório médico feito mais de 2 meses depois não retrata o puerpério imediato.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2968442.pdf
 
-## 389. REsp nº 2231330 / MG (STJ)
+## 755. REsp nº 2231330 / MG (STJ)
 - Decisão monocrática. Relator: Min. Antonio Saldanha Palheiro. Sexta Turma. Publicado em 29/09/2025.
 - Crime / Tema: Infanticídio · Pronúncia
 - Resumo: Desclassificação para infanticídio já na pronúncia mantida: asfixia durante ou logo após o parto, sob forte alteração psicofísica, com a prova convergindo para essa única versão.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2231330.pdf
 
-## 390. AREsp nº 2605530 / RS (STJ)
+## 756. AREsp nº 2605530 / RS (STJ)
 - Decisão monocrática. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 25/09/2025.
 - Crime / Tema: RIF
 - Resumo: A polícia não pode pedir RIF diretamente ao COAF sem autorização judicial: o Tema 990/STF cobre só o envio espontâneo pelo COAF, e a encomenda é pescaria probatória que viola a reserva de jurisdição. AREsp do MP desprovido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2605530.pdf
 
-## 391. ARE nº 1.042.075 / RJ (STF)
+## 757. ARE nº 1.042.075 / RJ (STF)
 - Decisão colegiada (repercussão geral). Relator: Min. Dias Toffoli. Plenário. Publicado em 24/09/2025.
 - **Resultado desfavorável à defesa:** Recurso do MP provido (vale pela tese)
 - Crime / Tema: Roubo · Prova digital · Quebra de sigilo · Repercussão geral
@@ -5022,7 +8253,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 9. Recurso extraordinário com agravo ao qual se dá provimento para se reconhecer a licitude da prova e se restabelecer a sentença condenatória proferida em primeiro grau de jurisdição, fixando-se a seguinte tese de repercussão geral: “1. A mera apreensão de aparelho celular, nos termos do art. 6º do CPP ou em flagrante delito, não está sujeita à reserva de jurisdição. Contudo, o acesso aos dados nele contidos deve observar as seguintes condicionantes: 1.1 Nas hipóteses de encontro fortuito de aparelho celular, o acesso aos respectivos dados para o fim exclusivo de se esclarecer a autoria do fato supostamente criminoso, ou quem seja o proprietário do aparelho, não depende de consentimento ou de prévia decisão judicial, desde que justificada posteriormente a adoção da medida. 1.2 No caso de aparelho celular apreendido por ocasião de prisão em flagrante, o acesso aos respectivos dados está condicionado ao consentimento expresso e livre do titular dos dados ou de prévia decisão judicial (cf. art. 7º, inciso III, e art. 10, § 2º, da Lei nº 12.965/14) que justifique, com base em elementos concretos, a proporcionalidade da medida e delimite sua abrangência à luz dos direitos fundamentais à intimidade, à privacidade, à proteção dos dados pessoais e à autodeterminação informacional, inclusive nos meios digitais (art. 5º, incisos X e LXXIX, da CRFB/88). Nesses casos, a celeridade se impõe, devendo a autoridade policial atuar com a maior rapidez e eficiência possível e o Poder Judiciário conferir tramitação e apreciação prioritárias aos pedidos dessa natureza, inclusive em regime de plantão. 2. A autoridade policial poderá adotar as providências necessárias para a preservação dos dados e metadados contidos no aparelho celular apreendido antes da autorização judicial, justificando posteriormente a adoção da medida. 3. As teses acima enunciadas só produzirão efeitos prospectivos, ressalvados os pedidos eventualmente formulados pelas defesas até a data do encerramento do presente julgamento".
   > (STF, ARE n. 1.042.075/RJ, relator Ministro Dias Toffoli, Tribunal Pleno, julgado em 25/6/2025, DJe de 24/9/2025.)
 
-## 392. AgRg no HC nº 986940 / RS (STJ)
+## 758. AgRg no HC nº 986940 / RS (STJ)
 - Decisão colegiada. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 22/09/2025.
 - Crime / Tema: Lavagem de dinheiro · Inépcia da denúncia
 - Resumo: É inepta a denúncia que só diz que o dono de revenda lavou dinheiro vendendo veículos, sem descrever o vínculo com a ocultação (arts. 41 e 395, I, do CPP). Agravo do MP desprovido; ação trancada quanto a ele.
@@ -5046,7 +8277,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 3. A mera venda de bens, por si só, não caracteriza a participação do vendedor como coautor do crime de lavagem de capitais, sendo necessário o detalhamento do liame entre sua conduta e os atos de ocultação ou dissimulação de bens e valores.
   > (AgRg no HC n. 986.940/RS, relator Ministro Messod Azulay Neto, Quinta Turma, julgado em 16/9/2025, DJEN de 22/9/2025.)
 
-## 393. REsp nº 2001973 / RS (STJ)
+## 759. REsp nº 2001973 / RS (STJ)
 - Decisão colegiada. Relator: Min. Og Fernandes. Terceira Seção. Publicado em 16/09/2025.
 - Crime / Tema: Descaminho · Confissão espontânea · Dosimetria · Tema repetitivo
 - Resumo: Tema 1.194/STJ e revisão da Súmula 545/STJ: na redação de 2015, a confissão só atenuava a pena quando usada para formar o convencimento do julgador; na nova, de 2025, atenua (art. 65, III, d, do CP) independentemente disso, mesmo com outras provas, salvo retratação que não tenha servido à apuração dos fatos. Confissão parcial ou qualificada atenua em menor proporção e não prepondera sobre agravantes. Efeitos prejudiciais só para fatos posteriores ao acórdão. REsp da defesa parcialmente provido.
@@ -5070,7 +8301,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 2. A atenuação deve ser aplicada em menor proporção e não poderá ser considerada preponderante no concurso com agravantes quando o fato confessado for tipificado com menor pena ou caracterizar circunstância excludente da tipicidade, da ilicitude ou da culpabilidade.
   > (REsp n. 2.001.973/RS, relator Ministro Og Fernandes, Terceira Seção, julgado em 10/9/2025, DJEN de 16/9/2025.)
 
-## 394. AgRg no REsp nº 2206947 / PR (STJ)
+## 760. AgRg no REsp nº 2206947 / PR (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 01/09/2025.
 - Crime / Tema: Infanticídio · Homicídio · Pronúncia
 - Resumo: Desclassificação para homicídio culposo mantida: o estado puerperal ficou provado, mas não o dolo (demora de cerca de 3 horas para levar o bebê ao hospital). Não existe infanticídio culposo (art. 18, parágrafo único, do CP), e o dolo deve ser examinado já na pronúncia. Rever isso esbarra na Súmula 7.
@@ -5090,25 +8321,25 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > Tese de julgamento: "1. É inviável o reexame de fatos e provas em recurso especial".
   > (AgRg no REsp n. 2.206.947/PR, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 27/8/2025, DJEN de 1/9/2025.)
 
-## 395. REsp nº 2195682 / SP (STJ)
+## 761. REsp nº 2195682 / SP (STJ)
 - Decisão monocrática. Relator: Min. Otávio de Almeida Toledo (Des. convocado do TJSP). Sexta Turma. Publicado em 29/08/2025.
 - Crime / Tema: Lavagem de dinheiro · RIF
 - Resumo: RIFs enviados pelo COAF a pedido da polícia, sem autorização judicial, são nulos e devem sair dos autos com as provas deles derivadas; o juiz deve reavaliar o sequestro de bens à luz do que restar. REsp da defesa parcialmente provido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2195682.pdf
 
-## 396. RHC nº 221603 / RS (STJ)
+## 762. RHC nº 221603 / RS (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 26/08/2025.
 - Crime / Tema: RIF
 - Resumo: O Tema 990/STF não autoriza a requisição direta de dados financeiros pela polícia sem ordem judicial. RIF pedido pela autoridade policial em verificação preliminar declarado ilícito e desentranhado, com as provas derivadas (TRF4).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-221603.pdf
 
-## 397. RHC nº 153706 / RS (STJ)
+## 763. RHC nº 153706 / RS (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 25/07/2025.
 - Crime / Tema: Crimes contra o sistema financeiro · Lavagem de dinheiro · Organização criminosa · Acesso da defesa às provas
 - Resumo: Relatório complementar da PF com novos elementos, juntado depois da resposta à acusação, exige restituir o prazo da resposta, com acesso integral aos elementos que o embasaram; reinquirir as testemunhas não basta.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-153706.pdf
 
-## 398. ApCrim nº 0803817-76.2023.8.19.0083 (TJRJ)
+## 764. ApCrim nº 0803817-76.2023.8.19.0083 (TJRJ)
 - Decisão colegiada. Relator: Des. Joaquim Domingos de Almeida Neto. 7ª Câmara Criminal. Publicado em 30/06/2025.
 - Crime / Tema: Posse ilegal de arma de fogo · Inviolabilidade de domicílio
 - Resumo: Denúncia anônima, sem investigação prévia nem indício concreto de crime dentro da casa, não autoriza o ingresso sem mandado, mesmo em crime permanente: a diligência foi exploratória. Provas ilícitas e réu absolvido (art. 386, II, do CPP) da posse de arma de fogo com numeração suprimida (art. 16, § 1º, IV, da Lei 10.826/2003).
@@ -5131,7 +8362,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 10. PROVIMENTO DO RECURSO. ABSOLVIÇÃO.
   > (TJRJ, Apelação Criminal n. 0803817-76.2023.8.19.0083, relator Desembargador Joaquim Domingos de Almeida Neto, 7ª Câmara Criminal, julgado em 26/6/2025, publicado em 30/6/2025.)
 
-## 399. REsp nº 1953602 / SP (STJ)
+## 765. REsp nº 1953602 / SP (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Terceira Seção. Publicado em 30/06/2025.
 - Crime / Tema: Roubo · Tema repetitivo · Reconhecimento de pessoa
 - Resumo: Tema 1.258/STJ — O art. 226 do CPP é de observância obrigatória, no inquérito e em juízo. O reconhecimento de pessoa feito sem essas formalidades é inválido: não sustenta condenação, preventiva, recebimento de denúncia ou pronúncia e, por ser prova irrepetível, não se corrige refazendo o ato. A autoria só pode vir de provas independentes.
@@ -5151,7 +8382,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 11. Recurso especial provido, para absolver o réu.
   > (REsp n. 1.953.602/SP, relator Ministro Reynaldo Soares da Fonseca, Terceira Seção, julgado em 11/6/2025, DJEN de 30/6/2025.)
 
-## 400. AgRg no REsp nº 2132630 / RS (STJ)
+## 766. AgRg no REsp nº 2132630 / RS (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 26/06/2025.
 - Crime / Tema: Infanticídio · Tribunal do Júri
 - Resumo: Desclassificação para infanticídio tentado mantida: a prova indicava que a mãe agiu sob a influência do estado puerperal (parto sozinha no banheiro de um ônibus, gravidez oculta, sem pré-natal), e rever isso esbarra na Súmula 7. O in dubio pro societate não tem amparo legal. A decisão monocrática anterior transcreve o TJRS: o estado puerperal é perturbação sutil e transitória, e laudo feito meses depois não o afasta.
@@ -5164,13 +8395,13 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 3. Agravo regimental desprovido.
   > (AgRg no REsp n. 2.132.630/RS, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/6/2025, DJEN de 26/6/2025.)
 
-## 401. RHC nº 213637 / BA (STJ)
+## 767. RHC nº 213637 / BA (STJ)
 - Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 26/06/2025.
 - Crime / Tema: Organização criminosa · Lavagem de dinheiro · RIF
 - Resumo: Relatório de Inteligência Financeira (RIF) solicitado diretamente pela polícia ao COAF, sem autorização judicial, é nulo, assim como as provas dele derivadas.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-213637.pdf
 
-## 402. AgRg no REsp nº 2173273 / MG (STJ)
+## 768. AgRg no REsp nº 2173273 / MG (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 16/06/2025.
 - Crime / Tema: Tráfico de drogas · Fundada suspeita · Inviolabilidade de domicílio
 - Resumo: Ingresso em domicílio ilícito: denúncia anônima e nervosismo não são fundadas razões, e o consentimento do morador não foi comprovado. Absolvição mantida (tráfico).
@@ -5184,13 +8415,13 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 5. Agravo regimental não provido.
   > (AgRg no REsp n. 2.173.273/MG, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 11/6/2025, DJEN de 16/6/2025.)
 
-## 403. Rcl nº 80.133 / PR (STF)
+## 769. Rcl nº 80.133 / PR (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 05/06/2025.
 - Crime / Tema: Prova digital · Acesso da defesa às provas
 - Resumo: Súmula Vinculante 14: a defesa tem direito a todo o material extraído dos aparelhos periciados, sem filtragem prévia do perito, do MP ou do juiz; só a defesa decide o que lhe é útil. Acesso integral em 5 dias e audiências suspensas até a análise.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-80133.pdf
 
-## 404. AREsp nº 2895381 / RJ (STJ)
+## 770. AREsp nº 2895381 / RJ (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 28/05/2025.
 - Crime / Tema: Infanticídio · Pronúncia · Testemunho indireto
 - Resumo: A pronúncia por infanticídio não pode se apoiar só em elementos do inquérito nem em testemunho de 'ouvir dizer', sem prova mínima produzida em juízo. Ré despronunciada (art. 123 do CP).
@@ -5213,7 +8444,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 2. Testemunho indireto não é considerado prova suficiente para um juízo positivo na fase da pronúncia".
   > (AREsp n. 2.895.381/RJ, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 20/5/2025, DJEN de 28/5/2025.)
 
-## 405. AgRg no AREsp nº 2243364 / MG (STJ)
+## 771. AgRg no AREsp nº 2243364 / MG (STJ)
 - Decisão colegiada. Relator: Min. Otávio de Almeida Toledo (Des. convocado do TJSP). Sexta Turma. Publicado em 15/04/2025.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado
 - Resumo: Oferecer droga de graça a preso é tráfico (art. 33, caput), e não a figura do § 2º. Mas a quantidade ínfima e a falta de intuito de lucro justificam o tráfico privilegiado mesmo com maus antecedentes não específicos. Agravo desprovido; ordem concedida de ofício: 2 anos e 6 meses, regime aberto e penas restritivas de direitos.
@@ -5237,7 +8468,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 3. A pena pode ser substituída por restritivas de direito, considerando a confissão e a interpretação sistemática dos dispositivos penais.
   > (AgRg no AREsp n. 2.243.364/MG, relator Ministro Otávio de Almeida Toledo (Desembargador Convocado do TJSP), Sexta Turma, julgado em 8/4/2025, DJEN de 15/4/2025.)
 
-## 406. AgRg no RHC nº 189376 / MT (STJ)
+## 772. AgRg no RHC nº 189376 / MT (STJ)
 - Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 05/03/2025.
 - Crime / Tema: Tráfico de drogas · Associação para o tráfico · Lavagem de dinheiro · Quebra de sigilo · Prova digital · Competência
 - Resumo: A quebra de sigilo de dados de celular autorizada pela Justiça Estadual é nula quando, desde o início, era crível que os fatos fossem conexos a operação da Justiça Federal (a apreensão partiu de pedido da PF). Não se aplica a teoria do juízo aparente. Também não havia urgência, porque o celular já estava sob custódia judicial. A extração foi anulada e a prova desentranhada, podendo ser refeita por ordem do juízo competente. Agravo do MPF desprovido.
@@ -5250,7 +8481,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. Agravo regimental desprovido.
   > (AgRg no RHC n. 189.376/MT, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 26/2/2025, DJEN de 5/3/2025.)
 
-## 407. HC nº 937177 / MG (STJ)
+## 773. HC nº 937177 / MG (STJ)
 - Decisão colegiada. Relator: Min. Otávio de Almeida Toledo (Des. convocado do TJSP). Sexta Turma. Publicado em 18/02/2025.
 - Crime / Tema: Organização criminosa · Prisão e medidas cautelares
 - Resumo: Preventiva restabelecida pelo tribunal em recurso em sentido estrito sem elementos contemporâneos de periculum libertatis é ilegal, sobretudo com o réu primário, afastado da função pública, cumpridor das cautelares e com a instrução encerrada. Ordem concedida para restabelecer as cautelares do art. 319 do CPP, com extensão aos corréus.
@@ -5264,31 +8495,31 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 5. Ordem de habeas corpus concedida, com extensão dos efeitos aos corréus mencionados no voto, na forma do art. 580 do Código de Processo Penal.
   > (HC n. 937.177/MG, relator Ministro Otávio de Almeida Toledo (Desembargador Convocado do TJSP), Sexta Turma, julgado em 11/2/2025, DJEN de 18/2/2025.)
 
-## 408. HC nº 978977 / PE (STJ)
+## 774. HC nº 978977 / PE (STJ)
 - Decisão monocrática. Relator: Min. Antonio Saldanha Palheiro. Sexta Turma. Publicado em 17/02/2025.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri · Testemunho indireto · Pronúncia
 - Resumo: A condenação pelo Júri se apoiou só em depoimento do inquérito e em testemunhos indiretos de testemunhas sigilosas, sem ouvir as fontes originais. Isso viola o art. 593, III, "d", do CPP e não alcança nem o standard exigido para a pronúncia. Réu despronunciado de ofício e anulados os atos posteriores, sem prejuízo de nova denúncia.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-978977.pdf
 
-## 409. AgRg no AREsp nº 2697575 / RJ (STJ)
+## 775. AgRg no AREsp nº 2697575 / RJ (STJ)
 - Decisão monocrática. Relatora: Min.ª Daniela Teixeira. Quinta Turma. Publicado em 13/02/2025.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri · Reconhecimento de pessoa · Pronúncia
 - Resumo: O reconhecimento pessoal feito em desacordo com o art. 226 do CPP é nulo e, sem outro indício de autoria, não sustenta pronúncia nem condenação. As vítimas tinham visto antes fotos do suspeito enviadas por conhecidos e depois o reconheceram por foto na delegacia. Anulada a condenação pelo Júri e o réu despronunciado, de ofício.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2697575.pdf
 
-## 410. HC nº 840695 / PB (STJ)
+## 776. HC nº 840695 / PB (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 10/02/2025.
 - Crime / Tema: Estelionato · Continuidade delitiva · Dosimetria
 - Resumo: Pirâmide financeira: os 41 estelionatos, praticados do mesmo modo e em sequência, configuram crime continuado, e não concurso material. Em vez de somar as penas, aplica-se uma só pena aumentada. Continuidade reconhecida de ofício, com pena final de 3 anos e 4 meses em regime semiaberto.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-840695.pdf
 
-## 411. AREsp nº 2508013 / MG (STJ)
+## 777. AREsp nº 2508013 / MG (STJ)
 - Decisão monocrática. Relatora: Min.ª Daniela Teixeira. Quinta Turma. Publicado em 29/01/2025.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri · Testemunho indireto · Pronúncia
 - Resumo: A pronúncia não pode se basear só em elementos do inquérito e em testemunhos de "ouvir dizer" (art. 155 do CPP). O in dubio pro societate não supre lacuna de prova. Detectado o vício na própria pronúncia, não cabe sequer submeter o réu a novo Júri. Réu despronunciado de ofício, mesmo depois da condenação.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2508013.pdf
 
-## 412. HC nº 943710 / SC (STJ)
+## 778. HC nº 943710 / SC (STJ)
 - Decisão colegiada. Relator: Min. Otávio de Almeida Toledo (Des. convocado do TJSP). Sexta Turma. Publicado em 23/12/2024.
 - Crime / Tema: Crimes contra o sistema financeiro · RIF · Competência
 - Resumo: Relatório de Inteligência Financeira (RIF) solicitado diretamente pela polícia ao COAF, sem autorização judicial, é ilícito e deve ser desentranhado dos autos.
@@ -5304,7 +8535,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 7. Ordem concedida parcialmente para reconhecer a ilicitude da solicitação direta dos Relatórios de Inteligência Financeira pela autoridade policial ao COAF, bem como dos elementos deles derivados, cabendo ao Juízo de primeiro grau identificá-los, procedendo ao seu desentranhamento, além de analisar se persiste a justa causa para o trâmite da ação penal na sua ausência.
   > (HC n. 943.710/SC, relator Ministro Otávio de Almeida Toledo (Desembargador Convocado do TJSP), Sexta Turma, julgado em 17/12/2024, DJEN de 23/12/2024.)
 
-## 413. ApCrim nº 1.0000.24.303113-5/001 (TJMG)
+## 779. ApCrim nº 1.0000.24.303113-5/001 (TJMG)
 - Decisão colegiada. Relator: Des. Jaubert Carneiro Jaques. 6ª Câmara Criminal. Publicado em 23/10/2024.
 - Crime / Tema: Tráfico de drogas · Porte de drogas para consumo pessoal
 - Resumo: Sem prova da destinação comercial, desclassifica-se o tráfico para porte para consumo (art. 28 da Lei 11.343/2006). Pelo Tema 506/STF (RE 635.659), o porte de menos de 40 g de maconha para consumo é atípico: réu absolvido (6,59 g) e autos remetidos ao Juizado para as sanções administrativas.
@@ -5316,13 +8547,13 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > - Diante do julgamento do STF no RE nº 635.659, que, por maioria e nos termos do voto do Relator, apreciando o declarou a inconstitucionalidade, sem redução de texto, do art. 28 da Lei 11.343/2006, quando o usuário portar menos de 40g de maconha, de modo a afastar do referido dispositivo todo e qualquer efeito de natureza penal, deve ser reconhecida a atipicidade da conduta, com a consequente absolvição do apelante, devendo os autos serem remetidos ao Juizado Especial Criminal da comarca de origem, para aplicação das sanções administrativas cabíveis.
   > (TJMG, Apelação Criminal n. 1.0000.24.303113-5/001, relator Desembargador Jaubert Carneiro Jaques, 6ª Câmara Criminal, julgado em 22/10/2024, publicado em 23/10/2024.)
 
-## 414. HC nº 902195 / RS (STJ)
+## 780. HC nº 902195 / RS (STJ)
 - Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 13/08/2024.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri · Quebra da cadeia de custódia · Prova digital · Pronúncia
 - Resumo: A cadeia de custódia vale também para fatos anteriores ao Pacote Anticrime, porque decorre do conceito de corpo de delito (art. 158 do CPP). A perícia não conseguiu acessar o celular da vítima, e a defesa não pode verificar a integridade nem o contexto das mensagens extraídas dele: essas provas são inadmissíveis e devem ser desentranhadas (art. 157 do CPP). A tese de ilicitude, mesmo levantada só na fase do art. 422, deve ser conhecida. Determinada nova decisão de pronúncia; preventiva mantida. Ordem concedida de ofício.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-902195.pdf
 
-## 415. AgRg no HC nº 828054 / RN (STJ)
+## 781. AgRg no HC nº 828054 / RN (STJ)
 - Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 29/04/2024.
 - Crime / Tema: Tráfico de drogas · Quebra da cadeia de custódia · Prova digital
 - Resumo: Extração de dados de celular sem metodologia que garanta a integridade (hash, software certificado; só prints de tela): a quebra da cadeia de custódia torna a prova digital inadmissível, e o ônus é do Estado. Ordem concedida de ofício.
@@ -5339,7 +8570,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 7. Agravo regimental provido a fim de conceder a ordem de ofício para que sejam declaradas inadmissíveis as provas decorrentes da extração de dados do celular do corréu, bem como as delas decorrentes, devendo o Juízo singular avaliar a existência de demais elementos probatórios que sustentem a manutenção da condenação.
   > (AgRg no HC n. 828.054/RN, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 23/4/2024, DJe de 29/4/2024.)
 
-## 416. ApCrim nº 1500766-76.2020.8.26.0228 (TJSP)
+## 782. ApCrim nº 1500766-76.2020.8.26.0228 (TJSP)
 - Decisão colegiada. Relator: Des. Leme Garcia. 16ª Câmara de Direito Criminal. Publicado em 16/04/2024.
 - Crime / Tema: Tráfico de drogas
 - Resumo: Nenhuma droga foi encontrada com o réu nem houve venda presenciada; as drogas foram apreendidas em via pública e uma testemunha presencial confirmou a versão dele. Na dúvida sobre a autoria, mantida a absolvição (in dubio pro reo).
@@ -5348,7 +8579,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > APELAÇÃO. Tráfico de drogas. Recurso ministerial. Apelado que foi absolvido pelo d. juízo a quo. Pleito de condenação do acusado nos termos exatos propostos na inicial acusatória. Inviabilidade. Nenhuma droga foi encontrada diretamente em poder do acusado, bem como nenhum ato de comercialização foi presenciado pelos policiais militares, de tal modo que não há elementos seguros que indiquem o seu envolvimento na prática da traficância. Substâncias ilícitas apreendidas em via pública. Testemunha presencial que confirmou a versão apresentada pelo acusado. Existência de dúvidas sobre a autoria do delito. Aplicação do princípio do in dubio pro reo. Sentença de primeiro grau mantida. Negado provimento ao recurso.
   > (TJSP, Apelação Criminal n. 1500766-76.2020.8.26.0228, relator Desembargador Leme Garcia, 16ª Câmara de Direito Criminal, julgado em 9/4/2024, publicado em 16/4/2024.)
 
-## 417. RvCr nº 0063421-56.2023.8.19.0000 (TJRJ)
+## 783. RvCr nº 0063421-56.2023.8.19.0000 (TJRJ)
 - Decisão colegiada. Relator: Des. Alcides da Fonseca Neto. 3º Grupo de Câmaras Criminais. Publicado em 08/03/2024.
 - Crime / Tema: Roubo · Reconhecimento de pessoa · Revisão criminal
 - Resumo: Revisão deferida porque a condenação por roubo se apoiou só em reconhecimento fotográfico que não atendeu a nenhuma formalidade do art. 226 do CPP (prova isolada, nula). Rescindido o acórdão e réu absolvido.
@@ -5357,7 +8588,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > REVISÃO CRIMINAL. ROUBO. CONCURSO FORMAL DE DELITOS. CONDENÇÃO. PRONUNCIAMENTO MANTIDO POR UNANIMIDADE, PELA COLENDA 2ª CÂMARA CRIMINAL. INSURGÊNCIA DEFENSIVA BUSCA A DESCONSTITUIÇÃO DA CONDENAÇÃO, COM FULCRO NO ARTIGO 621, I, DO CÓDIGO DE PROCESSO PENAL, PARA ABSOLVER O REQUERENTE DO CRIME DE ROUBO, AO ARGUMENTO DE QUE HOUVE RECONHECIMENTO EXCLUSIVAMENTE FOTOGRÁFICO E EM DESCOMPASSO COM O DETERMINADO NO ARTIGO 226, DO CÓDIGO DE PROCESSO PENAL. PROCEDÊNCIA DO PEDIDO. PROVA SOLTEIRA NOS AUTOS. AUTORIA DELITIVA ANCORADA, EXCLUSIVAMENTE, EM RECONHECIMENTO DO ACUSADO QUE EM NADA ATENDEU ÀS FORMALIDADES LEGAIS, DE MODO QUE DEVE SER CONSIDERADO NULO. HIPÓTESE DOS AUTOS QUE AUTORIZA A EXCEPCIONAL DESCONSTITUIÇÃO DO ACÓRDÃO RESCINDENDO. PRECEDENTES DO STJ. CONHECIMENTO E PROVIMENTO DO PEDIDO REVISIONAL.
   > (TJRJ, Revisão Criminal n. 0063421-56.2023.8.19.0000, relator Desembargador Alcides da Fonseca Neto, 3º Grupo de Câmaras Criminais, julgado em 8/3/2024, publicado em 8/3/2024.)
 
-## 418. RMS nº 38.983 / DF (STF)
+## 784. RMS nº 38.983 / DF (STF)
 - Decisão colegiada. Relator: Min. André Mendonça; redator do acórdão: Min. Gilmar Mendes. Segunda Turma. Publicado em 28/02/2024.
 - Crime / Tema: PAD (administrativo)
 - Resumo: PAD: é ilegal a demissão por abandono de cargo sem prova da intenção de abandonar (art. 138 da Lei 8.112/90). Os motivos e pressupostos de fato da penalidade podem ser controlados pelo Judiciário, pois não são juízo de conveniência da Administração. Segurança concedida.
@@ -5370,7 +8601,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. Recurso ordinário provido para reformar o acórdão recorrido e conceder a segurança.
   > (STF, RMS n. 38.983/DF, relator Ministro André Mendonça, redator do acórdão Ministro Gilmar Mendes, Segunda Turma, julgado em 13/11/2023, DJe de 28/2/2024.)
 
-## 419. ApCrim nº 5001797-60.2023.8.24.0135 (TJSC)
+## 785. ApCrim nº 5001797-60.2023.8.24.0135 (TJSC)
 - Decisão colegiada. Relator: Des. Leopoldo Augusto Brüggemann. 3ª Câmara Criminal. Publicado em 06/02/2024.
 - Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
 - Resumo: Os policiais foram à casa apurar denúncia anônima de violência doméstica, não a confirmaram e, sem autorização, arrombaram a porta. A droga encontrada depois não legitima o ingresso, porque a flagrância foi constatada só a posteriori. Provas ilícitas e réu absolvido (art. 386, II, do CPP). A entrada na casa do corréu, derivada da primeira, também é ilícita, e a absolvição dele foi mantida.
@@ -5382,7 +8613,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > RECURSO DEFENSIVO CONHECIDO E PROVIDO. RECLAMO ACUSATÓRIO CONHECIDO E DESPROVIDO.
   > (TJSC, Apelação Criminal n. 5001797-60.2023.8.24.0135, relator Desembargador Leopoldo Augusto Brüggemann, 3ª Câmara Criminal, julgado em 6/2/2024, publicado em 6/2/2024.)
 
-## 420. Súmula nº 665 (STJ)
+## 786. Súmula nº 665 (STJ)
 - Súmula aprovada pela Primeira Seção em 13/12/2023. Publicado em 14/12/2023.
 - Crime / Tema: PAD (administrativo)
 - Resumo: Controle judicial do PAD restringe-se à regularidade do procedimento e à legalidade do ato; mérito administrativo só em flagrante ilegalidade, teratologia ou sanção manifestamente desproporcional.
@@ -5391,7 +8622,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > O controle jurisdicional do processo administrativo disciplinar restringe-se ao exame da regularidade do procedimento e da legalidade do ato, à luz dos princípios do contraditório, da ampla defesa e do devido processo legal, não sendo possível incursão no mérito administrativo, ressalvadas as hipóteses de flagrante ilegalidade, teratologia ou manifesta desproporcionalidade da sanção aplicada.
   > (Súmula n. 665, Primeira Seção, julgado em 13/12/2023, DJe de 14/12/2023.)
 
-## 421. AREsp nº 2236994 / SP (STJ)
+## 787. AREsp nº 2236994 / SP (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 28/11/2023.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri
 - Resumo: A pronúncia exige autoria corroborada com alto grau de probabilidade (arts. 155, 413 e 414 do CPP); a palavra dos policiais, contrariada por cinco laudos periciais, não basta. Impronúncia restabelecida, com comunicação à Corregedoria da PM.
@@ -5412,7 +8643,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 12. Agravo conhecido e recurso especial provido, a fim de restabelecer a decisão de impronúncia, com determinação de comunicação dos fatos à Corregedoria da PM/SP.
   > (AREsp n. 2.236.994/SP, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 21/11/2023, DJe de 28/11/2023.)
 
-## 422. REsp nº 2004051 / SC (STJ)
+## 788. REsp nº 2004051 / SC (STJ)
 - Decisão colegiada. Relatora: Min.ª Laurita Vaz. Sexta Turma. Publicado em 22/08/2023.
 - Crime / Tema: Homicídio no trânsito · Tribunal do Júri
 - Resumo: Laudos periciais produzidos unilateralmente pelo MP e pela polícia, durante a instrução e sem controle judicial, são nulos e devem ser desentranhados, assim como o ofício do DNIT juntado após a pronúncia. A pronúncia foi mantida, porque não se baseou neles: embriaguez e direção perigosa indicam dolo eventual, que é compatível com a tentativa.
@@ -5432,7 +8663,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 11. Agravo conhecido para negar provimento ao recurso especial interposto contra o acórdão proferido nos Embargos Infringentes. Recurso especial dirigido contra o acórdão proferido no Recurso em Sentido Estrito parcialmente conhecido e, nessa extensão, provido em parte, a fim de anular os exames periciais realizados pela autoridade policial e pelo Ministério Público e que foram juntados após a pronúncia, determinando que sejam desentranhados dos autos. Habeas corpus concedido, de ofício, para anular a prova produzida por meio da requisição de diligências feita pelo Ministério Público do Estado de Santa Catarina ao Departamento Nacional de Infraestrutura e Transportes - DNIT, determinando o desentranhamento do Ofício n. 55223/2019, do referido Órgão.
   > (REsp n. 2.004.051/SC, relatora Ministra Laurita Vaz, Sexta Turma, julgado em 15/8/2023, DJe de 22/8/2023.)
 
-## 423. RvCr nº 5620 / SP (STJ)
+## 789. RvCr nº 5620 / SP (STJ)
 - Decisão colegiada. Relatora: Min.ª Laurita Vaz. Terceira Seção. Publicado em 30/06/2023.
 - **Resultado desfavorável à defesa:** Revisão criminal não conhecida (vale pela tese)
 - Crime / Tema: Tráfico de drogas · Revisão criminal
@@ -5445,13 +8676,13 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 3. Revisão criminal não conhecida.
   > (RvCr n. 5.620/SP, relatora Ministra Laurita Vaz, Terceira Seção, julgado em 14/6/2023, DJe de 30/6/2023.)
 
-## 424. HC nº 219.196 / GO (STF)
+## 790. HC nº 219.196 / GO (STF)
 - Decisão monocrática. Relator: Min. Edson Fachin. Segunda Turma. Publicado em 02/06/2023.
 - Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio · Busca e apreensão · Direito ao silêncio · Cabimento do HC
 - Resumo: Confissão informal colhida sem aviso do direito ao silêncio é ilícita, e denúncia anônima, sozinha, não autoriza o ingresso em domicílio (art. 5º, XI e LXIII, da CF). Busca anulada junto com as provas derivadas (art. 157, § 1º, do CPP); ré absolvida de ofício.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-219196.pdf
 
-## 425. HC nº 166.373 / PR (STF)
+## 791. HC nº 166.373 / PR (STF)
 - Decisão colegiada. Relator: Min. Edson Fachin; redator do acórdão: Min. Alexandre de Moraes. Plenário. Publicado em 18/05/2023.
 - Crime / Tema: Corrupção passiva · Lavagem de dinheiro · Colaboração premiada
 - Resumo: Réu delatado tem o direito de apresentar alegações finais depois do colaborador (direito de falar por último), desde que peça no momento processual adequado (art. 403 do CPP), sob pena de nulidade. Tese fixada pelo Plenário; retorno à fase de alegações finais.
@@ -5465,7 +8696,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 5.Habeas Corpus deferido, com a fixação da seguinte TESE: “Havendo pedido expresso da defesa no momento processual adequado (art. 403 do CPP e art. 11 da Lei 8.038/90), os réus têm o direito de apresentar suas alegações finais após a manifestação das defesas dos colaboradores, sob pena de nulidade”.
   > (STF, HC n. 166.373/PR, relator Ministro Edson Fachin, redator do acórdão Ministro Alexandre de Moraes, Tribunal Pleno, julgado em 30/11/2022, DJe de 18/5/2023.)
 
-## 426. AgRg no REsp nº 2009839 / MG (STJ)
+## 792. AgRg no REsp nº 2009839 / MG (STJ)
 - Decisão colegiada. Relator: Min. Antonio Saldanha Palheiro. Sexta Turma. Publicado em 16/05/2023.
 - Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio · Busca e apreensão
 - Resumo: Mandado de busca e apreensão de menor não autoriza vasculhar a casa: o art. 283, § 2º, do CPP manda respeitar a inviolabilidade do domicílio. O rádio comunicador só foi visto quando os policiais já estavam dentro. O ônus de provar o consentimento voluntário do morador é do Estado. Provas nulas.
@@ -5480,7 +8711,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 6. Agravo regimental desprovido.
   > (AgRg no REsp n. 2.009.839/MG, relator Ministro Antonio Saldanha Palheiro, Sexta Turma, julgado em 9/5/2023, DJe de 16/5/2023.)
 
-## 427. AgRg no AREsp nº 2223319 / MS (STJ)
+## 793. AgRg no AREsp nº 2223319 / MS (STJ)
 - Decisão colegiada. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 12/05/2023.
 - Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
 - Resumo: A confissão do réu, sozinha, não autoriza a entrada na casa, e a suspeita de que ali funcionava um ponto de tráfico também não. O consentimento do morador precisa ser livre e registrado por escrito (e em áudio e vídeo), o que não houve. Provas nulas e absolvição mantida.
@@ -5493,7 +8724,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > IV - No caso, as circunstâncias que ensejaram o ingresso policial na residência do agravado, decorreram de suspeitas de que na casa do réu funcionava ponto de tráfico de drogas, bem como de sua confissão. Ocorre que, a confissão do réu, por sí só, não autoriza a entrada dos policiais no domicílio, sendo necessário que a permissão conferida de forma livre e voluntária pelo morador seja registrada pela autoridade policial por escrito, o que não ocorreu na hipótese, razão pela qual foi reconhecida a nulidade da diligência e das provas dela decorrentes, com a consequente absolvição do recorrido. Agravo regimental desprovido.
   > (AgRg no AREsp n. 2.223.319/MS, relator Ministro Messod Azulay Neto, Quinta Turma, julgado em 9/5/2023, DJe de 12/5/2023.)
 
-## 428. RvCr nº 1.0000.22.247560-0/000 (TJMG)
+## 794. RvCr nº 1.0000.22.247560-0/000 (TJMG)
 - Decisão colegiada. Relatora: Des.ª Beatriz Pinheiro Caires. 1º Grupo de Câmaras Criminais. Publicado em 12/05/2023.
 - Crime / Tema: Roubo · Revisão criminal
 - Resumo: Revisão criminal deferida porque a condenação por roubo contrariou a evidência dos autos: não há prova do dolo de subtrair (puxão na camisa da vítima durante briga entre torcidas). A falta de intimação pessoal do réu da sentença absolutória não gera nulidade quando a defesa teve ciência e contra-arrazoou. Voto vencido (V.V.): a revisão não serve para rediscutir prova.
@@ -5505,7 +8736,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > V. V.: A revisão criminal, que possibilita a superação da coisa julgada, destina-se à correção de erros judiciários, não se prestando à rediscussão de questões já superadas durante o curso regular da ação penal em duas instâncias.
   > (TJMG, Revisão Criminal n. 1.0000.22.247560-0/000, relatora Desembargadora Beatriz Pinheiro Caires, 1º Grupo de Câmaras Criminais, julgado em 10/5/2023, publicado em 12/5/2023.)
 
-## 429. AgRg no AREsp nº 2045772 / MG (STJ)
+## 795. AgRg no AREsp nº 2045772 / MG (STJ)
 - Decisão colegiada. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 24/04/2023.
 - Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
 - Resumo: Denúncias anônimas e uma busca pessoal sem nada encontrado não são fundadas razões para entrar na casa, e a autorização dada por corré (depois absolvida) não valida o ingresso. Provas nulas e réus absolvidos. Determinado o envio de cópias ao MP e à PM para apurar abuso de autoridade (art. 40 do CPP; arts. 22 e 23, II, da Lei 13.869/2019).
@@ -5520,7 +8751,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > VI - No caso presente, a atuação precipitada da polícia culminou na nulidade das provas colhidas, com a inutilização da apreensão de 533,34g de maconha, comprometendo a regularidade da persecução penal, o que certamente poderia ser evitado com as devidas investigações e diligências. Sob essa perspectiva, com esteio nos elementos fáticos subjacentes ao presente recurso, determina-se, com fundamento no artigo 40 do Código de Processo Penal, o envio de cópia dos presentes autos ao Ministério Público Federal e Estadual, ante a competência definida na ADPF 635 - MC, bem como a Polícia Militar, para apuração de infração aos artigos 22 e 23, II, ambos da Lei n. 13.869/2019, dentre outros possíveis crimes previstos no Código Penal, Código Penal Militar e legislação extravagante, com as imediatas providências cabíveis. Agravo regimental provido, para reconhecer a nulidade das provas obtidas mediante ingresso domiciliar sem mandado, bem como as provas derivadas, e absolver os agravantes das imputações contidas na denúncia (art. 386, VII, do CPP), remetendo-se, com esteio no artigo 40 do Código de Processo Penal, cópia dos presentes autos ao Ministério Público Federal e Estadual, para apuração de eventuais crimes, bem como a Polícia Militar, com a imediata comunicação a este Superior Tribunal de Justiça quanto às providências tomadas no âmbito da instituição de segurança pública.
   > (AgRg no AREsp n. 2.045.772/MG, relator Ministro Messod Azulay Neto, Quinta Turma, julgado em 18/4/2023, DJe de 24/4/2023.)
 
-## 430. ApCrim nº 1500466-02.2020.8.26.0621 (TJSP)
+## 796. ApCrim nº 1500466-02.2020.8.26.0621 (TJSP)
 - Decisão colegiada. Relator: Des. Guilherme de Souza Nucci. 16ª Câmara de Direito Criminal. Publicado em 03/04/2023.
 - Crime / Tema: Tráfico de drogas · Associação para o tráfico · Inviolabilidade de domicílio
 - Resumo: Denúncia anônima genérica, sem investigação prévia (campana com registro), sem flagrante de venda e sem urgência, não autoriza a entrada na casa. Também há dúvida sobre o consentimento dado pela mãe da moradora. Provas ilícitas e réus absolvidos (art. 386, VII, do CPP).
@@ -5529,7 +8760,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > Apelação. Tráfico de drogas e associação ao tráfico. Pleito objetivando a ilicitude das provas obtidas a partir de denúncia anônima e posterior ingresso em domicílio, por policiais civis, com a consequente absolvição por falta de provas. Possibilidade. Apelantes que teriam guardado, em suas residências, 30 porções de maconha (51,2 g), 10 porções de cocaína (1,5 g) e uma porção menor de maconha (37,85 g), sem autorização e em desacordo com determinação legal e regulamentar. Ilegalidade da atuação policial no caso concreto. Diligência policial iniciada por meio de “denúncia anônima” genérica, não esclarecida quanto à sua origem e existência. Entrada na residência da recorrente que ocorreu sem nenhuma diligência prévia de investigação policial, como o acompanhamento do movimento no imóvel por meio de campanas, com registro documental, ou mesmo o flagrante de uma atividade de mercancia ilícita, não se demonstrando sequer a urgência necessária para a excepcional invasão da residência naquele momento específico por parte dos policiais militares. Dúvidas acerca da existência do suposto consentimento oferecido pela genitora da apelante, quanto à entrada dos policiais no local. Circunstâncias do caso concreto que, em seu conjunto, demonstram a ilicitude da entrada dos policiais no imóvel da recorrente e, por consequência, da apreensão dos entorpecentes. Precedentes do STF e do STJ. Assim, tendo em vista a inadmissibilidade de utilização de tais elementos de prova ilícitos, resta frágil e insuficiente o acervo probatório amealhado para comprovação dos crimes, sendo de rigor a absolvição dos apelantes, nos termos do art. 386, inciso VII, do CPP. Recursos providos.
   > (TJSP, Apelação Criminal n. 1500466-02.2020.8.26.0621, relator Desembargador Guilherme de Souza Nucci, 16ª Câmara de Direito Criminal, julgado em 28/3/2023, publicado em 3/4/2023.)
 
-## 431. RHC nº 173448 / DF (STJ)
+## 797. RHC nº 173448 / DF (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 13/03/2023.
 - Crime / Tema: Crimes contra a Administração Pública · Justa causa
 - Resumo: A independência das esferas não é absoluta. Absolvida a particular na ação de improbidade por falta de dolo sobre o mesmo fato, a ação penal perde a justa causa, já que o tipo não tem forma culposa. Ação penal trancada quanto à recorrente (Operação Caixa de Pandora).
@@ -5551,7 +8782,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 6. Recurso em habeas corpus a que se dá provimento.
   > (RHC n. 173.448/DF, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 7/3/2023, DJe de 13/3/2023.)
 
-## 432. AgRg no AREsp nº 2249976 / SP (STJ)
+## 798. AgRg no AREsp nº 2249976 / SP (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 13/03/2023.
 - Crime / Tema: Receptação · Ato infracional (ECA)
 - Resumo: Adolescente que era só carona da moto receptada, sem estar na posse do bem nem haver prova de que a recebeu ou de que agiu em concurso: a conduta é atípica. Mantida a improcedência da representação (ato infracional análogo à receptação).
@@ -5563,13 +8794,13 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 3. Agravo regimental não provido.
   > (AgRg no AREsp n. 2.249.976/SP, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 7/3/2023, DJe de 13/3/2023.)
 
-## 433. AgRg nos EDcl no AREsp nº 2167621 / SP (STJ)
+## 799. AgRg nos EDcl no AREsp nº 2167621 / SP (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 13/03/2023.
 - Crime / Tema: Tráfico de drogas
 - Resumo: O réu não foi preso em flagrante, os policiais não presenciaram venda e não havia outra prova além da denúncia anônima e dos depoimentos policiais. Depoimento policial só sustenta condenação quando harmônico com as demais provas. Réu absolvido do tráfico (in dubio pro reo).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2167621.pdf
 
-## 434. AgRg no RHC nº 143169 / RJ (STJ)
+## 800. AgRg no RHC nº 143169 / RJ (STJ)
 - Decisão colegiada. Relator: Min. Messod Azulay Neto; redator do acórdão: Min. Ribeiro Dantas. Quinta Turma. Publicado em 02/03/2023.
 - Crime / Tema: Furto · Organização criminosa · Lavagem de dinheiro · Quebra da cadeia de custódia · Prova digital
 - Resumo: Quebra da cadeia de custódia da prova digital: a polícia não documentou a apreensão e a análise dos computadores, sem imagem bit a bit nem hash. É ônus do Estado provar a integridade da prova. São inadmissíveis as provas extraídas e as delas derivadas, e a exigência vale mesmo para fatos anteriores ao Pacote Anticrime.
@@ -5587,13 +8818,13 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 9. Agravo regimental parcialmente provido, para prover também em parte o recurso ordinário em habeas corpus e declarar a inadmissibilidade das provas em questão.
   > (AgRg no RHC n. 143.169/RJ, relator Ministro Messod Azulay Neto, relator para acórdão Ministro Ribeiro Dantas, Quinta Turma, julgado em 7/2/2023, DJe de 2/3/2023.)
 
-## 435. HC nº 776885 / MG (STJ)
+## 801. HC nº 776885 / MG (STJ)
 - Decisão monocrática. Relator: Min. Jesuíno Rissato (Des. convocado do TJDFT). Sexta Turma. Publicado em 14/02/2023.
 - Crime / Tema: Tráfico de drogas · Associação para o tráfico · Fundada suspeita · Inviolabilidade de domicílio
 - Resumo: Denúncia anônima e "características físicas" do suspeito não configuram fundada suspeita para a busca pessoal (art. 244 do CPP), e o ingresso na casa que se seguiu também não tinha fundadas razões. Provas nulas, inclusive as da casa. Ação penal trancada, com extensão ao corréu (art. 580 do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-776885.pdf
 
-## 436. RvCr nº 0019378-10.2021.8.26.0000 (TJSP)
+## 802. RvCr nº 0019378-10.2021.8.26.0000 (TJSP)
 - Decisão colegiada. Relator: Des. André Carvalho e Silva de Almeida. 1º Grupo de Direito Criminal. Publicado em 03/02/2023.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri · Revisão criminal
 - Resumo: Revisão deferida contra condenação do Júri manifestamente contrária à prova: não havia testemunha presencial, a vítima não foi ouvida em juízo e as testemunhas nada disseram contra os réus. Absolvição por falta de prova da autoria (art. 386, V, do CPP), estendida ao corréu.
@@ -5602,7 +8833,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > Revisão Criminal – Júri – Decisão manifestamente contrário à prova dos autos – Inexistência de testemunhas presenciais – Vítima não ouvida em juízo – Testemunhas que nada disseram contra os denunciados – Revisão deferida para absolver.
   > (TJSP, Revisão Criminal n. 0019378-10.2021.8.26.0000, relator Desembargador André Carvalho e Silva de Almeida, 1º Grupo de Direito Criminal, julgado em 27/1/2023, publicado em 3/2/2023.)
 
-## 437. HC nº 762932 / SP (STJ)
+## 803. HC nº 762932 / SP (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 30/11/2022.
 - Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
 - Resumo: Antecedente por tráfico, sozinho, não autoriza busca domiciliar; admitir isso seria Direito Penal do autor. O réu já estava preso por porte de arma na rua, sozinho, diante de policiais armados e sem defesa: nessas condições, o consentimento para a busca com cães farejadores não é crível nem válido (coação ambiental), e cabe ao Estado prová-lo. Foi uma pescaria probatória (fishing expedition). Réu absolvido do tráfico; mantida a condenação pela arma, apreendida antes e fora da casa.
@@ -5630,7 +8861,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 19. Ordem concedida para, considerando que não houve fundadas razões, tampouco comprovação de consentimento válido para a realização de buscas por drogas no domicílio do paciente, reconhecer a ilicitude das provas por esse meio obtidas, bem como de todas as que delas decorreram, e, por conseguinte, absolvê-lo em relação à prática do delito de tráfico de drogas.
   > (HC n. 762.932/SP, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 22/11/2022, DJe de 30/11/2022.)
 
-## 438. AgRg no HC nº 731882 / AM (STJ)
+## 804. AgRg no HC nº 731882 / AM (STJ)
 - Decisão colegiada. Relator: Min. Antonio Saldanha Palheiro; redator do acórdão: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 30/11/2022.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Revisão criminal
 - Resumo: A pronúncia e a condenação não podem se apoiar só em depoimento colhido no inquérito e não reproduzido em juízo. O entendimento jurisprudencial mais benéfico retroage, mesmo após o trânsito em julgado. Processo anulado desde a pronúncia e réu impronunciado, com nova denúncia possível se houver prova nova (art. 414, parágrafo único, do CPP).
@@ -5644,13 +8875,13 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 5. Agravo regimental provido, a fim de desconstituir o trânsito em julgado e impronunciar o acusado.
   > (AgRg no HC n. 731.882/AM, relator Ministro Antonio Saldanha Palheiro, relator para acórdão Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 4/10/2022, DJe de 30/11/2022.)
 
-## 439. HC nº 221.204 / MG (STF)
+## 805. HC nº 221.204 / MG (STF)
 - Decisão monocrática. Relator: Min. Edson Fachin. Segunda Turma. Publicado em 24/10/2022.
 - Crime / Tema: Tráfico de drogas · Associação para o tráfico · Cabimento do HC
 - Resumo: O HC não serve como sucedâneo de revisão criminal, mas cabe concessão de ofício em ilegalidade flagrante. A condenação por tráfico e associação se apoiou em declaração extrajudicial de corréu, negada em juízo, sem prova produzida sob contraditório, o que viola a presunção de inocência. Restabelecida a sentença absolutória.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-221204.pdf
 
-## 440. HC nº 683878 / RS (STJ)
+## 806. HC nº 683878 / RS (STJ)
 - Decisão colegiada. Relatora: Min.ª Laurita Vaz. Sexta Turma. Publicado em 23/05/2022.
 - Crime / Tema: Homicídio qualificado · Pronúncia · Tribunal do Júri
 - Resumo: Pronúncia não pode se lastrear somente em elementos do inquérito não ratificados em juízo. Ordem concedida para restabelecer a impronúncia.
@@ -5664,7 +8895,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 5. Ordem de habeas corpus concedida, em conformidade com o parecer ministerial, para restabelecer a sentença de impronúncia.
   > (HC n. 683.878/RS, relatora Ministra Laurita Vaz, Sexta Turma, julgado em 17/5/2022, DJe de 23/5/2022.)
 
-## 441. RHC nº 147043 / SP (STJ)
+## 807. RHC nº 147043 / SP (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 31/03/2022.
 - Crime / Tema: Organização criminosa · Lavagem de dinheiro · Tráfico de influência · Excesso de prazo
 - Resumo: Levantamento de medidas assecuratórias patrimoniais (bloqueio de bens) mantidas por quase 6 anos, por excesso de prazo na formação da culpa e isonomia com corréu que já obtivera desbloqueio na origem. Julgamento por maioria.
@@ -5677,7 +8908,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. Recurso provido para determinar o levantamento das medidas assecuratórias decretadas em desfavor do recorrente (indisponibilidade de bens e valores). Prejudicada a análise da pretensão formulada na petição às fls. 998/1.001.
   > (RHC n. 147.043/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 22/3/2022, DJe de 31/3/2022.)
 
-## 442. AgRg no HC nº 703960 / RS (STJ)
+## 808. AgRg no HC nº 703960 / RS (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 21/02/2022.
 - Crime / Tema: Homicídio qualificado · Pronúncia · Testemunho indireto · Tribunal do Júri
 - Resumo: Pronúncia não pode se fundar exclusivamente em elementos do inquérito (art. 155 do CPP); testemunho indireto também não a embasa. Agravo do MPRS desprovido.
@@ -5689,7 +8920,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 3. Agravo regimental desprovido.
   > (AgRg no HC n. 703.960/RS, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 15/2/2022, DJe de 21/2/2022.)
 
-## 443. HC nº 653515 / RJ (STJ)
+## 809. HC nº 653515 / RJ (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 01/02/2022.
 - Crime / Tema: Tráfico de drogas · Associação para o tráfico · Quebra da cadeia de custódia
 - Resumo: Droga entregue para perícia sem lacre: a quebra da cadeia de custódia compromete a prova da materialidade. Absolvição por tráfico; mantida a condenação por associação para o tráfico.
@@ -5713,7 +8944,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 15. Ordem concedida, a fim de absolver o paciente em relação à prática do crime previsto no art. 33, caput, da Lei n. 11.343/2006, objeto do Processo n. 0219295-36.2020.8.19.0001. Ainda, fica assegurado ao réu o direito de aguardar no regime aberto o julgamento do recurso de apelação.
   > (HC n. 653.515/RJ, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 23/11/2021, DJe de 1/2/2022.)
 
-## 444. AREsp nº 1940381 / AL (STJ)
+## 810. AREsp nº 1940381 / AL (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/12/2021.
 - Crime / Tema: Homicídio · Ato infracional (ECA) · Testemunho indireto
 - Resumo: Testemunho indireto não serve para fundamentar condenação, e a omissão da acusação em produzir provas possíveis e essenciais (perda da chance probatória) a inviabiliza. Adolescente absolvido de ato infracional análogo a homicídio tentado.
@@ -5732,7 +8963,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 8.2: quando a acusação não produzir todas as provas possíveis e essenciais para a elucidação dos fatos, capazes de, em tese, levar à absolvição do réu ou confirmar a narrativa acusatória caso produzidas, a condenação será inviável, não podendo o magistrado condenar com fundamento nas provas remanescentes.
   > (AREsp n. 1.940.381/AL, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 14/12/2021, DJe de 16/12/2021.)
 
-## 445. HC nº 660930 / SP (STJ)
+## 811. HC nº 660930 / SP (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 21/09/2021.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
 - Resumo: Quantidade ínfima (1,53 g de cocaína) prevalece sobre a reincidência: cabe o tráfico privilegiado na fração intermediária (1/2), com regime aberto e substituição da pena. Condenações anteriores não podem negativar a personalidade. Ordem concedida. Vencido, em parte, o relator, que anulava as provas da busca pessoal (motivada, a seu ver, pela cor da pele) e absolvia o paciente.
@@ -5752,7 +8983,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 9. Ordem concedida, à unanimidade, nos termos da impetração, a fim de redimensionar a pena para 2 anos e 11 meses de reclusão, além de 250 dias-multa, no valor mínimo legal, e, de ofício, para estabelecer o regime aberto e determinar a substituição da pena privativa de liberdade por duas medidas restritivas de direitos a serem fixadas pelo Juízo das Execuções Criminais.
   > (HC n. 660.930/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 14/9/2021, DJe de 21/9/2021.)
 
-## 446. REsp nº 1932774 / AM (STJ)
+## 812. REsp nº 1932774 / AM (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 30/08/2021.
 - Crime / Tema: Homicídio · Pronúncia · Tribunal do Júri
 - Resumo: Não se admite pronúncia fundada só em elementos do inquérito não confirmados em juízo. Réu já condenado pelo Júri: processo anulado desde a pronúncia e acusado impronunciado.
@@ -5767,7 +8998,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 6. Recurso especial parcialmente conhecido e provido, a fim de anular o processo desde a decisão de pronúncia e impronunciar o recorrente.
   > (REsp n. 1.932.774/AM, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 24/8/2021, DJe de 30/8/2021.)
 
-## 447. RE nº 1.301.250 / RJ (STF)
+## 813. RE nº 1.301.250 / RJ (STF)
 - Decisão colegiada (repercussão geral). Relatora: Min.ª Rosa Weber. Plenário. Publicado em 08/06/2021.
 - Crime / Tema: Quebra de sigilo · Prova digital · Repercussão geral
 - Resumo: Tema 1.148/STF (repercussão geral reconhecida, mérito pendente). Discute os limites da quebra de sigilo de dados telemáticos contra pessoas indeterminadas: busca reversa no Google de quem pesquisou termos ligados a Marielle Franco nos dias anteriores ao crime. Até 25/9/2025, 5 a 2 pela divergência (Min. Alexandre de Moraes), que admite a medida contra pessoas indeterminadas, mas determináveis, com requisitos. Julgamento não concluído até 8/10/2026.
@@ -5779,7 +9010,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 2. Repercussão geral reconhecida.
   > (STF, RE n. 1.301.250 RG/RJ, relatora Ministra Rosa Weber, Tribunal Pleno, julgado em 27/5/2021, DJe de 8/6/2021.)
 
-## 448. AgRg no HC nº 644971 / RS (STJ)
+## 814. AgRg no HC nº 644971 / RS (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 29/03/2021.
 - Crime / Tema: Homicídio qualificado · Pronúncia · Testemunho indireto · Tribunal do Júri
 - Resumo: É ilegal a pronúncia baseada apenas em depoimentos da fase policial e em relatos de ouvir dizer colhidos em juízo. Agravo do MPF improvido; despronúncia mantida.
@@ -5793,7 +9024,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 5. Agravo regimental do Ministério Público Federal improvido.
   > (AgRg no HC n. 644.971/RS, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 23/3/2021, DJe de 29/3/2021.)
 
-## 449. HC nº 589270 / GO (STJ)
+## 815. HC nº 589270 / GO (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 22/03/2021.
 - Crime / Tema: Homicídio qualificado · Pronúncia · Tribunal do Júri · Prisão e medidas cautelares
 - Resumo: É ilegal a pronúncia baseada exclusivamente em provas do inquérito (art. 155 do CPP). Ordem concedida para despronunciar e revogar a preventiva, sem prejuízo de nova denúncia.
@@ -5806,7 +9037,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. Ordem de habeas corpus concedida para despronunciar o paciente e revogar sua prisão preventiva, sem prejuízo de formulação de nova denúncia, nos termos do art. 414, parágrafo único, do Código de Processo Penal.
   > (HC n. 589.270/GO, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 23/2/2021, DJe de 22/3/2021.)
 
-## 450. HC nº 560552 / RS (STJ)
+## 816. HC nº 560552 / RS (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 26/02/2021.
 - Crime / Tema: Homicídio qualificado · Pronúncia · Tribunal do Júri
 - Resumo: Pronúncia exige padrão probatório mais elevado e não pode se apoiar só em elementos extrajudiciais (arts. 155 e 413 do CPP). HC não conhecido; ordem concedida de ofício para despronunciar.
@@ -5825,7 +9056,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 10. Habeas corpus não conhecido. Ordem concedida de ofício para cassar o acórdão atacado e despronunciar os pacientes.
   > (HC n. 560.552/RS, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 23/2/2021, DJe de 26/2/2021.)
 
-## 451. HC nº 611918 / SP (STJ)
+## 817. HC nº 611918 / SP (STJ)
 - Decisão colegiada. Relator: Min. Nefi Cordeiro. Sexta Turma. Publicado em 11/12/2020.
 - Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
 - Resumo: Denúncia anônima sem investigação prévia não legitima o ingresso. Ser abordado com droga em local conhecido como ponto de tráfico também não autoriza entrar na casa, porque não indica crime permanente lá dentro. Provas ilícitas e réu absolvido.
@@ -5837,7 +9068,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 3. Habeas corpus concedido para reconhecer a ilicitude da apreensão da droga, pela violação de domicílio, e, consequentemente, absolver o paciente RAFAEL AUGUSTO NUNES.
   > (HC n. 611.918/SP, relator Ministro Nefi Cordeiro, Sexta Turma, julgado em 7/12/2020, DJe de 11/12/2020.)
 
-## 452. ApCrim nº 1.0702.16.075074-2/001 (TJMG)
+## 818. ApCrim nº 1.0702.16.075074-2/001 (TJMG)
 - Decisão colegiada. Relator: Des. Rubens Gabriel Soares. 6ª Câmara Criminal. Publicado em 30/11/2020.
 - Crime / Tema: Coação no curso do processo · Obstrução de justiça · Colaboração premiada
 - Resumo: Não se condena só com base em delação (art. 4º, § 16, III, da Lei 12.850/13); a corroboração exige elementos específicos sobre a conduta de cada réu, não genéricos. Réu absolvido.
@@ -5851,7 +9082,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 05. Tendo a apelação defensiva sido provida para absolver o acusado em face de todas as imputações delitivas, resta prejudicado o recurso ministerial exclusivamente dirigido ao recrudescimento das reprimendas e do regime prisional.
   > (TJMG, Apelação Criminal n. 1.0702.16.075074-2/001, relator Desembargador Rubens Gabriel Soares, 6ª Câmara Criminal, julgado em 24/11/2020, publicado em 30/11/2020.)
 
-## 453. RESE nº 1.0024.12.210216-3/001 (TJMG)
+## 819. RESE nº 1.0024.12.210216-3/001 (TJMG)
 - Decisão colegiada. Relator: Des. Nelson Missias de Morais. 2ª Câmara Criminal. Publicado em 28/08/2020.
 - Crime / Tema: Homicídio qualificado · Pronúncia · Testemunho indireto · Tribunal do Júri
 - Resumo: Pronúncia sustentada só em boatos e testemunho indireto não se mantém: 1º recorrente impronunciado. Para os outros dois, pronúncia mantida com indícios do inquérito, sem ofensa ao art. 155 do CPP, decotado o motivo fútil.
@@ -5867,7 +9098,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > - Primeiro recurso provido e segundo recurso provido em parte.
   > (TJMG, Recurso em Sentido Estrito n. 1.0024.12.210216-3/001, relator Desembargador Nelson Missias de Morais, 2ª Câmara Criminal, julgado em 20/8/2020, publicado em 28/8/2020.)
 
-## 454. REsp nº 1871856 / SE (STJ)
+## 820. REsp nº 1871856 / SE (STJ)
 - Decisão colegiada. Relator: Min. Nefi Cordeiro. Sexta Turma. Publicado em 30/06/2020.
 - Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
 - Resumo: No tráfico, a flagrância permanente não basta, por si só, para a busca domiciliar sem mandado. Denúncia anônima sem outros elementos, sem investigação prévia, não é justa causa. Provas nulas, assim como as derivadas; réu absolvido (art. 386, II, do CPP).
@@ -5880,7 +9111,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. Recurso especial provido para reconhecer a ilicitude das provas obtidas por meio de violação de domicílio e dela derivadas, por conseguinte, absolver o recorrente, com fulcro no art. 386, II, do CPP.
   > (REsp n. 1.871.856/SE, relator Ministro Nefi Cordeiro, Sexta Turma, julgado em 23/6/2020, DJe de 30/6/2020.)
 
-## 455. AgRg no HC nº 157.627 / PR (STF)
+## 821. AgRg no HC nº 157.627 / PR (STF)
 - Decisão colegiada. Relator: Min. Edson Fachin; redator do acórdão: Min. Ricardo Lewandowski. Segunda Turma. Publicado em 17/03/2020.
 - Crime / Tema: Corrupção passiva · Lavagem de dinheiro · Colaboração premiada
 - Resumo: Memoriais dos réus colaboradores, com carga acusatória, devem preceder os dos delatados; prazo comum ofende o contraditório e a ampla defesa. Julgamento anulado a partir do fim da instrução. Precedente que originou a tese do HC nº 166.373.
@@ -5893,7 +9124,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > IV – Agravo regimental provido, para conhecer e conceder a ordem.
   > (STF, AgRg no HC n. 157.627/PR, relator Ministro Edson Fachin, redator do acórdão Ministro Ricardo Lewandowski, Segunda Turma, julgado em 27/8/2019, DJe de 17/3/2020.)
 
-## 456. AgRg no REsp nº 1838513 / RS (STJ)
+## 822. AgRg no REsp nº 1838513 / RS (STJ)
 - Decisão colegiada. Relator: Min. Antonio Saldanha Palheiro. Sexta Turma. Publicado em 21/11/2019.
 - Crime / Tema: Homicídio qualificado · Pronúncia · Testemunho indireto · Tribunal do Júri
 - Resumo: Pronúncia não pode se basear exclusivamente em boatos e testemunho de ouvir dizer sem indicação da fonte. Agravo do MPF desprovido; despronúncia mantida.
@@ -5904,7 +9135,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 2. Agravo regimental desprovido.
   > (AgRg no REsp n. 1.838.513/RS, relator Ministro Antonio Saldanha Palheiro, Sexta Turma, julgado em 19/11/2019, DJe de 21/11/2019.)
 
-## 457. ApCrim nº 1.0024.17.131538-5/001 (TJMG)
+## 823. ApCrim nº 1.0024.17.131538-5/001 (TJMG)
 - Decisão colegiada. Relator: Des. Pedro Vergara. 5ª Câmara Criminal. Publicado em 07/10/2019.
 - **Verificar antes de citar:** Esta decisão consta do acervo somente pela tese: policiais que apenas repetem o relato extrajudicial da vítima, não confirmado em juízo, não provam a grave ameaça do roubo. O acórdão é inconsistente quanto à extinção da punibilidade: o voto fala em cumprimento da pena e o dispositivo, em prescrição. Não a cite por esse ponto e confira o inteiro teor antes de usar.
 - Crime / Tema: Roubo · Furto · Testemunho indireto · Dosimetria
@@ -5919,7 +9150,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 05. Recurso parcialmente provido.
   > (TJMG, Apelação Criminal n. 1.0024.17.131538-5/001, relator Desembargador Pedro Vergara, 5ª Câmara Criminal, julgado em 1/10/2019, publicado em 7/10/2019.)
 
-## 458. HC nº 496533 / DF (STJ)
+## 824. HC nº 496533 / DF (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 18/06/2019.
 - Crime / Tema: Organização criminosa · Corrupção passiva · Lavagem de dinheiro · Crimes contra o sistema financeiro · Prisão e medidas cautelares
 - Resumo: Organização criminosa desmontada, diretoria do banco trocada e cinco meses de prisão: os riscos de reiteração seguem presentes, mas diminuídos, e as cautelares do art. 319 do CPP bastam no lugar da preventiva, mesmo para o apontado como líder do grupo. O voto ressalva que a contemporaneidade pode ser relativizada no pertencimento a organização criminosa, salvo evidência em contrário. Ordem concedida.
@@ -5934,7 +9165,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 6. Habeas corpus concedido para substituir a prisão preventiva por cautelares descritas no voto, sem prejuízo de imposição de outras que o prudente arbítrio do Juiz natural da causa entender cabíveis e adequadas.
   > (HC n. 496.533/DF, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 11/6/2019, DJe de 18/6/2019.)
 
-## 459. HC nº 495894 / DF (STJ)
+## 825. HC nº 495894 / DF (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 17/06/2019.
 - Crime / Tema: Organização criminosa · Lavagem de dinheiro · Prisão e medidas cautelares
 - Resumo: Organização criminosa desarticulada e paciente sem maior protagonismo: os riscos de reiteração seguem presentes, mas diminuídos, e as cautelares do art. 319 do CPP bastam no lugar da preventiva. O voto ressalva que a contemporaneidade pode ser relativizada no pertencimento a organização criminosa, salvo evidência em contrário. Ordem concedida.
@@ -5947,7 +9178,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 4. Habeas corpus concedido para substituir a prisão preventiva por cautelares descritas no voto, sem prejuízo de imposição de outras que o prudente arbítrio do Juiz natural da causa entender cabíveis e adequadas.
   > (HC n. 495.894/DF, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 11/6/2019, DJe de 17/6/2019.)
 
-## 460. REsp nº 1795341 / RS (STJ)
+## 826. REsp nº 1795341 / RS (STJ)
 - Decisão colegiada. Relator: Min. Nefi Cordeiro. Sexta Turma. Publicado em 14/05/2019.
 - Crime / Tema: Concussão (CPM) · Quebra de sigilo · Quebra da cadeia de custódia · Acesso da defesa às provas · Prescrição
 - Resumo: A defesa tem direito de acessar todos os áudios da interceptação; a seleção dos trechos só pela acusação quebra a cadeia de custódia e viola a paridade de armas (art. 9º da Lei 9.296/96). Prova anulada e prescrição reconhecida.
@@ -5961,7 +9192,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 5. Recursos especiais providos para declarar a nulidade da interceptação telefônica e das provas dela decorrentes, reconhecendo, por consequência, a superveniência da prescrição da pretensão punitiva do Estado, de ofício.
   > (REsp n. 1.795.341/RS, relator Ministro Nefi Cordeiro, Sexta Turma, julgado em 7/5/2019, DJe de 14/5/2019.)
 
-## 461. Inq nº 3.994 / DF (STF)
+## 827. Inq nº 3.994 / DF (STF)
 - Decisão colegiada. Relator: Min. Edson Fachin; redator do acórdão: Min. Dias Toffoli. Segunda Turma. Publicado em 06/04/2018.
 - Crime / Tema: Corrupção passiva · Lavagem de dinheiro · Colaboração premiada · Justa causa
 - Resumo: Palavra do colaborador sem corroboração não basta nem para receber a denúncia (art. 4º, § 16, da Lei 12.850/13); anotação feita pelo próprio colaborador não serve de corroboração. Denúncia rejeitada por falta de justa causa (art. 395, III, do CPP).
@@ -5981,7 +9212,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 11. Denúncia rejeitada quanto aos parlamentares federais, nos termos do art. 395, III, do Código de Processo Penal, com determinação de baixa dos autos ao primeiro grau para as providências que se reputarem pertinentes em relação ao denunciado sem prerrogativa de foro.
   > (STF, Inq n. 3.994/DF, relator Ministro Edson Fachin, redator do acórdão Ministro Dias Toffoli, Segunda Turma, julgado em 18/12/2017, DJe de 6/4/2018.)
 
-## 462. REsp nº 1674198 / MG (STJ)
+## 828. REsp nº 1674198 / MG (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 12/12/2017.
 - Crime / Tema: Homicídio qualificado · Pronúncia · Testemunho indireto · Tribunal do Júri
 - Resumo: É inadmissível pronúncia fundada exclusivamente em boatos e testemunho indireto (por ouvir dizer). Recorrentes despronunciados, sem prejuízo de nova denúncia diante de provas novas.
@@ -5995,7 +9226,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 5. Recurso especial parcialmente conhecido e, nessa extensão, provido, para reformar o acórdão recorrido de modo a despronunciar os recorrentes nos autos do Processo n. 0702.08.432189-3, em trâmite no Juízo de Direito da Vara de Crimes contra a Pessoa da Comarca de Uberlândia, sem prejuízo do oferecimento de nova denúncia em eventual superveniência de provas.
   > (REsp n. 1.674.198/MG, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 5/12/2017, DJe de 12/12/2017.)
 
-## 463. AgRg no Inq nº 1093 / DF (STJ)
+## 829. AgRg no Inq nº 1093 / DF (STJ)
 - Decisão colegiada. Relatora: Min.ª Nancy Andrighi. Corte Especial. Publicado em 13/09/2017.
 - **Resultado desfavorável à defesa:** Agravo desprovido (vale pela tese)
 - Crime / Tema: Lavagem de dinheiro · Corrupção passiva · Falsidade ideológica · Colaboração premiada
@@ -6013,7 +9244,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 8. Agravo regimental improvido.
   > (AgRg no Inq n. 1.093/DF, relatora Ministra Nancy Andrighi, Corte Especial, julgado em 6/9/2017, DJe de 13/9/2017.)
 
-## 464. ApCrim nº 1.0079.15.056165-6/001 (TJMG)
+## 830. ApCrim nº 1.0079.15.056165-6/001 (TJMG)
 - Decisão colegiada. Relator: Des. Pedro Vergara. 5ª Câmara Criminal. Publicado em 09/08/2017.
 - Crime / Tema: Roubo · Testemunho indireto · Reconhecimento de pessoa
 - Resumo: Reconhecimento fotográfico não confirmado em juízo e testemunhas que só repetem o que ouviram não bastam para condenar por roubo. Réu absolvido (in dubio pro reo).
@@ -6024,7 +9255,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 2. Recurso provido.
   > (TJMG, Apelação Criminal n. 1.0079.15.056165-6/001, relator Desembargador Pedro Vergara, 5ª Câmara Criminal, julgado em 1/8/2017, publicado em 9/8/2017.)
 
-## 465. REsp nº 1574681 / RS (STJ)
+## 831. REsp nº 1574681 / RS (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 30/05/2017.
 - Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
 - Resumo: Nem todo crime permanente autoriza o ingresso sem mandado: são necessárias fundadas razões extraídas do contexto anterior à entrada. O réu estava em suposto ponto de venda e correu para casa ao ver a polícia: isso é suspeita vaga, que permitiria abordagem na rua, mas não a entrada na casa. O consentimento do morador deve ser comprovado. Provas nulas (frutos da árvore envenenada); mantida a absolvição.
@@ -6048,7 +9279,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 15. Recurso especial não provido, para manter a absolvição do recorrido.
   > (REsp n. 1.574.681/RS, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 20/4/2017, DJe de 30/5/2017.)
 
-## 466. APn nº 746 / MT (STJ)
+## 832. APn nº 746 / MT (STJ)
 - Decisão colegiada. Relator: Min. Humberto Martins; redatora do acórdão: Min.ª Maria Thereza de Assis Moura. Corte Especial. Publicado em 15/02/2017.
 - Crime / Tema: Peculato · Colaboração premiada · Justa causa · Prescrição
 - Resumo: A delação é meio de obtenção de prova e só sustenta o recebimento da denúncia se corroborada. Denúncia de peculato rejeitada por falta de justa causa; fatos de 1999 prescritos.
@@ -6065,7 +9296,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 8. Denúncia rejeitada por ausência de justa causa.
   > (APn n. 746/MT, relator Ministro Humberto Martins, relatora para acórdão Ministra Maria Thereza de Assis Moura, Corte Especial, julgado em 19/12/2016, DJe de 15/2/2017.)
 
-## 467. ApCrim nº 1.0313.13.008010-1/002 (TJMG)
+## 833. ApCrim nº 1.0313.13.008010-1/002 (TJMG)
 - Decisão colegiada. Relator: Des. Nelson Missias de Morais. 2ª Câmara Criminal. Publicado em 17/10/2016.
 - Crime / Tema: Homicídio qualificado · Testemunho indireto · Tribunal do Júri
 - Resumo: Condenação do Júri sustentada só em boatos e ouvir dizer de uma única fonte de credibilidade duvidosa, com álibi não desconstituído, é manifestamente contrária à prova dos autos. Julgamento anulado, com novo Júri.
@@ -6076,7 +9307,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 2. O acervo probatório inteiramente constituído através da palavra de uma testemunha cujas palavras têm duvidosa credibilidade não é apto a sustentar minimamente a tese acusatória, sendo imperioso reconhecer o divórcio entre as provas dos autos e a decisão do Conselho de Sentença, o que autoriza a anulação do julgamento com a consequente submissão do acusado a novo Júri.
   > (TJMG, Apelação Criminal n. 1.0313.13.008010-1/002, relator Desembargador Nelson Missias de Morais, 2ª Câmara Criminal, julgado em 6/10/2016, publicado em 17/10/2016.)
 
-## 468. EDcl na ApCrim nº 1.0134.09.129196-0/002 (TJMG)
+## 834. EDcl na ApCrim nº 1.0134.09.129196-0/002 (TJMG)
 - Decisão colegiada. Relator: Des. Doorgal Borges de Andrada. 4ª Câmara Criminal. Publicado em 23/08/2016.
 - Crime / Tema: Tráfico de drogas · Associação para o tráfico · Acesso da defesa às provas
 - Resumo: O acórdão foi omisso sobre os documentos juntados pela acusação nas contrarrazões sem vista à defesa. Embargos acolhidos para decretar a nulidade por cerceamento de defesa.
@@ -6087,7 +9318,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > - Embargos acolhidos para decretar a nulidade.
   > (TJMG, Embargos de Declaração Criminal n. 1.0134.09.129196-0/002, relator Desembargador Doorgal Borges de Andrada, 4ª Câmara Criminal, julgado em 17/8/2016, publicado em 23/8/2016.)
 
-## 469. RE nº 603.616 / RO (STF)
+## 835. RE nº 603.616 / RO (STF)
 - Decisão colegiada (repercussão geral). Relator: Min. Gilmar Mendes. Plenário. Publicado em 10/05/2016.
 - **Resultado desfavorável à defesa:** Recurso desprovido (vale pela tese)
 - Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio · Repercussão geral
@@ -6103,7 +9334,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 7. Caso concreto. Existência de fundadas razões para suspeitar de flagrante de tráfico de drogas. Negativa de provimento ao recurso.
   > (STF, RE n. 603.616/RO, relator Ministro Gilmar Mendes, Tribunal Pleno, julgado em 5/11/2015, DJe de 10/5/2016.)
 
-## 470. HC nº 341790 / PR (STJ)
+## 836. HC nº 341790 / PR (STJ)
 - Decisão colegiada. Relator: Min. Felix Fischer. Quinta Turma. Publicado em 04/05/2016.
 - **Resultado desfavorável à defesa:** HC não conhecido (vale pela tese)
 - Crime / Tema: Organização criminosa · Lavagem de dinheiro · Corrupção ativa · Colaboração premiada · Cabimento do HC · Acesso da defesa às provas
@@ -6119,7 +9350,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > VI - Consoante o princípio pas de nullité sans grief, evidenciado no art. 563 do CPP ("nenhum ato será declarado nulo, se da nulidade não resultar prejuízo para a acusação ou para a defesa"), não há que se falar em declaração de nulidade de ato processual se dele não resultou qualquer prejuízo concreto para a defesa do paciente. Habeas corpus não conhecido.
   > (HC n. 341.790/PR, relator Ministro Felix Fischer, Quinta Turma, julgado em 26/4/2016, DJe de 4/5/2016.)
 
-## 471. HC nº 127.483 / PR (STF)
+## 837. HC nº 127.483 / PR (STF)
 - Decisão colegiada. Relator: Min. Dias Toffoli. Plenário. Publicado em 04/02/2016.
 - **Resultado desfavorável à defesa:** Ordem denegada (vale pela tese)
 - Crime / Tema: Organização criminosa · Colaboração premiada
@@ -6141,7 +9372,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 12. Habeas corpus do qual se conhece. Ordem denegada.
   > (STF, HC n. 127.483/PR, relator Ministro Dias Toffoli, Tribunal Pleno, julgado em 27/8/2015, DJe de 4/2/2016.)
 
-## 472. Inq nº 4.130 QO / PR (STF)
+## 838. Inq nº 4.130 QO / PR (STF)
 - Decisão colegiada. Relator: Min. Dias Toffoli. Plenário. Publicado em 03/02/2016.
 - Crime / Tema: Organização criminosa · Lavagem de dinheiro · Corrupção passiva · Colaboração premiada · Competência
 - Resumo: Colaboração premiada não fixa competência: crimes delatados sem conexão com a investigação principal são tratados como encontro fortuito de provas e seguem as regras comuns (arts. 70 e 78 do CPP). Feito remetido à Justiça Federal de SP, com atos preservados pelo juízo aparente.
@@ -6170,7 +9401,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 20. A questão de ordem se resolve no sentido do desmembramento do feito, a fim de que a investigação prossiga perante a Suprema Corte somente em relação à autoridade com prerrogativa de foro, com a consequente remessa de cópia dos autos à Seção Judiciária do Estado de São Paulo, independentemente da publicação do acórdão, para livre distribuição, preservada a validade dos atos praticados na origem, inclusive medidas cautelares, dentre as quais a prisão preventiva de um dos investigados, tendo em vista a aplicação da teoria do juízo aparente (HC nº 81.260/ES, Pleno, Relator o Ministro Sepúlveda Pertence, DJ de 19/4/02).
   > (STF, Inq n. 4.130 QO/PR, relator Ministro Dias Toffoli, Tribunal Pleno, julgado em 23/9/2015, DJe de 3/2/2016.)
 
-## 473. REsp nº 1388440 / ES (STJ)
+## 839. REsp nº 1388440 / ES (STJ)
 - Decisão colegiada. Relator: Min. Nefi Cordeiro. Sexta Turma. Publicado em 17/03/2015.
 - Crime / Tema: Crimes contra as relações de consumo · Prescrição
 - Resumo: Mutatio libelli: se a denúncia imputa dolo, condenar por culpa exige aditamento do MP (art. 384 do CPP), mesmo com pena menor. Sentença anulada e prescrição reconhecida.
@@ -6184,7 +9415,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > 5. Recurso parcialmente provido para anular a sentença condenatória e julgar extinta a punibilidade dos recorrentes.
   > (REsp n. 1.388.440/ES, relator Ministro Nefi Cordeiro, Sexta Turma, julgado em 5/3/2015, DJe de 17/3/2015.)
 
-## 474. ApCrim nº 1.0522.13.000319-0/001 (TJMG)
+## 840. ApCrim nº 1.0522.13.000319-0/001 (TJMG)
 - Decisão colegiada. Relator: Juiz convocado Amauri Pinto Ferreira; redator do acórdão: Des. Doorgal Andrada. 4ª Câmara Criminal. Publicado em 27/01/2015.
 - Crime / Tema: Posse ilegal de arma de fogo · Acesso da defesa às provas
 - Resumo: Documentos juntados pela acusação nas contrarrazões, sem vista à defesa, causam nulidade absoluta por cerceamento de defesa. Processo anulado desde a remessa ao Tribunal, para a defesa se manifestar sobre eles. Decisão por maioria, vencido o relator.
@@ -6197,7 +9428,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
   > APELAÇÃO CRIMINAL - CRIME PREVISTO NO ART. 12 DA LEI Nº 10.826/03 - PRELIMINARES - NULIDADE DO PROCESSO - DESRESPEITO ÀS REGRAS DE CONEXÃO E VIOLAÇÃO AOS PRINCÍPIOS DO CONTRADITÓRIO E DA AMPLA DEFESA - INOCORRÊNCIA - ABSOLVIÇÃO - IMPOSSIBILIDADE - ESTADO DE NECESSIDADE E ERRO DE PROIBIÇÃO - CAUSAS EXCLUDENTES DE ILICITUDE E DE CULPABILIDADE NÃO CARACTERIZADAS - REDUÇÃO DO VALOR DA MULTA E DA PRESTAÇÃO PECUNIÁRIA - INVIABILIDADE - PRELIMINARES REJEITADAS E RECURSO DESPROVIDO - ERRO MATERIAL NA SENTENÇA - CORREÇÃO DE OFÍCIO. - Uma vez proferida sentença definitiva em um dos feitos, não há falar em conexão, pois, nesse caso, a unidade dos processos somente ocorrerá em sede de execução, nos termos do disposto no art. 82 do CPP. - Para que haja a configuração do estado de necessidade, é mister que haja uma situação de perigo atual, o que não ocorreu no caso em comento. - É pouco crível que uma pessoa de diligência normal desconheça a proibição de se portar arma de fogo sem a devida autorização legal, mormente após a grande repercussão gerada em torno da campanha pelo desarmamento. - A redução, nesta seara recursal, do valor da prestação pecuniária imposta ao apelante na sentença afigura-se francamente inoportuna, nada impedindo, contudo, que o acusado formule o pedido que entender conveniente perante o Juízo da Execução. - Constatado erro material na fixação da pena, deve-se proceder à sua correção de ofício.
   > (TJMG, Apelação Criminal n. 1.0522.13.000319-0/001, relator Juiz de Direito Convocado Amauri Pinto Ferreira, relator para o acórdão Desembargador Doorgal Andrada, 4ª Câmara Criminal, julgado em 16/1/2014, publicado em 27/1/2015.)
 
-## 475. Inq nº 1.674 / PA (STF)
+## 841. Inq nº 1.674 / PA (STF)
 - Decisão colegiada. Relator: Min. Ilmar Galvão; redator do acórdão: Min. Sepúlveda Pertence. Plenário. Publicado em 01/08/2003.
 - Crime / Tema: Crimes contra a honra · Imunidade do advogado
 - Resumo: Pelo art. 7º, § 2º, do Estatuto da OAB, a imunidade profissional do advogado cobre injúria e difamação dirigidas ao juiz, desde que pertinentes à causa. Isso superou a jurisprudência do art. 142 do CP; a suspensão cautelar no STF só atingiu o desacato. A imunidade alcança a manifestação à imprensa do Advogado-Geral da União sobre despacho em causa contra a União. Queixa-crime extinta, por maioria.

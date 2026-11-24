@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 40 de 48 (decisões 391 a 400)
+# Acervo de Jurisprudência — Cury Advogados — parte 40 de 85 (decisões 391 a 400)
 
-Decisões catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 475 decisões, da mais recente para a mais antiga (por data de publicação).
+Decisões catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 841 decisões, da mais recente para a mais antiga (por data de publicação).
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,168 +8,154 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 391. ARE nº 1.042.075 / RJ (STF)
-- Decisão colegiada (repercussão geral). Relator: Min. Dias Toffoli. Plenário. Publicado em 24/09/2025.
-- **Resultado desfavorável à defesa:** Recurso do MP provido (vale pela tese)
-- Crime / Tema: Roubo · Prova digital · Quebra de sigilo · Repercussão geral
-- Resumo: Tema 977/STF — A apreensão do celular não depende de ordem judicial, mas o acesso aos dados do aparelho apreendido em flagrante exige consentimento expresso e livre do titular ou prévia decisão judicial fundamentada (arts. 7º, III, e 10, § 2º, do Marco Civil da Internet). No encontro fortuito, o acesso só para identificar o autor ou o dono dispensa a ordem, com justificação posterior. A polícia pode preservar os dados (backup) antes da autorização, sem explorar o conteúdo (EDcl). Efeitos prospectivos. No caso, celular achado no local do roubo; recurso do MP provido e condenação restabelecida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1042075.pdf
-- Embargos de declaração: https://ladirf.github.io/acervo/pdfs/ed-are-1042075.pdf
+## 391. SL nº 1.967 / RS (STF)
+- Decisão monocrática. Relator: Ministro Presidente. Presidência. Publicado em 16/11/2026.
+- Crime / Tema: Homicídio qualificado · Prisão e medidas cautelares
+- Resumo: Suspensão de liminar é, em regra, incabível contra decisão em habeas corpus penal; só em caso excepcionalíssimo, e nunca como sucedâneo recursal do MP. Pedido sem seguimento; mantida a prisão domiciliar de réu pronunciado, cuja revisão exigiria reexame de fatos.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sl-1967.pdf
+
+## 392. Rcl nº 100.846 / SP (STF)
+- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 16/11/2026.
+- Crime / Tema: Organização criminosa · Furto · Prisão e medidas cautelares
+- Resumo: Gestante presa preventivamente por crime sem violência ou grave ameaça: a regra é a prisão domiciliar (HC coletivo 143.641/STF), afastada só por situação excepcional fundamentada; gestação sem alto risco e pré-natal no presídio não bastam. Reclamação procedente.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-100846.pdf
+
+## 393. RHC nº 279.704 / SP (STF)
+- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 16/11/2026.
+- Crime / Tema: Organização criminosa · Associação para o tráfico · Cabimento do HC
+- Resumo: HC de próprio punho do preso, levado à DPU pelo acordo de cooperação com o STJ, deve ter o mérito examinado pelo STJ, ainda que funcione como substitutivo de revisão criminal, para não esvaziar o acordo. RHC parcialmente provido; o STF não examinou o mérito e a condenação segue.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-279704.pdf
+
+## 394. HC nº 278.867 / SP (STF)
+- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 16/11/2026.
+- Crime / Tema: Receptação · Dosimetria
+- Resumo: Reincidência e maus antecedentes, sem explicar por que exigem regime mais rigoroso, não sustentam o fechado para pena de 1 ano, 4 meses e 24 dias (Súmula 719/STF). Restabelecida a sentença (regime aberto) por HC de ofício, superada a supressão de instância.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-278867.pdf
+
+## 395. AREsp nº 3214098 / MG (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 13/11/2026.
+- Crime / Tema: Uso de documento falso · Prescrição
+- Resumo: Prescrição retroativa pela pena concreta (2 anos) consumada entre a sentença e o acórdão condenatório, depois do trânsito para a acusação; a tese, deduzida na apelação e enfrentada na origem, está prequestionada. Punibilidade extinta.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3214098.pdf
 - Ementa oficial:
-  > Recurso extraordinário com agravo. Julgamento sob a sistemática da repercussão geral. Constitucional. Processual penal. Aparelho celular encontrado fortuitamente no local do crime. Acesso à agenda telefônica, aos registros de chamadas e às fotografias arquivadas no aparelho sem prévia autorização judicial. Condenação em primeira instância. Acórdão recorrido em que se reconheceu a ilicitude da prova. Violação do sigilo das comunicações (CF, art. 5º, inciso XII). Aplicação da teoria dos frutos da árvore envenenada. Absolvição do recorrido por insuficiência de provas. Alteração considerável do contexto fático e normativo. Transformação tecnológica. Superveniência do MCI, da LGPD e da EC nº 115, de 2022. Direito à proteção dos dados pessoais nos meios digitais. Autodeterminação informacional. Proteção jurídica especial e autônoma. Direitos fundamentais à vida privada e à intimidade. Superação do entendimento firmado no HC nº 91.867/PA. Necessidade de consentimento ou de prévia autorização judicial para acesso aos dados contidos no aparelho celular apreendido em prisão em flagrante. Contemporização desse entendimento nas situações de encontro fortuito do aparelho no local do crime. Identificação do autor do fato ou do proprietário do aparelho celular. Licitude da prova. Restabelecimento da condenação. Possibilidade de preservação cautelar dos dados. Recurso provido.
-  > I. CASO EM EXAME
-  > 1. No caso dos autos, o aparelho celular foi encontrado fortuitamente no local dos fatos e apreendido pela autoridade policial (CPP, art. 6º, inciso II). A identificação do autor do delito decorreu do exame da agenda telefônica, dos registros de chamadas e de fotografias constantes do aparelho celular pelos agentes policiais, sem consentimento de quem de direito ou prévia autorização judicial, o qual permitiu a coleta de evidências que nortearam a realização de diligências que culminaram na identificação e na prisão do autor do fato (flagrante impróprio) e em sua posterior condenação, em primeira instância, pelo crime de roubo.
-  > II. QUESTÃO EM DISCUSSÃO
-  > 2. A controvérsia constitucional posta nos autos consiste em saber se a autoridade policial pode acessar, sem prévia autorização judicial, os dados armazenados em aparelho celular encontrado fortuitamente no local do crime e apreendido nos termos do art. 6º, inciso II, do CPP.
-  > III. RAZÕES DE DECIDIR
-  > 3. Os smartphones já eram realidade no país em 2013. Tais aparelhos multifuncionais, além de servirem de instrumento para os serviços ordinários de telefonia móvel, permitem a produção, o armazenamento, a transmissão e a reprodução de arquivos dos mais diversos formatos (textos, imagens, áudios e vídeos) e – mais que isso – viabilizam o acesso amplo e irrestrito à internet e, por conseguinte, às redes sociais, aos provedores de e-mail, às plataformas bancárias e de e-commerce, a uma miríade de sites e blogs e aos inúmeros aplicativos de mensagens instantâneas, inclusive gratuitamente. Graças aos smartphones, “o mundo passou a caber na palma da mão”. Mas, à medida que isso acontecia, as informações pessoais também se concentraram nos aparelhos celulares. Hoje, as múltiplas funcionalidades dos aparelhos celulares geram dados e metadados que são registrados na memória física do aparelho, ou “em nuvem”, e podem ser facilmente acessados, rastreados e/ou recuperados.
-  > 4. Examinados em conjunto, dados e metadados revelam um espectro enorme de dados pessoais, o que torna possível uma investigação completa e – diga-se de passagem – muito eficiente acerca das preferências pessoais, das relações familiares e interpessoais, dos hábitos de vida, de trabalho e de consumo e, em última análise, da forma de pensar, de agir e de decidir de determinado indivíduo. Isso sem falar, obviamente, das facilidades que o acesso proporciona para a intrusão indevida e “para o futuro”, a partir da instalação de softwares “espiões”.
-  > 5. A possibilidade de se acessar, por meio de aparelhos celulares, bem mais que metadados relativos à comunicação telefônica desloca a discussão travada nos autos para a questão da inviolabilidade da intimidade, da vida privada, da honra e da imagem (CF/88, art. 5º, inciso X), do direito à proteção dos dados pessoais, inclusive nos meios digitais (CF/88, art. 5º, inciso LXXIX, introduzido pela Emenda Constitucional nº 115, de 2022), e do direito à autodeterminação informacional, os quais conferem proteção jurídica especial e diferenciada aos dados pessoais armazenados e justificam a superação do entendimento firmado no HC nº 91.867/PA para se construir uma solução mais condizente com a nova realidade.
-  > 6. Após revisitar os precedentes sobre a matéria, verifica-se que a jurisprudência do Supremo Tribunal Federal acabou encampando, ao menos em parte, o texto seminal do Professor Tércio Sampaio Ferraz Júnior, para quem, “[o] sigilo, no inciso XII do art. 5º, está referido à comunicação, no interesse da defesa da privacidade”. Isso não significa, contudo, que o texto constitucional asseguraria proteção jurídica apenas e tão somente à “comunicação de dados”, isto é, ao “fluxo comunicacional”, ou aos “dados em trânsito”. Como lembrou Ferraz Júnior, os “dados estáticos”, ou seja, os “dados armazenados” também são passíveis de proteção jurídica e, embora não se revistam sempre e incondicionalmente de caráter sigiloso, podem alcançar tal qualidade a depender das circunstâncias, encontrando guarida, por exemplo, no disposto no art. 5º, inciso X, do texto constitucional.
-  > 7. A Emenda Constitucional nº 115, de 2022, ao introduzir no art. 5º da Constituição o inciso LXXIX, segundo o qual “é assegurado, nos termos da lei, o direito à proteção dos dados pessoais, inclusive nos meios digitais” e, antes dela, as Leis nº 12.695/14 e nº 13.709/18, que instituíram no ordenamento jurídico brasileiro, respectivamente, o Marco Civil da Internet e a Lei Geral de Proteção de Dados, passaram a conferir proteção jurídica especial e autônoma aos dados pessoais. Assim, enquanto o primeiro diploma legal elevou ao patamar de direito dos usuários de internet a inviolabilidade e o sigilo de suas comunicações privadas armazenadas e o não fornecimento de seus dados pessoais, a segunda lei alçou a proteção jurídica dos dados pessoais a uma categoria autônoma com relação aos direitos à privacidade e à intimidade (CF, art. 5º, inciso X).
-  > 8. Não se pode olvidar, ainda, que o direito à privacidade, apesar de relativamente recente, passou – e ainda passa – por considerável ressignificação. É dizer, no contexto da sociedade atual, a possibilidade de o indivíduo proceder ao controle dos dados que dizem respeito à própria pessoa – porque eles consistem em manifestação de sua personalidade – é conditio sine qua non para a preservação de sua personalidade e para o desenvolvimento pleno de sua autonomia. Isso porque é o direito à privacidade que assegura a cada indivíduo um espaço próprio de experimentação, no qual é possível a cada qual expressar “sentimentos, reflexões, visões de mundo e experiências pessoais sem medo de estar sendo observado por órgãos estatais” (GRECO, Luís; GLEIZER, Orlandino. A infiltração online no processo penal – Notícia sobre a experiência alemã. Revista Brasileira de Direito Processual Penal. Porto Alegre, v. 5, n. 3, set./dez. 2019, p. 1495).
-  > IV. DISPOSITIVO E TESE
-  > 9. Recurso extraordinário com agravo ao qual se dá provimento para se reconhecer a licitude da prova e se restabelecer a sentença condenatória proferida em primeiro grau de jurisdição, fixando-se a seguinte tese de repercussão geral: “1. A mera apreensão de aparelho celular, nos termos do art. 6º do CPP ou em flagrante delito, não está sujeita à reserva de jurisdição. Contudo, o acesso aos dados nele contidos deve observar as seguintes condicionantes: 1.1 Nas hipóteses de encontro fortuito de aparelho celular, o acesso aos respectivos dados para o fim exclusivo de se esclarecer a autoria do fato supostamente criminoso, ou quem seja o proprietário do aparelho, não depende de consentimento ou de prévia decisão judicial, desde que justificada posteriormente a adoção da medida. 1.2 No caso de aparelho celular apreendido por ocasião de prisão em flagrante, o acesso aos respectivos dados está condicionado ao consentimento expresso e livre do titular dos dados ou de prévia decisão judicial (cf. art. 7º, inciso III, e art. 10, § 2º, da Lei nº 12.965/14) que justifique, com base em elementos concretos, a proporcionalidade da medida e delimite sua abrangência à luz dos direitos fundamentais à intimidade, à privacidade, à proteção dos dados pessoais e à autodeterminação informacional, inclusive nos meios digitais (art. 5º, incisos X e LXXIX, da CRFB/88). Nesses casos, a celeridade se impõe, devendo a autoridade policial atuar com a maior rapidez e eficiência possível e o Poder Judiciário conferir tramitação e apreciação prioritárias aos pedidos dessa natureza, inclusive em regime de plantão. 2. A autoridade policial poderá adotar as providências necessárias para a preservação dos dados e metadados contidos no aparelho celular apreendido antes da autorização judicial, justificando posteriormente a adoção da medida. 3. As teses acima enunciadas só produzirão efeitos prospectivos, ressalvados os pedidos eventualmente formulados pelas defesas até a data do encerramento do presente julgamento".
-  > (STF, ARE n. 1.042.075/RJ, relator Ministro Dias Toffoli, Tribunal Pleno, julgado em 25/6/2025, DJe de 24/9/2025.)
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. USO DE DOCUMENTO FALSO. TERMO DE ARROLAMENTO DE CINCO FAZENDAS INEXISTENTES APRESENTADO EM EXECUÇÃO FISCAL DE DÉBITO SUPERIOR A R$ 14 MILHÕES. REPRIMENDA REDUZIDA A 2 (DOIS) ANOS DE RECLUSÃO NOS EMBARGOS DE DECLARAÇÃO. TRÂNSITO EM JULGADO PARA A ACUSAÇÃO. PRESCRIÇÃO DA PRETENSÃO PUNITIVA PELA PENA EM CONCRETO. TESE DEDUZIDA NA APELAÇÃO E ENFRENTADA PELO TRIBUNAL DE ORIGEM. PRAZO QUADRIENAL SUPERADO ENTRE A PUBLICAÇÃO DA SENTENÇA E O ACÓRDÃO CONDENATÓRIO. EXTINÇÃO DA PUNIBILIDADE. PROVIMENTO.
+  > I. Caso em exame
+  > 1. Agravo em recurso especial interposto pela defesa contra decisão que inadmitiu o recurso especial por ausência de prequestionamento da tese de prescrição e pela Súmula n. 7/STJ.
+  > 2. O réu foi condenado por uso de documento falso. Em 17/8/2009, termo de arrolamento de bens com cinco fazendas inexistentes no Município de São Desidério/BA foi apresentado como garantia em execução fiscal de débito superior a R$ 14.000.000,00. A sentença fixou a pena em 1 (um) ano e 6 (seis) meses de reclusão. O Tribunal de origem elevou-a no julgamento da apelação do Ministério Público. Nos embargos de declaração da defesa, a pena foi redimensionada para 2 (dois) anos de reclusão, em regime aberto, com substituição por penas restritivas de direitos.
+  > II. Questão em discussão
+  > 3. A questão em discussão consiste em saber se a pretensão punitiva está prescrita pela pena em concreto de 2 (dois) anos de reclusão.
+  > III. Razões de decidir
+  > 4. O agravo impugnou de forma específica os dois fundamentos da decisão de inadmissão.
+  > 5. A prescrição é matéria de ordem pública e deve ser examinada antes das demais questões. A tese foi deduzida na apelação e enfrentada pelo Tribunal de origem. A redução da pena nos embargos de declaração não alterou a questão federal debatida.
+  > 6. Fixada a pena em 2 (dois) anos de reclusão sem impugnação da acusação, o prazo prescricional é de 4 anos (arts. 109, V, e 110, § 1º, do CP). Entre a publicação da sentença, em 16/12/2019, e o acórdão condenatório, em 16/9/2025, transcorreram mais de 4 anos sem causa interruptiva.
+  > 7. Extinta a punibilidade, fica prejudicado o exame das teses de atipicidade e de absolvição.
+  > IV. Dispositivo
+  > 8. Agravo conhecido para dar provimento ao recurso especial. Punibilidade extinta pela prescrição retroativa.
+  > (AREsp n. 3.214.098/MG, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 10/11/2026, DJEN de 13/11/2026.)
 
-## 392. AgRg no HC nº 986940 / RS (STJ)
-- Decisão colegiada. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 22/09/2025.
-- Crime / Tema: Lavagem de dinheiro · Inépcia da denúncia
-- Resumo: É inepta a denúncia que só diz que o dono de revenda lavou dinheiro vendendo veículos, sem descrever o vínculo com a ocultação (arts. 41 e 395, I, do CPP). Agravo do MP desprovido; ação trancada quanto a ele.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-986940.pdf
+## 396. AREsp nº 3355942 / RS (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 13/11/2026.
+- Crime / Tema: Peculato · Execução penal · Competência
+- Resumo: A pena em regime semiaberto imposta pela Justiça Federal é executada pela Justiça Estadual, a quem cabe aferir vagas e aplicar a SV 56. Recurso provido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3355942.pdf
 - Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL. TRANCAMENTO DE AÇÃO PENAL. INÉPCIA DA DENÚNCIA. REQUISITOS DO ART. 41 DO CPP. AGRAVO REGIMENTAL NÃO PROVIDO.
-  > I. CASO EM EXAME
-  > 1. Agravo regimental interposto pelo Ministério Público contra decisão que concedeu, de ofício, ordem de habeas corpus para determinar o trancamento da ação penal em relação ao agravado.
-  > 2. Fato relevante. A denúncia não narrou as circunstâncias fáticas que vinculassem o agravado, proprietário de uma revenda de veículos, à prática de lavagem de capitais, limitando-se a afirmar que ele teria realizado a lavagem de dinheiro por meio da venda de veículos, sem descrever o liame entre sua conduta e os atos de ocultação ou dissimulação de bens e valores.
-  > 3. As decisões anteriores. A decisão agravada considerou a denúncia inepta, por ausência de descrição suficiente da conduta do agravado, nos termos do art. 395, inciso I, do Código de Processo Penal, e determinou o trancamento da ação penal.
-  > II. QUESTÃO EM DISCUSSÃO
-  > 4. A questão em discussão consiste em saber se a denúncia atende aos requisitos do art. 41 do Código de Processo Penal, especialmente quanto à descrição suficiente da conduta do agravado, para viabilizar o contraditório e a ampla defesa.
-  > III. RAZÕES DE DECIDIR
-  > 5. A denúncia deve descrever de forma clara e completa a conduta do acusado, permitindo o exercício do contraditório e da ampla defesa. A ausência de descrição suficiente torna a denúncia inepta, nos termos do art. 395, inciso I, do Código de Processo Penal.
-  > 6. A mera venda de veículos, atividade lícita, não implica necessariamente a participação do vendedor como coautor do crime de lavagem de capitais. É imprescindível que a denúncia descreva o liame entre a conduta do acusado e os atos de ocultação ou dissimulação de bens e valores.
-  > IV. DISPOSITIVO E TESE
-  > 7. Resultado do Julgamento: Agravo regimental não provido.
-  > Tese de julgamento:
-  > 1. A denúncia deve descrever de forma clara e completa a conduta do acusado para permitir o exercício do contraditório e da ampla defesa.
-  > 2. A inépcia da denúncia ocorre quando não há descrição suficiente da participação do acusado nos delitos imputados.
-  > 3. A mera venda de bens, por si só, não caracteriza a participação do vendedor como coautor do crime de lavagem de capitais, sendo necessário o detalhamento do liame entre sua conduta e os atos de ocultação ou dissimulação de bens e valores.
-  > (AgRg no HC n. 986.940/RS, relator Ministro Messod Azulay Neto, Quinta Turma, julgado em 16/9/2025, DJEN de 22/9/2025.)
+  > EXECUÇÃO PENAL. AGRAVO EM RECURSO ESPECIAL. PECULATO. PENA IMPOSTA PELA JUSTIÇA FEDERAL EM REGIME SEMIABERTO. JUÍZO DA CONDENAÇÃO QUE RETEVE O PROCESSO EXECUTIVO E HARMONIZOU O CUMPRIMENTO COM MONITORAMENTO ELETRÔNICO ANTE A SUPERLOTAÇÃO DO SISTEMA PENITENCIÁRIO PARANAENSE. PREQUESTIONAMENTO CONFIGURADO. TESE DEBATIDA PELO ACÓRDÃO SOB O ENFOQUE DA DEFESA. QUESTÃO DE DIREITO SEM REEXAME DE PROVAS. COMPETÊNCIA ESTADUAL NOS TERMOS DA SÚMULA N. 192/STJ. AFERIÇÃO DE VAGAS E APLICAÇÃO DA SÚMULA VINCULANTE N. 56/STF RESERVADAS AO JUIZ ESTADUAL. MULTA QUE ACOMPANHA A PRIVAÇÃO DE LIBERDADE. PROVIMENTO.
+  > I. Caso em exame
+  > 1. Agravo em recurso especial interposto pelo réu contra decisão que inadmitiu o recurso especial por ausência de prequestionamento do art. 91 da Lei n. 7.210/1984. O agravante foi condenado pela Justiça Federal por peculato à pena de 5 (cinco) anos, 1 (um) mês e 15 (quinze) dias, no regime semiaberto, e 119 (cento e dezenove) dias-multa.
+  > 2. O juízo federal da execução reputou notória a pouca disponibilidade de vagas para o regime semiaberto no Paraná. Concedeu ao apenado o regime semiaberto harmonizado, com tornozeleira eletrônica, sob sua própria fiscalização. Recusou a declinação da competência para a Justiça Estadual. O Tribunal Regional Federal da 4ª Região manteve a decisão.
+  > II. Questão em discussão
+  > 3. Há duas questões em discussão: (i) saber se a tese do recurso especial foi prequestionada; e (ii) saber se compete ao juízo federal ou ao juízo estadual executar a pena privativa de liberdade em regime semiaberto, e a multa cumulativa, impostas pela Justiça Federal.
+  > III. Razões de decidir
+  > 4. O agravo enfrentou de modo específico o único fundamento da decisão de inadmissão. Demonstrou que o acórdão debateu a competência para executar a pena em regime semiaberto à luz da Súmula n. 192/STJ.
+  > 5. O prequestionamento implícito dispensa a menção expressa ao dispositivo legal quando o Tribunal de origem debate a matéria sob o enfoque do recurso especial. É o caso. A controvérsia é de direito e parte de premissas fáticas incontroversas.
+  > 6. A Terceira Seção firmou que a execução da pena imposta pela Justiça Federal a ser cumprida no regime semiaberto compete à Justiça Estadual, independentemente de o apenado estar preso. Somente o juízo estadual pode verificar a existência de vaga em estabelecimento adequado e aplicar a Súmula Vinculante n. 56/STF.
+  > 7. O juízo federal fez justamente a aferição reservada ao juízo estadual. Afirmou a ausência de vagas no sistema penitenciário do Estado e, com base nela, reteve a execução. Ato normativo da Corregedoria regional não altera a repartição de competência.
+  > 8. A Terceira Seção pacificou que a pena de multa deve ser executada perante o juízo estadual da execução penal quando a este couber a pena privativa de liberdade. A execução penal é una.
+  > IV. Dispositivo
+  > 9. Agravo conhecido para dar provimento ao recurso especial.
+  > (AREsp n. 3.355.942/RS, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 10/11/2026, DJEN de 13/11/2026.)
 
-## 393. REsp nº 2001973 / RS (STJ)
-- Decisão colegiada. Relator: Min. Og Fernandes. Terceira Seção. Publicado em 16/09/2025.
-- Crime / Tema: Descaminho · Confissão espontânea · Dosimetria · Tema repetitivo
-- Resumo: Tema 1.194/STJ e revisão da Súmula 545/STJ: na redação de 2015, a confissão só atenuava a pena quando usada para formar o convencimento do julgador; na nova, de 2025, atenua (art. 65, III, d, do CP) independentemente disso, mesmo com outras provas, salvo retratação que não tenha servido à apuração dos fatos. Confissão parcial ou qualificada atenua em menor proporção e não prepondera sobre agravantes. Efeitos prejudiciais só para fatos posteriores ao acórdão. REsp da defesa parcialmente provido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2001973.pdf
+## 397. AREsp nº 3425934 / SC (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 13/11/2026.
+- Crime / Tema: Lesão corporal grave · Dosimetria
+- Resumo: Erro material na pena-base da lesão corporal grave (mínimo do art. 129, § 1º, do CP tomado como 2 anos, quando é 1) corrigido de ofício: pena de cada réu reduzida de 2 anos para 1 ano. Condenação mantida (Súmula 7/STJ).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3425934.pdf
 - Ementa oficial:
-  > DIREITO PENAL. RECURSO ESPECIAL REPETITIVO. TEMA N. 1.194 DO STJ. CONFISSÃO ESPONTÂNEA. INFLUÊNCIA NA FORMAÇÃO DO CONVENCIMENTO DO JULGADOR. DESNECESSIDADE. RETRATAÇÃO. EFEITOS. CONFISSÃO PARCIAL E QUALIFICADA. PROPORCIONALIDADE. RECURSO PARCIALMENTE PROVIDO. TESES FIXADAS COM MODULAÇÃO DE EFEITOS.
-  > I. CASO EM EXAME
-  > 1. Recurso especial interposto contra acórdão do Tribunal Regional Federal da 4ª Região que rejeitou a aplicação da atenuante da confissão espontânea, prevista no art. 65, III, d, do Código Penal, sob o fundamento de que a confissão não foi utilizada na formação do convencimento do julgador, porque retratada.
-  > 2. O recorrente busca a redução da pena com base na aplicação da atenuante da confissão espontânea e a revisão do aumento de pena derivado dos maus antecedentes.
-  > II. QUESTÃO EM DISCUSSÃO
-  > 3. Há duas questões em discussão: (i) saber se a confissão espontânea do réu não utilizada para a formação do convencimento do julgador ou para o desdobramento das investigações, bem como a confissão parcial ou qualificada, autoriza o reconhecimento da atenuante prevista no art. 65, III, d, do Código Penal, discussões objeto de recurso especial repetitivo; e (ii) saber se o aumento da pena em razão dos maus antecedentes foi aplicado de forma proporcional e razoável.
-  > III. RAZÕES DE DECIDIR
-  > 4. A confissão espontânea, prevista no art. 65, III, d, do Código Penal, é apta a promover o abrandamento da pena independentemente de ter sido utilizada na formação do convencimento do julgador, desde que não tenha havido retratação ou, no caso de retratação, que a confissão tenha servido à apuração dos fatos.
-  > 5. A atenuação deve ser aplicada em menor proporção e não poderá ser considerada preponderante no concurso com agravantes quando o fato confessado for tipificado com menor pena ou caracterizar circunstância excludente da tipicidade, da ilicitude ou da culpabilidade.
-  > 6. O aumento da pena em razão dos maus antecedentes deve observar os princípios da proporcionalidade e não obedece a critérios estritamente matemáticos, sendo possível uma elevação mais acentuada quando o agente apresentar múltiplos registros criminais.
-  > 7. Fixação de teses para o Tema n. 1.194 do STJ, conforme arts. 927, III, e 1.036 do Código de Processo Civil, com modulação de efeitos definida com fundamento no § 3º do art. 927 do mesmo diploma legal.
-  > IV. DISPOSITIVO E TESE
-  > 8. Resultado do Julgamento: Recurso parcialmente provido para aplicar a atenuante da confissão espontânea e compensá-la com a agravante da reincidência, fixando a pena definitiva em 1 ano e 7 meses de reclusão. Teses fixadas para o Tema n. 1.194 com modulação de efeitos.
-  > Teses do Tema n. 1.194 do STJ:
-  > 1. A atenuante genérica da confissão espontânea, prevista no art. 65, III, d, do Código Penal, é apta a abrandar a pena independentemente de ter sido utilizada na formação do convencimento do julgador e mesmo que existam outros elementos suficientes de prova, desde que não tenha havido retratação, exceto, neste último caso, que a confissão tenha servido à apuração dos fatos.
-  > 2. A atenuação deve ser aplicada em menor proporção e não poderá ser considerada preponderante no concurso com agravantes quando o fato confessado for tipificado com menor pena ou caracterizar circunstância excludente da tipicidade, da ilicitude ou da culpabilidade.
-  > (REsp n. 2.001.973/RS, relator Ministro Og Fernandes, Terceira Seção, julgado em 10/9/2025, DJEN de 16/9/2025.)
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVOS EM RECURSO ESPECIAL. LESÃO CORPORAL GRAVE. VÍTIMA AGREDIDA COM SOCOS E CHUTES POR DOIS RÉUS NA CASA DA NAMORADA DE UM DELES. FRATURAS NO BRAÇO E NA COSTELA COM INCAPACIDADE PARA AS OCUPAÇÕES HABITUAIS POR MAIS DE 30 DIAS. ABSOLVIÇÃO EM PRIMEIRO GRAU REFORMADA EM APELAÇÃO. PEDIDO DE RESTABELECIMENTO DA SENTENÇA. REEXAME DE PROVAS VEDADO PELA SÚMULA N. 7/STJ. ALEGADA VIOLAÇÃO DO ART. 155 DO CPP. CONDENAÇÃO APOIADA EM LAUDO PERICIAL E EM ELEMENTOS COLHIDOS SOB O CONTRADITÓRIO. DIVERGÊNCIA JURISPRUDENCIAL SEM COTEJO ANALÍTICO E COM PARADIGMA PROFERIDO EM HABEAS CORPUS. PENA-BASE CALCULADA SOBRE MÍNIMO DE 2 ANOS NÃO PREVISTO NO PRECEITO SECUNDÁRIO DO ART. 129, § 1º, DO CÓDIGO PENAL. ERRO MATERIAL EVIDENTE. DESPROVIMENTO. ORDEM CONCEDIDA DE OFÍCIO.
+  > I. Caso em exame
+  > 1. Agravos em recurso especial interpostos pelos réus RODRIGO e WILLIAN contra decisão que inadmitiu o recurso especial, interposto em petição conjunta, pela Súmula n. 7/STJ e à míngua de cotejo analítico. A sentença absolveu ambos da imputação de lesão corporal grave por insuficiência de provas. O Tribunal de origem deu provimento à apelação do Ministério Público e condenou cada um à pena de 2 (dois) anos de reclusão, em regime aberto, pelas agressões com socos e chutes que causaram à vítima fraturas no braço e na costela, com incapacidade para as ocupações habituais por mais de 30 (trinta) dias.
+  > II. Questão em discussão
+  > 2. A questão em discussão consiste em saber se (i) o pedido de restabelecimento da absolvição dispensa o reexame de provas; (ii) a condenação se apoiou exclusivamente em elementos do inquérito, em violação do art. 155 do CPP; e (iii) o dissídio jurisprudencial foi demonstrado.
+  > III. Razões de decidir
+  > 3. Os agravos impugnaram especificamente os fundamentos da decisão de inadmissão e devem ser conhecidos.
+  > 4. O acórdão recorrido afastou as contradições apontadas na sentença. Apoiou-se no relato da vítima corroborado pelo laudo pericial e desacreditou a versão de legítima defesa pela ausência de lesões nos réus. Rever essa conclusão para restabelecer a absolvição exige reexame de provas, vedado pela Súmula n. 7/STJ.
+  > 5. O dissídio jurisprudencial não se demonstra pela mera transcrição de ementa, sem cotejo analítico, nem por paradigma proferido em habeas corpus.
+  > 6. Não há violação do art. 155 do CPP. A condenação apoiou-se em laudo pericial e em prova produzida em juízo, inclusive nos interrogatórios em que os réus admitiram ter participado da refrega. A narrativa do boletim de ocorrência foi tida por dissociada da realidade e não fundamentou a condenação.
+  > 7. Há erro material na dosimetria. O Tribunal de origem tomou 2 (dois) anos como mínimo legal, mas o art. 129, § 1º, do CP comina reclusão de 1 (um) a 5 (cinco) anos. Refeito o cálculo com os critérios do próprio acórdão, a pena de cada réu fica em 1 (um) ano de reclusão. A prescrição não se consumou.
+  > IV. Dispositivo
+  > 8. Agravos conhecidos para conhecer em parte do recurso especial e, nessa extensão, negar-lhe provimento. Ordem concedida de ofício para redimensionar a pena de cada agravante para 1 (um) ano de reclusão.
+  > (AREsp n. 3.425.934/SC, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 10/11/2026, DJEN de 13/11/2026.)
 
-## 394. AgRg no REsp nº 2206947 / PR (STJ)
-- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 01/09/2025.
-- Crime / Tema: Infanticídio · Homicídio · Pronúncia
-- Resumo: Desclassificação para homicídio culposo mantida: o estado puerperal ficou provado, mas não o dolo (demora de cerca de 3 horas para levar o bebê ao hospital). Não existe infanticídio culposo (art. 18, parágrafo único, do CP), e o dolo deve ser examinado já na pronúncia. Rever isso esbarra na Súmula 7.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2206947.pdf
+## 398. AREsp nº 3255904 / RO (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 13/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: O requisito do art. 7º, parágrafo único, do Decreto 12.338/2024 considera o tempo total de pena cumprida, sem exigir ordem cronológica das guias. Indulto restabelecido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3255904.pdf
 - Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL. PRETENDIDA PRONÚNCIA DA RÉ. AFERIÇÃO DO DOLO. SÚMULA 7/STJ. AGRAVO IMPROVIDO.
-  > I. CASO EM EXAME
-  > 1. Agravo regimental interposto pelo Ministério Público contra decisão monocrática que conheceu em parte e, nesta extensão, negou provimento ao recurso especial, mantendo o acórdão do Tribunal de origem que desclassificou o crime de homicídio doloso para culposo.
-  > II. QUESTÃO EM DISCUSSÃO
-  > 2. A questão em discussão consiste em saber se há omissão no aresto recorrido e se incide ao caso a Súmula 7/STJ.
-  > III. RAZÕES DE DECIDIR
-  > 3. O acórdão recorrido se manifestou de maneira fundamentada sobre todos os pontos relevantes para a solução da causa, inexistindo ofensa ao art. 619 do CPP.
-  > 4. O Tribunal de origem concluiu pela inexistência de dolo na conduta da ré, após análise aprofundada e detalhada das provas documental, pericial e testemunhal.
-  > 5. A revisão do entendimento do Tribunal de origem sobre o dolo esbarra na Súmula 7/STJ, que veda o reexame de provas em recurso especial.
-  > IV. DISPOSITIVO E TESE
-  > 6. Agravo improvido.
-  > Tese de julgamento: "1. É inviável o reexame de fatos e provas em recurso especial".
-  > (AgRg no REsp n. 2.206.947/PR, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 27/8/2025, DJEN de 1/9/2025.)
+  > EXECUÇÃO PENAL. AGRAVO EM RECURSO ESPECIAL. INDULTO DO DECRETO N. 12.338/2024. CONDENAÇÕES POR CRIMES COMUNS E POR DELITOS IMPEDITIVOS DE VIOLÊNCIA DOMÉSTICA SOMANDO 2 (DOIS) MESES E 24 (VINTE E QUATRO) DIAS. 7 (SETE) ANOS, 2 (DOIS) MESES E 23 (VINTE E TRÊS) DIAS RESGATADOS ATÉ 25/12/2024. SUPOSTA AUSÊNCIA DE IMPUGNAÇÃO DA SÚMULA N. 83/STJ. ÓBICE ENFRENTADO COM PRECEDENTE CONTEMPORÂNEO E DISTINÇÃO DA TESE. REVALORAÇÃO DE PREMISSAS INCONTROVERSAS. FRAÇÃO DE 2/3 DO ART. 7º, PARÁGRAFO ÚNICO, DO DECRETO N. 12.338/2024 TIDA POR NÃO ALCANÇADA COM BASE NA LINHA DO TEMPO DO SEEU. ORDEM CRONOLÓGICA DE EXECUÇÃO SEM PREVISÃO NO ATO DE CLEMÊNCIA. REQUISITO OBJETIVO AFERIDO PELO TOTAL DE PENA CUMPRIDA. PRESSUPOSTOS PARA O INDULTO ATENDIDOS. PROVIMENTO.
+  > I. Caso em exame
+  > 1. Agravo em recurso especial interposto pela defesa contra decisão que inadmitiu o recurso especial pela Súmula n. 83/STJ. O recurso especial impugna acórdão que, em agravo em execução do Ministério Público, cassou o indulto do art. 9º, VIII, do Decreto n. 12.338/2024. O apenado cumpre penas por crimes comuns e por delitos impeditivos de violência doméstica, estes somando 2 (dois) meses e 24 (vinte e quatro) dias. Até 25/12/2024, resgatou 7 (sete) anos, 2 (dois) meses e 23 (vinte e três) dias. O Tribunal de origem entendeu que, segundo a linha do tempo do SEEU, ele cumprira apenas 1 (um) dia da pena impeditiva.
+  > II. Questão em discussão
+  > 2. Há duas questões em discussão: (i) saber se o agravo impugnou especificamente a Súmula n. 83/STJ; e (ii) saber se a fração de 2/3 da pena do crime impeditivo, exigida pelo art. 7º, parágrafo único, do Decreto n. 12.338/2024, se afere pela ordem cronológica de execução das guias ou pelo tempo total de pena cumprida.
+  > III. Razões de decidir
+  > 3. O agravo enfrentou o único fundamento da decisão de inadmissão. Sustentou que o recurso especial não discute a exigência dos 2/3, mas o critério de sua aferição, e invocou precedente contemporâneo da Quinta Turma. A restrição ao acórdão de habeas corpus como paradigma diz respeito à divergência da alínea “c”, não manejada no caso.
+  > 4. A controvérsia é jurídica. As penas e o tempo cumprido são premissas incontroversas, fixadas pelo juízo da execução e admitidas pelo Ministério Público. Sua revaloração não esbarra na Súmula n. 7/STJ.
+  > 5. O decreto manda somar as penas e exige o cumprimento de 2/3 da pena do crime impeditivo. Não impõe, porém, ordem de execução das guias. O requisito afere-se pelo confronto do tempo total cumprido com a soma das frações de cada grupo de crimes. A ordem cronológica do art. 76 do CP não disciplina os critérios do decreto presidencial.
+  > 6. O acórdão condicionou o indulto à distribuição do tempo cumprido feita pela linha do tempo do SEEU. Criou, assim, requisito não previsto no decreto. Os 7 (sete) anos, 2 (dois) meses e 23 (vinte e três) dias cumpridos superam a fração de 2/3 da pena impeditiva, equivalente a 1 (um) mês e 26 (vinte e seis) dias. Os demais requisitos reconhecidos pelo juízo da execução não foram impugnados.
+  > IV. Dispositivo
+  > 7. Agravo conhecido para dar provimento ao recurso especial.
+  > (AREsp n. 3.255.904/RO, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 10/11/2026, DJEN de 13/11/2026.)
 
-## 395. REsp nº 2195682 / SP (STJ)
-- Decisão monocrática. Relator: Min. Otávio de Almeida Toledo (Des. convocado do TJSP). Sexta Turma. Publicado em 29/08/2025.
-- Crime / Tema: Lavagem de dinheiro · RIF
-- Resumo: RIFs enviados pelo COAF a pedido da polícia, sem autorização judicial, são nulos e devem sair dos autos com as provas deles derivadas; o juiz deve reavaliar o sequestro de bens à luz do que restar. REsp da defesa parcialmente provido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2195682.pdf
-
-## 396. RHC nº 221603 / RS (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 26/08/2025.
-- Crime / Tema: RIF
-- Resumo: O Tema 990/STF não autoriza a requisição direta de dados financeiros pela polícia sem ordem judicial. RIF pedido pela autoridade policial em verificação preliminar declarado ilícito e desentranhado, com as provas derivadas (TRF4).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-221603.pdf
-
-## 397. RHC nº 153706 / RS (STJ)
-- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 25/07/2025.
-- Crime / Tema: Crimes contra o sistema financeiro · Lavagem de dinheiro · Organização criminosa · Acesso da defesa às provas
-- Resumo: Relatório complementar da PF com novos elementos, juntado depois da resposta à acusação, exige restituir o prazo da resposta, com acesso integral aos elementos que o embasaram; reinquirir as testemunhas não basta.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-153706.pdf
-
-## 398. ApCrim nº 0803817-76.2023.8.19.0083 (TJRJ)
-- Decisão colegiada. Relator: Des. Joaquim Domingos de Almeida Neto. 7ª Câmara Criminal. Publicado em 30/06/2025.
-- Crime / Tema: Posse ilegal de arma de fogo · Inviolabilidade de domicílio
-- Resumo: Denúncia anônima, sem investigação prévia nem indício concreto de crime dentro da casa, não autoriza o ingresso sem mandado, mesmo em crime permanente: a diligência foi exploratória. Provas ilícitas e réu absolvido (art. 386, II, do CPP) da posse de arma de fogo com numeração suprimida (art. 16, § 1º, IV, da Lei 10.826/2003).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-apcrim-0803817-76-2023.pdf
+## 399. AREsp nº 3372006 / SP (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 13/11/2026.
+- Crime / Tema: Violência doméstica · Dosimetria
+- Resumo: A reincidência específica, como único fundamento, não justifica aumento acima de 1/6 sem fundamentação concreta e excepcional (Tema 1.172/STJ). Pena da lesão corporal reduzida; condenação e regime mantidos.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3372006.pdf
 - Ementa oficial:
-  > APELAÇÃO CRIMINAL. POSSE ILEGAL DE ARMA DE FOGO E MUNIÇÕES. SENTENÇA CONDENATÓRIA. VIOLAÇÃO DE DOMICÍLIO. DENÚNCIA ANÔNIMA. INEXISTÊNCIA DE INDÍCIOS DA PRÁTICA DELITIVA. AUSÊNCIA DE INVESTIGAÇÕES PRÉVIAS E DE FUNDADAS RAZÕES. ILEGALIDADE. NULIDADE DA PROVA OBTIDA E DAQUELAS DELA DERIVADAS. ABSOLVIÇÃO DECRETADA. RECURSO PROVIDO. IMPÕE. PROVIMENTO.
-  > I. CASO EM EXAME.
-  > 1. Recurso defensivo em razão da condenação do réu pela prática do delito previsto no artigo 16, §1º, inciso IV, da Lei nº 10.826/03.
-  > II. QUESTÕES EM DISCUSSÃO.
-  > 2. As questões em discussão consistem em: (i) verificar se houve violação de domicílio; e (ii) se há prova suficiente para a condenação.
-  > III. RAZÕES DE DECIDIR.
-  > 3. No caso dos autos, restou caracterizada a violação da garantia constitucional da inviolabilidade domiciliar.
-  > 4. Sabe-se que o entendimento firmado pelo Supremo Tribunal Federal em sede de repercussão geral é no sentido de que “a entrada forçada em domicílio sem mandado judicial só é lícita, mesmo em período noturno, quando amparada em fundadas razões, devidamente justificadas a posteriori, que indiquem que dentro da casa ocorre situação de flagrante delito, sob pena de responsabilidade disciplinar, civil e penal do agente ou da autoridade, e de nulidade dos atos praticados” [STF, RE 603.616/RO, Rel. Min. Gilmar Mendes, j: 8/10/2010].
-  > 5. Na hipótese, a diligência decorreu de denúncia anônima, desacompanhada de outros elementos preliminares indicativos de crime, não legitimando o ingresso de policiais no domicílio do réu, estando, ausente, assim, a justa causa.
-  > 6. Por certo, os policiais militares, conscientemente, optaram pela diligência exploratória, sem a necessária ciência prévia da efetiva ocorrência de crime permanente, contaminando assim toda a sua atuação posterior.
-  > 7. Assim, ainda que se trate de crime permanente, necessária é a existência de fundamentos razoáveis anteriores à busca para justificar o ingresso na residência do agente sem autorização judicial, o que não se verificou na espécie. Não houve, in casu, condição alguma prévia que demonstrasse que o apelante estivesse praticando algum crime no interior da sua residência, motivada a incursão policial por meio de meras “informações” anônimas.
-  > 8. Nesse contexto, constatada a ilegalidade do ingresso dos policiais na residência do réu sem prévia autorização judicial, devem ser declaradas ilícitas as provas colhidas.
-  > 9. Diante desse cenário, é impositiva a absolvição do apelante, com fulcro no artigo 386, II, do Código de Processo Penal. Prejudicados os demais pleitos defensivos.
-  > IV. DISPOSITIVO.
-  > 10. PROVIMENTO DO RECURSO. ABSOLVIÇÃO.
-  > (TJRJ, Apelação Criminal n. 0803817-76.2023.8.19.0083, relator Desembargador Joaquim Domingos de Almeida Neto, 7ª Câmara Criminal, julgado em 26/6/2025, publicado em 30/6/2025.)
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. LESÃO CORPORAL CONTRA MULHER POR RAZÕES DA CONDIÇÃO DO SEXO FEMININO, AMEAÇA E VIAS DE FATO. RÉU QUE AGREDIU AS FILHAS EM VIA PÚBLICA E AS AMEAÇOU DE MORTE, ASSIM COMO A EX-COMPANHEIRA. CONTROVÉRSIA DE DIREITO SOBRE PREMISSAS INCONTROVERSAS. REINCIDÊNCIA ESPECÍFICA ÚNICA QUE ELEVOU A PENA INTERMEDIÁRIA EM 1/5. ACÓRDÃO QUE MANTEVE O AUMENTO SOB A PREMISSA EQUIVOCADA DE QUE SERIA DE 1/6. AUSÊNCIA DE FUNDAMENTAÇÃO CONCRETA. APLICAÇÃO DO TEMA N. 1.172/STJ. PROVIMENTO.
+  > I. Caso em exame
+  > 1. Agravo em recurso especial interposto pelo réu contra decisão que inadmitiu o recurso especial por ausência de prequestionamento, com base nas Súmulas n. 282 e 356/STF, e por necessidade de reexame de provas, nos termos da Súmula n. 7/STJ. O recurso especial impugna acórdão do Tribunal de Justiça do Estado de São Paulo que manteve a condenação do réu pela lesão corporal praticada contra uma filha por razões da condição do sexo feminino, pelas ameaças de morte dirigidas às filhas e à ex-companheira e pelas vias de fato contra a outra filha, em fatos ocorridos em 17/11/2024. Pelo crime de lesão corporal, a pena foi fixada em 2 (dois) anos, 9 (nove) meses e 18 (dezoito) dias de reclusão, em regime inicial semiaberto, com aumento de 1/5 na segunda fase pela reincidência específica.
+  > II. Questão em discussão
+  > 2. A questão em discussão consiste em saber se o agravo impugnou especificamente os fundamentos da decisão de inadmissão e se a reincidência específica, como único fundamento, justifica o aumento da pena intermediária em fração superior a 1/6.
+  > III. Razões de decidir
+  > 3. O agravo enfrentou de modo específico os dois fundamentos da decisão de inadmissão. Demonstrou que o acórdão recorrido emitiu juízo de valor sobre a fração da reincidência e que a controvérsia se resolve pelas premissas incontroversas da sentença e do acórdão.
+  > 4. A matéria foi prequestionada. O Tribunal de origem examinou a fração da agravante e manteve a dosimetria da sentença, ainda que sob a premissa equivocada de que o aumento seria de 1/6. A revaloração jurídica de fatos incontroversos não esbarra na Súmula n. 7/STJ.
+  > 5. Segundo o Tema n. 1.172/STJ, a reincidência específica como único fundamento somente justifica o agravamento da pena em fração mais gravosa que 1/6 em casos excepcionais e mediante detalhada fundamentação baseada em dados concretos do caso.
+  > 6. A sentença elevou a pena intermediária do crime de lesão corporal em 1/5 apenas porque a recidiva seria específica, sem indicar dado concreto que demonstrasse excepcionalidade. Aplicada a fração de 1/6 à pena-base de 2 (dois) anos e 4 (quatro) meses de reclusão, a pena definitiva desse crime fica em 2 (dois) anos, 8 (oito) meses e 20 (vinte) dias de reclusão, mantidos o regime inicial semiaberto e as demais penas.
+  > IV. Dispositivo
+  > 7. Agravo conhecido para dar provimento ao recurso especial.
+  > (AREsp n. 3.372.006/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 10/11/2026, DJEN de 13/11/2026.)
 
-## 399. REsp nº 1953602 / SP (STJ)
-- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Terceira Seção. Publicado em 30/06/2025.
-- Crime / Tema: Roubo · Tema repetitivo · Reconhecimento de pessoa
-- Resumo: Tema 1.258/STJ — O art. 226 do CPP é de observância obrigatória, no inquérito e em juízo. O reconhecimento de pessoa feito sem essas formalidades é inválido: não sustenta condenação, preventiva, recebimento de denúncia ou pronúncia e, por ser prova irrepetível, não se corrige refazendo o ato. A autoria só pode vir de provas independentes.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-1953602.pdf
+## 400. AREsp nº 3226434 / AL (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 13/11/2026.
+- Crime / Tema: Organização criminosa · Falsidade ideológica · Prescrição · Dosimetria
+- Resumo: No concurso de crimes, a prescrição incide sobre a pena de cada um (art. 119 do CP): extinta de ofício a da falsidade ideológica do líder. Afastada a soma das penas, regime aberto e restritivas de direitos para as penas remanescentes de réus sem antecedentes e com pena-base mínima. Condenação por organização criminosa mantida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3226434.pdf
 - Ementa oficial:
-  > RECURSO ESPECIAL REPRESENTATIVO DE CONTROVÉRSIA. PROCESSUAL PENAL. RECONHECIMENTO DE PESSOA (FOTOGRÁFICO E/OU PRESENCIAL). OBSERVÂNCIA DOS PRECEITOS DO ART. 226 DO CÓDIGO DE PROCESSO PENAL: OBRIGATORIEDADE. CONSEQUÊNCIAS DO RECONHECIMENTO FALHO OU VICIADO: (1) IRREPETIBILIDADE. (2) IMPOSSIBILIDADE DE UTILIZAÇÃO, POR SI SÓ, COMO INDÍCIO MÍNIMO DE AUTORIA NECESSÁRIO PARA DECRETAÇÃO DE PRISÃO CAUTELAR, RECEBIMENTO DE DENÚNCIA OU PRONÚNCIA. (3) INADMISSIBILIDADE COMO PROVA DE AUTORIA. POSSIBILIDADE, ENTRETANTO, DE FORMAÇÃO DO CONVENCIMENTO DO MAGISTRADO COM BASE EM PROVAS AUTÔNOMAS. CASO CONCRETO: ROUBO QUALIFICADO DE AGÊNCIA DOS CORREIOS. RECONHECIMENTO PESSOAL VICIADO. CONDENAÇÃO QUE NÃO SE AMPARA EM OUTRAS PROVAS. RECURSO ESPECIAL DA DEFESA PROVIDO.
-  > 1. Recurso representativo de controvérsia, para atender ao disposto no art. 1.036 e seguintes do CPC/2015.
-  > 2. Delimitação da controvérsia: “Definir o alcance da determinação contida no art. 226 do Código de Processo Penal e se a inobservância do quanto nele estatuído configura nulidade do ato processual”.
-  > 3. TESE: 3.1 – As regras postas no art. 226 do CPP são de observância obrigatória tanto em sede inquisitorial quanto em juízo, sob pena de invalidade da prova destinada a demonstrar a autoria delitiva, em alinhamento com as normas do Conselho Nacional de Justiça sobre o tema. O reconhecimento fotográfico e/ou pessoal inválido não poderá servir de lastro nem a condenação nem a decisões que exijam menor rigor quanto ao standard probatório, tais como a decretação de prisão preventiva, o recebimento de denúncia ou a pronúncia. 3.2 – Deverão ser alinhadas pessoas semelhantes ao lado do suspeito para a realização do reconhecimento pessoal. Ainda que a regra do inciso II do art. 226 do CPP admita a mitigação da semelhança entre os suspeitos alinhados quando, justificadamente, não puderem ser encontradas pessoas com o mesmo fenótipo, eventual discrepância acentuada entre as pessoas comparadas poderá esvaziar a confiabilidade probatória do reconhecimento feito nessas condições. 3.3 – O reconhecimento de pessoas é prova irrepetível, na medida em que um reconhecimento inicialmente falho ou viciado tem o potencial de contaminar a memória do reconhecedor, esvaziando de certeza o procedimento realizado posteriormente com o intuito de demonstrar a autoria delitiva, ainda que o novo procedimento atenda os ditames do art. 226 do CPP. 3.4 – Poderá o magistrado se convencer da autoria delitiva a partir do exame de provas ou evidências independentes que não guardem relação de causa e efeito com o ato viciado de reconhecimento. 3.5 – Mesmo o reconhecimento pessoal válido deve guardar congruência com as demais provas existentes nos autos. 3.6 – Desnecessário realizar o procedimento formal de reconhecimento de pessoas, previsto no art. 226 do CPP, quando não se tratar de apontamento de indivíduo desconhecido com base na memória visual de suas características físicas percebidas no momento do crime, mas, sim, de mera identificação de pessoa que o depoente já conhecia anteriormente.
-  > 4. Sobre o tema, a jurisprudência desta Corte vinha entendendo que “as disposições contidas no art. 226 do Código de Processo Penal configuram uma recomendação legal, e não uma exigência absoluta, não se cuidando, portanto, de nulidade quando praticado o ato processual (reconhecimento pessoal) de forma diversa da prevista em lei” (AgRg no AREsp n. 1.054.280/PE, relator Ministro SEBASTIÃO REIS JÚNIOR, Sexta Turma, DJe de 13/6/2017).
-  > 5. Em guinada jurisprudencial recente, no entanto, a Sexta Turma desta Corte Superior de Justiça, por ocasião do julgamento do HC n. 598.886 /SC, realizado em 27/10/2020, endossando o voto do Relator, Min. Rogerio Schietti Cruz, propôs nova interpretação do art. 226 do CPP, para estabelecer que “1.1) O reconhecimento de pessoas deve observar o procedimento previsto no art. 226 do Código de Processo Penal, cujas formalidades constituem garantia mínima para quem se encontra na condição de suspeito da prática de um crime; 1.2) À vista dos efeitos e dos riscos de um reconhecimento falho, a inobservância do procedimento descrito na referida norma processual torna inválido o reconhecimento da pessoa suspeita e não poderá servir de lastro a eventual condenação, mesmo se confirmado o reconhecimento em juízo; 1.3) Pode o magistrado realizar, em juízo, o ato de reconhecimento formal, desde que observado o devido procedimento probatório, bem como pode ele se convencer da autoria delitiva com base no exame de outras provas que não guardem relação de causa e efeito com o ato viciado de reconhecimento”. O entendimento foi acompanhado pela Quinta Turma desta Corte, no julgamento do Habeas Corpus n. 652.284/SC (de minha relatoria, Quinta Turma, julgado em 27/4/2021, DJe de 3/5/2021).
-  > 6. A nova proposta partiu da premissa de que o reconhecimento efetuado pela vítima, em sede inquisitorial, não constitui evidência segura da autoria do delito, dada a falibilidade da memória humana, que se sujeita aos efeitos tanto do esquecimento quanto de emoções e de sugestões vindas de outras pessoas que podem gerar “falsas memórias” (fenômeno esse documentado em estudos acadêmicos respeitáveis), além da influência decorrente de outros fatores, como, por exemplo, o tempo em que a vítima esteve exposta ao delito e ao agressor (tempo de duração do evento criminoso); o trauma gerado pela gravidade do fato; o tempo decorrido entre o contato com o autor do delito e a realização do reconhecimento; as condições ambientais (tais como visibilidade do local no momento dos fatos); estereótipos culturais (como cor, classe social, sexo, etnia etc.).
-  > 7. Posteriormente, ao julgar o HC n. 712.781/RJ (relator Ministro Rogerio Schietti Cruz, Sexta Turma, DJe de 22/3/2022), a Sexta Turma avançou ainda mais, para consignar que o reconhecimento produzido em desacordo com o disposto no art. 226 do CPP deve ser considerado prova inválida e não pode lastrear outras decisões, ainda que de menor rigor quanto ao standard probatório exigido, tais como a decretação de prisão preventiva, o recebimento de denúncia e a pronúncia, entendimento esse que encontra eco em julgado da 2ª Turma do Supremo Tribunal Federal no RHC n. 206.846/SP (relator Min. Gilmar Mendes, julgado em 22/02/2022; DJe de 25/05/2022). Em harmonia com essa ratio decidendi, a Quinta Turma desta Corte já se pronunciou no sentido de que “A certeza da vítima no reconhecimento e a firmeza de seu testemunho não constituem provas independentes suficientes para justificar a pronúncia, já que apenas o reconhecimento viciado é que vincula o réu aos fatos descritos na denúncia” (AgRg no AREsp n. 2.721.123/GO, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 26/11/2024, DJEN de 3/12/2024).
-  > 8. Na mesma assentada, o voto condutor do HC n. 712.781/RJ defendeu que o reconhecimento de pessoas é prova “cognitivamente irrepetível”, diante do potencial que o ato inicial falho tem de contaminar todos os subsequentes, mesmo que os posteriores observem as balizas do art. 226 do CPP. Com efeito, estudos mostram que, após um reconhecimento, a testemunha pode incorporar a imagem do suspeito em sua memória como sendo a do autor – mesmo que estivesse incerta antes –, fenômeno conhecido como “efeito do reforço da confiança”. Assim, se a primeira identificação foi errônea ou conduzida de forma inadequada, todas as subsequentes estarão comprometidas. De consequência, é de se reconhecer que eventual “ratificação” posterior de reconhecimento (fotográfico ou pessoal) falho não convalida os vícios pretéritos. Precedentes da Quinta Turma no mesmo sentido: AgRg no HC n. 822.696/RJ, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 18/9/2023, DJe de 22/9/2023; AgRg no HC n. 819.550/SP, relatora Ministra Daniela Teixeira, Quinta Turma, julgado em 4/11/2024, DJe de 6/11/2024.
-  > 9. CASO CONCRETO: Situação em que o recorrente foi condenado pelo crime previsto no art. 157, § 2º, I e II, do Código Penal, na redação anterior à Lei 13.654/2018, à pena de 6 (seis) anos, 2 (dois) meses e 20 (vinte) dias de reclusão, no regime inicial fechado, além de 14 (quatorze) dias-multa. É de se reconhecer a invalidade do reconhecimento pessoal do réu efetuado por duas das testemunhas do delito, se, durante a realização do procedimento, em sede inquisitorial, dentre as quatro pessoas alinhadas, o réu era cerca de 15 cm mais alto que as demais, sem que tivesse sido apresentada qualquer justificativa para o não alinhamento de pessoas de alturas semelhantes. Ademais, esvazia de certeza o reconhecimento pessoal efetuado pelas testemunhas, dias após a prisão em flagrante do recorrente por um roubo subsequente ocorrido na mesma agência dos Correios, o fato de que, em um primeiro momento, ambas as testemunhas afirmaram, em sede inquisitorial, que, durante o evento delitivo que não durou mais que 10 (dez) minutos, os dois perpetradores do delito usavam boné que encobria parte de seu rosto, mantinham a cabeça abaixada o tempo todo e ordenavam que as pessoas presentes no local não olhassem para eles. Mesmo tendo uma das testemunhas afirmado, em juízo, ter sido possível identificar, posteriormente, o recorrente com base em consulta às imagens de câmera da agência assaltada, tais imagens não chegaram a ser juntadas aos autos, e enfraquece o grau de certeza da identificação o fato de que a outra testemunha também teve acesso às mesmas imagens, antes de ser ouvida pela primeira vez na delegacia e, naquela ocasião, asseverou não ter condições de reconhecer os autores do roubo, lançando dúvida sobre a nitidez das imagens consultadas.
-  > 10. Não existindo outras provas além do depoimento das duas vítimas e do reconhecimento pessoal viciado, é de se reconhecer a fragilidade dos elementos probatórios que levaram à condenação do réu, sendo de rigor sua absolvição.
-  > 11. Recurso especial provido, para absolver o réu.
-  > (REsp n. 1.953.602/SP, relator Ministro Reynaldo Soares da Fonseca, Terceira Seção, julgado em 11/6/2025, DJEN de 30/6/2025.)
-
-## 400. AgRg no REsp nº 2132630 / RS (STJ)
-- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 26/06/2025.
-- Crime / Tema: Infanticídio · Tribunal do Júri
-- Resumo: Desclassificação para infanticídio tentado mantida: a prova indicava que a mãe agiu sob a influência do estado puerperal (parto sozinha no banheiro de um ônibus, gravidez oculta, sem pré-natal), e rever isso esbarra na Súmula 7. O in dubio pro societate não tem amparo legal. A decisão monocrática anterior transcreve o TJRS: o estado puerperal é perturbação sutil e transitória, e laudo feito meses depois não o afasta.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2132630.pdf
-- Decisão monocrática: https://ladirf.github.io/acervo/pdfs/mono-resp-2132630.pdf
-- Ementa oficial:
-  > DIREITO PENAL. AGRAVO REGIMENTAL NO RECURSO ESPECIAL. DESCLASSIFICAÇÃO DE HOMICÍDIO QUALIFICADO TENTADO PARA INFANTICÍDIO TENTADO. IMPOSSIBILIDADE DE REEXAME FÁTICO-. PROBATÓRIO. SÚMULA 7/STJ. AGRAVO REGIMENTAL DESPROVIDO.
-  > 1. O Tribunal a quo desclassificou a conduta da recorrida para infanticídio tentado por entender que a prova dos autos não permitia suficientemente reconhecer hipótese de homicídio qualificado tentado, havendo, no entendo, clara indicação de que a conduta imputada ocorreu sob a influência do estado puerperal. Assim, a revisão do entendimento firmado na origem demanda reexame de fatos e provas, providência que esbarra no óbice da Súmula 7 do STJ.
-  > 2. Esta Corte Superior de Justiça já se manifestou no sentido de que o "princípio in dubio pro societate não encontra amparo constitucional ou legal no sistema processual penal brasileiro, sendo incompatível com o ônus probatório que recai exclusivamente sobre a acusação e com o papel contramajoritário do Poder Judiciário na proteção de direitos fundamentais" (AgRg no AREsp n. 2.566.173/AM, relatora Ministra Daniela Teixeira, Quinta Turma, julgado em 26/2/2025, DJEN de 5/3/2025).
-  > 3. Agravo regimental desprovido.
-  > (AgRg no REsp n. 2.132.630/RS, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/6/2025, DJEN de 26/6/2025.)
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVOS EM RECURSO ESPECIAL. ORGANIZAÇÃO CRIMINOSA E FALSIDADE IDEOLÓGICA. EMPRESAS DE FACHADA EM NOME DE TESTAS DE FERRO PARA EMISSÃO DE NOTAS FISCAIS GRACIOSAS QUE SOMARAM R$ 10,4 MILHÕES. FUNDAMENTO DA DECISÃO DE INADMISSÃO NÃO IMPUGNADO POR UM DOS RECORRENTES. PEDIDOS DE ABSOLVIÇÃO. REEXAME DE PROVAS VEDADO PELA SÚMULA N. 7/STJ. ALEGADA APLICAÇÃO RETROATIVA DA LEI N. 12.850/2013. CRIME PERMANENTE PROLONGADO ATÉ DEZEMBRO DE 2013. LEI MAIS GRAVE APLICÁVEL PELA SÚMULA N. 711/STF. PRESCRIÇÃO DO FALSO AFERIDA ISOLADAMENTE. REGIME ABERTO E SUBSTITUIÇÃO DA REPRIMENDA PARA RÉUS SEM ANTECEDENTES COM PENA-BASE NO MÍNIMO LEGAL. DESPROVIMENTO. ORDEM CONCEDIDA DE OFÍCIO.
+  > I. Caso em exame
+  > 1. Agravos em recurso especial interpostos por três réus contra decisão que inadmitiu os recursos especiais. VICTOR foi condenado como líder de organização criminosa que usava empresas de fachada em nome de testas de ferro. As empresas emitiam notas fiscais ideologicamente falsas que somaram R$ 10.492.886,60. SILVÂNIO, contador, e SÉRGIO respondiam pela abertura das empresas.
+  > 2. VICTOR recebeu a pena de 5 (cinco) anos e 2 (dois) meses de reclusão, em regime semiaberto. Dela, 1 (um) ano e 8 (oito) meses correspondem à falsidade ideológica. SILVÂNIO e SÉRGIO receberam 4 (quatro) anos e 8 (oito) meses de reclusão, em regime semiaberto. O Tribunal de origem declarou prescrita a falsidade ideológica somente quanto a SILVÂNIO e SÉRGIO. A inadmissão aplicou a Súmula n. 284/STF a SILVÂNIO e SÉRGIO e a Súmula n. 7/STJ a VICTOR.
+  > II. Questão em discussão
+  > 3. Há quatro questões em discussão: (i) saber se os agravos impugnaram especificamente os fundamentos da decisão de inadmissão; (ii) saber se as teses de insuficiência de provas e de não configuração da organização criminosa dispensam o reexame do acervo probatório; (iii) saber se a condenação por organização criminosa aplicou retroativamente a Lei n. 12.850/2013; e (iv) saber se há ilegalidade flagrante na prescrição da falsidade ideológica e no regime das penas remanescentes.
+  > III. Razões de decidir
+  > 4. O agravo de SILVÂNIO não impugnou concretamente a Súmula n. 284/STF. Limitou-se a reiterar as teses de mérito do recurso especial. Incide a Súmula n. 182/STJ.
+  > 5. Os agravos de VICTOR e SÉRGIO atacaram de modo específico os óbices aplicados na origem.
+  > 6. A alegada ofensa a dispositivo constitucional não se examina em recurso especial.
+  > 7. As teses de VICTOR sobre insuficiência de provas, ausência de dolo e estrutura da organização contrariam as premissas fáticas do acórdão. Revê-las exigiria reexame de provas, vedado pela Súmula n. 7/STJ. A divergência jurisprudencial não foi demonstrada por cotejo analítico.
+  > 8. A organização criminosa é crime permanente. O acórdão fixou que a atuação do grupo perdurou até dezembro de 2013, após a vigência da Lei n. 12.850/2013. Aplica-se a lei mais grave, conforme a Súmula n. 711/STF.
+  > 9. No concurso de crimes, a prescrição incide sobre a pena de cada um, isoladamente (art. 119 do CP). A pena de 1 (um) ano e 8 (oito) meses de reclusão imposta a VICTOR pela falsidade ideológica prescreve em 4 anos. Esse prazo transcorreu entre o recebimento da denúncia, em 13/9/2018, e a publicação da sentença, em 10/10/2023.
+  > 10. Extinta a punibilidade da falsidade, restam 3 (três) anos e 6 (seis) meses de reclusão para VICTOR e 3 (três) anos de reclusão para SILVÂNIO e SÉRGIO. Os réus não têm antecedentes e tiveram a pena-base fixada no mínimo. O regime semiaberto e a recusa da substituição apoiaram-se apenas na soma das penas. Impõem-se o regime aberto e a substituição por penas restritivas de direitos.
+  > IV. Dispositivo
+  > 11. Agravo de SILVÂNIO não conhecido. Agravo de VICTOR conhecido e recurso especial não conhecido. Agravo de SÉRGIO conhecido e recurso especial conhecido em parte e, nessa extensão, desprovido. Ordem concedida de ofício aos três agravantes.
+  > (AREsp n. 3.226.434/AL, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 10/11/2026, DJEN de 13/11/2026.)

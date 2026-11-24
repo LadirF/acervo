@@ -3,11 +3,15 @@
 > Acervo de decisões (STJ, STF, TRFs e tribunais estaduais), principalmente de Direito Penal e Processual Penal, com resumo, ementa oficial, referência para citação e PDF. Uso principal: diante de um caso concreto, achar as teses e decisões mais compatíveis com ele e avaliar a compatibilidade.
 
 - [Início](https://ladirf.github.io/acervo/acervo.md): instruções para analisar um caso e lista dos arquivos; comece por aqui.
-- [Índice STJ e STF (1 de 5)](https://ladirf.github.io/acervo/acervo-indice-stj-stf.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
-- [Índice STJ e STF (2 de 5)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-2.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
-- [Índice STJ e STF (3 de 5)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-3.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
-- [Índice STJ e STF (4 de 5)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-4.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
-- [Índice STJ e STF (5 de 5)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-5.md): 54 decisões com tipo de decisão, data, relator, crime / tema e resumo.
+- [Índice STJ e STF (1 de 9)](https://ladirf.github.io/acervo/acervo-indice-stj-stf.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
+- [Índice STJ e STF (2 de 9)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-2.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
+- [Índice STJ e STF (3 de 9)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-3.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
+- [Índice STJ e STF (4 de 9)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-4.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
+- [Índice STJ e STF (5 de 9)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-5.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
+- [Índice STJ e STF (6 de 9)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-6.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
+- [Índice STJ e STF (7 de 9)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-7.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
+- [Índice STJ e STF (8 de 9)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-8.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
+- [Índice STJ e STF (9 de 9)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-9.md): 20 decisões com tipo de decisão, data, relator, crime / tema e resumo.
 - [Índice TRFs e tribunais estaduais](https://ladirf.github.io/acervo/acervo-indice-tribunais.md): 21 decisões com tipo de decisão, data, relator, crime / tema e resumo.
 - [Parte 1](https://ladirf.github.io/acervo/acervo-parte-1.md): ementas oficiais, referências e PDFs das decisões 1 a 10.
 - [Parte 2](https://ladirf.github.io/acervo/acervo-parte-2.md): ementas oficiais, referências e PDFs das decisões 11 a 20.
@@ -56,6 +60,43 @@
 - [Parte 45](https://ladirf.github.io/acervo/acervo-parte-45.md): ementas oficiais, referências e PDFs das decisões 441 a 450.
 - [Parte 46](https://ladirf.github.io/acervo/acervo-parte-46.md): ementas oficiais, referências e PDFs das decisões 451 a 460.
 - [Parte 47](https://ladirf.github.io/acervo/acervo-parte-47.md): ementas oficiais, referências e PDFs das decisões 461 a 470.
-- [Parte 48](https://ladirf.github.io/acervo/acervo-parte-48.md): ementas oficiais, referências e PDFs das decisões 471 a 475.
+- [Parte 48](https://ladirf.github.io/acervo/acervo-parte-48.md): ementas oficiais, referências e PDFs das decisões 471 a 480.
+- [Parte 49](https://ladirf.github.io/acervo/acervo-parte-49.md): ementas oficiais, referências e PDFs das decisões 481 a 490.
+- [Parte 50](https://ladirf.github.io/acervo/acervo-parte-50.md): ementas oficiais, referências e PDFs das decisões 491 a 500.
+- [Parte 51](https://ladirf.github.io/acervo/acervo-parte-51.md): ementas oficiais, referências e PDFs das decisões 501 a 510.
+- [Parte 52](https://ladirf.github.io/acervo/acervo-parte-52.md): ementas oficiais, referências e PDFs das decisões 511 a 520.
+- [Parte 53](https://ladirf.github.io/acervo/acervo-parte-53.md): ementas oficiais, referências e PDFs das decisões 521 a 530.
+- [Parte 54](https://ladirf.github.io/acervo/acervo-parte-54.md): ementas oficiais, referências e PDFs das decisões 531 a 540.
+- [Parte 55](https://ladirf.github.io/acervo/acervo-parte-55.md): ementas oficiais, referências e PDFs das decisões 541 a 550.
+- [Parte 56](https://ladirf.github.io/acervo/acervo-parte-56.md): ementas oficiais, referências e PDFs das decisões 551 a 560.
+- [Parte 57](https://ladirf.github.io/acervo/acervo-parte-57.md): ementas oficiais, referências e PDFs das decisões 561 a 570.
+- [Parte 58](https://ladirf.github.io/acervo/acervo-parte-58.md): ementas oficiais, referências e PDFs das decisões 571 a 580.
+- [Parte 59](https://ladirf.github.io/acervo/acervo-parte-59.md): ementas oficiais, referências e PDFs das decisões 581 a 590.
+- [Parte 60](https://ladirf.github.io/acervo/acervo-parte-60.md): ementas oficiais, referências e PDFs das decisões 591 a 600.
+- [Parte 61](https://ladirf.github.io/acervo/acervo-parte-61.md): ementas oficiais, referências e PDFs das decisões 601 a 610.
+- [Parte 62](https://ladirf.github.io/acervo/acervo-parte-62.md): ementas oficiais, referências e PDFs das decisões 611 a 620.
+- [Parte 63](https://ladirf.github.io/acervo/acervo-parte-63.md): ementas oficiais, referências e PDFs das decisões 621 a 630.
+- [Parte 64](https://ladirf.github.io/acervo/acervo-parte-64.md): ementas oficiais, referências e PDFs das decisões 631 a 640.
+- [Parte 65](https://ladirf.github.io/acervo/acervo-parte-65.md): ementas oficiais, referências e PDFs das decisões 641 a 650.
+- [Parte 66](https://ladirf.github.io/acervo/acervo-parte-66.md): ementas oficiais, referências e PDFs das decisões 651 a 660.
+- [Parte 67](https://ladirf.github.io/acervo/acervo-parte-67.md): ementas oficiais, referências e PDFs das decisões 661 a 670.
+- [Parte 68](https://ladirf.github.io/acervo/acervo-parte-68.md): ementas oficiais, referências e PDFs das decisões 671 a 680.
+- [Parte 69](https://ladirf.github.io/acervo/acervo-parte-69.md): ementas oficiais, referências e PDFs das decisões 681 a 690.
+- [Parte 70](https://ladirf.github.io/acervo/acervo-parte-70.md): ementas oficiais, referências e PDFs das decisões 691 a 700.
+- [Parte 71](https://ladirf.github.io/acervo/acervo-parte-71.md): ementas oficiais, referências e PDFs das decisões 701 a 710.
+- [Parte 72](https://ladirf.github.io/acervo/acervo-parte-72.md): ementas oficiais, referências e PDFs das decisões 711 a 720.
+- [Parte 73](https://ladirf.github.io/acervo/acervo-parte-73.md): ementas oficiais, referências e PDFs das decisões 721 a 730.
+- [Parte 74](https://ladirf.github.io/acervo/acervo-parte-74.md): ementas oficiais, referências e PDFs das decisões 731 a 740.
+- [Parte 75](https://ladirf.github.io/acervo/acervo-parte-75.md): ementas oficiais, referências e PDFs das decisões 741 a 750.
+- [Parte 76](https://ladirf.github.io/acervo/acervo-parte-76.md): ementas oficiais, referências e PDFs das decisões 751 a 760.
+- [Parte 77](https://ladirf.github.io/acervo/acervo-parte-77.md): ementas oficiais, referências e PDFs das decisões 761 a 770.
+- [Parte 78](https://ladirf.github.io/acervo/acervo-parte-78.md): ementas oficiais, referências e PDFs das decisões 771 a 780.
+- [Parte 79](https://ladirf.github.io/acervo/acervo-parte-79.md): ementas oficiais, referências e PDFs das decisões 781 a 790.
+- [Parte 80](https://ladirf.github.io/acervo/acervo-parte-80.md): ementas oficiais, referências e PDFs das decisões 791 a 800.
+- [Parte 81](https://ladirf.github.io/acervo/acervo-parte-81.md): ementas oficiais, referências e PDFs das decisões 801 a 810.
+- [Parte 82](https://ladirf.github.io/acervo/acervo-parte-82.md): ementas oficiais, referências e PDFs das decisões 811 a 820.
+- [Parte 83](https://ladirf.github.io/acervo/acervo-parte-83.md): ementas oficiais, referências e PDFs das decisões 821 a 830.
+- [Parte 84](https://ladirf.github.io/acervo/acervo-parte-84.md): ementas oficiais, referências e PDFs das decisões 831 a 840.
+- [Parte 85](https://ladirf.github.io/acervo/acervo-parte-85.md): ementas oficiais, referências e PDFs das decisões 841 a 841.
 - [Arquivo único](https://ladirf.github.io/acervo/acervo-completo.md): tudo junto (grande; para enviar a projetos).
 - [Página do acervo](https://ladirf.github.io/acervo/): busca e filtros (interface para pessoas).

@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 10 de 48 (decisões 91 a 100)
+# Acervo de Jurisprudência — Cury Advogados — parte 10 de 85 (decisões 91 a 100)
 
-Decisões catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 475 decisões, da mais recente para a mais antiga (por data de publicação).
+Decisões catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 841 decisões, da mais recente para a mais antiga (por data de publicação).
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,79 +8,62 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 91. HC nº 1124087 / RJ (STJ)
-- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 04/11/2026.
-- Crime / Tema: Receptação · Inviolabilidade de domicílio · Prisão e medidas cautelares
-- Resumo: Declaração de terceiro em outra investigação, sem diligência prévia, não autoriza ingresso domiciliar, nem em crime permanente (Tema 280/STF; art. 157 do CPP). Provas ilícitas desentranhadas e preventiva revogada; a ação segue, para sentença só com prova autônoma.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1124087.pdf
+## 91. HC nº 1146211 / MS (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Organização criminosa · Peculato · Continuidade delitiva · Dosimetria
+- Resumo: O aumento da continuidade delitiva acompanha o número de infrações (de 1/6 para 2 até 2/3 para 7 ou mais); reduzida a fração aplicada ao peculato de cinco crimes (1/2), a pena total cai de 13 anos, 4 meses e 26 dias para 10 anos, 8 meses e 11 dias de reclusão.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1146211.pdf
 
-## 92. HC nº 1089695 / SP (STJ)
-- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 04/11/2026.
-- Crime / Tema: Ato infracional (ECA) · Roubo · Reconhecimento de pessoa
-- Resumo: Reconhecimento sem as formalidades do art. 226 do CPP (show-up, fotos mostradas antes) é inválido e não serve nem como prova suplementar, também no ato infracional (Tema 1.258/STJ). Ordem parcial para novo julgamento sem os reconhecimentos, podendo a medida se sustentar em prova independente.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1089695.pdf
+## 92. HC nº 1110292 / PE (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Estupro · Dosimetria
+- Resumo: O mesmo dado concreto não pode negativar mais de uma circunstância judicial, nem circunstância judicial e causa de aumento, sob pena de bis in idem; afastadas as vetoriais de dois crimes, a pena cai de 24 anos e 9 meses para 23 anos e 3 meses de reclusão, mantido o regime fechado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1110292.pdf
 
-## 93. AgRg no HC nº 1089770 / DF (STJ)
-- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 04/11/2026.
-- Crime / Tema: Crimes contra a ordem tributária · Cabimento do HC
-- Resumo: Ser sócio-administrador não basta para condenar por sonegação: é preciso demonstrar a contribuição dolosa individual (art. 1º, II, da Lei 8.137/1990), e o domínio do fato não supre essa prova. Mesmo após o trânsito em julgado, HC de ofício (art. 647-A do CPP) absolve.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1089770.pdf
+## 93. HC nº 1111302 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Estelionato · Apropriação indébita · Lavagem de dinheiro · Prescrição · Continuidade delitiva · Dosimetria
+- Resumo: A majorante da lavagem (art. 1º, § 4º, da Lei 9.613/1998) não se cumula com a continuidade delitiva quando ambas valoram a mesma reiteração (bis in idem), e a hipótese de ativo virtual não retroage a fatos anteriores à Lei 14.478/2022; afastada a majorante, penas reduzidas e extinta a punibilidade de sete estelionatos por prescrição.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1111302.pdf
 
-## 94. HC nº 1083969 / SP (STJ)
-- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 04/11/2026.
-- Crime / Tema: Tráfico de drogas · Fundada suspeita · Busca e apreensão · Prisão e medidas cautelares
-- Resumo: Ser "conhecido no meio policial" por tráfico não é fundada suspeita para busca pessoal (art. 244 do CPP), e o encontro posterior da droga não convalida a diligência. HC concedido de ofício para trancar a ação penal e revogar a prisão.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1083969.pdf
+## 94. HC nº 1119854 / PR (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Roubo · Dosimetria
+- Resumo: Lei posterior mais gravosa não retroage: a majorante do emprego de arma de fogo do art. 157, § 2º-A, I (2/3, Lei 13.654/2018) não se aplica a roubo de 2017; mantida a arma de fogo pelo § 2º, I, antigo, com aumento único de 1/2 (art. 68, parágrafo único, do CP), a pena cai de 13 anos e 9 meses para 9 anos de reclusão.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1119854.pdf
 
-## 95. HC nº 1123210 / RJ (STJ)
-- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 04/11/2026.
-- Crime / Tema: Roubo · Reconhecimento de pessoa
-- Resumo: Reconhecimento por exibição isolada (show-up), sem alinhamento nem prova independente, é nulo e contamina os depoimentos em juízo, e o tribunal não pode anular a absolvição para "sanar" o vício com novo reconhecimento (art. 226 do CPP). Ordem de ofício; absolvição restabelecida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1123210.pdf
+## 95. HC nº 1128793 / RS (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Lavagem de dinheiro · Organização criminosa · Acesso da defesa às provas · Prova digital
+- Resumo: A seleção do material pela polícia delimita o que sustenta a acusação, mas não o que a defesa pode conhecer: assegurado o acesso à integralidade do material apreendido e dos dados extraídos e analisados, inclusive mídias sem relatório, sob cautelas fixadas pelo juízo, com reabertura do prazo da resposta à acusação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1128793.pdf
 
-## 96. HC nº 1129431 / AL (STJ)
-- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 03/11/2026.
-- Crime / Tema: Estupro de vulnerável · Corrupção de menores · Revisão criminal
-- Resumo: A retratação da vítima depois do trânsito em julgado autoriza a justificação criminal para instruir futura revisão, sem que o juízo antecipe o valor da prova. Ordem concedida para processar a justificação e ouvir a ofendida, com as cautelas dos arts. 201 e 400-A do CPP; condenação mantida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1129431.pdf
+## 96. RHC nº 253346 / MG (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Adulteração de sinal identificador de veículo · Prisão e medidas cautelares
+- Resumo: A preventiva exige fundamentação concreta e não se sustenta em gravidade abstrata nem em ação penal anterior encerrada por ANPP; recurso provido para responder solto, sem prejuízo de nova prisão com fundamento concreto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-253346.pdf
 
-## 97. AgRg no AREsp nº 3175114 / RS (STJ)
-- Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 03/11/2026.
-- Crime / Tema: Tráfico de drogas · Fundada suspeita · Busca e apreensão
-- Resumo: Nervosismo do condutor e estar parado em local conhecido pelo tráfico não são fundada suspeita para busca veicular (arts. 240, § 2º, e 244 do CPP), e a apreensão posterior não convalida a diligência. Agravo do MP desprovido, por maioria; absolvição por tráfico mantida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3175114.pdf
-- Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. TRÁFICO DE DROGAS. BUSCA VEICULAR. NERVOSISMO E LOCAL ASSOCIADO À TRAFICÂNCIA. AUSÊNCIA DE FUNDADAS RAZÕES. ILICITUDE DA PROVA. TEORIA DOS FRUTOS DA ÁRVORE ENVENENADA. ABSOLVIÇÃO MANTIDA. AGRAVO REGIMENTAL DESPROVIDO.
-  > I. Caso em exame
-  > 1. Agravo regimental interposto pelo órgão acusador estadual contra decisão que, ao conhecer do agravo, conheceu do recurso especial e negou-lhe provimento, mantendo acórdão que reconheceu a nulidade das provas obtidas a partir de busca veicular reputada ilegal e absolveu os recorridos do delito de tráfico de drogas.
-  > 2. A Abordagem e busca veicular foram motivadas por nervosismo do condutor em local usualmente associado à traficância, sem a presença de elementos objetivos e concretos pré-existentes. Assim, o Tribunal de origem reconheceu a ilicitude das provas e absolveu os acusados com fundamento no art. 386 do CPP.
-  > II. Questão em discussão
-  > 3. As questões em discussão consistem em saber se: a) à luz dos arts. 240, § 2º, e 244 do CPP, o mero nervosismo do abordado e a proximidade de local comum de tráfico consubstanciam elementos objetivos e concretos para legitimar a busca veicular; e b) a ilicitude da diligência inicial contamina as provas subsequentes, impondo a absolvição.
-  > III. Razões de decidir
-  > 4. A busca veicular sem mandado exige fundada suspeita ancorada em elementos objetivos e verificáveis; o nervosismo do abordado, a movimentação interna no veículo e a proximidade de área conhecida por tráfico não constituem, isoladamente, justa causa nos termos dos arts. 240, § 2º, e 244 do CPP.
-  > 5. A posterior apreensão de objetos ilícitos não convalida a ilegalidade antecedente da diligência, sob pena de retroatividade da causa de justificação; incide a teoria dos frutos da árvore envenenada, que contamina as provas derivadas.
-  > 6. Ausentes elementos concretos e objetivos pré-existentes à diligência, correta a conclusão pela ilicitude das provas e pela manutenção da absolvição, em consonância com a jurisprudência consolidada do STJ.
-  > IV. Dispositivo e tese
-  > 7. Resultado do Julgamento: Agravo regimental desprovido. Teses de julgamento:
-  > 1. A busca veicular sem mandado judicial exige fundada suspeita baseada em elementos objetivos e concretos, não bastando o nervosismo, a movimentação interna no veículo ou a proximidade de local comum de tráfico.
-  > 2. A ilicitude da diligência inicial contamina as provas subsequentes, nos termos da teoria dos frutos da árvore envenenada, impondo a absolvição.
-  > 3. A apreensão posterior de entorpecentes não convalida a ilegalidade prévia da busca, devendo o controle judicial recair sobre os elementos ex ante da medida.
-  > (AgRg no AREsp n. 3.175.114/RS, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 6/10/2026, DJEN de 3/11/2026.)
+## 97. REsp nº 2264263 / SP (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Organização criminosa · Lavagem de dinheiro · Dosimetria · Continuidade delitiva
+- Resumo: A continuidade delitiva (art. 71 do CP) não se cumula com a majorante do art. 1º, § 4º, da Lei 9.613/1998 quando ambas se apoiam nos mesmos fatos de lavagem, prevalecendo a majorante; penas a redimensionar, mantida a condenação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2264263.pdf
 
-## 98. AREsp nº 3349933 / MG (STJ)
-- Decisão monocrática. Relator: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 03/11/2026.
-- Crime / Tema: Tráfico de drogas · Fundada suspeita · Busca e apreensão · Inviolabilidade de domicílio
-- Resumo: Denúncia anônima, mesmo com nome e endereço, sem diligência prévia que a confirme, não é fundada suspeita para busca pessoal (art. 244 do CPP), e a ilicitude contamina a entrada no domicílio que veio depois. HC de ofício absolve o réu.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3349933.pdf
+## 98. REsp nº 2304992 / SP (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Adulteração de sinal identificador de veículo · Dosimetria
+- Resumo: Prisão em flagrante por fato posterior, em outro processo ainda sem desfecho, não é fundamento idôneo para negar a substituição da pena por restritivas de direitos (art. 44 do CP); recurso provido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2304992.pdf
 
-## 99. AREsp nº 3321210 / SP (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 03/11/2026.
-- Crime / Tema: Roubo · Reconhecimento de pessoa
-- Resumo: Reconhecimento feito só na delegacia, sem as regras do art. 226 do CPP e apenas reafirmado pela vítima em juízo, não prova a autoria sem outra prova independente (Tema 1.258/STJ). REsp da defesa provido para absolver, com extensão ao corréu (art. 580 do CPP).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3321210.pdf
+## 99. REsp nº 2296586 / PA (STJ)
+- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Furto
+- Resumo: O furto não se consuma quando o agente é detido ainda no interior do estabelecimento, antes de o bem sair da esfera de vigilância da vítima: falta a inversão da posse (arts. 14, II, e 155 do CP; distinguishing do Tema 934/STJ); tentativa reconhecida, pena de 8 meses.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2296586.pdf
 
-## 100. AREsp nº 3266856 / SP (STJ)
-- Decisão monocrática. Relator: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 03/11/2026.
-- Crime / Tema: Receptação · Fundada suspeita · Busca e apreensão
-- Resumo: Mudar de direção ou atravessar a rua ao avistar a polícia, sem outro dado objetivo, não é fundada suspeita para busca pessoal (art. 244 do CPP); a apreensão do celular e a consulta do IMEI são ilícitas por derivação. REsp da defesa provido; réu absolvido de receptação.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3266856.pdf
+## 100. RHC nº 253096 / SC (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: Ainda que fundada em reiteração delitiva (reincidência específica), a preventiva por tráfico pode ser substituída por cautelares do art. 319 do CPP quando a conduta é de baixa gravidade (16 g de maconha), sem violência ou grave ameaça e sem envolvimento atual com grupo criminoso; recurso parcialmente provido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-253096.pdf

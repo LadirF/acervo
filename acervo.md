@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados (versão em texto para ferramentas de IA)
 
-Decisões catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 475 decisões, da mais recente para a mais antiga (por data de publicação).
+Decisões catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 841 decisões, da mais recente para a mais antiga (por data de publicação).
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -22,11 +22,15 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 ## Onde estão o índice e as ementas
 
 **Índice** (todas as decisões com tipo de decisão, data, relator, crime / tema e resumo, divididas por tribunal; numeração única). Leia **todos** os arquivos abaixo para a triagem:
-- Índice STJ e STF (1 de 5) (100 decisões): https://ladirf.github.io/acervo/acervo-indice-stj-stf.md
-- Índice STJ e STF (2 de 5) (100 decisões): https://ladirf.github.io/acervo/acervo-indice-stj-stf-2.md
-- Índice STJ e STF (3 de 5) (100 decisões): https://ladirf.github.io/acervo/acervo-indice-stj-stf-3.md
-- Índice STJ e STF (4 de 5) (100 decisões): https://ladirf.github.io/acervo/acervo-indice-stj-stf-4.md
-- Índice STJ e STF (5 de 5) (54 decisões): https://ladirf.github.io/acervo/acervo-indice-stj-stf-5.md
+- Índice STJ e STF (1 de 9) (100 decisões): https://ladirf.github.io/acervo/acervo-indice-stj-stf.md
+- Índice STJ e STF (2 de 9) (100 decisões): https://ladirf.github.io/acervo/acervo-indice-stj-stf-2.md
+- Índice STJ e STF (3 de 9) (100 decisões): https://ladirf.github.io/acervo/acervo-indice-stj-stf-3.md
+- Índice STJ e STF (4 de 9) (100 decisões): https://ladirf.github.io/acervo/acervo-indice-stj-stf-4.md
+- Índice STJ e STF (5 de 9) (100 decisões): https://ladirf.github.io/acervo/acervo-indice-stj-stf-5.md
+- Índice STJ e STF (6 de 9) (100 decisões): https://ladirf.github.io/acervo/acervo-indice-stj-stf-6.md
+- Índice STJ e STF (7 de 9) (100 decisões): https://ladirf.github.io/acervo/acervo-indice-stj-stf-7.md
+- Índice STJ e STF (8 de 9) (100 decisões): https://ladirf.github.io/acervo/acervo-indice-stj-stf-8.md
+- Índice STJ e STF (9 de 9) (20 decisões): https://ladirf.github.io/acervo/acervo-indice-stj-stf-9.md
 - Índice TRFs e tribunais estaduais (21 decisões): https://ladirf.github.io/acervo/acervo-indice-tribunais.md
 
 **Partes** (ementas oficiais, referências e links de PDF; 10 decisões cada, na mesma numeração do índice):
@@ -77,6 +81,43 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 - Parte 45: decisões 441 a 450 — https://ladirf.github.io/acervo/acervo-parte-45.md
 - Parte 46: decisões 451 a 460 — https://ladirf.github.io/acervo/acervo-parte-46.md
 - Parte 47: decisões 461 a 470 — https://ladirf.github.io/acervo/acervo-parte-47.md
-- Parte 48: decisões 471 a 475 — https://ladirf.github.io/acervo/acervo-parte-48.md
+- Parte 48: decisões 471 a 480 — https://ladirf.github.io/acervo/acervo-parte-48.md
+- Parte 49: decisões 481 a 490 — https://ladirf.github.io/acervo/acervo-parte-49.md
+- Parte 50: decisões 491 a 500 — https://ladirf.github.io/acervo/acervo-parte-50.md
+- Parte 51: decisões 501 a 510 — https://ladirf.github.io/acervo/acervo-parte-51.md
+- Parte 52: decisões 511 a 520 — https://ladirf.github.io/acervo/acervo-parte-52.md
+- Parte 53: decisões 521 a 530 — https://ladirf.github.io/acervo/acervo-parte-53.md
+- Parte 54: decisões 531 a 540 — https://ladirf.github.io/acervo/acervo-parte-54.md
+- Parte 55: decisões 541 a 550 — https://ladirf.github.io/acervo/acervo-parte-55.md
+- Parte 56: decisões 551 a 560 — https://ladirf.github.io/acervo/acervo-parte-56.md
+- Parte 57: decisões 561 a 570 — https://ladirf.github.io/acervo/acervo-parte-57.md
+- Parte 58: decisões 571 a 580 — https://ladirf.github.io/acervo/acervo-parte-58.md
+- Parte 59: decisões 581 a 590 — https://ladirf.github.io/acervo/acervo-parte-59.md
+- Parte 60: decisões 591 a 600 — https://ladirf.github.io/acervo/acervo-parte-60.md
+- Parte 61: decisões 601 a 610 — https://ladirf.github.io/acervo/acervo-parte-61.md
+- Parte 62: decisões 611 a 620 — https://ladirf.github.io/acervo/acervo-parte-62.md
+- Parte 63: decisões 621 a 630 — https://ladirf.github.io/acervo/acervo-parte-63.md
+- Parte 64: decisões 631 a 640 — https://ladirf.github.io/acervo/acervo-parte-64.md
+- Parte 65: decisões 641 a 650 — https://ladirf.github.io/acervo/acervo-parte-65.md
+- Parte 66: decisões 651 a 660 — https://ladirf.github.io/acervo/acervo-parte-66.md
+- Parte 67: decisões 661 a 670 — https://ladirf.github.io/acervo/acervo-parte-67.md
+- Parte 68: decisões 671 a 680 — https://ladirf.github.io/acervo/acervo-parte-68.md
+- Parte 69: decisões 681 a 690 — https://ladirf.github.io/acervo/acervo-parte-69.md
+- Parte 70: decisões 691 a 700 — https://ladirf.github.io/acervo/acervo-parte-70.md
+- Parte 71: decisões 701 a 710 — https://ladirf.github.io/acervo/acervo-parte-71.md
+- Parte 72: decisões 711 a 720 — https://ladirf.github.io/acervo/acervo-parte-72.md
+- Parte 73: decisões 721 a 730 — https://ladirf.github.io/acervo/acervo-parte-73.md
+- Parte 74: decisões 731 a 740 — https://ladirf.github.io/acervo/acervo-parte-74.md
+- Parte 75: decisões 741 a 750 — https://ladirf.github.io/acervo/acervo-parte-75.md
+- Parte 76: decisões 751 a 760 — https://ladirf.github.io/acervo/acervo-parte-76.md
+- Parte 77: decisões 761 a 770 — https://ladirf.github.io/acervo/acervo-parte-77.md
+- Parte 78: decisões 771 a 780 — https://ladirf.github.io/acervo/acervo-parte-78.md
+- Parte 79: decisões 781 a 790 — https://ladirf.github.io/acervo/acervo-parte-79.md
+- Parte 80: decisões 791 a 800 — https://ladirf.github.io/acervo/acervo-parte-80.md
+- Parte 81: decisões 801 a 810 — https://ladirf.github.io/acervo/acervo-parte-81.md
+- Parte 82: decisões 811 a 820 — https://ladirf.github.io/acervo/acervo-parte-82.md
+- Parte 83: decisões 821 a 830 — https://ladirf.github.io/acervo/acervo-parte-83.md
+- Parte 84: decisões 831 a 840 — https://ladirf.github.io/acervo/acervo-parte-84.md
+- Parte 85: decisão 841 — https://ladirf.github.io/acervo/acervo-parte-85.md
 
 Tudo num arquivo só (para enviar a um projeto): https://ladirf.github.io/acervo/acervo-completo.md

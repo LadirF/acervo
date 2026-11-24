@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 48 de 48 (decisões 471 a 475)
+# Acervo de Jurisprudência — Cury Advogados — parte 48 de 85 (decisões 471 a 480)
 
-Decisões catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 475 decisões, da mais recente para a mais antiga (por data de publicação).
+Decisões catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 841 decisões, da mais recente para a mais antiga (por data de publicação).
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,93 +8,136 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 471. HC nº 127.483 / PR (STF)
-- Decisão colegiada. Relator: Min. Dias Toffoli. Plenário. Publicado em 04/02/2016.
-- **Resultado desfavorável à defesa:** Ordem denegada (vale pela tese)
-- Crime / Tema: Organização criminosa · Colaboração premiada
-- Resumo: O acordo de colaboração é negócio jurídico processual personalíssimo: o delatado não pode impugná-lo, mas pode confrontar em juízo as declarações do colaborador. A homologação só confere regularidade, voluntariedade e legalidade. Ordem denegada.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-127483.pdf
-- Ementa oficial:
-  > Habeas corpus. Impetração contra ato de Ministro do Supremo Tribunal Federal. Conhecimento. Empate na votação. Prevalência da decisão mais favorável ao paciente (art. 146, parágrafo único, do Regimento Interno do Supremo Tribunal Federal). Inteligência do art. 102, I, i, da Constituição Federal. Mérito. Acordo de colaboração premiada. Homologação judicial (art. 4º, § 7º, da Lei nº 12.850/13). Competência do relator (art. 21, I e II, do Regimento Interno do Supremo Tribunal Federal). Decisão que, no exercício de atividade de delibação, se limita a aferir a regularidade, a voluntariedade e a legalidade do acordo. Ausência de emissão de qualquer juízo de valor sobre as declarações do colaborador. Negócio jurídico processual personalíssimo. Impugnação por coautores ou partícipes do colaborador. Inadmissibilidade. Possibilidade de, em juízo, os partícipes ou os coautores confrontarem as declarações do colaborador e de impugnarem, a qualquer tempo, medidas restritivas de direitos fundamentais adotadas em seu desfavor. Personalidade do colaborador. Pretendida valoração como requisito de validade do acordo de colaboração. Descabimento. Vetor a ser considerado no estabelecimento das cláusulas do acordo de colaboração - notadamente na escolha da sanção premial a que fará jus o colaborador -, bem como no momento da aplicação dessa sanção pelo juiz na sentença (art. 4º, § 11, da Lei nº 12.850/13). Descumprimento de anterior acordo de colaboração. Irrelevância. Inadimplemento que se restringiu ao negócio jurídico pretérito, sem o condão de contaminar, a priori, futuros acordos de mesma natureza. Confisco. Disposição, no acordo de colaboração, sobre os efeitos extrapenais de natureza patrimonial da condenação. Admissibilidade. Interpretação do art. 26.1 da Convenção das Nações Unidas contra o Crime Organizado Transnacional (Convenção de Palermo), e do art. 37.2 da Convenção das Nações Unidas Contra a Corrupção (Convenção de Mérida). Sanção premial. Direito subjetivo do colaborador caso sua colaboração seja efetiva e produza os resultados almejados. Incidência dos princípios da segurança jurídica e da proteção da confiança. Precedente. Habeas corpus do qual se conhece. Ordem denegada.
-  > 1. Diante do empate na votação quanto ao conhecimento de habeas corpus impetrado para o Pleno contra ato de Ministro, prevalece a decisão mais favorável ao paciente, nos termos do art. 146, parágrafo único, do Regimento Interno do Supremo Tribunal Federal. Conhecimento do habeas corpus, nos termos do art. 102, I, “i”, da Constituição Federal.
-  > 2. Nos termos do art. 21, I e II, do Regimento Interno do Supremo Tribunal Federal, o relator tem poderes instrutórios para ordenar, monocraticamente, a realização de quaisquer meios de obtenção de prova (v.g., busca e apreensão, interceptação telefônica, afastamento de sigilo bancário e fiscal).
-  > 3. Considerando-se que o acordo de colaboração premiada constitui meio de obtenção de prova (art. 3º da Lei nº 12.850/13), é indubitável que o relator tem poderes para, monocraticamente, homologá-lo (art. 4º, § 7º, da Lei nº 12.850/13).
-  > 4. A colaboração premiada é um negócio jurídico processual, uma vez que, além de ser qualificada expressamente pela lei como “meio de obtenção de prova”, seu objeto é a cooperação do imputado para a investigação e para o processo criminal, atividade de natureza processual, ainda que se agregue a esse negócio jurídico o efeito substancial (de direito material) concernente à sanção premial a ser atribuída a essa colaboração.
-  > 5. A homologação judicial do acordo de colaboração, por consistir em exercício de atividade de delibação, limita-se a aferir a regularidade, a voluntariedade e a legalidade do acordo, não havendo qualquer juízo de valor a respeito das declarações do colaborador.
-  > 6. Por se tratar de negócio jurídico personalíssimo, o acordo de colaboração premiada não pode ser impugnado por coautores ou partícipes do colaborador na organização criminosa e nas infrações penais por ela praticadas, ainda que venham a ser expressamente nominados no respectivo instrumento no “relato da colaboração e seus possíveis resultados” (art. 6º, I, da Lei nº 12.850/13).
-  > 7. De todo modo, nos procedimentos em que figurarem como imputados, os coautores ou partícipes delatados - no exercício do contraditório - poderão confrontar, em juízo, as declarações do colaborador e as provas por ele indicadas, bem como impugnar, a qualquer tempo, as medidas restritivas de direitos fundamentais eventualmente adotadas em seu desfavor.
-  > 8. A personalidade do colaborador não constitui requisito de validade do acordo de colaboração, mas sim vetor a ser considerado no estabelecimento de suas cláusulas, notadamente na escolha da sanção premial a que fará jus o colaborador, bem como no momento da aplicação dessa sanção pelo juiz na sentença (art. 4º, § 11, da Lei nº 12.850/13).
-  > 9. A confiança no agente colaborador não constitui elemento de existência ou requisito de validade do acordo de colaboração.
-  > 10. Havendo previsão em Convenções firmadas pelo Brasil para que sejam adotadas “as medidas adequadas para encorajar” formas de colaboração premiada (art. 26.1 da Convenção de Palermo) e para “mitigação da pena” (art. 37.2 da Convenção de Mérida), no sentido de abrandamento das consequências do crime, o acordo de colaboração, ao estabelecer as sanções premiais a que fará jus o colaborador, pode dispor sobre questões de caráter patrimonial, como o destino de bens adquiridos com o produto da infração pelo agente colaborador.
-  > 11. Os princípios da segurança jurídica e da proteção da confiança tornam indeclinável o dever estatal de honrar o compromisso assumido no acordo de colaboração, concedendo a sanção premial estipulada, legítima contraprestação ao adimplemento da obrigação por parte do colaborador.
-  > 12. Habeas corpus do qual se conhece. Ordem denegada.
-  > (STF, HC n. 127.483/PR, relator Ministro Dias Toffoli, Tribunal Pleno, julgado em 27/8/2015, DJe de 4/2/2016.)
+## 471. ARE nº 1.630.118 / GO (STF)
+- Decisão monocrática. Relator: Ministro Presidente. Presidência. Publicado em 03/11/2026.
+- Crime / Tema: Perturbação do sossego
+- Resumo: A perturbação do sossego (art. 42, III, da LCP) exige atingir uma multiplicidade de pessoas; o incômodo a uma só vítima não configura a contravenção. O STF negou seguimento ao ARE do MP (Súmula 279/STF e ofensa reflexa) e manteve a absolvição.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1630118.pdf
 
-## 472. Inq nº 4.130 QO / PR (STF)
-- Decisão colegiada. Relator: Min. Dias Toffoli. Plenário. Publicado em 03/02/2016.
-- Crime / Tema: Organização criminosa · Lavagem de dinheiro · Corrupção passiva · Colaboração premiada · Competência
-- Resumo: Colaboração premiada não fixa competência: crimes delatados sem conexão com a investigação principal são tratados como encontro fortuito de provas e seguem as regras comuns (arts. 70 e 78 do CPP). Feito remetido à Justiça Federal de SP, com atos preservados pelo juízo aparente.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-inq-4130-qo.pdf
-- Ementa oficial:
-  > Questão de ordem no inquérito. Processual Penal. Crimes relacionados ao Ministério do Planejamento, Orçamento e Gestão. Indícios de participação de Senadora da República em ilícito penal. Remessa dos autos ao Supremo Tribunal Federal. Desmembramento do feito em relação a investigados não detentores de prerrogativa de foro. Possibilidade. Inexistência de prejuízo para a causa. Precedentes. Prevenção de Ministro da Corte que supervisiona as investigações de crimes relacionados à Petrobras. Inexistência. Ausência de conexão entre os fatos reconhecida pela Presidência da Corte. Imbricação da matéria com o desmembramento do feito e seus consectários. Necessidade de seu exame para a determinação do juízo de primeiro grau competente para processar e julgar o feito desmembrado. Crimes de organização criminosa, lavagem de dinheiro, falsidade ideológica e corrupção passiva. Colaboração premiada. Delação de crimes não conexos com a investigação primária. Equiparação ao encontro fortuito de prova. Aplicação das regras de determinação, de modificação e de concentração da competência. Inexistência de prevenção, pelas mesmas razões, tanto de Ministro da Corte quanto de juízo de origem. Crimes que, em sua maioria, se consumaram em São Paulo. Circunstância que justifica a sua atração para a Seção Judiciária daquele estado. Ressalva quanto à posterior apuração de outras infrações conexas que, por força das regras do art. 78 do Código de Processo Penal, justifiquem conclusão diversa quanto ao foro competente. Remessa do feito desmembrado à Seção Judiciária de São Paulo para livre distribuição, independentemente da publicação do acórdão. Intangibilidade dos atos praticados na origem, tendo em vista a aplicação da teoria do juízo aparente. Precedente.
-  > 1. O Supremo Tribunal Federal assentou o entendimento de que o desmembramento do feito em relação a imputados que não possuam prerrogativa de foro deve ser a regra, diante da manifesta excepcionalidade da competência ratione muneris, ressalvadas as hipóteses em que a separação possa causar prejuízo relevante. Precedentes.
-  > 2. Ausente potencial e relevante prejuízo que justifique o simultaneus processus, impõe-se o desmembramento do inquérito em relação a todos os investigados que não detêm prerrogativa de foro, a fim de que a investigação prossiga perante a Suprema Corte tão somente em relação à Senadora da República.
-  > 3. A colaboração premiada, como meio de obtenção de prova, não constitui critério de determinação, de modificação ou de concentração de competência.
-  > 4. A competência para processar e julgar os crimes delatados pelo colaborador que não sejam conexos com os fatos objeto da investigação matriz dependerá do local em que consumados, de sua natureza e da condição das pessoas incriminadas (prerrogativa de foro).
-  > 5. Os elementos de informação trazidos pelo colaborador a respeito de crimes que não sejam conexos ao objeto da investigação primária devem receber o mesmo tratamento conferido à descoberta fortuita ou ao encontro fortuito de provas em outros meios de obtenção de prova, como a busca e apreensão e a interceptação telefônica.
-  > 6. A prevenção, essencialmente, não é um critério primário de determinação da competência, mas sim de sua concentração, razão por que, inicialmente, devem ser observadas as regras ordinárias de determinação da competência, tanto ratione loci (art. 70, CPP) quanto ratione materiae.
-  > 7. Nos casos de infrações conexas, praticadas em locais diversos, hão de ser observadas as regras de determinação do foro prevalente previstas no art. 78 do Código de Processo Penal, uma vez que a conexão e a continência importam em unidade de processo e julgamento.
-  > 8. A prevenção, nos termos do art. 78, II, c, do Código de Processo Penal, constitui critério residual de aferição da competência.
-  > 9. Não haverá prorrogação da competência do juiz processante - alargando-a para que conheça de uma causa para a qual, isoladamente, não seria competente -, se não estiverem presentes i) uma das hipóteses de conexão ou de continência (arts. 76 e 77, CPP) e ii) uma das hipóteses do art. 78, II, do Código de Processo Penal.
-  > 10. Como já decidido pelo Supremo Tribunal Federal, “a conexão intersubjetiva ou instrumental decorrente do simples encontro fortuito de prova que nada tem a ver com o objeto da investigação principal não tem o condão de impor o unum et idem judex”. Do mesmo modo, “o simples encontro fortuito de prova de infração que não possui relação com o objeto da investigação em andamento não enseja o simultaneus processus” (RHC nº 120.379/RO, Primeira Turma, Relator o Ministro Luiz Fux, DJe de 24/10/14).
-  > 11. Ainda que o juízo de origem, com base nos depoimentos do imputado colaborador e nas provas por ele apresentadas, tenha decretado prisões cautelares e ordenado a quebra de sigilos bancário ou fiscal e a realização de busca e apreensão ou de interceptação telefônica, essas medidas, por si sós, não geram sua prevenção, com base no art. 83 do Código de Processo Penal, caso devam ser primariamente aplicadas as regras de competência do art. 70 do Código de Processo Penal (local da consumação) ou do art. 78, II, a ou b, do Código de Processo Penal (determinação do foro prevalente, no caso de conexão ou continência).
-  > 12. Os ilícitos em apuração nos procedimentos encaminhados pelo juízo da 13ª Vara da Seção Judiciária do Paraná se referem, dentre outros fatos, a repasses de valores por empresa prestadora de serviços de informática na gestão de empréstimos consignados de servidores federais, no âmbito do Ministério do Planejamento, Orçamento e Gestão, com a utilização, em tese, de notas fiscais falsas e de empresas de fachada.
-  > 13. Não há relação de dependência entre a apuração desses fatos e a investigação de fraudes e desvios de recursos no âmbito da Petrobras, a afastar a existência de conexão (art. 76, CPP) e de continência (art. 77, CPP) que pudessem ensejar o simultaneus processus, ainda que os esquemas fraudulentos possam eventualmente ter um operador comum e destinação semelhante (repasse de recursos a partido político ou candidato a cargo eletivo).
-  > 14. O fato de a polícia judiciária ou o Ministério Público Federal denominarem de “fases da operação Lava-jato” uma sequência de investigações sobre crimes diversos - ainda que sua gênese seja a obtenção de recursos escusos para a obtenção de vantagens pessoais e financiamento de partidos políticos ou candidaturas - não se sobrepõe às normas disciplinadoras da competência.
-  > 15. Nenhum órgão jurisdicional pode-se arvorar de juízo universal de todo e qualquer crime relacionado a desvio de verbas para fins político-partidários, à revelia das regras de competência.
-  > 16. A mesma razão (inexistência de conexão) que motivou o não reconhecimento da prevenção de Ministro da Suprema Corte que supervisiona a investigação de crimes relacionados à Petrobras estende-se ao juízo de primeiro grau.
-  > 17. Na determinação do foro prevalente, constata-se a existência de veementes indícios de que a suposta organização criminosa, ora investigada, estaria radicada em São Paulo, onde também teria sido emitida a maior parte das notas fiscais supostamente falsas e ocorrido a maior parte das movimentações e repasses de recursos, por meio de condutas que, em tese, poderiam tipificar crimes de lavagem de dinheiro.
-  > 18. Ademais, a denúncia já oferecida perante o Supremo Tribunal Federal pela Procuradoria-Geral da República, contra investigado não detentor de prerrogativa de foro, por infração ao art. 2º, § 1º, da Lei nº 12.850/13, descreve que esse crime se consumou em São Paulo (capital).
-  > 19. Considerando que o ilícito tipificado no art. 12.850/13 e a maior parte dos crimes de lavagem de dinheiro e de falsidade ideológica se consumaram em São Paulo, justifica-se a atração de todos eles para a Seção Judiciária do Estado de São Paulo, ressalvada a posterior apuração de outras infrações conexas que, por força das regras do art. 78 do Código de Processo Penal, justifiquem conclusão diversa quanto ao foro prevalente.
-  > 20. A questão de ordem se resolve no sentido do desmembramento do feito, a fim de que a investigação prossiga perante a Suprema Corte somente em relação à autoridade com prerrogativa de foro, com a consequente remessa de cópia dos autos à Seção Judiciária do Estado de São Paulo, independentemente da publicação do acórdão, para livre distribuição, preservada a validade dos atos praticados na origem, inclusive medidas cautelares, dentre as quais a prisão preventiva de um dos investigados, tendo em vista a aplicação da teoria do juízo aparente (HC nº 81.260/ES, Pleno, Relator o Ministro Sepúlveda Pertence, DJ de 19/4/02).
-  > (STF, Inq n. 4.130 QO/PR, relator Ministro Dias Toffoli, Tribunal Pleno, julgado em 23/9/2015, DJe de 3/2/2016.)
+## 472. RHC nº 278.721 / ES (STF)
+- Decisão monocrática. Relator: Min. André Mendonça. Segunda Turma. Publicado em 03/11/2026.
+- Crime / Tema: Tráfico de drogas · Ato infracional (ECA)
+- Resumo: No procedimento do ECA, o adolescente deve ser notificado pessoalmente para a audiência e ouvido como último ato da instrução (arts. 184 e 187 do ECA; art. 400 do CPP); a falta de oitiva é nulidade absoluta, que a defesa técnica não supre. RHC provido para anular a instrução e a sentença.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-278721.pdf
 
-## 473. REsp nº 1388440 / ES (STJ)
-- Decisão colegiada. Relator: Min. Nefi Cordeiro. Sexta Turma. Publicado em 17/03/2015.
-- Crime / Tema: Crimes contra as relações de consumo · Prescrição
-- Resumo: Mutatio libelli: se a denúncia imputa dolo, condenar por culpa exige aditamento do MP (art. 384 do CPP), mesmo com pena menor. Sentença anulada e prescrição reconhecida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-1388440.pdf
-- Ementa oficial:
-  > RECURSO ESPECIAL. CRIME CONTRA AS RELAÇÕES DE CONSUMO. EXPOR À VENDA MERCADORIAS IMPRÓPRIAS AO CONSUMO. VIOLAÇÃO AO ART. 619 DO CPP. NEGATIVA DE PRESTAÇÃO JURISDICIONAL. INEXISTÊNCIA. FUNDAMENTAÇÃO SUFICIENTE AO DESLINDE DA CONTROVÉRSIA. SENTENÇA. DESCLASSIFICAÇÃO DA CONDUTA DOLOSA PARA CULPOSA. INOBSERVÂNCIA DO ART. 384, CAPUT, DO CPP. MUTATIO LIBELLI. VIOLAÇÃO AO PRINCÍPIO DA CORRELAÇÃO ENTRE A ACUSAÇÃO E A SENTENÇA. ANULAÇÃO DA SENTENÇA. SUPERVENIÊNCIA DA PRESCRIÇÃO DA PRETENSÃO PUNITIVA. EXTINÇÃO DA PUNIBILIDADE.
-  > 1. Não importa negativa de prestação jurisdicional o acórdão que adota fundamentação contrária aos interesses da parte, mas suficiente ao deslinde da controvérsia.
-  > 2. O fato imputado aos réus na inicial acusatória, em especial a forma de cometimento do delito, da qual se infere o elemento subjetivo, deve guardar correspondência com aquele reconhecido na sentença, a teor do princípio da correlação entre a acusação e a sentença.
-  > 3. Encerrada a instrução criminal, concluindo-se que as condutas dos recorrentes subsumem-se à modalidade culposa do tipo penal e ausente a descrição de circunstância elementar, atinente ao elemento subjetivo do injusto na denúncia, imperativa a observância da regra inserta no art. 384, caput, do CPP, ainda que a nova modalidade de delito comine pena inferior, baixando-se os autos ao Ministério Público para aditar a inicial, sob pena violação ao princípio da ampla defesa e contraditório.
-  > 4. Transcorrido o prazo prescricional de 4 anos (art. 109, V, c/c 110, § 1º, do CP), desde o recebimento da denúncia até a presente data, considerando-se a inexistência de outro marco interruptivo em face da anulação da sentença condenatória, verifica-se a prescrição da pretensão punitiva do Estado.
-  > 5. Recurso parcialmente provido para anular a sentença condenatória e julgar extinta a punibilidade dos recorrentes.
-  > (REsp n. 1.388.440/ES, relator Ministro Nefi Cordeiro, Sexta Turma, julgado em 5/3/2015, DJe de 17/3/2015.)
+## 473. AgRg no HC nº 1126685 / SP (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 29/10/2026.
+- Crime / Tema: Execução penal
+- Resumo: Prévio recolhimento à prisão dispensado, em caso excepcional, para analisar a transferência da execução (art. 105 da LEP): o paciente reside com a família em outro estado. Agravo provido; ordem concedida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1126685.pdf
 
-## 474. ApCrim nº 1.0522.13.000319-0/001 (TJMG)
-- Decisão colegiada. Relator: Juiz convocado Amauri Pinto Ferreira; redator do acórdão: Des. Doorgal Andrada. 4ª Câmara Criminal. Publicado em 27/01/2015.
-- Crime / Tema: Posse ilegal de arma de fogo · Acesso da defesa às provas
-- Resumo: Documentos juntados pela acusação nas contrarrazões, sem vista à defesa, causam nulidade absoluta por cerceamento de defesa. Processo anulado desde a remessa ao Tribunal, para a defesa se manifestar sobre eles. Decisão por maioria, vencido o relator.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-apcrim-1-0522-13-000319.pdf
+## 474. AgRg no REsp nº 2265602 / MG (STJ)
+- Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 29/10/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
+- Resumo: Condenação com punibilidade extinta há mais de 10 anos antes do novo crime não serve como maus antecedentes, ainda que o crime anterior seja grave (art. 59 do CP). Sem outros elementos, 68 g de crack e uma balança não justificam fração menor que 2/3 no tráfico privilegiado. Agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2265602.pdf
 - Ementa oficial:
-  > APELAÇÃO CRIMINAL. DOCUMENTOS JUNTADOS EM CONTRARRAZÕES, SEM VISTA À DEFESA. VIOLAÇÃO AOS PRINCÍPIOS CONSTITUCIONAIS DO CONTRADITÓRIO E DA AMPLA DEFESA. NULIDADE ABSOLUTA. PRELIMINAR ACOLHIDA.
-  > - A juntada de documentos pela acusação, nas contrarrazões, sem vista à defesa sobre tais documentos, ocasiona cerceamento de defesa, ensejando a nulidade absoluta do feito, por violação aos princípios constitucionais do contraditório e da ampla defesa.
-  > - Preliminar de nulidade acolhida.
-  > V.V.
-  > APELAÇÃO CRIMINAL - CRIME PREVISTO NO ART. 12 DA LEI Nº 10.826/03 - PRELIMINARES - NULIDADE DO PROCESSO - DESRESPEITO ÀS REGRAS DE CONEXÃO E VIOLAÇÃO AOS PRINCÍPIOS DO CONTRADITÓRIO E DA AMPLA DEFESA - INOCORRÊNCIA - ABSOLVIÇÃO - IMPOSSIBILIDADE - ESTADO DE NECESSIDADE E ERRO DE PROIBIÇÃO - CAUSAS EXCLUDENTES DE ILICITUDE E DE CULPABILIDADE NÃO CARACTERIZADAS - REDUÇÃO DO VALOR DA MULTA E DA PRESTAÇÃO PECUNIÁRIA - INVIABILIDADE - PRELIMINARES REJEITADAS E RECURSO DESPROVIDO - ERRO MATERIAL NA SENTENÇA - CORREÇÃO DE OFÍCIO. - Uma vez proferida sentença definitiva em um dos feitos, não há falar em conexão, pois, nesse caso, a unidade dos processos somente ocorrerá em sede de execução, nos termos do disposto no art. 82 do CPP. - Para que haja a configuração do estado de necessidade, é mister que haja uma situação de perigo atual, o que não ocorreu no caso em comento. - É pouco crível que uma pessoa de diligência normal desconheça a proibição de se portar arma de fogo sem a devida autorização legal, mormente após a grande repercussão gerada em torno da campanha pelo desarmamento. - A redução, nesta seara recursal, do valor da prestação pecuniária imposta ao apelante na sentença afigura-se francamente inoportuna, nada impedindo, contudo, que o acusado formule o pedido que entender conveniente perante o Juízo da Execução. - Constatado erro material na fixação da pena, deve-se proceder à sua correção de ofício.
-  > (TJMG, Apelação Criminal n. 1.0522.13.000319-0/001, relator Juiz de Direito Convocado Amauri Pinto Ferreira, relator para o acórdão Desembargador Doorgal Andrada, 4ª Câmara Criminal, julgado em 16/1/2014, publicado em 27/1/2015.)
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NO RECURSO ESPECIAL. TRÁFICO DE DROGAS. DOSIMETRIA. MAUS ANTECEDENTES. PARÂMETRO DECENAL JURISPRUDENCIAL. TRÁFICO PRIVILEGIADO. FRAÇÃO DA MINORANTE. AGRAVO REGIMENTAL DESPROVIDO.
+  > I. CASO EM EXAME
+  > 1. Agravo regimental interposto pelo Ministério Público do Estado de Minas Gerais contra decisão monocrática que conheceu e deu provimento ao recurso especial defensivo, com concessão de ordem de habeas corpus de ofício, para afastar a valoração negativa dos antecedentes, fixar a pena-base no mínimo legal, reconhecer a causa de diminuição do art. 33, § 4º, da Lei nº 11.343/2006 na fração de 2/3 e redimensionar a pena para 1 ano e 8 meses de reclusão, em regime aberto, com substituição por duas penas restritivas de direitos.
+  > 2. O agravante pretende a reforma da decisão para restabelecer o acórdão do Tribunal de origem que havia mantido a pena de 5 anos e 10 meses de reclusão, em regime semiaberto, e 583 dias-multa, com afastamento do tráfico privilegiado em razão dos maus antecedentes decorrentes de condenação anterior por roubo majorado cuja punibilidade foi extinta em 24/3/2009, tendo o novo delito ocorrido em 18/11/2023; subsidiariamente, requer a aplicação de fração inferior à máxima da minorante em razão da apreensão de 350 pedras de crack (68,4 g) e balança de precisão.
+  > II. QUESTÃO EM DISCUSSÃO
+  > 3. Há duas questões em discussão: (i) saber se, diante do lapso superior a dez anos entre a extinção da pena anterior e o novo delito, é juridicamente adequada a desconsideração dos maus antecedentes, à luz dos princípios da proporcionalidade, da razoabilidade, da vedação a penas de caráter perpétuo e do art. 59 do CP; e (ii) saber se, reconhecida a incidência do art. 33, § 4º, da Lei nº 11.343/2006, a fração máxima de 2/3 deve ser mantida ou modulada com base na natureza e quantidade da droga e na apreensão de balança de precisão, conforme o art. 42 da Lei nº 11.343/2006.
+  > III. RAZÕES DE DECIDIR
+  > 4. A uniformização jurisprudencial desta Corte admite, por critérios de proporcionalidade e isonomia, a neutralização dos maus antecedentes quando a extinção da punibilidade da condenação pretérita ocorreu há mais de dez anos em relação ao novo crime, vedando a perpetuidade dos efeitos penais negativos sem prazo legal e assegurando previsibilidade na dosimetria.
+  > 5. A gravidade abstrata do crime anterior não pode, por si só, prolongar indefinidamente a eficácia negativa dos antecedentes para além do parâmetro decenal, sob pena de esvaziar o limite temporal jurisprudencial e contrariar a vedação constitucional a penas de caráter perpétuo.
+  > 6. No caso, a extinção da punibilidade do roubo majorado ocorreu em 2009 e o novo crime foi praticado em 2023, com lapso superior a quatorze anos, razão pela qual é juridicamente adequada a desconsideração dos maus antecedentes e a fixação da pena-base no mínimo legal.
+  > 7. A incidência do art. 33, § 4º, da Lei nº 11.343/2006 é devida quando presentes a primariedade técnica, os bons antecedentes e a ausência de dedicação a atividades criminosas ou integração a organização criminosa, não havendo, na espécie, fundamento autônomo remanescente para afastar o benefício.
+  > 8. A modulação da fração da minorante não pode recriar, na terceira fase, agravamento já afastado na primeira fase sem base concreta adicional; a apreensão de 68,4 g de crack e de balança de precisão, dissociada de outros elementos, não justifica reduzir a fração ao mínimo e não supera o enquadramento típico, sendo adequada a aplicação da fração de 2/3 diante do perfil subjetivo do agente.
+  > IV. DISPOSITIVO
+  > 9. Agravo regimental não provido.
+  > (AgRg no REsp n. 2.265.602/MG, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 22/10/2026, DJEN de 29/10/2026.)
 
-## 475. Inq nº 1.674 / PA (STF)
-- Decisão colegiada. Relator: Min. Ilmar Galvão; redator do acórdão: Min. Sepúlveda Pertence. Plenário. Publicado em 01/08/2003.
-- Crime / Tema: Crimes contra a honra · Imunidade do advogado
-- Resumo: Pelo art. 7º, § 2º, do Estatuto da OAB, a imunidade profissional do advogado cobre injúria e difamação dirigidas ao juiz, desde que pertinentes à causa. Isso superou a jurisprudência do art. 142 do CP; a suspensão cautelar no STF só atingiu o desacato. A imunidade alcança a manifestação à imprensa do Advogado-Geral da União sobre despacho em causa contra a União. Queixa-crime extinta, por maioria.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-inq-1674.pdf
+## 475. AgRg no REsp nº 2243946 / MG (STJ)
+- Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 29/10/2026.
+- Crime / Tema: Tráfico de drogas · Execução penal
+- Resumo: O apenado assistido pela Defensoria tem presunção relativa de hipossuficiência; cabe ao MP provar que ele pode pagar a multa (art. 51 do CP; Tema 931/STJ), e a ADI 7.032/STF não muda isso. Agravo do MP desprovido; mantida a extinção da punibilidade sem o pagamento da multa.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2243946.pdf
 - Ementa oficial:
-  > Crime contra a honra: imunidade profissional do advogado: compreensão da ofensa a Juiz, desde que tenha alguma pertinência à causa.
-  > 1. O artigo 7º, §2º, da L. 8.906/94(Estatuto da Advocacia e da OAB) superou a jurisprudência formada sob o art. 142, C. Penal, que excluía do âmbito da imunidade profissional do advogado a injúria ou a difamação do juiz da causa.
-  > 2. Sob a lei nova, a imunidade do advogado se estende à eventual ofensa irrogada ao juiz, desde que pertinente à causa que defende.
-  > 3. O STF só deferiu a suspensão cautelar, no referido art. 7º §2º, EAOAB, da extensão da imunidade à hipótese de desacato: nem um só voto entendeu plausível a argüição de inconstitucionalidade quanto à injúria ou à difamação.
-  > 4. A imunidade profissional cobre, assim, manifestação pela imprensa do Advogado Geral da União, que teria utilizado expressão depreciativa a despacho judicial em causa contra ela movida.
-  > (STF, Inq n. 1.674/PA, relator Ministro Ilmar Galvão, redator do acórdão Ministro Sepúlveda Pertence, Tribunal Pleno, julgado em 6/9/2001, DJ de 1/8/2003.)
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NO RECURSO ESPECIAL. EXECUÇÃO PENAL. PENA DE MULTA. EXTINÇÃO DA PUNIBILIDADE. HIPOSSUFICIÊNCIA. ASSISTÊNCIA PELA DEFENSORIA PÚBLICA. PRESUNÇÃO RELATIVA. ÔNUS DO MINISTÉRIO PÚBLICO. AUSÊNCIA DE PROVA DA CAPACIDADE ECONÔMICA. AGRAVO REGIMENTAL DESPROVIDO.
+  > I. CASO EM EXAME
+  > 1. Agravo regimental interposto contra decisão monocrática que conheceu do recurso especial e negou-lhe provimento. O acórdão recorrido manteve a extinção da punibilidade após o cumprimento da pena privativa de liberdade, apesar do inadimplemento da multa, diante da hipossuficiência do apenado, assistido pela Defensoria Pública. O agravante requer a reforma da decisão para determinar novo exame da situação econômica do sentenciado, nos termos do art. 51 do Código Penal.
+  > II. QUESTÃO EM DISCUSSÃO
+  > 2. A questão em discussão consiste em saber se a hipossuficiência reconhecida pelas instâncias ordinárias, considerada a assistência pela Defensoria Pública, pode ser afastada sem demonstração concreta, pelo Ministério Público, da capacidade econômica do apenado.
+  > III. RAZÕES DE DECIDIR
+  > 3. A Terceira Seção, ao revisitar o Tema 931/STJ, estabeleceu que o inadimplemento da pena de multa, após o cumprimento da pena privativa de liberdade ou restritiva de direitos, não impede a extinção da punibilidade diante da alegada hipossuficiência, salvo decisão suficientemente motivada que indique concretamente a possibilidade de pagamento.
+  > 4. A orientação mais recente da Sexta Turma reconhece que a hipossuficiência do condenado assistido pela Defensoria Pública constitui presunção relativa, passível de ser afastada mediante prova concreta de sua capacidade econômica.
+  > 5. Incumbe ao Ministério Público apresentar elementos capazes de demonstrar que o apenado possui condições de pagar a sanção pecuniária. Ausente prova nesse sentido, deve ser mantida a extinção da punibilidade.
+  > 6. O julgamento da ADI 7.032/DF não afasta essa conclusão, pois a exigência de demonstração da impossibilidade de pagamento é compatível com o reconhecimento de presunção relativa de hipossuficiência, suscetível de prova em contrário.
+  > 7. Não tendo o Ministério Público produzido, nas instâncias ordinárias, elementos concretos capazes de demonstrar a capacidade econômica do sentenciado, não cabe determinar o retorno dos autos para nova instrução destinada a suprir a ausência dessa prova.
+  > IV. DISPOSITIVO
+  > 8. Agravo regimental desprovido.
+  > (AgRg no REsp n. 2.243.946/MG, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 22/10/2026, DJEN de 29/10/2026.)
+
+## 476. AgRg no REsp nº 2210727 / SC (STJ)
+- Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 29/10/2026.
+- Crime / Tema: Furto · Dosimetria
+- Resumo: Afastada a majorante do repouso noturno no furto qualificado (Tema 1.087/STJ), levá-lo para a pena-base é faculdade do juiz e exige fundamentação concreta; não é automático (art. 59 do CP). Agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2210727.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NO RECURSO ESPECIAL. FURTO QUALIFICADO. DOSIMETRIA. REPOUSO NOTURNO AFASTADO COMO CAUSA DE AUMENTO. MIGRAÇÃO PARA A PRIMEIRA FASE. POSSIBILIDADE. AUSÊNCIA DE OBRIGATORIEDADE. NECESSIDADE DE VALORAÇÃO CONCRETA. AGRAVO REGIMENTAL NÃO PROVIDO.
+  > I. CASO EM EXAME
+  > 1. Agravo regimental interposto pelo Ministério Público estadual contra decisão monocrática que conheceu do recurso especial e negou-lhe provimento.
+  > 2. A pretensão recursal busca determinar a migração da causa de aumento do repouso noturno, afastada pelo Tribunal de origem, para a primeira fase da dosimetria, com a negativação das circunstâncias do crime, sem piora material ou qualitativa da situação do condenado.
+  > II. QUESTÃO EM DISCUSSÃO
+  > 3. A questão em discussão consiste em definir se, afastada a causa de aumento prevista no art. 155, § 1º, do Código Penal, o órgão julgador está obrigado a considerar o repouso noturno como circunstância judicial desfavorável na primeira fase da dosimetria, ainda que a migração possa, em tese, ser realizada sem reformatio in pejus.
+  > III. RAZÕES DE DECIDIR
+  > 4. A exclusão da causa de aumento do repouso noturno no furto qualificado não impõe, automaticamente, sua consideração como circunstância judicial desfavorável na primeira fase da dosimetria, por se tratar de faculdade sujeita à apreciação fundamentada do julgador.
+  > 5. O julgamento do Tema nº 1.087/STJ ressalvou a possibilidade de consideração do repouso noturno na primeira fase da dosimetria, diante das circunstâncias concretas do caso, sem estabelecer obrigatoriedade de migração sempre que afastada a causa de aumento.
+  > 6. A valoração negativa das circunstâncias do crime exige juízo concreto acerca da maior reprovabilidade da conduta, não decorrendo automaticamente do simples fato de o delito ter sido praticado durante o repouso noturno.
+  > 7. A circunstância de o Ministério Público não ter formulado, nas contrarrazões à apelação defensiva, pedido de migração não torna, por si só, inviável a providência, mas reforça que a pretensão foi deduzida apenas posteriormente, sem que, no julgamento da apelação, tivesse sido realizada valoração concreta do repouso noturno como circunstância judicial desfavorável.
+  > 8. O Tema nº 1.214/STJ, ao admitir determinadas readequações dos fundamentos da dosimetria sem reformatio in pejus, não estabelece dever de migrar o repouso noturno para a primeira fase nem dispensa a correspondente valoração concreta das circunstâncias do crime.
+  > IV. DISPOSITIVO
+  > 9. Agravo regimental não provido.
+  > (AgRg no REsp n. 2.210.727/SC, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 22/10/2026, DJEN de 29/10/2026.)
+
+## 477. HC nº 279.042 / ES (STF)
+- Decisão monocrática. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 29/10/2026.
+- Crime / Tema: Roubo · Confissão espontânea · Dosimetria · Revisão criminal
+- Resumo: Reconhecida a confissão espontânea (art. 65, III, d, do CP), reduzir menos de 1/6 exige fundamentação concreta na sentença, mesmo que a confissão seja qualificada; a motivação dada depois pelas instâncias revisoras não supre a falta. HC concedido para o juízo da execução aplicar 1/6.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-279042.pdf
+
+## 478. REsp nº 2234241 / SC (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 28/10/2026.
+- Crime / Tema: Crimes contra a ordem tributária
+- Resumo: Deixar de recolher ICMS declarado só é crime se houver contumácia e dolo de apropriação, demonstrados por elementos concretos (art. 2º, II, da Lei 8.137/1990; RHC 163.334/STF). HC de ofício absolve por atipicidade (art. 386, III, do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2234241.pdf
+
+## 479. AgRg no REsp nº 2288472 / SP (STJ)
+- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 28/10/2026.
+- Crime / Tema: Estupro de vulnerável · Dosimetria
+- Resumo: Réu primário com pena-base no mínimo não pode receber regime mais severo que o indicado pela pena sem fundamento concreto além da gravidade do próprio crime (art. 33, §§ 2º e 3º, do CP). Agravo do MP desprovido; mantido o regime semiaberto para pena de 8 anos.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2288472.pdf
+- Ementa oficial:
+  > DIREITO PENAL. AGRAVO REGIMENTAL NO RECURSO ESPECIAL. REGIME PRISIONAL INICIAL. FUNDAMENTAÇÃO CONCRETA PARA AGRAVAMENTO. AUSÊNCIA. AGRAVO REGIMENTAL IMPROVIDO.
+  > I. Caso em exame
+  > 1. O recurso. Agravo regimental interposto pelo Ministério Público contra decisão monocrática que deu provimento ao recurso especial para fixar o regime inicial semiaberto.
+  > II. Questão em discussão
+  > 2. A questão em discussão consiste em saber se, ausentes circunstâncias judiciais desfavoráveis e fixada a pena-base no mínimo legal, é legítima a imposição de regime inicial mais gravoso do que o indicado pelo critério temporal do art. 33, § 2º, do Código Penal sem fundamentação idônea baseada em elementos concretos dos autos.
+  > III. Razões de decidir
+  > 3. A imposição de regime prisional mais severo que o correspondente à pena aplicada exige fundamentação idônea, com indicação de circunstâncias judiciais desfavoráveis ou gravidade concreta do delito, não bastando a gravidade abstrata do tipo penal (CP, art. 33, §§ 2º e 3º).
+  > 4. No caso, réu primário, pena-base no mínimo legal e inexistência de vetores judiciais negativos impedem o agravamento do regime inicial, que deve observar o critério temporal do art. 33, § 2º, alínea “b”, do Código Penal.
+  > IV. Dispositivo e tese
+  > 5. Resultado do Julgamento: Agravo regimental improvido, mantida a decisão que fixou o regime inicial semiaberto.
+  > Tese de julgamento:
+  > 1. A imposição de regime inicial mais gravoso do que o indicado pelo art. 33, § 2º, do Código Penal exige fundamentação concreta baseada em circunstâncias judiciais desfavoráveis.
+  > (AgRg no REsp n. 2.288.472/SP, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 22/10/2026, DJEN de 28/10/2026.)
+
+## 480. AgRg no AREsp nº 3196600 / AP (STJ)
+- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 28/10/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
+- Resumo: A pronúncia não pode se apoiar só em confissões extrajudiciais e testemunhos indiretos (arts. 155 e 413 do CPP); sem fonte identificada nem prova de que era impossível produzir a prova em juízo, não se aplica a exceção do Tema 1.260/STJ. Agravo do MP desprovido; despronúncia mantida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3196600.pdf
+- Ementa oficial:
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL. TRIBUNAL DO JÚRI. PRONÚNCIA. ELEMENTOS DO INQUÉRITO E TESTEMUNHO INDIRETO. ARTS. 155 E 413 DO CPP. DESPRONÚNCIA. AGRAVO IMPROVIDO.
+  > I. Caso em exame
+  > 1. Agravo regimental contra decisão monocrática que não conheceu do agravo em recurso especial, mas concedeu ordem de ofício para despronunciar o réu Matheus.
+  > II. Questão em discussão
+  > 2. Saber se a pronúncia pode se fundamentar exclusivamente em elementos do inquérito e testemunhos indiretos.
+  > III. Razões de decidir
+  > 3. A pronúncia exige indícios suficientes de autoria e materialidade (art. 413 do CPP), amparados em prova direta produzida em juízo, ressalvadas as provas irrepetíveis, cautelares e antecipadas (art. 155 do CPP). Elementos do inquérito e testemunhos indiretos não são aptos, por si, a comprovar qualquer elemento do crime na etapa da pronúncia.
+  > 4. O depoimento indireto, inclusive o do policial que relata o que ouviu no inquérito, não "judicializa" informações extrajudiciais; os dados probatórios obtidos na investigação devem aportar diretamente ao processo, sob contraditório, sendo inviável substituí-los por relatos indiretos.
+  > 5. No caso concreto, inexistem provas diretas e individualizadas quanto à autoria imputada ao réu (condução do veículo), havendo apenas confissões extrajudiciais e testemunhos indiretos; inaplicável a exceção do Tema 1.260, por ausência de identificação da fonte e de demonstração de impossibilidade de produção da prova.
+  > IV. Dispositivo
+  > 6. Resultado do Julgamento: Agravo regimental improvido, mantida a despronúncia.
+  > (AgRg no AREsp n. 3.196.600/AP, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 20/10/2026, DJEN de 28/10/2026.)
