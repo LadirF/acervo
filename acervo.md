@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados (versão em texto para ferramentas de IA)
 
-Decisões catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 954 decisões, da mais recente para a mais antiga (por data de publicação).
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 840 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -22,18 +22,18 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## Onde estão o índice e as ementas
 
-**Índice** (todas as decisões com tipo de decisão, data, relator, crime / tema e resumo, divididas por tribunal; numeração única). Leia **todos** os arquivos abaixo para a triagem:
-- Índice STJ e STF (1 de 10) (100 decisões): https://ladirf.github.io/acervo/acervo-indice-stj-stf.md
-- Índice STJ e STF (2 de 10) (100 decisões): https://ladirf.github.io/acervo/acervo-indice-stj-stf-2.md
-- Índice STJ e STF (3 de 10) (100 decisões): https://ladirf.github.io/acervo/acervo-indice-stj-stf-3.md
-- Índice STJ e STF (4 de 10) (100 decisões): https://ladirf.github.io/acervo/acervo-indice-stj-stf-4.md
-- Índice STJ e STF (5 de 10) (100 decisões): https://ladirf.github.io/acervo/acervo-indice-stj-stf-5.md
-- Índice STJ e STF (6 de 10) (100 decisões): https://ladirf.github.io/acervo/acervo-indice-stj-stf-6.md
-- Índice STJ e STF (7 de 10) (100 decisões): https://ladirf.github.io/acervo/acervo-indice-stj-stf-7.md
-- Índice STJ e STF (8 de 10) (100 decisões): https://ladirf.github.io/acervo/acervo-indice-stj-stf-8.md
-- Índice STJ e STF (9 de 10) (100 decisões): https://ladirf.github.io/acervo/acervo-indice-stj-stf-9.md
-- Índice STJ e STF (10 de 10) (33 decisões): https://ladirf.github.io/acervo/acervo-indice-stj-stf-10.md
-- Índice TRFs e tribunais estaduais (21 decisões): https://ladirf.github.io/acervo/acervo-indice-tribunais.md
+**Índice** (todas as decisões e súmulas com tipo, data, relator, crime / tema e resumo, divididas por tribunal; numeração única). Leia **todos** os arquivos abaixo para a triagem:
+- Índice STJ e STF (1 de 10) (100 itens): https://ladirf.github.io/acervo/acervo-indice-stj-stf.md
+- Índice STJ e STF (2 de 10) (100 itens): https://ladirf.github.io/acervo/acervo-indice-stj-stf-2.md
+- Índice STJ e STF (3 de 10) (100 itens): https://ladirf.github.io/acervo/acervo-indice-stj-stf-3.md
+- Índice STJ e STF (4 de 10) (100 itens): https://ladirf.github.io/acervo/acervo-indice-stj-stf-4.md
+- Índice STJ e STF (5 de 10) (100 itens): https://ladirf.github.io/acervo/acervo-indice-stj-stf-5.md
+- Índice STJ e STF (6 de 10) (100 itens): https://ladirf.github.io/acervo/acervo-indice-stj-stf-6.md
+- Índice STJ e STF (7 de 10) (100 itens): https://ladirf.github.io/acervo/acervo-indice-stj-stf-7.md
+- Índice STJ e STF (8 de 10) (100 itens): https://ladirf.github.io/acervo/acervo-indice-stj-stf-8.md
+- Índice STJ e STF (9 de 10) (100 itens): https://ladirf.github.io/acervo/acervo-indice-stj-stf-9.md
+- Índice STJ e STF (10 de 10) (33 itens): https://ladirf.github.io/acervo/acervo-indice-stj-stf-10.md
+- Índice TRFs e tribunais estaduais (21 itens): https://ladirf.github.io/acervo/acervo-indice-tribunais.md
 
 **Partes** (ementas oficiais, referências e links de PDF; 10 decisões cada, na mesma numeração do índice):
 - Parte 1: decisões 1 a 10 — https://ladirf.github.io/acervo/acervo-parte-1.md
