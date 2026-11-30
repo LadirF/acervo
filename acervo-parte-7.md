@@ -31,7 +31,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 
 ## 62. AgRg no AREsp nº 3355752 / GO (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Homicídio qualificado · Fraude processual · Tribunal do Júri · Pronúncia · Testemunho indireto
+- Crime / Tema: Homicídio qualificado · Crimes contra a administração da justiça · Tribunal do Júri · Pronúncia · Testemunho indireto
 - Resumo: A pronúncia não se sustenta em relatos indiretos, sem fonte originária identificável nem elemento material independente, nem em mero possível motivo (arts. 155 e 413 do CPP); agravo do MP desprovido, mantida a impronúncia da ré.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3355752.pdf
 - Ementa oficial:
@@ -111,7 +111,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 
 ## 66. EDcl no AgRg no REsp nº 2247536 / AL (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Porte ilegal de munição · Fundada suspeita · Busca e apreensão
+- Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Fundada suspeita · Busca e apreensão
 - Resumo: Referências genéricas a nervosismo, comportamento anormal ou atitude suspeita não legitimam a busca pessoal (CPP, arts. 240, § 2º, e 244) e contaminam as provas derivadas; embargos do MP rejeitados, mantida a absolvição.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2247536.pdf
 - Ementa oficial:

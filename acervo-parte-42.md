@@ -129,7 +129,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 
 ## 416. AgRg no AREsp nº 3220337 / PA (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 17/11/2026.
-- Crime / Tema: Inserção de dados falsos em sistema de informações · Direito ao silêncio
+- Crime / Tema: Crimes de falso · Direito ao silêncio
 - Resumo: Documentos de procedimento administrativo (sindicância, comissão processante) não são prova cautelar nem irrepetível: sem confirmação em juízo, não sustentam condenação (art. 155 do CPP), e a confissão administrativa, com silêncio em juízo, não basta. Absolvição por inserção de dados falsos (art. 313-A do CP) mantida. Agravo do MPF desprovido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3220337.pdf
 - Ementa oficial:

@@ -22,7 +22,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 
 ## 753. REsp nº 2204349 / MG (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Terceira Seção. Publicado em 20/08/2026.
-- Crime / Tema: Associação para o tráfico · Execução penal · Tema repetitivo
+- Crime / Tema: Associação para o tráfico · Execução penal · Precedente vinculante (tema repetitivo ou repercussão geral)
 - Resumo: Tema 1.374/STJ — O art. 112, § 3º, V, da LEP (progressão especial para gestante, mãe ou responsável por criança ou pessoa com deficiência) se interpreta de modo restritivo: "organização criminosa" é só a condenação nos termos da Lei 12.850/2013, e não abrange associação criminosa (art. 288 do CP) nem associação para o tráfico (art. 35 da Lei 11.343/2006). Recurso provido para retificar o cálculo de pena.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2204349.pdf
 - Ementa oficial:
@@ -46,19 +46,19 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 
 ## 754. RHC nº 244894 / MG (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 19/08/2026.
-- Crime / Tema: Vias de fato · Violência doméstica · Prisão e medidas cautelares
+- Crime / Tema: Contravenções penais · Violência doméstica · Prisão e medidas cautelares
 - Resumo: Preventiva só pela contravenção de vias de fato, contra réu sem medida protetiva anterior nem descumprimento, é excessiva: a pena máxima não autoriza a prisão (art. 313 do CPP). Preventiva revogada, com medidas cautelares.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-244894.pdf
 
 ## 755. HC nº 1112820 / RJ (STJ)
 - Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 19/08/2026.
-- Crime / Tema: Vias de fato · Violência doméstica · Prisão e medidas cautelares
+- Crime / Tema: Contravenções penais · Violência doméstica · Prisão e medidas cautelares
 - Resumo: Vias de fato contra adolescentes sem nenhuma lesão e hematomas leves na companheira não mostram gravidade concreta. Manter a preventiva fere a homogeneidade, porque a pena provável seria em regime aberto ou suspensa. Prisão substituída por cautelares, com parecer favorável do MPF.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1112820.pdf
 
 ## 756. HC nº 1122510 / BA (STJ)
 - Decisão monocrática (liminar). Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 19/08/2026.
-- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares · Superação da Súmula 691
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares · Cabimento do HC
 - Resumo: Superação excepcional da Súmula 691/STF — liminar para soltura imediata, paciente mantido preso em flagrante por mais de 72h sem qualquer controle jurisdicional da custódia, sem prejuízo de nova decretação de preventiva pelo Juízo natural, se fundamentada.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1122510.pdf
 

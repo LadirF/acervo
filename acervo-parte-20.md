@@ -22,7 +22,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 
 ## 193. AgRg no AgRg no AREsp nº 3035331 / AL (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Disparo de arma de fogo · Testemunho indireto
+- Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Testemunho indireto
 - Resumo: Depoimento de policial que só repete o que populares não ouvidos em juízo lhe disseram é testemunho indireto e não sustenta condenação (art. 155 do CPP), e a apreensão da arma no local indicado prova só a materialidade; agravo do MP desprovido, mantida a absolvição.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3035331.pdf
 - Ementa oficial:
@@ -131,7 +131,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 
 ## 198. AgRg no REsp nº 2224718 / CE (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Estupro · Revisão criminal · Dosimetria
+- Crime / Tema: Crimes contra a dignidade sexual · Revisão criminal · Dosimetria
 - Resumo: Afastada circunstância judicial negativa em revisão criminal, a pena-base deve ser reduzida proporcionalmente (Tema 1.214/STJ e art. 617 do CPP); agravo do MP desprovido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2224718.pdf
 - Ementa oficial:
@@ -151,6 +151,6 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 
 ## 200. REsp nº 1883592 / SC (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Abuso de autoridade · Lesão corporal grave · Disparo de arma de fogo · Confissão espontânea · Prescrição · Dosimetria
+- Crime / Tema: Abuso de autoridade e tortura · Lesão corporal grave · Armas de fogo (Estatuto do Desarmamento) · Confissão espontânea · Prescrição · Dosimetria
 - Resumo: A confissão qualificada atenua a pena e, em fatos anteriores à modulação do Tema 1.194/STJ, compensa-se integralmente com o motivo fútil (art. 65, III, "d", do CP); declarada de ofício a prescrição de quatro delitos e reduzida a pena do disparo de arma para 3 anos, em regime aberto, mantidas a condenação e a perda do cargo.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-1883592.pdf

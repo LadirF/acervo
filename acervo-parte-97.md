@@ -101,7 +101,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 ## 970. Súmula nº 200 (STJ)
 - **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
 - Súmula aprovada pela Terceira Seção em 22/10/1997. Publicado em 29/10/1997.
-- Crime / Tema: Uso de documento falso · Competência
+- Crime / Tema: Crimes de falso · Competência
 - Resumo: Uso de passaporte falso: competente o juízo federal do lugar da consumação.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-200.pdf
 - Ementa oficial:

@@ -70,7 +70,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 
 ## 74. AgRg no AREsp nº 3146414 / MG (STJ)
 - Decisão colegiada. Relator: Min. Carlos Pires Brandão; redator do acórdão: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Contrabando · Confissão espontânea · Dosimetria
+- Crime / Tema: Contrabando e descaminho · Confissão espontânea · Dosimetria
 - Resumo: Confissão parcial e extrajudicial usada pela sentença para formar o convencimento gera a atenuante do art. 65, III, d, do CP; recurso especial não conhecido (falta de prequestionamento), mas habeas corpus concedido de ofício, por maioria, para readequar a pena do contrabando.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3146414.pdf
 - Ementa oficial:

@@ -16,7 +16,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 
 ## 262. HC nº 1142142 / DF (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Parcelamento irregular do solo · Dosimetria
+- Crime / Tema: Outros crimes · Dosimetria
 - Resumo: A reincidência, sem dado concreto além da sua constatação, não justifica aumento superior a 1/6 na segunda fase (Tema 1.172/STJ); HC não conhecido, ordem de ofício para reduzir a pena de 1 ano e 6 meses para 1 ano e 2 meses, mantida a negativa de substituição por restritivas de direitos.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1142142.pdf
 
@@ -64,6 +64,6 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 
 ## 270. AgRg no HC nº 1140265 / RS (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Contrabando · Organização criminosa · Prisão e medidas cautelares
+- Crime / Tema: Contrabando e descaminho · Organização criminosa · Prisão e medidas cautelares
 - Resumo: A fiança não pode impedir o cumprimento de prisão domiciliar humanitária já deferida quando o réu não tem condições de pagá-la; ordem para efetivação sem pagamento.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1140265.pdf

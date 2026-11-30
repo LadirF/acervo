@@ -46,7 +46,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 
 ## 227. HC nº 1144208 / GO (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Crimes contra a ordem tributária · Falsidade ideológica · Dosimetria
+- Crime / Tema: Crimes contra a ordem tributária · Crimes de falso · Dosimetria
 - Resumo: O art. 12, I, da Lei 8.137/1990 não pode ser aplicado com os mesmos fatos já usados nas consequências do crime, sem circunstância autônoma, sob pena de bis in idem; majorante afastada e pena reduzida a 4 anos e 10 meses, mantido o semiaberto.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144208.pdf
 

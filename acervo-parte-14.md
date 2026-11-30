@@ -40,7 +40,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 
 ## 136. HC nº 1110292 / PE (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Estupro · Dosimetria
+- Crime / Tema: Crimes contra a dignidade sexual · Dosimetria
 - Resumo: O mesmo dado concreto não pode negativar mais de uma circunstância judicial, nem circunstância judicial e causa de aumento, sob pena de bis in idem; afastadas as vetoriais de dois crimes, a pena cai de 24 anos e 9 meses para 23 anos e 3 meses de reclusão, mantido o regime fechado.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1110292.pdf
 

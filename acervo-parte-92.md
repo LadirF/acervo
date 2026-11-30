@@ -41,7 +41,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 ## 914. RE nº 603.616 / RO (STF)
 - Decisão colegiada (repercussão geral). Relator: Min. Gilmar Mendes. Plenário. Publicado em 10/05/2016.
 - **Resultado desfavorável à defesa:** Recurso desprovido (vale pela tese)
-- Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio · Repercussão geral
+- Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio · Precedente vinculante (tema repetitivo ou repercussão geral)
 - Resumo: Tema 280/STF — A entrada forçada em domicílio sem mandado judicial só é lícita, mesmo à noite, quando amparada em fundadas razões, justificadas a posteriori, de que há flagrante delito dentro da casa, sob pena de responsabilidade do agente e de nulidade dos atos praticados. A flagrância constatada só depois do ingresso não o justifica. No caso, havia fundadas razões.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-603616.pdf
 - Ementa oficial:
@@ -144,7 +144,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 ## 920. Súmula nº 546 (STJ)
 - **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
 - Súmula aprovada pela Terceira Seção em 14/10/2015. Publicado em 19/10/2015.
-- Crime / Tema: Uso de documento falso · Competência
+- Crime / Tema: Crimes de falso · Competência
 - Resumo: Uso de documento falso: competência definida pelo órgão a quem o documento foi apresentado.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-546.pdf
 - Ementa oficial:

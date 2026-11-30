@@ -46,7 +46,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 
 ## 127. HC nº 1125545 / SP (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Importunação sexual · Dosimetria · Confissão espontânea
+- Crime / Tema: Crimes contra a dignidade sexual · Dosimetria · Confissão espontânea
 - Resumo: Menoridade relativa (a ressalva da Lei 15.160/2025 não retroage) e confissão usada na condenação são atenuantes obrigatórias, limitadas ao mínimo legal (Súmula 231/STJ); pena reduzida de ofício para 1 ano e 2 meses, mantida a condenação por importunação sexual.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1125545.pdf
 

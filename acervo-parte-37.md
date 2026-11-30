@@ -10,7 +10,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 
 ## 361. AREsp nº 3281894 / SP (STJ)
 - Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Porte ilegal de arma de fogo · Direito ao silêncio
+- Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Direito ao silêncio
 - Resumo: O silêncio do acusado no interrogatório policial não pode ser usado contra a credibilidade da versão defensiva (art. 186, parágrafo único, do CPP); agravo não conhecido, mas anulada de ofício a apelação apenas no capítulo da manutenção da condenação, para novo julgamento.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3281894.pdf
 

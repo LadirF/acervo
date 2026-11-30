@@ -16,7 +16,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 
 ## 352. AREsp nº 3428403 / SC (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Homicídio · Incêndio · Dosimetria
+- Crime / Tema: Homicídio · Outros crimes · Dosimetria
 - Resumo: Concurso de crimes não motiva a culpabilidade negativa em outro delito, pois o réu já responde pelo concurso material; excluída a vetorial, a pena do incêndio cai para 4 anos (art. 59 do CP), mantida a dosimetria do homicídio.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3428403.pdf
 
@@ -119,7 +119,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 
 ## 360. HC nº 1116474 / PE (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Ameaça · Coação no curso do processo · Prisão e medidas cautelares · Excesso de prazo
+- Crime / Tema: Ameaça · Crimes contra a administração da justiça · Prisão e medidas cautelares · Excesso de prazo
 - Resumo: O monitoramento eletrônico não pode ser mantido indefinidamente; após 16 meses, sem descumprimento e sem início da instrução, o juízo de provisoriedade o afasta de paciente idosa e primária, mantidas as demais cautelares.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1116474.pdf
 - Ementa oficial:

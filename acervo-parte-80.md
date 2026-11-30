@@ -66,7 +66,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 ## 795. REsp nº 2166900 / SP (STJ)
 - Decisão colegiada. Relator: Min. Og Fernandes. Terceira Seção. Publicado em 18/11/2025.
 - **Resultado desfavorável à defesa:** Recurso desprovido (vale pela tese)
-- Crime / Tema: Execução penal · Tema repetitivo
+- Crime / Tema: Execução penal · Precedente vinculante (tema repetitivo ou repercussão geral)
 - Resumo: Tema 1.347/STJ — A regressão cautelar de regime é provisória e cabe no poder geral de cautela do juízo da execução, sem prévia oitiva do apenado, que o art. 118, § 2º, da LEP exige só na regressão definitiva. Exige fundamentação idônea e vale até a apuração definitiva da falta, com contraditório no procedimento próprio.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2166900.pdf
 - Ementa oficial:
@@ -89,7 +89,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 ## 796. REsp nº 2167128 / RJ (STJ)
 - Decisão colegiada. Relator: Min. Og Fernandes. Terceira Seção. Publicado em 18/11/2025.
 - **Resultado desfavorável à defesa:** Recurso do MP provido (vale pela tese)
-- Crime / Tema: Execução penal · Tema repetitivo
+- Crime / Tema: Execução penal · Precedente vinculante (tema repetitivo ou repercussão geral)
 - Resumo: Tema 1.347/STJ — A regressão cautelar de regime é provisória e cabe no poder geral de cautela do juízo da execução, sem prévia oitiva do apenado, que o art. 118, § 2º, da LEP exige só na regressão definitiva. Exige fundamentação idônea e vale até a apuração definitiva da falta. O TJRJ exigia a oitiva prévia; recurso do MP provido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2167128.pdf
 - Ementa oficial:

@@ -51,7 +51,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 ## 975. Súmula nº 165 (STJ)
 - **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
 - Súmula aprovada pela Terceira Seção em 14/08/1996. Publicado em 23/08/1996.
-- Crime / Tema: Competência · Falso testemunho
+- Crime / Tema: Competência · Crimes contra a administração da justiça
 - Resumo: Falso testemunho em processo trabalhista é da Justiça Federal.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-165.pdf
 - Ementa oficial:
@@ -61,7 +61,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 ## 976. Súmula nº 151 (STJ)
 - **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
 - Súmula aprovada pela Terceira Seção em 14/02/1996. Publicado em 26/02/1996.
-- Crime / Tema: Contrabando · Descaminho · Competência
+- Crime / Tema: Contrabando e descaminho · Competência
 - Resumo: Contrabando ou descaminho: competência pela prevenção do juízo federal do lugar da apreensão.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-151.pdf
 - Ementa oficial:

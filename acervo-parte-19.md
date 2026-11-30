@@ -28,7 +28,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 
 ## 184. HC nº 1124294 / ES (STJ)
 - Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Estupro · Lesão corporal grave · Execução penal
+- Crime / Tema: Crimes contra a dignidade sexual · Lesão corporal grave · Execução penal
 - Resumo: A medida de segurança não pode ultrapassar a pena máxima abstrata do delito, ainda que persista periculosidade; ordem declarou extinta a medida, sem impedir continuidade do tratamento na rede pública de saúde.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1124294.pdf
 

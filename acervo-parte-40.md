@@ -10,7 +10,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 
 ## 391. HC nº 1131172 / RJ (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Excesso de prazo · Lesão corporal no trânsito
+- Crime / Tema: Excesso de prazo · Crimes de trânsito
 - Resumo: Inquérito de baixa complexidade sem denúncia por anos, com investigado solto, é excesso de prazo sanável de ofício, mas sem trancamento: prazo improrrogável de 30 dias para concluir e, depois, remessa ao MP mesmo com laudos pendentes.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1131172.pdf
 
@@ -28,7 +28,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 
 ## 394. RHC nº 252916 / SC (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Ameaça · Violência doméstica · Vias de fato · Prisão e medidas cautelares
+- Crime / Tema: Ameaça · Violência doméstica · Contravenções penais · Prisão e medidas cautelares
 - Resumo: Descumprimento de cautelar sem fato posterior concreto de violência não demonstra que apenas a prisão possa proteger a vítima; recurso provido para substituição por cautelares.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-252916.pdf
 

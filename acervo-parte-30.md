@@ -52,7 +52,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 
 ## 298. HC nº 1143173 / SP (STJ)
 - Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Posse ilegal de arma de fogo · Execução penal
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Armas de fogo (Estatuto do Desarmamento) · Execução penal
 - Resumo: A jurisprudência do STJ admite, excepcionalmente, expedir a guia de execução definitiva antes do recolhimento ao cárcere quando a exigência for ônus excessivo ao sentenciado; ordem liminar determinou a guia para condenada que alega ser mãe de criança em amamentação, sem decidir a prisão domiciliar.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1143173.pdf
 

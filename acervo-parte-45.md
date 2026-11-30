@@ -71,7 +71,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 
 ## 444. AREsp nº 3226434 / AL (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 13/11/2026.
-- Crime / Tema: Organização criminosa · Falsidade ideológica · Prescrição · Dosimetria
+- Crime / Tema: Organização criminosa · Crimes de falso · Prescrição · Dosimetria
 - Resumo: No concurso de crimes, a prescrição incide sobre a pena de cada um (art. 119 do CP): extinta de ofício a da falsidade ideológica do líder. Afastada a soma das penas, regime aberto e restritivas de direitos para as penas remanescentes de réus sem antecedentes e com pena-base mínima. Condenação por organização criminosa mantida.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3226434.pdf
 - Ementa oficial:
@@ -95,7 +95,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 
 ## 445. AREsp nº 3121786 / DF (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 13/11/2026.
-- Crime / Tema: Organização criminosa · Falsificação de documento público · Dosimetria
+- Crime / Tema: Organização criminosa · Crimes de falso · Dosimetria
 - Resumo: Aliciamento e adesão ao grupo já valorados não podem pesar de novo na pena-base ou na agravante do art. 62, IV, do CP (bis in idem); no crime continuado, a multa segue o art. 71, e não o art. 72. Agravos não conhecidos; penas de três rés corrigidas de ofício, com extensão da multa a corréu.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3121786.pdf
 - Ementa oficial:

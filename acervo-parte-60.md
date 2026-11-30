@@ -98,7 +98,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 
 ## 595. AgRg nos EDcl no REsp nº 2117444 / RS (STJ)
 - Decisão colegiada. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 19/10/2026.
-- Crime / Tema: Corrupção passiva · Falsidade ideológica · ANPP · Prescrição
+- Crime / Tema: Corrupção passiva · Crimes de falso · ANPP · Prescrição
 - Resumo: O ANPP cabe em processos em curso até o trânsito em julgado, sem confissão prévia, e a recusa do MP tem de ser motivada e revista internamente (aqui foi). Reconhecida a prescrição superveniente da corrupção passiva privilegiada; mantida a falsidade ideológica.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2117444.pdf
 - Ementa oficial:

@@ -47,7 +47,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 
 ## 606. AgRg no RHC nº 238817 / MG (STJ)
 - Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 16/10/2026.
-- Crime / Tema: Posse ilegal de arma de fogo · Inviolabilidade de domicílio · Prisão e medidas cautelares
+- Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Inviolabilidade de domicílio · Prisão e medidas cautelares
 - Resumo: Notícia de disparos, fama de envolvimento em brigas, nervosismo e fuga na área externa não são fundadas razões para entrar na casa (Tema 280/STF). Consentimento e confissão informal apoiados só no relato policial não provam a legalidade da entrada: o ônus é do Estado. Provas ilícitas e preventiva revogada; agravo do MP desprovido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-238817.pdf
 - Ementa oficial:
@@ -68,7 +68,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 
 ## 607. AgRg no REsp nº 2052674 / MG (STJ)
 - Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 16/10/2026.
-- Crime / Tema: Inserção de dados falsos em sistema de informações
+- Crime / Tema: Crimes de falso
 - Resumo: Absolvição pelo art. 313-A do CP mantida: o TJ reconheceu a falta de dolo específico e a fragilidade da prova, e rever isso exige reexame de provas (Súmula 7). Perda da função pública não prequestionada; agravo do MP desprovido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2052674.pdf
 - Ementa oficial:
@@ -94,7 +94,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 
 ## 609. RHC nº 237625 / PA (STJ)
 - Decisão monocrática. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 16/10/2026.
-- Crime / Tema: Usurpação de bem da União · Inépcia da denúncia
+- Crime / Tema: Crimes contra a Administração Pública · Inépcia da denúncia
 - Resumo: Denúncia inepta quanto aos crimes da Lei 8.176/1991 (ouro e combustível), por não descrever a conduta. E ordem de desocupação não é 'suspensão de direito': enquadrá-la no art. 359 do CP seria interpretação extensiva contra o réu. Ação penal trancada nesses pontos; segue quanto aos demais crimes.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-237625.pdf
 

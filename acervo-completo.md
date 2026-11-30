@@ -142,7 +142,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 8. REsp nº 2283678 / MG (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 27/11/2026.
-- Crime / Tema: Dano qualificado
+- Crime / Tema: Dano
 - Resumo: Dano qualificado (art. 163, parágrafo único, III, do CP) exige dolo específico; dano praticado só para fugir não configura o crime; absolvição.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2283678.pdf
 - Ementa oficial:
@@ -502,7 +502,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 33. AgRg no AREsp nº 3359852 / SP (STJ)
 - Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 25/11/2026.
-- Crime / Tema: Importunação sexual
+- Crime / Tema: Crimes contra a dignidade sexual
 - Resumo: Na importunação sexual (art. 215-A do CP), relato único da vítima, sem corroboração independente e com explicação alternativa plausível, não sustenta a condenação: a dúvida favorece o réu (CPP, art. 386, VII) e exigir prova consistente para afastar o relato inverte o ônus; restabelecida a sentença absolutória.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3359852.pdf
 
@@ -533,7 +533,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 36. HC nº 279.319 / PR (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 25/11/2026.
-- Crime / Tema: Posse ilegal de arma de fogo · Direito ao silêncio
+- Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Direito ao silêncio
 - Resumo: Interrogatório policial em que o investigado só é informado do direito à assistência de advogado ao final é nulo (art. 5º, LXIII e LV, da CF); ordem concedida para desentranhá-lo e às provas derivadas, que o juízo de origem identificará (art. 157 do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-279319.pdf
 
@@ -702,7 +702,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 50. REsp nº 2251469 / MG (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio · Posse ilegal de arma de fogo
+- Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio · Armas de fogo (Estatuto do Desarmamento)
 - Resumo: A entrada domiciliar sem mandado para apurar suposto descumprimento de medida protetiva, crime instantâneo, exige fundadas razões de crime permanente no local, e a fuga do acusado para fora do imóvel não basta; provas ilícitas e absolvição, por habeas corpus de ofício (art. 386, VII, do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2251469.pdf
 - Ementa oficial:
@@ -717,7 +717,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 51. AgRg no AREsp nº 3252289 / PE (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Estupro · Dosimetria
+- Crime / Tema: Crimes contra a dignidade sexual · Dosimetria
 - Resumo: Em recurso exclusivo da defesa, não se mantém a pena-base com fundamentos novos após afastar circunstâncias negativas (arts. 617 do CPP e 59 do CP; Tema 1.214/STJ); pena reduzida a 8 anos, mantidos a condenação e o regime fechado.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3252289.pdf
 - Ementa oficial:
@@ -732,7 +732,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 52. REsp nº 2101270 / SC (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Crimes contra as relações de consumo · Organização criminosa · Receptação · Furto
+- Crime / Tema: Crimes contra a saúde pública e as relações de consumo · Organização criminosa · Receptação · Furto
 - Resumo: Os crimes do art. 7º, II e IX, da Lei 8.137/1990 deixam vestígios e exigem perícia (art. 158 do CPP); sem laudo não há materialidade e os réus são absolvidos desse crime, por maioria, mantidas as condenações por furto, receptação e organização criminosa.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2101270.pdf
 - Ementa oficial:
@@ -786,7 +786,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 57. AgRg no REsp nº 2259092 / RS (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Tráfico de drogas · Porte ilegal de munição · Dosimetria
+- Crime / Tema: Tráfico de drogas · Armas de fogo (Estatuto do Desarmamento) · Dosimetria
 - Resumo: Munições apreendidas com petrechos do tráfico, com nexo finalístico, são absorvidas pelo tráfico e atraem a majorante do art. 40, IV, da Lei 11.343/2006, e não crime autônomo (Tema 1.259/STJ); agravo do MP desprovido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2259092.pdf
 - Ementa oficial:
@@ -887,7 +887,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 62. AgRg no AREsp nº 3355752 / GO (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Homicídio qualificado · Fraude processual · Tribunal do Júri · Pronúncia · Testemunho indireto
+- Crime / Tema: Homicídio qualificado · Crimes contra a administração da justiça · Tribunal do Júri · Pronúncia · Testemunho indireto
 - Resumo: A pronúncia não se sustenta em relatos indiretos, sem fonte originária identificável nem elemento material independente, nem em mero possível motivo (arts. 155 e 413 do CPP); agravo do MP desprovido, mantida a impronúncia da ré.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3355752.pdf
 - Ementa oficial:
@@ -967,7 +967,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 66. EDcl no AgRg no REsp nº 2247536 / AL (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Porte ilegal de munição · Fundada suspeita · Busca e apreensão
+- Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Fundada suspeita · Busca e apreensão
 - Resumo: Referências genéricas a nervosismo, comportamento anormal ou atitude suspeita não legitimam a busca pessoal (CPP, arts. 240, § 2º, e 244) e contaminam as provas derivadas; embargos do MP rejeitados, mantida a absolvição.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2247536.pdf
 - Ementa oficial:
@@ -1133,7 +1133,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 74. AgRg no AREsp nº 3146414 / MG (STJ)
 - Decisão colegiada. Relator: Min. Carlos Pires Brandão; redator do acórdão: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Contrabando · Confissão espontânea · Dosimetria
+- Crime / Tema: Contrabando e descaminho · Confissão espontânea · Dosimetria
 - Resumo: Confissão parcial e extrajudicial usada pela sentença para formar o convencimento gera a atenuante do art. 65, III, d, do CP; recurso especial não conhecido (falta de prequestionamento), mas habeas corpus concedido de ofício, por maioria, para readequar a pena do contrabando.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3146414.pdf
 - Ementa oficial:
@@ -1293,7 +1293,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 83. REsp nº 2268392 / AM (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Uso de documento falso
+- Crime / Tema: Crimes de falso
 - Resumo: Por maioria, é materialmente atípico usar certificado de ensino médio falso para curso de vigilante, pois a lei exige só a 4ª série do ensino fundamental e o documento não tem potencialidade lesiva à fé pública (arts. 304 e 297 do CP); recurso do MP desprovido e absolvição sumária mantida.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2268392.pdf
 - Ementa oficial:
@@ -1421,7 +1421,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 98. AgRg no REsp nº 2262216 / PE (STJ)
 - Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Porte ilegal de arma de fogo · Inépcia da denúncia
+- Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Inépcia da denúncia
 - Resumo: A denúncia por porte ou transporte de arma (art. 14 da Lei 10.826/2003, norma penal em branco) deve apontar a norma complementar violada (art. 41 do CPP), e a condição de CAC do réu não supre a omissão; inépcia reconhecida e processo anulado desde a denúncia, ressalvada nova denúncia.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2262216.pdf
 
@@ -1796,7 +1796,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 127. HC nº 1125545 / SP (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Importunação sexual · Dosimetria · Confissão espontânea
+- Crime / Tema: Crimes contra a dignidade sexual · Dosimetria · Confissão espontânea
 - Resumo: Menoridade relativa (a ressalva da Lei 15.160/2025 não retroage) e confissão usada na condenação são atenuantes obrigatórias, limitadas ao mínimo legal (Súmula 231/STJ); pena reduzida de ofício para 1 ano e 2 meses, mantida a condenação por importunação sexual.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1125545.pdf
 
@@ -1850,7 +1850,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 136. HC nº 1110292 / PE (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Estupro · Dosimetria
+- Crime / Tema: Crimes contra a dignidade sexual · Dosimetria
 - Resumo: O mesmo dado concreto não pode negativar mais de uma circunstância judicial, nem circunstância judicial e causa de aumento, sob pena de bis in idem; afastadas as vetoriais de dois crimes, a pena cai de 24 anos e 9 meses para 23 anos e 3 meses de reclusão, mantido o regime fechado.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1110292.pdf
 
@@ -2000,7 +2000,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 161. HC nº 1144253 / MS (STJ)
 - Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Revisão criminal · Cabimento do HC · Falsidade ideológica · Corrupção passiva
+- Crime / Tema: Revisão criminal · Cabimento do HC · Crimes de falso · Corrupção passiva
 - Resumo: O tribunal que não conhece da revisão criminal sem apreciar o pedido incorre em negativa de prestação jurisdicional; HC indeferido liminarmente, ordem de ofício para que o TJMS aprecie o mérito da revisão.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144253.pdf
 
@@ -2024,7 +2024,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 165. HC nº 1131916 / MG (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Adulteração de sinal identificador de veículo · Embriaguez ao volante · Prisão e medidas cautelares
+- Crime / Tema: Adulteração de sinal identificador de veículo · Crimes de trânsito · Prisão e medidas cautelares
 - Resumo: O risco de reiteração deduzido de condenação anterior (reincidência), embora fundamento idôneo, não basta em juízo de proporcionalidade para manter a preventiva quando os delitos não envolvem violência ou grave ameaça à pessoa e há cautelares suficientes; ordem concedida para substituir a prisão, com monitoração eletrônica.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1131916.pdf
 
@@ -2102,7 +2102,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 178. RHC nº 235783 / MT (STJ)
 - Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Organização criminosa · Falsidade ideológica · Crimes contra a ordem tributária · Prisão e medidas cautelares
+- Crime / Tema: Organização criminosa · Crimes de falso · Crimes contra a ordem tributária · Prisão e medidas cautelares
 - Resumo: A prisão mantida só pelo não pagamento de fiança é desproporcional quando outras cautelares do art. 319 bastam; recurso provido para aguardar em liberdade, sem pagamento prévio da fiança.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-235783.pdf
 
@@ -2114,7 +2114,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 180. RHC nº 253163 / MG (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Ameaça · Falsa identidade · Vias de fato · Violência doméstica · Prisão e medidas cautelares
+- Crime / Tema: Ameaça · Crimes de falso · Contravenções penais · Violência doméstica · Prisão e medidas cautelares
 - Resumo: Em crimes de pena máxima somada até 4 anos, a preventiva do art. 313, III, do CPP, em regra, exige descumprimento prévio de medida protetiva; prisão revogada, com cautelares e medidas protetivas.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-253163.pdf
 
@@ -2138,7 +2138,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 184. HC nº 1124294 / ES (STJ)
 - Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Estupro · Lesão corporal grave · Execução penal
+- Crime / Tema: Crimes contra a dignidade sexual · Lesão corporal grave · Execução penal
 - Resumo: A medida de segurança não pode ultrapassar a pena máxima abstrata do delito, ainda que persista periculosidade; ordem declarou extinta a medida, sem impedir continuidade do tratamento na rede pública de saúde.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1124294.pdf
 
@@ -2224,7 +2224,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 193. AgRg no AgRg no AREsp nº 3035331 / AL (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Disparo de arma de fogo · Testemunho indireto
+- Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Testemunho indireto
 - Resumo: Depoimento de policial que só repete o que populares não ouvidos em juízo lhe disseram é testemunho indireto e não sustenta condenação (art. 155 do CPP), e a apreensão da arma no local indicado prova só a materialidade; agravo do MP desprovido, mantida a absolvição.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3035331.pdf
 - Ementa oficial:
@@ -2333,7 +2333,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 198. AgRg no REsp nº 2224718 / CE (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Estupro · Revisão criminal · Dosimetria
+- Crime / Tema: Crimes contra a dignidade sexual · Revisão criminal · Dosimetria
 - Resumo: Afastada circunstância judicial negativa em revisão criminal, a pena-base deve ser reduzida proporcionalmente (Tema 1.214/STJ e art. 617 do CPP); agravo do MP desprovido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2224718.pdf
 - Ementa oficial:
@@ -2353,7 +2353,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 200. REsp nº 1883592 / SC (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Abuso de autoridade · Lesão corporal grave · Disparo de arma de fogo · Confissão espontânea · Prescrição · Dosimetria
+- Crime / Tema: Abuso de autoridade e tortura · Lesão corporal grave · Armas de fogo (Estatuto do Desarmamento) · Confissão espontânea · Prescrição · Dosimetria
 - Resumo: A confissão qualificada atenua a pena e, em fatos anteriores à modulação do Tema 1.194/STJ, compensa-se integralmente com o motivo fútil (art. 65, III, "d", do CP); declarada de ofício a prescrição de quatro delitos e reduzida a pena do disparo de arma para 3 anos, em regime aberto, mantidas a condenação e a perda do cargo.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-1883592.pdf
 
@@ -2544,7 +2544,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 227. HC nº 1144208 / GO (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Crimes contra a ordem tributária · Falsidade ideológica · Dosimetria
+- Crime / Tema: Crimes contra a ordem tributária · Crimes de falso · Dosimetria
 - Resumo: O art. 12, I, da Lei 8.137/1990 não pode ser aplicado com os mesmos fatos já usados nas consequências do crime, sem circunstância autônoma, sob pena de bis in idem; majorante afastada e pena reduzida a 4 anos e 10 meses, mantido o semiaberto.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144208.pdf
 
@@ -2652,7 +2652,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 245. HC nº 1143541 / SC (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Posse ilegal de arma de fogo · Dosimetria
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Armas de fogo (Estatuto do Desarmamento) · Dosimetria
 - Resumo: Natureza e diversidade da droga não bastam para exasperar a pena-base do tráfico (art. 42 da Lei 11.343/2006) quando a quantidade é não expressiva (cerca de 37 g no total); pena-base reduzida ao mínimo, mantidos os demais capítulos, inclusive a associação.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1143541.pdf
 
@@ -2753,7 +2753,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 262. HC nº 1142142 / DF (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Parcelamento irregular do solo · Dosimetria
+- Crime / Tema: Outros crimes · Dosimetria
 - Resumo: A reincidência, sem dado concreto além da sua constatação, não justifica aumento superior a 1/6 na segunda fase (Tema 1.172/STJ); HC não conhecido, ordem de ofício para reduzir a pena de 1 ano e 6 meses para 1 ano e 2 meses, mantida a negativa de substituição por restritivas de direitos.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1142142.pdf
 
@@ -2801,7 +2801,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 270. AgRg no HC nº 1140265 / RS (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Contrabando · Organização criminosa · Prisão e medidas cautelares
+- Crime / Tema: Contrabando e descaminho · Organização criminosa · Prisão e medidas cautelares
 - Resumo: A fiança não pode impedir o cumprimento de prisão domiciliar humanitária já deferida quando o réu não tem condições de pagá-la; ordem para efetivação sem pagamento.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1140265.pdf
 
@@ -2879,7 +2879,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 283. HC nº 1146238 / PB (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Tráfico de drogas · Posse ilegal de arma de fogo · Dosimetria
+- Crime / Tema: Tráfico de drogas · Armas de fogo (Estatuto do Desarmamento) · Dosimetria
 - Resumo: Vetoriais já afastadas em julgados transitados (personalidade no HC 859.651/PB e natureza da droga na revisão criminal) devem ser observadas no recálculo da pena; ordem de ofício corrigiu erro material e reduziu o tráfico para 5 anos, 2 meses e 15 dias, mantida a dosimetria da posse de arma (1 ano e 3 meses).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1146238.pdf
 
@@ -2969,7 +2969,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 298. HC nº 1143173 / SP (STJ)
 - Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Posse ilegal de arma de fogo · Execução penal
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Armas de fogo (Estatuto do Desarmamento) · Execução penal
 - Resumo: A jurisprudência do STJ admite, excepcionalmente, expedir a guia de execução definitiva antes do recolhimento ao cárcere quando a exigência for ônus excessivo ao sentenciado; ordem liminar determinou a guia para condenada que alega ser mãe de criança em amamentação, sem decidir a prisão domiciliar.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1143173.pdf
 
@@ -3033,7 +3033,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 307. AREsp nº 3291314 / ES (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
-- Crime / Tema: Tráfico de drogas · Posse ilegal de arma de fogo · Dosimetria · Tráfico privilegiado
+- Crime / Tema: Tráfico de drogas · Armas de fogo (Estatuto do Desarmamento) · Dosimetria · Tráfico privilegiado
 - Resumo: Reconhecida a majorante do art. 40, IV, da Lei 11.343/2006, a condenação autônoma pela mesma arma (art. 16, § 1º, I, da Lei 10.826/2003) é indevida (Tema 1.259/STJ), e o tráfico privilegiado sem elementos concretos vai à fração de 2/3; REsp não conhecido, ordem concedida de ofício e pena reduzida.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3291314.pdf
 
@@ -3070,7 +3070,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 310. AgRg no HC nº 957032 / PE (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 19/11/2026.
-- Crime / Tema: Organização criminosa · Tráfico de drogas · Lavagem de dinheiro · Posse ilegal de arma de fogo · Busca e apreensão
+- Crime / Tema: Organização criminosa · Tráfico de drogas · Lavagem de dinheiro · Armas de fogo (Estatuto do Desarmamento) · Busca e apreensão
 - Resumo: A busca e apreensão exige indícios de autoria, fundadas razões e necessidade concreta; despacho genérico que não adota fundamentos por remissão é inválido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-957032.pdf
 - Ementa oficial:
@@ -3218,7 +3218,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 333. HC nº 1145587 / PR (STJ)
 - Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 19/11/2026.
-- Crime / Tema: Contrabando · Prisão e medidas cautelares · Superação da Súmula 691
+- Crime / Tema: Contrabando e descaminho · Prisão e medidas cautelares · Cabimento do HC
 - Resumo: Não se mantém preso quem só não pagou a fiança, havendo cautelares do art. 319 do CPP suficientes; superada a Súmula 691, ordem concedida para aguardar o processo em liberdade, sem pagamento prévio da fiança, que continua fixada.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145587.pdf
 
@@ -3304,13 +3304,13 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 343. AREsp nº 3101127 / DF (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Tortura · Reconhecimento de pessoa
+- Crime / Tema: Abuso de autoridade e tortura · Reconhecimento de pessoa
 - Resumo: A inobservância do art. 226 do CPP invalida o reconhecimento como prova da autoria (Tema 1.258/STJ); cassada a condenação do recorrente, para o Tribunal reexaminar se há prova independente.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3101127.pdf
 
 ## 344. REsp nº 2236562 / RS (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Tráfico de drogas · Porte ilegal de arma de fogo · Fundada suspeita · Busca e apreensão
+- Crime / Tema: Tráfico de drogas · Armas de fogo (Estatuto do Desarmamento) · Fundada suspeita · Busca e apreensão
 - Resumo: Infração administrativa de trânsito, sem comportamento suspeito prévio, não constitui fundada suspeita para busca pessoal e veicular (arts. 240, § 2º, e 244 do CPP); mantida a absolvição.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2236562.pdf
 - Ementa oficial:
@@ -3377,7 +3377,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 352. AREsp nº 3428403 / SC (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Homicídio · Incêndio · Dosimetria
+- Crime / Tema: Homicídio · Outros crimes · Dosimetria
 - Resumo: Concurso de crimes não motiva a culpabilidade negativa em outro delito, pois o réu já responde pelo concurso material; excluída a vetorial, a pena do incêndio cai para 4 anos (art. 59 do CP), mantida a dosimetria do homicídio.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3428403.pdf
 
@@ -3480,7 +3480,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 360. HC nº 1116474 / PE (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Ameaça · Coação no curso do processo · Prisão e medidas cautelares · Excesso de prazo
+- Crime / Tema: Ameaça · Crimes contra a administração da justiça · Prisão e medidas cautelares · Excesso de prazo
 - Resumo: O monitoramento eletrônico não pode ser mantido indefinidamente; após 16 meses, sem descumprimento e sem início da instrução, o juízo de provisoriedade o afasta de paciente idosa e primária, mantidas as demais cautelares.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1116474.pdf
 - Ementa oficial:
@@ -3494,7 +3494,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 361. AREsp nº 3281894 / SP (STJ)
 - Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Porte ilegal de arma de fogo · Direito ao silêncio
+- Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Direito ao silêncio
 - Resumo: O silêncio do acusado no interrogatório policial não pode ser usado contra a credibilidade da versão defensiva (art. 186, parágrafo único, do CPP); agravo não conhecido, mas anulada de ofício a apelação apenas no capítulo da manutenção da condenação, para novo julgamento.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3281894.pdf
 
@@ -3632,7 +3632,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 380. HC nº 1130211 / SP (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Organização criminosa · Crimes contra a saúde pública · Prisão e medidas cautelares · Excesso de prazo
+- Crime / Tema: Organização criminosa · Crimes contra a saúde pública e as relações de consumo · Prisão e medidas cautelares · Excesso de prazo
 - Resumo: A demora estatal em citar o réu preso (CPP, art. 360), sem relação com a complexidade da causa, configura excesso de prazo (CF, art. 5º, LXXVIII); preventiva relaxada e substituída por cautelares.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1130211.pdf
 
@@ -3698,7 +3698,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 391. HC nº 1131172 / RJ (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Excesso de prazo · Lesão corporal no trânsito
+- Crime / Tema: Excesso de prazo · Crimes de trânsito
 - Resumo: Inquérito de baixa complexidade sem denúncia por anos, com investigado solto, é excesso de prazo sanável de ofício, mas sem trancamento: prazo improrrogável de 30 dias para concluir e, depois, remessa ao MP mesmo com laudos pendentes.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1131172.pdf
 
@@ -3716,7 +3716,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 394. RHC nº 252916 / SC (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Ameaça · Violência doméstica · Vias de fato · Prisão e medidas cautelares
+- Crime / Tema: Ameaça · Violência doméstica · Contravenções penais · Prisão e medidas cautelares
 - Resumo: Descumprimento de cautelar sem fato posterior concreto de violência não demonstra que apenas a prisão possa proteger a vítima; recurso provido para substituição por cautelares.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-252916.pdf
 
@@ -3937,7 +3937,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 416. AgRg no AREsp nº 3220337 / PA (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 17/11/2026.
-- Crime / Tema: Inserção de dados falsos em sistema de informações · Direito ao silêncio
+- Crime / Tema: Crimes de falso · Direito ao silêncio
 - Resumo: Documentos de procedimento administrativo (sindicância, comissão processante) não são prova cautelar nem irrepetível: sem confirmação em juízo, não sustentam condenação (art. 155 do CPP), e a confissão administrativa, com silêncio em juízo, não basta. Absolvição por inserção de dados falsos (art. 313-A do CP) mantida. Agravo do MPF desprovido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3220337.pdf
 - Ementa oficial:
@@ -4097,7 +4097,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 425. AgRg no HC nº 1086133 / SP (STJ)
 - Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 17/11/2026.
-- Crime / Tema: Roubo · Exercício arbitrário das próprias razões
+- Crime / Tema: Roubo · Crimes contra a administração da justiça
 - Resumo: Sem a intenção de ter a coisa para si (animus rem sibi habendi), tomar com violência bem que o agente julga ser seu é exercício arbitrário das próprias razões (art. 345 do CP), não roubo. Agravo desprovido, mas desclassificação concedida por HC de ofício, com remessa para refazer a pena.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1086133.pdf
 - Ementa oficial:
@@ -4131,7 +4131,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 429. REsp nº 2090913 / RN (STJ)
 - Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 16/11/2026.
-- Crime / Tema: Crimes de responsabilidade de prefeito
+- Crime / Tema: Crimes contra a Administração Pública
 - Resumo: Os crimes do art. 1º, IV e V, do Decreto-Lei 201/1967 exigem dolo específico; reconhecido só o dolo genérico na origem, o ex-prefeito é absolvido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2090913.pdf
 
@@ -4191,7 +4191,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 439. AREsp nº 3214098 / MG (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 13/11/2026.
-- Crime / Tema: Uso de documento falso · Prescrição
+- Crime / Tema: Crimes de falso · Prescrição
 - Resumo: Prescrição retroativa pela pena concreta (2 anos) consumada entre a sentença e o acórdão condenatório, depois do trânsito para a acusação; a tese, deduzida na apelação e enfrentada na origem, está prequestionada. Punibilidade extinta.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3214098.pdf
 - Ementa oficial:
@@ -4295,7 +4295,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 444. AREsp nº 3226434 / AL (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 13/11/2026.
-- Crime / Tema: Organização criminosa · Falsidade ideológica · Prescrição · Dosimetria
+- Crime / Tema: Organização criminosa · Crimes de falso · Prescrição · Dosimetria
 - Resumo: No concurso de crimes, a prescrição incide sobre a pena de cada um (art. 119 do CP): extinta de ofício a da falsidade ideológica do líder. Afastada a soma das penas, regime aberto e restritivas de direitos para as penas remanescentes de réus sem antecedentes e com pena-base mínima. Condenação por organização criminosa mantida.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3226434.pdf
 - Ementa oficial:
@@ -4319,7 +4319,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 445. AREsp nº 3121786 / DF (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 13/11/2026.
-- Crime / Tema: Organização criminosa · Falsificação de documento público · Dosimetria
+- Crime / Tema: Organização criminosa · Crimes de falso · Dosimetria
 - Resumo: Aliciamento e adesão ao grupo já valorados não podem pesar de novo na pena-base ou na agravante do art. 62, IV, do CP (bis in idem); no crime continuado, a multa segue o art. 71, e não o art. 72. Agravos não conhecidos; penas de três rés corrigidas de ofício, com extensão da multa a corréu.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3121786.pdf
 - Ementa oficial:
@@ -4664,7 +4664,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 475. AgRg nos EDcl no REsp nº 2220379 / SP (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 09/11/2026.
-- Crime / Tema: Lesão corporal no trânsito
+- Crime / Tema: Crimes de trânsito
 - Resumo: Tese julgada prejudicada na origem não é inovação recursal: os autos voltam ao TJ para examinar dosimetria e regime, que o STJ não aprecia direto, para não suprimir instância. Agravo parcialmente provido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2220379.pdf
 - Ementa oficial:
@@ -4702,7 +4702,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 477. AREsp nº 3378457 / SC (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/11/2026.
-- Crime / Tema: Tráfico internacional de arma de fogo · Execução penal
+- Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Execução penal
 - Resumo: Semiaberto fixado só pelo tempo de pena (4 anos e 2 meses): descontada a prisão cautelar, a pena fica abaixo de 4 anos e cabe o regime aberto, mesmo com circunstância negativa na pena-base (art. 387, § 2º, do CPP). Recurso provido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3378457.pdf
 
@@ -4800,7 +4800,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 485. HC nº 279.244 / PR (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 06/11/2026.
-- Crime / Tema: Contrabando
+- Crime / Tema: Contrabando e descaminho
 - Resumo: Para multirreincidente condenado a pena baixíssima, inferior a quatro anos, o regime fechado é excessivo no caso concreto. Fixado o semiaberto, sem prejuízo de agravamento na unificação de penas.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-279244.pdf
 
@@ -4841,7 +4841,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 489. REsp nº 2241472 / MG (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 05/11/2026.
-- Crime / Tema: Vias de fato · Violência doméstica
+- Crime / Tema: Contravenções penais · Violência doméstica
 - Resumo: Nas contravenções, fixar o sursis acima do mínimo exige motivação concreta (art. 11 da LCP). Recurso provido para fixar um ano; condenação mantida.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2241472.pdf
 - Ementa oficial:
@@ -4860,7 +4860,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 491. ARE nº 1.619.064 / PR (STF)
 - Decisão colegiada. Relator: Min. André Mendonça; redator do acórdão: Min. Luiz Fux. Segunda Turma. Publicado em 05/11/2026.
-- Crime / Tema: Tráfico internacional de arma de fogo · Execução penal
+- Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Execução penal
 - Resumo: A hediondez que afasta benefício na execução se afere pela lei da data do fato, não pela do decreto. ARE provido para reanalisar o indulto.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1619064.pdf
 - Ementa oficial:
@@ -4891,7 +4891,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 494. HC nº 278.718 / PR (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 04/11/2026.
-- Crime / Tema: Descaminho
+- Crime / Tema: Contrabando e descaminho
 - Resumo: A prestação pecuniária pode ser parcelada se comprovada a dificuldade financeira, a ser apurada pelo juízo; a redução do valor não foi acolhida. Ordem parcial.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-278718.pdf
 
@@ -4903,13 +4903,13 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 496. HC nº 279.064 / SP (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 04/11/2026.
-- Crime / Tema: Tráfico de drogas · Posse ilegal de arma de fogo · Prisão e medidas cautelares
+- Crime / Tema: Tráfico de drogas · Armas de fogo (Estatuto do Desarmamento) · Prisão e medidas cautelares
 - Resumo: A preventiva é, em regra, incompatível com o regime semiaberto ou aberto fixado na sentença, salvo crime com violência ou grave ameaça. Prisão revogada, com cautelares do art. 319 do CPP. Ordem de ofício.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-279064.pdf
 
 ## 497. HC nº 278.903 / SP (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 04/11/2026.
-- Crime / Tema: Posse ilegal de arma de fogo · Porte ilegal de arma de fogo
+- Crime / Tema: Armas de fogo (Estatuto do Desarmamento)
 - Resumo: A reincidência, por si só, não impede a substituição por restritivas ao reincidente não específico (art. 44, § 3º, do CP), e o juízo deve avaliá-la fundamentadamente. Ordem parcial, de ofício; mantido o semiaberto.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-278903.pdf
 
@@ -5120,7 +5120,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 515. ARE nº 1.630.118 / GO (STF)
 - Decisão monocrática. Relator: Ministro Presidente. Presidência. Publicado em 03/11/2026.
-- Crime / Tema: Perturbação do sossego
+- Crime / Tema: Contravenções penais
 - Resumo: A perturbação do sossego (art. 42, III, da LCP) exige atingir uma multiplicidade de pessoas; o incômodo a uma só vítima não configura a contravenção. O STF negou seguimento ao ARE do MP (Súmula 279/STF e ofensa reflexa) e manteve a absolvição.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1630118.pdf
 
@@ -5278,7 +5278,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 526. AREsp nº 3366575 / SP (STJ)
 - Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 28/10/2026.
-- Crime / Tema: Posse ilegal de arma de fogo · Inviolabilidade de domicílio · Busca e apreensão
+- Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Inviolabilidade de domicílio · Busca e apreensão
 - Resumo: Mandado de prisão não autoriza vasculhar a casa: a arma achada debaixo do colchão revela busca exploratória, e permitir a entrada para a prisão não é consentir com busca geral (art. 5º, XI, da CF; art. 157 do CPP). REsp da defesa provido; absolvição restabelecida.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3366575.pdf
 
@@ -5308,7 +5308,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 531. HC nº 278.547 / SP (STF)
 - Decisão monocrática. Relator: Min. Alexandre de Moraes. Primeira Turma. Publicado em 27/10/2026.
-- Crime / Tema: Tráfico de drogas · Ato infracional (ECA) · Prisão e medidas cautelares · Superação da Súmula 691
+- Crime / Tema: Tráfico de drogas · Ato infracional (ECA) · Prisão e medidas cautelares · Cabimento do HC
 - Resumo: A internação provisória (art. 108, parágrafo único, do ECA) exige necessidade imperiosa e uma das hipóteses do art. 122; ato análogo ao tráfico, sem violência nem reiteração, não a autoriza. HC concedido, superada a Súmula 691/STF, para substituí-la por medida em meio aberto.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-278547.pdf
 
@@ -5388,7 +5388,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 537. AgRg no AREsp nº 3246028 / RS (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 27/10/2026.
-- Crime / Tema: Crimes contra a saúde pública · Dosimetria
+- Crime / Tema: Crimes contra a saúde pública e as relações de consumo · Dosimetria
 - Resumo: Importar anabolizantes sem registro na Anvisa se enquadra no art. 273, § 1º-B, I, do CP, com a pena anterior repristinada (Tema 1.003/STF). Agravo do MPF desprovido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3246028.pdf
 - Ementa oficial:
@@ -5461,13 +5461,13 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 541. AREsp nº 2939207 / MG (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 27/10/2026.
-- Crime / Tema: Abuso de autoridade · Posse ilegal de arma de fogo
+- Crime / Tema: Abuso de autoridade e tortura · Armas de fogo (Estatuto do Desarmamento)
 - Resumo: Policial sem atribuição para instaurar investigação ou ação penal não comete o crime do art. 30 da Lei 13.869/2019. REsp parcialmente provido: absolvição nesse crime.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2939207.pdf
 
 ## 542. AgRg no HC nº 1124375 / SP (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 27/10/2026.
-- Crime / Tema: Descaminho · Corrupção ativa · Associação criminosa · Dosimetria
+- Crime / Tema: Contrabando e descaminho · Corrupção ativa · Associação criminosa · Dosimetria
 - Resumo: Fato posterior e autônomo não agrava a culpabilidade, e prejuízo tributário não individualizado não eleva as consequências do crime. Dosimetria corrigida; agravo do MPF desprovido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1124375.pdf
 - Ementa oficial:
@@ -5550,7 +5550,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 550. AgRg no HC nº 277.418 / RJ (STF)
 - Decisão colegiada. Relator: Min. Dias Toffoli. Segunda Turma. Publicado em 26/10/2026.
-- Crime / Tema: Tráfico de drogas · Posse ilegal de arma de fogo · Prisão e medidas cautelares
+- Crime / Tema: Tráfico de drogas · Armas de fogo (Estatuto do Desarmamento) · Prisão e medidas cautelares
 - Resumo: A prisão preventiva é incompatível com o regime semiaberto fixado na condenação, por ofender a proporcionalidade. A Segunda Turma, por maioria, negou provimento ao agravo do MPF e manteve a revogação da preventiva concedida de ofício.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-277418.pdf
 - Ementa oficial:
@@ -5575,7 +5575,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 552. AREsp nº 3137169 / RS (STJ)
 - Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 26/10/2026.
-- Crime / Tema: Abandono de posto (CPM) · ANPP
+- Crime / Tema: Crimes militares · ANPP
 - Resumo: O ANPP pode ser analisado no processo penal militar, mesmo após condenação confirmada em 2º grau. Recurso especial provido: autos ao MP para avaliar o acordo.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3137169.pdf
 - Ementa oficial:
@@ -5692,7 +5692,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 561. HC nº 1139236 / RJ (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/10/2026.
-- Crime / Tema: Estupro de vulnerável · Abuso sexual infantojuvenil (ECA) · Prova digital · Quebra da cadeia de custódia
+- Crime / Tema: Estupro de vulnerável · Crimes do ECA · Prova digital · Quebra da cadeia de custódia
 - Resumo: A confiabilidade da prova digital (capturas de tela de conta em nuvem) é questão distinta da licitude do acesso: cabe ao Estado demonstrar a integridade da prova, sem exigir da defesa prova de adulteração. Ordem concedida de ofício: novo julgamento da apelação.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1139236.pdf
 
@@ -5727,7 +5727,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 564. ARE nº 1.628.157 / SP (STF)
 - Decisão monocrática. Relatora: Min.ª Cármen Lúcia. Primeira Turma. Publicado em 23/10/2026.
-- Crime / Tema: Importunação sexual · Competência
+- Crime / Tema: Crimes contra a dignidade sexual · Competência
 - Resumo: Onde não há vara especializada em crimes contra crianças e adolescentes, compete ao juizado de violência doméstica julgá-los (art. 23, par. único, da Lei 13.431/2017). ARE do MP com seguimento negado: mantida a decisão de origem.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1628157.pdf
 
@@ -5739,7 +5739,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 566. HC nº 278.774 / AM (STF)
 - Decisão monocrática. Relator: Min. André Mendonça. Segunda Turma. Publicado em 23/10/2026.
-- Crime / Tema: Inserção de dados falsos em sistema de informações · ANPP
+- Crime / Tema: Crimes de falso · ANPP
 - Resumo: Na Justiça Militar, o ANPP não pode ser recusado por vedação abstrata: o juiz examina só a legalidade e a voluntariedade do acordo. Ordem concedida para novo exame da homologação.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-278774.pdf
 
@@ -5764,13 +5764,13 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 569. REsp nº 2286601 / SP (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 22/10/2026.
-- Crime / Tema: Dano qualificado · Execução penal
+- Crime / Tema: Dano · Execução penal
 - Resumo: Romper a tornozeleira para fugir não configura dano qualificado (art. 163, par. único, III, do CP) sem a intenção de causar prejuízo ao patrimônio (animus nocendi). REsp provido; réu absolvido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2286601.pdf
 
 ## 570. RHC nº 250052 / GO (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 21/10/2026.
-- Crime / Tema: Falsidade ideológica · Justa causa · Revisão criminal
+- Crime / Tema: Crimes de falso · Justa causa · Revisão criminal
 - Resumo: Retratação da vítima por escritura pública, sem eficácia probatória própria, não tem potencial lesivo para configurar falsidade ideológica (art. 299 do CP). RHC parcialmente provido: investigação trancada.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-250052.pdf
 
@@ -5807,13 +5807,13 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 574. HC nº 1138222 / MS (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 21/10/2026.
-- Crime / Tema: Organização criminosa · Prisão e medidas cautelares · Superação da Súmula 691
+- Crime / Tema: Organização criminosa · Prisão e medidas cautelares · Cabimento do HC
 - Resumo: Prisão temporária por crime fora do rol legal e com as diligências já cumpridas é ilegal. Custódia relaxada de ofício, superada a Súmula 691/STF.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1138222.pdf
 
 ## 575. RE nº 1.623.966 / SC (STF)
 - Decisão monocrática. Relator: Min. Luiz Fux. Segunda Turma. Publicado em 21/10/2026.
-- Crime / Tema: Crimes contra as relações de consumo · ANPP
+- Crime / Tema: Crimes contra a saúde pública e as relações de consumo · ANPP
 - Resumo: O ANPP cabe em processo sem trânsito em julgado, mesmo com denúncia recebida antes da Lei 13.964/2019 e condenação já em grau de recurso (HC 185.913/STF). RE da defesa provido: autos ao MP para avaliar o acordo.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1623966.pdf
 
@@ -5889,7 +5889,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 580. AgRg no AREsp nº 3331286 / CE (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 20/10/2026.
-- Crime / Tema: Receptação · Posse ilegal de arma de fogo
+- Crime / Tema: Receptação · Armas de fogo (Estatuto do Desarmamento)
 - Resumo: Arma com numeração suprimida não basta para condenar por receptação: a acusação tem de provar que ela é produto de crime. Agravo do MP desprovido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3331286.pdf
 - Ementa oficial:
@@ -5916,7 +5916,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 582. AgRg no AREsp nº 2858086 / DF (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 20/10/2026.
-- Crime / Tema: Crimes contra o sistema financeiro · Justa causa
+- Crime / Tema: Crimes contra o sistema financeiro e o mercado de capitais · Justa causa
 - Resumo: Gestão temerária exige dolo e não admite responsabilidade penal objetiva; sem descrição concreta da conduta, mantido o trancamento da ação penal. Agravo do MP desprovido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2858086.pdf
 - Ementa oficial:
@@ -5971,7 +5971,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 588. ARE nº 1.600.909 / RS (STF)
 - Decisão monocrática. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 19/10/2026.
-- Crime / Tema: Tráfico de drogas · Posse ilegal de arma de fogo · Tráfico privilegiado
+- Crime / Tema: Tráfico de drogas · Armas de fogo (Estatuto do Desarmamento) · Tráfico privilegiado
 - Resumo: Ações penais em andamento, sozinhas, não afastam o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006). RE do MP desprovido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1600909.pdf
 
@@ -6105,7 +6105,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 595. AgRg nos EDcl no REsp nº 2117444 / RS (STJ)
 - Decisão colegiada. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 19/10/2026.
-- Crime / Tema: Corrupção passiva · Falsidade ideológica · ANPP · Prescrição
+- Crime / Tema: Corrupção passiva · Crimes de falso · ANPP · Prescrição
 - Resumo: O ANPP cabe em processos em curso até o trânsito em julgado, sem confissão prévia, e a recusa do MP tem de ser motivada e revista internamente (aqui foi). Reconhecida a prescrição superveniente da corrupção passiva privilegiada; mantida a falsidade ideológica.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2117444.pdf
 - Ementa oficial:
@@ -6196,7 +6196,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 606. AgRg no RHC nº 238817 / MG (STJ)
 - Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 16/10/2026.
-- Crime / Tema: Posse ilegal de arma de fogo · Inviolabilidade de domicílio · Prisão e medidas cautelares
+- Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Inviolabilidade de domicílio · Prisão e medidas cautelares
 - Resumo: Notícia de disparos, fama de envolvimento em brigas, nervosismo e fuga na área externa não são fundadas razões para entrar na casa (Tema 280/STF). Consentimento e confissão informal apoiados só no relato policial não provam a legalidade da entrada: o ônus é do Estado. Provas ilícitas e preventiva revogada; agravo do MP desprovido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-238817.pdf
 - Ementa oficial:
@@ -6217,7 +6217,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 607. AgRg no REsp nº 2052674 / MG (STJ)
 - Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 16/10/2026.
-- Crime / Tema: Inserção de dados falsos em sistema de informações
+- Crime / Tema: Crimes de falso
 - Resumo: Absolvição pelo art. 313-A do CP mantida: o TJ reconheceu a falta de dolo específico e a fragilidade da prova, e rever isso exige reexame de provas (Súmula 7). Perda da função pública não prequestionada; agravo do MP desprovido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2052674.pdf
 - Ementa oficial:
@@ -6243,7 +6243,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 609. RHC nº 237625 / PA (STJ)
 - Decisão monocrática. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 16/10/2026.
-- Crime / Tema: Usurpação de bem da União · Inépcia da denúncia
+- Crime / Tema: Crimes contra a Administração Pública · Inépcia da denúncia
 - Resumo: Denúncia inepta quanto aos crimes da Lei 8.176/1991 (ouro e combustível), por não descrever a conduta. E ordem de desocupação não é 'suspensão de direito': enquadrá-la no art. 359 do CP seria interpretação extensiva contra o réu. Ação penal trancada nesses pontos; segue quanto aos demais crimes.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-237625.pdf
 
@@ -6255,13 +6255,13 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 611. HC nº 1133453 / SP (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 16/10/2026.
-- Crime / Tema: Contrabando · Prisão e medidas cautelares
+- Crime / Tema: Contrabando e descaminho · Prisão e medidas cautelares
 - Resumo: Tornozeleira e recolhimento domiciliar noturno mantidos por longo período, sem motivação concreta, são desproporcionais. Revogados, mantidas as demais cautelares de ônus reduzido (caso de contrabando).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1133453.pdf
 
 ## 612. HC nº 1136779 / BA (STJ)
 - Decisão monocrática (liminar). Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 16/10/2026.
-- Crime / Tema: Violência doméstica · Prisão e medidas cautelares · Superação da Súmula 691
+- Crime / Tema: Violência doméstica · Prisão e medidas cautelares · Cabimento do HC
 - Resumo: Quem recebe liberdade provisória com fiança e continua preso por não poder pagar, assistido pela Defensoria, não pode ficar preso por pobreza (art. 350 do CPP; HC coletivo 568.693/ES). Fiança dispensada, mantidas as protetivas e cautelares; Súmula 691 superada.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1136779.pdf
 
@@ -6279,7 +6279,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 615. ApCrim nº 0204142-84.2025.8.06.0312 (TJCE)
 - Decisão colegiada. Relatora: Des.ª Lira Ramos de Oliveira. 1ª Câmara Criminal. Publicado em 16/10/2026.
-- Crime / Tema: Tráfico de drogas · Porte ilegal de munição · Fundada suspeita · Inviolabilidade de domicílio
+- Crime / Tema: Tráfico de drogas · Armas de fogo (Estatuto do Desarmamento) · Fundada suspeita · Inviolabilidade de domicílio
 - Resumo: Busca pessoal só porque o réu 'olhava para trás e parecia nervoso', sem elemento objetivo, é ilícita (art. 244 do CPP), assim como o ingresso na casa que dela decorreu. Local ermo e notícias genéricas de tráfico na região não suprem a falta de fundada suspeita. Sem outras provas, réu absolvido de tráfico e porte de munição (art. 386, VII, do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-apcrim-0204142-84-2025.pdf
 - Ementa oficial:
@@ -6459,7 +6459,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 630. HC nº 1132401 / ES (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 15/10/2026.
-- Crime / Tema: Organização criminosa · Lavagem de dinheiro · Falsidade ideológica · Prisão e medidas cautelares
+- Crime / Tema: Organização criminosa · Lavagem de dinheiro · Crimes de falso · Prisão e medidas cautelares
 - Resumo: Se o fato novo que motivou o restabelecimento da preventiva (suposto descumprimento de cautelares empresariais) foi desmentido pela própria Fazenda, o restante do decreto, que era só reforço, não sustenta a prisão. Cautelares restabelecidas; nova reavaliação exige contraditório prévio (art. 282, § 3º, do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1132401.pdf
 
@@ -6471,7 +6471,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 632. ARE nº 1.521.716 / PR (STF)
 - Decisão monocrática. Relatora: Min.ª Cármen Lúcia. Primeira Turma. Publicado em 14/10/2026.
-- Crime / Tema: Apologia de crime
+- Crime / Tema: Outros crimes
 - Resumo: A fala na tribuna da Assembleia, em debate político, está coberta pela imunidade material do deputado; mantida a rejeição do pedido de investigação por apologia de crime (art. 287 do CP). ARE do MP com seguimento negado.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1521716.pdf
 
@@ -6819,7 +6819,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 654. ARE nº 1.600.294 / RJ (STF)
 - Decisão colegiada (repercussão geral). Relator: Ministro Presidente. Plenário. Publicado em 08/10/2026.
-- Crime / Tema: Estupro de vulnerável · Repercussão geral
+- Crime / Tema: Estupro de vulnerável · Precedente vinculante (tema repetitivo ou repercussão geral)
 - Resumo: Tema 1.485/STF (repercussão geral reconhecida, mérito pendente). Vai decidir se é constitucional absolver por estupro de vulnerável (art. 217-A do CP), contra vítima menor de 14 anos, por erro de tipo baseado no consentimento ou comportamento da vítima e na declaração do réu de que desconhecia a idade, e qual o padrão de prova para reconhecer esse erro.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1600294.pdf
 - Ementa oficial:
@@ -6979,13 +6979,13 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 665. HC nº 277.643 / MA (STF)
 - Decisão monocrática. Relatora: Min.ª Cármen Lúcia. Primeira Turma. Publicado em 06/10/2026.
-- Crime / Tema: Telecomunicação clandestina · Princípio da insignificância
+- Crime / Tema: Outros crimes · Princípio da insignificância
 - Resumo: Rádio comunitária sem prova de interferência efetiva nos serviços de telecomunicação pode ser materialmente insignificante (art. 183 da Lei 9.472/1997). Ordem concedida; absolvição restabelecida.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-277643.pdf
 
 ## 666. AREsp nº 3363707 / DF (STJ)
 - Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 06/10/2026.
-- Crime / Tema: Estelionato · Manipulação de resultado esportivo
+- Crime / Tema: Estelionato · Outros crimes
 - Resumo: A omissão do TJ sobre teses da defesa nos embargos de declaração exige novo julgamento. Acórdão dos embargos cassado; REsp provido em parte.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3363707.pdf
 
@@ -7137,7 +7137,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 678. REsp nº 2291906 / SP (STJ)
 - Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 05/10/2026.
-- Crime / Tema: Contrabando · Dosimetria
+- Crime / Tema: Contrabando e descaminho · Dosimetria
 - Resumo: Contrabando cometido em abril de 2014, antes da Lei 13.008/2014 (que criou o art. 334-A, com pena de 2 a 5 anos), segue a pena do antigo art. 334 do CP (1 a 4 anos): a lei mais grave não retroage. Pena reduzida de 2 para 1 ano; sursis processual negado por condenação anterior.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2291906.pdf
 
@@ -7404,13 +7404,13 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 697. HC nº 1081081 / AL (STJ)
 - Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 29/09/2026.
-- Crime / Tema: Porte ilegal de arma de fogo · Fundada suspeita · Busca e apreensão
+- Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Fundada suspeita · Busca e apreensão
 - Resumo: Nervosismo e “atitude suspeita”, sem dado objetivo, não autorizam a busca pessoal (art. 244 do CPP); provas ilícitas e réu absolvido. Ordem concedida de ofício.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1081081.pdf
 
 ## 698. AgRg no REsp nº 2266487 / MG (STJ)
 - Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 29/09/2026.
-- Crime / Tema: Posse ilegal de arma de fogo · Inviolabilidade de domicílio · Busca e apreensão
+- Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Inviolabilidade de domicílio · Busca e apreensão
 - Resumo: Entrar na casa para apreender o veículo furtado visto na garagem foi lícito (Tema 280/STF), mas vasculhar depois cômodo interno e armário desvia da finalidade da diligência (fishing expedition). A arma achada ali é prova ilícita: réu absolvido do art. 16, § 1º, IV, da Lei 10.826/2003. Receptação, adulteração de sinal e corrupção ativa mantidas, com prova independente.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2266487.pdf
 - Ementa oficial:
@@ -7438,7 +7438,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 700. EDcl no RHC nº 248299 / PA (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 29/09/2026.
-- Crime / Tema: Usurpação de bem da União · Prisão e medidas cautelares
+- Crime / Tema: Crimes contra a Administração Pública · Prisão e medidas cautelares
 - Resumo: A manutenção de medida cautelar diversa da prisão exige demonstração concreta e atual da sua necessidade (art. 282, § 5º, do CPP). Monitoração eletrônica cassada: imposta sem fundamentação específica e mantida por mais de 6 meses sem reavaliação. A ausência de fato novo não basta para mantê-la, e o tribunal não pode suprir a falta de fundamento no julgamento do HC. Demais cautelares mantidas.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-248299.pdf
 
@@ -7487,7 +7487,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 706. RHC nº 277.409 / ES (STF)
 - Decisão monocrática. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 25/09/2026.
-- Crime / Tema: Tráfico de drogas · Falsa identidade · Cabimento do HC
+- Crime / Tema: Tráfico de drogas · Crimes de falso · Cabimento do HC
 - Resumo: A unirrecorribilidade não se aplica ao HC: recurso especial ou agravo em recurso especial pendente não impede o STJ de conhecer do HC. Acórdão do STJ cassado para que julgue o mérito do HC.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-277409.pdf
 
@@ -7633,7 +7633,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 719. PET no AREsp nº 2593373 / AM (STJ)
 - Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 21/09/2026.
-- Crime / Tema: Inserção de dados falsos em sistema de informações · ANPP
+- Crime / Tema: Crimes de falso · ANPP
 - Resumo: ANPP retroativo (HC 185.913/STF): sem trânsito em julgado, cabe ao MP de primeiro grau avaliar o acordo, e não ao MPF no STJ. Autos remetidos à origem para o MP estadual se manifestar motivadamente sobre o ANPP (art. 28-A do CPP), com direito à revisão do § 14 se houver recusa. O relator não antecipou juízo sobre requisitos nem preclusão.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2593373.pdf
 
@@ -7645,7 +7645,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 721. AgRg no AREsp nº 3203005 / MT (STJ)
 - Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 17/09/2026.
-- Crime / Tema: Porte ilegal de munição · Fundada suspeita
+- Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Fundada suspeita
 - Resumo: Busca veicular ilícita: vidros escuros, região associada ao tráfico e fiscalização de rotina não configuram fundada suspeita. Provas desentranhadas e absolvição (porte de munição).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3203005.pdf
 - Informativo 901: https://ladirf.github.io/acervo/pdfs/info-901-aresp-3203005.pdf
@@ -7710,7 +7710,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 725. RE nº 1.608.434 / ES (STF)
 - Decisão colegiada (repercussão geral). Relator: Min. Dias Toffoli. Plenário. Publicado em 15/09/2026.
-- Crime / Tema: Quebra de sigilo · Repercussão geral
+- Crime / Tema: Quebra de sigilo · Precedente vinculante (tema repetitivo ou repercussão geral)
 - Resumo: Tema 1.474/STF (repercussão geral reconhecida, mérito pendente). Discute se ordem judicial pode quebrar o sigilo telemático (conteúdo de e-mail e nuvem) para subsidiar fiscalização tributária, fora da investigação criminal (art. 5º, XII, da CF).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1608434.pdf
 - Ementa oficial:
@@ -7750,7 +7750,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 728. AgRg no HC nº 1112658 / PR (STJ)
 - Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 11/09/2026.
-- Crime / Tema: Denunciação caluniosa · Perseguição · Violência psicológica contra a mulher · Prisão e medidas cautelares · Excesso de prazo · Superação da Súmula 691
+- Crime / Tema: Crimes contra a administração da justiça · Perseguição · Violência psicológica contra a mulher · Prisão e medidas cautelares · Excesso de prazo · Cabimento do HC
 - Resumo: Excesso de prazo na perícia do incidente de insanidade mental, por mora estatal (mais de 197 dias preso): superação da Súmula 691/STF e substituição da preventiva por (i) internação provisória, (ii) proibição de acesso à internet e (iii) de contato com as vítimas.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1112658.pdf
 - Ementa oficial:
@@ -7822,7 +7822,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 735. HC nº 1127513 / SP (STJ)
 - Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 09/09/2026.
-- Crime / Tema: Falsidade ideológica · Alucinação de IA
+- Crime / Tema: Crimes de falso · Alucinação de IA
 - Resumo: O relatório final de indiciamento com citações de jurisprudência inexistentes ou que não correspondem aos julgados (alucinação de IA) é nulo: deve ser desentranhado e não pode servir de fonte para a denúncia. Anulado também o recebimento da denúncia. Ordem concedida de ofício.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1127513.pdf
 
@@ -7857,7 +7857,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 ## 738. REsp nº 2059576 / MG (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Terceira Seção. Publicado em 08/09/2026.
 - **Resultado desfavorável à defesa:** Recurso desprovido (vale pela tese)
-- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Tema repetitivo
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Precedente vinculante (tema repetitivo ou repercussão geral)
 - Resumo: Temas 1.154 e 1.241/STJ (julgamento conjunto) — Quantidade de droga, sozinha, só afasta o tráfico privilegiado se for tão expressiva que seja incompatível com o pequeno traficante. Fora disso, precisa de outros elementos concretos (profissionalismo, logística, estrutura de armazenamento).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2059576.pdf
 - Informativo 901: https://ladirf.github.io/acervo/pdfs/info-901-tema-1241.pdf
@@ -7885,7 +7885,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 ## 739. REsp nº 1963433 / SP (STJ)
 - Decisão colegiada. Relator: Min. Messod Azulay Neto. Terceira Seção. Publicado em 08/09/2026.
 - **Resultado desfavorável à defesa:** Recurso desprovido (vale pela tese)
-- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria · Tema repetitivo
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria · Precedente vinculante (tema repetitivo ou repercussão geral)
 - Resumo: Temas 1.154 e 1.241/STJ (julgamento conjunto) — Natureza e quantidade da droga são avaliadas juntas e uma única vez na dosimetria, de preferência para modular a fração do tráfico privilegiado. Usá-las para aumentar a pena-base e também para reduzir essa fração é bis in idem.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-1963433.pdf
 - Informativo 901: https://ladirf.github.io/acervo/pdfs/info-901-tema-1154.pdf
@@ -7917,7 +7917,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 740. REsp nº 2048687 / BA (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Terceira Seção. Publicado em 08/09/2026.
-- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Testemunho indireto · Tema repetitivo
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Testemunho indireto · Precedente vinculante (tema repetitivo ou repercussão geral)
 - Resumo: Tema 1.260/STJ — Pronúncia não pode se basear só em elementos do inquérito nem só em testemunho indireto (“ouvir dizer”), ainda que colhido em juízo. Em contextos de intimidação, facções ou silenciamento de testemunhas, o testemunho indireto qualificado pode ter maior relevo, sob controle judicial estrito.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2048687.pdf
 - Ementa oficial:
@@ -7957,7 +7957,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 745. AgRg no HC nº 1089462 / MG (STJ)
 - Decisão colegiada. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 01/09/2026.
-- Crime / Tema: Embriaguez ao volante · Excesso de prazo
+- Crime / Tema: Crimes de trânsito · Excesso de prazo
 - Resumo: Inquérito parado há mais de três anos, sem complexidade nem justificativa, com o investigado solto, viola a duração razoável do processo; o prazo impróprio não legitima a demora. Mantido o trancamento do inquérito, que pode ser reaberto se surgirem novas provas.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1089462.pdf
 - Ementa oficial:
@@ -8018,13 +8018,13 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 749. HC nº 1123362 / RJ (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/08/2026.
-- Crime / Tema: Vias de fato · Ameaça · Violência doméstica · Dosimetria
+- Crime / Tema: Contravenções penais · Ameaça · Violência doméstica · Dosimetria
 - Resumo: O aumento pela agravante do art. 61, II, 'f', do CP sem motivação deve ficar na fração usual de 1/6. Penas reduzidas: ameaça para 1 mês e 5 dias e vias de fato de 25 para 17 dias de prisão simples.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1123362.pdf
 
 ## 750. HC nº 1114613 / MG (STJ)
 - Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 24/08/2026.
-- Crime / Tema: Vias de fato · Confissão espontânea
+- Crime / Tema: Contravenções penais · Confissão espontânea
 - Resumo: Quem admite a conduta das vias de fato (art. 21, § 2º, da LCP) tem direito à atenuante da confissão, compensada com a reincidência, como o próprio TJ fez quanto à lesão corporal no mesmo julgado. Pena redimensionada.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1114613.pdf
 
@@ -8042,7 +8042,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 753. REsp nº 2204349 / MG (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Terceira Seção. Publicado em 20/08/2026.
-- Crime / Tema: Associação para o tráfico · Execução penal · Tema repetitivo
+- Crime / Tema: Associação para o tráfico · Execução penal · Precedente vinculante (tema repetitivo ou repercussão geral)
 - Resumo: Tema 1.374/STJ — O art. 112, § 3º, V, da LEP (progressão especial para gestante, mãe ou responsável por criança ou pessoa com deficiência) se interpreta de modo restritivo: "organização criminosa" é só a condenação nos termos da Lei 12.850/2013, e não abrange associação criminosa (art. 288 do CP) nem associação para o tráfico (art. 35 da Lei 11.343/2006). Recurso provido para retificar o cálculo de pena.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2204349.pdf
 - Ementa oficial:
@@ -8066,19 +8066,19 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 754. RHC nº 244894 / MG (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 19/08/2026.
-- Crime / Tema: Vias de fato · Violência doméstica · Prisão e medidas cautelares
+- Crime / Tema: Contravenções penais · Violência doméstica · Prisão e medidas cautelares
 - Resumo: Preventiva só pela contravenção de vias de fato, contra réu sem medida protetiva anterior nem descumprimento, é excessiva: a pena máxima não autoriza a prisão (art. 313 do CPP). Preventiva revogada, com medidas cautelares.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-244894.pdf
 
 ## 755. HC nº 1112820 / RJ (STJ)
 - Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 19/08/2026.
-- Crime / Tema: Vias de fato · Violência doméstica · Prisão e medidas cautelares
+- Crime / Tema: Contravenções penais · Violência doméstica · Prisão e medidas cautelares
 - Resumo: Vias de fato contra adolescentes sem nenhuma lesão e hematomas leves na companheira não mostram gravidade concreta. Manter a preventiva fere a homogeneidade, porque a pena provável seria em regime aberto ou suspensa. Prisão substituída por cautelares, com parecer favorável do MPF.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1112820.pdf
 
 ## 756. HC nº 1122510 / BA (STJ)
 - Decisão monocrática (liminar). Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 19/08/2026.
-- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares · Superação da Súmula 691
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares · Cabimento do HC
 - Resumo: Superação excepcional da Súmula 691/STF — liminar para soltura imediata, paciente mantido preso em flagrante por mais de 72h sem qualquer controle jurisdicional da custódia, sem prejuízo de nova decretação de preventiva pelo Juízo natural, se fundamentada.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1122510.pdf
 
@@ -8147,7 +8147,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 766. REsp nº 2197493 / RS (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/06/2026.
-- Crime / Tema: Abuso sexual infantojuvenil (ECA) · Prova digital · Acesso da defesa às provas
+- Crime / Tema: Crimes do ECA · Prova digital · Acesso da defesa às provas
 - Resumo: Relatórios (reports) do NCMEC que deram origem à investigação de material de abuso sexual infantil não foram entregues à defesa. Sem acesso a essa fonte primária do relatório policial, os autos voltam à origem para juntada integral e reabertura do prazo defensivo. A confissão não supre a falta.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2197493.pdf
 - Ementa oficial:
@@ -8181,7 +8181,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 767. REsp nº 2163522 / RJ (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 22/06/2026.
-- Crime / Tema: Crimes contra o sistema financeiro · Dosimetria · Confissão espontânea
+- Crime / Tema: Crimes contra o sistema financeiro e o mercado de capitais · Dosimetria · Confissão espontânea
 - Resumo: A atenuante da confissão espontânea (art. 65, III, d, do CP) incide sempre que o réu admite a autoria, ainda que de forma parcial, qualificada, retratada ou sem uso na sentença. Retorno para nova dosimetria; mantidos a condenação e o concurso material (Lei 7.492/86, caso Telexfree).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2163522.pdf
 - Ementa oficial:
@@ -8476,7 +8476,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 782. AgRg no REsp nº 2237192 / RJ (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 16/03/2026.
-- Crime / Tema: Manipulação de mercado · Imparcialidade do juiz
+- Crime / Tema: Crimes contra o sistema financeiro e o mercado de capitais · Imparcialidade do juiz
 - Resumo: Suspeição de juiz acionista da empresa ligada à investigação (manipulação de mercado): a parcialidade é aferível objetivamente, e o prejuízo decorre dela. Mantida a anulação de todos os atos do magistrado.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2237192.pdf
 - Ementa oficial:
@@ -8556,7 +8556,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 786. REsp nº 2194002 / MS (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 04/03/2026.
-- Crime / Tema: Contrabando · Continuidade delitiva
+- Crime / Tema: Contrabando e descaminho · Continuidade delitiva
 - Resumo: Intervalo de mais de 30 dias entre os crimes não afasta, por si, a continuidade delitiva: reconhecida entre ciclos de contrabando com o mesmo modo de agir. REsp do MPF desprovido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2194002.pdf
 - Ementa oficial:
@@ -8703,7 +8703,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 ## 795. REsp nº 2166900 / SP (STJ)
 - Decisão colegiada. Relator: Min. Og Fernandes. Terceira Seção. Publicado em 18/11/2025.
 - **Resultado desfavorável à defesa:** Recurso desprovido (vale pela tese)
-- Crime / Tema: Execução penal · Tema repetitivo
+- Crime / Tema: Execução penal · Precedente vinculante (tema repetitivo ou repercussão geral)
 - Resumo: Tema 1.347/STJ — A regressão cautelar de regime é provisória e cabe no poder geral de cautela do juízo da execução, sem prévia oitiva do apenado, que o art. 118, § 2º, da LEP exige só na regressão definitiva. Exige fundamentação idônea e vale até a apuração definitiva da falta, com contraditório no procedimento próprio.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2166900.pdf
 - Ementa oficial:
@@ -8726,7 +8726,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 ## 796. REsp nº 2167128 / RJ (STJ)
 - Decisão colegiada. Relator: Min. Og Fernandes. Terceira Seção. Publicado em 18/11/2025.
 - **Resultado desfavorável à defesa:** Recurso do MP provido (vale pela tese)
-- Crime / Tema: Execução penal · Tema repetitivo
+- Crime / Tema: Execução penal · Precedente vinculante (tema repetitivo ou repercussão geral)
 - Resumo: Tema 1.347/STJ — A regressão cautelar de regime é provisória e cabe no poder geral de cautela do juízo da execução, sem prévia oitiva do apenado, que o art. 118, § 2º, da LEP exige só na regressão definitiva. Exige fundamentação idônea e vale até a apuração definitiva da falta. O TJRJ exigia a oitiva prévia; recurso do MP provido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2167128.pdf
 - Ementa oficial:
@@ -8826,7 +8826,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 ## 804. ARE nº 1.042.075 / RJ (STF)
 - Decisão colegiada (repercussão geral). Relator: Min. Dias Toffoli. Plenário. Publicado em 24/09/2025.
 - **Resultado desfavorável à defesa:** Recurso do MP provido (vale pela tese)
-- Crime / Tema: Roubo · Prova digital · Quebra de sigilo · Repercussão geral
+- Crime / Tema: Roubo · Prova digital · Quebra de sigilo · Precedente vinculante (tema repetitivo ou repercussão geral)
 - Resumo: Tema 977/STF — A apreensão do celular não depende de ordem judicial, mas o acesso aos dados do aparelho apreendido em flagrante exige consentimento expresso e livre do titular ou prévia decisão judicial fundamentada (arts. 7º, III, e 10, § 2º, do Marco Civil da Internet). No encontro fortuito, o acesso só para identificar o autor ou o dono dispensa a ordem, com justificação posterior. A polícia pode preservar os dados (backup) antes da autorização, sem explorar o conteúdo (EDcl). Efeitos prospectivos. No caso, celular achado no local do roubo; recurso do MP provido e condenação restabelecida.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1042075.pdf
 - Embargos de declaração: https://ladirf.github.io/acervo/pdfs/ed-are-1042075.pdf
@@ -8873,7 +8873,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 806. REsp nº 2001973 / RS (STJ)
 - Decisão colegiada. Relator: Min. Og Fernandes. Terceira Seção. Publicado em 16/09/2025.
-- Crime / Tema: Descaminho · Confissão espontânea · Dosimetria · Tema repetitivo
+- Crime / Tema: Contrabando e descaminho · Confissão espontânea · Dosimetria · Precedente vinculante (tema repetitivo ou repercussão geral)
 - Resumo: Tema 1.194/STJ e revisão da Súmula 545/STJ: na redação de 2015, a confissão só atenuava a pena quando usada para formar o convencimento do julgador; na nova, de 2025, atenua (art. 65, III, d, do CP) independentemente disso, mesmo com outras provas, salvo retratação que não tenha servido à apuração dos fatos. Confissão parcial ou qualificada atenua em menor proporção e não prepondera sobre agravantes. Efeitos prejudiciais só para fatos posteriores ao acórdão. REsp da defesa parcialmente provido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2001973.pdf
 - Ementa oficial:
@@ -8929,13 +8929,13 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 810. RHC nº 153706 / RS (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 25/07/2025.
-- Crime / Tema: Crimes contra o sistema financeiro · Lavagem de dinheiro · Organização criminosa · Acesso da defesa às provas
+- Crime / Tema: Crimes contra o sistema financeiro e o mercado de capitais · Lavagem de dinheiro · Organização criminosa · Acesso da defesa às provas
 - Resumo: Relatório complementar da PF com novos elementos, juntado depois da resposta à acusação, exige restituir o prazo da resposta, com acesso integral aos elementos que o embasaram; reinquirir as testemunhas não basta.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-153706.pdf
 
 ## 811. ApCrim nº 0803817-76.2023.8.19.0083 (TJRJ)
 - Decisão colegiada. Relator: Des. Joaquim Domingos de Almeida Neto. 7ª Câmara Criminal. Publicado em 30/06/2025.
-- Crime / Tema: Posse ilegal de arma de fogo · Inviolabilidade de domicílio
+- Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Inviolabilidade de domicílio
 - Resumo: Denúncia anônima, sem investigação prévia nem indício concreto de crime dentro da casa, não autoriza o ingresso sem mandado, mesmo em crime permanente: a diligência foi exploratória. Provas ilícitas e réu absolvido (art. 386, II, do CPP) da posse de arma de fogo com numeração suprimida (art. 16, § 1º, IV, da Lei 10.826/2003).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-apcrim-0803817-76-2023.pdf
 - Ementa oficial:
@@ -8958,7 +8958,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 812. REsp nº 1953602 / SP (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Terceira Seção. Publicado em 30/06/2025.
-- Crime / Tema: Roubo · Tema repetitivo · Reconhecimento de pessoa
+- Crime / Tema: Roubo · Precedente vinculante (tema repetitivo ou repercussão geral) · Reconhecimento de pessoa
 - Resumo: Tema 1.258/STJ — O art. 226 do CPP é de observância obrigatória, no inquérito e em juízo. O reconhecimento de pessoa feito sem essas formalidades é inválido: não sustenta condenação, preventiva, recebimento de denúncia ou pronúncia e, por ser prova irrepetível, não se corrige refazendo o ato. A autoria só pode vir de provas independentes.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-1953602.pdf
 - Ementa oficial:
@@ -9115,7 +9115,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 825. HC nº 943710 / SC (STJ)
 - Decisão colegiada. Relator: Min. Otávio de Almeida Toledo (Des. convocado do TJSP). Sexta Turma. Publicado em 23/12/2024.
-- Crime / Tema: Crimes contra o sistema financeiro · RIF · Competência
+- Crime / Tema: Crimes contra o sistema financeiro e o mercado de capitais · RIF · Competência
 - Resumo: Relatório de Inteligência Financeira (RIF) solicitado diretamente pela polícia ao COAF, sem autorização judicial, é ilícito e deve ser desentranhado dos autos.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-943710.pdf
 - Ementa oficial:
@@ -9207,7 +9207,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 ## 833. Súmula nº 668 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
 - Súmula aprovada pela Terceira Seção em 18/04/2024. Publicado em 22/04/2024.
-- Crime / Tema: Posse ilegal de arma de fogo
+- Crime / Tema: Armas de fogo (Estatuto do Desarmamento)
 - Resumo: Porte ou posse de arma de uso permitido com numeração raspada não é crime hediondo.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-668.pdf
 - Ementa oficial:
@@ -9291,7 +9291,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 ## 840. Súmula nº 664 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
 - Súmula aprovada pela Terceira Seção em 08/11/2023. Publicado em 13/11/2023.
-- Crime / Tema: Embriaguez ao volante · Crimes de trânsito
+- Crime / Tema: Crimes de trânsito
 - Resumo: Não há consunção entre embriaguez ao volante e direção sem habilitação.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-664.pdf
 - Ementa oficial:
@@ -9602,7 +9602,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 865. RHC nº 147043 / SP (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 31/03/2022.
-- Crime / Tema: Organização criminosa · Lavagem de dinheiro · Tráfico de influência · Excesso de prazo
+- Crime / Tema: Organização criminosa · Lavagem de dinheiro · Crimes contra a Administração Pública · Excesso de prazo
 - Resumo: Levantamento de medidas assecuratórias patrimoniais (bloqueio de bens) mantidas por quase 6 anos, por excesso de prazo na formação da culpa e isonomia com corréu que já obtivera desbloqueio na origem. Julgamento por maioria.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-147043.pdf
 - Ementa oficial:
@@ -9705,7 +9705,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 871. RE nº 1.301.250 / RJ (STF)
 - Decisão colegiada (repercussão geral). Relatora: Min.ª Rosa Weber. Plenário. Publicado em 08/06/2021.
-- Crime / Tema: Quebra de sigilo · Prova digital · Repercussão geral
+- Crime / Tema: Quebra de sigilo · Prova digital · Precedente vinculante (tema repetitivo ou repercussão geral)
 - Resumo: Tema 1.148/STF (repercussão geral reconhecida, mérito pendente). Discute os limites da quebra de sigilo de dados telemáticos contra pessoas indeterminadas: busca reversa no Google de quem pesquisou termos ligados a Marielle Franco nos dias anteriores ao crime. Até 25/9/2025, 5 a 2 pela divergência (Min. Alexandre de Moraes), que admite a medida contra pessoas indeterminadas, mas determináveis, com requisitos. Julgamento não concluído até 8/10/2026.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1301250.pdf
 - Voto da relatora: https://ladirf.github.io/acervo/pdfs/voto-re-1301250.pdf
@@ -9815,7 +9815,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 880. ApCrim nº 1.0702.16.075074-2/001 (TJMG)
 - Decisão colegiada. Relator: Des. Rubens Gabriel Soares. 6ª Câmara Criminal. Publicado em 30/11/2020.
-- Crime / Tema: Coação no curso do processo · Obstrução de justiça · Colaboração premiada
+- Crime / Tema: Crimes contra a administração da justiça · Colaboração premiada
 - Resumo: Não se condena só com base em delação (art. 4º, § 16, III, da Lei 12.850/13); a corroboração exige elementos específicos sobre a conduta de cada réu, não genéricos. Réu absolvido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-apcrim-1-0702-16-075074.pdf
 - Ementa oficial:
@@ -9917,7 +9917,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 888. HC nº 496533 / DF (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 18/06/2019.
-- Crime / Tema: Organização criminosa · Corrupção passiva · Lavagem de dinheiro · Crimes contra o sistema financeiro · Prisão e medidas cautelares
+- Crime / Tema: Organização criminosa · Corrupção passiva · Lavagem de dinheiro · Crimes contra o sistema financeiro e o mercado de capitais · Prisão e medidas cautelares
 - Resumo: Organização criminosa desmontada, diretoria do banco trocada e cinco meses de prisão: os riscos de reiteração seguem presentes, mas diminuídos, e as cautelares do art. 319 do CPP bastam no lugar da preventiva, mesmo para o apontado como líder do grupo. O voto ressalva que a contemporaneidade pode ser relativizada no pertencimento a organização criminosa, salvo evidência em contrário. Ordem concedida.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-496533.pdf
 - Ementa oficial:
@@ -9945,7 +9945,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 890. REsp nº 1795341 / RS (STJ)
 - Decisão colegiada. Relator: Min. Nefi Cordeiro. Sexta Turma. Publicado em 14/05/2019.
-- Crime / Tema: Concussão (CPM) · Quebra de sigilo · Quebra da cadeia de custódia · Acesso da defesa às provas · Prescrição
+- Crime / Tema: Crimes militares · Quebra de sigilo · Quebra da cadeia de custódia · Acesso da defesa às provas · Prescrição
 - Resumo: A defesa tem direito de acessar todos os áudios da interceptação; a seleção dos trechos só pela acusação quebra a cadeia de custódia e viola a paridade de armas (art. 9º da Lei 9.296/96). Prova anulada e prescrição reconhecida.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-1795341.pdf
 - Ementa oficial:
@@ -10104,7 +10104,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 ## 904. AgRg no Inq nº 1093 / DF (STJ)
 - Decisão colegiada. Relatora: Min.ª Nancy Andrighi. Corte Especial. Publicado em 13/09/2017.
 - **Resultado desfavorável à defesa:** Agravo desprovido (vale pela tese)
-- Crime / Tema: Lavagem de dinheiro · Corrupção passiva · Falsidade ideológica · Colaboração premiada
+- Crime / Tema: Lavagem de dinheiro · Corrupção passiva · Crimes de falso · Colaboração premiada
 - Resumo: O delatado não tem legitimidade nem interesse para impugnar o acordo de colaboração, que não atinge terceiros; a colaboração é delatio criminis, não prova. Agravo desprovido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-inq-1093.pdf
 - Ementa oficial:
@@ -10236,7 +10236,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 ## 914. RE nº 603.616 / RO (STF)
 - Decisão colegiada (repercussão geral). Relator: Min. Gilmar Mendes. Plenário. Publicado em 10/05/2016.
 - **Resultado desfavorável à defesa:** Recurso desprovido (vale pela tese)
-- Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio · Repercussão geral
+- Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio · Precedente vinculante (tema repetitivo ou repercussão geral)
 - Resumo: Tema 280/STF — A entrada forçada em domicílio sem mandado judicial só é lícita, mesmo à noite, quando amparada em fundadas razões, justificadas a posteriori, de que há flagrante delito dentro da casa, sob pena de responsabilidade do agente e de nulidade dos atos praticados. A flagrância constatada só depois do ingresso não o justifica. No caso, havia fundadas razões.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-603616.pdf
 - Ementa oficial:
@@ -10339,7 +10339,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 ## 920. Súmula nº 546 (STJ)
 - **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
 - Súmula aprovada pela Terceira Seção em 14/10/2015. Publicado em 19/10/2015.
-- Crime / Tema: Uso de documento falso · Competência
+- Crime / Tema: Crimes de falso · Competência
 - Resumo: Uso de documento falso: competência definida pelo órgão a quem o documento foi apresentado.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-546.pdf
 - Ementa oficial:
@@ -10399,7 +10399,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 ## 926. Súmula nº 527 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
 - Súmula aprovada pela Terceira Seção em 13/05/2015. Publicado em 18/05/2015.
-- Crime / Tema: Medida de segurança
+- Crime / Tema: Execução penal
 - Resumo: Medida de segurança não pode durar mais que o máximo da pena abstrata do delito.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-527.pdf
 - Ementa oficial:
@@ -10429,7 +10429,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 ## 929. Súmula nº 522 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
 - Súmula aprovada pela Terceira Seção em 25/03/2015. Publicado em 06/04/2015.
-- Crime / Tema: Falsa identidade
+- Crime / Tema: Crimes de falso
 - Resumo: Atribuir-se falsa identidade perante a polícia é crime, mesmo em alegada autodefesa.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-522.pdf
 - Ementa oficial:
@@ -10438,7 +10438,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 930. REsp nº 1388440 / ES (STJ)
 - Decisão colegiada. Relator: Min. Nefi Cordeiro. Sexta Turma. Publicado em 17/03/2015.
-- Crime / Tema: Crimes contra as relações de consumo · Prescrição
+- Crime / Tema: Crimes contra a saúde pública e as relações de consumo · Prescrição
 - Resumo: Mutatio libelli: se a denúncia imputa dolo, condenar por culpa exige aditamento do MP (art. 384 do CPP), mesmo com pena menor. Sentença anulada e prescrição reconhecida.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-1388440.pdf
 - Ementa oficial:
@@ -10452,7 +10452,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 931. ApCrim nº 1.0522.13.000319-0/001 (TJMG)
 - Decisão colegiada. Relator: Juiz convocado Amauri Pinto Ferreira; redator do acórdão: Des. Doorgal Andrada. 4ª Câmara Criminal. Publicado em 27/01/2015.
-- Crime / Tema: Posse ilegal de arma de fogo · Acesso da defesa às provas
+- Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Acesso da defesa às provas
 - Resumo: Documentos juntados pela acusação nas contrarrazões, sem vista à defesa, causam nulidade absoluta por cerceamento de defesa. Processo anulado desde a remessa ao Tribunal, para a defesa se manifestar sobre eles. Decisão por maioria, vencido o relator.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-apcrim-1-0522-13-000319.pdf
 - Ementa oficial:
@@ -10476,7 +10476,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 ## 933. Súmula Vinculante nº 36 (STF)
 - **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
 - Súmula vinculante aprovada pelo Plenário em 16/10/2014. Publicado em 24/10/2014.
-- Crime / Tema: Competência · Uso de documento falso
+- Crime / Tema: Competência · Crimes de falso
 - Resumo: Falsificação e uso de CIR ou CHA da Marinha por civil são da Justiça Federal comum.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-sv-36.pdf
 - Ementa oficial:
@@ -10496,7 +10496,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 ## 935. Súmula nº 513 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
 - Súmula aprovada pela Terceira Seção em 11/06/2014. Publicado em 16/06/2014.
-- Crime / Tema: Posse ilegal de arma de fogo
+- Crime / Tema: Armas de fogo (Estatuto do Desarmamento)
 - Resumo: A abolitio criminis temporária do Estatuto alcança a posse de arma com numeração raspada, até 23/10/2005.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-513.pdf
 - Ementa oficial:
@@ -10849,7 +10849,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 ## 970. Súmula nº 200 (STJ)
 - **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
 - Súmula aprovada pela Terceira Seção em 22/10/1997. Publicado em 29/10/1997.
-- Crime / Tema: Uso de documento falso · Competência
+- Crime / Tema: Crimes de falso · Competência
 - Resumo: Uso de passaporte falso: competente o juízo federal do lugar da consumação.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-200.pdf
 - Ementa oficial:
@@ -10899,7 +10899,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 ## 975. Súmula nº 165 (STJ)
 - **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
 - Súmula aprovada pela Terceira Seção em 14/08/1996. Publicado em 23/08/1996.
-- Crime / Tema: Competência · Falso testemunho
+- Crime / Tema: Competência · Crimes contra a administração da justiça
 - Resumo: Falso testemunho em processo trabalhista é da Justiça Federal.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-165.pdf
 - Ementa oficial:
@@ -10909,7 +10909,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 ## 976. Súmula nº 151 (STJ)
 - **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
 - Súmula aprovada pela Terceira Seção em 14/02/1996. Publicado em 26/02/1996.
-- Crime / Tema: Contrabando · Descaminho · Competência
+- Crime / Tema: Contrabando e descaminho · Competência
 - Resumo: Contrabando ou descaminho: competência pela prevenção do juízo federal do lugar da apreensão.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-151.pdf
 - Ementa oficial:
@@ -10969,7 +10969,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 ## 982. Súmula nº 104 (STJ)
 - **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
 - Súmula aprovada pela Terceira Seção em 19/05/1994. Publicado em 26/05/1994.
-- Crime / Tema: Uso de documento falso · Competência
+- Crime / Tema: Crimes de falso · Competência
 - Resumo: Falsificação e uso de documento falso de escola particular são da Justiça Estadual.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-104.pdf
 - Ementa oficial:
@@ -11039,7 +11039,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 ## 989. Súmula nº 62 (STJ)
 - **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
 - Súmula aprovada pela Terceira Seção em 19/11/1992. Publicado em 26/11/1992.
-- Crime / Tema: Competência · Falsificação de documento público
+- Crime / Tema: Competência · Crimes de falso
 - Resumo: Falsa anotação em CTPS atribuída a empresa privada é crime da Justiça Estadual.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-62.pdf
 - Ementa oficial:
@@ -11059,7 +11059,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 ## 991. Súmula nº 51 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
 - Súmula aprovada pela Terceira Seção em 17/09/1992. Publicado em 24/09/1992.
-- Crime / Tema: Jogo do bicho
+- Crime / Tema: Contravenções penais
 - Resumo: No jogo do bicho, a punição do intermediador independe de identificar apostador ou banqueiro.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-51.pdf
 - Ementa oficial:
@@ -11119,7 +11119,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 ## 997. Súmula nº 17 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
 - Súmula aprovada pela Terceira Seção em 20/11/1990. Publicado em 28/11/1990.
-- Crime / Tema: Estelionato · Uso de documento falso
+- Crime / Tema: Estelionato · Crimes de falso
 - Resumo: Falso que se exaure no estelionato, sem mais potencialidade lesiva, é por ele absorvido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-17.pdf
 - Ementa oficial:

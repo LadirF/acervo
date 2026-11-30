@@ -44,7 +44,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 
 ## 83. REsp nº 2268392 / AM (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Uso de documento falso
+- Crime / Tema: Crimes de falso
 - Resumo: Por maioria, é materialmente atípico usar certificado de ensino médio falso para curso de vigilante, pois a lei exige só a 4ª série do ensino fundamental e o documento não tem potencialidade lesiva à fé pública (arts. 304 e 297 do CP); recurso do MP desprovido e absolvição sumária mantida.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2268392.pdf
 - Ementa oficial:

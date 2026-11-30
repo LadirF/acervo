@@ -29,13 +29,13 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 
 ## 343. AREsp nº 3101127 / DF (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Tortura · Reconhecimento de pessoa
+- Crime / Tema: Abuso de autoridade e tortura · Reconhecimento de pessoa
 - Resumo: A inobservância do art. 226 do CPP invalida o reconhecimento como prova da autoria (Tema 1.258/STJ); cassada a condenação do recorrente, para o Tribunal reexaminar se há prova independente.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3101127.pdf
 
 ## 344. REsp nº 2236562 / RS (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Tráfico de drogas · Porte ilegal de arma de fogo · Fundada suspeita · Busca e apreensão
+- Crime / Tema: Tráfico de drogas · Armas de fogo (Estatuto do Desarmamento) · Fundada suspeita · Busca e apreensão
 - Resumo: Infração administrativa de trânsito, sem comportamento suspeito prévio, não constitui fundada suspeita para busca pessoal e veicular (arts. 240, § 2º, e 244 do CPP); mantida a absolvição.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2236562.pdf
 - Ementa oficial:

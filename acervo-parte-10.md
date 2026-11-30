@@ -81,7 +81,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 
 ## 98. AgRg no REsp nº 2262216 / PE (STJ)
 - Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Porte ilegal de arma de fogo · Inépcia da denúncia
+- Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Inépcia da denúncia
 - Resumo: A denúncia por porte ou transporte de arma (art. 14 da Lei 10.826/2003, norma penal em branco) deve apontar a norma complementar violada (art. 41 do CPP), e a condição de CAC do réu não supre a omissão; inépcia reconhecida e processo anulado desde a denúncia, ressalvada nova denúncia.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2262216.pdf
 

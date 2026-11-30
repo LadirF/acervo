@@ -56,7 +56,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 
 ## 307. AREsp nº 3291314 / ES (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
-- Crime / Tema: Tráfico de drogas · Posse ilegal de arma de fogo · Dosimetria · Tráfico privilegiado
+- Crime / Tema: Tráfico de drogas · Armas de fogo (Estatuto do Desarmamento) · Dosimetria · Tráfico privilegiado
 - Resumo: Reconhecida a majorante do art. 40, IV, da Lei 11.343/2006, a condenação autônoma pela mesma arma (art. 16, § 1º, I, da Lei 10.826/2003) é indevida (Tema 1.259/STJ), e o tráfico privilegiado sem elementos concretos vai à fração de 2/3; REsp não conhecido, ordem concedida de ofício e pena reduzida.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3291314.pdf
 
@@ -93,7 +93,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 
 ## 310. AgRg no HC nº 957032 / PE (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 19/11/2026.
-- Crime / Tema: Organização criminosa · Tráfico de drogas · Lavagem de dinheiro · Posse ilegal de arma de fogo · Busca e apreensão
+- Crime / Tema: Organização criminosa · Tráfico de drogas · Lavagem de dinheiro · Armas de fogo (Estatuto do Desarmamento) · Busca e apreensão
 - Resumo: A busca e apreensão exige indícios de autoria, fundadas razões e necessidade concreta; despacho genérico que não adota fundamentos por remissão é inválido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-957032.pdf
 - Ementa oficial:

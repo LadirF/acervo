@@ -128,7 +128,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 
 ## 8. REsp nº 2283678 / MG (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 27/11/2026.
-- Crime / Tema: Dano qualificado
+- Crime / Tema: Dano
 - Resumo: Dano qualificado (art. 163, parágrafo único, III, do CP) exige dolo específico; dano praticado só para fugir não configura o crime; absolvição.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2283678.pdf
 - Ementa oficial:

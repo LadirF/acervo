@@ -92,7 +92,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 
 ## 425. AgRg no HC nº 1086133 / SP (STJ)
 - Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 17/11/2026.
-- Crime / Tema: Roubo · Exercício arbitrário das próprias razões
+- Crime / Tema: Roubo · Crimes contra a administração da justiça
 - Resumo: Sem a intenção de ter a coisa para si (animus rem sibi habendi), tomar com violência bem que o agente julga ser seu é exercício arbitrário das próprias razões (art. 345 do CP), não roubo. Agravo desprovido, mas desclassificação concedida por HC de ofício, com remessa para refazer a pena.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1086133.pdf
 - Ementa oficial:
@@ -126,7 +126,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 
 ## 429. REsp nº 2090913 / RN (STJ)
 - Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 16/11/2026.
-- Crime / Tema: Crimes de responsabilidade de prefeito
+- Crime / Tema: Crimes contra a Administração Pública
 - Resumo: Os crimes do art. 1º, IV e V, do Decreto-Lei 201/1967 exigem dolo específico; reconhecido só o dolo genérico na origem, o ex-prefeito é absolvido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2090913.pdf
 

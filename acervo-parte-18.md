@@ -52,7 +52,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 
 ## 178. RHC nº 235783 / MT (STJ)
 - Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Organização criminosa · Falsidade ideológica · Crimes contra a ordem tributária · Prisão e medidas cautelares
+- Crime / Tema: Organização criminosa · Crimes de falso · Crimes contra a ordem tributária · Prisão e medidas cautelares
 - Resumo: A prisão mantida só pelo não pagamento de fiança é desproporcional quando outras cautelares do art. 319 bastam; recurso provido para aguardar em liberdade, sem pagamento prévio da fiança.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-235783.pdf
 
@@ -64,6 +64,6 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 
 ## 180. RHC nº 253163 / MG (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Ameaça · Falsa identidade · Vias de fato · Violência doméstica · Prisão e medidas cautelares
+- Crime / Tema: Ameaça · Crimes de falso · Contravenções penais · Violência doméstica · Prisão e medidas cautelares
 - Resumo: Em crimes de pena máxima somada até 4 anos, a preventiva do art. 313, III, do CPP, em regra, exige descumprimento prévio de medida protetiva; prisão revogada, com cautelares e medidas protetivas.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-253163.pdf

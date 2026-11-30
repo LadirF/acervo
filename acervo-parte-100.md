@@ -11,7 +11,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 ## 991. Súmula nº 51 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
 - Súmula aprovada pela Terceira Seção em 17/09/1992. Publicado em 24/09/1992.
-- Crime / Tema: Jogo do bicho
+- Crime / Tema: Contravenções penais
 - Resumo: No jogo do bicho, a punição do intermediador independe de identificar apostador ou banqueiro.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-51.pdf
 - Ementa oficial:
@@ -71,7 +71,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 ## 997. Súmula nº 17 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
 - Súmula aprovada pela Terceira Seção em 20/11/1990. Publicado em 28/11/1990.
-- Crime / Tema: Estelionato · Uso de documento falso
+- Crime / Tema: Estelionato · Crimes de falso
 - Resumo: Falso que se exaure no estelionato, sem mais potencialidade lesiva, é por ele absorvido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-17.pdf
 - Ementa oficial:

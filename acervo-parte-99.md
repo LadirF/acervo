@@ -21,7 +21,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 ## 982. Súmula nº 104 (STJ)
 - **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
 - Súmula aprovada pela Terceira Seção em 19/05/1994. Publicado em 26/05/1994.
-- Crime / Tema: Uso de documento falso · Competência
+- Crime / Tema: Crimes de falso · Competência
 - Resumo: Falsificação e uso de documento falso de escola particular são da Justiça Estadual.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-104.pdf
 - Ementa oficial:
@@ -91,7 +91,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 ## 989. Súmula nº 62 (STJ)
 - **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
 - Súmula aprovada pela Terceira Seção em 19/11/1992. Publicado em 26/11/1992.
-- Crime / Tema: Competência · Falsificação de documento público
+- Crime / Tema: Competência · Crimes de falso
 - Resumo: Falsa anotação em CTPS atribuída a empresa privada é crime da Justiça Estadual.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-62.pdf
 - Ementa oficial:

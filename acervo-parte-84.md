@@ -38,7 +38,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 ## 833. Súmula nº 668 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
 - Súmula aprovada pela Terceira Seção em 18/04/2024. Publicado em 22/04/2024.
-- Crime / Tema: Posse ilegal de arma de fogo
+- Crime / Tema: Armas de fogo (Estatuto do Desarmamento)
 - Resumo: Porte ou posse de arma de uso permitido com numeração raspada não é crime hediondo.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-668.pdf
 - Ementa oficial:
@@ -122,7 +122,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 ## 840. Súmula nº 664 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
 - Súmula aprovada pela Terceira Seção em 08/11/2023. Publicado em 13/11/2023.
-- Crime / Tema: Embriaguez ao volante · Crimes de trânsito
+- Crime / Tema: Crimes de trânsito
 - Resumo: Não há consunção entre embriaguez ao volante e direção sem habilitação.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-664.pdf
 - Ementa oficial:

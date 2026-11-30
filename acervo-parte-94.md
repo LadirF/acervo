@@ -10,7 +10,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 
 ## 931. ApCrim nº 1.0522.13.000319-0/001 (TJMG)
 - Decisão colegiada. Relator: Juiz convocado Amauri Pinto Ferreira; redator do acórdão: Des. Doorgal Andrada. 4ª Câmara Criminal. Publicado em 27/01/2015.
-- Crime / Tema: Posse ilegal de arma de fogo · Acesso da defesa às provas
+- Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Acesso da defesa às provas
 - Resumo: Documentos juntados pela acusação nas contrarrazões, sem vista à defesa, causam nulidade absoluta por cerceamento de defesa. Processo anulado desde a remessa ao Tribunal, para a defesa se manifestar sobre eles. Decisão por maioria, vencido o relator.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-apcrim-1-0522-13-000319.pdf
 - Ementa oficial:
@@ -34,7 +34,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 ## 933. Súmula Vinculante nº 36 (STF)
 - **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
 - Súmula vinculante aprovada pelo Plenário em 16/10/2014. Publicado em 24/10/2014.
-- Crime / Tema: Competência · Uso de documento falso
+- Crime / Tema: Competência · Crimes de falso
 - Resumo: Falsificação e uso de CIR ou CHA da Marinha por civil são da Justiça Federal comum.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-sv-36.pdf
 - Ementa oficial:
@@ -54,7 +54,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 ## 935. Súmula nº 513 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
 - Súmula aprovada pela Terceira Seção em 11/06/2014. Publicado em 16/06/2014.
-- Crime / Tema: Posse ilegal de arma de fogo
+- Crime / Tema: Armas de fogo (Estatuto do Desarmamento)
 - Resumo: A abolitio criminis temporária do Estatuto alcança a posse de arma com numeração raspada, até 23/10/2005.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-513.pdf
 - Ementa oficial:

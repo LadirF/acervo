@@ -61,7 +61,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 ## 926. Súmula nº 527 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
 - Súmula aprovada pela Terceira Seção em 13/05/2015. Publicado em 18/05/2015.
-- Crime / Tema: Medida de segurança
+- Crime / Tema: Execução penal
 - Resumo: Medida de segurança não pode durar mais que o máximo da pena abstrata do delito.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-527.pdf
 - Ementa oficial:
@@ -91,7 +91,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 ## 929. Súmula nº 522 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
 - Súmula aprovada pela Terceira Seção em 25/03/2015. Publicado em 06/04/2015.
-- Crime / Tema: Falsa identidade
+- Crime / Tema: Crimes de falso
 - Resumo: Atribuir-se falsa identidade perante a polícia é crime, mesmo em alegada autodefesa.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-522.pdf
 - Ementa oficial:
@@ -100,7 +100,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 
 ## 930. REsp nº 1388440 / ES (STJ)
 - Decisão colegiada. Relator: Min. Nefi Cordeiro. Sexta Turma. Publicado em 17/03/2015.
-- Crime / Tema: Crimes contra as relações de consumo · Prescrição
+- Crime / Tema: Crimes contra a saúde pública e as relações de consumo · Prescrição
 - Resumo: Mutatio libelli: se a denúncia imputa dolo, condenar por culpa exige aditamento do MP (art. 384 do CPP), mesmo com pena menor. Sentença anulada e prescrição reconhecida.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-1388440.pdf
 - Ementa oficial:
