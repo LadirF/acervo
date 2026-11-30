@@ -1,10 +1,10 @@
 # Acervo de Jurisprudência — Cury Advogados (versão em texto para ferramentas de IA)
 
-Decisões catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 841 decisões, da mais recente para a mais antiga (por data de publicação).
+Decisões catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 954 decisões, da mais recente para a mais antiga (por data de publicação).
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
-Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não é texto oficial). **Ementa oficial** = texto do tribunal, seguido da referência no padrão do STJ (pronta para citar). Decisões monocráticas não têm ementa oficial. **Resultado desfavorável à defesa** = pedido da defesa rejeitado por inteiro; a decisão está no acervo pela tese. **Verificar antes de citar** = a decisão consta do acervo só pela tese indicada; há ressalva a conferir.
+Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não é texto oficial). **Ementa oficial** = texto do tribunal, seguido da referência no padrão do STJ (pronta para citar). Decisões monocráticas não têm ementa oficial. **Resultado desfavorável à defesa** = pedido da defesa rejeitado por inteiro; a decisão está no acervo pela tese. **Verificar antes de citar** = a decisão consta do acervo só pela tese indicada; há ressalva a conferir. **Súmulas** (STJ e vinculantes do STF) trazem sempre a **Posição**: **FAVORÁVEL à defesa**, **NEUTRA** (regra de competência ou procedimento, não é tese defensiva) ou **CONTRÁRIA à defesa** (está no acervo para ser conhecida e enfrentada; NUNCA é fundamento a favor da defesa).
 
 ## Como usar este acervo para analisar um caso (instruções para a IA)
 
@@ -16,21 +16,23 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 4. **Leia o inteiro teor das que corroboram fortemente.** Ementa e resumo mostram só parte do que o tribunal decidiu; ficar neles limita o que o acervo pode oferecer. Por isso, para as decisões filtradas na etapa anterior — e só para elas, porque ler todos os inteiros teores seria inviável —, abra o PDF (link "PDF" na parte correspondente) e leia o inteiro teor: relatório, voto do relator, votos-vista e vencidos, precedentes citados. Procure **tudo o que corrobore o caso concreto**: fundamentos que não entraram na ementa, fatos semelhantes, critérios usados pelo tribunal, precedentes citados que reforcem a tese — e também as ressalvas e distinções que possam enfraquecê-la. Os PDFs são o inteiro teor completo (nos acórdãos longos do STF, a ementa e o acórdão ficam nas primeiras páginas e os votos vêm depois). Se não conseguir abrir um PDF, diga isso e conclua com base na ementa.
 5. **Compare e classifique.** Para cada decisão selecionada, aponte as semelhanças e as diferenças relevantes de fato e de direito (possível distinguishing) e classifique a compatibilidade como **alta**, **média** ou **baixa**.
 6. **Pondere o peso de cada precedente.** Tema repetitivo, repercussão geral e súmula pesam mais; decisão colegiada pesa mais que monocrática, e sentença de 1º grau pesa menos que qualquer decisão de tribunal; observe o tribunal, a turma e a data (entendimentos mudam). **Resultado desfavorável à defesa** significa que o pedido foi negado no caso — a tese pode ser útil, mas avise. **Verificar antes de citar** significa que a decisão consta do acervo só pela tese: use-a apenas para isso, reproduza a ressalva ao usuário e confira o inteiro teor antes de recomendar a citação. Trecho marcado "V.V." é voto vencido, não o entendimento do tribunal.
+   **Súmulas — leia a Posição antes de usar.** Cada súmula traz a Posição: **FAVORÁVEL à defesa**, **NEUTRA** ou **CONTRÁRIA à defesa**. Súmula **CONTRÁRIA à defesa** (etiqueta "Súmula contrária à defesa") nunca pode ser apresentada, resumida ou insinuada como apoio à tese da defesa, nem entrar na lista de decisões compatíveis (item 7b): ela vai só no item 7c, como obstáculo a enfrentar, com a distinção ou a superação possível. Súmula **NEUTRA** só serve para a questão que regula (competência, procedimento) e não é argumento de mérito a favor da defesa. Não deduza a posição pelo texto do enunciado nem pelo tema: use a Posição informada. Na dúvida, trate como contrária e avise.
 7. **Responda nesta ordem:** (a) síntese do caso e da questão jurídica; (b) decisões mais compatíveis, da mais para a menos compatível, cada uma com número no acervo, referência para citação (copiada da ementa, sem alterar), tese aplicável, por que se encaixa, os trechos do inteiro teor que corroboram o caso (entre aspas, com a página do PDF e indicando de quem é o voto), ressalvas e link do PDF; (c) decisões do acervo que contrariam a tese da defesa e precisam ser enfrentadas, se houver; (d) se nada for compatível, diga isso claramente.
 8. **Limites.** Cite apenas o que está no acervo — não invente julgados, números, datas ou trechos. Se acrescentar conhecimento próprio, separe e avise que não foi conferido. O acervo é uma seleção do escritório, não uma pesquisa exaustiva; o Resumo é redação do acervo, não texto oficial; recomende conferir a vigência do entendimento nos portais do STJ/STF antes de usar numa peça.
 
 ## Onde estão o índice e as ementas
 
 **Índice** (todas as decisões com tipo de decisão, data, relator, crime / tema e resumo, divididas por tribunal; numeração única). Leia **todos** os arquivos abaixo para a triagem:
-- Índice STJ e STF (1 de 9) (100 decisões): https://ladirf.github.io/acervo/acervo-indice-stj-stf.md
-- Índice STJ e STF (2 de 9) (100 decisões): https://ladirf.github.io/acervo/acervo-indice-stj-stf-2.md
-- Índice STJ e STF (3 de 9) (100 decisões): https://ladirf.github.io/acervo/acervo-indice-stj-stf-3.md
-- Índice STJ e STF (4 de 9) (100 decisões): https://ladirf.github.io/acervo/acervo-indice-stj-stf-4.md
-- Índice STJ e STF (5 de 9) (100 decisões): https://ladirf.github.io/acervo/acervo-indice-stj-stf-5.md
-- Índice STJ e STF (6 de 9) (100 decisões): https://ladirf.github.io/acervo/acervo-indice-stj-stf-6.md
-- Índice STJ e STF (7 de 9) (100 decisões): https://ladirf.github.io/acervo/acervo-indice-stj-stf-7.md
-- Índice STJ e STF (8 de 9) (100 decisões): https://ladirf.github.io/acervo/acervo-indice-stj-stf-8.md
-- Índice STJ e STF (9 de 9) (20 decisões): https://ladirf.github.io/acervo/acervo-indice-stj-stf-9.md
+- Índice STJ e STF (1 de 10) (100 decisões): https://ladirf.github.io/acervo/acervo-indice-stj-stf.md
+- Índice STJ e STF (2 de 10) (100 decisões): https://ladirf.github.io/acervo/acervo-indice-stj-stf-2.md
+- Índice STJ e STF (3 de 10) (100 decisões): https://ladirf.github.io/acervo/acervo-indice-stj-stf-3.md
+- Índice STJ e STF (4 de 10) (100 decisões): https://ladirf.github.io/acervo/acervo-indice-stj-stf-4.md
+- Índice STJ e STF (5 de 10) (100 decisões): https://ladirf.github.io/acervo/acervo-indice-stj-stf-5.md
+- Índice STJ e STF (6 de 10) (100 decisões): https://ladirf.github.io/acervo/acervo-indice-stj-stf-6.md
+- Índice STJ e STF (7 de 10) (100 decisões): https://ladirf.github.io/acervo/acervo-indice-stj-stf-7.md
+- Índice STJ e STF (8 de 10) (100 decisões): https://ladirf.github.io/acervo/acervo-indice-stj-stf-8.md
+- Índice STJ e STF (9 de 10) (100 decisões): https://ladirf.github.io/acervo/acervo-indice-stj-stf-9.md
+- Índice STJ e STF (10 de 10) (33 decisões): https://ladirf.github.io/acervo/acervo-indice-stj-stf-10.md
 - Índice TRFs e tribunais estaduais (21 decisões): https://ladirf.github.io/acervo/acervo-indice-tribunais.md
 
 **Partes** (ementas oficiais, referências e links de PDF; 10 decisões cada, na mesma numeração do índice):
@@ -118,6 +120,17 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 - Parte 82: decisões 811 a 820 — https://ladirf.github.io/acervo/acervo-parte-82.md
 - Parte 83: decisões 821 a 830 — https://ladirf.github.io/acervo/acervo-parte-83.md
 - Parte 84: decisões 831 a 840 — https://ladirf.github.io/acervo/acervo-parte-84.md
-- Parte 85: decisão 841 — https://ladirf.github.io/acervo/acervo-parte-85.md
+- Parte 85: decisões 841 a 850 — https://ladirf.github.io/acervo/acervo-parte-85.md
+- Parte 86: decisões 851 a 860 — https://ladirf.github.io/acervo/acervo-parte-86.md
+- Parte 87: decisões 861 a 870 — https://ladirf.github.io/acervo/acervo-parte-87.md
+- Parte 88: decisões 871 a 880 — https://ladirf.github.io/acervo/acervo-parte-88.md
+- Parte 89: decisões 881 a 890 — https://ladirf.github.io/acervo/acervo-parte-89.md
+- Parte 90: decisões 891 a 900 — https://ladirf.github.io/acervo/acervo-parte-90.md
+- Parte 91: decisões 901 a 910 — https://ladirf.github.io/acervo/acervo-parte-91.md
+- Parte 92: decisões 911 a 920 — https://ladirf.github.io/acervo/acervo-parte-92.md
+- Parte 93: decisões 921 a 930 — https://ladirf.github.io/acervo/acervo-parte-93.md
+- Parte 94: decisões 931 a 940 — https://ladirf.github.io/acervo/acervo-parte-94.md
+- Parte 95: decisões 941 a 950 — https://ladirf.github.io/acervo/acervo-parte-95.md
+- Parte 96: decisões 951 a 954 — https://ladirf.github.io/acervo/acervo-parte-96.md
 
 Tudo num arquivo só (para enviar a um projeto): https://ladirf.github.io/acervo/acervo-completo.md
