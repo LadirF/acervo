@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados (versão em texto para ferramentas de IA)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 840 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 884 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -32,7 +32,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 - Índice STJ e STF (7 de 10) (100 itens): https://ladirf.github.io/acervo/acervo-indice-stj-stf-7.md
 - Índice STJ e STF (8 de 10) (100 itens): https://ladirf.github.io/acervo/acervo-indice-stj-stf-8.md
 - Índice STJ e STF (9 de 10) (100 itens): https://ladirf.github.io/acervo/acervo-indice-stj-stf-9.md
-- Índice STJ e STF (10 de 10) (33 itens): https://ladirf.github.io/acervo/acervo-indice-stj-stf-10.md
+- Índice STJ e STF (10 de 10) (77 itens): https://ladirf.github.io/acervo/acervo-indice-stj-stf-10.md
 - Índice TRFs e tribunais estaduais (21 itens): https://ladirf.github.io/acervo/acervo-indice-tribunais.md
 
 **Partes** (ementas oficiais, referências e links de PDF; 10 decisões cada, na mesma numeração do índice):
@@ -131,6 +131,10 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 - Parte 93: decisões 921 a 930 — https://ladirf.github.io/acervo/acervo-parte-93.md
 - Parte 94: decisões 931 a 940 — https://ladirf.github.io/acervo/acervo-parte-94.md
 - Parte 95: decisões 941 a 950 — https://ladirf.github.io/acervo/acervo-parte-95.md
-- Parte 96: decisões 951 a 954 — https://ladirf.github.io/acervo/acervo-parte-96.md
+- Parte 96: decisões 951 a 960 — https://ladirf.github.io/acervo/acervo-parte-96.md
+- Parte 97: decisões 961 a 970 — https://ladirf.github.io/acervo/acervo-parte-97.md
+- Parte 98: decisões 971 a 980 — https://ladirf.github.io/acervo/acervo-parte-98.md
+- Parte 99: decisões 981 a 990 — https://ladirf.github.io/acervo/acervo-parte-99.md
+- Parte 100: decisões 991 a 998 — https://ladirf.github.io/acervo/acervo-parte-100.md
 
 Tudo num arquivo só (para enviar a um projeto): https://ladirf.github.io/acervo/acervo-completo.md

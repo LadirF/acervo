@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 3 de 96 (decisões 21 a 30)
+# Acervo de Jurisprudência — Cury Advogados — parte 3 de 100 (decisões 21 a 30)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 840 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 884 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,203 +8,142 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 21. AgRg no AREsp nº 3243251 / PA (STJ)
-- Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Tráfico de drogas · Fundada suspeita · Busca e apreensão
-- Resumo: A busca pessoal fundada só em nervosismo e em local conhecido pelo tráfico carece de fundada suspeita (art. 244 do CPP) e gera prova ilícita; agravo do MP desprovido (Súmulas 7 e 83/STJ), mantida a absolvição.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3243251.pdf
-- Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. RECURSO DA ACUSAÇÃO. TRÁFICO DE DROGAS. ABSOLVIÇÃO NA ORIGEM. BUSCA PESSOAL. AUSÊNCIA DE FUNDADA SUSPEITA. NERVOSISMO E LOCAL DE TRÁFICO. PROVAS ILÍCITAS. SÚMULAS 7 E 83/STJ. AGRAVO REGIMENTAL DESPROVIDO.
-  > I. CASO EM EXAME
-  > 1. Agravo regimental interposto pelo órgão acusador contra decisão que conheceu do agravo para não conhecer do recurso especial, mantendo acórdão que reconheceu a ilicitude da prova obtida mediante busca pessoal por ausência de fundada suspeita e absolveu o réu.
-  > II. QUESTÃO EM DISCUSSÃO
-  > 2. Há duas questões em discussão: (i) saber se busca pessoal realizada com base em nervosismo do abordado e na localização em área de tráfico de drogas configura fundada suspeita apta a legitimar a prova, nos termos do art. 244 do CPP; e (ii) saber se o acolhimento da pretensão recursal demandaria reexame do conjunto fático-probatório, atraindo os óbices das Súmulas 7 e 83/STJ e prejudicando o conhecimento pela alínea “c”.
-  > III. RAZÕES DE DECIDIR
-  > 5. A fundada suspeita exigida pelo art. 244 do CPP deve apoiar-se em elementos objetivos e concretos; o mero nervosismo do abordado e a circunstância de o local ser conhecido pelo tráfico não bastam para legitimar a revista pessoal.
-  > 6. A prova obtida por revista pessoal sem fundada suspeita é ilícita e contamina as provas dela derivadas (art. 157, § 1º, do CPP), impondo a absolvição na ausência de elementos independentes suficientes (art. 386, VII, do CPP).
-  > 7. O acórdão de origem está em consonância com a jurisprudência desta Corte Superior, incidindo a Súmula 83/STJ e afastando o conhecimento do recurso especial.
-  > 8. A pretensão de validar a abordagem demanda reexame de fatos e provas, providência vedada em recurso especial pela Súmula 7/STJ, o que também prejudica o conhecimento pela alínea “c”.
-  > IV. DISPOSITIVO
-  > 9. Agravo regimental desprovido.
-  > (AgRg no AREsp n. 3.243.251/PA, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
+## 21. Rcl nº 101.907 / MS (STF)
+- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 26/11/2026.
+- Crime / Tema: Ameaça
+- Resumo: Ameaça (art. 147 do CP) exige promessa séria e objetivamente idônea de mal injusto e grave; fala exaltada em entrevista de rádio, em meio a disputa política, é materialmente atípica; reclamação não prospera, mas HC concedido de ofício para absolver (art. 386, III, do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-101907.pdf
 
-## 22. EDcl no AgRg no REsp nº 2247536 / AL (STJ)
-- Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Porte ilegal de munição · Fundada suspeita · Busca e apreensão
-- Resumo: Referências genéricas a nervosismo, comportamento anormal ou atitude suspeita não legitimam a busca pessoal (CPP, arts. 240, § 2º, e 244) e contaminam as provas derivadas; embargos do MP rejeitados, mantida a absolvição.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2247536.pdf
-- Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. EMBARGOS DE DECLARAÇÃO NO AGRAVO REGIMENTAL NO RECURSO ESPECIAL. BUSCA PESSOAL SEM FUNDADA SUSPEITA. PROVAS ILÍCITAS POR DERIVAÇÃO. PREQUESTIONAMENTO. MATÉRIA CONSTITUCIONAL. IMPOSSIBILIDADE. EMBARGOS REJEITADOS.
-  > I. Caso em exame
-  > 1. Embargos de declaração opostos contra acórdão que negou provimento ao agravo regimental interposto em recurso especial provido para reconhecer a nulidade da busca pessoal e das provas dela derivadas, com consequente absolvição pelo art. 14 da Lei n. 10.826/2003.
-  > II. Questão em discussão
-  > 2. As questões em discussão consistem em: (i) saber se o acórdão embargado padece de ambiguidade, obscuridade, contradição, omissão ou erro material (CPP, art. 619), de modo a justificar o acolhimento dos embargos de declaração; (ii) saber se a busca pessoal foi legitimada por fundada suspeita baseada em elementos objetivos e verificáveis (CPP, arts. 240, § 2º, e 244), ou se se trata de diligência amparada apenas em impressões subjetivas e (iii) saber se é possível o prequestionamento de matéria constitucional em sede de recurso especial e de seus consectários, sem usurpar a competência do Supremo Tribunal Federal (CF/1988, art. 102, III).
-  > III. Razões de decidir
-  > 3. Ausência de vícios do art. 619 do CPP. O acórdão embargado enfrentou de forma suficiente as questões pertinentes, inexistindo ambiguidade, obscuridade, contradição, omissão ou erro material. Os embargos de declaração não se prestam à rediscussão do mérito.
-  > 4. O julgador não está obrigado a enfrentar exaustivamente todas as teses quando já encontrado fundamento suficiente para decidir, não se configurando omissão.
-  > 5. A revista pessoal sem mandado exige fundada suspeita baseada em dados objetivos e verificáveis (CPP, arts. 240, § 2º, e 244). Referências genéricas a “nervosismo”, “comportamento anormal” ou “atitude suspeita” não legitimam a medida, por ausência de indicação concreta de posse de arma proibida ou de objetos que constituam corpo de delito.
-  > 6. Reconhecida a ilegalidade da busca pessoal, os elementos obtidos e suas derivadas devem ser afastados, nos termos do art. 157, caput e § 1º, do CPP, permanecendo a absolvição.
-  > 7. É inviável, em recurso especial ou em seus consectários, o exame ou o prequestionamento de dispositivos constitucionais, sob pena de usurpação da competência do Supremo Tribunal Federal (CF/1988, art. 102, III).
-  > IV. Dispositivo
-  > 8. Resultado do Julgamento: Embargos de declaração rejeitados.
-  > (EDcl no AgRg no REsp n. 2.247.536/AL, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
+## 22. Rcl nº 102.661 / SP (STF)
+- Decisão monocrática. Relator: Min. Dias Toffoli. Segunda Turma. Publicado em 26/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: Exame criminológico para a progressão exige elementos concretos (SV 26); fundamentação genérica o torna insubsistente: decisão cassada para o juízo da execução decidir de novo, sem exame da retroatividade da Lei 14.843/2024.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-102661.pdf
 
-## 23. AgRg no AREsp nº 3370491 / SP (STJ)
-- Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 24/11/2026.
+## 23. HC nº 279.853 / PR (STF)
+- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 26/11/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
-- Resumo: Primariedade, bons antecedentes, ausência de elementos autônomos de habitualidade e pequena quantidade afastam a dedicação criminosa e autorizam o tráfico privilegiado em 2/3 (art. 33, § 4º, da Lei 11.343/2006); agravo da defesa improvido (Súmula 182/STJ), mas ordem de ofício: 1 ano e 8 meses, regime aberto e substituição.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3370491.pdf
-- Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. AUSÊNCIA DE IMPUGNAÇÃO ESPECÍFICA. SÚMULA 182/STJ. ÓBICES DAS SÚMULAS 7/STJ E 283/STF. TRÁFICO DE DROGAS. ART. 33, § 4º, LEI 11.343/2006. REDUTOR EM 2/3. REGIME INICIAL ABERTO. SUBSTITUIÇÃO DA PENA. AGRAVO REGIMENTAL IMPROVIDO; ORDEM CONCEDIDA DE OFÍCIO.
-  > I. Caso em exame
-  > 1. Agravo regimental interposto contra decisão da Presidência que não conheceu do agravo em recurso especial por ausência de impugnação específica dos fundamentos de inadmissibilidade, consistentes na incidência da Súmula 7/STJ, na ausência de prequestionamento e na Súmula 283/STF.
-  > 2. A parte agravante afirma ter impugnado diretamente a incidência da Súmula 7/STJ e sustenta que o recurso especial versa apenas sobre questões de direito, sem necessidade de reexame de provas.
-  > 3. O Ministério Público Federal pugna pela concessão de ordem de habeas corpus de ofício para reconhecer a causa de diminuição do art. 33, § 4º, da Lei 11.343/2006 na fração de 2/3, fixar o regime inicial aberto e substituir a pena privativa de liberdade por restritivas de direitos.
-  > 4. O Tribunal de origem afastou o tráfico privilegiado sob o fundamento de habitualidade na prática do tráfico.
-  > II. Questão em discussão
-  > 5. Há duas questões em discussão: (i) saber se a impugnação apresentada enfrenta adequadamente os óbices fundados nas Súmulas 7/STJ e 283/STF e na ausência de prequestionamento; e (ii) saber se, à luz do art. 33, § 4º, da Lei 11.343/2006, estão presentes os requisitos para o reconhecimento, de ofício, da causa especial de diminuição na fração máxima, com consequente fixação de regime inicial aberto e substituição da pena privativa de liberdade por restritivas de direitos.
-  > III. Razões de decidir
-  > 6. A decisão de inadmissibilidade do recurso especial é um ato único e incindível, impondo à parte agravante o ônus de refutar, específica e integralmente, todos os fundamentos que obstaram a subida do apelo nobre; a impugnação genérica não atende ao requisito de dialeticidade recursal (CPC/2015, art. 932), incidindo, por analogia, a Súmula 182/STJ.
-  > 7. No caso, o agravo em recurso especial não rebateu, de forma adequada e específica, os óbices das Súmulas 7/STJ e 283/ STF, limitando-se a alegações genéricas, o que impõe a manutenção da decisão agravada que não conheceu do agravo em recurso especial.
-  > 8. Em análise de ofício, a primariedade e os bons antecedentes, somados à ausência de elementos autônomos de habitualidade delitiva e à quantidade apreendida, autorizam o reconhecimento do tráfico privilegiado (Lei 11.343/2006, art. 33, § 4º) na fração máxima de 2/3.
-  > 9. A interpretação restritiva do requisito “dedicação a atividades criminosas” demanda estabilidade e permanência, não se caracterizando por episódio isolado sem lastro probatório adicional de inserção duradoura em organização delitiva.
-  > 10. Aplicada a minorante do art. 33, § 4º, da Lei 11.343/2006 na fração de 2/3, a reprimenda é redimensionada para 1 ano e 8 meses de reclusão e 167 dias-multa, com fixação do regime inicial aberto (CP, art. 33, § 2º, c, e § 3º) e substituição da pena privativa de liberdade por duas restritivas de direitos (CP, art. 44, III).
-  > IV. Dispositivo
-  > 11. Agravo regimental improvido, com concessão de ordem de ofício para aplicar a causa de diminuição do art. 33, § 4º, da Lei 11.343/2006, na fração de 2/3, redimensionando a pena para 1 ano e 8 meses de reclusão e 167 dias-multa, fixando o regime inicial aberto e substituindo a pena privativa de liberdade por duas restritivas de direitos.
-  > (AgRg no AREsp n. 3.370.491/SP, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
+- Resumo: Dedicação a atividade criminosa não se presume: pouca droga (0,5 g de maconha e 1 comprimido de ecstasy) e conversas com usuários não bastam para negar o tráfico privilegiado (art. 33, § 4º); ordem de ofício para nova dosimetria, mantida a condenação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-279853.pdf
 
-## 24. AgRg no REsp nº 2292131 / RS (STJ)
-- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Tráfico de drogas · Tráfico privilegiado
-- Resumo: Quantidade, natureza e balança, sem elementos adicionais de profissionalismo ou dedicação estável, não afastam o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006); agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2292131.pdf
+## 24. AgRg no AREsp nº 3343774 / RJ (STJ)
+- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 25/11/2026.
+- Crime / Tema: Estupro de vulnerável · Continuidade delitiva
+- Resumo: Estupro de vulnerável em contexto familiar: a pluralidade de vítimas não afasta a continuidade delitiva (art. 71 do CP); agravo desprovido (Súmula 182), mas HC de ofício afasta o concurso material e reduz a pena.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3343774.pdf
 - Ementa oficial:
-  > DIREITO PENAL. AGRAVO REGIMENTAL NO RECURSO ESPECIAL. TRÁFICO DE DROGAS. TRÁFICO PRIVILEGIADO (§ 4º DO ART. 33 DA LEI 11.343/2006). QUANTIDADE E NATUREZA DA DROGA. AUSÊNCIA DE ELEMENTOS ADICIONAIS INDICATIVOS DE DEDICAÇÃO CRIMINOSA. AGRAVO REGIMENTAL IMPROVIDO.
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL. AGRAVO EM RECURSO ESPECIAL. IMPUGNAÇÃO ESPECÍFICA. SÚMULA 182/STJ. HABEAS CORPUS DE OFÍCIO. CONTINUIDADE DELITIVA EM CONTEXTO INTRAFAMILIAR COM VÍTIMAS DIVERSAS. AFASTAMENTO DO CONCURSO MATERIAL. PENA REDIMENSIONADA. AGRAVO IMPROVIDO. ORDEM DE HABEAS CORPUS CONCEDIDO DE OFÍCIO.
   > I. Caso em exame
-  > 1. Agravo regimental interposto pelo Ministério Público Estadual contra decisão que negou provimento ao recurso especial, mantendo a aplicação da causa de diminuição prevista no § 4º do art. 33 da Lei 11.343/2006.
+  > 1. O recurso. Agravo regimental interposto contra decisão monocrática que não conheceu do agravo em recurso especial, por incidência da Súmula 182/STJ.
+  > 2. Fato relevante. Em apelação, o Tribunal de origem reconheceu continuidade delitiva apenas relativamente a cada vítima e, ao final, aplicou concurso material entre séries delitivas de estupro de vulnerável praticadas em ambiente familiar contra vítimas distintas, com somatório das penas.
   > II. Questão em discussão
-  > 2. A questão em discussão consiste em saber se a quantidade e a natureza das drogas apreendidas, somadas à apreensão de uma balança de precisão, autorizam o afastamento da causa de diminuição do tráfico privilegiado, reconhecida pelas instâncias ordinárias.
+  > 3. Há duas questões em discussão: (i) saber se a ausência de impugnação específica de todos os fundamentos da decisão que inadmitiu o recurso especial impede o conhecimento do agravo do art. 1.042 do CPC, com incidência da Súmula 182/STJ; e (ii) saber se, em delitos sexuais praticados em ambiente familiar, a pluralidade de vítimas afasta o reconhecimento da continuidade delitiva;
   > III. Razões de decidir
-  > 3. Os Tribunais Superiores admitem a valoração da quantidade e da natureza da droga apreendida para a fixação da pena-base e para a modulação da causa de diminuição do § 4º do art. 33 da Lei 11.343/2006, inclusive quando sejam os únicos elementos considerados, desde que não utilizados na primeira fase da dosimetria.
-  > 4. O afastamento da minorante do tráfico privilegiado exige a conjugação da quantidade e natureza da droga com outras circunstâncias do caso concreto que indiquem, de forma segura, dedicação do agente a atividades criminosas ou integração a organização criminosa.
-  > 5. No caso concreto, o Tribunal de origem considerou que a quantidade de drogas, aliada à apreensão de uma balança de precisão, não evidenciaram, por si sós, alto grau de profissionalismo, logística estruturada, condutas repetidas ou complexa organização apta a afastar a benesse.
-  > 6. À míngua de elementos probatórios adicionais que demonstrem dedicação estável à atividade criminosa, impõe-se a manutenção do redutor previsto no § 4º do art. 33 da Lei 11.343/2006, como consignado pelas instâncias ordinárias.
+  > 4. A ausência de impugnação específica de todos os fundamentos da decisão agravada, notadamente a incidência da Súmula 83/STJ e a não comprovação do dissídio, atrai a aplicação da Súmula 182/STJ e impede o conhecimento do agravo em recurso especial (CPC/2015, art. 932; CPC/1973, art. 544, § 4º, I).
+  > 5. Constatada ilegalidade flagrante, decorrente da adoção indevida do concurso material, cabe concessão de habeas corpus de ofício para correção, nos termos do art. 654, § 2º, do CPP.
+  > 6. A pluralidade de vítimas, por si só, não afasta o crime continuado quando presentes os requisitos objetivos e subjetivos do art. 71 do Código Penal em contexto doméstico-familiar comum, com condutas praticas em condições similares de tempo, lugar e modo de execução e unidade de desígnios.
+  > 7. Ausente demonstração de quebra da unidade de desígnios, impõe-se afastar o concurso material e reconhecer a continuidade delitiva entre as séries praticadas contra vítimas distintas.
   > IV. Dispositivo
-  > 7. Resultado do Julgamento: Agravo regimental improvido.
-  > (AgRg no REsp n. 2.292.131/RS, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
+  > 8. Resultado do Julgamento: Agravo regimental improvido; habeas corpus concedido de ofício para reconhecer a continuidade delitiva entre vítimas diversas.
+  > (AgRg no AREsp n. 3.343.774/RJ, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 17/11/2026, DJEN de 25/11/2026.)
 
-## 25. AgRg no AREsp nº 3345860 / SP (STJ)
-- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Tráfico de drogas · Confissão espontânea · Dosimetria
-- Resumo: A confissão qualificada compensa integralmente com a reincidência específica quando não há multirreincidência (arts. 65, III, “d”, e 67 do CP); agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3345860.pdf
+## 25. REsp nº 2278382 / MG (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 25/11/2026.
+- Crime / Tema: Homicídio qualificado · Confissão espontânea · Tribunal do Júri · Dosimetria
+- Resumo: No Júri, a confissão qualificada levada ao plenário (legítima defesa putativa) gera a atenuante do art. 65, III, d, do CP; o menor peso do Tema 1.194/STJ só vale para fatos posteriores a ele; recurso do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2278382.pdf
 - Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. DOSIMETRIA DA PENA. CONFISSÃO QUALIFICADA. COMPENSAÇÃO INTEGRAL COM REINCIDÊNCIA ESPECÍFICA. TRÁFICO ILÍCITO DE ENTORPECENTES. REDIMENSIONAMENTO. AGRAVO REGIMENTAL IMPROVIDO.
-  > I. Caso em exame
-  > 1. O recurso. Agravo regimental interposto contra decisão monocrática que conheceu do agravo da Defesa para dar parcial provimento ao recurso especial e redimensionar a pena, reconhecendo a confissão qualificada e compensando-a integralmente com a reincidência específica.
-  > 2. Fato relevante. Condenação pelo crime do art. 33, caput, da Lei 11.343/2006, com incidência da majorante do art. 40, III, da mesma lei; pena originalmente fixada em 7 anos, 11 meses e 8 dias de reclusão e 793 dias-multa, em regime inicial fechado, reduzida para 6 anos, 9 meses e 20 dias de reclusão e 681 dias-multa.
-  > 3. Pedido do agravante. Pretensão de afastar a compensação integral entre a confissão qualificada e a reincidência específica, com majoração da pena, na segunda fase, em 1/12; alegação de que o Tema 1.194 impede conferir à confissão qualificada os efeitos da atenuante genérica do art. 65, III, d, do Código Penal; pedido subsidiário de aplicação da atenuante em fração de 1/12.
-  > II. Questão em discussão
-  > 4. A questão em discussão consiste em saber se, ausente multirreincidência, é possível compensar integralmente a atenuante da confissão qualificada com a agravante da reincidência específica, neutralizando o aumento da pena na segunda fase da dosimetria.
-  > 5. A questão em discussão consiste em saber se a confissão qualificada deve incidir em menor proporção, à luz do Tema 1.194, quando recair sobre fato de menor gravidade, e se isso afasta a compensação integral com a reincidência específica.
-  > III. Razões de decidir
-  > 6. A orientação consolidada admite a compensação integral da atenuante da confissão com a agravante da reincidência, inclusive quando específica, reservando a compensação proporcional aos casos de multirreincidência.
-  > 7. Reconhecida apenas uma condenação definitiva apta a caracterizar a reincidência específica, impõe-se a compensação integral, afastando-se a exasperação de 1/6 na segunda fase.
-  > IV. Dispositivo
-  > 8. Resultado do Julgamento: Agravo regimental improvido.
-  > (AgRg no AREsp n. 3.345.860/SP, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
+  > PENAL E PROCESSUAL PENAL. RECURSO ESPECIAL. HOMICÍDIO QUALIFICADO. TRIBUNAL DO JÚRI. NEGATIVA DE PRESTAÇÃO JURISDICIONAL. NÃO OCORRÊNCIA. ATENUANTE DA CONFISSÃO ESPONTÂNEA. CONFISSÃO QUALIFICADA. TESE DE LEGÍTIMA DEFESA PUTATIVA DEBATIDA EM PLENÁRIO. ART. 492, I, B, DO CPP. RECONHECIMENTO CABÍVEL. TEMA 1.194/STJ. MODULAÇÃO DE EFEITOS. IMPOSSIBILIDADE DE INCIDÊNCIA RETROATIVA EM PREJUÍZO DO RÉU.
+  > 1. Não há violação dos arts. 315, § 2º, IV e VI, e 619 do CPP quando o Tribunal de origem enfrenta de forma expressa e fundamentada as teses suscitadas pela parte, ainda que em sentido contrário à pretensão deduzida.
+  > 2. No procedimento do Tribunal do Júri, o reconhecimento da atenuante da confissão espontânea pressupõe que a confissão ou a tese defensiva dela decorrente tenha sido submetida ao Conselho de Sentença, nos termos do art. 492, I, b, do CPP.
+  > 3. A sustentação, em plenário, da tese de legítima defesa putativa caracteriza hipótese de confissão qualificada, por envolver a admissão da conduta acompanhada da alegação de circunstância destinada a afastar a ilicitude do fato.
+  > 4. Registrado pelas instâncias ordinárias que o acusado apresentou versão confessória perante os jurados e constando da ata da sessão de julgamento que a defesa sustentou, em plenário, a tese de legítima defesa putativa, mostra-se legítimo o reconhecimento da atenuante prevista no art. 65, III, d, do Código Penal, por se tratar de confissão qualificada efetivamente submetida ao Conselho de Sentença, em conformidade com a jurisprudência do Superior Tribunal de Justiça.
+  > 5. A orientação firmada no Tema 1.194/STJ, segundo a qual a confissão qualificada deve ensejar atenuação em menor proporção, foi acompanhada de modulação de efeitos, não sendo possível sua incidência retroativa para agravar a situação do réu.
+  > 6. Recurso especial improvido.
+  > (REsp n. 2.278.382/MG, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 19/11/2026, DJEN de 25/11/2026.)
 
-## 26. AgRg no REsp nº 2283831 / AL (STJ)
-- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Homicídio no trânsito · Tribunal do Júri
-- Resumo: Embriaguez e excesso de velocidade, sem circunstâncias concretas de assentimento ao resultado morte, não bastam para o dolo eventual; veredito condenatório cassado por manifesta contrariedade às provas (art. 593, III, d, e § 3º, do CPP), com novo júri; agravo do MPF desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2283831.pdf
+## 26. AgRg no HC nº 894767 / SP (STJ)
+- Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 25/11/2026.
+- Crime / Tema: Tráfico de drogas · Fundada suspeita
+- Resumo: Ser conhecido nos meios policiais e estar em ponto de tráfico não configura fundada suspeita para a busca pessoal por guarda municipal; provas ilícitas, absolvição mantida (agravo do MPF desprovido).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-894767.pdf
 - Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL NO RECURSO ESPECIAL. HOMICÍDIO NA DIREÇÃO DE VEÍCULO AUTOMOTOR. DOLO EVENTUAL. PRONÚNCIA E VEREDITO. CONTROLE PROBATÓRIO. SÚMULA 7/STJ. AGRAVO REGIMENTAL IMPROVIDO.
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL. GUARDA MUNICIPAL. BUSCA PESSOAL. AUSÊNCIA DE FUNDADA SUSPEITA. PROVAS ILÍCITAS. ABSOLVIÇÃO MANTIDA. AGRAVO DESPROVIDO.
   > I. Caso em exame
-  > 1. O recurso. Agravo regimental interposto pela acusação contra decisão monocrática que deu provimento ao recurso especial defensivo para cassar o veredito condenatório por manifesta contrariedade às provas e determinar a submissão do réu a novo julgamento pelo Tribunal do Júri (CPP, art. 593, III, “d”, e § 3º).
-  > 2. Fato relevante. Colisão automobilística com resultado morte, embriaguez do acusado comprovada e alegação de excesso de velocidade como suporte para a imputação de dolo eventual.
+  > 1. O recurso. Agravo regimental interposto pelo Ministério Público Federal contra decisão que concedeu a ordem, de ofício, para reconhecer a nulidade das provas obtidas durante prisão em flagrante realizada por guardas municipais, bem como das delas derivadas, e absolver o acusado do crime previsto no art. 33 da Lei n. 11.343/2006.
+  > 2. Fato relevante. Em patrulhamento de rotina em via pública reputada como ponto de tráfico, agentes da guarda municipal abordaram o paciente em razão de ser conhecido nos meios policiais, sem elementos objetivos imediatamente verificáveis de flagrante delito, realizando busca pessoal.
+  > 3. As decisões anteriores. Instâncias ordinárias afastaram a nulidade arguida; decisão agravada reconheceu a ilicitude da diligência e das provas dela derivadas e absolveu o acusado. O agravante requer a reforma para restabelecer o acórdão impugnado no habeas corpus.
   > II. Questão em discussão
-  > 3. Há três questões em discussão: (i) saber se embriaguez e suposto excesso de velocidade, somados a argumento contextual genérico, constituem prova suficiente de dolo eventual capaz de sustentar a pronúncia e o veredito condenatório do Júri; (ii) saber se a cassação do veredito por manifesta contrariedade às provas usurpa a competência do Tribunal do Júri; e (iii) saber se a revaloração de fatos incontroversos delineados no acórdão atrai a vedação da Súmula 7/STJ.
+  > 4. A questão em discussão consiste em saber se a busca pessoal realizada por guardas municipais, fundada apenas na reputação do abordado nos meios policiais configura fundada suspeita apta a legitimar a diligência (CPP, art. 244).
   > III. Razões de decidir
-  > 4. A embriaguez, ainda que acompanhada de alegado excesso de velocidade, não autoriza, por si só, concluir pela presença de dolo eventual, exigindo-se circunstâncias concretas adicionais aptas a evidenciar o assentimento do agente ao resultado morte
-  > 5. O controle probatório dos veredictos é cabível, nos termos do art. 593, III, “d”, e § 3º, do CPP, podendo o tribunal cassar a decisão do Júri quando manifestamente contrária às provas, sem usurpar a competência do Tribunal do Júri.
-  > 6. A Súmula 7/STJ não obsta a revaloração de fatos incontroversos expressamente delineados no acórdão, quando dispensado o reexame do conteúdo probatório, permitindo conclusão jurídica diversa.
+  > 5. A atuação das guardas municipais em ações de segurança urbana, inclusive policiamento ostensivo, é constitucional (STF, RE 608.588, Tema 656), mas não dispensa a observância das garantias processuais e dos requisitos legais exigidos para medidas invasivas.
+  > 6. A busca pessoal exige fundada suspeita concreta e objetivamente demonstrável, não se legitimando pela mera condição de o abordado ser conhecido nos meios policiais ou pela sua presença em local apontado como ponto de tráfico (CPP, art. 244).
+  > 7. Ausentes elementos objetivos imediatamente verificáveis de flagrante delito, a diligência de busca pessoal é ilícita, o que contamina as provas obtidas e as delas derivadas, impondo sua exclusão (CPP, art. 157, caput e § 1º).
+  > 8. Inexistentes provas válidas remanescentes, mantém-se a absolvição por insuficiência probatória (CPP, art. 386, II).
   > IV. Dispositivo e tese
-  > 7. Resultado do Julgamento: Agravo regimental improvido, mantida a decisão monocrática que cassou o veredito por manifesta contrariedade às provas e determinou novo julgamento pelo Tribunal do Júri.
-  > (AgRg no REsp n. 2.283.831/AL, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
+  > 9. Resultado do Julgamento: Agravo regimental desprovido.
+  > Tese de julgamento:
+  > 1. A guarda municipal pode atuar em segurança urbana, inclusive com policiamento ostensivo, devendo observar os requisitos legais para medidas invasivas.
+  > 2. A reputação de o abordado ser conhecido nos meios policiais e a sua presença em local apontado como ponto de tráfico não configuram, por si, fundada suspeita apta a autorizar busca pessoal.
+  > 3. São ilícitas as provas obtidas mediante busca pessoal sem fundada suspeita, bem como as delas derivadas, devendo ser excluídas do processo.
+  > 4. Na ausência de provas válidas, impõe-se a absolvição por insuficiência probatória.
+  > (AgRg no HC n. 894.767/SP, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 19/11/2026, DJEN de 25/11/2026.)
 
-## 27. AgRg no REsp nº 2191442 / PB (STJ)
-- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Crimes contra a Administração Pública
-- Resumo: Acórdão não unânime que condena em apelação do MP, com voto vencido sobre a suficiência da prova, admite embargos infringentes da defesa (art. 609, parágrafo único, do CPP; Súmula 207/STJ); agravo do MPF desprovido, com retorno à origem para julgá-los.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2191442.pdf
+## 27. AgRg no HC nº 878635 / BA (STJ)
+- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 25/11/2026.
+- Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio · Busca e apreensão
+- Resumo: O mandado de prisão autoriza entrar na casa para prender, mas não para vasculhá-la (fishing expedition): sem indício concreto de drogas no interior, a busca domiciliar e as provas são nulas; agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-878635.pdf
 - Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL NO RECURSO ESPECIAL. EMBARGOS INFRINGENTES. NÃO CONHECIMENTO. VOTO VENCIDO SOBRE O MÉRITO PENAL. VIOLAÇÃO DO ART. 609, PARÁGRAFO ÚNICO, DO CPP. INTEMPESTIVIDADE DO RECURSO ESPECIAL AFASTADA. AGRAVO DO MPF IMPROVIDO.
-  > I. Caso em exame
-  > 1. O recurso. Agravo regimental interposto contra decisão monocrática que deu parcial provimento ao recurso especial, para reconhecer ofensa ao art. 609, parágrafo único, do CPP e determinar o retorno dos autos à origem para julgamento do mérito dos embargos infringentes opostos pelas defesas.
-  > 2. Fato relevante. O MPF sustenta a intempestividade do recurso especial, sob o argumento de que a oposição de embargos infringentes não conhecidos não suspende ou interrompe o prazo para a interposição de recursos subsequentes, afirmando, ainda, que os embargos infringentes opostos na origem seriam manifestamente incabíveis.
-  > II. Questão em discussão
-  > 3. A questão em discussão consiste em saber se o recurso especial interposto pela defesa é intempestivo em razão de os embargos infringentes opostos na origem não terem sido conhecidos.
-  > III. Razões de decidir
-  > 4. O STJ possui consolidado entendimento no sentido de que a oposição de embargos infringentes, quando não conhecidos, não interrompe ou suspende o prazo para interposição do recurso especial, cujo termo inicial equivale à intimação do acórdão embargado.
-  > 5. Hipótese em que os embargos infringentes foram opostos contra acórdão não unânime desfavorável à defesa, especificamente quanto à matéria objeto de controvérsia (existência de elementos de prova suficientes para justificar a condenação pela prática de crime licitatório).
-  > 6. Diante de julgado não unânime quanto ao mérito penal, consistia em ônus processual da defesa a oposição dos embargos infringentes, sob pena de restar inviabilizado o acesso à instância recursal extraordinária, nos termos da Súmula n. 207/STJ, segundo a qual: "É inadmissível recurso especial quando cabíveis embargos infringentes contra o acórdão proferido no tribunal de origem".
-  > 7. Não pode a defesa, portanto, ser penalizada por ter cumprido o que orienta a jurisprudência. Diante de votação não unânime sobre ponto central da ação penal (existência ou não de elementos suficientes para condenar réus pela prática de crime licitatório), não apenas era faculdade, mas verdadeiro ônus processual, a oposição de embargos infringentes, não conhecidos pela Corte Regional em desacordo com o art. 609, parágrafo único, do CPP.
-  > 8. No âmbito do recurso especial, não cabe pronunciamento sobre eventual violação constitucional, ainda que para fins de prequestionamento, sob pena de usurpação da competência exclusiva do STF.
-  > IV. Dispositivo
-  > 9. Resultado do Julgamento: Agravo regimental improvido.
-  > (AgRg no REsp n. 2.191.442/PB, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
+  > AGRAVO REGIMENTAL NO HABEAS CORPUS. TRÁFICO DE DROGAS. FLAGRANTE. DOMICÍLIO COMO EXPRESSÃO DO DIREITO À INTIMIDADE. ASILO INVIOLÁVEL. EXCEÇÕES CONSTITUCIONAIS. INTERPRETAÇÃO RESTRITIVA. AUSÊNCIA DE FUNDADAS RAZÕES. CUMPRIMENTO DE MANDADO DE PRISÃO. FISHING EXPEDITION. NULIDADE DAS PROVAS OBTIDAS. TEORIA DOS FRUTOS DA ÁRVORE ENVENENADA. PROVA NULA. AGRAVO REGIMENTAL NÃO PROVIDO.
+  > 1. Como já sinalizado na decisão agravada, a entrada no lar foi justificada com base na alegação dos policiais de que foram até a residência do paciente cumprir mandado de prisão referente a investigação por suposta prática de crime de homicídio qualificado e que, como o acusado tentou empreender fuga ao perceber que seria cumprido mandado de prisão, ingressaram no imóvel e realizaram a busca, que resultou na apreensão de duas armas de fogo e uma porção de maconha.
+  > 2. É válido o ingresso dos policiais no domicílio do réu para dar cumprimento ao mandado de prisão expedido contra ele, pela suposta prática de crime de homicídio qualificado.
+  > 3. Todavia, a realização de tal diligência não autoriza a realização de ampla busca domiciliar, com a apreensão de materiais que não estão relacionados ao delito objeto do mandado cumprido. Precedentes.
+  > 4. A análise do mandado de prisão preventiva expedido em desfavor do agravado evidencia que, em tal documento, nada se falou sobre busca domiciliar. Houve, apenas, a ordem de captura do suspeito.
+  > 5. Ademais, o acusado foi abordado quando saía pelos fundos da residência, já no quintal, local em que estavam três policiais, o que permite concluir que não havia nenhum indício concreto do armazenamento dos materiais ilícitos, no interior de sua morada, a justificar a realização da busca domiciliar.
+  > 6. Agravo regimental não provido.
+  > (AgRg no HC n. 878.635/BA, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 3/11/2026, DJEN de 25/11/2026.)
 
-## 28. AgRg no AREsp nº 3388591 / SP (STJ)
-- Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Tráfico de drogas · Dosimetria
-- Resumo: Natureza e quantidade da droga não justificam exasperar a pena-base quando a quantidade não é relevante (48,88 g de cocaína; arts. 42 da Lei 11.343/2006 e 59 do CP); agravo da defesa desprovido (Súmula 182/STJ), mas ordem de ofício redimensionou as penas.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3388591.pdf
+## 28. AgRg no HC nº 1096154 / SP (STJ)
+- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 25/11/2026.
+- Crime / Tema: Roubo · Reconhecimento de pessoa
+- Resumo: Mesmo regular o rito do art. 226 do CPP, o reconhecimento fotográfico seguido do pessoal, sem outra prova, não sustenta condenação por roubo (fragilidade epistêmica); absolvição estendida ao corréu (art. 580 do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1096154.pdf
 - Ementa oficial:
-  > AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. AUSÊNCIA DE IMPUGNAÇÃO ESPECÍFICA NO AGRAVO EM RECURSO ESPECIAL. SÚMULA 182/STJ. PRECLUSÃO CONSUMATIVA. HABEAS CORPUS DE OFÍCIO. TRÁFICO DE DROGAS. DOSIMETRIA. AFASTAMENTO DA DESVALORAÇÃO DA NATUREZA/QUANTIDADE DA DROGA. AGRAVO REGIMENTAL DESPROVIDO. HABEAS CORPUS CONCEDIDO DE OFÍCIO.
-  > I. CASO EM EXAME
-  > 1. Agravo regimental interposto contra decisão da presidência desta Corte, que não conheceu de agravo em recurso especial, ante a incidência da Súmula 182/STJ por ausência de impugnação específica aos óbices de inadmissão (Súmula 7/STJ e, por analogia, Súmula 283/STF).
-  > 2. Nas razões do agravo em recurso especial, os agravantes limitaram-se a impugnação genérica à aplicação da Súmula 7/STJ, afirmando desnecessidade de reexame probatório, sem demonstrar que a controvérsia poderia ser resolvida exclusivamente com base nas premissas fáticas fixadas nas instâncias ordinárias.
-  > 3. Mantida a decisão de não conhecimento do agravo em recurso especial. O Ministério Público Federal opinou pelo desprovimento do agravo regimental e pela concessão de habeas corpus de ofício para afastar a valoração negativa da natureza e da quantidade da droga na primeira fase da dosimetria do crime do art. 33, caput, da Lei 11.343/2006.
-  > II. QUESTÃO EM DISCUSSÃO
-  > 4. A questão em discussão consiste em: (i) saber se o agravo em recurso especial que não impugna especificamente todos os fundamentos da decisão de inadmissão (Súmula 7/STJ e Súmula 283/STF) deve ser conhecido, à luz do art. 932, III, do CPC e do art. 253, parágrafo único, I, do RISTJ, bem como do princípio da dialeticidade; e (ii) saber se é cabível a concessão de habeas corpus de ofício para corrigir ilegalidade manifesta na dosimetria do crime de tráfico de drogas, afastando a desvaloração da natureza/quantidade da droga quando a quantidade apreendida (48,88g de cocaína) não se mostra relevante, com consequente redimensionamento das penas.
-  > III. RAZÕES DE DECIDIR
-  > 5. O agravo em recurso especial deve impugnar especificamente todos os fundamentos da decisão agravada, nos termos do art. 932, III, do CPC e do art. 253, parágrafo único, I, do RISTJ; a decisão de inadmissibilidade possui dispositivo único, impondo o enfrentamento integral dos óbices.
-  > 6. A impugnação genérica à aplicação da Súmula 7/STJ não satisfaz o princípio da dialeticidade; é indispensável demonstrar que a controvérsia é estritamente jurídica e solúvel com base nas premissas fáticas fixadas, sem revolvimento probatório, incidindo, por analogia, a Súmula 182/STJ.
-  > 7. A superação tardia dos óbices de admissibilidade apenas em agravo regimental não sana a deficiência do agravo em recurso especial não conhecido, em razão da preclusão consumativa.
-  > 8. É cabível a concessão de habeas corpus de ofício para afastar ilegalidade patente na dosimetria, notadamente a valoração negativa da natureza/quantidade da droga quando a quantidade apreendida (48,88g de cocaína) não evidencia maior reprovabilidade, devendo a pena-base ser fixada sem esse vetor, com redimensionamento das reprimendas segundo os demais elementos (art. 42 da Lei 11.343/2006 e art. 59 do CP).
-  > 9. Redimensionadas as penas: para um paciente, fixação da pena final em 6 anos, 9 meses e 20 dias de reclusão, e 680 dias-multa, mantidos maus antecedentes e reincidência; para o outro paciente, aplicação da causa de diminuição do tráfico privilegiado em 2/3 e fixação da pena final em 1 ano e 8 meses de reclusão, e 166 dias-multa, mantido o acórdão condenatório no mais.
-  > IV. DISPOSITIVO
-  > 10. Agravo regimental desprovido; concedido, de ofício, habeas corpus, para afastar a valoração negativa da natureza e da quantidade da droga na primeira fase da dosimetria e redimensionar as penas.
-  > (AgRg no AREsp n. 3.388.591/SP, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
+  > AGRAVO REGIMENTAL NO HABEAS CORPUS. ROUBO MAJORADO. AUTORIA DELITIVA. RECONHECIMENTO FOTOGRÁFICO SEGUIDO DO PESSOAL. AUSÊNCIA DE PROVAS COMPLEMENTARES. FRAGILIDADE DO DECRETO CONDENATÓRIO. ABSOLVIÇÃO COM EFEITOS EXTENSIVOS AO CORRÉU. ART. 580 DO CPP. AGRAVO REGIMENTAL NÃO PROVIDO.
+  > 1. Conforme decidido por esta Sexta Turma por ocasião do HC n. 712.781/RJ (Rel. Ministro Rogerio Schietti), mesmo se realizado em conformidade com o modelo legal (art. 226 do CPP), o reconhecimento pessoal não tem força probante absoluta, de sorte que não pode induzir, por si só, à certeza da autoria delitiva, em razão de sua fragilidade epistêmica, decorrente da falibilidade da memória humana.
+  > 2. No caso, os denunciados teriam abordado as vítimas, que adentravam um automóvel depois de realizarem saque de R$ 600,00 em agência bancária, ocasião na qual anunciaram o assalto e exibiram a arma de fogo. A. S. A. e R. S. S. foram mantidas em poder deles, no interior do veículo. Depois de subtraídos o carro e os demais bens, os agentes dirigiram-se a outro município, mas, antes, durante o trajeto, abandonaram os ofendidos às margens da rodovia.
+  > 3. Ainda que se admita a regularidade do reconhecimento fotográfico e do posterior reconhecimento pessoal, os únicos elementos de convicção da autoria delitiva mencionados na sentença e no acórdão são os depoimentos das vítimas, amparados pelos referidos atos de identificação. A acusação não se desincumbiu do ônus de produzir material probatório seguro que vinculasse os denunciados aos fatos, o que não fez, quadro que enseja a absolvição.
+  > 4. Apesar de haver sido observado o rito legal no reconhecimento, não foi apontado nenhum outro elemento concreto que pudesse corroborar tal prova, a qual, por si só, não é suficiente para um decreto condenatório, em razão de sua fragilidade epistêmica.
+  > 5. Nos termos do art. 580 do CPP, "no caso de concurso de agentes, a decisão do recurso interposto por um dos réus, se fundado em motivos que não sejam de caráter exclusivamente pessoal, aproveitará aos outros". Na hipótese em análise, verifica-se identidade fático-processual entre os corréus, pois foram condenados apenas com base em atos de reconhecimento, motivo pelo qual se impõe a extensão dos efeitos da presente decisão ao réu que não figura como paciente do habeas corpus.
+  > 6. Agravo regimental não provido.
+  > (AgRg no HC n. 1.096.154/SP, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 17/11/2026, DJEN de 25/11/2026.)
 
-## 29. AgRg no REsp nº 2263554 / PB (STJ)
-- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Roubo · Reconhecimento de pessoa · Testemunho indireto
-- Resumo: Reconhecimento fotográfico feito sem observar o art. 226 do CPP não é convalidado pela ratificação em juízo (Tema 1.258/STJ), e elementos inquisitoriais não reproduzidos em juízo e testemunhos indiretos não sustentam a autoria; agravo do MPF desprovido, mantida a absolvição.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2263554.pdf
+## 29. AgRg no RHC nº 228940 / AM (STJ)
+- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 25/11/2026.
+- Crime / Tema: Estupro de vulnerável · Prisão e medidas cautelares
+- Resumo: Preventiva fundada só na gravidade do crime, na vítima criança e no padrasto não basta; o tribunal não pode completar a motivação deficiente em recurso, e a proteção integral da criança não dispensa fundamentação concreta; agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-228940.pdf
 - Ementa oficial:
-  > PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NO RECURSO ESPECIAL. ROUBO MAJORADO. RECONHECIMENTO FOTOGRÁFICO REALIZADO SEM OBSERVÂNCIA DO ART. 226 DO CPP. EXIBIÇÃO DE FOTOGRAFIAS DO SUSPEITO, OBTIDAS EM REDE SOCIAL, APÓS DENÚNCIAS ANÔNIMAS. TEMA REPETITIVO 1.258/STJ. RATIFICAÇÃO JUDICIAL QUE NÃO CONVALIDA O ATO VICIADO. INAPLICABILIDADE DA EXCEÇÃO DO ITEM 6 DA TESE. VÍTIMA QUE NÃO CONHECIA O ACUSADO. ELEMENTOS INDICIÁRIOS COLHIDOS EXCLUSIVAMENTE NO INQUÉRITO E NÃO REPRODUZIDOS EM JUÍZO. INSUFICIÊNCIA PROBATÓRIA. REVALORAÇÃO JURÍDICA DE PREMISSAS FÁTICAS DELINEADAS NO ACÓRDÃO. SÚMULA 7/STJ. NÃO INCIDÊNCIA. AGRAVO REGIMENTAL DESPROVIDO.
-  > 1. Segundo o Tema Repetitivo 1.258/STJ, as regras do art. 226 do CPP são de observância obrigatória. O reconhecimento inválido não pode lastrear a condenação. Por ser prova irrepetível, sua ratificação posterior, ainda que em juízo, não afasta a contaminação da memória do reconhecedor (itens 1 e 3). A autoria, contudo, pode ser afirmada a partir de provas independentes, sem relação de causa e efeito com o ato viciado (item 4).
-  > 2. Conforme o acórdão de origem, a vítima recebeu ligações anônimas apontando o acusado como autor. Em seguida, viu fotografias dele no Facebook e, no mesmo dia, foram-lhe exibidas na delegacia reproduções fotográficas do próprio investigado, obtidas na mesma rede social, sem alinhamento com pessoas semelhantes. O vício é incontroverso e reconhecido pelo próprio Tribunal local.
-  > 3. Não se trata, portanto, de identificação de pessoa já conhecida do depoente. A circunstância de o agente ter retirado o capuz durante o crime diz respeito à oportunidade de percepção. Isso não dispensa o procedimento legal: é justamente a hipótese de memória visual de pessoa desconhecida que o art. 226 do CPP disciplina.
-  > 4. Os elementos tidos como autônomos não sustentam a autoria. A posse de cédulas em casa de jogo e os relatos sobre suposta venda de joias foram colhidos apenas na fase inquisitorial. Em juízo, esses dados aparecem somente como "comentários" e informações de terceiros. Nenhum deles vincula objetivamente valores ou bens à res furtiva.
-  > 5. Afastado o reconhecimento viciado e sua ratificação contaminada, restam apenas elementos inquisitoriais não confirmados em juízo e testemunhos indiretos. Nesse quadro, a dúvida razoável sobre a autoria impõe a absolvição, nos termos do art. 386, VII, do CPP, nos moldes da sentença. A conclusão, no caso, decorre da revaloração jurídica de premissas fáticas expressamente delineadas no acórdão recorrido, sem reexame de provas. Não se verifica, no contexto, a incidência do óbice da Súmula 7/STJ.
-  > 6. Agravo regimental desprovido.
-  > (AgRg no REsp n. 2.263.554/PB, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
+  > AGRAVO REGIMENTAL NO RECURSO EM HABEAS CORPUS. ESTUPRO DE VULNERÁVEL. PRISÃO PREVENTIVA. FUNDAMENTAÇÃO CONCRETA. AUSÊNCIA. COMPLEMENTAÇÃO DE MOTIVAÇÃO DEFICIENTE EM ÂMBITO RECURSAL. INADMISSIBILIDADE. PRINCÍPIO DA PROTEÇÃO INTEGRAL À CRIANÇA E AO ADOLESCENTE. INAPLICABILIDADE PARA AFASTAR EXIGÊNCIA DE FUNDAMENTAÇÃO CONCRETA. AGRAVO REGIMENTAL NÃO PROVIDO.
+  > 1. A prisão preventiva é compatível com a presunção de não culpabilidade do acusado desde que não assuma natureza de antecipação da pena e não decorra, automaticamente, do caráter abstrato do crime ou do ato processual praticado (art. 313, § 2º, CPP). Além disso, a decisão judicial deve apoiar-se em motivos e fundamentos concretos, relativos a fatos novos ou contemporâneos, dos quais se possa extrair o perigo que a liberdade plena do investigado ou réu representa para os meios ou os fins do processo penal (arts. 312 e 315 do CPP).
+  > 2. A mera referência à gravidade abstrata do crime, ainda que se trate de infração de elevada reprovabilidade social, não é suficiente para fundamentar a prisão preventiva. Nesse sentido: "A prisão preventiva somente se justifica quando evidenciada, de forma concreta, a presença dos fundamentos que autorizam a custódia cautelar, nos termos do art. 312 do Código de Processo Penal" (AgRg no HC n. 823.916/PE, Rel. Ministro Rogerio Schietti Cruz, Sexta Turma, DJe 18/4/2024).
+  > 3. No caso concreto, as decisões das instâncias ordinárias se limitaram a destacar: a) a gravidade do crime; b) a condição de criança da vítima e de padrasto do investigado; d) a necessidade de acautelar o meio social. Tais elementos, em tese, não são desprezíveis. O problema consiste em que não foram desdobrados em dados concretos que explicassem, por exemplo: se há risco de reiteração delitiva em razão de comportamento anterior do investigado; se houve atos de intimidação à vítima ou aos seus familiares; se o réu demonstrou intenção de obstruir a investigação; ou se há algum elemento indicativo de que as medidas cautelares alternativas seriam ineficazes.
+  > 4. O simples fato de o crime haver sido praticado contra criança no ambiente doméstico, circunstâncias que já integram o próprio tipo penal do art. 217-A do CP e sua causa de aumento, não é, por si só, suficiente para demonstrar que o investigado, em liberdade, com restrições cautelares, representaria risco efetivo e não neutralizável à vítima ou ao meio social. Raciocínio diverso implicaria, na prática, a prisão preventiva obrigatória de todos os investigados por estupro de vulnerável, o que é vedado pelo § 2º do art. 313 do CPP. A validade da segregação cautelar deve ser aferida a partir da fundamentação que a sustenta, e não por elementos extrínsecos à decisão judicial.
+  > 5. Não se pode complementar, em instância superior, a motivação deficiente da decisão que decretou ou manteve a prisão preventiva. No tocante ao princípio da proteção integral à criança e ao adolescente, é preciso sublinhar que ele não derroga as garantias processuais constitucionais, entre as quais se inclui a vedação à prisão automática ou de natureza punitiva. A proteção da vítima vulnerável é valor que deve orientar a interpretação das normas cautelares, mas não pode servir para contornar a exigência de fundamentação concreta que a Constituição e o CPP impõem.
+  > 6. Agravo regimental não provido.
+  > (AgRg no RHC n. 228.940/AM, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 17/11/2026, DJEN de 25/11/2026.)
 
-## 30. AgRg no AREsp nº 3146414 / MG (STJ)
-- Decisão colegiada. Relator: Min. Carlos Pires Brandão; redator do acórdão: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Contrabando · Confissão espontânea · Dosimetria
-- Resumo: Confissão parcial e extrajudicial usada pela sentença para formar o convencimento gera a atenuante do art. 65, III, d, do CP; recurso especial não conhecido (falta de prequestionamento), mas habeas corpus concedido de ofício, por maioria, para readequar a pena do contrabando.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3146414.pdf
+## 30. AgRg no HC nº 1060621 / SP (STJ)
+- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 25/11/2026.
+- Crime / Tema: Tráfico de drogas · Furto · Execução penal
+- Resumo: Execução: prisão domiciliar humanitária para mãe de recém-nascido acolhido, sem rede de apoio, em crimes sem violência (intranscendência da pena).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1060621.pdf
 - Ementa oficial:
-  > AGRAVO REGIMENTAL EM AGRAVO EM RECURSO ESPECIAL. CONTRABANDO. RECURSO ESPECIAL NÃO CONHECIDO. AUSÊNCIA DE PREQUESTIONAMENTO. ÓBICE PROCESSUAL MANTIDO. CONFISSÃO ESPONTÂNEA, PARCIAL E EXTRAJUDICIAL. UTILIZAÇÃO COMO ELEMENTO DE CONVENCIMENTO PARA A CONDENAÇÃO. ART. 65, III, D, DO CP. ILEGALIDADE FLAGRANTE. HABEAS CORPUS CONCEDIDO DE OFÍCIO. READEQUAÇÃO DA PENA.
-  > 1. Mantém-se a decisão que não conheceu do recurso especial quando ausente o indispensável prequestionamento da tese relativa ao reconhecimento da atenuante da confissão espontânea.
-  > 2. A despeito do óbice processual que impede o exame do mérito recursal, admite-se a concessão de habeas corpus de ofício quando evidenciada ilegalidade flagrante verificável a partir da moldura fática delineada nas instâncias ordinárias.
-  > 3. A atenuante prevista no art. 65, III, d, do Código Penal incide quando a confissão do acusado, ainda que parcial, qualificada, extrajudicial ou posteriormente retratada, revela admissão da autoria e é considerada para a formação do convencimento judicial, em consonância com a jurisprudência consolidada do Superior Tribunal de Justiça.
-  > 4. Hipótese em que a sentença condenatória expressamente consignou que a operação ilícita foi parcialmente confirmada pelos próprios réus, utilizando a confissão como elemento de corroboração da dinâmica delitiva.
-  > 5. Sendo a pena-base fixada acima do mínimo legal, o reconhecimento da atenuante produz efeitos concretos na dosimetria da pena, afastando eventual alegação de ausência de interesse prático.
-  > 6. Agravo regimental improvido. Habeas corpus concedido, de ofício, para reconhecer a atenuante da confissão espontânea no delito de contrabando e determinar a readequação da pena, mantidos os demais parâmetros fixados pelas instâncias ordinárias.
-  > (AgRg no AREsp n. 3.146.414/MG, relator Ministro Carlos Pires Brandão, redator do acórdão Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 29/10/2026, DJEN de 24/11/2026.)
+  > AGRAVO REGIMENTAL EM HABEAS CORPUS. TRÁFICO DE DROGAS. FURTO QUALIFICADO. EXECUÇÃO PENAL. PRISÃO DOMICILIAR. MÃE DE RECÉM-NASCIDO EM ACOLHIMENTO INSTITUCIONAL. AUSÊNCIA TOTAL DE REDE DE APOIO FAMILIAR DOCUMENTADA POR PROVA TÉCNICA. CRIMES SEM VIOLÊNCIA OU GRAVE AMEAÇA À PESSOA NEM PRATICADOS CONTRA OS DESCENDENTES. IMPRESCINDIBILIDADE DA PRESENÇA MATERNA CONCRETAMENTE DEMONSTRADA. EXCEPCIONALIDADE CONFIGURADA. PRINCÍPIO DA INTRANSCENDÊNCIA DA PENA. DIREITO CONSTITUCIONAL À CONVIVÊNCIA FAMILIAR. AGRAVO REGIMENTAL NÃO PROVIDO.
+  > 1. Durante a execução penal, a prisão domiciliar humanitária configura exceção, pois não mais prepondera o princípio da presunção de inocência nem o da excepcionalidade da prisão preventiva. Como instituto de índole excepcional, destina-se principalmente àquelas situações em que se evidencia o abandono de pessoas vulneráveis a quem sejam imprescindíveis os cuidados da apenada; a mera alegação da maternidade não é suficiente para requerer a aplicação do art. 117 da Lei de Execução Penal. A análise do conflito entre interesses contrapostos deve ser realizada conforme as circunstâncias concretas de cada caso.
+  > 2. Embora o art. 117 da Lei de Execução Penal restrinja a prisão domiciliar às pessoas que cumprem pena no regime aberto, a Terceira Seção deste Superior Tribunal superou a interpretação literal do dispositivo e passou a admitir a concessão do benefício, excepcionalmente, também a quem esteja em cumprimento de pena no regime fechado ou semiaberto, quando verificado, em juízo de ponderação dos interesses em conflito, que tal medida seja proporcional, adequada e necessária no caso concreto e que a presença da mãe seja indispensável para os cuidados da criança, salvo se a periculosidade e as condições pessoais da reeducanda indicarem que a medida não atende aos melhores interesses da criança (RHC n. 145.931/MG, relator Ministro Sebastião Reis Júnior, 3ª S., DJe de 16/3/2022).
+  > 3. No caso concreto, a reeducanda foi condenada a 10 anos e 3 meses de reclusão pela prática dos crimes de tráfico de drogas e furto qualificado, delitos que não envolvem violência ou grave ameaça à pessoa nem foram praticados contra os descendentes. O Plano Individual de Atendimento do SAICA Municipal de Ribeirão Preto documenta o esgotamento de todas as alternativas familiares e sociais de cuidado do recém-nascido: o pai biológico, indisponível, mudou de cidade sem ter realizado sequer uma visita ao filho; a avó materna é fisicamente incapaz de assumir novos cuidados, por razões de saúde graves e permanentes, e já detém a responsabilidade exclusiva sobre três outros netos; a tia materna, pela sobrecarga de trabalho e responsabilidades financeiras, declarou a impossibilidade; e a terceira pessoa indicada pelo genitor declinou expressamente da guarda. Nenhum familiar realizou visita à criança desde o acolhimento, e o relatório técnico registra a ausência de vínculo afetivo estabelecido entre o recém-nascido e os membros da família.
+  > 4. A ponderação entre o direito à segurança pública e os princípios constitucionais da proteção integral da criança e da intranscendência da pena pende, na hipótese concreta, em favor da concessão do benefício. A privação de liberdade da genitora produz efeito direto sobre a criança de meses de vida mantida em acolhimento institucional sem nenhuma perspectiva de cuidado familiar. A concessão da prisão domiciliar não implica a imediata restituição da guarda da criança à paciente, cuja reintegração familiar é objeto de processo judicial autônomo perante a Vara da Infância e Juventude competente; o que se decide é exclusivamente a modalidade de cumprimento da pena privativa de liberdade. O juízo da execução penal poderá, ao implementar a medida, fixar as condições que reputar necessárias (inclusive, se for o caso, a exigência de adesão a tratamento de saúde), a fim de que o eventual retorno ao convívio familiar ocorra em condições seguras e supervisionadas.
+  > 5. Agravo regimental não provido.
+  > (AgRg no HC n. 1.060.621/SP, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 20/10/2026, DJEN de 25/11/2026.)

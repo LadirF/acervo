@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 86 de 96 (decisões 851 a 860)
+# Acervo de Jurisprudência — Cury Advogados — parte 86 de 100 (decisões 851 a 860)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 840 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 884 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,124 +8,124 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 851. Inq nº 3.994 / DF (STF)
-- Decisão colegiada. Relator: Min. Edson Fachin; redator do acórdão: Min. Dias Toffoli. Segunda Turma. Publicado em 06/04/2018.
-- Crime / Tema: Corrupção passiva · Lavagem de dinheiro · Colaboração premiada · Justa causa
-- Resumo: Palavra do colaborador sem corroboração não basta nem para receber a denúncia (art. 4º, § 16, da Lei 12.850/13); anotação feita pelo próprio colaborador não serve de corroboração. Denúncia rejeitada por falta de justa causa (art. 395, III, do CPP).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-inq-3994.pdf
+## 851. AgRg no AREsp nº 2223319 / MS (STJ)
+- Decisão colegiada. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 12/05/2023.
+- Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
+- Resumo: A confissão do réu, sozinha, não autoriza a entrada na casa, e a suspeita de que ali funcionava um ponto de tráfico também não. O consentimento do morador precisa ser livre e registrado por escrito (e em áudio e vídeo), o que não houve. Provas nulas e absolvição mantida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2223319.pdf
 - Ementa oficial:
-  > Inquérito. Corrupção passiva e lavagem de dinheiro (art. 317, § 1º, e art. 1º, § 4º, da Lei nº 9.613/98, c/c os arts. 29 e 69 do CP). Denúncia. Parlamentares federais. Suposto envolvimento em esquema de corrupção de agentes públicos relacionado à Diretoria de Abastecimento da Petrobras. Vantagens indevidas. Supostos recebimentos na forma de doações eleitorais oficiais, por intermédio de empresas de fachada e também em espécie. Imputações calcadas em depoimentos de réus colaboradores. Ausência de provas minimamente consistentes de corroboração. Fumus commissi delicti não demonstrado. Inexistência de justa causa para a ação penal. Denúncia rejeitada (art. 395, III, CPP) com relação aos parlamentares federais, com determinação de baixa dos autos ao primeiro grau quanto ao não detentor de prerrogativa de foro.
-  > 1. A justa causa para a ação penal consiste na exigência de suporte probatório mínimo a indicar a legitimidade da imputação e se traduz na existência, no inquérito policial ou nas peças de informação que instruem a denúncia, de elementos sérios e idôneos que demonstrem a materialidade do crime e de indícios razoáveis de autoria (Inq nº 3.719/DF, Segunda Turma, de minha relatoria, DJe de 29/10/14).
-  > 2. Na espécie, encontra-se ausente esse substrato probatório mínimo que autoriza a deflagração da ação penal.
-  > 3. Se os depoimentos do réu colaborador, sem outras provas minimamente consistentes de corroboração, não podem conduzir à condenação, também não podem autorizar a instauração da ação penal, por padecerem da presunção relativa de falta de fidedignidade.
-  > 4. A colaboração premiada, como meio de obtenção de prova, tem aptidão para autorizar a deflagração da investigação preliminar, visando adquirir coisas materiais, traços ou declarações dotadas de força probatória. Essa, em verdade, constitui sua verdadeira vocação probatória.
-  > 5. Todavia, os depoimentos do colaborador premiado, sem outras provas idôneas de corroboração, não se revestem de densidade suficiente para lastrear um juízo positivo de admissibilidade da acusação, o qual exige a presença do fumus commissi delicti.
-  > 6. O fumus commissi delicti, que se funda em um juízo de probabilidade de condenação, traduz-se, em nosso ordenamento, na prova da existência do crime e na presença de indícios suficientes de autoria.
-  > 7. Se “nenhuma sentença condenatória será proferida com fundamento apenas nas declarações de agente colaborador” (art. 4º, § 16, da Lei nº 12.850/13), é lícito concluir que essas declarações, por si sós, não autorizam a formulação de um juízo de probabilidade de condenação e, por via de consequência, não permitem um juízo positivo de admissibilidade da acusação.
-  > 8. Como não há prova do conhecimento da suposta origem ilícita dos valores, não subsiste a imputação de corrupção passiva e fenece, por arrastamento, a de lavagem de capitais.
-  > 9. Não obstante, em sua contabilidade paralela, os colaboradores premiados tenham feito anotações pessoais que supostamente traduziriam pagamentos indevidos aos parlamentares federais, uma anotação unilateralmente feita em manuscrito particular não tem o condão de corroborar, por si só, o depoimento do colaborador, ainda que para fins de recebimento da denúncia.
-  > 10. Se o depoimento do colaborador necessita ser corroborado por fontes diversas de prova, evidente que uma anotação particular dele próprio emanada não pode servir, por si só, de instrumento de validação.
-  > 11. Denúncia rejeitada quanto aos parlamentares federais, nos termos do art. 395, III, do Código de Processo Penal, com determinação de baixa dos autos ao primeiro grau para as providências que se reputarem pertinentes em relação ao denunciado sem prerrogativa de foro.
-  > (STF, Inq n. 3.994/DF, relator Ministro Edson Fachin, redator do acórdão Ministro Dias Toffoli, Segunda Turma, julgado em 18/12/2017, DJe de 6/4/2018.)
+  > PENAL E PROCESSO PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. TRÁFICO DE DROGAS. RECURSO DO MINISTÉRIO PÚBLICO ESTADUAL. NULIDADE DAS PROVAS. VIOLAÇÃO DE DOMICÍLIO. AUTORIZAÇÃO DO AGRAVADO NÃO COMPROVADA. CONDENAÇÃO. IMPOSSIBILIDADE. AUSÊNCIA DE MATERIALIDADE DELITIVA. AGRAVO REGIMENTAL DESPROVIDO.
+  > I - A jurisprudência estabelecida por esta Corte Superior em relação aos crimes permanentes, como é o caso do tráfico de drogas, é de que sua consumação se protrai no tempo. No entanto, isso não é suficiente para justificar uma busca domiciliar sem mandado judicial.
+  > II - Em entendimento recente desta Corte Superior entendeu-se que, "o ingresso em moradia alheia depende, para sua validade e sua regularidade, da existência de fundadas razões (justa causa) que sinalizem para a possibilidade de mitigação do direito fundamental em questão. É dizer, somente quando o contexto fático anterior à invasão permitir a conclusão acerca da ocorrência de crime no interior da residência é que se mostra possível sacrificar o direito à inviolabilidade do domicílio" (AgRg no REsp n. 2.041.858/SC, Quinta Turma, Rel. Min. Reynaldo Soares da Fonseca, DJe de 27/2/2023).
+  > III - Consoante a jurisprudência desta Corte Superior "Em recente decisão, a Colenda Sexta Turma deste Tribunal proclamou, nos autos do HC 598.051, da relatoria do Ministro ROGERIO SCHIETTI CRUZ, Sessão de 02/03/2021 (....) que os agentes policiais, caso precisem entrar em uma residência para investigar a ocorrência de crime e não tenham mandado judicial, devem registrar a autorização do morador em vídeo e áudio, como forma de não deixar dúvidas sobre o seu consentimento. A permissão para o ingresso dos policiais no imóvel também deve ser registrada, sempre que possível, por escrito" (AgRg no REsp n. 2.048.637/PR, Quinta Turma, Rel. Min. Reynaldo Soares da Fonseca, DJe de 6/3/2023).
+  > IV - No caso, as circunstâncias que ensejaram o ingresso policial na residência do agravado, decorreram de suspeitas de que na casa do réu funcionava ponto de tráfico de drogas, bem como de sua confissão. Ocorre que, a confissão do réu, por sí só, não autoriza a entrada dos policiais no domicílio, sendo necessário que a permissão conferida de forma livre e voluntária pelo morador seja registrada pela autoridade policial por escrito, o que não ocorreu na hipótese, razão pela qual foi reconhecida a nulidade da diligência e das provas dela decorrentes, com a consequente absolvição do recorrido. Agravo regimental desprovido.
+  > (AgRg no AREsp n. 2.223.319/MS, relator Ministro Messod Azulay Neto, Quinta Turma, julgado em 9/5/2023, DJe de 12/5/2023.)
 
-## 852. Súmula nº 605 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 14/03/2018. Publicado em 19/03/2018.
-- Crime / Tema: Ato infracional (ECA)
-- Resumo: Maioridade superveniente não impede a apuração do ato infracional nem a medida socioeducativa em curso (até 21 anos).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-605.pdf
+## 852. RvCr nº 1.0000.22.247560-0/000 (TJMG)
+- Decisão colegiada. Relatora: Des.ª Beatriz Pinheiro Caires. 1º Grupo de Câmaras Criminais. Publicado em 12/05/2023.
+- Crime / Tema: Roubo · Revisão criminal
+- Resumo: Revisão criminal deferida porque a condenação por roubo contrariou a evidência dos autos: não há prova do dolo de subtrair (puxão na camisa da vítima durante briga entre torcidas). A falta de intimação pessoal do réu da sentença absolutória não gera nulidade quando a defesa teve ciência e contra-arrazoou. Voto vencido (V.V.): a revisão não serve para rediscutir prova.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rvcr-1-0000-22-247560.pdf
 - Ementa oficial:
-  > A superveniência da maioridade penal não interfere na apuração de ato infracional nem na aplicabilidade de medida socioeducativa em curso, inclusive na liberdade assistida, enquanto não atingida a idade de 21 anos.
-  > (Súmula n. 605, Terceira Seção, julgado em 14/3/2018, DJe de 19/3/2018.)
+  > REVISÃO CRIMINAL - PROCESSUAL PENAL - SENTENÇA ABSOLUTÓRIA - INTIMAÇÃO PESSOAL DO RÉU - DESNECESSIDADE - ROUBO - ABSOLVIÇÃO - ADMISSIBILIDADE - DECISÃO CONTRÁRIA À EVIDÊNCIA DOS AUTOS - INEXISTÊNCIA DE PROVA DO DOLO NA AÇÃO DO RÉU.
+  > - A falta de intimação pessoal do acusado da sentença absolutória não acarreta nulidade processual, máxime quando a defesa toma ciência inequívoca do teor da decisão e apresenta contrarrazões ao recurso interposto pelo Ministério Público, nas quais pugna pela manutenção da absolvição lançada em primeira instância
+  > - Se diante as circunstâncias apuradas não há mínima prova no sentido de que o réu desejasse subtrair a camisa da vítima com o intuito de dela se apossar, para tê-la como própria, ou transferi-la a terceiro, impõe-se a sua absolvição da prática do delito de roubo simples, pois a decisão condenatória contraria a evidência dos autos.
+  > V. V.: A revisão criminal, que possibilita a superação da coisa julgada, destina-se à correção de erros judiciários, não se prestando à rediscussão de questões já superadas durante o curso regular da ação penal em duas instâncias.
+  > (TJMG, Revisão Criminal n. 1.0000.22.247560-0/000, relatora Desembargadora Beatriz Pinheiro Caires, 1º Grupo de Câmaras Criminais, julgado em 10/5/2023, publicado em 12/5/2023.)
 
-## 853. Súmula nº 604 (STJ)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 28/02/2018. Publicado em 05/03/2018.
-- Crime / Tema: Mandado de segurança criminal
-- Resumo: Mandado de segurança não serve para dar efeito suspensivo a recurso criminal do MP.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-604.pdf
+## 853. AgRg no AREsp nº 2045772 / MG (STJ)
+- Decisão colegiada. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 24/04/2023.
+- Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
+- Resumo: Denúncias anônimas e uma busca pessoal sem nada encontrado não são fundadas razões para entrar na casa, e a autorização dada por corré (depois absolvida) não valida o ingresso. Provas nulas e réus absolvidos. Determinado o envio de cópias ao MP e à PM para apurar abuso de autoridade (art. 40 do CPP; arts. 22 e 23, II, da Lei 13.869/2019).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2045772.pdf
 - Ementa oficial:
-  > O mandado de segurança não se presta para atribuir efeito suspensivo a recurso criminal interposto pelo Ministério Público.
-  > (Súmula n. 604, Terceira Seção, julgado em 28/2/2018, DJe de 5/3/2018.)
+  > PROCESSO PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. TRÁFICO DE DROGAS. SÚMULA 284/STF. NÃO INCIDÊNCIA. ILICITUDE DA PROVA EM DECORRÊNCIA DE AVENTADO INGRESSO DOMICILIAR ILEGAL. CONCLUSÃO DAS INSTÂNCIAS ORDINÁRIAS PELA LEGALIDADE. DESNECESSIDADE DE REVOLVIMENTO FACTUAL. NÃO INCIDÊNCIA DA SÚMULA 7/STJ. FUNDADAS RAZÕES. INEXISTÊNCIA. DENÚNCIA ANÔNIMA E AUSÊNCIA DE APREENSÃO NA BUSCA PESSOAL. INVALIDADE DA AUTORIZAÇÃO DE INGRESSO. VIOLAÇÃO DOMICILIAR. ART. 40 DO CPP. ENVIO DE CÓPIAS.
+  > I - Inaplicável a Súmula 284/STF nas hipóteses em que devidamente indicado o dispositivo de lei federal objeto de ofensa e explicitadas as suas razões.
+  > II - A delimitação clara das premissas fáticas autoriza nova valoração e afasta a incidência da Súmula 7/STJ.
+  > III - Consoante entendimento recente desta Corte Superior, "o ingresso em moradia alheia depende, para sua validade e sua regularidade, da existência de fundadas razões (justa causa) que sinalizem para a possibilidade de mitigação do direito fundamental em questão. É dizer, somente quando o contexto fático anterior à invasão permitir a conclusão acerca da ocorrência de crime no interior da residência é que se mostra possível sacrificar o direito à inviolabilidade do domicílio" (AgRg no REsp n. 2.041.858/SC, Quinta Turma, Rel. Min. Reynaldo Soares da Fonseca, DJe de 27/2/2023).
+  > IV - No caso, as circunstâncias prévias que ensejaram o ingresso policial na residência - denúncias anônimas, busca pessoal infrutífera, autorização de ingresso concedido por corré (posteriormente absolvida) e posterior apreensão de drogas na residência - não pavimentam situação mitigadora da inviolabilidade domiciliar, ao contrário, os elementos anteriores ao ingresso domiciliar não ensejaram a situação excepcional a legitimar o ingresso no seio domiciliar sem autorização judicial.
+  > V - Certo é que “Há de se convir, no entanto, que só justifica o ingresso policial no domicílio alheio a situação de ocorrência de um crime cuja urgência na sua cessação desautorize o aguardo do momento adequado para, mediante mandado judicial meio ordinário e seguro para o afastamento do direito à inviolabilidade da morada legitimar a entrada em residência ou local de abrigo” (HC n. 705.241/SP, Sexta Turma, Rel. Min. Rogerio Schietti Cruz, DJe de 17/12/2021, grifei).
+  > VI - No caso presente, a atuação precipitada da polícia culminou na nulidade das provas colhidas, com a inutilização da apreensão de 533,34g de maconha, comprometendo a regularidade da persecução penal, o que certamente poderia ser evitado com as devidas investigações e diligências. Sob essa perspectiva, com esteio nos elementos fáticos subjacentes ao presente recurso, determina-se, com fundamento no artigo 40 do Código de Processo Penal, o envio de cópia dos presentes autos ao Ministério Público Federal e Estadual, ante a competência definida na ADPF 635 - MC, bem como a Polícia Militar, para apuração de infração aos artigos 22 e 23, II, ambos da Lei n. 13.869/2019, dentre outros possíveis crimes previstos no Código Penal, Código Penal Militar e legislação extravagante, com as imediatas providências cabíveis. Agravo regimental provido, para reconhecer a nulidade das provas obtidas mediante ingresso domiciliar sem mandado, bem como as provas derivadas, e absolver os agravantes das imputações contidas na denúncia (art. 386, VII, do CPP), remetendo-se, com esteio no artigo 40 do Código de Processo Penal, cópia dos presentes autos ao Ministério Público Federal e Estadual, para apuração de eventuais crimes, bem como a Polícia Militar, com a imediata comunicação a este Superior Tribunal de Justiça quanto às providências tomadas no âmbito da instituição de segurança pública.
+  > (AgRg no AREsp n. 2.045.772/MG, relator Ministro Messod Azulay Neto, Quinta Turma, julgado em 18/4/2023, DJe de 24/4/2023.)
 
-## 854. REsp nº 1674198 / MG (STJ)
-- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 12/12/2017.
-- Crime / Tema: Homicídio qualificado · Pronúncia · Testemunho indireto · Tribunal do Júri
-- Resumo: É inadmissível pronúncia fundada exclusivamente em boatos e testemunho indireto (por ouvir dizer). Recorrentes despronunciados, sem prejuízo de nova denúncia diante de provas novas.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-1674198.pdf
+## 854. ApCrim nº 1500466-02.2020.8.26.0621 (TJSP)
+- Decisão colegiada. Relator: Des. Guilherme de Souza Nucci. 16ª Câmara de Direito Criminal. Publicado em 03/04/2023.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Inviolabilidade de domicílio
+- Resumo: Denúncia anônima genérica, sem investigação prévia (campana com registro), sem flagrante de venda e sem urgência, não autoriza a entrada na casa. Também há dúvida sobre o consentimento dado pela mãe da moradora. Provas ilícitas e réus absolvidos (art. 386, VII, do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-apcrim-1500466-02-2020.pdf
 - Ementa oficial:
-  > RECURSO ESPECIAL. HOMICÍDIO QUALIFICADO. PRONÚNCIA FUNDAMENTADA EXCLUSIVAMENTE EM BOATOS E TESTEMUNHA DE OUVIR DIZER. RECURSO ESPECIAL PARCIALMENTE CONHECIDO E, NESSA EXTENSÃO, PROVIDO.
-  > 1. A decisão de pronúncia é um mero juízo de admissibilidade da acusação, sem exigência, neste momento processual, de prova incontroversa da autoria do delito – bastam indícios suficientes de que o réu seja seu autor e a certeza quanto à materialidade do crime.
-  > 2. Muito embora a análise aprofundada dos elementos probatórios seja feita somente pelo Tribunal Popular, não se pode admitir, em um Estado Democrático de Direito, a pronúncia baseada, exclusivamente, em testemunho indireto (por ouvir dizer) como prova idônea, de per si, para submeter alguém a julgamento pelo Tribunal Popular.
-  > 3. A norma segundo a qual a testemunha deve depor pelo que sabe per proprium sensum et non per sensum alterius impede, em alguns sistemas – como o norte-americano –, o depoimento da testemunha indireta, por ouvir dizer (hearsay rule). No Brasil, ainda que não haja impedimento legal a esse tipo de depoimento, “não se pode tolerar que alguém vá a juízo repetir a vox publica. Testemunha que depusesse para dizer o que lhe constou, o que ouviu, sem apontar seus informantes, não deveria ser levada em conta” (Helio Tornaghi).
-  > 4. A primeira etapa do procedimento bifásico do Tribunal do Júri tem o objetivo de avaliar a suficiência ou não de razões (justa causa) para levar o acusado ao seu juízo natural. O juízo da acusação (iudicium accusationis) funciona como um filtro pelo qual somente passam as acusações fundadas, viáveis, plausíveis, idôneas a serem objeto de decisão pelo juízo da causa (iudicium causae). A instrução preliminar realizada na primeira fase do procedimento do Júri, leciona Mendes de Almeida, é indispensável para evitar imputações temerárias e levianas. Ao proteger o inocente, "dá à defesa a faculdade de dissipar as suspeitas, de combater os indícios, de explicar os atos e de destruir a prevenção no nascedouro; propicia-lhe meios de desvendar prontamente a mentira e de evitar a escandalosa publicidade do julgamento".
-  > 5. Recurso especial parcialmente conhecido e, nessa extensão, provido, para reformar o acórdão recorrido de modo a despronunciar os recorrentes nos autos do Processo n. 0702.08.432189-3, em trâmite no Juízo de Direito da Vara de Crimes contra a Pessoa da Comarca de Uberlândia, sem prejuízo do oferecimento de nova denúncia em eventual superveniência de provas.
-  > (REsp n. 1.674.198/MG, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 5/12/2017, DJe de 12/12/2017.)
+  > Apelação. Tráfico de drogas e associação ao tráfico. Pleito objetivando a ilicitude das provas obtidas a partir de denúncia anônima e posterior ingresso em domicílio, por policiais civis, com a consequente absolvição por falta de provas. Possibilidade. Apelantes que teriam guardado, em suas residências, 30 porções de maconha (51,2 g), 10 porções de cocaína (1,5 g) e uma porção menor de maconha (37,85 g), sem autorização e em desacordo com determinação legal e regulamentar. Ilegalidade da atuação policial no caso concreto. Diligência policial iniciada por meio de “denúncia anônima” genérica, não esclarecida quanto à sua origem e existência. Entrada na residência da recorrente que ocorreu sem nenhuma diligência prévia de investigação policial, como o acompanhamento do movimento no imóvel por meio de campanas, com registro documental, ou mesmo o flagrante de uma atividade de mercancia ilícita, não se demonstrando sequer a urgência necessária para a excepcional invasão da residência naquele momento específico por parte dos policiais militares. Dúvidas acerca da existência do suposto consentimento oferecido pela genitora da apelante, quanto à entrada dos policiais no local. Circunstâncias do caso concreto que, em seu conjunto, demonstram a ilicitude da entrada dos policiais no imóvel da recorrente e, por consequência, da apreensão dos entorpecentes. Precedentes do STF e do STJ. Assim, tendo em vista a inadmissibilidade de utilização de tais elementos de prova ilícitos, resta frágil e insuficiente o acervo probatório amealhado para comprovação dos crimes, sendo de rigor a absolvição dos apelantes, nos termos do art. 386, inciso VII, do CPP. Recursos providos.
+  > (TJSP, Apelação Criminal n. 1500466-02.2020.8.26.0621, relator Desembargador Guilherme de Souza Nucci, 16ª Câmara de Direito Criminal, julgado em 28/3/2023, publicado em 3/4/2023.)
 
-## 855. Súmula nº 600 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 22/11/2017. Publicado em 27/11/2017.
-- Crime / Tema: Violência doméstica
-- Resumo: Violência doméstica da Lei Maria da Penha não exige coabitação entre autor e vítima.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-600.pdf
+## 855. RHC nº 173448 / DF (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 13/03/2023.
+- Crime / Tema: Crimes contra a Administração Pública · Justa causa
+- Resumo: A independência das esferas não é absoluta. Absolvida a particular na ação de improbidade por falta de dolo sobre o mesmo fato, a ação penal perde a justa causa, já que o tipo não tem forma culposa. Ação penal trancada quanto à recorrente (Operação Caixa de Pandora).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-173448.pdf
 - Ementa oficial:
-  > Para a configuração da violência doméstica e familiar prevista no artigo 5º da Lei n. 11.340/2006 (Lei Maria da Penha) não se exige a coabitação entre autor e vítima.
-  > (Súmula n. 600, Terceira Seção, julgado em 22/11/2017, DJe de 27/11/2017.)
+  > PENAL E PROCESSO PENAL. RECURSO EM HABEAS CORPUS. 1. OPERAÇÃO CAIXA DE PANDORA. ABSOLVIÇÃO NA AÇÃO DE IMPROBIDADE ADMINISTRATIVA. REPERCUSSÃO SOBRE A AÇÃO PENAL. INDEPENDÊNCIA DAS ESFERAS. 2. PARTICULARIDADES DO CASO CONCRETO. AUSÊNCIA DO ELEMENTO SUBJETIVO DOS PARTICULARES. 3. CONSEQUÊNCIAS JURÍDICAS QUE RECAEM SOBRE O MESMO FATO. AUSÊNCIA DE DOLO. FATO TÍPICO NÃO CONFIGURADO. 4. CRIME CONTRA A ADMINISTRAÇÃO PÚBLICA. ESPECIFICIDADES EXAMINADAS PELA ESFERA CÍVEL. PARTICULARIDADES DO CASO CONCRETO. EXCEÇÃO À INDEPENDÊNCIA DAS ESFERAS. 5. DOLO DE ATENTAR CONTRA PRINCÍPIOS DA ADMINISTRAÇÃO NÃO CONFIGURADO. CONDUTA QUE NÃO PODE REVELAR DOLO DE VIOLAR BEM JURÍDICO TUTELADO PELO DIREITO PENAL. JUSTA CAUSA ESVAZIADA. 6. RECURSO EM HABEAS CORPUS A QUE SE DÁ PROVIMENTO.
+  > 1. "A jurisprudência desta Corte Superior de Justiça cristalizou-se no sentido de que as esferas civil, penal e administrativa são independentes e autônomas entre si, de tal sorte que as decisões tomadas nos âmbitos administrativo ou cível não vinculam a seara criminal". (EDcl no AgRg no REsp n. 1.831.965/RJ, relatora Ministra Laurita Vaz, Sexta Turma, julgado em 7/12/2020, DJe de 18/12/2020.). É pertinente, todavia, na esfera penal, considerar os argumentos contidos na decisão absolutória na via da improbidade administrativa como elementos de persuasão (REsp n. 1.847.488/SP, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 20/4/2021, DJe de 26/4/2021).
+  > 2. A hipótese dos autos apresenta particularidades, as quais já foram, inclusive, delineadas no julgamento do Habeas Corpus n. 716.033/DF e que, de fato, demandam uma maior atenção do julgador, uma vez que a paciente foi absolvida em virtude da ausência do elemento subjetivo dos particulares.
+  > - Ficou consignado pela instância cível que a prova da apuração judicial demonstra apenas o dolo do gestor público, não justificando a condenação dos particulares. Destacou-se, ademais, que a pessoa jurídica nem ao menos logrou êxito em ser a primeira colocada entre os concorrentes na dispensa de licitação, precisando baixar seu preço para ser escolhida, diante do descredenciamento da primeira colocada. Por fim, registrou-se que não se auferiu benefício, uma vez que o contrato foi anulado pela Corte de Contas.
+  > 3. Como é de conhecimento, a independência das esferas tem por objetivo o exame particularizado do fato narrado, com base em cada ramo do direito, devendo as consequências cíveis e administrativas ser aferidas pelo juízo cível e as repercussões penais pelo Juízo criminal, dada a especialização de cada esfera. No entanto, as consequências jurídicas recaem sobre o mesmo fato.
+  > - Nessa linha de intelecção, não é possível que o dolo da conduta em si não esteja demonstrado no juízo cível e se revele no juízo penal, porquanto se trata do mesmo fato, na medida em que a ausência do requisito subjetivo provado interfere na caracterização da própria tipicidade do delito, mormente se se considera a doutrina finalista (que insere o elemento subjetivo no tipo), bem como que os fatos aduzidos na denúncia não admitem uma figura culposa, culminando-se, dessa forma em atipicidade, ensejadora do trancamento ora visado.
+  > 4. Trata-se de crime contra a Administração Pública, cuja especificidade recomenda atentar para o que decidido, sobre os fatos, na esfera cível. Ademais, deve se levar em consideração que o art. 21, § 4º, da Lei 8.429/1992, incluído pela Lei n. 14.230/2021, disciplina que "a absolvição criminal em ação que discuta os mesmos fatos, confirmada por decisão colegiada, impede o trâmite da ação da qual trata esta Lei, havendo comunicação com todos os fundamentos de absolvição previstos no art. 386 do Decreto-Lei n. 3.689, de 3 de outubro de 1941 (Código de Processo Penal)".
+  > - Embora referido dispositivo esteja com a eficácia suspensa por liminar deferida pelo Supremo Tribunal Federal, em 27/12/2022, na ADI 7.236/DF, tem-se que o legislador pretendeu definir ampla exceção legal à independência das esferas que, embora não autorize o encerramento da ação penal em virtude da absolvição na ação de improbidade administrativa por qualquer fundamento, revela que existem fundamentos tão relevantes que não podem ser ignorados pelas demais esferas.
+  > - A suspensão do art. 21, § 4º, da Lei 8.429/1992, na redação dada pela Lei n. 14.230/2021 (ADI 7.236/DF) não atinge a vedação constitucional do ne bis in idem (Rcl. n. 57.215/DF MC, Rel.: Min. Gilmar Mendes, j. 06 jan. 2023, p. 09 jan. 2023) e sem justa causa não há persecução penal.
+  > - Apesar de, pela letra da lei, o contrário não justificar o encerramento da ação penal, inevitável concluir que a absolvição na ação de improbidade administrativa, na hipótese dos autos, em virtude da ausência de dolo e da ausência de obtenção de vantagem indevida, esvazia a justa causa para manutenção da ação penal. De fato, não se verifica mais a plausibilidade do direito de punir, uma vez que a conduta típica, primeiro elemento do conceito analítico de crime, depende do dolo para se configurar, e este foi categoricamente afastado pela instância cível.
+  > - A propósito: REsp n. 1.689.173/SC, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 21/11/2017, DJe de 26/3/2018); AgRg no HC n. 367.173/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 16/3/2017, DJe de 27/3/2017 e RHC n. 22.914/BA, relator Ministro Jorge Mussi, Quinta Turma, julgado em 4/11/2008, DJe de 24/11/2008.
+  > 5. Tendo a instância cível afirmado que não ficou demonstrado que os particulares induziram ou concorreram dolosamente para a prática de ato que atente contra os princípios da administração, registrando que "a amplitude da previsão legislativa não pode induzir o intérprete a acolher ilações do autor da ação civil pública, pois ausente a subsunção dos fatos à norma que prevê a responsabilização dos particulares na Lei n. 8.429/92 (art. 3º)", não pode a mesma conduta ser violadora de bem jurídico tutelado pelo direito penal. Constata-se, assim, de forma excepcional, a efetiva repercussão da decisão de improbidade sobre a justa causa da ação penal em trâmite, motivo pelo qual não se justifica a manutenção desta última. Nas palavras do Ministro Humberto Martins, então Presidente da Corte: "a unidade do Direito" deve se pautar pela coerência.
+  > - Confiram-se: AgRg nos EDcl no HC n. 601.533/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 21/9/2021, DJe de 1/10/2021 e Rcl 41557, relator(a): Gilmar Mendes, Segunda Turma, julgado em 15/12/2020, DJe-045 DIVULG 09-03-2021 PUBLIC 10-03-2021 e HC 158319, Relator(a): Gilmar Mendes, Segunda Turma, julgado em 26/06/2018, DJe-219 DIVULG 11-10-2018 PUBLIC 15-10-2018.
+  > 6. Recurso em habeas corpus a que se dá provimento.
+  > (RHC n. 173.448/DF, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 7/3/2023, DJe de 13/3/2023.)
 
-## 856. Súmula nº 593 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 25/10/2017. Publicado em 06/11/2017.
-- Crime / Tema: Estupro de vulnerável
-- Resumo: Estupro de vulnerável com menor de 14 anos independe de consentimento, experiência sexual ou relacionamento.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-593.pdf
+## 856. AgRg no AREsp nº 2249976 / SP (STJ)
+- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 13/03/2023.
+- Crime / Tema: Receptação · Ato infracional (ECA)
+- Resumo: Adolescente que era só carona da moto receptada, sem estar na posse do bem nem haver prova de que a recebeu ou de que agiu em concurso: a conduta é atípica. Mantida a improcedência da representação (ato infracional análogo à receptação).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2249976.pdf
 - Ementa oficial:
-  > O crime de estupro de vulnerável se configura com a conjunção carnal ou prática de ato libidinoso com menor de 14 anos, sendo irrelevante eventual consentimento da vítima para a prática do ato, sua experiência sexual anterior ou existência de relacionamento amoroso com o agente.
-  > (Súmula n. 593, Terceira Seção, julgado em 25/10/2017, DJe de 6/11/2017.)
+  > PROCESSO PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. RECEPTAÇÃO. AUSÊNCIA DE ELEMENTOS PROBATÓRIOS DE QUE O ADOLESCENTE TENHA PRATICADO UM DOS VERBOS NUCLEARES DO TIPO NARRADO NA PEÇA DE REPRESENTAÇÃO, OU DE QUE TENHA INTEGRADO CONCURSO DE PESSOAS EM SUA PRÁTICA. MERO CARONA DO VEÍCULO EVENTUALMENTE ABORDADO PELOS POLICIAIS. AGRAVO NÃO PROVIDO.
+  > 1. No caso, além de não ter sido localizado na posse do bem, uma vez que não era o responsável pela condução do veículo, não existem outros elementos probatórios a indicar que o adolescente tenha recebido, em proveito próprio, a motocicleta apreendida pelos policiais.
+  > 2. Nesse contexto, de rigor o reconhecimento da atipicidade da conduta, pois ausentes quaisquer elementos de prova de que o recorrente tenha praticado um dos verbos nucleares do tipo narrado na peça de representação (e-STJ, fls. 1-6), ou integrado concurso de pessoas em sua prática.
+  > 3. Agravo regimental não provido.
+  > (AgRg no AREsp n. 2.249.976/SP, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 7/3/2023, DJe de 13/3/2023.)
 
-## 857. Súmula nº 587 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 13/09/2017. Publicado em 18/09/2017.
-- Crime / Tema: Tráfico de drogas · Dosimetria
-- Resumo: Majorante do tráfico interestadual dispensa a efetiva transposição da divisa; basta a destinação comprovada.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-587.pdf
-- Ementa oficial:
-  > Para a incidência da majorante prevista no art. 40, V, da Lei n. 11.343/2006, é desnecessária a efetiva transposição de fronteiras entre estados da Federação, sendo suficiente a demonstração inequívoca da intenção de realizar o tráfico interestadual.
-  > (Súmula n. 587, Terceira Seção, julgado em 13/9/2017, DJe de 18/9/2017.)
+## 857. AgRg nos EDcl no AREsp nº 2167621 / SP (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 13/03/2023.
+- Crime / Tema: Tráfico de drogas
+- Resumo: O réu não foi preso em flagrante, os policiais não presenciaram venda e não havia outra prova além da denúncia anônima e dos depoimentos policiais. Depoimento policial só sustenta condenação quando harmônico com as demais provas. Réu absolvido do tráfico (in dubio pro reo).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2167621.pdf
 
-## 858. Súmula nº 588 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 13/09/2017. Publicado em 18/09/2017.
-- Crime / Tema: Violência doméstica · Dosimetria
-- Resumo: Crime com violência ou grave ameaça contra a mulher no ambiente doméstico impede pena restritiva de direitos.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-588.pdf
+## 858. AgRg no RHC nº 143169 / RJ (STJ)
+- Decisão colegiada. Relator: Min. Messod Azulay Neto; redator do acórdão: Min. Ribeiro Dantas. Quinta Turma. Publicado em 02/03/2023.
+- Crime / Tema: Furto · Organização criminosa · Lavagem de dinheiro · Quebra da cadeia de custódia · Prova digital
+- Resumo: Quebra da cadeia de custódia da prova digital: a polícia não documentou a apreensão e a análise dos computadores, sem imagem bit a bit nem hash. É ônus do Estado provar a integridade da prova. São inadmissíveis as provas extraídas e as delas derivadas, e a exigência vale mesmo para fatos anteriores ao Pacote Anticrime.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-143169.pdf
 - Ementa oficial:
-  > A prática de crime ou contravenção penal contra a mulher com violência ou grave ameaça no ambiente doméstico impossibilita a substituição da pena privativa de liberdade por restritiva de direitos.
-  > (Súmula n. 588, Terceira Seção, julgado em 13/9/2017, DJe de 18/9/2017.)
+  > PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NO RECURSO ORDINÁRIO EM HABEAS CORPUS. OPERAÇÃO OPEN DOORS. FURTO, ORGANIZAÇÃO CRIMINOSA E LAVAGEM DE DINHEIRO. ACESSO A DOCUMENTOS DE COLABORAÇÃO PREMIADA. FALHA NA INSTRUÇÃO DO HABEAS CORPUS. CADEIA DE CUSTÓDIA. INOBSERVÂNCIA DOS PROCEDIMENTOS TÉCNICOS NECESSÁRIOS A GARANTIR A INTEGRIDADE DAS FONTES DE PROVA ARRECADADAS PELA POLÍCIA. FALTA DE DOCUMENTAÇÃO DOS ATOS REALIZADOS NO TRATAMENTO DA PROVA. CONFIABILIDADE COMPROMETIDA. PROVAS INADMISSÍVEIS, EM CONSEQUÊNCIA. AGRAVO REGIMENTAL PARCIALMENTE PROVIDO PARA PROVER TAMBÉM EM PARTE O RECURSO ORDINÁRIO.
+  > 1. O habeas corpus não foi adequadamente instruído para comprovar as alegações defensivas referentes ao acesso a documentos da colaboração premiada, o que impede o provimento do recurso no ponto.
+  > 2. A principal finalidade da cadeia de custódia é garantir que os vestígios deixados no mundo material por uma infração penal correspondem exatamente àqueles arrecadados pela polícia, examinados e apresentados em juízo.
+  > 3. Embora o específico regramento dos arts. 158-A a 158-F do CPP (introduzidos pela Lei 13.964/2019) não retroaja, a necessidade de preservar a cadeia de custódia não surgiu com eles. Afinal, a ideia de cadeia de custódia é logicamente indissociável do próprio conceito de corpo de delito, constante no CPP desde a redação original de seu art. 158. Por isso, mesmo para fatos anteriores a 2019, é necessário avaliar a preservação da cadeia de custódia.
+  > 4. A autoridade policial responsável pela apreensão de um computador (ou outro dispositivo de armazenamento de informações digitais) deve copiar integralmente (bit a bit) o conteúdo do dispositivo, gerando uma imagem dos dados: um arquivo que espelha e representa fielmente o conteúdo original.
+  > 5. Aplicando-se uma técnica de algoritmo hash, é possível obter uma assinatura única para cada arquivo, que teria um valor diferente caso um único bit de informação fosse alterado em alguma etapa da investigação, quando a fonte de prova já estivesse sob a custódia da polícia. Comparando as hashes calculadas nos momentos da coleta e da perícia (ou de sua repetição em juízo), é possível detectar se o conteúdo extraído do dispositivo foi modificado.
+  > 6. É ônus do Estado comprovar a integridade e confiabilidade das fontes de prova por ele apresentadas. É incabível, aqui, simplesmente presumir a veracidade das alegações estatais, quando descumpridos os procedimentos referentes à cadeia de custódia. No processo penal, a atividade do Estado é o objeto do controle de legalidade, e não o parâmetro do controle; isto é, cabe ao Judiciário controlar a atuação do Estado-acusação a partir do direito, e não a partir de uma autoproclamada confiança que o Estado-acusação deposita em si mesmo.
+  > 7. No caso dos autos, a polícia não documentou nenhum dos atos por ela praticados na arrecadação, armazenamento e análise dos computadores apreendidos durante o inquérito, nem se preocupou em apresentar garantias de que seu conteúdo permaneceu íntegro enquanto esteve sob a custódia policial. Como consequência, não há como assegurar que os dados informáticos periciados são íntegros e idênticos aos que existiam nos computadores do réu.
+  > 8. Pela quebra da cadeia de custódia, são inadmissíveis as provas extraídas dos computadores do acusado, bem como as provas delas derivadas, em aplicação analógica do art. 157, § 1º, do CPP.
+  > 9. Agravo regimental parcialmente provido, para prover também em parte o recurso ordinário em habeas corpus e declarar a inadmissibilidade das provas em questão.
+  > (AgRg no RHC n. 143.169/RJ, relator Ministro Messod Azulay Neto, relator para acórdão Ministro Ribeiro Dantas, Quinta Turma, julgado em 7/2/2023, DJe de 2/3/2023.)
 
-## 859. Súmula nº 589 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 13/09/2017. Publicado em 18/09/2017.
-- Crime / Tema: Violência doméstica · Princípio da insignificância
-- Resumo: Não se aplica a insignificância a crimes ou contravenções contra a mulher em relações domésticas.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-589.pdf
-- Ementa oficial:
-  > É inaplicável o princípio da insignificância nos crimes ou contravenções penais praticados contra a mulher no âmbito das relações domésticas.
-  > (Súmula n. 589, Terceira Seção, julgado em 13/9/2017, DJe de 18/9/2017.)
+## 859. HC nº 776885 / MG (STJ)
+- Decisão monocrática. Relator: Min. Jesuíno Rissato (Des. convocado do TJDFT). Sexta Turma. Publicado em 14/02/2023.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Fundada suspeita · Inviolabilidade de domicílio
+- Resumo: Denúncia anônima e "características físicas" do suspeito não configuram fundada suspeita para a busca pessoal (art. 244 do CPP), e o ingresso na casa que se seguiu também não tinha fundadas razões. Provas nulas, inclusive as da casa. Ação penal trancada, com extensão ao corréu (art. 580 do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-776885.pdf
 
-## 860. AgRg no Inq nº 1093 / DF (STJ)
-- Decisão colegiada. Relatora: Min.ª Nancy Andrighi. Corte Especial. Publicado em 13/09/2017.
-- **Resultado desfavorável à defesa:** Agravo desprovido (vale pela tese)
-- Crime / Tema: Lavagem de dinheiro · Corrupção passiva · Falsidade ideológica · Colaboração premiada
-- Resumo: O delatado não tem legitimidade nem interesse para impugnar o acordo de colaboração, que não atinge terceiros; a colaboração é delatio criminis, não prova. Agravo desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-inq-1093.pdf
+## 860. RvCr nº 0019378-10.2021.8.26.0000 (TJSP)
+- Decisão colegiada. Relator: Des. André Carvalho e Silva de Almeida. 1º Grupo de Direito Criminal. Publicado em 03/02/2023.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Revisão criminal
+- Resumo: Revisão deferida contra condenação do Júri manifestamente contrária à prova: não havia testemunha presencial, a vítima não foi ouvida em juízo e as testemunhas nada disseram contra os réus. Absolvição por falta de prova da autoria (art. 386, V, do CPP), estendida ao corréu.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rvcr-0019378-10-2021.pdf
 - Ementa oficial:
-  > PROCESSUAL PENAL. INQUÉRITO. COLABORAÇÃO PREMIADA. ART. 4º DA LEI 12.850/13. EXISTÊNCIA, VALIDADE E EFICÁCIA. QUESTIONAMENTO. DELATADO. LEGITIMIDADE E INTERESSE. AUSÊNCIA. NEGÓCIO JURÍDICO PROCESSUAL. EFEITOS. RESTRIÇÃO. NATUREZA JURÍDICA PROCESSUAL. DELATIO CRIMINIS. CONTEÚDO. ELEMENTOS DE CONVICÇÃO. DESTINATÁRIO. ÓRGÃO DA ACUSAÇÃO.
-  > 1. O propósito recursal é determinar se o agravante, citado nas informações prestadas por colaborador, tem interesse e legitimidade para impugnar a existência, validade e eficácia de acordo de colaboração premiada ou se existem razões para o imediato trancamento do presente inquérito por meio da concessão de habeas corpus de ofício.
-  > 2. Como reflexo dos princípios do devido processo legal, da presunção de inocência e da ampla defesa, impõe-se à acusação o ônus de colher, preambularmente, um lastro indiciário mínimo para o exercício da pretensão penal punitiva, o que corresponde ao dever de demonstrar a justa causa, conforme previsto no art. 395, III, do CPP.
-  > 3. A colaboração premiada somou à já existente previsão de qualquer pessoa do povo contribuir com a investigação criminal de crime de ação penal pública incondicionada (arts. 5º, § 3º, e 27 do CPP) a possibilidade de, quando se tratar de coautor ou partícipe, obter benefícios processuais e materiais penais.
-  > 4. Quanto ao aspecto processual, a natureza jurídica da colaboração premiada é de delatio criminis, porquanto é mero recurso à formação da convicção da acusação e não elemento de prova, sendo insuficiente para subsidiar, por si só, a condenação de alguém.
-  > 5. O acordo de colaboração não se confunde com seu conteúdo e as cláusulas de referido acordo não repercutem, nem sequer remotamente, na esfera jurídica de terceiros, razão pela qual não têm esses terceiros interesse jurídico nem legitimidade para sua impugnação.
-  > 6. Na presente hipótese, o agravante questiona a validade de acordo de colaboração, por ter sido firmado por órgão do Ministério Público que não possuiria atribuições e homologado por juiz que não possuiria competência para tratar de fatos que envolvessem autoridade com prerrogativa de foro no STJ. Argumenta, ademais, que a colaboração se referiria a crime diverso daquele envolvido do acordo, o que evidenciaria a ilicitude de seu objeto.
-  > 7. As indagações referentes à atribuição do membro do Parquet ou do juiz que o homologa o acordo não afetam a existência, validade ou veracidade dos elementos de convicção fornecidos ao órgão de acusação, os quais podem ser contraditados no momento processual adequado. Ademais, os crimes objeto do acordo têm íntima relação com aquele supostamente praticado pelo agravante.
-  > 8. Agravo regimental improvido.
-  > (AgRg no Inq n. 1.093/DF, relatora Ministra Nancy Andrighi, Corte Especial, julgado em 6/9/2017, DJe de 13/9/2017.)
+  > Revisão Criminal – Júri – Decisão manifestamente contrário à prova dos autos – Inexistência de testemunhas presenciais – Vítima não ouvida em juízo – Testemunhas que nada disseram contra os denunciados – Revisão deferida para absolver.
+  > (TJSP, Revisão Criminal n. 0019378-10.2021.8.26.0000, relator Desembargador André Carvalho e Silva de Almeida, 1º Grupo de Direito Criminal, julgado em 27/1/2023, publicado em 3/2/2023.)

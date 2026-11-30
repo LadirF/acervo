@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 94 de 96 (decisões 931 a 940)
+# Acervo de Jurisprudência — Cury Advogados — parte 94 de 100 (decisões 931 a 940)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 840 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 884 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,102 +8,105 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 931. Súmula nº 165 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 14/08/1996. Publicado em 23/08/1996.
-- Crime / Tema: Competência · Falso testemunho
-- Resumo: Falso testemunho em processo trabalhista é da Justiça Federal.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-165.pdf
+## 931. ApCrim nº 1.0522.13.000319-0/001 (TJMG)
+- Decisão colegiada. Relator: Juiz convocado Amauri Pinto Ferreira; redator do acórdão: Des. Doorgal Andrada. 4ª Câmara Criminal. Publicado em 27/01/2015.
+- Crime / Tema: Posse ilegal de arma de fogo · Acesso da defesa às provas
+- Resumo: Documentos juntados pela acusação nas contrarrazões, sem vista à defesa, causam nulidade absoluta por cerceamento de defesa. Processo anulado desde a remessa ao Tribunal, para a defesa se manifestar sobre eles. Decisão por maioria, vencido o relator.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-apcrim-1-0522-13-000319.pdf
 - Ementa oficial:
-  > Compete à Justiça Federal processar e julgar crime de falso testemunho cometido no processo trabalhista.
-  > (Súmula n. 165, Terceira Seção, julgado em 14/8/1996, DJ de 23/8/1996.)
+  > APELAÇÃO CRIMINAL. DOCUMENTOS JUNTADOS EM CONTRARRAZÕES, SEM VISTA À DEFESA. VIOLAÇÃO AOS PRINCÍPIOS CONSTITUCIONAIS DO CONTRADITÓRIO E DA AMPLA DEFESA. NULIDADE ABSOLUTA. PRELIMINAR ACOLHIDA.
+  > - A juntada de documentos pela acusação, nas contrarrazões, sem vista à defesa sobre tais documentos, ocasiona cerceamento de defesa, ensejando a nulidade absoluta do feito, por violação aos princípios constitucionais do contraditório e da ampla defesa.
+  > - Preliminar de nulidade acolhida.
+  > V.V.
+  > APELAÇÃO CRIMINAL - CRIME PREVISTO NO ART. 12 DA LEI Nº 10.826/03 - PRELIMINARES - NULIDADE DO PROCESSO - DESRESPEITO ÀS REGRAS DE CONEXÃO E VIOLAÇÃO AOS PRINCÍPIOS DO CONTRADITÓRIO E DA AMPLA DEFESA - INOCORRÊNCIA - ABSOLVIÇÃO - IMPOSSIBILIDADE - ESTADO DE NECESSIDADE E ERRO DE PROIBIÇÃO - CAUSAS EXCLUDENTES DE ILICITUDE E DE CULPABILIDADE NÃO CARACTERIZADAS - REDUÇÃO DO VALOR DA MULTA E DA PRESTAÇÃO PECUNIÁRIA - INVIABILIDADE - PRELIMINARES REJEITADAS E RECURSO DESPROVIDO - ERRO MATERIAL NA SENTENÇA - CORREÇÃO DE OFÍCIO. - Uma vez proferida sentença definitiva em um dos feitos, não há falar em conexão, pois, nesse caso, a unidade dos processos somente ocorrerá em sede de execução, nos termos do disposto no art. 82 do CPP. - Para que haja a configuração do estado de necessidade, é mister que haja uma situação de perigo atual, o que não ocorreu no caso em comento. - É pouco crível que uma pessoa de diligência normal desconheça a proibição de se portar arma de fogo sem a devida autorização legal, mormente após a grande repercussão gerada em torno da campanha pelo desarmamento. - A redução, nesta seara recursal, do valor da prestação pecuniária imposta ao apelante na sentença afigura-se francamente inoportuna, nada impedindo, contudo, que o acusado formule o pedido que entender conveniente perante o Juízo da Execução. - Constatado erro material na fixação da pena, deve-se proceder à sua correção de ofício.
+  > (TJMG, Apelação Criminal n. 1.0522.13.000319-0/001, relator Juiz de Direito Convocado Amauri Pinto Ferreira, relator para o acórdão Desembargador Doorgal Andrada, 4ª Câmara Criminal, julgado em 16/1/2014, publicado em 27/1/2015.)
 
-## 932. Súmula nº 151 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 14/02/1996. Publicado em 26/02/1996.
-- Crime / Tema: Contrabando · Descaminho · Competência
-- Resumo: Contrabando ou descaminho: competência pela prevenção do juízo federal do lugar da apreensão.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-151.pdf
-- Ementa oficial:
-  > A competência para o processo e julgamento por crime de contrabando ou descaminho define-se pela prevenção do juízo federal do lugar da apreensão dos bens.
-  > (Súmula n. 151, Terceira Seção, julgado em 14/2/1996, DJ de 26/2/1996.)
-
-## 933. Súmula nº 147 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 07/12/1995. Publicado em 18/12/1995.
-- Crime / Tema: Competência
-- Resumo: Crime contra servidor público federal, ligado ao exercício da função, é da Justiça Federal.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-147.pdf
-- Ementa oficial:
-  > Compete à Justiça Federal processar e julgar os crimes praticados contra funcionário público federal, quando relacionados com o exercício da função.
-  > (Súmula n. 147, Terceira Seção, julgado em 7/12/1995, DJ de 18/12/1995.)
-
-## 934. Súmula nº 140 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 18/05/1995. Publicado em 24/05/1995.
-- Crime / Tema: Competência
-- Resumo: Crime com indígena como autor ou vítima é da Justiça Comum Estadual.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-140.pdf
-- Ementa oficial:
-  > Compete à Justiça Comum Estadual processar e julgar crime em que o indígena figure como autor ou vítima.
-  > (Súmula n. 140, Terceira Seção, julgado em 18/5/1995, DJ de 24/5/1995.)
-
-## 935. Súmula nº 122 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 01/12/1994. Publicado em 07/12/1994.
-- Crime / Tema: Competência
-- Resumo: Crimes conexos federal e estadual são julgados juntos pela Justiça Federal (não se aplica o art. 78, II, a, do CPP).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-122.pdf
-- Ementa oficial:
-  > Compete à Justiça Federal o processo e julgamento unificado dos crimes conexos de competência federal e estadual, não se aplicando a regra do art. 78, II, "a", do Código de Processo Penal.
-  > (Súmula n. 122, Terceira Seção, julgado em 1/12/1994, DJ de 7/12/1994.)
-
-## 936. Súmula nº 107 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 16/06/1994. Publicado em 22/06/1994.
-- Crime / Tema: Estelionato · Competência
-- Resumo: Estelionato com guias previdenciárias falsificadas, sem lesão à autarquia federal, é da Justiça Estadual.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-107.pdf
-- Ementa oficial:
-  > Compete à Justiça Comum Estadual processar e julgar crime de estelionato praticado mediante falsificação das guias de recolhimento das contribuições previdenciárias, quando não ocorrente lesão a autarquia federal.
-  > (Súmula n. 107, Terceira Seção, julgado em 16/6/1994, DJ de 22/6/1994.)
-
-## 937. Súmula nº 108 (STJ)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 16/06/1994. Publicado em 22/06/1994.
-- Crime / Tema: Ato infracional (ECA)
-- Resumo: Só o juiz pode aplicar medida socioeducativa ao adolescente infrator.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-108.pdf
-- Ementa oficial:
-  > A aplicação de medidas socio-educativas ao adolescente, pela prática de ato infracional, é da competência exclusiva do juiz.
-  > (Súmula n. 108, Terceira Seção, julgado em 16/6/1994, DJ de 22/6/1994.)
-
-## 938. Súmula nº 104 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 19/05/1994. Publicado em 26/05/1994.
-- Crime / Tema: Uso de documento falso · Competência
-- Resumo: Falsificação e uso de documento falso de escola particular são da Justiça Estadual.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-104.pdf
-- Ementa oficial:
-  > Compete à Justiça Estadual o processo e julgamento dos crimes de falsificação e uso de documento falso relativo a estabelecimento particular de ensino.
-  > (Súmula n. 104, Terceira Seção, julgado em 19/5/1994, DJ de 26/5/1994.)
-
-## 939. Súmula nº 96 (STJ)
+## 932. Súmula Vinculante nº 35 (STF)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 03/03/1994. Publicado em 10/03/1994.
-- Crime / Tema: Extorsão
-- Resumo: A extorsão se consuma independentemente da obtenção da vantagem indevida (crime formal).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-96.pdf
+- Súmula vinculante aprovada pelo Plenário em 16/10/2014. Publicado em 24/10/2014.
+- Crime / Tema: Suspensão condicional do processo
+- Resumo: Homologação da transação penal não faz coisa julgada; descumprida, o MP pode retomar a persecução.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sv-35.pdf
 - Ementa oficial:
-  > O crime de extorsão consuma-se independentemente da obtenção da vantagem indevida.
-  > (Súmula n. 96, Terceira Seção, julgado em 3/3/1994, DJ de 10/3/1994.)
+  > A homologação da transação penal prevista no artigo 76 da Lei 9.099/1995 não faz coisa julgada material e, descumpridas suas cláusulas, retoma-se a situação anterior, possibilitando-se ao Ministério Público a continuidade da persecução penal mediante oferecimento de denúncia ou requisição de inquérito policial.
+  > (STF, Súmula Vinculante n. 35, Tribunal Pleno, aprovada em 16/10/2014, DJe de 24/10/2014.)
 
-## 940. Súmula nº 90 (STJ)
+## 933. Súmula Vinculante nº 36 (STF)
 - **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 21/10/1993. Publicado em 26/10/1993.
-- Crime / Tema: Competência
-- Resumo: Crime militar do PM vai à Justiça Militar estadual; o crime comum simultâneo, à Justiça Comum.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-90.pdf
+- Súmula vinculante aprovada pelo Plenário em 16/10/2014. Publicado em 24/10/2014.
+- Crime / Tema: Competência · Uso de documento falso
+- Resumo: Falsificação e uso de CIR ou CHA da Marinha por civil são da Justiça Federal comum.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sv-36.pdf
 - Ementa oficial:
-  > Compete à Justiça Estadual Militar processar e julgar o policial militar pela prática do crime militar, e à Comum pela prática do crime comum simultâneo àquele.
-  > (Súmula n. 90, Terceira Seção, julgado em 21/10/1993, DJ de 26/10/1993.)
+  > Compete à Justiça Federal comum processar e julgar civil denunciado pelos crimes de falsificação e de uso de documento falso quando se tratar de falsificação da Caderneta de Inscrição e Registro (CIR) ou de Carteira de Habilitação de Amador (CHA), ainda que expedidas pela Marinha do Brasil.
+  > (STF, Súmula Vinculante n. 36, Tribunal Pleno, aprovada em 16/10/2014, DJe de 24/10/2014.)
+
+## 934. Súmula nº 511 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 11/06/2014. Publicado em 16/06/2014.
+- Crime / Tema: Furto
+- Resumo: Furto privilegiado é possível no furto qualificado, se a qualificadora for objetiva e houver primariedade e pequeno valor.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-511.pdf
+- Ementa oficial:
+  > É possível o reconhecimento do privilégio previsto no § 2º do art. 155 do CP nos casos de crime de furto qualificado, se estiverem presentes a primariedade do agente, o pequeno valor da coisa e a qualificadora for de ordem objetiva.
+  > (Súmula n. 511, Terceira Seção, julgado em 11/6/2014, DJe de 16/6/2014.)
+
+## 935. Súmula nº 513 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 11/06/2014. Publicado em 16/06/2014.
+- Crime / Tema: Posse ilegal de arma de fogo
+- Resumo: A abolitio criminis temporária do Estatuto alcança a posse de arma com numeração raspada, até 23/10/2005.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-513.pdf
+- Ementa oficial:
+  > A 'abolitio criminis' temporária prevista na Lei n. 10.826/2003 aplica-se ao crime de posse de arma de fogo de uso permitido com numeração, marca ou qualquer outro sinal de identificação raspado, suprimido ou adulterado, praticado somente até 23/10/2005.
+  > (Súmula n. 513, Terceira Seção, julgado em 11/6/2014, DJe de 16/6/2014.)
+
+## 936. Súmula nº 500 (STJ)
+- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
+- Súmula aprovada pela Terceira Seção em 23/10/2013. Publicado em 28/10/2013.
+- Crime / Tema: Corrupção de menores
+- Resumo: Corrupção de menores (art. 244-B do ECA) é crime formal: dispensa prova da efetiva corrupção.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-500.pdf
+- Ementa oficial:
+  > A configuração do crime do art. 244-B do ECA independe da prova da efetiva corrupção do menor, por se tratar de delito formal.
+  > (Súmula n. 500, Terceira Seção, julgado em 23/10/2013, DJe de 28/10/2013.)
+
+## 937. Súmula nº 501 (STJ)
+- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
+- Súmula aprovada pela Terceira Seção em 23/10/2013. Publicado em 28/10/2013.
+- Crime / Tema: Tráfico de drogas · Dosimetria
+- Resumo: Lei 11.343/2006 retroage se, aplicada por inteiro, for mais favorável; vedada a combinação de leis.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-501.pdf
+- Ementa oficial:
+  > É cabível a aplicação retroativa da Lei n. 11.343/2006, desde que o resultado da incidência das suas disposições, na íntegra, seja mais favorável ao réu do que o advindo da aplicação da Lei n. 6.368/1976, sendo vedada a combinação de leis.
+  > (Súmula n. 501, Terceira Seção, julgado em 23/10/2013, DJe de 28/10/2013.)
+
+## 938. Súmula nº 502 (STJ)
+- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
+- Súmula aprovada pela Terceira Seção em 23/10/2013. Publicado em 28/10/2013.
+- Crime / Tema: Violação de direito autoral
+- Resumo: Expor à venda CDs e DVDs piratas é crime do art. 184, § 2º, do CP.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-502.pdf
+- Ementa oficial:
+  > Presentes a materialidade e a autoria, afigura-se típica, em relação ao crime previsto no art. 184, § 2º, do CP, a conduta de expor à venda CDs e DVDs piratas.
+  > (Súmula n. 502, Terceira Seção, julgado em 23/10/2013, DJe de 28/10/2013.)
+
+## 939. Súmula nº 491 (STJ)
+- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
+- Súmula aprovada pela Terceira Seção em 08/08/2012. Publicado em 13/08/2012.
+- Crime / Tema: Execução penal
+- Resumo: É inadmissível a progressão de regime per saltum.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-491.pdf
+- Ementa oficial:
+  > É inadmissível a chamada progressão per saltum de regime prisional.
+  > (Súmula n. 491, Terceira Seção, julgado em 8/8/2012, DJe de 13/8/2012.)
+
+## 940. Súmula nº 492 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 08/08/2012. Publicado em 13/08/2012.
+- Crime / Tema: Ato infracional (ECA) · Tráfico de drogas
+- Resumo: Ato infracional análogo ao tráfico, por si só, não impõe internação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-492.pdf
+- Ementa oficial:
+  > O ato infracional análogo ao tráfico de drogas, por si só, não conduz obrigatoriamente à imposição de medida socioeducativa de internação do adolescente.
+  > (Súmula n. 492, Terceira Seção, julgado em 8/8/2012, DJe de 13/8/2012.)

@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 78 de 96 (decisões 771 a 780)
+# Acervo de Jurisprudência — Cury Advogados — parte 78 de 100 (decisões 771 a 780)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 840 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 884 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,120 +8,178 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 771. AgRg no REsp nº 2173273 / MG (STJ)
-- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 16/06/2025.
-- Crime / Tema: Tráfico de drogas · Fundada suspeita · Inviolabilidade de domicílio
-- Resumo: Ingresso em domicílio ilícito: denúncia anônima e nervosismo não são fundadas razões, e o consentimento do morador não foi comprovado. Absolvição mantida (tráfico).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2173273.pdf
-- Ementa oficial:
-  > AGRAVO REGIMENTAL EM RECURSO ESPECIAL. TRÁFICO DE DROGAS. INGRESSO EM DOMICÍLIO. FUNDADAS RAZÕES. AUSÊNCIA. DENÚNCIA ANÔNIMA. NERVOSISMO. ELEMENTOS SUBJETIVOS INSUFICIENTES. CONSENTIMENTO DO MORADOR. NÃO COMPROVAÇÃO. ILICITUDE DA PROVA. ABSOLVIÇÃO MANTIDA. AGRAVO REGIMENTAL NÃO PROVIDO.
-  > 1. O Plenário do Supremo Tribunal Federal, por ocasião do julgamento do RE n. 603.616/RO, com repercussão geral previamente reconhecida (Tema n. 280), assentou que "a entrada forçada em domicílio sem mandado judicial só é lícita, mesmo em período noturno, quando amparada em fundadas razões, devidamente justificadas a posteriori, que indiquem que dentro da casa ocorre situação de flagrante delito, sob pena de responsabilidade disciplinar, civil e penal do agente ou da autoridade e de nulidade dos atos praticados" (Rel. Ministro Gilmar Mendes, DJe 10/5/2016).
-  > 2. Consoante entendimento do Supremo Tribunal Federal, a notícia anônima de crime, por si só, não é apta para instaurar inquérito policial; ela pode servir de base válida à investigação e à persecução criminal, desde que haja prévia verificação de sua credibilidade em apurações preliminares, ou seja, desde que haja investigações prévias para verificar a verossimilhança da notitia criminis anônima. Assim, com muito mais razão, não há como se admitir que denúncia anônima seja elemento válido para violar franquias constitucionais (à liberdade, ao domicílio, à intimidade).
-  > 3. No caso concreto, segundo consta dos autos, policiais militares receberam denúncia anônima quanto à comercialização de drogas em determinado endereço. Ao lá chegarem, encontraram o acusado na porta da residência, o qual supostamente demonstrou nervosismo. Abordaram-no e este haveria confessado o armazenamento de drogas, bem como franqueado o acesso dos policiais ao imóvel.
-  > 4. No caso dos autos, não há comprovação do consentimento livre e voluntário para o ingresso em domicílio. Com efeito, soa completamente inverossímil a versão policial, ao narrar que o réu, depois de ser abordado em via pública, haveria livre e espontaneamente confessado ter drogas em casa e franqueado o ingresso no domicílio para uma varredura à procura de substâncias ilícitas. Ora, um mínimo de vivência e de bom senso sugerem a falta de credibilidade de tal versão. Pelas circunstâncias em que ocorreram os fatos –, quantidade de policiais, todos armados etc. –, não se mostra crível a voluntariedade e a liberdade para consentir no ingresso. Ademais, O suposto nervosismo genérico do acusado, isoladamente, não é suficiente para justificar o imediato ingresso em domicílio.
-  > 5. Agravo regimental não provido.
-  > (AgRg no REsp n. 2.173.273/MG, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 11/6/2025, DJEN de 16/6/2025.)
+## 771. HC nº 1088218 / SP (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 03/06/2026.
+- Crime / Tema: Violência doméstica · Perseguição · Ameaça · Prisão e medidas cautelares
+- Resumo: A preventiva decretada só pelo descumprimento de medida protetiva perde o fundamento quando o próprio MP arquiva o inquérito desse descumprimento por atipicidade (encontro fortuito, sem dolo). Sem fato novo e contemporâneo, a condição de foragido não basta para mantê-la, e as medidas protetivas vigentes já resguardam a vítima. Preventiva revogada, facultadas as cautelares do art. 319 do CPP.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1088218.pdf
 
-## 772. Rcl nº 80.133 / PR (STF)
-- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 05/06/2025.
-- Crime / Tema: Prova digital · Acesso da defesa às provas
-- Resumo: Súmula Vinculante 14: a defesa tem direito a todo o material extraído dos aparelhos periciados, sem filtragem prévia do perito, do MP ou do juiz; só a defesa decide o que lhe é útil. Acesso integral em 5 dias e audiências suspensas até a análise.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-80133.pdf
-
-## 773. AREsp nº 2895381 / RJ (STJ)
-- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 28/05/2025.
-- Crime / Tema: Infanticídio · Pronúncia · Testemunho indireto
-- Resumo: A pronúncia por infanticídio não pode se apoiar só em elementos do inquérito nem em testemunho de 'ouvir dizer', sem prova mínima produzida em juízo. Ré despronunciada (art. 123 do CP).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2895381.pdf
+## 772. AgRg no RHC nº 235625 / SP (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 01/06/2026.
+- Crime / Tema: Violência doméstica · Quebra da cadeia de custódia · Prova digital
+- Resumo: A cadeia de custódia da prova digital não é formalismo. Não houve laudo de extração, indicação de como os vídeos chegaram à polícia, hash nem registro do percurso, e a defesa só viu uma regravação da tela do sistema: a integridade não está demonstrada. Presunção de idoneidade e fé pública da servidora não suprem a falta, e não se pode exigir da defesa a prova da adulteração (prova diabólica). A questão é objetiva e cabe em HC. Vídeos inadmissíveis, ressalvada perícia nos originais. Agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-235625.pdf
 - Ementa oficial:
-  > DIREITO PENAL. AGRAVO EM RECURSO ESPECIAL. PRONÚNCIA. INFANTICÍDIO. DESPRONÚNCIA. RECURSO PROVIDO.
-  > I. Caso em exame
-  > 1. Agravo em recurso especial interposto contra decisão que inadmitiu recurso especial manejado contra acórdão do Tribunal de Justiça do Estado do Rio de Janeiro, que manteve a sentença de pronúncia da recorrente pelo crime de infanticídio, nos termos do artigo 123 do Código Penal.
-  > 2. A sentença de pronúncia foi mantida com base, essencialmente, em elementos de prova colhidos durante a fase investigativa.
-  > II. Questão em discussão
-  > 3. A questão em discussão consiste em saber se a pronúncia pode se fundamentar exclusivamente em elementos colhidos durante o inquérito policial.
-  > 4. A questão também envolve a análise da validade de testemunho indireto como prova idônea para fundamentar a pronúncia.
-  > III. Razões de decidir
-  > 5. A pronúncia não pode se fundamentar exclusivamente em elementos colhidos durante o inquérito policial, sem lastro probatório mínimo produzido em juízo, conforme orientação jurisprudencial do STJ.
-  > 6. Testemunho indireto (prova de "ouvir dizer") não é considerado prova suficiente para um juízo positivo na fase da pronúncia, em conformidade com o entendimento do STJ.
-  > 7. O contexto delineado no acórdão impugnado indica a ausência de lastro probatório mínimo em elementos judicializados, impondo-se a despronúncia da recorrente.
-  > IV. Dispositivo e tese
-  > 8. Recurso provido para despronunciar a recorrente do crime contra a vida a ela imputado (art. 123 do Código Penal).
-  > Tese de julgamento: "1. A pronúncia não pode se fundamentar exclusivamente em elementos colhidos durante o inquérito policial, sem lastro probatório mínimo produzido em juízo.
-  > 2. Testemunho indireto não é considerado prova suficiente para um juízo positivo na fase da pronúncia".
-  > (AREsp n. 2.895.381/RJ, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 20/5/2025, DJEN de 28/5/2025.)
+  > PROCESSUAL PENAL. AGRAVO REGIMENTAL NO RECURSO ORDINÁRIO EM HABEAS CORPUS. PROVA DIGITAL. CADEIA DE CUSTÓDIA. DOCUMENTAÇÃO MÍNIMA. REGULAR ARRECADAÇÃO, PRESERVAÇÃO, EXTRAÇÃO E ARMAZENAMENTO. INADEQUAÇÃO DO HABEAS CORPUS. NÃO OCORRÊNCIA. QUESTÃO OBJETIVAMENTE VERIFICÁVEL A PARTIR DOS AUTOS. AUSÊNCIA DE LAUDO TÉCNICO DE EXTRAÇÃO, DE INDICAÇÃO DO MEIO DE ENTREGA E DE FORMALIZAÇÃO DO PERCURSO DA PROVA DIGITAL. IMPOSSIBILIDADE DE BAIXAR OS ARQUIVOS APÓS A INSERÇÃO NO SISTEMA. DISPONIBILIZAÇÃO DE NOVO LINK A PARTIR DE GRAVAÇÃO DA TELA DO SISTEMA. PRESUNÇÃO DE IDONEIDADE DA PROVA E FÉ PÚBLICA DA SERVIDORA. INSUFICIÊNCIA. INTEGRIDADE, MESMIDADE E AUDITABILIDADE NÃO DEMONSTRADAS. INADMISSIBILIDADE DAS PROVAS DIGITAIS, NO ESTADO ATUAL. AGRAVO REGIMENTAL NÃO PROVIDO.
+  > 1. A controvérsia deduzida no habeas corpus diz respeito à existência, ou não, de documentação mínima apta a demonstrar a regular arrecadação, preservação, extração e armazenamento de elementos de prova digitais, matéria objetivamente verificável a partir da leitura dos autos e que não exige reexame aprofundado da narrativa fática nem incursão valorativa sobre a suficiência do conteúdo dos vídeos para futura condenação.
+  > 2. A cadeia de custódia da prova digital não traduz simples formalismo procedimental, mas instrumento voltado a assegurar a idoneidade epistemológica da prova, a correspondência entre o vestígio originariamente arrecadado e o elemento submetido ao contraditório e à valoração jurisdicional, bem como a sua integridade, mesmidade e auditabilidade.
+  > 3. No caso, não há notícia de: apreensão técnica do equipamento de origem; laudo descrevendo a forma de extração dos arquivos; indicação do meio pelo qual teriam sido entregues à autoridade policial; referência à geração e confrontação de hash; ou formalização adequada do percurso percorrido pela prova digital até sua inserção no sistema policial.
+  > 4. A circunstância de os arquivos, após inseridos no Portal de Vídeos da Polícia Civil, não mais poderem ser baixados, tendo a visualização franqueada à defesa decorrido de nova captação mediante gravação daquilo que aparecia na tela do sistema, reforça a ausência de demonstração objetiva da integridade da prova.
+  > 5. A mera informação de que o link estaria identificado como proveniente de câmera de segurança ou de aparelho celular, o relatório policial descritivo e a invocação de presunção de idoneidade da prova ou de fé pública da servidora não suprem, no caso, a ausência de documentação técnica objetiva e auditável acerca da obtenção, preservação e integridade dos arquivos.
+  > 6. Em se tratando de prova digital, a ausência de documentação técnica pode inviabilizar o próprio acesso aos parâmetros necessários para a identificação de eventual adulteração, não sendo legítimo inverter contra a defesa o ônus de demonstrar precisamente aquilo cuja averiguação se tornou inviável pela própria deficiência da custódia estatal, sob pena de verdadeira prova diabólica.
+  > 7. Mantém-se, assim, a conclusão de que as provas digitais, da forma como juntadas aos autos, são inadmissíveis, com ressalva de eventual perícia, caso ainda existentes os arquivos originais ou fonte primária tecnicamente idônea e viável sua análise.
+  > 8. Agravo regimental não provido.
+  > (AgRg no RHC n. 235.625/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 27/5/2026, DJEN de 1/6/2026.)
 
-## 774. AgRg no AREsp nº 2243364 / MG (STJ)
-- Decisão colegiada. Relator: Min. Otávio de Almeida Toledo (Des. convocado do TJSP). Sexta Turma. Publicado em 15/04/2025.
-- Crime / Tema: Tráfico de drogas · Tráfico privilegiado
-- Resumo: Oferecer droga de graça a preso é tráfico (art. 33, caput), e não a figura do § 2º. Mas a quantidade ínfima e a falta de intuito de lucro justificam o tráfico privilegiado mesmo com maus antecedentes não específicos. Agravo desprovido; ordem concedida de ofício: 2 anos e 6 meses, regime aberto e penas restritivas de direitos.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2243364.pdf
+## 773. EDcl no AgRg no AREsp nº 2410587 / AP (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/05/2026.
+- Crime / Tema: Roubo · Reconhecimento de pessoa
+- Resumo: Embargos acolhidos para suprir omissão sobre ilegalidade flagrante: reconhecimento por foto na delegacia sem o art. 226 do CPP, confirmado só pela vítima em juízo e sem outra prova independente (Tema 1.258/STJ). HC de ofício: réu absolvido do roubo, com extensão aos corréus (art. 580 do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2410587.pdf
 - Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL. TRÁFICO DE DROGAS. AUSÊNCIA DE IMPUGNAÇÃO DA DECISÃO DE INADMISSIBILIDADE. AGRAVO NÃO PROVIDO. TRÁFICO PRIVILEGIADO. ORDEM DE HABEAS CORPUS CONCEDIDA DE OFÍCIO.
-  > I. Caso em exame
-  > 1. Agravo regimental interposto contra decisão monocrática que não conheceu do agravo em recurso especial em virtude do óbice da Súmula n. 182/STJ. A parte agravante alega ter impugnado a Súmula n. 83/STJ.
-  > II. Questão em discussão
-  > 2. A discussão consiste em saber se a conduta de oferecer droga gratuitamente a pessoa reclusa em estabelecimento prisional pode ser desclassificada para o tipo penal do art. 33, § 2º, da Lei n. 11.343/2006 ou se deve ser enquadrada no caput do mesmo artigo.
-  > 3. Outro ponto diz respeito à possibilidade de concessão de habeas corpus de ofício para reconhecer a minorante do tráfico privilegiado, considerando a quantidade ínfima de droga e os maus antecedentes do acusado.
-  > III. Razões de decidir
-  > 4. A conduta de oferecer droga gratuitamente amolda-se ao caput do art. 33 da Lei n. 11.343/2006, não se enquadrando nos núcleos verbais do § 2º, que exigem induzir, instigar ou auxiliar ao uso indevido de droga.
-  > 5. A ínfima quantidade de droga apreendida e a ausência de intuito lucrativo justificam a aplicação da minorante do tráfico privilegiado, prevista no art. 33, § 4º, da Lei n. 11.343/2006, mesmo diante de maus antecedentes não específicos.
-  > 6. A pena foi redimensionada para 02 (dois) anos e 06 (seis) meses de reclusão, em regime inicial aberto, substituída por duas restritivas de direito, considerando a confissão do acusado e a interpretação sistemática dos arts. 33, § 3º, e 67 do Código Penal.
-  > IV. Dispositivo e tese
-  > 7. Agravo regimental não provido e ordem de habeas corpus concedida de ofício.
+  > EMBARGOS DE DECLARAÇÃO EM AGRAVO REGIMENTAL EM AGRAVO EM RECURSO ESPECIAL. DIREITO PENAL E PROCESSUAL PENAL. NULIDADE DO RECONHECIMENTO FOTOGRÁFICO REALIZADO NA FASE INQUISITORIAL. DESCUMPRIMENTO DAS REGRAS DE RECONHECIMENTO PESSOAL. TEMA REPETITIVO 1.258/STJ. OMISSÃO QUANTO À ANÁLISE DA ILEGALIDADE FLAGRANTE. CONTROLE DE LEGALIDADE. IMPUGNAÇÃO ESPECÍFICA E SÚMULAS 182 E 7/STJ. INSUFICIÊNCIA PROBATÓRIA. PROVA DERIVADA CONTAMINADA. CONCESSÃO DE HABEAS CORPUS DE OFÍCIO. EFEITO EXTENSIVO AOS CORRÉUS. ABSOLVIÇÃO.
+  > Embargos de declaração acolhidos. Ordem concedida de ofício com extensão aos demais réus.
+  > (EDcl no AgRg no AREsp n. 2.410.587/AP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/5/2026, DJEN de 18/5/2026.)
+
+## 774. HC nº 1024858 / AP (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 13/05/2026.
+- Crime / Tema: Crimes ambientais · ANPP · Justa causa
+- Resumo: Sem oferta do ANPP nem recusa fundamentada do MP, o processo é nulo desde a denúncia. Ordem concedida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1024858.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. HABEAS CORPUS. DESMORONAMENTO QUALIFICADO PELO RESULTADO MORTE E CRIME DE POLUIÇÃO. ACORDO DE NÃO PERSECUÇÃO PENAL. FASE PRÉ-PROCESSUAL. AUSÊNCIA DE MANIFESTAÇÃO MOTIVADA DO MINISTÉRIO PÚBLICO. NULIDADE ABSOLUTA. CONSTRANGIMENTO ILEGAL CONFIGURADO.
+  > 1. Por se tratar de poder-dever do Ministério Público, a ausência de oferta tempestiva do Acordo de Não Persecução Penal (ANPP), desacompanhada de motivação, acarreta nulidade absoluta do processo. A proposta apresentada após o recebimento da denúncia é extemporânea. Precedentes.
+  > 2. A deflagração da ação penal, sem a prévia oferta do ANPP ou sem recusa ministerial devidamente fundamentada, revela a ausência de justa causa para o exercício da pretensão punitiva e causa prejuízo ao réu.
+  > 3. Caso em que se impõe o reconhecimento da nulidade do processo desde o oferecimento da denúncia – não apenas o sobrestamento da ação penal (como determinado pelo Tribunal estadual), até manifestação motivada do Ministério Público sobre a viabilidade do ANPP, conforme os requisitos legais.
+  > 4. Ordem concedida para anular o processo desde o oferecimento da denúncia.
+  > (HC n. 1.024.858/AP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 6/5/2026, DJEN de 13/5/2026.)
+
+## 775. AgRg no AREsp nº 2786040 / GO (STJ)
+- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 13/05/2026.
+- Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio · Fundada suspeita
+- Resumo: A afirmação de corréus presos em flagrante de que compraram a droga na casa do acusado, sem confirmação por nenhum outro elemento, não é fundada razão para entrar sem mandado. O Estado não provou o consentimento do morador. Provas nulas e réu absolvido; a busca veicular dos corréus foi considerada válida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2786040.pdf
+- Ementa oficial:
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. BUSCA DOMICILIAR. ILICITUDE DAS PROVAS. ABSOLVIÇÃO. AGRAVO REGIMENTAL NÃO PROVIDO.
+  > I. CASO EM EXAME
+  > 1. Agravo regimental interposto pelo Ministério Público Federal contra decisão monocrática que reconheceu a ilicitude do ingresso dos policiais no domicílio do agravado, anulou as provas obtidas a partir da busca domiciliar considerada ilícita e absolveu o agravado das imputações contra ele formuladas, nos termos do art. 386, II, do Código de Processo Penal.
+  > 2. O agravante sustenta que havia fundadas razões para o ingresso no domicílio do agravado, com base em informações fornecidas pelos corréus, que haviam sido presos em flagrante momentos antes, e que indicaram o agravado como fornecedor das drogas.
+  > II. QUESTÃO EM DISCUSSÃO
+  > 3. A questão em discussão consiste em saber se o ingresso dos policiais no domicílio do agravado, sem mandado judicial, foi amparado por fundadas razões que justificassem a medida, considerando as informações fornecidas pelos corréus e os elementos encontrados na busca veicular.
+  > III. RAZÕES DE DECIDIR
+  > 4. A decisão agravada foi mantida, pois o ingresso no domicílio do agravado não foi precedido de mandado judicial nem de justa causa comprovada, sendo necessário o consentimento do morador, que não foi demonstrado.
+  > 5. A ilicitude das provas obtidas mediante ingresso domiciliar sem mandado judicial foi reconhecida, uma vez que não havia elementos probatórios independentes que justificassem a medida.
+  > 6. Na ausência de justa causa para o ingresso no domicílio e na inexistência de provas válidas obtidas de forma lícita, as provas derivadas da busca domiciliar foram consideradas ilícitas, sendo aplicável a Teoria dos Frutos da Árvore Envenenada.
+  > 7. A absolvição do agravado foi determinada, considerando que os únicos elementos de prova quanto à materialidade delitiva eram decorrentes da busca domiciliar ilícita.
+  > IV. DISPOSITIVO E TESE
+  > 8. Resultado do Julgamento: Agravo regimental não provido.
+  > Tese de julgamento [na ementa oficial a tese saiu em branco; texto extraído do voto do relator, que reproduz a decisão monocrática, em que o réu era o agravante]: "os policiais se deslocaram até a residência do agravante porque foram informados pelos ocupantes do veículo de que a droga foi adquirida com aquele. Entretanto, nota-se que este fato não foi confirmado previamente por nenhum elemento probatório, mas somente sustentado na narrativa dos corréus. Destarte, a medida deveria ser precedida de mandado judicial, com melhor esclarecimento do vínculo do agravante com a venda das drogas aos corréus." […] "o ônus para comprovar o suposto consentimento do morador para a entrada dos policiais no imóvel é do Estado que o alega."
+  > (AgRg no AREsp n. 2.786.040/GO, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 5/5/2026, DJEN de 13/5/2026.)
+
+## 776. AgRg no AgRg no HC nº 1041340 / RS (STJ)
+- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/04/2026.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Quebra da cadeia de custódia · Prova digital · Acesso da defesa às provas
+- Resumo: Havendo requerimento, a defesa deve poder examinar, no órgão oficial e com perito, a cópia forense integral das extrações (UFD, UFDX e UFDR) e a documentação técnica; relatórios em PDF e áudios selecionados não bastam, sobretudo diante de alegação concreta de manipulação (art. 158-A, § 6º, do CPP). Agravo do MP improvido; preliminares a reexaminar na origem.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1041340.pdf
+- Ementa oficial:
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL EM HABEAS CORPUS. PROVA DIGITAL EXTRAÍDA DE APARELHOS CELULARES. CADEIA DE CUSTÓDIA. ACESSO À CÓPIA FORENSE INTEGRAL (UFD E UFDX, ALÉM DE UFDR), E DOCUMENTAÇÃO TÉCNICA. CONTRADITÓRIO E AMPLA DEFESA. AGRAVO REGIMENTAL IMPROVIDO.
+  > I. CASO EM EXAME
+  > 1. Agravo regimental interposto pelo Ministério Público estadual contra decisão monocrática que, em habeas corpus, concedeu ordem, de ofício, para determinar a disponibilização à defesa da íntegra das extrações dos aparelhos celulares apreendidos em ação penal por tráfico e associação para o tráfico, em formato de cópia forense (UFD, UFDX, além de UFDR), com documentação técnica respectiva, assegurando exame técnico assistido e posterior reavaliação, pelo Tribunal de origem, das preliminares sobre integridade e admissibilidade das provas digitais.
+  > 2. O agravante alega utilização indevida do habeas corpus como sucedâneo recursal, impossibilidade de reexame aprofundado de provas na via estreita do writ, observância do art. 158 -A, § 6º, do Código de Processo Penal pela disponibilização de relatórios de extração em cartório com possibilidade de cotejo técnico e ausência de prejuízo concreto, bem como sustenta que a não entrega de cópia integral dos dados extraídos não caracterizaria quebra da cadeia de custódia desde que garantido o acesso ao material probatório.
+  > II. QUESTÃO EM DISCUSSÃO
+  > 3. A questão em discussão consiste em saber se, diante de alegações específicas de cerceamento de defesa e de possível manipulação ou edição de relatórios de extração de dados de aparelhos celulares, a disponibilização à defesa apenas de relatórios em PDF e arquivos de áudio selecionados, sem acesso à cópia forense integral das extrações (UFD, UFDX, além de UFDR), e à documentação técnica respectiva, atende ao disposto no art. 158-A, § 6º, do Código de Processo Penal e assegura o pleno contraditório, a ampla defesa e a paridade de armas.
+  > III. RAZÕES DE DECIDIR
+  > 4. O art. 158-A, § 6º, do Código de Processo Penal impõe ao Estado o dever de, havendo requerimento, disponibilizar, no ambiente do órgão oficial, sob guarda institucional e na presença de perito oficial, o material probatório que serviu de base à perícia, o que, em se tratando de prova digital, abrange a cópia forense integral das extrações e a documentação técnica correlata.
+  > 5. A jurisprudência desta Corte Superior exige, para a integridade e auditabilidade da prova digital, a preservação da cadeia de custódia e a possibilidade de exame técnico independente, o que inclui o acesso à imagem forense completa dos dispositivos eletrônicos e, quando existentes, aos hashes e relatórios de extração.
+  > 6. No caso concreto, embora a instância de origem tenha registrado a disponibilização de relatórios em cartório e admitido a prática de inserir numeração de páginas nos relatórios como “não recomendável”, a defesa demonstrou que o acesso efetivo limitou-se a arquivos em PDF e áudios em formato OPUS reunidos em pastas de “seleção de áudios degravados”, sem comprovação de acesso à íntegra das extrações em formato forense (UFD, UFDX, além de UFDR) e sem disponibilização da documentação técnica pertinente, o que impede o exercício pleno do contraditório e da paridade de armas diante de suspeitas de edição ou manipulação.
+  > 7. A orientação segundo a qual não é obrigatória a transcrição integral de áudios não exonera o Estado do dever de garantir à defesa o acesso integral ao material probatório que serviu de base à perícia, especialmente quando há alegações concretas sobre a integridade das provas digitais e quando o acesso se mostra restrito a seleções de conteúdo dissociadas da íntegra das extrações forenses.
+  > 8. Mostra-se adequada e proporcional a determinação de disponibilizar a íntegra das extrações em formato de cópia forense, assegurar exame técnico assistido pela defesa e remeter ao Tribunal de origem a reavaliação das preliminares sobre integridade e admissibilidade da prova digital à luz dos resultados periciais, inexistindo usurpação de competência das instâncias ordinárias nem utilização abusiva do habeas corpus.
+  > IV. DISPOSITIVO E TESE
+  > 9. Resultado do Julgamento: Agravo regimental improvido.
   > Tese de julgamento:
-  > 1. A conduta de oferecer droga gratuitamente a pessoa reclusa amolda-se ao caput do art. 33 da Lei n. 11.343/2006.
-  > 2. A aplicação da minorante do tráfico privilegiado é excepcionalmente justificada pela ínfima quantidade de droga e ausência de intuito lucrativo, mesmo diante dos maus antecedentes não específicos.
-  > 3. A pena pode ser substituída por restritivas de direito, considerando a confissão e a interpretação sistemática dos dispositivos penais.
-  > (AgRg no AREsp n. 2.243.364/MG, relator Ministro Otávio de Almeida Toledo (Desembargador Convocado do TJSP), Sexta Turma, julgado em 8/4/2025, DJEN de 15/4/2025.)
+  > 1. Havendo requerimento, o art. 158-A, § 6º, do Código de Processo Penal impõe ao Estado o dever de disponibilizar à defesa, no órgão oficial e sob controle pericial, o material probatório que serviu de base à perícia, incluída a cópia forense integral das extrações digitais e a documentação técnica respectiva.
+  > 2. A disponibilização apenas de relatórios em PDF e de áudios selecionados, sem acesso à íntegra das extrações forenses de dados de aparelhos celulares e sem documentação técnica adequada, não assegura a integralidade e a auditabilidade da prova digital nem o pleno exercício do contraditório e da paridade de armas.
+  > 3. A ausência de obrigatoriedade de transcrição integral de áudios não dispensa o Estado de franquear à defesa o acesso integral ao material probatório digital subjacente, sobretudo diante de alegações específicas de manipulação ou edição da prova.
+  > (AgRg no AgRg no HC n. 1.041.340/RS, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 15/4/2026, DJEN de 23/4/2026.)
 
-## 775. AgRg no RHC nº 189376 / MT (STJ)
-- Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 05/03/2025.
-- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Lavagem de dinheiro · Quebra de sigilo · Prova digital · Competência
-- Resumo: A quebra de sigilo de dados de celular autorizada pela Justiça Estadual é nula quando, desde o início, era crível que os fatos fossem conexos a operação da Justiça Federal (a apreensão partiu de pedido da PF). Não se aplica a teoria do juízo aparente. Também não havia urgência, porque o celular já estava sob custódia judicial. A extração foi anulada e a prova desentranhada, podendo ser refeita por ordem do juízo competente. Agravo do MPF desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-189376.pdf
+## 777. REsp nº 2223655 / RS (STJ)
+- Decisão monocrática. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 14/04/2026.
+- Crime / Tema: Infanticídio · Pronúncia
+- Resumo: Desclassificação para infanticídio (art. 123 do CP) na pronúncia mantida: laudo psicológico e prova testemunhal prevaleceram sobre o laudo do incidente de insanidade. REsp do MP não conhecido (Súmula 126).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2223655.pdf
+
+## 778. AgRg no HC nº 1079684 / MG (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 14/04/2026.
+- Crime / Tema: Associação criminosa · Crimes contra a Administração Pública · Lavagem de dinheiro · Quebra de sigilo · Busca e apreensão
+- Resumo: Acesso a dados telemáticos armazenados (dados estáticos) não exige prazo, como a interceptação exige, mas precisa guardar pertinência temática e temporal com os fatos investigados. A investigação de fatos de 2009 a 2015 não autoriza vasculhar dados anteriores ou posteriores, o que seria pescaria probatória. Busca e apreensão mantida, com recorte temporal.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1079684.pdf
 - Ementa oficial:
-  > AGRAVO REGIMENTAL NO RECURSO EM HABEAS CORPUS. TRÁFICO DE DROGAS. ASSOCIAÇÃO PARA O NARCOTRÁFICO. FALSIFICAÇÃO DO SINAL EMPREGADO NO CONTRASTE DE METAL PRECIOSO OU NA FISCALIZAÇÃO ALFANDEGÁRIA, OU PARA OUTROS FINS. LAVAGEM DE DINHEIRO. COMPETÊNCIA PARA AUTORIZAÇÃO DE QUEBRA DE SIGILO DE DADOS DE CELULAR. NÃO APLICAÇÃO DA TEORIA DO JUÍZO APARENTE. FATOS CONEXOS À OPERAÇAO QUE TRAMITA NA JUSTIÇA FEDERAL. NÃO DEMONSTRÇÃO DE URGÊNCIA QUE AUTORIZARIA A ATUAÇÃO DA JUSTIÇA ESTADUAL. AGRAVO DO MINISTÉRIO PÚBLICO FEDERAL – MPF DESPROVIDO.
-  > 1. De rigor o afastamento da aparente competência da Justiça Estadual para autorização da quebra de sigilo de dados, uma vez que a ação policial que culminou na apreensão do celular teve origem em pedido formulado pela Polícia Federal, que, em razão de decisões proferidas pela Justiça Federal de Cuiabá, no âmbito da operação Catrapo, vinha monitorando o corréu, o que denota ser crível, desde o início, que os fatos investigados eram conexos e estavam compreendidos na competência da Justiça Federal.
-  > 2. Não restando minimamente esclarecido como a competência poderia recair sobre a Justiça Estadual, deve ser afastada a possibilidade de aplicação da teoria do Juízo aparente.
-  > 3. Não demonstrada urgência que validaria a atuação imediata do Juízo Estadual, mormente em se considerando não haver risco efetivo e iminente de perecimento das provas, uma vez que o celular apreendido se encontrava sob custódia da Justiça, a extração de dados do celular apreendido por ele determinada deve ser declarada nula.
-  > 4. Agravo regimental desprovido.
-  > (AgRg no RHC n. 189.376/MT, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 26/2/2025, DJEN de 5/3/2025.)
+  > PENAL E PROCESSO PENAL. AGRAVO REGIMENTAL NO HABEAS CORPUS. 1. BUSCA E APREENSÃO. FUNDAMENTAÇÃO CONCRETA. AUSÊNCIA DE PESCARIA PROBATÓRIA. 2. DADOS TELEMÁTICOS ARMAZENADOS (DADOS ESTÁTICOS). LIMITAÇÃO DE PRAZO. DESNECESSIDADE. DELIMITAÇÃO FÁTICA E TEMPORAL. IMPRESCINDIBILIDADE. 3. AGRAVO REGIMENTAL A QUE SE DÁ PARCIAL PROVIMENTO.
+  > 1. O acórdão impugnado foi explícito ao afirmar que a providência cautelar decorre de investigação de suposta atuação estruturada criminosa, relacionada a elementos anteriormente reunidos, notadamente dados extraídos de notebook entregue por colaborador. Também consignou que a medida se insere em apuração complexa, envolvendo múltiplos investigados e empresas, voltada à elucidação de possível associação criminosa, delitos contra a Administração Pública e subsequente lavagem de capitais.
+  > - Portanto, não se trata, aqui, de medida cautelar inaugurada de modo arbitrário ou desvinculada de elementos concretos. Ao contrário, o quadro descrito no ato coator revela investigação em curso, com elementos indiciários previamente colhidos e finalidade probatória associada aos fatos já delimitados no procedimento. Nessas condições, não se pode concluir, de plano, que a diligência tenha sido utilizada como mecanismo indiferenciado de prospecção criminal. Nesse contexto, reitero que não se evidencia ilegalidade manifesta.
+  > - A alegação no sentido de que teria havido "confissão" de pesca probatória na própria representação ministerial não encontra respaldo nas passagens decisórias transcritas nem em elemento objetivo apto a demonstrar, de modo inequívoco, que a medida foi decretada para fins genéricos desvinculados dos fatos investigados. Ao revés, as instâncias ordinárias indicaram a natureza probatória instrumental da cautelar, inserida em apuração complexa e apoiada em indícios. Nessa medida, permanece hígida a razão decisória.
+  > 2. Quanto ao pedido subsidiário, referente à ausência de recorte temporal das medidas invasivas, a jurisprudência desta Corte Superior firmou compreensão no sentido de que a Lei n. 12.965/2014 não exige, para a obtenção judicial de dados já armazenados, a mesma limitação temporal prevista para registros de aplicações e fluxos comunicacionais. A exigência do art. 22, inciso III, do Marco Civil da Internet dirige-se aos registros, e não se projeta automaticamente sobre hipóteses de extração e análise de dados telemáticos previamente armazenados em dispositivos apreendidos para fins de investigação criminal.
+  > - Contudo, ao realizar uma análise mais detalhada dos julgados desta Corte, constato que a conclusão se refere à desnecessidade de se fixar o lapso de captação equivalente ao fixado para fluxos de comunicação, como ocorre, por exemplo, no art. 8º-A, § 3º, da Lei n. 9.296/1996, que define o prazo de 15 dias, renovável, para a captação ambiental. De fato, não há necessidade de fixar prazo para a captação de dados estáticos, o que não afasta a exigência de limitação temporal do acesso aos dados armazenados, sob pena de, conforme destacado pela defesa, franquear-se verdadeira pescaria probatória. Oportuno anotar que, no RHC 166.662/MG, "o acesso aos dados telemáticos armazenados foi delimitado ao período de 2018 a 2021".
+  > - Nessa linha de intelecção, embora o acesso aos dados estáticos realmente não demande a prévia fixação de prazo para acesso, como ocorre no acesso aos fluxos de comunicação, é imperativo que os dados acessados, em qualquer tipo de diligência, guardem pertinência temática e contemporaneidade com os fatos investigados. Admitir que a investigação por fatos ocorridos entre 2009 e 2015 viabilize o acesso a provas anteriores a 2009, bem como a documentos posteriores a 2015, considerando que a medida foi decretada 10 anos após a suposta cessação dos fatos, revela acesso indevido a documentos cuja relação com os fatos investigados não se encontra minimamente demonstrada, sendo, portanto, vedada por ser medida meramente especulativa.
+  > 3. Agravo regimental a que se dá parcial provimento, para acolher o pedido subsidiário e, de ofício, delimitar as medidas invasivas ao período dos fatos investigados (2009-2015).
+  > (AgRg no HC n. 1.079.684/MG, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 7/4/2026, DJEN de 14/4/2026.)
 
-## 776. HC nº 937177 / MG (STJ)
-- Decisão colegiada. Relator: Min. Otávio de Almeida Toledo (Des. convocado do TJSP). Sexta Turma. Publicado em 18/02/2025.
-- Crime / Tema: Organização criminosa · Prisão e medidas cautelares
-- Resumo: Preventiva restabelecida pelo tribunal em recurso em sentido estrito sem elementos contemporâneos de periculum libertatis é ilegal, sobretudo com o réu primário, afastado da função pública, cumpridor das cautelares e com a instrução encerrada. Ordem concedida para restabelecer as cautelares do art. 319 do CPP, com extensão aos corréus.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-937177.pdf
+## 779. AREsp nº 3126435 / MT (STJ)
+- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 13/04/2026.
+- Crime / Tema: Crimes contra a honra · Ameaça · Perseguição · Violência psicológica contra a mulher · Prova digital · Quebra da cadeia de custódia
+- Resumo: Prints unilaterais de conversa, sem perícia nem rastreabilidade, são inadmissíveis como prova. Acórdão anulado para novo julgamento.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3126435.pdf
 - Ementa oficial:
-  > HABEAS CORPUS. PROCESSUAL PENAL. ORGANIZAÇÃO CRIMINOSA, CORRUPÇÃO PASSIVA, TRÁFICO E ASSOCIAÇÃO PARA O TRÁFICO DE DROGAS. PRISÃO PREVENTIVA RETOMADA PELO TRIBUNAL A QUO NO JULGAMENTO DE RECURSO EM SENTIDO ESTRITO. AUSÊNCIA DE ELEMENTOS CONTEMPORÂNEOS QUE DEMONSTREM O PERICULUM LIBERTATIS. RÉU PRIMÁRIO E PORTADOR DE BONS ANTECEDENTES. AFASTAMENTO DA FUNÇÃO PÚBLICA. INSTRUÇÃO CRIMINAL ENCERRADA. DESPROPORCIONALIDADE DA MEDIDA EXTREMA. POSSIBILIDADE DE APLICAÇÃO DE CAUTELARES DIVERSAS. LIMINAR CONFIRMADA. ORDEM DE HABEAS CORPUS CONCEDIDA PARA RESTABELECER A DECISÃO PROFERIDA PELO MAGISTRADO SINGULAR QUE BENEFICIOU O ACUSADO COM A LIBERDADE PROVISÓRIA. DEFERIDA A EXTENSÃO DE EFEITOS.
-  > 1. Conforme o entendimento do Superior Tribunal de Justiça, a segregação provisória há de ser medida necessária e adequada aos propósitos processuais a que serve, não podendo ser decretada ou mantida caso intervenções estatais menos invasivas à liberdade individual, consagradas no art. 319 do CPP, mostrem-se, por si sós, suficientes para acautelar o processo e/ou a sociedade (HC n. 693.012/ES, relatora Ministra Laurita Vaz, Sexta Turma, julgado em 3/5/2022, DJe de 6/5/2022).
-  > 2. No caso, a despeito da gravidade dos supostos fatos delituosos, o Tribunal estadual, ao cassar a decisão proferida pelo Juízo de primeiro grau e restabelecer a prisão preventiva, deixou de indicar de forma concreta elementos contemporâneos que demonstrassem o periculum libertatis do paciente, inexistindo fundamentação idônea acerca de como a manutenção da liberdade do acusado iria comprometer a ordem pública ou a aplicação da lei penal, bem como quanto à insuficiência das medidas cautelares diversas da prisão, notadamente diante do afastamento da função pública, como anteriormente determinado na ação penal.
-  > 3. Ademais, o paciente é primário, portador de bons antecedentes, sempre cumpriu as medidas cautelares alternativas que lhe foram impostas no período em que não permaneceu preso durante a tramitação do processo-crime e a instrução já foi encerrada, sendo plenamente cabível a imposição de restrições outras, capazes de alcançar o fim almejado com o encarceramento.
-  > 4. Incidente a orientação desta Corte no sentido de que, à vista das circunstâncias concretas do caso e em observância ao binômio proporcionalidade e adequação, é possível a aplicação das medidas cautelares alternativas quando se mostrarem suficientes para garantir a ordem pública (...) (AgRg no HC n. 623.414/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 1º/12/2020, DJe de 4/12/2020).
-  > 5. Ordem de habeas corpus concedida, com extensão dos efeitos aos corréus mencionados no voto, na forma do art. 580 do Código de Processo Penal.
-  > (HC n. 937.177/MG, relator Ministro Otávio de Almeida Toledo (Desembargador Convocado do TJSP), Sexta Turma, julgado em 11/2/2025, DJEN de 18/2/2025.)
+  > DIREITO PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. PROVA DIGITAL. CAPTURAS DE TELA DE APLICATIVO DE MENSAGENS. CADEIA DE CUSTÓDIA. CONFISSÃO EXTRAJUDICIAL. ANULAÇÃO DO ACÓRDÃO DE APELAÇÃO PARA NOVO JULGAMENTO, À LUZ DOS PARÂMETROS DA CADEIA DE CUSTÓDIA DA PROVA DIGITAL. AGRAVO CONHECIDO. RECURSO ESPECIAL PARCIALMENTE PROVIDO.
+  > I. CASO EM EXAME
+  > 1. Agravo interposto contra decisão que inadmitiu recurso especial fundado na alínea "a" do art. 105, III, da Constituição da República, em ação penal na qual o recorrente foi denunciado pelos crimes de difamação e injúria majoradas, por diversas vezes, ameaça em continuidade delitiva, perseguição majorada e violência psicológica contra a mulher, todos em concurso material.
+  > 2. A sentença de primeiro grau julgou improcedente a pretensão punitiva estatal e absolveu o recorrente, com fundamento no art. 386, VII, do CPP, por considerar insuficiente o conjunto probatório, baseado em prints de tela do aplicativo WhatsApp, sem realização de perícia, e no depoimento isolado da vítima.
+  > 3. Em apelação do Ministério Público, o Tribunal de origem reformou a sentença para considerar lícitos os printscreens, reputá-los suficientes, em conjunto com o depoimento da vítima e a suposta confissão extrajudicial, e condenar o recorrente pelos arts. 139 (Fato 1), 140 (Fato 2), ambos c/c art. 141, II e § 2º, em continuidade delitiva; 147 (Fato 3), caput; 147-A, § 1º, II (Fato 4) e 147-B (Fato 5), todos do Código Penal, em concurso material.
+  > 4. No recurso especial, o recorrente alegou violação aos arts. 158-B, 157 e 386, VII, do CPP, sustentando a invalidade das capturas de tela, por ausência de observância da cadeia de custódia e de perícia técnica, bem como a insuficiência da prova remanescente para embasar condenação.
+  > II. QUESTÃO EM DISCUSSÃO
+  > 5. Há duas questões em discussão: (i) saber se capturas de tela de conversas em aplicativo de mensagens, produzidas unilateralmente pela vítima, sem perícia técnica e sem qualquer procedimento formal de preservação, coleta, acondicionamento e documentação do vestígio digital, atendem às exigências da cadeia de custódia e podem, isoladamente, servir de suporte à condenação penal; e (ii) saber se o depoimento da vítima, não corroborado por outros elementos idôneos, e a confissão extrajudicial não reproduzida em juízo são suficientes para afastar a dúvida razoável e infirmar a absolvição fundada no art. 386, VII, do CPP.
+  > III. RAZÕES DE DECIDIR
+  > 6. A materialidade e a autoria, no acórdão recorrido, repousam decisivamente em capturas de tela de mensagens extraídas do aplicativo WhatsApp, produzidos unilateralmente pela vítima, sem perícia no aparelho celular de origem e sem qualquer procedimento formal de preservação, coleta, acondicionamento ou documentação do vestígio digital, o que compromete a autenticidade, a mesmidade e a confiabilidade da prova.
+  > 7. À luz da jurisprudência desta Corte, a cadeia de custódia é condição de confiabilidade da prova digital e impõe ao Estado-acusação o ônus de demonstrar positivamente a integridade e a autenticidade dos dados telemáticos apresentados, sendo inadmissível presumir higidez de printscreens obtidos à margem de protocolos técnicos mínimos.
+  > 8. Em matéria de cadeia de custódia, não se exige prova positiva de fraude ou manipulação, mas demonstração objetiva, pelo órgão acusador, de que a prova foi obtida, preservada e apresentada segundo parâmetros legais e técnicos que permitam verificar eventual edição, supressão ou inserção de conteúdo, sob pena de inadmissibilidade ou de evidente fragilização do seu valor para fins condenatórios.
+  > 9. As capturas de tela de conversas em aplicativos, produzidas sem protocolo padronizado e sem documentação técnica, constituem recortes visuais altamente suscetíveis a manipulações imperceptíveis, razão pela qual, isoladamente, configuram prova intrinsecamente frágil e incapaz de sustentar condenação criminal, especialmente quando não submetidas a perícia no dispositivo de origem.
+  > 10. Afasta-se o fundamento do Tribunal de origem de que a ausência de indícios de adulteração ou de impugnação específica pela defesa supre a deficiência da cadeia de custódia, pois a lógica da distribuição do ônus probatório se inverte: não cabe à defesa provar manipulação, mas à acusação comprovar a integridade do vestígio digital apresentado.
+  > 11. Eventual confissão extrajudicial do investigado quanto ao envio de parte das mensagens, não reproduzida nem confirmada em juízo, não supre a deficiência estrutural da prova digital, por se tratar de meio de obtenção de prova que deve ser submetido ao contraditório judicial e corroborado por outros elementos independentes, nos termos do art. 155 do CPP e da jurisprudência consolidada desta Corte.
+  > 12. No caso concreto, afastados os printscreens por imprestabilidade técnica, remanesce essencialmente o depoimento da vítima, que o juízo de primeiro grau reputou firme, porém não corroborado por outros elementos probatórios idôneos, concluindo pela insuficiência para condenação; a reforma operada pelo Tribunal local, com base em prova digital tecnicamente não confiável, violou os arts. 157 e 158-B do CPP.
+  > IV. DISPOSITIVO E TESE
+  > 13. Resultado do Julgamento: Agravo conhecido para dar parcial provimento ao recurso especial, a fim de (i) declarar a inadmissibilidade da prova digital obtida sem perícia e rastreabilidade técnica, determinando o seu desentranhamento; (ii) anular o acórdão de apelação e determinar o retorno dos autos ao Tribunal de origem para novo julgamento, a fim de que aquela Corte analise se subsistem outros elementos autônomos e idôneos capazes de corroborar a hipótese acusatória.
+  > Tese de julgamento:
+  > 1. É ônus exclusivo do órgão acusador demonstrar a integridade e a autenticidade da prova digital apresentada, sendo inadmissível presumir a higidez de printscreens de conversas em aplicativos produzidos sem observância da cadeia de custódia e sem documentação técnica mínima.
+  > 2. Capturas de tela de conversas em aplicativos de mensagens, obtidas unilateralmente, sem perícia no dispositivo de origem e sem rastreabilidade do percurso probatório, configuram prova digital intrinsecamente frágil e, isoladamente, não são aptas a fundamentar condenação penal.
+  > 3. Depoimento isolado da vítima, desacompanhado de outros elementos probatórios idôneos, e confissão extrajudicial não reproduzida em juízo não constituem suporte suficiente para afastar a dúvida razoável e infirmar absolvição fundada no art. 386, VII, do CPP.
+  > (AREsp n. 3.126.435/MT, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 7/4/2026, DJEN de 13/4/2026.)
 
-## 777. HC nº 978977 / PE (STJ)
-- Decisão monocrática. Relator: Min. Antonio Saldanha Palheiro. Sexta Turma. Publicado em 17/02/2025.
-- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Testemunho indireto · Pronúncia
-- Resumo: A condenação pelo Júri se apoiou só em depoimento do inquérito e em testemunhos indiretos de testemunhas sigilosas, sem ouvir as fontes originais. Isso viola o art. 593, III, "d", do CPP e não alcança nem o standard exigido para a pronúncia. Réu despronunciado de ofício e anulados os atos posteriores, sem prejuízo de nova denúncia.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-978977.pdf
-
-## 778. AgRg no AREsp nº 2697575 / RJ (STJ)
-- Decisão monocrática. Relatora: Min.ª Daniela Teixeira. Quinta Turma. Publicado em 13/02/2025.
-- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Reconhecimento de pessoa · Pronúncia
-- Resumo: O reconhecimento pessoal feito em desacordo com o art. 226 do CPP é nulo e, sem outro indício de autoria, não sustenta pronúncia nem condenação. As vítimas tinham visto antes fotos do suspeito enviadas por conhecidos e depois o reconheceram por foto na delegacia. Anulada a condenação pelo Júri e o réu despronunciado, de ofício.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2697575.pdf
-
-## 779. HC nº 840695 / PB (STJ)
-- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 10/02/2025.
-- Crime / Tema: Estelionato · Continuidade delitiva · Dosimetria
-- Resumo: Pirâmide financeira: os 41 estelionatos, praticados do mesmo modo e em sequência, configuram crime continuado, e não concurso material. Em vez de somar as penas, aplica-se uma só pena aumentada. Continuidade reconhecida de ofício, com pena final de 3 anos e 4 meses em regime semiaberto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-840695.pdf
-
-## 780. AREsp nº 2508013 / MG (STJ)
-- Decisão monocrática. Relatora: Min.ª Daniela Teixeira. Quinta Turma. Publicado em 29/01/2025.
-- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Testemunho indireto · Pronúncia
-- Resumo: A pronúncia não pode se basear só em elementos do inquérito e em testemunhos de "ouvir dizer" (art. 155 do CPP). O in dubio pro societate não supre lacuna de prova. Detectado o vício na própria pronúncia, não cabe sequer submeter o réu a novo Júri. Réu despronunciado de ofício, mesmo depois da condenação.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2508013.pdf
+## 780. AgRg no RHC nº 228842 / MS (STJ)
+- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 17/03/2026.
+- Crime / Tema: Organização criminosa · Crimes contra a Administração Pública · Prisão e medidas cautelares
+- Resumo: Participar de organização criminosa não torna a preventiva obrigatória, nem após a Lei 15.272/2025 (art. 312, § 3º, II, do CPP): sem fato concreto de risco à instrução, cautelares alternativas bastam para crimes ligados à função pública. Preventiva substituída, com extensão aos corréus (art. 580 do CPP); agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-228842.pdf
+- Ementa oficial:
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL NO RECURSO EM HABEAS CORPUS. CRIMES CONTRA A ADMINISTRAÇÃO PÚBLICA. ORGANIZAÇÃO CRIMINOSA. PRISÃO PREVENTIVA. SUBSTITUIÇÃO POR MEDIDAS CAUTELARES ALTERNATIVAS. EXTENSÃO DE EFEITOS AOS DEMAIS DENUNCIADOS. AGRAVO REGIMENTAL DO MINISTÉRIO PÚBLICO IMPROVIDO.
+  > I. CASO EM EXAME
+  > 1. Agravo regimental interposto pelo Ministério Público do Estado de Mato Grosso do Sul contra decisão monocrática que deu parcial provimento ao recurso, determinando a substituição da prisão preventiva por medidas cautelares alternativas, com extensão de efeitos aos denunciados em semelhante contexto fático-processual.
+  > 2. O agravado foi preso preventivamente no âmbito da "Operação Águas Turvas", em decorrência de evidências surgidas na "Operação Velatus", que revelaram a existência de uma organização criminosa instalada na Administração Pública do Município de Bonito/MS, dedicada à prática de fraudes licitatórias, corrupção e lavagem de dinheiro.
+  > 3. A prisão preventiva foi decretada para preservar a ordem pública, diante da gravidade dos fatos atribuídos ao agravado, visando à desarticulação da organização criminosa e à prevenção de reiteração delitiva, além de resguardar a instrução processual.
+  > 4. A decisão monocrática considerou que, embora presentes indícios concretos de autoria e materialidade dos crimes, as circunstâncias descritas não demonstraram a imprescindibilidade da prisão preventiva, sendo adequadas as medidas cautelares alternativas.
+  > II. QUESTÃO EM DISCUSSÃO
+  > 5. A questão em discussão consiste em saber se a prisão preventiva do agravado e dos demais denunciados é imprescindível para preservar a ordem pública e resguardar a instrução processual, ou se é possível a substituição por medidas cautelares alternativas.
+  > 6. Outra questão em discussão é saber se há elementos suficientes nos autos para justificar a extensão dos efeitos da decisão aos demais denunciados.
+  > III. RAZÕES DE DECIDIR
+  > 7. A prisão preventiva é medida cautelar extrema, que só pode ser decretada quando demonstrado o fumus comissi delicti e o periculum libertatis, nos termos do art. 312 do Código de Processo Penal, e quando as medidas cautelares alternativas se revelarem inadequadas ou insuficientes.
+  > 8. No caso, em que pese a presença de prova de materialidade dos crimes sob investigação, bem como de indícios concretos de autoria, constata-se que as circunstâncias descritas na decisão impugnada não demonstram a imprescindibilidade da prisão preventiva, mostrando-se adequadas as medidas cautelares alternativas.
+  > 9. Não se admite que a prisão preventiva se ampare em motivação genérica, nem tampouco na mera conjectura de que o investigado poderá vir a influir na produção das provas, sendo imprescindível que haja a indicação de fato específico que revele a intenção de prejudicar o regular andamento da instrução processual, o que não se verificou no caso dos autos
+  > 10. Considerando a natureza dos delitos praticados, todos eles vinculados ao exercício da função pública de integrantes do grupo criminoso, que nesta condição estavam viabilizando, sistematicamente, as fraudes licitatórias e o dano ao erário municipal, vislumbra-se a existência de medidas cautelares alternativas capazes de preservar, satisfatoriamente, a ordem pública.
+  > 11. O entendimento adotado por esta Corte Superior, acompanhando a jurisprudência do STF, no sentido de que a "necessidade de se interromper ou diminuir a atuação de integrantes de organização criminosa enquadra-se no conceito de garantia da ordem pública, constituindo fundamentação cautelar idônea e suficiente para a prisão preventiva" (STF, Primeira Turma, HC n. 95.024/SP, Rel. Ministra CÁRMEN LÚCIA, DJe 20/2/2009), não impõe, obrigatoriamente, a decretação de prisão preventiva em crime que envolva organização criminosa.
+  > 12. A linha jurisprudencial adotada por esta Corte Superior encontra-se em estrita consonância com a inovação inserida pela Lei n. 15.272/2025 no art. 312, § 3º, II, do CPP, no sentido de considerar a participação em organização criminosa como um dos critérios de aferição da periculosidade do agente, o que não significa dizer que a prisão preventiva, nesta hipótese, tornou-se obrigatória.
+  > 13. A extensão dos efeitos da decisão aos demais denunciados, nos termos do art. 580 do CPP, se justifica diante da constatação de que todas as prisões preventivas foram decretadas com base em idêntica fundamentação.
+  > IV. DISPOSITIVO E TESE
+  > 14. Resultado do Julgamento: Agravo regimental improvido.
+  > Tese de julgamento:
+  > 1. A prisão preventiva é medida cautelar extrema, que só pode ser decretada quando demonstrado o fumus comissi delicti e o periculum libertatis, nos termos do art. 312 do Código de Processo Penal, e quando as medidas cautelares alternativas se revelarem inadequadas ou insuficientes.
+  > 2. A substituição da prisão preventiva por medidas cautelares alternativas é possível quando estas se mostram suficientes para preservar a ordem pública e evitar a reiteração delitiva.
+  > (AgRg no RHC n. 228.842/MS, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 11/3/2026, DJEN de 17/3/2026.)

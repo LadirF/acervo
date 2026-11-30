@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 19 de 96 (decisões 181 a 190)
+# Acervo de Jurisprudência — Cury Advogados — parte 19 de 100 (decisões 181 a 190)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 840 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 884 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,62 +8,94 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 181. HC nº 1144727 / SP (STJ)
-- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Tráfico de drogas · Dosimetria
-- Resumo: A exasperação da pena-base pela quantidade e natureza da droga (art. 42 da Lei 11.343/2006) tem de ser proporcional; 575,95 g (467,91 g de crack) não autorizam 1/4, reduzido a 1/6, e a pena cai de 6 anos e 3 meses para 5 anos e 10 meses; mantidos o regime fechado e a validade do ingresso domiciliar.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144727.pdf
+## 181. RHC nº 253214 / CE (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Organização criminosa · Prisão e medidas cautelares
+- Resumo: A mera falta de sala de Estado-Maior não impõe prisão domiciliar ao advogado, mas a acomodação deve ser condigna; recurso parcialmente provido para o juízo verificar a cela em 15 dias, com transferência ou, sem vaga, domiciliar se inadequada, mantida a preventiva.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-253214.pdf
 
-## 182. HC nº 1145347 / AL (STJ)
-- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
-- Resumo: Quantidade pouco expressiva de droga, sem outra circunstância desfavorável, e réu primário e de bons antecedentes autorizam o tráfico privilegiado em 2/3 (art. 33, § 4º, da Lei 11.343/2006); a presença de adolescentes não pode agravar a pena-base e a majorante do art. 40, VI (bis in idem), que fica em 1/6; pena de 8 anos e 9 meses reduzida a 1 ano, 11 meses e 10 dias, em semiaberto, com ingresso domiciliar validado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145347.pdf
+## 182. HC nº 1144936 / MG (STJ)
+- Decisão monocrática (liminar). Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: A negativa de comutação baseada só na "Linha do Tempo" do SEEU exige memória de cálculo e critérios explícitos, sendo vedada a segmentação das penas da mesma execução; ordem concedida em parte, liminarmente, para novo exame fundamentado (Decreto 11.846/2023).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144936.pdf
 
-## 183. HC nº 1144208 / GO (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Crimes contra a ordem tributária · Falsidade ideológica · Dosimetria
-- Resumo: O art. 12, I, da Lei 8.137/1990 não pode ser aplicado com os mesmos fatos já usados nas consequências do crime, sem circunstância autônoma, sob pena de bis in idem; majorante afastada e pena reduzida a 4 anos e 10 meses, mantido o semiaberto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144208.pdf
+## 183. HC nº 1115852 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: A restrição do art. 1º, § 3º, I, do Decreto 12.338/2024 exige liderança ou participação relevante em facção, provada por elementos objetivos; registro genérico de "envolvimento" e faltas graves anteriores ao período do art. 6º não bastam para negar a comutação; HC não conhecido, ordem concedida de ofício para novo exame pelo juízo da execução.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1115852.pdf
 
-## 184. HC nº 1146120 / SP (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Prisão e medidas cautelares
-- Resumo: A preventiva por tráfico exige perigo concreto: quantidade reduzida de droga, sem violência e com réu primário não a sustentam, e o tribunal não pode agregar fundamento ausente da decisão de origem; revogada com cautelares diversas, estendida ao corréu.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1146120.pdf
+## 184. HC nº 1124294 / ES (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Estupro · Lesão corporal grave · Execução penal
+- Resumo: A medida de segurança não pode ultrapassar a pena máxima abstrata do delito, ainda que persista periculosidade; ordem declarou extinta a medida, sem impedir continuidade do tratamento na rede pública de saúde.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1124294.pdf
 
-## 185. HC nº 1145700 / RJ (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Furto · Dosimetria
-- Resumo: Fração de 1/2 pelos maus antecedentes foi reduzida a 1/3 (art. 59 do CP), mas o direito ao esquecimento não alcança condenações com menos de 10 anos da extinção da pena; pena reduzida para 1 ano, 11 meses e 3 dias, mantido o regime fechado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145700.pdf
+## 185. HC nº 1145031 / ES (STJ)
+- Decisão monocrática (liminar). Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Cannabis medicinal
+- Resumo: O cultivo de Cannabis para fins medicinais pode ser protegido por salvo-conduto quando laudos médicos e laudo agronômico comprovam a necessidade; ordem concedida liminarmente para até 116 plantas e 232 sementes por ano, enquanto durar o tratamento, vedada a comercialização.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145031.pdf
 
-## 186. HC nº 1144378 / AL (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Violência doméstica · Ameaça · Prisão e medidas cautelares · Excesso de prazo
-- Resumo: A preventiva, válida ao ser decretada por descumprimento de medida protetiva, torna-se excessiva quando a instrução não começa por inércia estatal (art. 5º, LXXVIII, da CF); substituída por cautelares, mantidas as protetivas.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144378.pdf
+## 186. HC nº 1145604 / RS (STJ)
+- Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: Na execução de penas unificadas de reclusão, vale a ordem cronológica das condenações e não a gravidade da pena, hedionda ou comum (art. 76 do CP é irrelevante); HC não conhecido, ordem concedida de ofício para o juízo da execução reexaminar indulto/comutação (Decreto 12.790/2025).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145604.pdf
 
-## 187. HC nº 1145713 / PE (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Furto · Prisão e medidas cautelares · Excesso de prazo
-- Resumo: A preventiva por furto qualificado simples, sem complexidade e com atraso atribuível só ao Estado, torna-se excessiva mesmo com reiteração delitiva (art. 5º, LXXVIII, da CF); relaxada com cautelares diversas.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145713.pdf
+## 187. HC nº 1146100 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Execução penal
+- Resumo: A Lei 14.843/2024 (exame criminológico obrigatório) não retroage a fatos anteriores, e reincidência, gravidade abstrata e saldo de pena não justificam o exame; ordem de ofício determinou nova análise da progressão, sem o exame.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1146100.pdf
 
-## 188. REsp nº 2298520 / PE (STJ)
-- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Homicídio qualificado · Dosimetria
-- Resumo: Em recurso exclusivo da defesa, o tribunal não pode negativar vetor neutro na sentença nem criar agravante nova (art. 617 do CPP; Tema 1.214/STJ); pena reduzida a 8 anos, regime semiaberto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2298520.pdf
+## 188. HC nº 1146629 / RJ (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Extorsão · Associação criminosa · Execução penal
+- Resumo: Gravidade abstrata e longa pena não bastam para cassar progressão ao aberto ou livramento condicional; ordem de ofício restabeleceu ambos os benefícios.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1146629.pdf
 
-## 189. RHC nº 252652 / CE (STJ)
-- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Prisão e medidas cautelares · Excesso de prazo
-- Resumo: A omissão do juízo por mais de seis meses em decidir as diligências do art. 402 do CPP não se debita ao preso, e a Súmula 52/STJ não a cobre (art. 5º, LXXVIII, da CF); preventiva substituída por cautelares.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-252652.pdf
+## 189. AREsp nº 3047366 / MG (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Receptação · Adulteração de sinal identificador de veículo · Dosimetria
+- Resumo: Em apelação exclusiva da defesa, o tribunal não pode elevar a multa do tráfico, ainda que reduza a reclusão (art. 617 do CPP); agravo não conhecido, ordem de ofício só para restabelecer 689 dias-multa, mantida a pena de 14 anos em regime fechado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3047366.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. TRÁFICO DE DROGAS, ASSOCIAÇÃO PARA O TRÁFICO, RECEPTAÇÃO E ADULTERAÇÃO DE SINAL IDENTIFICADOR DE VEÍCULO AUTOMOTOR. SÍTIO DO CASAL UTILIZADO COMO LABORATÓRIO CLANDESTINO. APREENSÃO DE MAIS DE 1,8KG DE ENTORPECENTES. ÓBICE DA SÚMULA N. 7/STJ IMPUGNADO DE FORMA GENÉRICA. ALEGAÇÃO DE MERA REVALORAÇÃO SEM INDICAÇÃO DE PREMISSAS FÁTICAS INCONTROVERSAS. INCIDÊNCIA DA SÚMULA N. 182/STJ. PETIÇÃO AVULSA DE AGRAVANTE ESTRANGEIRA. ARGUIDA NULIDADE POR AUSÊNCIA DE NOTIFICAÇÃO CONSULAR. MATÉRIA INÉDITA NAS INSTÂNCIAS ORDINÁRIAS E NO RECURSO ESPECIAL. PEDIDO DA INTERESSADA EXIGIDO PELO ART. 36 DA CONVENÇÃO DE VIENA SOBRE RELAÇÕES CONSULARES. PREJUÍZO NÃO DEMONSTRADO. APELAÇÃO EXCLUSIVA DA DEFESA. SANÇÃO PECUNIÁRIA DO TRÁFICO ELEVADA DE 689 PARA 700 DIAS-MULTA. REFORMATIO IN PEJUS VEDADA PELO ART. 617 DO CPP. NÃO CONHECIMENTO. ORDEM CONCEDIDA DE OFÍCIO.
+  > I. Caso em exame
+  > 1. Agravo em recurso especial interposto pelos réus contra decisão que inadmitiu o recurso especial pela incidência da Súmula n. 7/STJ. Os agravantes, casal que mantinha laboratório de preparo de drogas em sítio no Município de Coração de Jesus/MG, foram condenados pelos crimes de tráfico de drogas, associação para o tráfico, receptação e adulteração de sinal identificador de veículo automotor. A sentença fixou a pena de cada um em 16 (dezesseis) anos, 7 (sete) meses e 15 (quinze) dias de reclusão e 1.496 (mil quatrocentos e noventa e seis) dias-multa. Em apelação exclusiva da defesa, o Tribunal de origem redimensionou-a para 14 (quatorze) anos de reclusão e 1.420 (mil quatrocentos e vinte) dias-multa.
+  > 2. Depois da interposição do agravo, a agravante, de nacionalidade tcheca, requereu a declaração de nulidade do processo por ausência de notificação consular e a expedição de alvará de soltura.
+  > II. Questão em discussão
+  > 3. A questão em discussão consiste em saber se (i) o agravo impugnou especificamente o fundamento da decisão de inadmissão; (ii) a ausência de notificação consular, alegada em petição avulsa, acarreta a nulidade do processo; e (iii) há ilegalidade flagrante que autorize a concessão de habeas corpus de ofício.
+  > III. Razões de decidir
+  > 4. Não se conhece do agravo que deixa de impugnar especificamente todos os fundamentos da decisão de inadmissão (art. 932, III, do CPC; art. 253, parágrafo único, I, do RISTJ; Súmula n. 182/STJ). A impugnação da Súmula n. 7/STJ exige a demonstração, tese a tese, de que a solução prescinde do reexame de provas, com a indicação das premissas fáticas incontroversas do acórdão recorrido.
+  > 5. O agravo limitou-se a afirmar que as teses do recurso especial seriam jurídicas e buscariam apenas o enquadramento jurídico dos fatos, sem relacionar esse argumento a nenhuma premissa fática do acórdão recorrido.
+  > 6. A nulidade por ausência de notificação consular não foi suscitada nas instâncias ordinárias nem no recurso especial, e o prequestionamento é exigido mesmo nas matérias de ordem pública. Tampouco há ilegalidade flagrante. O art. 36, 1, "b", da Convenção de Viena sobre Relações Consulares condiciona a comunicação à repartição consular ao pedido do interessado, que não consta dos autos. A agravante esteve assistida por advogado e por intérprete, sem demonstração de prejuízo (art. 563 do CPP).
+  > 7. Em apelação exclusiva da defesa, o Tribunal de origem reduziu a pena privativa de liberdade do crime de tráfico de drogas, mas elevou a multa desse crime de 689 (seiscentos e oitenta e nove) para 700 (setecentos) dias-multa. O agravamento viola o art. 617 do CPP e não se compensa com a redução da multa de outro crime, pois, no concurso material, as penas de cada delito são aplicadas isoladamente.
+  > IV. Dispositivo
+  > 8. Agravo em recurso especial não conhecido. Ordem concedida de ofício. Pedido de declaração de nulidade e de expedição de alvará de soltura indeferido.
+  > (AREsp n. 3.047.366/MG, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
 
-## 190. REsp nº 2300437 / SP (STJ)
-- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Furto · Dosimetria
-- Resumo: Regime mais gravoso que o da pena exige fundamento concreto (art. 33, §§ 2º e 3º, do CP); ação penal em curso e horário do furto não bastam, e pena de 8 meses, sem circunstância negativa, cumpre-se em regime aberto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2300437.pdf
+## 190. AREsp nº 2598964 / RS (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Dosimetria
+- Resumo: Anulada a sentença em recurso exclusivo da defesa e transitada em julgado para a acusação, o novo julgamento não pode dar peso maior ao mesmo fato em cada fase da dosimetria (art. 617 do CPP); pena-base reduzida, mantida a condenação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2598964.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. ATENTADO VIOLENTO AO PUDOR TENTADO. VÍTIMA COLOCADA À FORÇA EM VEÍCULO E SEGURADA PELO CORRÉU. ARGUIDA ILEGITIMIDADE DO MINISTÉRIO PÚBLICO. VIOLÊNCIA REAL. AÇÃO PENAL PÚBLICA INCONDICIONADA NOS TERMOS DA SÚMULA N. 608/STF. HIPOSSUFICIÊNCIA DA OFENDIDA AFERIDA PELAS PROVAS. SUPOSTA OMISSÃO QUANTO A PRECEDENTES NÃO VINCULANTES. PEDIDO DE DESCLASSIFICAÇÃO PARA IMPORTUNAÇÃO SEXUAL. TIPO SUBSIDIÁRIO DO ART. 215-A DO CP INAPLICÁVEL AO ATO LIBIDINOSO MEDIANTE CONSTRANGIMENTO FÍSICO. CONCURSO DE AGENTES COMO CIRCUNSTÂNCIA JUDICIAL NEGATIVA. FUNDAMENTO CONCRETO. SENTENÇA ANULADA EM RECURSO EXCLUSIVO DA DEFESA. PENA-BASE ELEVADA NO NOVO JULGAMENTO PELO MESMO FATO. REFORMATIO IN PEJUS INDIRETA CONFIGURADA. PARCIAL PROVIMENTO.
+  > I. Caso em exame
+  > 1. Agravo em recurso especial interposto pelo réu contra decisão que inadmitiu o recurso especial fundado no art. 105, III, "a", da Constituição Federal. O agravante foi condenado como incurso no art. 214 do Código Penal, na redação anterior à Lei n. 12.015/2009, c/c o art. 14, II, do mesmo Código, porque, em 9/7/2005, com o corréu, forçou a vítima a ingressar em seu veículo e, enquanto o comparsa a segurava, passou-lhe as mãos por todo o corpo e tentou despi-la, ação que somente cessou com a chegada da polícia.
+  > 2. A primeira sentença, que o condenara pelo crime consumado à pena de 6 (seis) anos e 6 (seis) meses de reclusão, com a pena-base elevada em 6 (seis) meses pelo concurso de agentes, foi anulada no julgamento de apelação exclusiva da defesa e transitou em julgado para a acusação. A nova sentença fixou a pena de 2 (dois) anos e 4 (quatro) meses de reclusão, a partir do mínimo legal equivocado de 2 (dois) anos, e o Tribunal de origem, ao prover a apelação do Ministério Público, fixou a pena-base em 8 (oito) anos pelo concurso de agentes e a pena definitiva em 5 (cinco) anos e 4 (quatro) meses de reclusão, em regime semiaberto.
+  > II. Questão em discussão
+  > 3. A questão em discussão consiste em saber se (i) o Ministério Público tinha legitimidade para a ação penal; (ii) o acórdão deixou de enfrentar precedentes invocados pela defesa e se a conduta deve ser desclassificada para o crime do art. 215-A do Código Penal; (iii) o concurso de agentes autoriza a valoração negativa da culpabilidade; e (iv) o novo julgamento podia fixar a pena-base acima daquela estabelecida na sentença anulada em recurso exclusivo da defesa.
+  > III. Razões de decidir
+  > 4. A violência real empregada contra a vítima, fixada pelas instâncias ordinárias, torna pública incondicionada a ação penal por atentado violento ao pudor praticado antes da Lei n. 12.015/2009 (Súmula n. 608/STF), o que basta para afirmar a legitimidade do Ministério Público. Ademais, a hipossuficiência da ofendida foi aferida a partir de elementos concretos, e sua revisão exigiria o reexame de provas (Súmula n. 7/STJ).
+  > 5. O Tribunal de origem afastou a desclassificação de forma fundamentada no julgamento dos embargos de declaração, e o dever de demonstrar distinção ou superação alcança somente os precedentes vinculantes. Os julgados invocados pela defesa, ademais, tratam de ato libidinoso praticado sem violência ou grave ameaça.
+  > 6. O crime de importunação sexual é subsidiário e pressupõe ato libidinoso sem violência ou grave ameaça. Colocada a vítima à força no veículo e segurada pelo corréu enquanto o agravante a tocava, a conduta não se amolda ao art. 215-A do Código Penal.
+  > 7. A atuação conjunta, em que o corréu imobilizava a vítima enquanto o agravante praticava os atos libidinosos, é dado concreto que eleva a reprovação da conduta e autoriza a valoração negativa da culpabilidade.
+  > 8. Anulada a sentença em recurso exclusivo da defesa e transitada em julgado para a acusação, a pena nela fixada limita o novo julgamento em cada fase da dosimetria, ainda que a pena final resulte inferior, e o recurso do Ministério Público contra a nova sentença não supera esse limite. O deslocamento do concurso de agentes das circunstâncias do crime para a culpabilidade não agrava a situação do réu, nos termos do Tema n. 1.214/STJ, mas o aumento de 2 (dois) anos atribuído ao mesmo fato excede os 6 (seis) meses da sentença anulada. Pena-base reduzida para 6 (seis) anos e 6 (seis) meses e pena definitiva, com a fração de 1/3 da tentativa, redimensionada para 4 (quatro) anos e 4 (quatro) meses de reclusão, mantido o regime semiaberto. Ficam prejudicadas as teses de reformatio in pejus direta e de desproporção do aumento.
+  > 9. Para a pena redimensionada, o prazo prescricional é de 12 (doze) anos (art. 109, III, do Código Penal). Entre o recebimento da denúncia e a publicação da sentença, descontada a suspensão do art. 366 do Código de Processo Penal, decorreram 11 (onze) anos, 6 (seis) meses e 21 (vinte e um) dias, e o acórdão condenatório interrompeu o prazo, sem que tenha havido prescrição.
+  > IV. Dispositivo
+  > 10. Agravo conhecido para dar parcial provimento ao recurso especial.
+  > (AREsp n. 2.598.964/RS, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)

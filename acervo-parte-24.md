@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 24 de 96 (decisões 231 a 240)
+# Acervo de Jurisprudência — Cury Advogados — parte 24 de 100 (decisões 231 a 240)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 840 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 884 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,62 +8,62 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 231. HC nº 1078333 / SP (STJ)
-- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Ato infracional (ECA) · Estupro de vulnerável
-- Resumo: A internação, mesmo fundada em grave ameaça (ECA, art. 122, I), deve ser proporcional e individualizada (art. 112, § 1º); participação sem a relação sexual, primariedade e tempo decorrido justificam meio aberto; ordem parcial, mantida a responsabilização.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1078333.pdf
-
-## 232. HC nº 1137061 / SP (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: A aprovação em apenas uma área do Encceja (ensino médio) gera remição de 20 dias, ainda que não atingida a nota mínima de redação (LEP, art. 126, § 1º, I); HC não conhecido, ordem concedida de ofício.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1137061.pdf
-
-## 233. HC nº 1087512 / MG (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: A aprovação no Encceja e a frequência escolar no mesmo nível de ensino são fatos geradores distintos, e as remições se cumulam sem bis in idem (LEP, art. 126); ordem de ofício para reconhecer 177 dias pela conclusão do ensino fundamental, mantidos os 33 da frequência.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1087512.pdf
-
-## 234. HC nº 1108731 / SP (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: O art. 126 da LEP permite cumular remição pela conclusão do ensino médio via ENCCEJA e pela frequência escolar no mesmo nível, por serem fatos geradores distintos; ordem de ofício restabeleceu ambas.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1108731.pdf
-
-## 235. AgRg no HC nº 1061541 / DF (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Peculato · Dosimetria · Continuidade delitiva
-- Resumo: Argumentos inerentes ao peculato não sustentam a negativação das circunstâncias e das consequências do crime (CP, art. 59), e seis crimes em continuidade comportam 1/2, não 2/3 (art. 71); culpabilidade e fração de 1/8 mantidas; pena reduzida a 4 anos, 10 meses e 15 dias, semiaberto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1061541.pdf
-
-## 236. HC nº 1146055 / PA (STJ)
-- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Roubo · Dosimetria
-- Resumo: O art. 65, I, do CP exige fundamentação para reduzir a pena em fração inferior a 1/6 pela menoridade relativa; ordem de ofício aplicou a fração e redimensionou a pena.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1146055.pdf
-
-## 237. HC nº 1143693 / SC (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: A remição pela frequência escolar e a remição pela aprovação no Encceja se cumulam, mesmo no mesmo nível de ensino, por terem fatos geradores distintos (LEP, art. 126); ordem de ofício para restabelecer 5 dias pelo CEJA, mantida a remição do Encceja.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1143693.pdf
-
-## 238. HC nº 1146464 / MG (STJ)
-- Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
-- Resumo: A preventiva exige elementos concretos de periculosidade, fuga ou reiteração (CPP, arts. 312 e 282, § 6º); sem eles, em tráfico sem violência e com réu primário de bons antecedentes, bastam cautelares do art. 319; ordem concedida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1146464.pdf
-
-## 239. HC nº 1146238 / PB (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Tráfico de drogas · Posse ilegal de arma de fogo · Dosimetria
-- Resumo: Vetoriais já afastadas em julgados transitados (personalidade no HC 859.651/PB e natureza da droga na revisão criminal) devem ser observadas no recálculo da pena; ordem de ofício corrigiu erro material e reduziu o tráfico para 5 anos, 2 meses e 15 dias, mantida a dosimetria da posse de arma (1 ano e 3 meses).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1146238.pdf
-
-## 240. HC nº 1145950 / SP (STJ)
+## 231. HC nº 1145713 / PE (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Furto · Prisão e medidas cautelares · Excesso de prazo
+- Resumo: A preventiva por furto qualificado simples, sem complexidade e com atraso atribuível só ao Estado, torna-se excessiva mesmo com reiteração delitiva (art. 5º, LXXVIII, da CF); relaxada com cautelares diversas.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145713.pdf
+
+## 232. REsp nº 2298520 / PE (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Homicídio qualificado · Dosimetria
+- Resumo: Em recurso exclusivo da defesa, o tribunal não pode negativar vetor neutro na sentença nem criar agravante nova (art. 617 do CPP; Tema 1.214/STJ); pena reduzida a 8 anos, regime semiaberto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2298520.pdf
+
+## 233. RHC nº 252652 / CE (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Prisão e medidas cautelares · Excesso de prazo
+- Resumo: A omissão do juízo por mais de seis meses em decidir as diligências do art. 402 do CPP não se debita ao preso, e a Súmula 52/STJ não a cobre (art. 5º, LXXVIII, da CF); preventiva substituída por cautelares.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-252652.pdf
+
+## 234. REsp nº 2300437 / SP (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Furto · Dosimetria
+- Resumo: Regime mais gravoso que o da pena exige fundamento concreto (art. 33, §§ 2º e 3º, do CP); ação penal em curso e horário do furto não bastam, e pena de 8 meses, sem circunstância negativa, cumpre-se em regime aberto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2300437.pdf
+
+## 235. REsp nº 2295567 / SC (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: O art. 126 da LEP permite remição pela aprovação no ENEM mesmo após remição anterior pelo ENCCEJA; reconhecidos 20 dias por área aprovada.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2295567.pdf
+
+## 236. RHC nº 220490 / SP (STJ)
+- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Busca e apreensão · Quebra de sigilo
+- Resumo: Busca e apreensão e quebra de sigilos exigem motivação concreta e individualizada (art. 93, IX, da CF); decisões genéricas, que nem citavam o investigado, foram anuladas quanto ao recorrente.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-220490.pdf
+
+## 237. RHC nº 253270 / MG (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
-- Resumo: Em habeas corpus da defesa, o tribunal não pode suprir com fundamentos novos o decreto que não motivou o periculum libertatis (CPP, arts. 312 e 315, § 2º, III); HC não conhecido, ordem de ofício revogou a preventiva do paciente Emerson, com cautelares do art. 319, sem impedir nova decisão motivada.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145950.pdf
+- Resumo: A preventiva exige fundamentos concretos (art. 312 do CPP); gravidade abstrata, reincidência afastada pelo TJ e cerca de 9 g de crack não bastam, e o recorrente responde solto, sem prejuízo de nova custódia fundamentada ou de cautelares; o ingresso no domicílio foi mantido como regular.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-253270.pdf
+
+## 238. EDcl nos AREsp nº 3185399 / PE (STJ)
+- Decisão monocrática. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Receptação · Prescrição
+- Resumo: Embargos rejeitados, mas a prescrição da pretensão executória, matéria de ordem pública, é reconhecida de ofício: pelo art. 112, I, do CP e pela modulação do Tema 788/STF, o prazo de 8 anos (art. 109, IV) correu do trânsito em julgado para a acusação (3/11/2017); punibilidade extinta.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3185399.pdf
+
+## 239. HC nº 1084304 / RS (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Homicídio qualificado · Ocultação de cadáver · Tribunal do Júri · Pronúncia · Testemunho indireto
+- Resumo: Pronúncia apoiada só em testemunho indireto, sem ratificação da fonte originária ouvida em juízo, não alcança o standard probatório (art. 414 do CPP; Tema 1.260/STJ, citado); paciente despronunciada, ressalvada nova denúncia.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1084304.pdf
+
+## 240. HC nº 1127157 / SP (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Crimes contra a Administração Pública · Quebra de sigilo · Prova digital
+- Resumo: Condenação fundada em quebra de sigilo telemático sem fundamentação idônea e em depoimento de agente de promotoria, já declarados nulos pelo STJ em HC de outra ação da mesma investigação, é nula; efeitos estendidos aos corréus (art. 580 do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1127157.pdf

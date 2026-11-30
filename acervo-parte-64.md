@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 64 de 96 (decisões 631 a 640)
+# Acervo de Jurisprudência — Cury Advogados — parte 64 de 100 (decisões 631 a 640)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 840 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 884 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,148 +8,154 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 631. REsp nº 2245812 / MG (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 06/10/2026.
-- Crime / Tema: Tráfico de drogas · Prova digital
-- Resumo: Policial que atende ligação no celular do abordado, sem consentimento nem ordem judicial, produz prova ilícita. A apreensão posterior de 54,27 g de cocaína com o adolescente que ligou deriva disso, sem fonte independente nem descoberta inevitável. Condenação anulada.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2245812.pdf
+## 631. RE nº 1.624.621 / RS (STF)
+- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 14/10/2026.
+- Crime / Tema: Execução penal
+- Resumo: Prisão domiciliar sem monitoração eletrônica para quem progrediu ao regime aberto, por falta de vagas, é compatível com a SV 56 e o Tema 423/RG: a tornozeleira se destina sobretudo ao semiaberto. RE do MP com seguimento negado, mantida a decisão do TJRS.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1624621.pdf
+
+## 632. ARE nº 1.521.716 / PR (STF)
+- Decisão monocrática. Relatora: Min.ª Cármen Lúcia. Primeira Turma. Publicado em 14/10/2026.
+- Crime / Tema: Apologia de crime
+- Resumo: A fala na tribuna da Assembleia, em debate político, está coberta pela imunidade material do deputado; mantida a rejeição do pedido de investigação por apologia de crime (art. 287 do CP). ARE do MP com seguimento negado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1521716.pdf
+
+## 633. AgRg no HC nº 232.300 / PE (STF)
+- Decisão colegiada. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 14/10/2026.
+- Crime / Tema: Excesso de prazo · Justa causa · Colaboração premiada
+- Resumo: Excesso de prazo e falta de corroboração das declarações do colaborador justificam trancar o inquérito. Terceiro agravo do MPF desprovido, por maioria.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-232300.pdf
 - Ementa oficial:
-  > RECURSO ESPECIAL. PENAL. PROCESSUAL PENAL. TRÁFICO DE DROGAS. CONDENAÇÃO. NULIDADE. ACESSO À COMUNICAÇÃO TELEFÔNICA DO RÉU DURANTE ABORDAGEM. SUBSEQUENTE APREENSÃO DE ADOLESCENTE PORTANDO ENTORPECENTES. APREENSÃO DE 54,27 G DE COCAÍNA. ILEGALIDADE RECONHECIDA. CONDENAÇÃO ANULADA.
-  > 1. Hipótese em que a prisão do recorrente somente ocorreu em razão de os policiais terem acessado o conteúdo de comunicação telefônica em seu aparelho celular no exato momento da abordagem, sem consentimento livre ou autorização judicial, descobrindo o seu envolvimento no delito objeto do flagrante.
-  > 2. As provas confirmando o envolvimento do réu somente aconteceram em razão de os policiais terem atendido ilegalmente a ligação telefônica no momento de abordagem em que nada ilícito havia sido localizado. Caso não tivessem efetuado o acesso ao celular do recorrente naquele exato momento, não teria havido apreensão posterior de 54,27 g de cocaína em poder do adolescente interlocutor da chamada.
-  > 3. Não tendo a autoridade policial permissão do titular da linha telefônica ou mesmo da Justiça para ler mensagens nem para atender o telefone móvel da pessoa sob investigação ou travar conversa por meio do aparelho com qualquer interlocutor, a prova obtida dessa maneira é ilícita.
-  > 4. Cabe ao magistrado abstrair a prova daí originada do conjunto probatório, porque alcançada sem observância das regras de Direito que disciplinam a execução do jus puniendi. O vício ocorrido na fase investigativa atinge o desenvolvimento da ação penal, pois não há prova produzida por fonte independente ou cuja descoberta seria inevitável.
-  > 5. Recurso especial provido.
-  > (REsp n. 2.245.812/MG, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 1/10/2026, DJEN de 6/10/2026.)
-
-## 632. HC nº 1134665 / SP (STJ)
-- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 06/10/2026.
-- Crime / Tema: Homicídio qualificado · Execução penal
-- Resumo: A lei não exige passagem pelo regime semiaberto para o livramento condicional (art. 83 do CP). Negar o benefício para "observar" o condenado no regime intermediário cria requisito que a lei não prevê. Ordem concedida para o juízo da execução reapreciar o pedido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1134665.pdf
-
-## 633. RHC nº 277.840 / SC (STF)
-- Decisão monocrática. Relatora: Min.ª Cármen Lúcia. Primeira Turma. Publicado em 05/10/2026.
-- Crime / Tema: Furto
-- Resumo: Reincidência e habitualidade, sozinhas, não justificam regime mais gravoso do que o proporcional à pena e às circunstâncias judiciais. Fixado o regime inicial aberto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-277840.pdf
-
-## 634. REsp nº 2291906 / SP (STJ)
-- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 05/10/2026.
-- Crime / Tema: Contrabando · Dosimetria
-- Resumo: Contrabando cometido em abril de 2014, antes da Lei 13.008/2014 (que criou o art. 334-A, com pena de 2 a 5 anos), segue a pena do antigo art. 334 do CP (1 a 4 anos): a lei mais grave não retroage. Pena reduzida de 2 para 1 ano; sursis processual negado por condenação anterior.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2291906.pdf
-
-## 635. AgRg no HC nº 1109944 / RJ (STJ)
-- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 05/10/2026.
-- Crime / Tema: Tráfico de drogas · Fundada suspeita
-- Resumo: Mudar de rota ao avistar a viatura, em patrulhamento de rotina, não é fundada suspeita para busca pessoal (art. 244 do CPP), e o flagrante descoberto depois não convalida a revista. Prova ilícita (radiotransmissor) e absolvição do "olheiro" (art. 37 da Lei 11.343/2006) mantida; agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1109944.pdf
-- Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL NO HABEAS CORPUS. ART. 37 DA LEI N. 11.343/2006. OLHEIRO. COLABORAÇÃO COM GRUPO CRIMINOSO VOLTADO AO TRÁFICO DE DROGAS. BUSCA PESSOAL SEM FUNDADA SUSPEITA. PROVAS ILÍCITAS. ABSOLVIÇÃO MANTIDA. AGRAVO REGIMENTAL IMPROVIDO.
+  > Direito processual penal. Terceiro agravo regimental no habeas corpus. Pedido de retificação de erro material. Trancamento de inquérito policial. Excesso de prazo configurado. Ausência de justa causa. Rejeição da denúncia pelo juiz da causa em relação ao mesmo inquérito. Ausência de argumentos suficientes para infirmar os fundamentos da decisão agravada. Agravo regimental desprovido.
   > I. Caso em exame
-  > 1. O recurso. Agravo regimental interposto por órgão ministerial estadual contra decisão que concedeu ordem de habeas corpus para absolver acusado do art. 37 da Lei n. 11.343/2006, em razão da ilicitude das provas obtidas em busca pessoal realizada sem fundada suspeita.
-  > 2. Fato relevante. Abordagem em patrulhamento de rotina justificada pelas instâncias ordinárias exclusivamente pela alteração de rota ao avistar guarnição, seguida de revista que resultou na apreensão de radiotransmissor, sem prévia indicação concreta de posse de objetos ilícitos ou prática criminosa.
-  > 3. Pleito recursal. O agravante sustenta a legitimidade da busca pessoal à luz do art. 244 do CPP e requer a reconsideração da decisão ou submissão ao colegiado.
-  > II. Questão em discussão
-  > 4. A questão em discussão consiste em saber se a mera mudança de direção ao avistar guarnição policial, em contexto de patrulhamento de rotina, configura fundada suspeita, nos termos do art. 244 do CPP, apta a legitimar a busca pessoal e, por consequência, a validade das provas obtidas.
-  > 5. A questão em discussão consiste em saber se a posterior constatação de situação de flagrância pode convalidar busca pessoal realizada sem demonstração prévia de justa causa baseada em elementos objetivos.
-  > III. Razões de decidir
-  > 6. A busca pessoal sem mandado exige fundada suspeita prévia, objetiva e verificável de posse de arma proibida ou de objetos ou papéis que constituam corpo de delito (CPP, art. 244); a alteração de rota, isoladamente, não satisfaz esse padrão.
-  > 7. A apreensão do radiotransmissor, fruto da própria diligência invasiva, não pode servir para convalidar a medida a posteriori, sob pena de inversão do standard probatório exigido.
-  > 8. Reconhecida a ausência de fundadas razões para a revista, as provas obtidas e as dela derivadas são ilícitas, impondo-se a absolvição com fundamento no art. 386, VII, do CPP.
-  > IV. Dispositivo e tese
-  > 9. Resultado do Julgamento: Agravo regimental improvido.
-  > Tese de julgamento:
-  > 1. A busca pessoal sem mandado requer fundada suspeita prévia, objetiva e verificável (CPP, art. 244).
-  > 2. A mera mudança de direção ao avistar guarnição policial não configura, isoladamente, justa causa para a medida invasiva.
-  > 3. A constatação posterior de situação de flagrância não convalida busca pessoal realizada sem fundada suspeita.
-  > 4. Reconhecida a ilicitude da busca, as provas apreendidas e as derivadas devem ser desentranhadas, impondo-se a absolvição (CPP, art. 386, VII).
-  > (AgRg no HC n. 1.109.944/RJ, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 1/10/2026, DJEN de 5/10/2026.)
+  > 1. Trata-se de agravo regimental interposto de decisão que indeferiu pedido de retificação de erro material formulado pelo Procurador-Geral da República para excluir inquérito policial da determinação de trancamento de vários procedimentos investigativos instaurados em desfavor do agravado.
+  > II. QUESTÃO EM DISCUSSÃO
+  > 2. A questão em discussão consiste em saber se, após notícia de que a denúncia já havia sido oferecida meses antes, deve ser reformada, diante da suposta ocorrência de erro material, a decisão que, com base em informações equivocadas do Juízo de origem sobre o andamento do feito, determinou o trancamento de inquérito policial por reconhecer configurados o excesso de prazo para a conclusão das investigações e a ausência de indícios mínimos aptos a corroborar as declarações do delator premiado.
+  > III. RAZÕES DE DECIDIR
+  > 3. Não ficou demonstrado o desacerto da decisão agravada, que se baseou no excesso de prazo para a conclusão das investigações e na falta de indícios mínimos aptos a corroborar as declarações do delator premiado.
+  > 4. O Juízo de primeira instância, ao tomar conhecimento da decisão agravada, assentou o excesso de prazo e a falta de justa causa, rejeitando a denúncia nos termos do art. 395, III, do CPP, o que fulminou a própria pretensão acusatória.
+  > 5. A PGR não enfrentou de forma específica o fundamento da ausência de justa causa.
+  > 6. Tentativa de rediscussão da causa já definitivamente julgada por meio processual incabível.
+  > IV. DISPOSITIVO
+  > 8. Agravo regimental desprovido.
+  > (STF, HC n. 232.300 AgR-terceiro/PE, relator Ministro Gilmar Mendes, Segunda Turma, julgado em 14/9/2026, DJe de 14/10/2026.)
 
-## 636. AgRg no HC nº 956700 / SP (STJ)
-- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 05/10/2026.
-- Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
-- Resumo: Guarda municipal pode fazer policiamento ostensivo, mas não atividade de polícia judiciária (Tema 656/STF). Ver o réu entregar uma sacola à corré, que morava numa barraca, não é flagrante que autorize os guardas a entrar ali. Provas ilícitas e absolvição de ambos (art. 386, II, do CPP) mantidas; agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-956700.pdf
-- Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL NO HABEAS CORPUS. TRÁFICO DE DROGAS. BUSCA DOMICILIAR. AUSÊNCIA DE JUSTA CAUSA. PROVA ILÍCITA. AGRAVO IMPROVIDO.
-  > I. Caso em exame
-  > 1. Agravo regimental interposto pelo Ministério Público do Estado de São Paulo contra decisão que declarou a nulidade de busca domiciliar realizada por guardas municipais e das provas obtidas, absolvendo o agravado e a corré nos autos da Ação Penal nº 1517320-81.2023.8.26.0228, nos termos do art. 386, II, do CPP.
-  > 2. O agravante sustenta a validade da busca domiciliar, alegando que os guardas municipais, em patrulhamento, observaram o agravado entregando uma sacola à corré, justificando fundadas razões para a entrada no local.
-  > II. Questão em discussão
-  > 3. A questão em discussão consiste em saber se a atuação das guardas municipais, ao realizarem busca domiciliar sem flagrante delito, configura desrespeito às suas atribuições constitucionais e gera nulidade das provas obtidas.
-  > III. Razões de decidir
-  > 4. O Supremo Tribunal Federal, no RExt n. 608.588 (tema 656), firmou o entendimento de que as guardas municipais são parte integrante dos órgãos de segurança pública, podendo atuar no policiamento ostensivo e comunitário, vedada a atividade de polícia judiciária.
-  > 5. A mera visualização de uma entrega de uma sacola à corré, que, por sua vez, estava dentro de uma barraca por ela habitada, não pode ser confundida com situação de flagrância, apta a autorizar a violação de domicílio por guardas municipais.
-  > 6. A declaração de invalidade da busca domiciliar torna ilícitas as provas dela decorrentes, devendo ser mantida a absolvição do agravante e corré pela falta de comprovação da materialidade delitiva do tráfico de drogas.
-  > IV. Dispositivo e tese
-  > 7. Agravo improvido.
-  > Tese de julgamento: "As guardas municipais não possuem atribuições de polícia judiciária, sendo-lhes vedada a entrada em domicílios fora dos limites do flagrante delito."
-  > (AgRg no HC n. 956.700/SP, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 1/10/2026, DJEN de 5/10/2026.)
+## 634. HC nº 1114927 / RJ (STJ)
+- Decisão monocrática. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 14/10/2026.
+- Crime / Tema: Organização criminosa · Estelionato · Lavagem de dinheiro · Assistente de acusação · Prisão e medidas cautelares
+- Resumo: O assistente de acusação não pode recorrer da revogação de medidas cautelares, fora das hipóteses legais. Ordem concedida: revogadas as cautelares restabelecidas por recurso dele.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1114927.pdf
 
-## 637. AgRg no AgRg no HC nº 1071161 / SP (STJ)
-- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 05/10/2026.
-- Crime / Tema: Organização criminosa · Prisão e medidas cautelares
-- Resumo: Tempo de prisão, medidas patrimoniais e suspensão das empresas esvaziaram o risco de reiteração. Sem fundamento atual (art. 312 do CPP), a preventiva dá lugar a cautelares alternativas, numa organização criminosa de adulteração de combustíveis; agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1071161.pdf
-- Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL EM HABEAS CORPUS. PRISÃO PREVENTIVA. ORGANIZAÇÃO CRIMINOSA. ADULTERAÇÃO DE COMBUSTÍVEIS. ESVAZIAMENTO DO PERICULUM LIBERTATIS. SUBSTITUIÇÃO POR MEDIDAS CAUTELARES ALTERNATIVAS. SUFICIÊNCIA. AGRAVO REGIMENTAL DO MINISTÉRIO PÚBLICO IMPROVIDO.
-  > I. Caso em exame
-  > 1. O recurso. Agravo regimental interposto pelo órgão acusatório contra decisão monocrática que concedeu ordem de habeas corpus de ofício, determinando a substituição da prisão preventiva por medidas cautelares alternativas.
-  > 2. Fato relevante. Prisão preventiva decretada em 1/7/2025; adoção de medidas cautelares patrimoniais e suspensão das atividades das pessoas jurídicas envolvidas; desarticulação aparente da organização criminosa dedicada à adulteração de combustíveis, corrupção de agentes públicos e lavagem de capitais.
-  > 3. Pretensão recursal. Restabelecimento da prisão preventiva sob alegação de necessidade para resguardar a ordem pública, a fim evitar reiteração delitiva, considerando a gravidade concreta dos fatos.
-  > II. Questão em discussão
-  > 4. A questão em discussão consiste em saber se subsistem, no cenário atual, fundamentos concretos do art. 312 do CPP para manter a prisão preventiva do agravado, especialmente quanto ao risco de reiteração delitiva.
-  > III. Razões de decidir
-  > 5. O decurso do tempo, aliado à adoção de medidas cautelares patrimoniais e à suspensão das atividades das pessoas jurídicas envolvidas na empreitada criminosa, indica mitigação dos riscos e esvaziamento do periculum libertatis, revelando desarticulação e neutralização das atividades ilícitas, o que afasta a necessidade da custódia para evitar reiteração delitiva.
-  > 6. A prisão preventiva tem caráter excepcional e subsidiário, devendo ser adotada como ultima ratio; na presença de medidas cautelares alternativas suficientes e adequadas (art. 282, § 6º, e art. 319 do CPP), impõe-se a substituição da custódia, sem prejuízo de nova decretação diante de eventual descumprimento (art. 282, § 4º, do CPP).
-  > IV. Dispositivo e tese
-  > 7. Resultado do Julgamento: Agravo regimental do Ministério Público improvido.
-  > Tese de julgamento:
-  > 1. O decurso do tempo e a desarticulação das atividades ilícitas atribuídas à organização criminosa esvaziam o periculum libertatis e autorizam a substituição da prisão preventiva por medidas cautelares alternativas.
-  > (AgRg no AgRg no HC n. 1.071.161/SP, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 1/10/2026, DJEN de 5/10/2026.)
+## 635. REsp nº 2286390 / SP (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 14/10/2026.
+- Crime / Tema: Execução penal
+- Resumo: A visita com contato direto não pode ser negada de forma genérica só pela condição penal da visitante. REsp provido: autorizada a visita da companheira.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2286390.pdf
 
-## 638. AgRg no HC nº 1118236 / CE (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 05/10/2026.
-- Crime / Tema: Homicídio qualificado · Corrupção de menores · Dosimetria
-- Resumo: Condenações anteriores não usadas para a reincidência só valem como antecedentes, não para desabonar a personalidade (Tema 1.077/STJ). Usar nas circunstâncias o mesmo contexto da qualificadora é bis in idem. O HC corrige a dosimetria mesmo após o trânsito em julgado, e a liminar concedida antes do parecer do MPF não gera nulidade; agravo do MPF desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1118236.pdf
+## 636. AgRg no HC nº 1109495 / SP (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 14/10/2026.
+- Crime / Tema: Colaboração premiada
+- Resumo: As informações que o advogado obteve pela relação de confiança com o cliente continuam protegidas pelo sigilo profissional, mesmo que ele também seja investigado. A colaboração premiada do advogado que delatou o antigo cliente é inválida quanto a este, preservadas as provas de fonte autônoma. O Tema 1.441/STF não muda a jurisprudência aplicável.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1109495.pdf
 - Ementa oficial:
-  > DIREITO PENAL E DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL EM HABEAS CORPUS. TENTATIVA DE HOMICÍDIO QUALIFICADO E CORRUPÇÃO DE MENORES. DOSIMETRIA. CONDENAÇÃO TRANSITADA EM JULGADO. UTILIZAÇÃO INDEVIDA DO WRIT PARA AMPLA REVISÃO DA CONDENAÇÃO. ILEGALIDADES MANIFESTAS. PRELIMINAR DE NULIDADE. AUSÊNCIA DE PRÉVIA MANIFESTAÇÃO DO MINISTÉRIO PÚBLICO FEDERAL. NULIDADE NÃO CONFIGURADA. PERSONALIDADE. CONDENAÇÕES ANTERIORES. FUNDAMENTO INIDÔNEO. TEMA REPETITIVO N. 1.077/STJ. FUNDAMENTAÇÃO REMANESCENTE INSUFICIENTE. CIRCUNSTÂNCIAS DO CRIME. REUTILIZAÇÃO DO MESMO CONTEXTO FÁTICO EMPREGADO NA QUALIFICADORA. BIS IN IDEM. DECISÃO AGRAVADA MANTIDA.
-  > 1. Não há nulidade na concessão liminar da ordem antes da manifestação do Ministério Público Federal quando a controvérsia estiver amparada por jurisprudência consolidada e evidenciada ilegalidade manifesta, sobretudo se a posterior ciência do Parquet e a interposição de agravo regimental assegurarem a submissão da matéria ao órgão colegiado, sem demonstração de prejuízo concreto.
-  > 2. Embora o habeas corpus não se preste à ampla revisão de condenação transitada em julgado, admite-se a intervenção excepcional desta Corte Superior para corrigir ilegalidade manifesta na dosimetria da pena.
-  > 3. Nos termos do Tema Repetitivo n. 1.077/STJ, condenações transitadas em julgado não utilizadas para caracterizar a reincidência somente podem ser valoradas como antecedentes criminais, vedado seu emprego para desabonar a personalidade do agente. As referências remanescentes ao autoritarismo, ao machismo, ao sentimento de posse e à existência de medidas protetivas, tais como empregadas no caso, não tornam idônea a fundamentação dessa circunstância judicial.
-  > 4. Configura bis in idem a valoração negativa das circunstâncias do crime com fundamento na restrição da liberdade, no transporte da vítima e na angústia experimentada durante a execução delitiva quando o mesmo contexto fático integrou o mecanismo executivo empregado para dificultar a defesa da ofendida, posteriormente valorado na segunda fase da dosimetria.
-  > 5. A referência, no agravo regimental, a terror psicológico, chantagens e ameaças não afasta a duplicidade quando esses elementos apenas descrevem, sob outra perspectiva, a mesma base fática considerada pelas instâncias ordinárias.
-  > 6. A alegação genérica de proporcionalidade da reprimenda e de discricionariedade motivada não afasta as ilegalidades concretamente identificadas na dosimetria.
-  > 7. Agravo regimental improvido.
-  > (AgRg no HC n. 1.118.236/CE, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 1/10/2026, DJEN de 5/10/2026.)
+  > PROCESSO PENAL. AGRAVO REGIMENTAL NO HABEAS CORPUS. COLABORAÇÃO PREMIADA. ADVOGADO QUE DELATOU ANTIGO CLIENTE. SIGILO PROFISSIONAL. RELAÇÃO PROFISSIONAL PREEXISTENTE. PARTICIPAÇÃO DO ADVOGADO NOS ILÍCITOS. CIRCUNSTÂNCIA QUE NÃO AFASTA, POR SI SÓ, A PROTEÇÃO DAS INFORMAÇÕES OBTIDAS EM RAZÃO DO VÍNCULO PROFISSIONAL. DISTINÇÃO ENTRE CONFIANÇA PROFISSIONAL E MERA COMUNHÃO DE DESÍGNIOS CRIMINOSOS. MESMOS COLABORADORES DO RHC N. 194.064/SP. GABRIEL SILVEIRA D’AFONSECA CLARO. AUSÊNCIA DA CONDIÇÃO DE ADVOGADO. ATUAÇÃO NA ESTRUTURA PROFISSIONAL E ACESSO A INFORMAÇÕES PROTEGIDAS. DEVER DE CONFIDENCIALIDADE. COLABORAÇÃO PREMIADA COMO INSTRUMENTO DE AUTODEFESA. ISONOMIA E PARIDADE DE ARMAS. INEXISTÊNCIA DE VIOLAÇÃO. TEMA N. 1.441/STF. REPERCUSSÃO GERAL QUE NÃO AFASTA A JURISPRUDÊNCIA ATUALMENTE APLICÁVEL. PROVAS OBTIDAS POR FONTE AUTÔNOMA PRESERVADAS. FUNÇÃO INSTITUCIONAL DO MINISTÉRIO PÚBLICO. ART. 129, I, DA CONSTITUIÇÃO FEDERAL. AGRAVO REGIMENTAL NÃO PROVIDO.
+  > 1. A controvérsia diz respeito à validade, em relação ao agravado, das colaborações premiadas celebradas por Luiz Carlos D’Afonseca Claro e Gabriel Silveira D’Afonseca Claro e à licitude das provas delas derivadas, tendo a decisão agravada concedido a ordem de ofício para invalidar os acordos na parte referente ao paciente, sem alcançar os elementos comprovadamente obtidos por fonte autônoma.
+  > 2. A proteção do sigilo profissional não depende exclusivamente da identidade formal da pessoa que contratou os serviços jurídicos, devendo-se verificar se as informações reveladas foram obtidas em razão da relação profissional e da confiança dela decorrente. A circunstância de a atuação jurídica ter ocorrido no âmbito de pessoas jurídicas dirigidas pelo agravado não afasta, por si só, a proteção das informações abrangidas pelo vínculo profissional.
+  > 3. A circunstância de o advogado também ser investigado ou apontado como participante dos crimes não autoriza concluir, automaticamente, que todas as informações por ele conhecidas deixaram de decorrer da relação profissional. No AgRg no RHC n. 194.064/SP, envolvendo os mesmos colaboradores, a Quinta Turma afastou a alegação de que a condição de advogado seria alheia aos fatos investigados, reconhecendo a incidência do sigilo diante da relação de confiança anteriormente estabelecida.
+  > 4. A invalidação da colaboração não representa proteção a atos criminosos praticados. O que se impede é a utilização, contra o antigo cliente, de informações alcançadas pelo vínculo profissional.
+  > 5. A circunstância de Gabriel Silveira D’Afonseca Claro não ostentar a condição de advogado não conduz a solução diversa. Tendo ele obtido acesso às informações protegidas no âmbito da estrutura profissional em que atuava como assistente de Luiz Carlos Claro, estende-se a ele o dever de preservação da confidencialidade, cuja proteção se dirige ao titular das informações e à relação de confiança estabelecida, e não constitui privilégio pessoal do advogado.
+  > 6. A restrição à utilização, em colaboração premiada, de informações cobertas pelo sigilo profissional não viola a ampla defesa, a isonomia ou a paridade de armas do advogado investigado. O advogado permanece livre para exercer sua autodefesa e utilizar os meios defensivos legalmente disponíveis, não podendo, contudo, converter em instrumento de negociação informações protegidas pela relação profissional.
+  > 7. O reconhecimento da repercussão geral no Tema n. 1.441 do Supremo Tribunal Federal não afasta, por si só, a jurisprudência atualmente aplicável nem confere validade provisória a elementos probatórios reputados ilícitos. A decisão agravada, ademais, não determinou o trancamento da ação penal e preservou expressamente as provas comprovadamente obtidas por fonte autônoma.
+  > 8. A invalidação de fonte probatória obtida com violação de garantia constitucional não compromete a função institucional do Ministério Público prevista no art. 129, I, da Constituição Federal. A titularidade privativa da ação penal pública deve ser exercida com observância do devido processo legal e da inadmissibilidade das provas ilícitas.
+  > 9. Agravo regimental não provido.
+  > (AgRg no HC n. 1.109.495/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 6/10/2026, DJEN de 14/10/2026.)
 
-## 639. AgRg no HC nº 1121320 / SP (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 05/10/2026.
-- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
-- Resumo: A quantidade de droga, sozinha, não afasta o tráfico privilegiado: a dedicação a atividades criminosas não se presume e exige elementos concretos. Regime mais gravoso e negativa de substituição por restritivas também exigem fundamentação concreta, não bastando a natureza do crime ou a quantidade. Sentença restabelecida, com a fração de 1/2; agravos do MPSP e do MPF desprovidos.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1121320.pdf
-- Agravo do MPF: https://ladirf.github.io/acervo/pdfs/mpf-hc-1121320.pdf
+## 637. AgRg no AREsp nº 2373732 / RS (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 14/10/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Imparcialidade do juiz
+- Resumo: Depois dos debates, o juiz presidente não pode dizer aos jurados que as qualificadoras se aplicam 'ao caso' nem citar decisão anterior: o esclarecimento do art. 480, §§ 1º e 2º, do CPP se limita a questões de fato. A interferência compromete a imparcialidade do Conselho de Sentença, e o prejuízo ficou demonstrado (art. 563 do CPP). Júri anulado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2373732.pdf
 - Ementa oficial:
-  > AGRAVO REGIMENTAL EM HABEAS CORPUS. ORDEM CONCEDIDA LIMINARMENTE. DIREITO PENAL E PROCESSUAL PENAL. TRÁFICO DE DROGAS. TRÁFICO PRIVILEGIADO. REGIME INICIAL. SUBSTITUIÇÃO DA PENA. CONSTRANGIMENTO ILEGAL. FUNDAMENTAÇÃO INSUFICIENTE. QUANTIDADE DE DROGA. DEDICAÇÃO A ATIVIDADES CRIMINOSAS. PRESUNÇÃO. JURISPRUDÊNCIA.
-  > 1. A aplicação da causa especial de diminuição do art. 33, § 4º, da Lei n. 11.343/2006 pressupõe a ausência de dedicação a atividades criminosas, vedada a conclusão por presunção, devendo apoiar-se em elementos concretos do caso.
-  > 2. A quantidade de droga apreendida, isoladamente, não autoriza o afastamento do tráfico privilegiado, exigindo-se motivação específica que demonstre a inserção estável do agente na prática delitiva; hipótese em que se manteve a fração de 1/2 da causa especial de diminuição do art. 33, § 4º, da Lei n. 11.343/2006, conforme a sentença restabelecida.
-  > 3. O regime inicial mais gravoso reclama fundamentação concreta, relacionada às circunstâncias judiciais e à gravidade efetiva da conduta, não bastando remissão genérica à natureza do crime ou à quantidade de entorpecente.
-  > 4. A negativa de substituição da pena privativa de liberdade por restritivas de direitos exige motivação idônea quanto à inadequação da medida ao caso, considerada a pena aplicada, as circunstâncias judiciais e as diretrizes legais.
-  > 5. Agravo regimental improvido.
-  > (AgRg no HC n. 1.121.320/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 1/10/2026, DJEN de 5/10/2026.)
-
-## 640. AgRg no AgRg no HC nº 1042570 / SP (STJ)
-- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 05/10/2026.
-- Crime / Tema: Tráfico de drogas · Execução penal
-- Resumo: Mãe de criança menor de 12 anos tem direito à prisão domiciliar, mesmo no regime semiaberto, sem precisar provar que os cuidados maternos são imprescindíveis, salvo situação excepcional. Tráfico sem violência e sem faltas disciplinares. Domiciliar com monitoramento mantida; agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1042570.pdf
-- Ementa oficial:
-  > PROCESSO PENAL. AGRAVO REGIMENTAL MINISTERIAL NO HABEAS CORPUS. WRIT SUBSTITUTIVO DE RECURSO PRÓPRIO. NÃO CONHECIMENTO. ORDEM CONCEDIDA DE OFÍCIO. EXECUÇÃO PENAL. PRISÃO DOMICILIAR. MÃE DE CRIANÇA MENOR DE 12 ANOS. PRESUNÇÃO DA NECESSIDADE DE CUIDADOS MATERNOS. AUSÊNCIA DE SITUAÇÃO EXCEPCIONAL CONTRAINDICATÓRIA. AGRAVO REGIMENTAL NÃO PROVIDO.
-  > 1. O habeas corpus não foi conhecido por se tratar de substitutivo de recurso próprio. Diante de flagrante constrangimento ilegal, a ordem foi concedida de ofício para substituir o encarceramento por prisão domiciliar, com monitoramento eletrônico, se possível.
-  > 2. A concessão da prisão domiciliar foi amparada na condição da agravada como mãe de criança menor de 12 anos, na natureza do delito (tráfico de entorpecentes) sem violência ou grave ameaça, e na inexistência de faltas disciplinares ou registros negativos.
-  > 3. "A jurisprudência do STJ admite a concessão de prisão domiciliar a mães de crianças menores de 12 anos, mesmo em regime semiaberto, sem necessidade de comprovação da imprescindibilidade dos cuidados maternos, desde que não haja situação excepcional que contraindique a medida." (AgRg no AgRg no HC n. 949.232/RS, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 11/12/2024, DJEN de 16/12/2024.)
+  > PROCESSO PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. TRIBUNAL DO JÚRI. NULIDADE POSTERIOR À PRONÚNCIA. ESCLARECIMENTO INDEVIDO DO JUIZ PRESIDENTE AOS JURADOS, APÓS A TRÉPLICA, SOBRE APLICABILIDADE DAS QUALIFICADORAS. ART. 480, §§ 1º E 2º, DO CPP. INTERFERÊNCIA NA IMPARCIALIDADE DO CONSELHO DE SENTENÇA. PREJUÍZO DEMONSTRADO. ART. 563 DO CPP. RATIO DO ART. 478, I, DO CPP. SÚMULA 568/STJ. AGRAVO REGIMENTAL NÃO PROVIDO.
+  > 1. A intervenção do Juiz Presidente, após encerrados os debates, afirmando aos jurados a aplicabilidade das qualificadoras “ao caso” e referindo decisão judicial anterior, extrapola o dever de esclarecimento restrito a questões de fato (art. 480, §§ 1º e 2º, do CPP), tensiona a autonomia do júri e compromete a imparcialidade do julgamento.
+  > 2. A nulidade exigiu e contou com demonstração de prejuízo, nos termos do art. 563 do CPP, em razão da influência indevida exercida sobre órgão julgador que decide por íntima convicção, sem motivação explícita. A alegação de inexistência de argumento de autoridade não afasta a conclusão, diante do conteúdo e do contexto da manifestação judicial.
+  > 3. Mantida a decisão agravada, em consonância com a orientação desta Corte quanto à especificidade do plenário do júri e à necessidade de resguardar sua autonomia decisória (REsp n. 846.999/DF, relator Ministro Antônio Saldanha Palheiro, Sexta Turma, DJe de 19/12/2019).
   > 4. Agravo regimental não provido.
-  > (AgRg no AgRg no HC n. 1.042.570/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/10/2026, DJEN de 5/10/2026.)
+  > (AgRg no AREsp n. 2.373.732/RS, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 6/10/2026, DJEN de 14/10/2026.)
+
+## 638. AREsp nº 3146788 / AP (STJ)
+- Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 14/10/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · ANPP
+- Resumo: A recusa do MP em oferecer o ANPP precisa ser fundamentada. Recusada sem motivo, a defesa tem direito à remessa ao órgão revisor do MP (art. 28-A, § 14, do CPP), inclusive na fase recursal, com a execução da pena suspensa até lá. O caso era de tráfico privilegiado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3146788.pdf
+- Ementa oficial:
+  > Direito processual penal. Agravo em recurso especial. Acordo de não persecução penal. Tráfico privilegiado. Recusa imotivada do Ministério Público. Remessa a órgão revisor. Execução da pena sobrestada. Recurso provido.
+  > I. Caso em exame
+  > 1. O agravo em recurso especial. Agravo em recurso especial interposto contra decisão do Tribunal de Justiça estadual que inadmitiu recurso especial fundado no art. 105, III, “a”, da CF/ 1988, em processo no qual o agravante foi condenado, em primeira instância, como incurso no art. 33, § 4º, da Lei n. 11.343/2006, à pena de 2 anos e 6 meses de reclusão, em regime inicial aberto, além de 250 dias-multa, substituída a pena privativa de liberdade por duas restritivas de direitos.
+  > 2. Fato relevante. Em apelação, a defesa pleiteou reajuste da pena pecuniária e aplicação de Acordo de Não Persecução Penal (ANPP), com remessa dos autos ao Ministério Público. O Tribunal de origem deu parcial provimento apenas para reduzir o valor da prestação pecuniária, mantendo o indeferimento da remessa ao Ministério Público, ao fundamento de que a oferta do ANPP é discricionariedade do órgão acusatório e que, diante da recusa inicial e de sua reiteração nas contrarrazões, seria incabível nova análise.
+  > 3. O recurso especial e o agravo. No recurso especial, a defesa alegou violação ao art. 28-A do CPP, sustentando o preenchimento dos requisitos para o ANPP, a natureza híbrida da norma e a ausência de fundamentação idônea na recusa ministerial, especialmente após o reconhecimento do tráfico privilegiado com pena mínima inferior a 4 anos. O recurso especial foi inadmitido com base na Súmula 83/STJ, dando ensejo ao presente agravo, no qual se insiste na tese de violação à lei federal e se afirma inexistir pacificação da controvérsia no STJ.
+  > II. Questão em discussão
+  > 4. A questão em discussão consiste em saber se há violação ao art. 28-A do Código de Processo Penal quando o Tribunal de origem mantém o indeferimento do pedido de remessa dos autos ao Ministério Público para análise de oferta de Acordo de Não Persecução Penal em caso de condenação pelo crime de tráfico privilegiado de drogas (art. 33, § 4º, da Lei n. 11.343/2006), diante de recusa ministerial fundada em razões genéricas de gravidade abstrata do delito.
+  > 5. Há, ainda, duas questões em discussão: (i) saber se, uma vez reconhecida a causa de diminuição do § 4º do art. 33 da Lei n. 11.343/2006, com redução da pena mínima para patamar inferior a 4 anos, é possível afastar a recusa ministerial originalmente fundada na pena mínima abstrata superior ao limite do art. 28-A do CPP; e (ii) saber se o Poder Judiciário pode determinar diretamente a celebração do ANPP ou se sua atuação deve limitar-se à remessa dos autos ao órgão revisor do Ministério Público, nos termos do art. 28-A, § 14, c/c art. 28 do CPP.
+  > III. Razões de decidir
+  > 6. O agravo é cabível e preenche os requisitos de admissibilidade previstos no art. 1.042 do CPC, pois foi interposto tempestivamente por parte legítima contra decisão que inadmitiu recurso especial, atacando-se, de forma específica, todos os fundamentos da decisão agravada.
+  > 7. O art. 28-A do CPP atribui ao Ministério Público a iniciativa para propor o Acordo de Não Persecução Penal, como instrumento de política criminal, configurando faculdade do titular da ação penal pública e não direito subjetivo do investigado ou acusado, mas se trata de discricionariedade regrada, sujeita a controle quanto à legalidade e à motivação.
+  > 8. A recusa do Ministério Público em oferecer o ANPP deve ser motivada concretamente, com indicação tangível dos requisitos objetivos ou subjetivos ausentes e das circunstâncias que tornem insuficiente ou desnecessário o acordo para a reprovação e prevenção do crime, conforme a interpretação conferida ao art. 28-A do CPP pelo Supremo Tribunal Federal no HC 185.913/ DF e pela jurisprudência do Superior Tribunal de Justiça.
+  > 9. No caso concreto, o Ministério Público, ao oferecer a denúncia, declinou a proposta de ANPP sob o fundamento de que a pena mínima do crime imputado ultrapassaria 4 anos, requisito objetivo do art. 28-A do CPP, mas, posteriormente, o juízo sentenciante reconheceu a causa de diminuição de pena do § 4º do art. 33 da Lei n. 11.343/2006, fixando a pena em 2 anos e 6 meses, o que, em tese, passou a enquadrar a infração no limite de pena mínima inferior a 4 anos exigido pela norma.
+  > 10. Instado a se manifestar em contrarrazões de apelação, o Ministério Público estadual ratificou a recusa de propor o ANPP com base em argumentos genéricos sobre a especial gravidade do tráfico de drogas, sua relação com a macrocriminalidade e o tratamento rigoroso dispensado pela Constituição, sem apontar circunstâncias concretas do caso em exame que demonstrassem a insuficiência do acordo para reprovação e prevenção do delito, sequer individualizando a situação do condenado por tráfico privilegiado.
+  > 11. A fundamentação ministerial, ao limitar-se à gravidade abstrata do crime de tráfico de drogas e a enunciado interno que, ele próprio, exige fundamentação concreta, não atende ao dever de motivação individualizada exigido pelo art. 28-A do CPP e pela tese firmada no HC 185.913/DF, configurando recusa genérica e, portanto, ilegal.
+  > 12. Não se reconhece obrigação do Ministério Público de celebrar o ANPP, pois isso violaria a autonomia funcional e a titularidade exclusiva da ação penal pública (CF, art. 129, I), mas se reconhece o direito do acusado a que a recusa seja devidamente motivada de forma concreta, viabilizando o controle interno previsto no § 14 do art. 28-A do CPP.
+  > 13. Em face da recusa imotivada em termos concretos, impõe-se dar eficácia ao mecanismo de controle previsto no art. 28-A, § 14, c/c art. 28 do CPP, com a remessa dos autos ao órgão revisor do Ministério Público, não podendo o Judiciário substituir-se ao órgão acusatório para impor a celebração do acordo, mas apenas determinar que o órgão revisional examine, com fundamentação concreta e individualizada, o cabimento do ANPP.
+  > 14. Diante da necessidade de prévia deliberação do órgão revisor do Ministério Público sobre o cabimento do ANPP, a execução da pena deve permanecer sobrestada até que sobrevenha decisão ministerial devidamente fundamentada, a fim de preservar a utilidade do provimento e evitar prejuízo irreparável ao condenado.
+  > IV. Dispositivo e tese
+  > 15. Resultado do Julgamento: Agravo conhecido e provido para dar provimento ao recurso especial, determinando a remessa dos autos ao órgão revisor do Ministério Público estadual, nos termos do art. 28-A, § 14, c/c art. 28 do Código de Processo Penal, para que se manifeste, de forma concreta e fundamentada, sobre o cabimento do acordo de não persecução penal, com sobrestamento da execução da pena até a respectiva deliberação.
+  > Tese de julgamento:
+  > 1. A oferta do acordo de não persecução penal é faculdade do Ministério Público, mas a recusa em propô-lo configura discricionariedade regrada e deve ser motivada concretamente, com individualização das circunstâncias do caso.
+  > 2. Reconhecida, no curso do processo, a incidência da causa de diminuição do § 4º do art. 33 da Lei n. 11.343/2006, com redução da pena mínima para patamar inferior a 4 anos, a recusa originalmente fundada apenas na pena mínima abstrata superior ao limite do art. 28-A do CPP não se sustenta e demanda nova avaliação fundamentada do cabimento do ANPP.
+  > 3. A invocação exclusiva da gravidade abstrata do tráfico de drogas e de enunciados internos, sem referência a elementos concretos do caso, não supre o dever de motivação exigido pelo art. 28-A do CPP para a recusa do acordo de não persecução penal.
+  > 4. Diante de recusa imotivada em termos concretos, o Poder Judiciário não pode impor diretamente a celebração do acordo de não persecução penal, devendo determinar a remessa dos autos ao órgão revisor do Ministério Público, na forma do art. 28-A, § 14, c/ c art. 28 do CPP, com sobrestamento da execução da pena até a decisão revisional.
+  > (AREsp n. 3.146.788/AP, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 6/10/2026, DJEN de 14/10/2026.)
+
+## 639. AgRg no AREsp nº 3241389 / SC (STJ)
+- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 14/10/2026.
+- Crime / Tema: Crimes contra a ordem tributária
+- Resumo: Ser sócio-administrador da empresa devedora não basta para condenar por sonegação: presumir a autoria pelo cargo é responsabilidade penal objetiva. Sem prova individualizada, o réu foi absolvido por HC de ofício, e a Súmula 7 não impede revalorar fatos incontroversos do acórdão.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3241389.pdf
+- Ementa oficial:
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL. SONEGAÇÃO FISCAL (ICMS). CONDENAÇÃO FUNDADA EM STATUS SOCIETÁRIO. HABEAS CORPUS CONCEDIDO DE OFÍCIO. INAPLICABILIDADE DA SÚMULA 7/STJ. AGRAVO REGIMENTAL IMPROVIDO.
+  > I. Caso em exame
+  > 1. O recurso. Agravo regimental interposto pelo MPF contra decisão monocrática que concedeu habeas corpus, de ofício, para absolver o réu.
+  > 2. Fato relevante. Condenação lastreada exclusivamente na condição de sócio-administrador da pessoa jurídica devedora, com presunção de autoria do delito de sonegação de ICMS.
+  > II. Questão em discussão
+  > 3. Saber se a autoria delitiva pode ser presumida a partir da mera condição de sócio-administrador da sociedade empresária.
+  > III. Razões de decidir
+  > 4. A condenação fundada exclusivamente no status societário do acusado configura responsabilização penal objetiva.
+  > 5. A atuação em órgãos de administração da sociedade empresária é fato penalmente atípico e, por si só, não autoriza a inferência de autoria do fato típico sem provas individualizadas.
+  > 6. A concessão de habeas corpus de ofício é cabível diante de ilegalidade flagrante evidenciada na própria fundamentação do acórdão recorrido, nos termos do CPP, arts. 647-A e 654, § 2º.
+  > 7. A Súmula 7/STJ não obsta a revaloração jurídica de fatos incontroversos expressamente descritos no acórdão, prescindindo do reexame de provas para reconhecer a ilegalidade e manter a absolvição.
+  > IV. Dispositivo e tese
+  > 8. Resultado do Julgamento: Agravo regimental improvido, mantida a concessão de habeas corpus de ofício para absolver o réu.
+  > Tese de julgamento:
+  > 1. A condição de sócio-administrador é penalmente atípica e não autoriza, por si só, a presunção de autoria delitiva.
+  > (AgRg no AREsp n. 3.241.389/SC, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 6/10/2026, DJEN de 14/10/2026.)
+
+## 640. AgRg no RHC nº 245514 / CE (STJ)
+- Decisão colegiada. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 14/10/2026.
+- Crime / Tema: Corrupção passiva · Justa causa
+- Resumo: A denúncia por corrupção passiva precisa de suporte probatório mínimo do núcleo 'solicitar'. Boletim de ocorrência, declaração da noticiante e um protocolo administrativo não bastam. Sem justa causa material (art. 395, III, do CPP), a ação penal foi trancada.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-245514.pdf
+- Ementa oficial:
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL NO RECURSO ORDINÁRIO EM HABEAS CORPUS. CORRUPÇÃO PASSIVA. TRANCAMENTO DA AÇÃO PENAL POR AUSÊNCIA DE JUSTA CAUSA MATERIAL. FALTA DE MÍNIMO SUPORTE PROBATÓRIO DO NÚCLEO SOLICITAR VANTAGEM INDEVIDA. AGRAVO PROVIDO.
+  > I. Caso em exame
+  > 1. O recurso. Agravo regimental contra decisão que negara provimento a recurso ordinário em habeas corpus, no qual se postulava o trancamento da Ação Penal n. 0201305-07.2025.8.06.0296 por ausência de justa causa.
+  > 2. Fato relevante. Denúncia oferecida pelo Ministério Público pela suposta prática do delito do art. 317, caput, do Código Penal, imputando ao Agravante, agente administrativo, ter solicitado, para outrem, vantagem indevida com a finalidade de agilizar execução de requerimento administrativo, com materialidade apoiada em boletim de ocorrência, termo de declarações da noticiante e protocolo administrativo.
+  > 3. As decisões anteriores. Tribunal de origem manteve o processamento da ação penal por considerar presentes indícios mínimos de materialidade e autoria; decisão monocrática reiterou a excepcionalidade do trancamento e a aptidão formal da denúncia. Defesa agravou sustentando ausência de suporte probatório autônomo quanto ao núcleo solicitar vantagem indevida e a possibilidade de controle jurídico da justa causa (CPP, art. 395, III) sem revolvimento probatório.
+  > II. Questão em discussão
+  > 4. Há duas questões em discussão: (i) saber se há justa causa material (CPP, art. 395, III) para o prosseguimento da ação penal por corrupção passiva quando o suporte probatório relativo ao núcleo solicitar vantagem indevida se limita ao boletim de ocorrência e às declarações da noticiante, sem corroboração independente, e com testemunha presencial que não confirma a suposta solicitação; e (ii) saber se é cabível o trancamento da ação penal na via do habeas corpus por revaloração jurídica da moldura fática já fixada, sem necessidade de revolvimento probatório.
+  > III. Razões de decidir
+  > 5. A medida de trancamento é excepcional, mas é admitida quando, de plano, se verifica a ausência de justa causa material, sem necessidade de exame aprofundado de provas.
+  > 6. A denúncia é formalmente apta (CPP, art. 41), porém carece de suporte probatório mínimo autônomo quanto ao núcleo típico solicitar vantagem indevida (CP, art. 317, caput), pois o boletim de ocorrência e o termo de declarações da noticiante possuem a mesma origem e não se corroboram por fonte independente.
+  > 7. Elementos contextuais, como o atendimento na repartição, a existência de protocolo administrativo, a discussão sobre prioridade e o descontentamento da requerente, não demonstram o ato típico de solicitar vantagem indevida.
+  > 8. A única testemunha presencial afirmou não ter ouvido a suposta solicitação, constituindo elemento probatório contrário à imputação e revelando fragilidade do lastro indiciário.
+  > IV. Dispositivo Resultado do Julgamento: Agravo regimental provido para determinar o trancamento da ação penal n. 0201305-07.2025.8.06.0296.
+  > (AgRg no RHC n. 245.514/CE, relator Ministro Messod Azulay Neto, Quinta Turma, julgado em 8/10/2026, DJEN de 14/10/2026.)
