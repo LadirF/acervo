@@ -28,7 +28,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 
 ## 394. RHC nº 252916 / SC (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Ameaça  ·  Violência doméstica  ·  Vias de fato  ·  Prisão e medidas cautelares
+- Crime / Tema: Ameaça · Violência doméstica · Vias de fato · Prisão e medidas cautelares
 - Resumo: Descumprimento de cautelar sem fato posterior concreto de violência não demonstra que apenas a prisão possa proteger a vítima; recurso provido para substituição por cautelares.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-252916.pdf
 
@@ -52,7 +52,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 
 ## 398. HC nº 1144475 / MS (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Organização criminosa  ·  Corrupção ativa  ·  Prisão e medidas cautelares
+- Crime / Tema: Organização criminosa · Corrupção ativa · Prisão e medidas cautelares
 - Resumo: A preventiva decretada em recurso do MP exige fato novo ou contemporâneo: sem elemento posterior a 2024 e baseada só no acesso funcional a sistemas, não se sustenta, e a suspensão da função pública (art. 319, VI, do CPP) basta para conter o risco; ordem concedida, com cautelares a fixar pelo juízo de primeiro grau.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144475.pdf
 
@@ -64,6 +64,6 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 
 ## 400. HC nº 1142766 / RS (STJ)
 - Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Tráfico de drogas  ·  Prisão e medidas cautelares
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
 - Resumo: A preventiva é desproporcional para paciente jovem e primário, com quantidade não exacerbada de droga e descumprimento pontual de monitoramento, bastando as cautelares do art. 319 do CPP (art. 282, §§ 4º e 6º); ordem concedida.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1142766.pdf

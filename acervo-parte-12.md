@@ -26,7 +26,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 
 ## 112. EDcl no AgRg no HC nº 1095096 / SC (STJ)
 - Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Execução penal  ·  Prisão e medidas cautelares
+- Crime / Tema: Execução penal · Prisão e medidas cautelares
 - Resumo: A detração penal alcança o período de recolhimento domiciliar noturno e nos dias de folga cumprido como medida cautelar (CP, art. 42; Tema repetitivo 1.155/STJ, segundo o acórdão embargado); embargos do MP rejeitados, mantida a detração.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1095096.pdf
 - Ementa oficial:

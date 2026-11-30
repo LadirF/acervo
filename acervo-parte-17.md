@@ -28,13 +28,13 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 
 ## 164. HC nº 1136599 / RJ (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Receptação  ·  Adulteração de sinal identificador de veículo  ·  Prisão e medidas cautelares
+- Crime / Tema: Receptação · Adulteração de sinal identificador de veículo · Prisão e medidas cautelares
 - Resumo: O risco de reiteração extraído de processo em andamento, embora fundamento idôneo, não basta em juízo de proporcionalidade para manter a preventiva quando o delito não envolve violência ou grave ameaça e há cautelares suficientes; ordem concedida para substituí-la por cautelares, inclusive monitoração eletrônica.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1136599.pdf
 
 ## 165. HC nº 1131916 / MG (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Adulteração de sinal identificador de veículo  ·  Embriaguez ao volante  ·  Prisão e medidas cautelares
+- Crime / Tema: Adulteração de sinal identificador de veículo · Embriaguez ao volante · Prisão e medidas cautelares
 - Resumo: O risco de reiteração deduzido de condenação anterior (reincidência), embora fundamento idôneo, não basta em juízo de proporcionalidade para manter a preventiva quando os delitos não envolvem violência ou grave ameaça à pessoa e há cautelares suficientes; ordem concedida para substituir a prisão, com monitoração eletrônica.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1131916.pdf
 

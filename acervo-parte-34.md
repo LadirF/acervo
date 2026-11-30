@@ -22,7 +22,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 
 ## 333. HC nº 1145587 / PR (STJ)
 - Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 19/11/2026.
-- Crime / Tema: Contrabando  ·  Prisão e medidas cautelares  ·  Superação da Súmula 691
+- Crime / Tema: Contrabando · Prisão e medidas cautelares · Superação da Súmula 691
 - Resumo: Não se mantém preso quem só não pagou a fiança, havendo cautelares do art. 319 do CPP suficientes; superada a Súmula 691, ordem concedida para aguardar o processo em liberdade, sem pagamento prévio da fiança, que continua fixada.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145587.pdf
 

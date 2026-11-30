@@ -1590,7 +1590,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 107. AgRg no RHC nº 228643 / AL (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Tráfico de drogas  ·  Fundada suspeita  ·  Prisão e medidas cautelares
+- Crime / Tema: Tráfico de drogas · Fundada suspeita · Prisão e medidas cautelares
 - Resumo: Nervosismo e aceleração dos passos ao sair de terreno baldio, sem outro dado objetivo (local de tráfico, denúncia prévia), não configuram fundada suspeita para a busca pessoal (CPP, art. 244); prova derivada ilícita; agravo do MP desprovido, por maioria (3 x 2).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-228643.pdf
 - Ementa oficial:
@@ -1659,7 +1659,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 112. EDcl no AgRg no HC nº 1095096 / SC (STJ)
 - Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Execução penal  ·  Prisão e medidas cautelares
+- Crime / Tema: Execução penal · Prisão e medidas cautelares
 - Resumo: A detração penal alcança o período de recolhimento domiciliar noturno e nos dias de folga cumprido como medida cautelar (CP, art. 42; Tema repetitivo 1.155/STJ, segundo o acórdão embargado); embargos do MP rejeitados, mantida a detração.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1095096.pdf
 - Ementa oficial:
@@ -2018,13 +2018,13 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 164. HC nº 1136599 / RJ (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Receptação  ·  Adulteração de sinal identificador de veículo  ·  Prisão e medidas cautelares
+- Crime / Tema: Receptação · Adulteração de sinal identificador de veículo · Prisão e medidas cautelares
 - Resumo: O risco de reiteração extraído de processo em andamento, embora fundamento idôneo, não basta em juízo de proporcionalidade para manter a preventiva quando o delito não envolve violência ou grave ameaça e há cautelares suficientes; ordem concedida para substituí-la por cautelares, inclusive monitoração eletrônica.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1136599.pdf
 
 ## 165. HC nº 1131916 / MG (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Adulteração de sinal identificador de veículo  ·  Embriaguez ao volante  ·  Prisão e medidas cautelares
+- Crime / Tema: Adulteração de sinal identificador de veículo · Embriaguez ao volante · Prisão e medidas cautelares
 - Resumo: O risco de reiteração deduzido de condenação anterior (reincidência), embora fundamento idôneo, não basta em juízo de proporcionalidade para manter a preventiva quando os delitos não envolvem violência ou grave ameaça à pessoa e há cautelares suficientes; ordem concedida para substituir a prisão, com monitoração eletrônica.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1131916.pdf
 
@@ -3218,7 +3218,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 333. HC nº 1145587 / PR (STJ)
 - Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 19/11/2026.
-- Crime / Tema: Contrabando  ·  Prisão e medidas cautelares  ·  Superação da Súmula 691
+- Crime / Tema: Contrabando · Prisão e medidas cautelares · Superação da Súmula 691
 - Resumo: Não se mantém preso quem só não pagou a fiança, havendo cautelares do art. 319 do CPP suficientes; superada a Súmula 691, ordem concedida para aguardar o processo em liberdade, sem pagamento prévio da fiança, que continua fixada.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145587.pdf
 
@@ -3716,7 +3716,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 394. RHC nº 252916 / SC (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Ameaça  ·  Violência doméstica  ·  Vias de fato  ·  Prisão e medidas cautelares
+- Crime / Tema: Ameaça · Violência doméstica · Vias de fato · Prisão e medidas cautelares
 - Resumo: Descumprimento de cautelar sem fato posterior concreto de violência não demonstra que apenas a prisão possa proteger a vítima; recurso provido para substituição por cautelares.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-252916.pdf
 
@@ -3740,7 +3740,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 398. HC nº 1144475 / MS (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Organização criminosa  ·  Corrupção ativa  ·  Prisão e medidas cautelares
+- Crime / Tema: Organização criminosa · Corrupção ativa · Prisão e medidas cautelares
 - Resumo: A preventiva decretada em recurso do MP exige fato novo ou contemporâneo: sem elemento posterior a 2024 e baseada só no acesso funcional a sistemas, não se sustenta, e a suspensão da função pública (art. 319, VI, do CPP) basta para conter o risco; ordem concedida, com cautelares a fixar pelo juízo de primeiro grau.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144475.pdf
 
@@ -3752,7 +3752,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 
 ## 400. HC nº 1142766 / RS (STJ)
 - Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Tráfico de drogas  ·  Prisão e medidas cautelares
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
 - Resumo: A preventiva é desproporcional para paciente jovem e primário, com quantidade não exacerbada de droga e descumprimento pontual de monitoramento, bastando as cautelares do art. 319 do CPP (art. 282, §§ 4º e 6º); ordem concedida.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1142766.pdf
 

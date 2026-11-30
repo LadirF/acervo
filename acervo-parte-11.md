@@ -133,7 +133,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 
 ## 107. AgRg no RHC nº 228643 / AL (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Tráfico de drogas  ·  Fundada suspeita  ·  Prisão e medidas cautelares
+- Crime / Tema: Tráfico de drogas · Fundada suspeita · Prisão e medidas cautelares
 - Resumo: Nervosismo e aceleração dos passos ao sair de terreno baldio, sem outro dado objetivo (local de tráfico, denúncia prévia), não configuram fundada suspeita para a busca pessoal (CPP, art. 244); prova derivada ilícita; agravo do MP desprovido, por maioria (3 x 2).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-228643.pdf
 - Ementa oficial:
