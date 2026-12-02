@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 12 de 100 (decisões 111 a 120)
+# Acervo de Jurisprudência — Cury Advogados — parte 12 de 101 (decisões 111 a 120)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 884 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 893 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,7 +8,51 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 111. AgRg na PET no RHC nº 224937 / BA (STJ)
+## 111. EDcl no AgRg no HC nº 832735 / RS (STJ)
+- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
+- Resumo: Testemunho indireto de policial sobre confissão extrajudicial de corréu, que silenciou em juízo, não basta para a pronúncia (CPP, art. 413; Tema 1.260/STJ); embargos do MP rejeitados, mantida a despronúncia.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-832735.pdf
+- Ementa oficial:
+  > EMBARGOS DE DECLARAÇÃO NO AGRAVO REGIMENTAL NO HABEAS CORPUS. HOMICÍDIO QUALIFICADO. DESPRONÚNCIA. OMISSÕES. NÃO OCORRÊNCIA. COMPETÊNCIA CONSTITUCIONAL DO TRIBUNAL DO JÚRI, TESTEMUNHO INDIRETO DE POLICIAL E CONFISSÃO EXTRAJUDICIAL DE CORRÉU. MATÉRIAS EXPRESSAMENTE EXAMINADAS. PRETENSÃO DE REJULGAMENTO. EMBARGOS DE DECLARAÇÃO REJEITADOS.
+  > 1. Consoante o disposto no art. 619 do Código de Processo Penal, a oposição de embargos de declaração enseja, em síntese, o aprimoramento da prestação jurisdicional, por meio da retificação do julgado que se apresenta omisso, ambíguo, contraditório ou com erro material. São inadmissíveis, portanto, quando, a pretexto da necessidade de esclarecimento, aprimoramento ou complemento da decisão embargada, objetivam, em essência, o rejulgamento do caso.
+  > 2. O acórdão embargado não foi omisso quanto à competência do Tribunal do Júri. Ele assentou que a soberania dos veredictos não dispensa a primeira fase do procedimento bifásico, que funciona como filtro destinado a submeter ao Conselho de Sentença apenas acusações lastreadas em indícios suficientes de autoria colhidos sob o contraditório judicial. Despronunciar o acusado por ausência desse lastro não usurpa a competência dos jurados; ao contrário, é o exercício da função que a lei atribui ao juiz togado nessa etapa.
+  > 3. Também não há omissão quanto ao depoimento do policial que participou da investigação. O julgado examinou esse relato e concluiu que o agente se limitou a reproduzir o que ouviu do corréu na fase policial. A indicação da fonte não confere autonomia probatória ao testemunho indireto quando essa mesma fonte, ouvida em juízo, permanece em silêncio e não confirma a versão atribuída a ela. Nessa hipótese, o depoimento do policial não corrobora a confissão extrajudicial, apenas a repete, de modo que os indícios de autoria continuam a provir exclusivamente do inquérito.
+  > 4. A conclusão está em consonância com as teses firmadas pela Terceira Seção no Tema Repetitivo n. 1.260, segundo as quais a pronúncia não pode basear-se exclusivamente em elementos informativos do inquérito, ressalvadas as provas cautelares, não repetíveis e antecipadas, e o testemunho indireto, ainda que produzido em juízo, não é suficiente, por si só, para atingir o standard probatório exigido para a pronúncia.
+  > 5. A reiteração, nos embargos, dos mesmos fundamentos deduzidos no agravo regimental evidencia mero inconformismo com o resultado do julgamento, finalidade estranha ao recurso integrativo. Ademais, não compete ao Superior Tribunal de Justiça analisar suposta ofensa a dispositivos constitucionais, ainda que para fins de prequestionamento, a teor do art. 102, III, da Constituição Federal.
+  > 6. Embargos de declaração rejeitados.
+  > (EDcl no AgRg no HC n. 832.735/RS, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 10/11/2026, DJEN de 24/11/2026.)
+
+## 112. EDcl no AgRg no HC nº 947367 / PE (STJ)
+- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
+- Resumo: Testemunho de ouvir dizer sem confirmação da fonte originária e relatos do inquérito não ratificados em juízo não bastam para a pronúncia (CPP, art. 413); embargos do MPF rejeitados, mantida a despronúncia.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-947367.pdf
+- Ementa oficial:
+  > EMBARGOS DE DECLARAÇÃO NO AGRAVO REGIMENTAL NO HABEAS CORPUS. TENTATIVA DE HOMICÍDIO QUALIFICADO. DESPRONÚNCIA. OMISSÃO. VÍCIO NÃO CONSTATADO. MERO INCONFORMISMO DA PARTE COM O RESULTADO DO JULGAMENTO. FATO NÃO SUSCITADO NO AGRAVO REGIMENTAL. PREQUESTIONAMENTO DE DISPOSITIVO CONSTITUCIONAL. DESCABIMENTO. EMBARGOS DE DECLARAÇÃO REJEITADOS.
+  > 1. Os embargos de declaração são destinados a sanar omissão, ambiguidade, contradição ou obscuridade no julgado. A assertiva, no entanto, não pode ser confundida com o mero inconformismo da parte com a conclusão alcançada pelo julgador, que, a despeito das teses aventadas, lança mão de fundamentação idônea e suficiente para a formação do seu convencimento.
+  > 2. Na espécie, o acórdão embargado não foi omisso, porquanto, de maneira clara e devidamente motivada, concluiu: a) que a competência constitucional do Tribunal do Júri pressupõe a prévia filtragem da acusação pelo juiz togado, na forma do art. 413 do CPP; b) que, examinado o conjunto dos elementos invocados pelo Tribunal de origem, o único relato judicial que menciona o réu é testemunho de "ouvir dizer" sem confirmação da fonte originária, e os demais relatos inquisitoriais partiram de fontes desconhecidas ou não foram confirmados em juízo; e c) que, enquanto não extinta a punibilidade, poderá ser formulada outra denúncia se houver prova nova (art. 414, parágrafo único, do CPP).
+  > 3. O que se percebe é que o embargante objetiva, na verdade, reverter decisão contrária à sua pretensão, a despeito da aplicação da jurisprudência dominante desta Corte sobre os temas discutidos, o que não se coaduna com a via dos embargos de declaração.
+  > 4. Não há omissão quanto a fato não submetido ao órgão julgador nas razões do agravo regimental – no caso, a condenação de corréus pelo Tribunal do Júri em processo desmembrado –, cuja apreciação extrapola os limites do recurso integrativo.
+  > 5. Este Superior Tribunal não admite o manejo de embargos de declaração com o intuito de analisar suposta violação de dispositivos constitucionais, mesmo com o cunho de prequestionamento, por ser matéria reservada à competência do Supremo Tribunal Federal, nos termos do art. 102, III, da Constituição Federal.
+  > 6. Embargos de declaração rejeitados.
+  > (EDcl no AgRg no HC n. 947.367/PE, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 10/11/2026, DJEN de 24/11/2026.)
+
+## 113. EDcl no AgRg no HC nº 1056111 / RS (STJ)
+- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: A aprovação parcial no ENEM é fato gerador autônomo de remição por estudo, distinto da remição por frequência e sem bis in idem, mesmo com vínculo a ensino regular (LEP, art. 126; Res. CNJ 391/2021); mantidos 40 dias remidos, embargos do MP rejeitados.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1056111.pdf
+- Ementa oficial:
+  > EMBARGOS DE DECLARAÇÃO NO AGRAVO REGIMENTAL NO HABEAS CORPUS. OMISSÃO E CONTRADIÇÃO. VÍCIO NÃO CONSTATADO. REMIÇÃO POR ESTUDO. APROVAÇÃO PARCIAL NO ENEM COMO FATO GERADOR AUTÔNOMO. EMBARGOS DE DECLARAÇÃO REJEITADOS.
+  > 1. Os embargos de declaração são destinados a sanar omissão, ambiguidade, contradição ou obscuridade no julgado. A assertiva, no entanto, não pode ser confundida com o mero inconformismo da parte com a conclusão alcançada pelo julgador, que, a despeito das teses aventadas, lança mão de fundamentação idônea e suficiente para a formação do seu convencimento.
+  > 2. Não constitui omissão a ausência de análise do mérito recursal em virtude da constatação de óbice ao seu conhecimento.
+  > 3. A jurisprudência desta Corte Superior não admite o manejo de embargos de declaração com o intuito analisar suposta violação de dispositivos constitucionais, mesmo com o cunho de prequestionamento, por ser matéria reservada à competência do Supremo Tribunal Federal, nos termos do art. 102, III, da Constituição Federal.
+  > 4. Na espécie, o acórdão embargado não foi omisso, porquanto, de maneira clara e devidamente motivada, negou provimento ao agravo regimental e manteve a concessão da ordem para declarar remidos 40 dias da pena em razão da aprovação parcial no ENEM/2024, como fato gerador autônomo em relação à remição por frequência em curso preparatório, sem configuração de bis in idem. O que se percebe é que o embargante pretende, na verdade, o rejulgamento do agravo a fim de que seja denegada a ordem, a despeito do enfrentamento expresso da tese de identidade de fato gerador, o que não se coaduna com a via dos embargos de declaração.
+  > 5. Embargos de declaração rejeitados.
+  > (EDcl no AgRg no HC n. 1.056.111/RS, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 10/11/2026, DJEN de 24/11/2026.)
+
+## 114. AgRg na PET no RHC nº 224937 / BA (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Estupro de vulnerável · Prisão e medidas cautelares
 - Resumo: Prisão preventiva decretada cerca de dez anos após os fatos exige fato novo ou contemporâneo que mostre risco atual; o temor genérico da vítima e a não localização do réu não bastam (CPP, arts. 312 e 315); agravo do MP desprovido.
@@ -24,7 +68,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 7. Agravo regimental não provido.
   > (AgRg na PET no RHC n. 224.937/BA, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 10/11/2026, DJEN de 24/11/2026.)
 
-## 112. EDcl no AgRg no HC nº 1095096 / SC (STJ)
+## 115. EDcl no AgRg no HC nº 1095096 / SC (STJ)
 - Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Execução penal · Prisão e medidas cautelares
 - Resumo: A detração penal alcança o período de recolhimento domiciliar noturno e nos dias de folga cumprido como medida cautelar (CP, art. 42; Tema repetitivo 1.155/STJ, segundo o acórdão embargado); embargos do MP rejeitados, mantida a detração.
@@ -42,7 +86,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > IV. Dispositivo Embargos de declaração rejeitados.
   > (EDcl no AgRg no HC n. 1.095.096/SC, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 10/11/2026, DJEN de 24/11/2026.)
 
-## 113. EDcl no AgRg no HC nº 1126004 / RS (STJ)
+## 116. EDcl no AgRg no HC nº 1126004 / RS (STJ)
 - Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado
 - Resumo: A dedicação a atividades criminosas é aferida ao tempo do fato: condenação transitada em julgado por fato posterior não afasta o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006); mantido o redutor de 2/3 (2,2 g de crack e 18,4 g de cocaína); embargos do MPF rejeitados.
@@ -61,7 +105,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > IV. DISPOSITIVO Embargos de declaração rejeitados.
   > (EDcl no AgRg no HC n. 1.126.004/RS, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 10/11/2026, DJEN de 24/11/2026.)
 
-## 114. AgRg no HC nº 1112627 / SP (STJ)
+## 117. AgRg no HC nº 1112627 / SP (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
 - Resumo: A apreensão de drogas e munições em casa não impede, por si só, a prisão domiciliar da mãe de criança menor de 12 anos (art. 318, V, do CPP), quando o crime não teve violência e não há exceção concreta; preventiva mantida, cumprida em domiciliar, e agravo do MP desprovido.
@@ -74,7 +118,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. Agravo regimental improvido.
   > (AgRg no HC n. 1.112.627/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
 
-## 115. AgRg no HC nº 1059725 / RS (STJ)
+## 118. AgRg no HC nº 1059725 / RS (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
 - Resumo: A quantidade e a variedade de drogas, sem outro elemento concreto, não bastam para manter a preventiva de ré primária por crime sem violência (10,5 kg de maconha e 356 g de cocaína); por maioria, mantida a substituição por medidas alternativas e desprovido o agravo do MP.
@@ -88,7 +132,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Agravo regimental improvido.
   > (AgRg no HC n. 1.059.725/RS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
 
-## 116. AgRg no HC nº 1082452 / RS (STJ)
+## 119. AgRg no HC nº 1082452 / RS (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Fundada suspeita · Busca e apreensão · Justa causa
 - Resumo: A busca pessoal apoiada só na abordagem em local conhecido pelo tráfico, sem elementos objetivos individualizados, não configura fundada suspeita (art. 244 do CPP); prova ilícita, mantida a rejeição da denúncia por falta de justa causa, e desprovido o agravo do MP (por maioria).
@@ -101,26 +145,8 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. Agravo regimental improvido.
   > (AgRg no HC n. 1.082.452/RS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
 
-## 117. REsp nº 2286098 / PA (STJ)
+## 120. REsp nº 2286098 / PA (STJ)
 - Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Furto · Dosimetria
 - Resumo: REsp não conhecido por falta de prequestionamento, mas HC de ofício: o repouso noturno (art. 155, § 1º, do CP) não incide no furto qualificado (Tema 1.087/STJ), e premeditação, horário e consequências genéricas, sem motivação concreta, não elevam a pena-base (art. 59); pena reduzida de 4 para 2 anos.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2286098.pdf
-
-## 118. AREsp nº 3427391 / TO (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Estupro de vulnerável · Dosimetria · Violência psicológica contra a mulher
-- Resumo: Culpabilidade lastreada no ambiente doméstico duplica a agravante do art. 61, II, "f", do CP, e consequências genéricas não elevam a pena-base (art. 59); HC de ofício reduziu a pena de 30 anos, 6 meses e 20 dias para 27 anos, 8 meses e 20 dias (AREsp não conhecido; condenação e regime fechado mantidos).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3427391.pdf
-
-## 119. HC nº 1144299 / SP (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Furto · Princípio da insignificância · Cabimento do HC
-- Resumo: Em caráter excepcional, o furto de duas peças de alambrado, de valor não significativo e restituídas à vítima, é materialmente atípico (insignificância), ainda que a regra seja não aplicá-la com reiteração ou valor acima de 10% do salário mínimo; HC não conhecido, ordem concedida de ofício e paciente absolvido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144299.pdf
-
-## 120. AgRg no HC nº 1095772 / SE (STJ)
-- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Quebra de sigilo
-- Resumo: A quebra de sigilos bancário e fiscal exige fundamentação concreta sobre a pertinência e a necessidade em relação a cada pessoa atingida, e não pode ser suprida retrospectivamente por dado conhecido só na execução (função de tesoureira); nulidade só quanto à paciente, sem prejuízo de novo pedido fundamentado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1095772.pdf

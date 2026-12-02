@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 10 de 100 (decisões 91 a 100)
+# Acervo de Jurisprudência — Cury Advogados — parte 10 de 101 (decisões 91 a 100)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 884 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 893 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,13 +8,31 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 91. REsp nº 2292951 / TO (STJ)
+## 91. AREsp nº 3369383 / RS (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
+- Resumo: Quantidade e variedade de droga, já valoradas na pena-base, e o concurso de agentes com adolescente, sem dado de habitualidade ou organização, não afastam o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006); agravo não conhecido, com ordem de ofício e redutor de 2/3.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3369383.pdf
+
+## 92. AREsp nº 3219429 / SC (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Corrupção ativa
+- Resumo: Na corrupção ativa, o "ato de ofício" é elementar expressa do art. 333 do CP e deve estar na competência funcional do servidor visado; réu absolvido por atipicidade (decisão monocrática, com precedente da Sexta Turma em sentido contrário).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3219429.pdf
+
+## 93. AREsp nº 3054753 / AL (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tribunal do Júri · Pronúncia
+- Resumo: O Tribunal deve enfrentar a alegação defensiva de que a pronúncia se baseou em suposições e testemunho indireto (art. 619 do CPP); anulado o acórdão dos embargos para novo julgamento.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3054753.pdf
+
+## 94. REsp nº 2292951 / TO (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Dano
 - Resumo: No dano simples a ação é privada (art. 167 do CP): o comparecimento da vítima à polícia não substitui a queixa nem legitima a denúncia do MP, e a falta de queixa em seis meses extingue a punibilidade (arts. 103 do CP e 38 do CPP); sentença anulada e decadência reconhecida de ofício.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2292951.pdf
 
-## 92. EDcl nos RHC nº 202138 / MS (STJ)
+## 95. EDcl nos RHC nº 202138 / MS (STJ)
 - Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Quebra de sigilo · Acesso da defesa às provas
 - Resumo: Se a validade da prova depende de decisão judicial anterior cujo teor não foi franqueado à defesa, esta tem direito de acessá-la (SV 14); embargos acolhidos com efeitos infringentes para dar parcial provimento ao RHC e determinar a juntada, sem declarar a ilicitude da prova.
@@ -32,7 +50,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 9. Embargos de declaração parcialmente acolhidos, com efeitos infringentes, para dar parcial provimento ao recurso em habeas corpus e conceder a ordem em menor extensão, a fim de determinar a adoção, pelas instâncias de origem, das providências necessárias para promover para fazer juntar aos autos da ação penal originária a decisão que teria autorizado o acesso aos dados fiscais e bancários de Rodolfo Pinheiro Holsback e Jodascil da Silva Lopes.
   > (EDcl nos RHC n. 202.138/MS, relator Ministro Og Fernandes, Sexta Turma, julgado em 10/11/2026, DJEN de 24/11/2026.)
 
-## 93. HC nº 1119724 / PR (STJ)
+## 96. HC nº 1119724 / PR (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Homicídio qualificado · Ocultação de cadáver · Corrupção de menores · Prisão e medidas cautelares
 - Resumo: A prisão preventiva exige risco concreto e atual (art. 312 do CPP); gravidade abstrata e antecedentes remotos não bastam, e o tribunal não pode decretá-la, em recurso do MP, contra decisão de 1º grau que a negou sem apontar fatos novos; ordem concedida para restabelecer as cautelares diversas.
@@ -48,7 +66,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 7. Ordem concedida nos termos do dispositivo.
   > (HC n. 1.119.724/PR, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
 
-## 94. AgRg no HC nº 1097297 / SP (STJ)
+## 97. AgRg no HC nº 1097297 / SP (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Roubo · Reconhecimento de pessoa
 - Resumo: Reconhecimento feito sem as cautelas do art. 226 do CPP não nulifica por si, mas não sustenta sozinho a condenação; sem prova independente de autoria (a moto e a chave ligavam só o corréu), agravo provido para absolver o paciente (art. 386, VII), apesar do trânsito em julgado.
@@ -61,66 +79,20 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. Agravo regimental provido.
   > (AgRg no HC n. 1.097.297/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
 
-## 95. HC nº 1133637 / RS (STJ)
+## 98. HC nº 1133637 / RS (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Associação para o tráfico · Tráfico privilegiado
 - Resumo: A condenação por associação para o tráfico exige prova concreta de vínculo estável e permanente (art. 35 da Lei 11.343/2006); sem delimitação temporal nem reiteração além de 18 a 22/9/2023, absolvidos os quatro pacientes desse crime, com redutor de 2/3 a três deles; condenações por tráfico mantidas e Alexandre sem redutor.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1133637.pdf
 
-## 96. HC nº 1140701 / RJ (STJ)
+## 99. HC nº 1140701 / RJ (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Associação para o tráfico · Tráfico privilegiado · Dosimetria
 - Resumo: Sem vínculo estável e permanente não há associação para o tráfico (art. 35 da Lei 11.343/2006); absolvidos os pacientes desse crime, cai o único fundamento que negava o tráfico privilegiado (art. 33, § 4º), aplicado em 2/3, e a pena-base volta ao mínimo (art. 617 do CPP, Tema 1.214/STJ); busca veicular mantida como lícita.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1140701.pdf
 
-## 97. REsp nº 2283200 / AL (STJ)
+## 100. REsp nº 2283200 / AL (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Estupro de vulnerável · Dosimetria
 - Resumo: A fração da majorante pela gravidez exige fundamentação concreta que exceda as elementares e circunstâncias já valoradas (art. 234-A, III, do CP); reduzida ao mínimo legal.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2283200.pdf
-
-## 98. AgRg no REsp nº 2262216 / PE (STJ)
-- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Inépcia da denúncia
-- Resumo: A denúncia por porte ou transporte de arma (art. 14 da Lei 10.826/2003, norma penal em branco) deve apontar a norma complementar violada (art. 41 do CPP), e a condição de CAC do réu não supre a omissão; inépcia reconhecida e processo anulado desde a denúncia, ressalvada nova denúncia.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2262216.pdf
-
-## 99. AgRg no HC nº 1088167 / AM (STJ)
-- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Homicídio qualificado · Pronúncia · Testemunho indireto
-- Resumo: Pronúncia não pode se apoiar em testemunho indireto sem suporte suficiente para autoria (art. 413 do CPP); desprovido o agravo do MP e mantida a impronúncia.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1088167.pdf
-- Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL NO HABEAS CORPUS. PRONÚNCIA. TESTEMUNHO INDIRETO. INSUFICIÊNCIA. AGRAVO REGIMENTAL IMPROVIDO.
-  > I. Caso em exame
-  > 1. O agravo regimental foi interposto pelo agravante contra decisão monocrática que, sem conhecer do habeas corpus, concedeu ordem de ofício para cassar o acórdão do Recurso em Sentido Estrito e impronunciar o agravado e o corréu, nos termos do art. 580 do CPP.
-  > II. Questão em discussão
-  > 2. A questão em discussão consiste em saber se, à luz do art. 413 do CPP, há indícios suficientes de autoria produzidos sob contraditório judicial que autorizem a pronúncia, ou se a fundamentação apoiada exclusivamente em testemunhos indiretos é juridicamente idônea.
-  > III. Razões de decidir
-  > 3. A pronúncia encerra juízo de admissibilidade e exige comprovação da materialidade e indícios suficientes de autoria ou participação, os quais devem ser robustos e concretamente demonstrados.
-  > 4. Motivação atribuída ao crime não se confunde com autoria e, isoladamente, não constitui indício suficiente para submeter o acusado ao Tribunal do Júri.
-  > 5. No caso, inexistem testemunhas presenciais, e os depoimentos colhidos em juízo se limitam a relatos indiretos de terceiros, o que não satisfaz a exigência de indícios suficientes de autoria sob o crivo do contraditório.
-  > 6. A pronúncia não pode se fundamentar exclusivamente em testemunhos indiretos, sob pena de violação ao art. 155 do CPP; ausentes indícios suficientes, impõe-se a impronúncia.
-  > IV. Dispositivo
-  > 7. Resultado do Julgamento: Agravo regimental improvido.
-  > (AgRg no HC n. 1.088.167/AM, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
-
-## 100. AgRg no RHC nº 232568 / BA (STJ)
-- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Homicídio · Prisão e medidas cautelares · Excesso de prazo
-- Resumo: A suspensão cautelar da permissão para dirigir mantida por mais de oito anos, sem previsão de julgamento pelo júri, perde o caráter precário e instrumental e viola a duração razoável do processo (art. 5º, LXXVIII, da CF); agravo do MPF desprovido e medida revogada.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-232568.pdf
-- Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL NO RECURSO EM HABEAS CORPUS. HOMICÍDIOS CONSUMADO E TENTADO. SUSPENSÃO DA PERMISSÃO PARA DIRIGIR VEÍCULO AUTOMOTOR. EXCESSO DE PRAZO. AGRAVO REGIMENTAL IMPROVIDO.
-  > I. Caso em exame
-  > 1. O agravo regimental foi interposto contra decisão que deu provimento a recurso em habeas corpus para revogar a medida cautelar de suspensão da permissão para dirigir veículo automotor, ao fundamento de excesso de prazo.
-  > 2. O recorrido foi pronunciado pela suposta prática de homicídio simples e tentativa de homicídio simples, decorrente de delito de trânsito, estando suspenso o direito de dirigir desde 17/7/2018. O recurso em sentido estrito contra a pronúncia está em processamento no Tribunal de origem.
-  > 3. O recorrente alega a contemporaneidade do risco à ordem pública e de fatos supervenientes (flagrante por embriaguez ao volante e condenação em primeiro grau por porte ilegal de arma de fogo em contexto de discussão e colisão no trânsito), além de afirmação de que a delonga decorreria da atuação recursal defensiva, sem prejuízo ao exercício profissional do recorrido.
-  > II. Questão em discussão
-  > 4. A questão em discussão consiste em saber se a manutenção, por mais de oito anos, da medida cautelar de suspensão da permissão para dirigir veículo automotor, imposta no curso da ação penal por crime de trânsito, configura excesso de prazo e constrangimento ilegal, à luz do princípio da duração razoável do processo, a justificar sua revogação.
-  > III. Razões de decidir
-  > 5. A aferição de excesso de prazo em medidas cautelares penais observa os princípios da razoabilidade e da proporcionalidade, consideradas as particularidades do caso, não se limitando à soma aritmética de prazos processuais.
-  > 6. A suspensão da permissão para dirigir veículo automotor, mantida desde 17/07/2018, ou seja, por período superior a oito anos, desnatura o caráter precário e instrumental da cautelar, evidenciando constrangimento ilegal à luz do art. 5º, LXXVIII, da Constituição da República, ainda mais quando não há previsão da ocorrência da sessão plenária.
-  > IV. Dispositivo
-  > 7. Resultado do Julgamento: Agravo regimental improvido.
-  > (AgRg no RHC n. 232.568/BA, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)

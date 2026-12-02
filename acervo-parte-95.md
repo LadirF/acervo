@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 95 de 100 (decisões 941 a 950)
+# Acervo de Jurisprudência — Cury Advogados — parte 95 de 101 (decisões 941 a 950)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 884 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 893 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,7 +8,97 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 941. Súmula nº 493 (STJ)
+## 941. Súmula Vinculante nº 35 (STF)
+- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
+- Súmula vinculante aprovada pelo Plenário em 16/10/2014. Publicado em 24/10/2014.
+- Crime / Tema: Suspensão condicional do processo
+- Resumo: Homologação da transação penal não faz coisa julgada; descumprida, o MP pode retomar a persecução.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sv-35.pdf
+- Ementa oficial:
+  > A homologação da transação penal prevista no artigo 76 da Lei 9.099/1995 não faz coisa julgada material e, descumpridas suas cláusulas, retoma-se a situação anterior, possibilitando-se ao Ministério Público a continuidade da persecução penal mediante oferecimento de denúncia ou requisição de inquérito policial.
+  > (STF, Súmula Vinculante n. 35, Tribunal Pleno, aprovada em 16/10/2014, DJe de 24/10/2014.)
+
+## 942. Súmula Vinculante nº 36 (STF)
+- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
+- Súmula vinculante aprovada pelo Plenário em 16/10/2014. Publicado em 24/10/2014.
+- Crime / Tema: Competência · Crimes de falso
+- Resumo: Falsificação e uso de CIR ou CHA da Marinha por civil são da Justiça Federal comum.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sv-36.pdf
+- Ementa oficial:
+  > Compete à Justiça Federal comum processar e julgar civil denunciado pelos crimes de falsificação e de uso de documento falso quando se tratar de falsificação da Caderneta de Inscrição e Registro (CIR) ou de Carteira de Habilitação de Amador (CHA), ainda que expedidas pela Marinha do Brasil.
+  > (STF, Súmula Vinculante n. 36, Tribunal Pleno, aprovada em 16/10/2014, DJe de 24/10/2014.)
+
+## 943. Súmula nº 511 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 11/06/2014. Publicado em 16/06/2014.
+- Crime / Tema: Furto
+- Resumo: Furto privilegiado é possível no furto qualificado, se a qualificadora for objetiva e houver primariedade e pequeno valor.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-511.pdf
+- Ementa oficial:
+  > É possível o reconhecimento do privilégio previsto no § 2º do art. 155 do CP nos casos de crime de furto qualificado, se estiverem presentes a primariedade do agente, o pequeno valor da coisa e a qualificadora for de ordem objetiva.
+  > (Súmula n. 511, Terceira Seção, julgado em 11/6/2014, DJe de 16/6/2014.)
+
+## 944. Súmula nº 513 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 11/06/2014. Publicado em 16/06/2014.
+- Crime / Tema: Armas de fogo (Estatuto do Desarmamento)
+- Resumo: A abolitio criminis temporária do Estatuto alcança a posse de arma com numeração raspada, até 23/10/2005.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-513.pdf
+- Ementa oficial:
+  > A 'abolitio criminis' temporária prevista na Lei n. 10.826/2003 aplica-se ao crime de posse de arma de fogo de uso permitido com numeração, marca ou qualquer outro sinal de identificação raspado, suprimido ou adulterado, praticado somente até 23/10/2005.
+  > (Súmula n. 513, Terceira Seção, julgado em 11/6/2014, DJe de 16/6/2014.)
+
+## 945. Súmula nº 500 (STJ)
+- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
+- Súmula aprovada pela Terceira Seção em 23/10/2013. Publicado em 28/10/2013.
+- Crime / Tema: Corrupção de menores
+- Resumo: Corrupção de menores (art. 244-B do ECA) é crime formal: dispensa prova da efetiva corrupção.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-500.pdf
+- Ementa oficial:
+  > A configuração do crime do art. 244-B do ECA independe da prova da efetiva corrupção do menor, por se tratar de delito formal.
+  > (Súmula n. 500, Terceira Seção, julgado em 23/10/2013, DJe de 28/10/2013.)
+
+## 946. Súmula nº 501 (STJ)
+- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
+- Súmula aprovada pela Terceira Seção em 23/10/2013. Publicado em 28/10/2013.
+- Crime / Tema: Tráfico de drogas · Dosimetria
+- Resumo: Lei 11.343/2006 retroage se, aplicada por inteiro, for mais favorável; vedada a combinação de leis.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-501.pdf
+- Ementa oficial:
+  > É cabível a aplicação retroativa da Lei n. 11.343/2006, desde que o resultado da incidência das suas disposições, na íntegra, seja mais favorável ao réu do que o advindo da aplicação da Lei n. 6.368/1976, sendo vedada a combinação de leis.
+  > (Súmula n. 501, Terceira Seção, julgado em 23/10/2013, DJe de 28/10/2013.)
+
+## 947. Súmula nº 502 (STJ)
+- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
+- Súmula aprovada pela Terceira Seção em 23/10/2013. Publicado em 28/10/2013.
+- Crime / Tema: Violação de direito autoral
+- Resumo: Expor à venda CDs e DVDs piratas é crime do art. 184, § 2º, do CP.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-502.pdf
+- Ementa oficial:
+  > Presentes a materialidade e a autoria, afigura-se típica, em relação ao crime previsto no art. 184, § 2º, do CP, a conduta de expor à venda CDs e DVDs piratas.
+  > (Súmula n. 502, Terceira Seção, julgado em 23/10/2013, DJe de 28/10/2013.)
+
+## 948. Súmula nº 491 (STJ)
+- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
+- Súmula aprovada pela Terceira Seção em 08/08/2012. Publicado em 13/08/2012.
+- Crime / Tema: Execução penal
+- Resumo: É inadmissível a progressão de regime per saltum.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-491.pdf
+- Ementa oficial:
+  > É inadmissível a chamada progressão per saltum de regime prisional.
+  > (Súmula n. 491, Terceira Seção, julgado em 8/8/2012, DJe de 13/8/2012.)
+
+## 949. Súmula nº 492 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 08/08/2012. Publicado em 13/08/2012.
+- Crime / Tema: Ato infracional (ECA) · Tráfico de drogas
+- Resumo: Ato infracional análogo ao tráfico, por si só, não impõe internação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-492.pdf
+- Ementa oficial:
+  > O ato infracional análogo ao tráfico de drogas, por si só, não conduz obrigatoriamente à imposição de medida socioeducativa de internação do adolescente.
+  > (Súmula n. 492, Terceira Seção, julgado em 8/8/2012, DJe de 13/8/2012.)
+
+## 950. Súmula nº 493 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
 - Súmula aprovada pela Terceira Seção em 08/08/2012. Publicado em 13/08/2012.
 - Crime / Tema: Execução penal
@@ -17,93 +107,3 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 - Ementa oficial:
   > É inadmissível a fixação de pena substitutiva (art. 44 do CP) como condição especial ao regime aberto.
   > (Súmula n. 493, Terceira Seção, julgado em 8/8/2012, DJe de 13/8/2012.)
-
-## 942. Súmula nº 471 (STJ)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 23/02/2011. Publicado em 28/02/2011.
-- Crime / Tema: Execução penal
-- Resumo: Crime hediondo anterior à Lei 11.464/2007 segue o art. 112 da LEP (1/6) para progressão.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-471.pdf
-- Ementa oficial:
-  > Os condenados por crimes hediondos ou assemelhados cometidos antes da vigência da Lei n. 11.464/2007 sujeitam-se ao disposto no art. 112 da Lei n. 7.210/1984 (Lei de Execução Penal) para a progressão de regime prisional.
-  > (Súmula n. 471, Terceira Seção, julgado em 23/2/2011, DJe de 28/2/2011.)
-
-## 943. Súmula nº 455 (STJ)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 25/08/2010. Publicado em 08/09/2010.
-- Crime / Tema: Produção antecipada de provas
-- Resumo: Produção antecipada de provas do art. 366 do CPP exige fundamentação concreta; não basta o decurso do tempo.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-455.pdf
-- Ementa oficial:
-  > A decisão que determina a produção antecipada de provas com base no art. 366 do CPP deve ser concretamente fundamentada, não a justificando unicamente o mero decurso do tempo.
-  > (Súmula n. 455, Terceira Seção, julgado em 25/8/2010, DJe de 8/9/2010.)
-
-## 944. Súmula nº 438 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 28/04/2010. Publicado em 13/05/2010.
-- Crime / Tema: Prescrição
-- Resumo: É inadmissível a prescrição virtual, com base em pena hipotética.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-438.pdf
-- Ementa oficial:
-  > É inadmissível a extinção da punibilidade pela prescrição da pretensão punitiva com fundamento em pena hipotética, independentemente da existência ou sorte do processo penal.
-  > (Súmula n. 438, Terceira Seção, julgado em 28/4/2010, DJe de 13/5/2010.)
-
-## 945. Súmula nº 440 (STJ)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 28/04/2010. Publicado em 13/05/2010.
-- Crime / Tema: Dosimetria
-- Resumo: Pena-base no mínimo legal impede regime mais gravoso fundado só na gravidade abstrata do delito.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-440.pdf
-- Ementa oficial:
-  > Fixada a pena-base no mínimo legal, é vedado o estabelecimento de regime prisional mais gravoso do que o cabível em razão da sanção imposta, com base apenas na gravidade abstrata do delito.
-  > (Súmula n. 440, Terceira Seção, julgado em 28/4/2010, DJe de 13/5/2010.)
-
-## 946. Súmula nº 442 (STJ)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 28/04/2010. Publicado em 13/05/2010.
-- Crime / Tema: Furto · Dosimetria
-- Resumo: No furto qualificado pelo concurso de agentes, não se aplica a majorante do roubo.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-442.pdf
-- Ementa oficial:
-  > É inadmissível aplicar, no furto qualificado, pelo concurso de agentes, a majorante do roubo.
-  > (Súmula n. 442, Terceira Seção, julgado em 28/4/2010, DJe de 13/5/2010.)
-
-## 947. Súmula nº 443 (STJ)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 28/04/2010. Publicado em 13/05/2010.
-- Crime / Tema: Roubo · Dosimetria
-- Resumo: Aumento no roubo circunstanciado exige fundamentação concreta; não basta contar as majorantes.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-443.pdf
-- Ementa oficial:
-  > O aumento na terceira fase de aplicação da pena no crime de roubo circunstanciado exige fundamentação concreta, não sendo suficiente para a sua exasperação a mera indicação do número de majorantes.
-  > (Súmula n. 443, Terceira Seção, julgado em 28/4/2010, DJe de 13/5/2010.)
-
-## 948. Súmula nº 444 (STJ)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 28/04/2010. Publicado em 13/05/2010.
-- Crime / Tema: Dosimetria
-- Resumo: Inquéritos e ações penais em curso não podem agravar a pena-base.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-444.pdf
-- Ementa oficial:
-  > É vedada a utilização de inquéritos policiais e ações penais em curso para agravar a pena-base.
-  > (Súmula n. 444, Terceira Seção, julgado em 28/4/2010, DJe de 13/5/2010.)
-
-## 949. Súmula Vinculante nº 26 (STF)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula vinculante aprovada pelo Plenário em 16/12/2009. Publicado em 23/12/2009.
-- Crime / Tema: Execução penal
-- Resumo: Progressão em crime hediondo observa a inconstitucionalidade do art. 2º da Lei 8.072/1990; exame criminológico só fundamentado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sv-26.pdf
-- Ementa oficial:
-  > Para efeito de progressão de regime no cumprimento de pena por crime hediondo, ou equiparado, o juízo da execução observará a inconstitucionalidade do art. 2º da Lei 8.072, de 25 de julho de 1990, sem prejuízo de avaliar se o condenado preenche, ou não, os requisitos objetivos e subjetivos do benefício, podendo determinar, para tal fim, de modo fundamentado, a realização de exame criminológico.
-  > (STF, Súmula Vinculante n. 26, Tribunal Pleno, aprovada em 16/12/2009, DJe de 23/12/2009.)
-
-## 950. Súmula nº 415 (STJ)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 09/12/2009. Publicado em 16/12/2009.
-- Crime / Tema: Prescrição
-- Resumo: O período de suspensão do prazo prescricional é regulado pelo máximo da pena cominada.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-415.pdf
-- Ementa oficial:
-  > O período de suspensão do prazo prescricional é regulado pelo máximo da pena cominada.
-  > (Súmula n. 415, Terceira Seção, julgado em 9/12/2009, DJe de 16/12/2009.)

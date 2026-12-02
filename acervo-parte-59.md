@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 59 de 100 (decisões 581 a 590)
+# Acervo de Jurisprudência — Cury Advogados — parte 59 de 101 (decisões 581 a 590)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 884 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 893 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,7 +8,122 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 581. AgRg no AREsp nº 2532255 / GO (STJ)
+## 581. HC nº 1138222 / MS (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 21/10/2026.
+- Crime / Tema: Organização criminosa · Prisão e medidas cautelares · Cabimento do HC
+- Resumo: Prisão temporária por crime fora do rol legal e com as diligências já cumpridas é ilegal. Custódia relaxada de ofício, superada a Súmula 691/STF.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1138222.pdf
+
+## 582. RE nº 1.623.966 / SC (STF)
+- Decisão monocrática. Relator: Min. Luiz Fux. Segunda Turma. Publicado em 21/10/2026.
+- Crime / Tema: Crimes contra a saúde pública e as relações de consumo · ANPP
+- Resumo: O ANPP cabe em processo sem trânsito em julgado, mesmo com denúncia recebida antes da Lei 13.964/2019 e condenação já em grau de recurso (HC 185.913/STF). RE da defesa provido: autos ao MP para avaliar o acordo.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1623966.pdf
+
+## 583. HC nº 955630 / SP (STJ)
+- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 20/10/2026.
+- Crime / Tema: Estupro de vulnerável
+- Resumo: Acórdão que reforma absolvição sem enfrentar os estudos psicossociais oficiais favoráveis à defesa viola o dever de motivação e o in dubio pro reo; absolvição por estupro de vulnerável restabelecida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-955630.pdf
+- Ementa oficial:
+  > HABEAS CORPUS. ESTUPRO DE VULNERÁVEL. SENTENÇA ABSOLUTÓRIA REFORMADA EM APELAÇÃO DO MINISTÉRIO PÚBLICO. VALORAÇÃO DA PROVA. DEVER DE MOTIVAÇÃO. AUSÊNCIA DE ENFRENTAMENTO DAS PROVAS FAVORÁVEIS À DEFESA. ESTUDOS PSICOSSOCIAIS OFICIAIS DOS JUÍZOS CRIMINAL E DE FAMÍLIA. STANDARD PROBATÓRIO. PRESUNÇÃO DE INOCÊNCIA. IN DUBIO PRO REO. DÚVIDA RAZOÁVEL. RESTABELECIMENTO DA SENTENÇA ABSOLUTÓRIA. ORDEM CONCEDIDA.
+  > 1. O raciocínio probatório utilizado pelo julgador se sujeita a um juízo posterior quanto à sua correção lógica. Essa revaloração – ou metavaloração, isto é, valoração da valoração – pode mostrar-se necessária e não se confunde com o reexame de provas.
+  > 2. Para cumprir seu dever institucional de motivar a decisão judicial, o julgador deve explicitar suas razões de convencimento não apenas quanto ao porquê de haver acolhido como relevantes e credíveis as provas e alegações trazidas pela acusação, como também deve indicar os motivos pelos quais refutou as provas e alegações aportadas pela defesa.
+  > 3. A atividade de análise probatória deve focar tanto na valoração individual de cada elemento de prova quanto na valoração de todos esses elementos em conjunto, sem prévia tomada de posição sobre uma ou outra das versões. É preciso também que o julgador explicite os motivos pelos quais considerou determinada prova – em análise comparativa com as demais – mais credível e robusta do ponto de vista epistêmico.
+  > 4. Nos crimes contra a dignidade sexual cometidos sem violência real, a ausência de vestígios da ação delitiva não prejudica a prova da materialidade do crime. A despeito dessa compreensão, é de se exigir, para a condenação, que as provas produzidas durante a instrução criminal conduzam a inferências positivas e induvidosas quanto aos fatos articulados na peça acusatória.
+  > 5. A presunção de inocência, ao funcionar como regra que disciplina a atividade probatória, impõe integralmente ao órgão acusador o ônus de comprovar as afirmações de responsabilidade penal feitas ao acusado, de maneira a não restar dúvida "além do razoável" sobre os fatos atribuídos ao imputado. Quanto mais se avança na persecução penal e mais invasiva, restritiva e severa se torna a decisão a ser adotada, menos tolerável é o risco de atingir um inocente e, portanto, maior deve ser o ônus probatório da acusação para minimizar o risco desse erro.
+  > 6. Da mesma forma, impõe-se reforçar que não mais se legitima, sob o império de um direito probatório sedimentado sobre a racionalidade do processo decisório, que um julgador emita decisões com lastro apenas em sua percepção subjetiva, em seu convencimento pessoal ou em sua experiência de vida. É mister que explique e justifique tais decisões, à luz de critérios objetivos e sujeitos ao controle intersubjetivo das partes. Para tanto, deve atentar para a necessidade de verificação do grau de suficiência probatória exigido, na legislação, para ter-se uma hipótese como efetivamente demonstrada. É dizer, precisa observar se houve o atendimento aos standards probatórios correspondentes ao tipo de decisão a ser tomada.
+  > 7. Não se desconhece a frequência com que, em crimes que envolvem filhos de pais separados ou em conflito, mães que denunciam abusos passam a ser acusadas de "alienadoras", fenômeno sempre oportuno de ser considerado, na linha do Protocolo para Julgamento com Perspectiva de Gênero do Conselho Nacional de Justiça.
+  > 8. Na espécie, contudo, não há como se reconhecer como suficientemente comprovadas, com o necessário grau de certeza, quer a alegada instrumentalização da criança, quer a efetiva ocorrência do fato principal objeto da ação penal. A Juíza de primeiro grau absolveu o réu da imputação de haver praticado atos libidinosos contra o filho, então com 4 anos, por não haver a necessária certeza quanto à ocorrência do abuso sexual relatado na denúncia. O Tribunal de origem, em recurso do Ministério Público, reformou a sentença para condená-lo, sob a afirmação de que os fatos seriam incontroversos e a autoria absolutamente indisputável, apoiado nos depoimentos da criança, de sua mãe e do padrasto (indiretos) e em laudo de psicóloga contratada pela genitora da vítima.
+  > 9. Não houve, por parte do Tribunal de origem – ainda que para refutar –, avaliação suficiente sobre as conclusões a que chegaram os estudos psicossociais realizados por profissionais oficiais, dos juízos de família e criminal, os quais colocaram a hipótese acusatória como não demonstrada, ou sob razoável dúvida de haver efetivamente ocorrido. Há evidências probatórias que amparam a hipótese acusatória, mas há, igualmente, outras – aparentemente de igual peso e credibilidade – que suportam a versão defensiva.
+  > 10. O Tribunal de origem tomou a versão acusatória como verídica, sem, contudo, afastar as incertezas que surgiram ao longo da instrução criminal e que levaram a Juíza de primeiro grau a absolver o réu. Não se trata de realizar reexame de provas, para demonstrar qual das duas versões trazidas aos autos deve prevalecer, mas de fazer valer regra probatória, de natureza jurídico-axiológica, segundo a qual, ante a dúvida razoável sobre os fatos ou a sua autoria, o réu deve ser absolvido.
+  > 11. Ordem concedida para restabelecer a sentença absolutória de primeiro grau. Determinada a imediata expedição de alvará de soltura em favor do paciente, se por outro motivo não estiver preso.
+  > (HC n. 955.630/SP, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 13/10/2026, DJEN de 20/10/2026.)
+
+## 584. AgRg no REsp nº 2224434 / SP (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 20/10/2026.
+- Crime / Tema: Execução penal
+- Resumo: A aprovação no ENEM gera remição mesmo para quem já tem diploma de curso superior: o estudo atual é fato gerador autônomo. Agravo da defesa provido; autos voltam para o cálculo.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2224434.pdf
+- Ementa oficial:
+  > AGRAVO REGIMENTAL EM RECURSO ESPECIAL. EXECUÇÃO PENAL. REMIÇÃO DE PENA PELO ESTUDO. APROVAÇÃO PARCIAL NO ENEM. APENADO PORTADOR DE DIPLOMA DE CURSO SUPERIOR ANTERIOR AO CUMPRIMENTO DA PENA. IRRELEVÂNCIA. SUPERVENIÊNCIA DO TEMA REPETITIVO 1.357/STJ. FATO GERADOR AUTÔNOMO.
+  > 1. O recurso especial não foi conhecido com fundamento na Súmula 83/STJ, à luz de precedentes segundo os quais o apenado portador de diploma de curso superior anterior ao início do cumprimento da pena não faria jus à remição pela aprovação no ENEM, por inexistir aquisição de conhecimento novo.
+  > 2. Referido entendimento foi superado pela Terceira Seção desta Corte, que, ao julgar o Tema Repetitivo 1.357 (REsp n. 2.072.985/DF, relator Ministro Reynaldo Soares da Fonseca, julgado em 18/6/2026, DJEN de 16/7/2026), fixou a tese de que a aprovação no ENEM é cabível para fins de remição ainda que o sentenciado já tenha concluído o Ensino Médio anteriormente ao início do cumprimento da pena, porquanto o exame demanda estudo por conta própria e representa fato gerador autônomo, distinto da mera certificação de escolaridade pretérita – raciocínio que, por identidade de fundamento, afasta também o óbice relativo à prévia conclusão de curso superior, na linha já consolidada pela Quinta Turma (REsp n. 2.156.059/MS, relator Ministro Ribeiro Dantas, julgado em 5/11/2024; AgRg no REsp n. 2.132.114/MG, relator. Ministro Reynaldo Soares da Fonseca, julgado em 18/6/2024).
+  > 3. O art. 126 da LEP e a Resolução CNJ n. 391/2021 não condicionam a remição pelo estudo à inexistência de escolaridade prévia, seja em Nível Médio, seja em Nível Superior. A remição não representa crédito automático pela posse de diploma, mas reconhecimento do esforço educacional autônomo e atual, comprovado objetivamente pela aprovação no exame durante a execução da pena.
+  > 4. Agravo regimental provido para dar provimento ao recurso especial e, ao reformar o acórdão do Tribunal de Justiça do Estado de São Paulo, reconhecer o direito do agravante à remição de pena com base na aprovação parcial no ENEM, determinando-se o retorno dos autos ao Juízo da execução para o devido cômputo da remição correspondente.
+  > (AgRg no REsp n. 2.224.434/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 13/10/2026, DJEN de 20/10/2026.)
+
+## 585. REsp nº 2265467 / PR (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 20/10/2026.
+- Crime / Tema: Tráfico de drogas · Execução penal
+- Resumo: A hipossuficiência declarada se presume verdadeira: cabe ao MP provar que o condenado pode pagar a multa para barrar a reabilitação (art. 94 do CP; Tema 931/STJ). REsp da defesa provido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2265467.pdf
+- Ementa oficial:
+  > RECURSO ESPECIAL. PENAL. REABILITAÇÃO CRIMINAL. INADIMPLEMENTO DE PENA DE MULTA. HIPOSSUFICIÊNCIA ECONÔMICA DECLARADA. PRESUNÇÃO RELATIVA DE VERACIDADE. ÔNUS DA PROVA ATRIBUÍDO AO MINISTÉRIO PÚBLICO. TEMA 931/STJ.
+  > 1. Trata-se de recurso especial interposto contra acórdão que negou provimento à apelação defensiva e manteve o indeferimento do pedido de reabilitação criminal, sob o fundamento de que o recorrente não comprovou de forma suficiente sua hipossuficiência econômica para justificar o inadimplemento de pena de multa atualizada em R$ 85.908,09.
+  > 2. A questão em discussão consiste em definir: (i) se o inadimplemento da pena de multa, diante de alegação de hipossuficiência econômica, obsta a concessão da reabilitação criminal; e (ii) a quem incumbe o ônus de provar a capacidade ou a incapacidade de pagamento da sanção pecuniária, à luz da tese revisada do Tema 931/STJ.
+  > 3. A tese firmada no Tema Repetitivo 931/STJ (REsp n. 2.024.901/SP e REsp n. 2.090.454/SP), revisada pela Terceira Seção em 28/2/2024, estabelece que o inadimplemento da pena de multa, após o cumprimento da pena privativa de liberdade, não obsta a extinção da punibilidade diante da hipossuficiência do condenado, salvo decisão judicial suficientemente motivada que indique concretamente a possibilidade de pagamento.
+  > 4. Por coerência sistêmica, o mesmo entendimento aplica-se ao instituto da reabilitação criminal, cujo cabimento pressupõe, nos termos do art. 94 do Código Penal, a prévia extinção da punibilidade. Se o inadimplemento da multa, decorrente de comprovada hipossuficiência, não obsta o reconhecimento da extinção da punibilidade, com maior razão não pode obstar a reabilitação, que dela é consequência lógica e cronológica, sob pena de impor ao egresso hipossuficiente restrição desproporcional e perpétua ao gozo de seus direitos.
+  > 5. A declaração de hipossuficiência econômica, amparada no art. 99, § 3º, do Código de Processo Civil, goza de presunção relativa de veracidade. Cabe ao Ministério Público, na condição de fiscal da execução penal, comprovar, com base em elementos concretos, que o condenado possui capacidade financeira de adimplir a sanção pecuniária.
+  > 6. No caso concreto, o recorrente apresentou declaração de hipossuficiência e o Ministério Público não produziu qualquer prova capaz de infirmá-la. O acórdão recorrido, ao exigir do reabilitando prova robusta de sua pobreza e dispensar o Parquet dessa incumbência, inverteu indevidamente o ônus probatório, contrariando o art. 94, III, do Código Penal, interpretado à luz do art. 51 do mesmo diploma e da orientação vinculante fixada no Tema 931/STJ.
+  > 7. Recurso especial provido nos termos do dispositivo.
+  > (REsp n. 2.265.467/PR, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 13/10/2026, DJEN de 20/10/2026.)
+
+## 586. AgRg no AREsp nº 3233531 / BA (STJ)
+- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 20/10/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia
+- Resumo: Qualificadora sem prova judicial que a sustente deve ser afastada já na pronúncia. Mantida a exclusão; agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3233531.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NO RECURSO ESPECIAL. HOMICÍDIO QUALIFICADO. EXCLUSÃO DE QUALIFICADORAS POR AUSÊNCIA DE PROVA JUDICIAL. REVALORAÇÃO JURÍDICA DOS FATOS. SÚMULA 7/STJ. PREQUESTIONAMENTO CONSTITUCIONAL. AGRAVO REGIMENTAL IMPROVIDO.
+  > I. Caso em exame
+  > 1. O recurso. Agravo regimental interposto contra decisão monocrática que, acompanhando parecer do MPF, conheceu em parte e deu provimento ao recurso especial defensivo para excluir qualificadoras do crime, relativas ao motivo torpe e ao recurso que dificultou a defesa da vítima.
+  > II. Questão em discussão
+  > 2. Há três questões em discussão: (i) saber se, diante do quadro fático delineado no acórdão recorrido, é possível manter as qualificadoras de motivo torpe e de recurso que dificultou a defesa da vítima sem indicação de prova direta produzida em juízo; (ii) saber se a conclusão pela exclusão das qualificadoras demanda vedado reexame de provas (Súmula 7/STJ) ou se se trata de revaloração jurídica; e (iii) saber se é possível o prequestionamento de dispositivo constitucional (art. 5º, XXXVIII, “d”, da CR/1988) no âmbito do recurso especial perante o STJ.
+  > III. Razões de decidir
+  > 3. O acórdão recorrido não apontou prova direta e produzida em juízo que justifique o motivo torpe e o recurso que dificultou a defesa da vítima, sendo inviável a manutenção das qualificadoras nesta etapa processual.
+  > 4. A conclusão pela exclusão das qualificadoras decorre de revaloração jurídica da fundamentação do acórdão recorrido, não exigindo reexame de provas, razão pela qual não incide a Súmula 7/STJ.
+  > 5. Não compete ao STJ enfrentar matéria constitucional, ainda que para fins de prequestionamento, sob pena de usurpação da competência do STF.
+  > IV. Dispositivo
+  > 6. Resultado do Julgamento: Agravo regimental improvido, mantida a decisão monocrática que excluiu as qualificadoras.
+  > (AgRg no AREsp n. 3.233.531/BA, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 13/10/2026, DJEN de 20/10/2026.)
+
+## 587. AgRg no AgRg no AREsp nº 3321341 / RJ (STJ)
+- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 20/10/2026.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico
+- Resumo: Prisão em área de facção, droga e rádio comunicador, sem prova de vínculo estável e permanente, não sustentam a associação para o tráfico (art. 35 da Lei 11.343/2006). Absolvição mantida; agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3321341.pdf
+- Ementa oficial:
+  > DIREITO PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. ASSOCIAÇÃO PARA O TRÁFICO DE DROGAS. PROVA DE ESTABILIDADE E PERMANÊNCIA. ILAÇÕES AMBIENTAIS INSUFICIENTES. ABSOLVIÇÃO MANTIDA. AGRAVO REGIMENTAL IMPROVIDO.
+  > I. Caso em exame
+  > 1. O recurso. Agravo regimental em agravo em recurso especial interposto pelo Agravante contra decisão monocrática que conheceu do agravo e deu parcial provimento ao recurso especial para absolver o Recorrente do delito do art. 35 da Lei n. 11.343/2006, mantendo a condenação pelo art. 33 e reajustando a pena e o regime.
+  > 2. Fato relevante. O Agravante sustenta que a posse de rádio comunicador em área dominada por facção criminosa, aliada às circunstâncias da prisão e à apreensão de drogas embaladas para venda, comprova a estabilidade e a permanência da associação para o tráfico.
+  > 3. As decisões anteriores. O Tribunal de origem manteve a condenação pelo art. 35, afastando a minorante do art. 33, § 4º, ao fundamento de habitualidade criminosa; a decisão agravada reconheceu a ilegalidade da condenação por ausência de demonstração concreta do animus associativo e absolveu o Recorrente quanto ao art. 35, preservando a condenação por tráfico.
+  > II. Questão em discussão
+  > 4. A questão em discussão consiste em saber se os elementos colhidos (prisão em área dominada por facção criminosa, posse de drogas e de rádio comunicador, depoimentos policiais e material embalado para venda) são suficientes para demonstrar o vínculo associativo estável e permanente exigido pelo art. 35 da Lei n. 11.343/2006, apto a manter a condenação por associação para o tráfico de drogas.
+  > III. Razões de decidir
+  > 5. O art. 35 da Lei n. 11.343/2006 exige a demonstração concreta de vínculo permanente e estável entre duas ou mais pessoas, dirigido à prática dos delitos previstos no art. 33, caput e § 1º, e/ou no art. 34 da Lei de Drogas.
+  > 6. A condenação não pode se apoiar em meras ilações sobre o ambiente do tráfico ou na circunstância de prisão em área dominada por facção, somada à posse de drogas e rádio comunicador, sem elementos objetivos que evidenciem o animus associativo.
+  > 7. Ausente prova da estabilidade e permanência da associação, impõe-se a absolvição quanto ao art. 35, mantendo-se apenas a condenação pelo tráfico, nos moldes fixados na decisão agravada.
+  > 8. O agravo regimental não apresenta fundamentos capazes de modificar o entendimento adotado, devendo ser preservada a conclusão pela ilicitude da condenação por associação para o tráfico.
+  > IV. Dispositivo
+  > 9. Resultado do Julgamento: Agravo regimental improvido.
+  > (AgRg no AgRg no AREsp n. 3.321.341/RJ, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 13/10/2026, DJEN de 20/10/2026.)
+
+## 588. AgRg no AREsp nº 3331286 / CE (STJ)
+- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 20/10/2026.
+- Crime / Tema: Receptação · Armas de fogo (Estatuto do Desarmamento)
+- Resumo: Arma com numeração suprimida não basta para condenar por receptação: a acusação tem de provar que ela é produto de crime. Agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3331286.pdf
+- Ementa oficial:
+  > PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. RECEPTAÇÃO DE ARMA DE FOGO COM NUMERAÇÃO SUPRIMIDA. PRETENSÃO CONDENATÓRIA. SÚMULA N. 7 DO STJ. AGRAVO REGIMENTAL NÃO PROVIDO.
+  > 1. O STJ tem entendimento de que em flagrante do agente na posse de bem, produto de crime, presume-se que este tinha ciência da sua origem ilícita. Nesses casos é que se impõe à defesa a comprovação do desconhecimento da ilicitude do bem, quando por ela alegado. Ou seja, a presunção admitida por esta Corte Superior não desobriga a acusação de comprovar que o objeto era produto de crime.
+  > 2. A argumentação do Ministério Público justificaria a condenação pelo crime de posse ilegal de arma de fogo. Contudo, se pretende a condenação pelo crime de receptação, deve demonstrar a presença de todas as elementares.
+  > 3. O acórdão recorrido destacou não ter havido comprovação da ilicitude da arma, ou seja, que o artefato era produto de crime. A modificação dessa premissa implicaria reexame de fatos e de provas constantes dos autos, procedimento não permitido em recurso especial pelo disposto na Súmula n. 7 do STJ.
+  > 4. Agravo regimental não provido.
+  > (AgRg no AREsp n. 3.331.286/CE, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 13/10/2026, DJEN de 20/10/2026.)
+
+## 589. AgRg no AREsp nº 2532255 / GO (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 20/10/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri
 - Resumo: Imagens históricas do Google Maps exibidas em plenário, sem juntada no prazo do art. 479 do CPP, são prova surpresa. Júri anulado; agravo do MP desprovido.
@@ -22,7 +137,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Agravo regimental não provido.
   > (AgRg no AREsp n. 2.532.255/GO, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 13/10/2026, DJEN de 20/10/2026.)
 
-## 582. AgRg no AREsp nº 2858086 / DF (STJ)
+## 590. AgRg no AREsp nº 2858086 / DF (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 20/10/2026.
 - Crime / Tema: Crimes contra o sistema financeiro e o mercado de capitais · Justa causa
 - Resumo: Gestão temerária exige dolo e não admite responsabilidade penal objetiva; sem descrição concreta da conduta, mantido o trancamento da ação penal. Agravo do MP desprovido.
@@ -38,87 +153,3 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 6. Ausentes fatos novos ou teses jurídicas diversas no agravo regimental que permitam alteração do entendimento anteriormente firmado.
   > 7.Agravo regimental não provido.
   > (AgRg no AREsp n. 2.858.086/DF, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 13/10/2026, DJEN de 20/10/2026.)
-
-## 583. AgRg no REsp nº 1939308 / DF (STJ)
-- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 20/10/2026.
-- Crime / Tema: Roubo · Prova digital · Quebra da cadeia de custódia
-- Resumo: Acessar os dados do celular apreendido no flagrante sem ordem judicial nem consentimento é ilícito (Tema 977/STF), e a confissão em juízo, obtida só porque o réu foi identificado por essa devassa, é prova derivada e também ilícita. Sentença cassada para nova análise sem essas provas; agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-1939308.pdf
-- Ementa oficial:
-  > AGRAVO REGIMENTAL NO RECURSO ESPECIAL. ROUBO MAJORADO. ACESSO A DADOS DE APARELHO CELULAR. RESERVA DE JURISDIÇÃO. ENCONTRO FORTUITO. CADEIA DE CUSTÓDIA. AUSÊNCIA DE ELEMENTOS SEGUROS DE AUTORIA. ILICITUDE DA PROVA. CONFIGURAÇÃO. TEORIA DOS FRUTOS DA ÁRVORE ENVENENADA. CONFISSÃO JUDICIAL COMO PROVA DERIVADA. AGRAVO REGIMENTAL NÃO PROVIDO.
-  > 1. A jurisprudência das Turmas que compõem a Terceira Seção do Superior Tribunal de Justiça firmou-se no sentido de considerar ilícita a devassa de dados constantes de celular, obtidas diretamente pela polícia em aparelho apreendido, por ocasião da prisão em flagrante, sem prévia autorização judicial. O Supremo Tribunal Federal, ao julgar o ARE n. 1.042.075 (Tema n. 977 da Repercussão Geral), fixou a tese de que, em se tratando de aparelho celular apreendido na forma do art. 6º do CPP ou por ocasião de prisão em flagrante, o acesso aos respectivos dados será condicionado ao consentimento expresso e livre do titular dos dados ou de prévia decisão judicial, que justifique, com base em elementos concretos, a proporcionalidade da medida e delimite sua abrangência à luz dos direitos fundamentais à intimidade, à privacidade, à proteção dos dados pessoais e à autodeterminação informacional, inclusive nos meios digitais (art. 5º, X e LXXIX, da CRFB/88).
-  > 2. A mera apreensão do dispositivo não autoriza, por si só, o acesso aos dados nele armazenados. Tratam-se de atos juridicamente distintos: enquanto a apreensão constitui providência cautelar destinada a preservar a fonte de prova, o acesso ao conteúdo do aparelho configura verdadeira medida de busca de prova, sujeita à reserva de jurisdição, por implicar restrição a direitos fundamentais. Na sociedade contemporânea, o aparelho celular deixou de ser mero instrumento de comunicação por voz para se tornar verdadeiro repositório da vida privada de seu usuário, pois nele estão armazenados, além dos registros de chamadas e mensagens, fotografias pessoais, dados bancários, informações de saúde, histórico de localização, correspondências eletrônicas e interações em redes sociais — conjunto de informações que, reunido, permite traçar perfil detalhado da intimidade, dos hábitos e das relações pessoais do indivíduo. A razão do Supremo ao criar a hipótese do item 1.1 do Tema n. 977 foi precisamente a de contemplar situação em que a polícia, sem nenhuma medida coercitiva prévia, encontra objeto abandonado no espaço público ou na cena do crime, sem nenhuma intervenção sobre a pessoa do suspeito. Ainda que se admitisse o enquadramento do caso concreto na hipótese de encontro fortuito prevista no item 1.1 do Tema n. 977, a dispensa de autorização judicial ali consagrada não é absoluta nem incondicionada: o próprio enunciado da tese exige a) que o acesso tenha por finalidade exclusiva o esclarecimento da autoria do fato criminoso ou da identidade do proprietário do aparelho e b) que a adoção da medida seja justificada posteriormente.
-  > 3. No caso concreto, o aparelho celular não foi encontrado pela polícia na cena do crime durante inspeção de rotina ou em local público. Foi resgatado pela própria vítima, que o avistou durante a perseguição que empreendeu contra os autores do delito, e posteriormente entregue à autoridade policial na delegacia, por ocasião do registro da ocorrência. O intervalo entre o resgate do aparelho pela vítima e a sua efetiva entrega à autoridade policial, sem nenhum registro formal de lacramento ou preservação da cadeia de custódia dos dados telemáticos, compromete a integridade e a confiabilidade do material probatório. Ademais, a moldura fática delineada nos autos evidencia a total ausência de elementos que permitam concluir, com a segurança mínima exigida pelo processo penal, que o aparelho celular encontrado durante a fuga pertencia, efetivamente, a um dos autores do roubo e, mais especificamente, ao recorrente. A própria vítima declarou expressamente que não foi possível reconhecer o postulante como um dos autores do roubo, uma vez que este se encontrava com o rosto coberto por uma máscara durante a ação delituosa, de forma que sua identificação se fundou exclusivamente na existência de fotografias suas armazenadas no aparelho celular encontrado — circunstância que, no máximo, indica a titularidade do dispositivo, mas que é insuficiente para demonstrar o envolvimento na ação delituosa. O acesso aos dados do celular foi, simultaneamente, o único meio disponível para identificar o suspeito e a única prova de sua participação no delito.
-  > 4. A confissão judicial foi colhida em momento posterior à identificação do agravado por meio do acesso ilícito ao celular. Sem a devassa nos dados do aparelho, o agravado jamais teria sido identificado, jamais haveria sido investigado, jamais haveria sido denunciado e, portanto, jamais haveria prestado declarações em juízo. A confissão é, nessa perspectiva, um fruto derivado da prova ilícita, alcançada pela teoria dos frutos da árvore envenenada (art. 157, § 1º, do CPP). O reconhecimento da ilicitude da prova originária não afasta, per se, a condenação: a cassação da sentença foi determinada para que o Juízo de primeiro grau proceda a nova análise do conjunto probatório remanescente, devendo expurgar as provas ilícitas e suas derivadas e verificar se, sem elas, ainda há suporte suficiente para a manutenção da condenação. A teoria da descoberta inevitável (art. 157, § 2º, do CPP), invocável quando a prova seria produzida de qualquer modo como resultado das atividades investigativas regulares, não se aplica ao caso, pois não há nos autos nenhum elemento que indique que a identificação do agravado seria inevitavelmente alcançada por outro meio independente; ao contrário, as diligências realizadas foram infrutíferas e a vítima era incapaz de reconhecê-lo.
-  > 5. Agravo regimental não provido.
-  > (AgRg no REsp n. 1.939.308/DF, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 15/10/2026, DJEN de 20/10/2026.)
-
-## 584. RE nº 1.616.000 / SP (STF)
-- Decisão monocrática. Relator: Min. André Mendonça. Segunda Turma. Publicado em 20/10/2026.
-- Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
-- Resumo: Entrada na casa só por denúncia anônima, com consentimento do morador não documentado e contestado em juízo, é ilícita (Tema 280/STF). Mantida a absolvição concedida pelo STJ; RE do MP com seguimento negado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1616000.pdf
-
-## 585. ARE nº 1.623.674 / GO (STF)
-- Decisão monocrática. Relator: Min. Flávio Dino. Primeira Turma. Publicado em 20/10/2026.
-- Crime / Tema: Homicídio qualificado · Tribunal do Júri
-- Resumo: Gravação inaudível da sessão plenária do Júri, por defeito técnico, prejudica a defesa e anula o julgamento a partir do plenário, como decidiu o TJGO. ARE do MP com seguimento negado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1623674.pdf
-
-## 586. RE nº 1.629.803 / SP (STF)
-- Decisão monocrática. Relator: Min. Flávio Dino. Primeira Turma. Publicado em 20/10/2026.
-- Crime / Tema: Execução penal
-- Resumo: O exame criminológico obrigatório para a progressão, trazido pela Lei 14.843/2024, é norma mais gravosa e não retroage; o juiz pode exigi-lo só por decisão fundamentada no caso concreto (SV 26). RE do MP com seguimento negado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1629803.pdf
-
-## 587. AREsp nº 3018538 / SP (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 19/10/2026.
-- Crime / Tema: Tráfico de drogas · Dosimetria
-- Resumo: Anulada a sentença por HC da defesa, sem apelação do MP contra ela, a pena não pode subir depois (reformatio in pejus indireta, art. 617 do CPP). Restabelecida a pena de 8 anos e 2 meses; as demais teses do recurso foram rejeitadas.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3018538.pdf
-
-## 588. ARE nº 1.600.909 / RS (STF)
-- Decisão monocrática. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 19/10/2026.
-- Crime / Tema: Tráfico de drogas · Armas de fogo (Estatuto do Desarmamento) · Tráfico privilegiado
-- Resumo: Ações penais em andamento, sozinhas, não afastam o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006). RE do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1600909.pdf
-
-## 589. AgRg no AREsp nº 3101436 / ES (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 19/10/2026.
-- Crime / Tema: Roubo · Reconhecimento de pessoa
-- Resumo: Reconhecimento por show up (só o suspeito é mostrado), sem as regras do art. 226 do CPP, com vítimas inseguras em juízo e sem outra prova, não sustenta a condenação (Tema 1.258/STJ). Revaloração jurídica afasta a Súmula 7. Réu absolvido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3101436.pdf
-- Ementa oficial:
-  > PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL EM AGRAVO EM RECURSO ESPECIAL. RECONHECIMENTO FOTOGRÁFICO E PESSOAL. ART. 226 DO CÓDIGO DE PROCESSO PENAL. TEMA 1.258/STJ. INOBSERVÂNCIA DAS REGRAS DE RECONHECIMENTO. TÉCNICA DE SHOW UP. DISTINGUISHING DO PARADIGMA. SUPERAÇÃO DOS ÓBICES DAS SÚMULAS 7/STJ E 83/STJ MEDIANTE REVALORAÇÃO JURÍDICA. INSUFICIÊNCIA PROBATÓRIA.
-  > 1. O agravo regimental apresenta impugnação direta, específica e pormenorizada dos fundamentos da decisão que não conheceu do agravo em recurso especial, o que afasta a deficiência dialética e autoriza o seu conhecimento, com a indicação do distinguishing do precedente invocado e de julgados contemporâneos, além da demonstração da possibilidade de revaloração jurídica para superar a Súmula 7 do Superior Tribunal de Justiça.
-  > 2. A validade do reconhecimento de pessoas depende da estrita observância das regras do procedimento previsto no art. 226 do Código de Processo Penal, tanto na fase inquisitorial quanto em juízo, sob pena de invalidade da prova destinada a demonstrar a autoria delitiva.
-  > 3. No caso, o único elemento de autoria é o reconhecimento fotográfico produzido pela técnica de show up, sem observância das regras formais, e os depoimentos judiciais das vítimas revelam incerteza, ausência de confirmação pessoal segura e contaminação da memória, sem provas independentes de corroboração, como apreensões ou perícias, o que evidencia insuficiência probatória para a condenação.
-  > 4. Agravo regimental provido para conhecer do agravo e dar provimento ao recurso especial.
-  > (AgRg no AREsp n. 3.101.436/ES, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 6/10/2026, DJEN de 19/10/2026.)
-
-## 590. AgRg no HC nº 1061845 / SP (STJ)
-- Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 19/10/2026.
-- Crime / Tema: Excesso de prazo
-- Resumo: A duração razoável do processo vale também para a investigação: procedimento do MP aberto há quase 7 anos, sem avanço concreto quanto ao investigado, foi trancado. A complexidade não justifica prazo indefinido. O juízo reavalia a devolução dos valores apreendidos.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1061845.pdf
-- Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL. PROCEDIMENTO INVESTIGATÓRIO CRIMINAL. EXCESSO DE PRAZO. DURAÇÃO RAZOÁVEL DO PROCESSO. TRANCAMENTO PARCIAL DA INVESTIGAÇÃO. CONTROLE JURISDICIONAL DA LEGALIDADE. AGRAVO DESPROVIDO.
-  > I. Caso em exame
-  > 1. Agravo regimental interposto pelo Ministério Público Federal contra decisão monocrática que não conheceu do habeas corpus, por ter sido manejado como sucedâneo de via impugnativa própria, mas concedeu a ordem de ofício para determinar o trancamento, em relação ao paciente, do Procedimento Investigatório Criminal n.º 94.0553.0000008/2019-0, diante de excesso de prazo, e determinou ao Juízo de origem a reapreciação, com urgência, do pedido de levantamento de valores apreendidos, à luz do trancamento e de eventual situação cautelar patrimonial autônoma.
-  > 2. PIC instaurado em 1/6/2019, com sucessivas prorrogações; em maio de 2025, foi concedido novo prazo de 90 dias para conclusão; cerca de onze meses após a última prorrogação, não havia notícia de conclusão do procedimento nem de progresso investigativo substancial recente especificamente quanto ao paciente; proposta de acordo de não persecução penal formulada em 30/5/2022 e recusada; apreensão de R$ 9.525.250,00 na residência do paciente.
-  > 3. Decisão monocrática reconheceu manifesta ilegalidade por excesso de prazo e determinou o trancamento da investigação em relação ao paciente. Agravante sustenta que o trancamento é excepcional, que a complexidade do caso justificaria a duração, que haveria distinções fáticas em relação ao AgRg no RHC nº 213.631/MG, que o encerramento configuraria indevida ingerência nas atribuições do Ministério Público e que apenas a prescrição autorizaria o encerramento por decurso do tempo.
-  > II. Questão em discussão
-  > 4. A questão em discussão consiste em saber se a manutenção do paciente sob investigação por período próximo de sete anos, após sucessivas prorrogações e sem demonstração concreta de evolução substancial recente especificamente quanto à sua pessoa, é compatível com a garantia constitucional da duração razoável do processo.
-  > 5. Há duas questões em discussão: (i) saber se a complexidade da investigação e as atribuições constitucionais do Ministério Público afastam o controle jurisdicional da legalidade e justificam a dilação indefinida do procedimento; e (ii) saber se o excesso de prazo, desacompanhado de progresso investigativo concreto, pode justificar o trancamento da investigação antes da ocorrência de prescrição.
-  > 6. Questão adicional: saber se o trancamento da investigação implica restituição automática dos valores apreendidos ou se cabe ao Juízo de origem reapreciar a subsistência de fundamento cautelar patrimonial autônomo.
-  > III. Razões de decidir
-  > 7. A Constituição Federal assegura, no art. 5º, LXXVIII, a razoável duração do processo, garantia que também alcança a fase pré-processual; a aferição de excesso de prazo é casuística e exige, além da complexidade, demonstração de progresso investigativo concreto.
-  > 8. No caso, transcorridos quase sete anos de investigação e aproximadamente onze meses após a concessão de novo prazo de 90 dias, não houve demonstração de avanços substanciais recentes especificamente relacionados ao paciente, configurando constrangimento ilegal pela manutenção indefinida da condição de investigado.
-  > 9. A complexidade estrutural da investigação não possui eficácia justificadora ilimitada e não dispensa a indicação de diligências efetivas, resultados obtidos ou novos elementos que sustentem a continuidade do procedimento quanto ao investigado específico.
-  > 10. As atribuições constitucionais do Ministério Público (CF, art. 129) não afastam o controle jurisdicional de legalidade nem impedem o trancamento excepcional da investigação quando verificada violação à duração razoável do processo; não há ingerência indevida na formação da opinio delicti.
-  > 11. Prescrição e duração razoável do processo constituem categorias distintas; o reconhecimento de constrangimento ilegal por prolongamento injustificado independe da ocorrência de causa extintiva da punibilidade.
-  > 12. O trancamento foi delimitado ao paciente e ao PIC nº 94.0553.0000008/2019-0, sem alcance sobre os demais investigados ou sobre a operação como um todo; a apreensão de numerário, embora relevante, não afasta a conclusão sobre o excesso de prazo e não impõe restituição automática, devendo o Juízo de origem reapreciar a medida cautelar patrimonial.
-  > 13. A orientação está em consonância com a jurisprudência: a complexidade não autoriza a perpetuação da investigação sem justificativa concreta; distinções fáticas não afastam as premissas jurídicas firmadas nos precedentes aplicáveis.
-  > IV. Dispositivo
-  > 14. Agravo regimental desprovido.
-  > (AgRg no HC n. 1.061.845/SP, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 15/10/2026, DJEN de 19/10/2026.)

@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 5 de 100 (decisões 41 a 50)
+# Acervo de Jurisprudência — Cury Advogados — parte 5 de 101 (decisões 41 a 50)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 884 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 893 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,31 +8,49 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 41. RE nº 1.585.479 / SP (STF)
+## 41. RHC nº 279.395 / SC (STF)
+- Decisão monocrática. Relator: Min. Nunes Marques. Segunda Turma. Publicado em 25/11/2026.
+- Crime / Tema: Furto · Princípio da insignificância
+- Resumo: Reincidência, por si só, não impede a insignificância: tentativa de furto de 4 desodorantes (R$ 60,00, restituídos), sem violência, é materialmente atípica; recurso provido e recorrente absolvido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-279395.pdf
+
+## 42. RHC nº 279.418 / PR (STF)
+- Decisão monocrática. Relator: Min. Nunes Marques. Segunda Turma. Publicado em 25/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: O Decreto 11.846/2023 admite nova comutação a quem já foi beneficiado por decreto anterior (arts. 3º e 4º lidos em conjunto); cassados os acórdãos do STJ e do TJPR e restabelecida a decisão da VEP.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-279418.pdf
+
+## 43. AgRg no HC nº 1099302 / SC (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Crimes contra a ordem tributária · Dosimetria
+- Resumo: Em tributo estadual, a majorante do grave dano à coletividade (art. 12, I, da Lei 8.137/1990) exige critério vigente da Fazenda local ou elemento concreto além do valor sonegado; majorante afastada em reconsideração, com pena de 3 anos e 4 meses, regime aberto e substituição por restritivas.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1099302.pdf
+
+## 44. RE nº 1.585.479 / SP (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
 - Resumo: Ingresso em domicílio sem fundadas razões e sem prova, pelo Estado, do consentimento: STF nega seguimento ao RE do MP e mantém a anulação das provas decretada pelo STJ (Tema 280); o processo volta à 1ª instância.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1585479.pdf
 
-## 42. RHC nº 279.762 / SP (STF)
+## 45. RHC nº 279.762 / SP (STF)
 - Decisão monocrática. Relator: Min. Alexandre de Moraes. Primeira Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Porte de drogas para consumo pessoal
 - Resumo: Apreensão de 2,04 g de maconha, sem petrechos de tráfico e com perícia do celular sem mensagens de mercancia, torna a conduta atípica à luz do Tema 506/STF: absolvição por tráfico (art. 386, III, do CPP), reformando o acórdão do STJ que não conhecera por reexame de prova.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-279762.pdf
 
-## 43. HC nº 279.312 / SC (STF)
+## 46. HC nº 279.312 / SC (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 24/11/2026.
 - Crime / Tema: Roubo
 - Resumo: Delação de corréu, sem elementos autônomos de corroboração, não pode fundamentar sozinha a condenação por roubo majorado; ordem concedida e paciente absolvido (art. 386, VII, do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-279312.pdf
 
-## 44. HC nº 279.922 / SP (STF)
+## 47. HC nº 279.922 / SP (STF)
 - Decisão monocrática. Relator: Min. Alexandre de Moraes. Primeira Turma. Publicado em 24/11/2026.
 - Crime / Tema: Furto · Prisão e medidas cautelares
 - Resumo: Preventiva em furto qualificado sem violência, de bem de pequeno valor (R$ 336,00) e restituído, é desproporcional: revogada, com autorização para cautelares do art. 319 do CPP.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-279922.pdf
 
-## 45. AREsp nº 3401819 / SP (STJ)
+## 48. AREsp nº 3401819 / SP (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Execução penal
 - Resumo: A mãe de criança de até 12 anos tem direito à prisão domiciliar mesmo em execução definitiva e regime fechado, com os cuidados maternos presumidos (arts. 117, III, da LEP e 318, V, do CPP), salvo situação excepcionalíssima; 50 kg de pasta-base, já valorados na dosimetria, não bastaram para afastá-la; recurso provido.
@@ -54,7 +72,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 9. Agravo conhecido para dar provimento ao recurso especial e conceder à agravante a prisão domiciliar.
   > (AREsp n. 3.401.819/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
 
-## 46. AREsp nº 3336024 / SP (STJ)
+## 49. AREsp nº 3336024 / SP (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Dosimetria
 - Resumo: Natureza e quantidade de pouco mais de 67 g de drogas (10,4 g de cocaína e crack) não justificam elevar a pena-base sem reprovabilidade acima da inerente ao tipo (art. 42 da Lei 11.343/2006); pena-base ao mínimo, mantido o regime fechado pela reincidência.
@@ -75,7 +93,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 8. Agravo conhecido para dar provimento ao recurso especial.
   > (AREsp n. 3.336.024/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
 
-## 47. AREsp nº 3315972 / MG (STJ)
+## 50. AREsp nº 3315972 / MG (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
 - Resumo: Quantidade não expressiva (82,65 g de maconha e 0,25 g de cocaína), ainda que não ínfima, não extrapola o tipo e não autoriza elevar a pena-base pelo art. 42 da Lei 11.343/2006; pena-base ao mínimo, mantidos o regime aberto e a substituição.
@@ -94,70 +112,3 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > IV. Dispositivo
   > 7. Agravo conhecido para dar provimento ao recurso especial.
   > (AREsp n. 3.315.972/MG, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
-
-## 48. AREsp nº 3339193 / MS (STJ)
-- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · ANPP
-- Resumo: Declaração do réu na fase policial, não repetida em juízo nem corroborada, não prova integração a facção para negar o tráfico privilegiado (arts. 155 do CPP e 33, § 4º, da Lei 11.343/2006); minorante aplicada em 1/2, regime aberto, pena substituída e autos remetidos ao MP para exame do ANPP.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3339193.pdf
-- Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. TRÁFICO DE DROGAS. 1,4KG DE MACONHA E 8,1G DE CRACK TRANSPORTADOS EM ÔNIBUS. MINORANTE DO TRÁFICO PRIVILEGIADO NEGADA POR SUPOSTA INTEGRAÇÃO A FACÇÃO CRIMINOSA. ÚNICO SUPORTE EM DECLARAÇÃO DO RÉU NA FASE POLICIAL. REVALORAÇÃO DE PREMISSA INCONTROVERSA QUE AFASTA A SÚMULA N. 7/STJ. ELEMENTO INFORMATIVO NÃO REPETIDO EM JUÍZO NEM CORROBORADO. VIOLAÇÃO DO ART. 155 DO CPP. INQUÉRITOS EM CURSO INIDÔNEOS NOS TERMOS DO TEMA N. 1.139/STJ. QUANTIDADE APREENDIDA QUE APENAS MODULA A FRAÇÃO. REDUÇÃO DE 1/2. REGIME ABERTO E PENA SUBSTITUÍDA. REMESSA AO MINISTÉRIO PÚBLICO PARA EXAME DO ANPP. PARCIAL PROVIMENTO.
-  > I. Caso em exame
-  > 1. Agravo em recurso especial interposto pelo réu contra decisão que inadmitiu o recurso especial pela Súmula n. 7/STJ. O recurso especial impugna acórdão que manteve a condenação por tráfico de drogas, em razão do transporte de 1.386 g de maconha e 8,1 g de crack em micro-ônibus intermunicipal, à pena de 5 (cinco) anos de reclusão, em regime semiaberto, e 500 (quinhentos) dias-multa. As instâncias ordinárias negaram a minorante do art. 33, § 4º, da Lei n. 11.343/2006 com base na declaração do réu, no interrogatório policial, de que integraria facção criminosa.
-  > II. Questão em discussão
-  > 2. Há quatro questões em discussão: (i) saber se o recurso especial é tempestivo e se a pretensão esbarra na Súmula n. 7/STJ; (ii) saber se a declaração extrajudicial do réu, não repetida em juízo nem corroborada na instrução, basta para afastar a minorante do tráfico privilegiado; (iii) definir a fração de redução, o regime inicial e a substituição da pena; e (iv) saber se cabe a remessa dos autos ao Ministério Público para exame do acordo de não persecução penal.
-  > III. Razões de decidir
-  > 3. O recurso especial é tempestivo. A vista eletrônica à Defensoria Pública foi enviada em 6/3/2026, e a intimação tácita ocorreu em 16/3/2026. O prazo de 30 dias corridos encerrou-se em 15/4/2026, e o recurso foi interposto em 14/4/2026.
-  > 4. A controvérsia dispensa o reexame de provas. As instâncias ordinárias assentaram que o único elemento contrário à minorante foi a declaração do réu na fase policial, e a pretensão recursal consiste na revaloração jurídica dessa premissa incontroversa.
-  > 5. O art. 155 do CPP impede que a decisão se funde exclusivamente nos elementos informativos da investigação, admitidos apenas quando repetidos em juízo ou corroborados na instrução. A integração em organização criminosa exige prova de envolvimento estável e permanente com o grupo. No caso, a declaração não foi confirmada em juízo nem amparada por outra prova.
-  > 6. Inquéritos e ações penais em curso não impedem a aplicação da minorante (Tema n. 1.139/STJ). A quantidade e a natureza da droga, por si sós, não a afastam e podem apenas modular a fração, se não valoradas na primeira fase. O réu é primário e sem antecedentes, e a pena-base foi fixada no mínimo legal. A quantidade de 1.386 g de maconha e a maior nocividade do crack justificam a redução de 1/2.
-  > 7. A pena fica redimensionada para 2 (dois) anos e 6 (seis) meses de reclusão e 250 (duzentos e cinquenta) dias-multa. Fixa-se o regime aberto (art. 33, § 2º, "c", do CP), e a pena privativa de liberdade é substituída por duas penas restritivas de direitos (art. 44 do CP). O tráfico privilegiado não se considera hediondo ou equiparado (art. 112, § 5º, da LEP).
-  > 8. Com a minorante, a pena mínima cominada torna-se inferior a 4 anos. O pedido de acordo de não persecução penal não está precluso, porque o requisito objetivo somente se configurou nesta instância, e cabe a remessa dos autos ao Ministério Público para o seu exame (art. 28-A do CPP).
-  > IV. Dispositivo
-  > 9. Agravo conhecido para dar parcial provimento ao recurso especial.
-  > (AREsp n. 3.339.193/MS, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
-
-## 49. AgRg no AREsp nº 3151025 / RO (STJ)
-- Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Apropriação indébita · Confissão espontânea · Dosimetria
-- Resumo: A confissão parcial ou qualificada incide como atenuante (art. 65, III, d, do CP; Tema 1.194/STJ) e, em fato anterior à modulação do tema, compensa-se integralmente com a reincidência; pena redimensionada, mantida a conduta social negativa.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3151025.pdf
-- Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL. APROPRIAÇÃO INDÉBITA MAJORADA. ATENUANTE DA CONFISSÃO ESPONTÂNEA. TEMA 1.194/STJ COM MODULAÇÃO. COMPENSAÇÃO INTEGRAL COM REINCIDÊNCIA. REDIMENSIONAMENTO DA PENA. AGRAVO PARCIALMENTE PROVIDO.
-  > I. CASO EM ExAME
-  > 1. Agravo regimental interposto contra decisão que, ao conhecer do agravo em recurso especial, deixou de conhecer do recurso especial, em razão da incidência da Súmula n. 7/STJ, da ausência de prequestionamento de pontos específicos e da deficiência na demonstração de dissídio jurisprudencial.
-  > 2. Fato relevante. Condenação por apropriação indébita majorada (art. 168, § 1º, III, do Código Penal), com pena-base exasperada por vetores do art. 59 do Código Penal e reconhecimento da reincidência, tendo o Tribunal de origem afastado a atenuante da confissão parcial sob fundamento jurídico.
-  > 3. Pedido principal. Pretensão de afastar o óbice da Súmula n. 7/STJ quanto ao capítulo da confissão, reconhecer a atenuante do art. 65, III, d, do Código Penal à luz do Tema n. 1.194/STJ (com modulação), compensá-la integralmente com a reincidência (Tema n. 585/STJ) e redimensionar a pena; subsidiariamente, requer habeas corpus de ofício para igual resultado ou para afastar a valoração negativa de personalidade e conduta social (Tema n. 1.077/STJ).
-  > II. QUESTÃO EM DISCUSSÃO
-  > 4. A questão em discussão consiste em saber se a atenuante da confissão espontânea (art. 65, III, d, do Código Penal) incide quando a confissão é parcial e acompanhada de justificativas defensivas, independentemente de sua utilização na formação do convencimento, conforme o Tema n. 1.194/ STJ.
-  > 5. A questão em discussão consiste em saber se a modulação de efeitos do Tema n. 1.194/STJ impede a aplicação de restrição de proporcionalidade para fatos anteriores à sua publicação, autorizando, na hipótese, a compensação integral da atenuante da confissão com a agravante da reincidência, nos termos do entendimento jurisprudencial mais benéfico (Tema n. 585/STJ).
-  > 6. A questão em discussão consiste em saber se a valoração negativa da conduta social encontra-se apoiada em elementos concretos extrapenais, autônomos, idôneos para exasperar a pena-base, e se seu reexame é inviável na via especial pela Súmula n. 7/STJ, à luz do Tema n. 1.077/STJ.
-  > 7. A questão em discussão consiste em saber se o dissídio jurisprudencial foi adequadamente demonstrado mediante cotejo analítico, nos termos do art. 1.029, § 1º, do Código de Processo Civil e do art. 255, § 1º, do RISTJ, e se há prequestionamento suficiente das alegadas violações ao art. 59 do Código Penal. III. RAzõES DE DECIDIR
-  > 8. A atenuante da confissão espontânea incide quando há admissão, ainda que parcial ou qualificada, da prática dos fatos, independentemente de ter sido utilizada na formação do convencimento, conforme o Tema n. 1.194/STJ; ao negar a atenuante por razões exclusivamente jurídicas, tendo reconhecido a admissão de uso de valores, o acórdão recorrido violou o art. 65, III, d, do Código Penal.
-  > 9. A modulação de efeitos do Tema n. 1.194/ STJ impede a retroatividade de efeitos prejudiciais aos réus; como os fatos ocorreram em 2022, preserva-se o entendimento jurisprudencial mais benéfico, admitindo-se a compensação integral entre a confissão espontânea e a reincidência (Tema n. 585/STJ), ausente multirreincidência e sem bis in idem.
-  > 10. Redimensionada a pena, as sanções na segunda fase estabilizam-se em 1 ano e 10 meses de reclusão e 18 dias-multa, mantidas na pena provisória em razão da compensação integral entre atenuante e agravante; diante da continuidade delitiva (Súmula n. 659/STJ), eleva-se em 1/5, fixando-se a pena definitiva em 2 anos, 2 meses e 12 dias de reclusão e 21 dias-multa, mantido o regime inicial semiaberto (art. 33, § 3º, do Código Penal).
-  > 11. A valoração negativa da conduta social foi lastreada em elementos concretos extrapenais relativos ao comportamento do agente nas relações profissionais e comerciais, autônomos e não confundidos com condenações pretéritas; seu afastamento demandaria revolvimento fático-probatório, inviável em recurso especial (Súmula n. 7/STJ), e a orientação do Tema n. 1.077/STJ veda o uso de condenações anteriores para desabonar personalidade ou conduta social.
-  > 12. O dissídio jurisprudencial não foi demonstrado por cotejo analítico, nos termos do art. 1.029, § 1º, do Código de Processo Civil e do art. 255, § 1º, do RISTJ, e a ausência de prequestionamento impede o conhecimento de alegada violação ao art. 59 do Código Penal quanto a vetores não debatidos na instância ordinária.
-  > IV. DISPOSITIVO E TESE
-  > 6. Resultado do Julgamento: Agravo regimental parcialmente provido para conhecer parcialmente do recurso especial e, nessa extensão, dar-lhe parcial provimento, reconhecendo a atenuante da confissão espontânea (art. 65, III, d, do Código Penal), com compensação integral com a agravante da reincidência, redimensionando a pena para 2 anos, 2 meses e 12 dias de reclusão e 21 dias-multa, mantidos o regime inicial semiaberto e os demais fundamentos.
-  > Tese de julgamento:
-  > 1. A confissão espontânea, ainda que parcial ou qualificada e não utilizada na formação do convencimento, incide como atenuante do art. 65, III, d, do Código Penal, conforme o Tema n. 1.194/STJ.
-  > 2. Os efeitos prejudiciais do Tema n. 1.194/STJ não retroagem, permitindo, para fatos anteriores à sua publicação, a ultratividade do entendimento mais benéfico de compensação integral entre a atenuante da confissão e a agravante da reincidência.
-  > 3. A valoração negativa da conduta social pode ser mantida quando fundada em elementos concretos extrapenais, sendo inviável seu reexame em recurso especial pela Súmula n. 7/STJ, vedado o uso de condenações anteriores para desabonar personalidade ou conduta social (Tema n. 1.077/STJ).
-  > 4. O dissídio jurisprudencial exige cotejo analítico com identidade fática e jurídica, nos termos do art. 1.029, § 1º, do Código de Processo Civil e do art. 255, § 1º, do RISTJ.
-  > (AgRg no AREsp n. 3.151.025/RO, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
-
-## 50. REsp nº 2251469 / MG (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio · Armas de fogo (Estatuto do Desarmamento)
-- Resumo: A entrada domiciliar sem mandado para apurar suposto descumprimento de medida protetiva, crime instantâneo, exige fundadas razões de crime permanente no local, e a fuga do acusado para fora do imóvel não basta; provas ilícitas e absolvição, por habeas corpus de ofício (art. 386, VII, do CPP).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2251469.pdf
-- Ementa oficial:
-  > PENAL E PROCESSUAL PENAL. RECURSO ESPECIAL. TRÁFICO DE DROGAS E POSSE IRREGULAR DE MUNIÇÃO DE USO PERMITIDO. VIOLAÇÃO DO ART. 619 DO CPP. ALEGAÇÃO GENÉRICA DE OMISSÃO E CONTRADIÇÃO. DEFICIÊNCIA DE FUNDAMENTAÇÃO. SÚMULA 284/STF, POR ANALOGIA. QUEBRA DE CADEIA DE CUSTÓDIA (ART. 158-A DO CPP). ELEMENTO NÃO JUNTADO AOS AUTOS. AUSÊNCIA DE PREJUÍZO. NULIDADE A QUE A PRÓPRIA DEFESA CONCORREU. ART. 565 DO CPP. VIOLAÇÃO DO ART. 564, IV, DO CPP. AUSÊNCIA DE INDICAÇÃO DAS FORMALIDADES SUPRIMIDAS. SÚMULA 284/STF. BUSCA DOMICILIAR SEM MANDADO. FUNDAMENTO CONSTITUCIONAL AUTÔNOMO NÃO IMPUGNADO POR RECURSO EXTRAORDINÁRIO. SÚMULA 126/STJ. CONCESSÃO DE HABEAS CORPUS DE OFÍCIO. DILIGÊNCIA DESTINADA À APURAÇÃO DE CRIME INSTANTÂNEO. AUSÊNCIA DE FUNDADAS RAZÕES PARA O INGRESSO DOMICILIAR. ILICITUDE DA PROVA. ABSOLVIÇÃO. PARECER ACOLHIDO.
-  > 1. A alegação de violação do art. 619 do CPP, quando deduzida de forma genérica, sem a individualização dos pontos do julgado reputados omissos ou contraditórios, não supre o ônus de demonstração específica do vício, atraindo, por analogia, o óbice da Súmula 284/STF.
-  > 2. Não se verifica quebra da cadeia de custódia (art. 158-A do CPP) quanto a elemento que nem sequer ingressou formalmente nos autos do inquérito ou da ação penal, sobretudo quando a própria defesa, podendo requerer sua juntada, absteve-se de fazê-lo, incidindo, nessa hipótese, a vedação do art. 565 do CPP.
-  > 3. A indicação de violação do art. 564, IV, do CPP, desacompanhada de dispositivo que versa sobre a formalidade essencial tida como suprimida, configura fundamentação deficiente, atraindo o óbice da Súmula 284/STF.
-  > 4. Tendo a Corte de origem decidido a controvérsia sobre a licitude da busca domiciliar com fundamento constitucional autônomo (art. 144, § 5º, da CF) não impugnado mediante recurso extraordinário, incide o óbice da Súmula 126/STJ.
-  > 5. Constatada flagrante ilegalidade, impõe-se a concessão de habeas corpus de ofício para reconhecer a ilicitude da prova obtida em busca domiciliar (sem mandado) quando a diligência policial, destinada exclusivamente à apuração de suposto descumprimento de medidas protetivas — delito de natureza instantânea —, não é precedida de elementos objetivos indicativos da prática de crime permanente no local da busca. Conclusão que se harmoniza com o parecer ministerial.
-  > 6. Recurso especial parcialmente conhecido e, nessa extensão, improvido; habeas corpus concedido de ofício, para reconhecer a ilicitude das provas obtidas mediante ingresso domiciliar sem mandado judicial e absolver o recorrente, nos termos do art. 386, VII, do CPP.
-  > (REsp n. 2.251.469/MG, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)

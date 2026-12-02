@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 20 de 100 (decisões 191 a 200)
+# Acervo de Jurisprudência — Cury Advogados — parte 20 de 101 (decisões 191 a 200)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 884 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 893 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,19 +8,69 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 191. AREsp nº 3388565 / CE (STJ)
+## 191. HC nº 1146629 / RJ (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Extorsão · Associação criminosa · Execução penal
+- Resumo: Gravidade abstrata e longa pena não bastam para cassar progressão ao aberto ou livramento condicional; ordem de ofício restabeleceu ambos os benefícios.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1146629.pdf
+
+## 192. AREsp nº 3047366 / MG (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Receptação · Adulteração de sinal identificador de veículo · Dosimetria
+- Resumo: Em apelação exclusiva da defesa, o tribunal não pode elevar a multa do tráfico, ainda que reduza a reclusão (art. 617 do CPP); agravo não conhecido, ordem de ofício só para restabelecer 689 dias-multa, mantida a pena de 14 anos em regime fechado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3047366.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. TRÁFICO DE DROGAS, ASSOCIAÇÃO PARA O TRÁFICO, RECEPTAÇÃO E ADULTERAÇÃO DE SINAL IDENTIFICADOR DE VEÍCULO AUTOMOTOR. SÍTIO DO CASAL UTILIZADO COMO LABORATÓRIO CLANDESTINO. APREENSÃO DE MAIS DE 1,8KG DE ENTORPECENTES. ÓBICE DA SÚMULA N. 7/STJ IMPUGNADO DE FORMA GENÉRICA. ALEGAÇÃO DE MERA REVALORAÇÃO SEM INDICAÇÃO DE PREMISSAS FÁTICAS INCONTROVERSAS. INCIDÊNCIA DA SÚMULA N. 182/STJ. PETIÇÃO AVULSA DE AGRAVANTE ESTRANGEIRA. ARGUIDA NULIDADE POR AUSÊNCIA DE NOTIFICAÇÃO CONSULAR. MATÉRIA INÉDITA NAS INSTÂNCIAS ORDINÁRIAS E NO RECURSO ESPECIAL. PEDIDO DA INTERESSADA EXIGIDO PELO ART. 36 DA CONVENÇÃO DE VIENA SOBRE RELAÇÕES CONSULARES. PREJUÍZO NÃO DEMONSTRADO. APELAÇÃO EXCLUSIVA DA DEFESA. SANÇÃO PECUNIÁRIA DO TRÁFICO ELEVADA DE 689 PARA 700 DIAS-MULTA. REFORMATIO IN PEJUS VEDADA PELO ART. 617 DO CPP. NÃO CONHECIMENTO. ORDEM CONCEDIDA DE OFÍCIO.
+  > I. Caso em exame
+  > 1. Agravo em recurso especial interposto pelos réus contra decisão que inadmitiu o recurso especial pela incidência da Súmula n. 7/STJ. Os agravantes, casal que mantinha laboratório de preparo de drogas em sítio no Município de Coração de Jesus/MG, foram condenados pelos crimes de tráfico de drogas, associação para o tráfico, receptação e adulteração de sinal identificador de veículo automotor. A sentença fixou a pena de cada um em 16 (dezesseis) anos, 7 (sete) meses e 15 (quinze) dias de reclusão e 1.496 (mil quatrocentos e noventa e seis) dias-multa. Em apelação exclusiva da defesa, o Tribunal de origem redimensionou-a para 14 (quatorze) anos de reclusão e 1.420 (mil quatrocentos e vinte) dias-multa.
+  > 2. Depois da interposição do agravo, a agravante, de nacionalidade tcheca, requereu a declaração de nulidade do processo por ausência de notificação consular e a expedição de alvará de soltura.
+  > II. Questão em discussão
+  > 3. A questão em discussão consiste em saber se (i) o agravo impugnou especificamente o fundamento da decisão de inadmissão; (ii) a ausência de notificação consular, alegada em petição avulsa, acarreta a nulidade do processo; e (iii) há ilegalidade flagrante que autorize a concessão de habeas corpus de ofício.
+  > III. Razões de decidir
+  > 4. Não se conhece do agravo que deixa de impugnar especificamente todos os fundamentos da decisão de inadmissão (art. 932, III, do CPC; art. 253, parágrafo único, I, do RISTJ; Súmula n. 182/STJ). A impugnação da Súmula n. 7/STJ exige a demonstração, tese a tese, de que a solução prescinde do reexame de provas, com a indicação das premissas fáticas incontroversas do acórdão recorrido.
+  > 5. O agravo limitou-se a afirmar que as teses do recurso especial seriam jurídicas e buscariam apenas o enquadramento jurídico dos fatos, sem relacionar esse argumento a nenhuma premissa fática do acórdão recorrido.
+  > 6. A nulidade por ausência de notificação consular não foi suscitada nas instâncias ordinárias nem no recurso especial, e o prequestionamento é exigido mesmo nas matérias de ordem pública. Tampouco há ilegalidade flagrante. O art. 36, 1, "b", da Convenção de Viena sobre Relações Consulares condiciona a comunicação à repartição consular ao pedido do interessado, que não consta dos autos. A agravante esteve assistida por advogado e por intérprete, sem demonstração de prejuízo (art. 563 do CPP).
+  > 7. Em apelação exclusiva da defesa, o Tribunal de origem reduziu a pena privativa de liberdade do crime de tráfico de drogas, mas elevou a multa desse crime de 689 (seiscentos e oitenta e nove) para 700 (setecentos) dias-multa. O agravamento viola o art. 617 do CPP e não se compensa com a redução da multa de outro crime, pois, no concurso material, as penas de cada delito são aplicadas isoladamente.
+  > IV. Dispositivo
+  > 8. Agravo em recurso especial não conhecido. Ordem concedida de ofício. Pedido de declaração de nulidade e de expedição de alvará de soltura indeferido.
+  > (AREsp n. 3.047.366/MG, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
+
+## 193. AREsp nº 2598964 / RS (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Dosimetria
+- Resumo: Anulada a sentença em recurso exclusivo da defesa e transitada em julgado para a acusação, o novo julgamento não pode dar peso maior ao mesmo fato em cada fase da dosimetria (art. 617 do CPP); pena-base reduzida, mantida a condenação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2598964.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. ATENTADO VIOLENTO AO PUDOR TENTADO. VÍTIMA COLOCADA À FORÇA EM VEÍCULO E SEGURADA PELO CORRÉU. ARGUIDA ILEGITIMIDADE DO MINISTÉRIO PÚBLICO. VIOLÊNCIA REAL. AÇÃO PENAL PÚBLICA INCONDICIONADA NOS TERMOS DA SÚMULA N. 608/STF. HIPOSSUFICIÊNCIA DA OFENDIDA AFERIDA PELAS PROVAS. SUPOSTA OMISSÃO QUANTO A PRECEDENTES NÃO VINCULANTES. PEDIDO DE DESCLASSIFICAÇÃO PARA IMPORTUNAÇÃO SEXUAL. TIPO SUBSIDIÁRIO DO ART. 215-A DO CP INAPLICÁVEL AO ATO LIBIDINOSO MEDIANTE CONSTRANGIMENTO FÍSICO. CONCURSO DE AGENTES COMO CIRCUNSTÂNCIA JUDICIAL NEGATIVA. FUNDAMENTO CONCRETO. SENTENÇA ANULADA EM RECURSO EXCLUSIVO DA DEFESA. PENA-BASE ELEVADA NO NOVO JULGAMENTO PELO MESMO FATO. REFORMATIO IN PEJUS INDIRETA CONFIGURADA. PARCIAL PROVIMENTO.
+  > I. Caso em exame
+  > 1. Agravo em recurso especial interposto pelo réu contra decisão que inadmitiu o recurso especial fundado no art. 105, III, "a", da Constituição Federal. O agravante foi condenado como incurso no art. 214 do Código Penal, na redação anterior à Lei n. 12.015/2009, c/c o art. 14, II, do mesmo Código, porque, em 9/7/2005, com o corréu, forçou a vítima a ingressar em seu veículo e, enquanto o comparsa a segurava, passou-lhe as mãos por todo o corpo e tentou despi-la, ação que somente cessou com a chegada da polícia.
+  > 2. A primeira sentença, que o condenara pelo crime consumado à pena de 6 (seis) anos e 6 (seis) meses de reclusão, com a pena-base elevada em 6 (seis) meses pelo concurso de agentes, foi anulada no julgamento de apelação exclusiva da defesa e transitou em julgado para a acusação. A nova sentença fixou a pena de 2 (dois) anos e 4 (quatro) meses de reclusão, a partir do mínimo legal equivocado de 2 (dois) anos, e o Tribunal de origem, ao prover a apelação do Ministério Público, fixou a pena-base em 8 (oito) anos pelo concurso de agentes e a pena definitiva em 5 (cinco) anos e 4 (quatro) meses de reclusão, em regime semiaberto.
+  > II. Questão em discussão
+  > 3. A questão em discussão consiste em saber se (i) o Ministério Público tinha legitimidade para a ação penal; (ii) o acórdão deixou de enfrentar precedentes invocados pela defesa e se a conduta deve ser desclassificada para o crime do art. 215-A do Código Penal; (iii) o concurso de agentes autoriza a valoração negativa da culpabilidade; e (iv) o novo julgamento podia fixar a pena-base acima daquela estabelecida na sentença anulada em recurso exclusivo da defesa.
+  > III. Razões de decidir
+  > 4. A violência real empregada contra a vítima, fixada pelas instâncias ordinárias, torna pública incondicionada a ação penal por atentado violento ao pudor praticado antes da Lei n. 12.015/2009 (Súmula n. 608/STF), o que basta para afirmar a legitimidade do Ministério Público. Ademais, a hipossuficiência da ofendida foi aferida a partir de elementos concretos, e sua revisão exigiria o reexame de provas (Súmula n. 7/STJ).
+  > 5. O Tribunal de origem afastou a desclassificação de forma fundamentada no julgamento dos embargos de declaração, e o dever de demonstrar distinção ou superação alcança somente os precedentes vinculantes. Os julgados invocados pela defesa, ademais, tratam de ato libidinoso praticado sem violência ou grave ameaça.
+  > 6. O crime de importunação sexual é subsidiário e pressupõe ato libidinoso sem violência ou grave ameaça. Colocada a vítima à força no veículo e segurada pelo corréu enquanto o agravante a tocava, a conduta não se amolda ao art. 215-A do Código Penal.
+  > 7. A atuação conjunta, em que o corréu imobilizava a vítima enquanto o agravante praticava os atos libidinosos, é dado concreto que eleva a reprovação da conduta e autoriza a valoração negativa da culpabilidade.
+  > 8. Anulada a sentença em recurso exclusivo da defesa e transitada em julgado para a acusação, a pena nela fixada limita o novo julgamento em cada fase da dosimetria, ainda que a pena final resulte inferior, e o recurso do Ministério Público contra a nova sentença não supera esse limite. O deslocamento do concurso de agentes das circunstâncias do crime para a culpabilidade não agrava a situação do réu, nos termos do Tema n. 1.214/STJ, mas o aumento de 2 (dois) anos atribuído ao mesmo fato excede os 6 (seis) meses da sentença anulada. Pena-base reduzida para 6 (seis) anos e 6 (seis) meses e pena definitiva, com a fração de 1/3 da tentativa, redimensionada para 4 (quatro) anos e 4 (quatro) meses de reclusão, mantido o regime semiaberto. Ficam prejudicadas as teses de reformatio in pejus direta e de desproporção do aumento.
+  > 9. Para a pena redimensionada, o prazo prescricional é de 12 (doze) anos (art. 109, III, do Código Penal). Entre o recebimento da denúncia e a publicação da sentença, descontada a suspensão do art. 366 do Código de Processo Penal, decorreram 11 (onze) anos, 6 (seis) meses e 21 (vinte e um) dias, e o acórdão condenatório interrompeu o prazo, sem que tenha havido prescrição.
+  > IV. Dispositivo
+  > 10. Agravo conhecido para dar parcial provimento ao recurso especial.
+  > (AREsp n. 2.598.964/RS, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
+
+## 194. AREsp nº 3388565 / CE (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Roubo · Reconhecimento de pessoa
 - Resumo: Reconhecimento realizado em desconformidade com o art. 226 do CPP, sem prova independente de autoria, não sustenta condenação; réu absolvido, com extensão ao corréu.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3388565.pdf
 
-## 192. AREsp nº 3228331 / MG (STJ)
+## 195. AREsp nº 3228331 / MG (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
 - Resumo: Condenação do júri apoiada só em testemunhos indiretos ("ouvir dizer") e em relatórios do inquérito, sem prova judicializada de autoria, não se sustenta; processo anulado desde a pronúncia e réu despronunciado (arts. 155 e 414 do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3228331.pdf
 
-## 193. AgRg no AgRg no AREsp nº 3035331 / AL (STJ)
+## 196. AgRg no AgRg no AREsp nº 3035331 / AL (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Testemunho indireto
 - Resumo: Depoimento de policial que só repete o que populares não ouvidos em juízo lhe disseram é testemunho indireto e não sustenta condenação (art. 155 do CPP), e a apreensão da arma no local indicado prova só a materialidade; agravo do MP desprovido, mantida a absolvição.
@@ -41,7 +91,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 8. Agravo regimental desprovido.
   > (AgRg no AgRg no AREsp n. 3.035.331/AL, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
 
-## 194. AgRg no AREsp nº 3043517 / GO (STJ)
+## 197. AgRg no AREsp nº 3043517 / GO (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Estupro de vulnerável · Prescrição
 - Resumo: Citação por edital ordenada de plano, sem diligências para localizar o réu, é nula, e a suspensão do prazo prescricional (art. 366 do CPP) nela apoiada perde a base legal, sem convalidação pelo comparecimento posterior; agravo do MP desprovido, mantida a prescrição.
@@ -63,7 +113,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 9. Agravo regimental desprovido.
   > (AgRg no AREsp n. 3.043.517/GO, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
 
-## 195. AREsp nº 2572087 / MS (STJ)
+## 198. AREsp nº 2572087 / MS (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Tráfico de drogas · Associação para o tráfico · Quebra de sigilo
 - Resumo: Decisões que autorizam e prorrogam interceptações apenas mencionando ofício policial, relatório de inteligência e parecer do MP, sem reproduzir, ratificar ou motivar, são nulas (art. 5º da Lei 9.296/1996), e a nulidade alcança corréus na mesma situação (art. 580 do CPP); agravos não conhecidos, ordem concedida de ofício e prova desentranhada, cabendo ao juízo verificar se subsiste base para a ação penal.
@@ -86,7 +136,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 10. Agravos em recurso especial não conhecidos. Ordem concedida de ofício em favor de PETERSON e JOSSEMAR.
   > (AREsp n. 2.572.087/MS, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
 
-## 196. AREsp nº 3189539 / MG (STJ)
+## 199. AREsp nº 3189539 / MG (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Estupro de vulnerável
 - Resumo: Reclusão imposta a crime punido com detenção (art. 243 do ECA) é erro material patente, corrigível de ofício mesmo com o agravo não conhecido; espécie da pena retificada, sem alterar a quantidade nem o regime fechado, e ordem estendida aos corréus (art. 580 do CPP).
@@ -108,7 +158,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 9. Agravo em recurso especial não conhecido. Ordem concedida de ofício.
   > (AREsp n. 3.189.539/MG, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
 
-## 197. AREsp nº 3183852 / PI (STJ)
+## 200. AREsp nº 3183852 / PI (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Estupro de vulnerável · Dosimetria
 - Resumo: Aplicar em apelação exclusiva da defesa agravante que a sentença não aplicara configura reformatio in pejus (art. 617 do CPP); ordem de ofício concedida e recurso do MP desprovido.
@@ -128,29 +178,3 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > IV. Dispositivo
   > 8. Agravo de J. J. DA S. não conhecido. Ordem concedida de ofício para afastar a agravante do art. 61, II, "f", do Código Penal. Agravo do Ministério Público do Estado do Piauí conhecido para negar provimento ao recurso especial.
   > (AREsp n. 3.183.852/PI, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
-
-## 198. AgRg no REsp nº 2224718 / CE (STJ)
-- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Crimes contra a dignidade sexual · Revisão criminal · Dosimetria
-- Resumo: Afastada circunstância judicial negativa em revisão criminal, a pena-base deve ser reduzida proporcionalmente (Tema 1.214/STJ e art. 617 do CPP); agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2224718.pdf
-- Ementa oficial:
-  > PROCESSO PENAL. AGRAVO REGIMENTAL DO MINISTÉRIO PÚBLICO NO RECURSO ESPECIAL. REVISÃO CRIMINAL PARCIALMENTE ACOLHIDA PARA REDUZIR A PENA. DOSIMETRIA. ADEQUAÇÃO AO TEMA 1.214/STJ. DECOTE DE CIRCUNSTÂNCIAS JUDICIAIS. REDUÇÃO PROPORCIONAL DA PENA-BASE OBRIGATÓRIA. REFORÇO QUALITATIVO DE FUNDAMENTAÇÃO. INEXISTÊNCIA DE RETROATIVIDADE INDEVIDA. CRITÉRIO DE RECÁLCULO SEM REEXAME DE PROVAS. ADMISSIBILIDADE. AGRAVO REGIMENTAL NÃO PROVIDO.
-  > 1. É aplicável à revisão criminal, ação de iniciativa exclusiva da defesa, a tese firmada no Tema 1.214/STJ, segundo a qual é obrigatória a redução proporcional da pena-base quando o Tribunal, em recurso exclusivo defensivo, afasta circunstância judicial negativa (REsp n. 2.058.970/MG, relator Ministro Sebastião Reis Júnior, Terceira Seção, DJe de 12/9/2024; AgRg no HC n. 1.033.626/PE, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, DJEN de 12/11/2025).
-  > 2. Não há falar em reforço qualitativo de fundamentação para manter inalterada a pena-base quando o Tribunal de Justiça local promoveu o efetivo decote de circunstâncias judiciais negativas e manteve inalterada a pena-base. Nessa hipótese, impõe-se a redução proporcional, sob pena de violação ao art. 617 do CPP.
-  > 3. Não se cuida de retroatividade de precedente para desfazer coisa julgada, mas de aplicação de entendimento jurisprudencial uniforme em recurso especial conhecido e parcialmente provido, já sufragado anteriormente pela Terceira Seção; ademais, o acórdão recorrido estava pendente de julgamento nesta instância.
-  > 4. O recálculo da reprimenda, a partir do quantum de aumento anteriormente atribuído por cada vetor remanescente constitui adequação jurídica às premissas fáticas já assentadas, sem necessidade de revolvimento probatório. Precedentes.
-  > 5. Agravo regimental não provido.
-  > (AgRg no REsp n. 2.224.718/CE, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
-
-## 199. REsp nº 2259547 / SC (STJ)
-- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia
-- Resumo: Acórdão que mantém pronúncia e qualificadoras com premissas fáticas estranhas aos autos (coautor "Felipe", arma branca, laudo cadavérico) é nulo por falta de fundamentação (arts. 93, IX, da CF e 413, § 1º, do CPP); recurso provido para novo julgamento do RESE, sem anular a pronúncia.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2259547.pdf
-
-## 200. REsp nº 1883592 / SC (STJ)
-- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Abuso de autoridade e tortura · Lesão corporal grave · Armas de fogo (Estatuto do Desarmamento) · Confissão espontânea · Prescrição · Dosimetria
-- Resumo: A confissão qualificada atenua a pena e, em fatos anteriores à modulação do Tema 1.194/STJ, compensa-se integralmente com o motivo fútil (art. 65, III, "d", do CP); declarada de ofício a prescrição de quatro delitos e reduzida a pena do disparo de arma para 3 anos, em regime aberto, mantidas a condenação e a perda do cargo.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-1883592.pdf

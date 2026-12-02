@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 98 de 100 (decisões 971 a 980)
+# Acervo de Jurisprudência — Cury Advogados — parte 98 de 101 (decisões 971 a 980)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 884 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 893 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,7 +8,97 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 971. Súmula nº 191 (STJ)
+## 971. Súmula nº 269 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 22/05/2002. Publicado em 29/05/2002.
+- Crime / Tema: Dosimetria
+- Resumo: Reincidente com pena de até 4 anos e circunstâncias judiciais favoráveis pode começar no semiaberto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-269.pdf
+- Ementa oficial:
+  > É admissível a adoção do regime prisional semi-aberto aos reincidentes condenados a pena igual ou inferior a quatro anos se favoráveis as circunstâncias judiciais.
+  > (Súmula n. 269, Terceira Seção, julgado em 22/5/2002, DJ de 29/5/2002.)
+
+## 972. Súmula nº 243 (STJ)
+- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
+- Súmula aprovada pela Corte Especial em 11/12/2000. Publicado em 05/02/2001.
+- Crime / Tema: Suspensão condicional do processo · Continuidade delitiva
+- Resumo: Sursis processual não cabe em concurso material, formal ou continuidade se a pena mínima, somada ou aumentada, passar de 1 ano.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-243.pdf
+- Ementa oficial:
+  > O benefício da suspensão do processo não é aplicável em relação às infrações penais cometidas em concurso material, concurso formal ou continuidade delitiva, quando a pena mínima cominada, seja pelo somatório, seja pela incidência da majorante, ultrapassar o limite de um (01) ano.
+  > (Súmula n. 243, Corte Especial, julgado em 11/12/2000, DJ de 5/2/2001.)
+
+## 973. Súmula nº 241 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 23/08/2000. Publicado em 15/09/2000.
+- Crime / Tema: Dosimetria
+- Resumo: A reincidência não pode ser agravante e, ao mesmo tempo, circunstância judicial (bis in idem).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-241.pdf
+- Ementa oficial:
+  > A reincidência penal não pode ser considerada como circunstância agravante e, simultaneamente, como circunstância judicial.
+  > (Súmula n. 241, Terceira Seção, julgado em 23/8/2000, DJ de 15/9/2000.)
+
+## 974. Súmula nº 234 (STJ)
+- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
+- Súmula aprovada pela Terceira Seção em 13/12/1999. Publicado em 07/02/2000.
+- Crime / Tema: Atuação do Ministério Público
+- Resumo: Membro do MP que participou da investigação não fica impedido nem suspeito para denunciar.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-234.pdf
+- Ementa oficial:
+  > A participação de membro do Ministério Público na fase investigatória criminal não acarreta o seu impedimento ou suspeição para o oferecimento da denúncia.
+  > (Súmula n. 234, Terceira Seção, julgado em 13/12/1999, DJ de 7/2/2000.)
+
+## 975. Súmula nº 231 (STJ)
+- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
+- Súmula aprovada pela Terceira Seção em 22/09/1999. Publicado em 15/10/1999.
+- Crime / Tema: Dosimetria
+- Resumo: Atenuante não reduz a pena abaixo do mínimo legal.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-231.pdf
+- Ementa oficial:
+  > A incidência da circunstância atenuante não pode conduzir à redução da pena abaixo do mínimo legal.
+  > (Súmula n. 231, Terceira Seção, julgado em 22/9/1999, DJ de 15/10/1999.)
+
+## 976. Súmula nº 220 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 12/05/1999. Publicado em 19/05/1999.
+- Crime / Tema: Prescrição
+- Resumo: A reincidência não influi no prazo da prescrição da pretensão punitiva.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-220.pdf
+- Ementa oficial:
+  > A reincidência não influi no prazo da prescrição da pretensão punitiva.
+  > (Súmula n. 220, Terceira Seção, julgado em 12/5/1999, DJ de 19/5/1999.)
+
+## 977. Súmula nº 208 (STJ)
+- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
+- Súmula aprovada pela Terceira Seção em 27/05/1998. Publicado em 03/06/1998.
+- Crime / Tema: Crimes contra a Administração Pública · Competência
+- Resumo: Prefeito que desvia verba sujeita a prestação de contas a órgão federal responde na Justiça Federal.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-208.pdf
+- Ementa oficial:
+  > Compete à Justiça Federal processar e julgar prefeito municipal por desvio de verba sujeita a prestação de contas perante órgão federal.
+  > (Súmula n. 208, Terceira Seção, julgado em 27/5/1998, DJ de 3/6/1998.)
+
+## 978. Súmula nº 209 (STJ)
+- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
+- Súmula aprovada pela Terceira Seção em 27/05/1998. Publicado em 03/06/1998.
+- Crime / Tema: Crimes contra a Administração Pública · Competência
+- Resumo: Prefeito que desvia verba já incorporada ao patrimônio municipal responde na Justiça Estadual.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-209.pdf
+- Ementa oficial:
+  > Compete à Justiça Estadual processar e julgar prefeito por desvio de verba transferida e incorporada ao patrimônio municipal.
+  > (Súmula n. 209, Terceira Seção, julgado em 27/5/1998, DJ de 3/6/1998.)
+
+## 979. Súmula nº 200 (STJ)
+- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
+- Súmula aprovada pela Terceira Seção em 22/10/1997. Publicado em 29/10/1997.
+- Crime / Tema: Crimes de falso · Competência
+- Resumo: Uso de passaporte falso: competente o juízo federal do lugar da consumação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-200.pdf
+- Ementa oficial:
+  > O juízo federal competente para processar e julgar acusado de crime de uso de passaporte falso é o do lugar onde o delito se consumou.
+  > (Súmula n. 200, Terceira Seção, julgado em 22/10/1997, DJ de 29/10/1997.)
+
+## 980. Súmula nº 191 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
 - Súmula aprovada pela Terceira Seção em 25/06/1997. Publicado em 01/08/1997.
 - Crime / Tema: Prescrição · Pronúncia · Tribunal do Júri
@@ -17,93 +107,3 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 - Ementa oficial:
   > A pronúncia é causa interruptiva da prescrição, ainda que o Tribunal do Júri venha a desclassificar o crime.
   > (Súmula n. 191, Terceira Seção, julgado em 25/6/1997, DJ de 1/8/1997.)
-
-## 972. Súmula nº 192 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 25/06/1997. Publicado em 01/08/1997.
-- Crime / Tema: Execução penal · Competência
-- Resumo: Condenado pela Justiça Federal, Militar ou Eleitoral em presídio estadual: execução pelo juízo estadual.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-192.pdf
-- Ementa oficial:
-  > Compete ao juízo das execuções penais do Estado a execução das penas impostas a sentenciados pela Justiça Federal, Militar ou Eleitoral, quando recolhidos a estabelecimentos sujeitos a administração estadual.
-  > (Súmula n. 192, Terceira Seção, julgado em 25/6/1997, DJ de 1/8/1997.)
-
-## 973. Súmula nº 171 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 23/10/1996. Publicado em 31/10/1996.
-- Crime / Tema: Dosimetria
-- Resumo: Lei especial com prisão e multa cumulativas: é vedado substituir a prisão por multa.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-171.pdf
-- Ementa oficial:
-  > Cominadas cumulativamente, em lei especial, penas privativa de liberdade e pecuniária, é defeso a substituição da prisão por multa.
-  > (Súmula n. 171, Terceira Seção, julgado em 23/10/1996, DJ de 31/10/1996.)
-
-## 974. Súmula nº 164 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 14/08/1996. Publicado em 23/08/1996.
-- Crime / Tema: Crimes contra a Administração Pública
-- Resumo: Ex-prefeito continua sujeito a processo pelos crimes do art. 1º do DL 201/1967 após o fim do mandato.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-164.pdf
-- Ementa oficial:
-  > O prefeito municipal, após a extinção do mandato, continua sujeito a processo por crime previsto no art. 1. do Dec. Lei n. 201, de 27/02/67.
-  > (Súmula n. 164, Terceira Seção, julgado em 14/8/1996, DJ de 23/8/1996.)
-
-## 975. Súmula nº 165 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 14/08/1996. Publicado em 23/08/1996.
-- Crime / Tema: Competência · Crimes contra a administração da justiça
-- Resumo: Falso testemunho em processo trabalhista é da Justiça Federal.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-165.pdf
-- Ementa oficial:
-  > Compete à Justiça Federal processar e julgar crime de falso testemunho cometido no processo trabalhista.
-  > (Súmula n. 165, Terceira Seção, julgado em 14/8/1996, DJ de 23/8/1996.)
-
-## 976. Súmula nº 151 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 14/02/1996. Publicado em 26/02/1996.
-- Crime / Tema: Contrabando e descaminho · Competência
-- Resumo: Contrabando ou descaminho: competência pela prevenção do juízo federal do lugar da apreensão.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-151.pdf
-- Ementa oficial:
-  > A competência para o processo e julgamento por crime de contrabando ou descaminho define-se pela prevenção do juízo federal do lugar da apreensão dos bens.
-  > (Súmula n. 151, Terceira Seção, julgado em 14/2/1996, DJ de 26/2/1996.)
-
-## 977. Súmula nº 147 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 07/12/1995. Publicado em 18/12/1995.
-- Crime / Tema: Competência
-- Resumo: Crime contra servidor público federal, ligado ao exercício da função, é da Justiça Federal.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-147.pdf
-- Ementa oficial:
-  > Compete à Justiça Federal processar e julgar os crimes praticados contra funcionário público federal, quando relacionados com o exercício da função.
-  > (Súmula n. 147, Terceira Seção, julgado em 7/12/1995, DJ de 18/12/1995.)
-
-## 978. Súmula nº 140 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 18/05/1995. Publicado em 24/05/1995.
-- Crime / Tema: Competência
-- Resumo: Crime com indígena como autor ou vítima é da Justiça Comum Estadual.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-140.pdf
-- Ementa oficial:
-  > Compete à Justiça Comum Estadual processar e julgar crime em que o indígena figure como autor ou vítima.
-  > (Súmula n. 140, Terceira Seção, julgado em 18/5/1995, DJ de 24/5/1995.)
-
-## 979. Súmula nº 122 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 01/12/1994. Publicado em 07/12/1994.
-- Crime / Tema: Competência
-- Resumo: Crimes conexos federal e estadual são julgados juntos pela Justiça Federal (não se aplica o art. 78, II, a, do CPP).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-122.pdf
-- Ementa oficial:
-  > Compete à Justiça Federal o processo e julgamento unificado dos crimes conexos de competência federal e estadual, não se aplicando a regra do art. 78, II, "a", do Código de Processo Penal.
-  > (Súmula n. 122, Terceira Seção, julgado em 1/12/1994, DJ de 7/12/1994.)
-
-## 980. Súmula nº 107 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 16/06/1994. Publicado em 22/06/1994.
-- Crime / Tema: Estelionato · Competência
-- Resumo: Estelionato com guias previdenciárias falsificadas, sem lesão à autarquia federal, é da Justiça Estadual.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-107.pdf
-- Ementa oficial:
-  > Compete à Justiça Comum Estadual processar e julgar crime de estelionato praticado mediante falsificação das guias de recolhimento das contribuições previdenciárias, quando não ocorrente lesão a autarquia federal.
-  > (Súmula n. 107, Terceira Seção, julgado em 16/6/1994, DJ de 22/6/1994.)

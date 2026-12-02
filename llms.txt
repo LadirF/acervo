@@ -12,7 +12,7 @@
 - [Índice STJ e STF (7 de 10)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-7.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
 - [Índice STJ e STF (8 de 10)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-8.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
 - [Índice STJ e STF (9 de 10)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-9.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
-- [Índice STJ e STF (10 de 10)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-10.md): 77 decisões com tipo de decisão, data, relator, crime / tema e resumo.
+- [Índice STJ e STF (10 de 10)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-10.md): 86 decisões com tipo de decisão, data, relator, crime / tema e resumo.
 - [Índice TRFs e tribunais estaduais](https://ladirf.github.io/acervo/acervo-indice-tribunais.md): 21 decisões com tipo de decisão, data, relator, crime / tema e resumo.
 - [Parte 1](https://ladirf.github.io/acervo/acervo-parte-1.md): ementas oficiais, referências e PDFs das decisões 1 a 10.
 - [Parte 2](https://ladirf.github.io/acervo/acervo-parte-2.md): ementas oficiais, referências e PDFs das decisões 11 a 20.
@@ -113,6 +113,7 @@
 - [Parte 97](https://ladirf.github.io/acervo/acervo-parte-97.md): ementas oficiais, referências e PDFs das decisões 961 a 970.
 - [Parte 98](https://ladirf.github.io/acervo/acervo-parte-98.md): ementas oficiais, referências e PDFs das decisões 971 a 980.
 - [Parte 99](https://ladirf.github.io/acervo/acervo-parte-99.md): ementas oficiais, referências e PDFs das decisões 981 a 990.
-- [Parte 100](https://ladirf.github.io/acervo/acervo-parte-100.md): ementas oficiais, referências e PDFs das decisões 991 a 998.
+- [Parte 100](https://ladirf.github.io/acervo/acervo-parte-100.md): ementas oficiais, referências e PDFs das decisões 991 a 1000.
+- [Parte 101](https://ladirf.github.io/acervo/acervo-parte-101.md): ementas oficiais, referências e PDFs das decisões 1001 a 1007.
 - [Arquivo único](https://ladirf.github.io/acervo/acervo-completo.md): tudo junto (grande; para enviar a projetos).
 - [Página do acervo](https://ladirf.github.io/acervo/): busca e filtros (interface para pessoas).

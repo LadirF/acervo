@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 42 de 100 (decisões 411 a 420)
+# Acervo de Jurisprudência — Cury Advogados — parte 42 de 101 (decisões 411 a 420)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 884 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 893 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,7 +8,25 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 411. AgRg no AREsp nº 3244476 / SP (STJ)
+## 411. HC nº 1144460 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Furto · Execução penal
+- Resumo: O art. 9º, XV, do Decreto 12.338/2024 dispensa a reparação do dano quando incide a presunção de incapacidade econômica do art. 12, § 2º (como a assistência pela Defensoria Pública); ordem de ofício restabeleceu o indulto em furto qualificado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144460.pdf
+
+## 412. HC nº 1144393 / SP (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: Exame criminológico não pode ser exigido com base na gravidade abstrata do crime nem apenas porque a progressão é ao regime aberto; ordem de ofício restabeleceu a progressão ao aberto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144393.pdf
+
+## 413. HC nº 1141069 / SP (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Estupro de vulnerável · Competência
+- Resumo: Na comarca sem vara especializada em crimes contra criança e adolescente, o art. 23, parágrafo único, da Lei 13.431/2017 atribui a violência contra criança ao juízo de violência doméstica, qualquer que seja o sexo da vítima; ordem declarou competente esse juízo em ação por estupro de vulnerável.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1141069.pdf
+
+## 414. AgRg no AREsp nº 3244476 / SP (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 17/11/2026.
 - Crime / Tema: Roubo · Furto · Dosimetria · Confissão espontânea
 - Resumo: A sentença que concede indulto é declaratória: a extinção da punibilidade retroage à data do decreto, que marca o início do período depurador da reincidência (art. 64, I, do CP). Passados 5 anos até o novo fato, caem a reincidência e a negativação das circunstâncias baseada na condenação anterior. Agravo parcialmente provido para refazer a pena; mantidas a condenação e as demais teses (Súmula 7).
@@ -36,7 +54,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. Em recurso especial, é vedado o reexame do acervo fático-probatório (Súmula n. 7/STJ), mantendo-se a orientação da Súmula n. 582/STJ quanto à consumação do crime de roubo.
   > (AgRg no AREsp n. 3.244.476/SP, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 10/11/2026, DJEN de 17/11/2026.)
 
-## 412. REsp nº 2188500 / SP (STJ)
+## 415. REsp nº 2188500 / SP (STJ)
 - Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 17/11/2026.
 - Crime / Tema: Adulteração de sinal identificador de veículo
 - Resumo: Mudar a cor do veículo (envelopamento) não é adulterar sinal identificador: a cor não está entre os sinais dos arts. 114 e 115 do CTB, e a conduta é atípica para o art. 311 do CP. Recurso provido.
@@ -48,7 +66,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 3. Recurso especial provido.
   > (REsp n. 2.188.500/SP, relator Ministro Og Fernandes, Sexta Turma, julgado em 10/11/2026, DJEN de 17/11/2026.)
 
-## 413. EDcl no AREsp nº 3109758 / GO (STJ)
+## 416. EDcl no AREsp nº 3109758 / GO (STJ)
 - Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 17/11/2026.
 - Crime / Tema: Homicídio no trânsito
 - Resumo: Homicídio culposo no trânsito (art. 302 do CTB) exige previsibilidade: se a própria origem reconhece que a vítima, sem habilitação, tentou ultrapassar o caminhão pela direita perto de um cruzamento, e não aponta o que tornaria a manobra previsível ao réu, a dúvida sobre a culpa impõe absolvição. Requalificar os fatos não esbarra na Súmula 7. Embargos acolhidos com efeitos infringentes.
@@ -66,7 +84,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 9. Embargos de declaração acolhidos, com efeitos infringentes, para conhecer do agravo e dar provimento ao recurso especial.
   > (EDcl no AREsp n. 3.109.758/GO, relator Ministro Og Fernandes, Sexta Turma, julgado em 10/11/2026, DJEN de 17/11/2026.)
 
-## 414. AgRg no AREsp nº 3113806 / MG (STJ)
+## 417. AgRg no AREsp nº 3113806 / MG (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 17/11/2026.
 - Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
 - Resumo: A confissão informal do preso na viatura, sem outros elementos, não é fundada razão para entrar em domicílio sem mandado, e cabe ao Estado provar o consentimento da moradora, que, sem registro e negado em juízo, não vale (o mandado era para a casa do corréu). Provas ilícitas e absolvição do tráfico mantidas. Agravo do MP desprovido.
@@ -98,7 +116,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Reconhecida a ilicitude do ingresso domiciliar, as provas dele derivadas são ilícitas, nos termos do art. 157, § 1º, do CPP.
   > (AgRg no AREsp n. 3.113.806/MG, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 10/11/2026, DJEN de 17/11/2026.)
 
-## 415. AgRg no AREsp nº 3181415 / CE (STJ)
+## 418. AgRg no AREsp nº 3181415 / CE (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 17/11/2026.
 - Crime / Tema: Homicídio qualificado · Continuidade delitiva · Dosimetria
 - Resumo: A pluralidade de vítimas não afasta, por si, a continuidade delitiva (art. 71 do CP): no ataque único e coordenado, com mesmo local, modo de execução e unidade de desígnios, sem distinção concreta entre os eventos, o homicídio consumado e os tentados admitem crime continuado no lugar do concurso material. Revalorar fatos assentados não esbarra na Súmula 7. Agravo do MP desprovido.
@@ -127,7 +145,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. Na ausência de diferenciação concreta de tempo, lugar e execução entre os eventos, é juridicamente possível aplicar o art. 71 do Código Penal.
   > (AgRg no AREsp n. 3.181.415/CE, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 10/11/2026, DJEN de 17/11/2026.)
 
-## 416. AgRg no AREsp nº 3220337 / PA (STJ)
+## 419. AgRg no AREsp nº 3220337 / PA (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 17/11/2026.
 - Crime / Tema: Crimes de falso · Direito ao silêncio
 - Resumo: Documentos de procedimento administrativo (sindicância, comissão processante) não são prova cautelar nem irrepetível: sem confirmação em juízo, não sustentam condenação (art. 155 do CPP), e a confissão administrativa, com silêncio em juízo, não basta. Absolvição por inserção de dados falsos (art. 313-A do CP) mantida. Agravo do MPF desprovido.
@@ -148,7 +166,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 8. Agravo regimental não provido. Corrigido, de ofício, erro material da decisão agravada, sem alteração de seus fundamentos.
   > (AgRg no AREsp n. 3.220.337/PA, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 10/11/2026, DJEN de 17/11/2026.)
 
-## 417. AgRg no AREsp nº 3341185 / RN (STJ)
+## 420. AgRg no AREsp nº 3341185 / RN (STJ)
 - Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 17/11/2026.
 - Crime / Tema: Execução penal
 - Resumo: Falta grave antiga e isolada, sem novas intercorrências, não impede o livramento condicional, e a gravidade abstrata dos crimes e o longo saldo de pena não bastam para negá-lo; rever o requisito subjetivo é reexame de prova (Súmula 7/STJ). Agravo do MP desprovido.
@@ -160,47 +178,3 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 3. No caso, incide a Súmula n. 7 do STJ, pois a revisão do juízo de mérito sobre o requisito subjetivo do livramento condicional demanda revolvimento de matéria fático-probatória (lapso temporal da infração, evolução comportamental e ausência de novas faltas), vedado em recurso especial.
   > 4. Agravo regimental improvido.
   > (AgRg no AREsp n. 3.341.185/RN, relator Ministro Og Fernandes, Sexta Turma, julgado em 10/11/2026, DJEN de 17/11/2026.)
-
-## 418. AREsp nº 2970824 / RO (STJ)
-- Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 17/11/2026.
-- Crime / Tema: Homicídio qualificado
-- Resumo: Entender o caráter ilícito do fato não impede a inimputabilidade (art. 26 do CP) se a doença aboliu a capacidade de autodeterminação, e a falta de registros médicos da época não impede reconstruir o quadro por outras provas. Recurso especial não conhecido (Súmulas 7 e 211); por HC de ofício, inimputabilidade reconhecida e condenação afastada, com as providências do art. 151 do CPP.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2970824.pdf
-- Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. INCIDENTE DE INSANIDADE MENTAL. ESQUIZOFRENIA. INIMPUTABILIDADE. SÚMULAS N. 7 E 211 DO STJ. RECURSO ESPECIAL NÃO CONHECIDO. HABEAS CORPUS DE OFÍCIO CONCEDIDO.
-  > 1. O art. 26, caput, do Código Penal reconhece a inimputabilidade quando, em razão de doença mental, o agente era inteiramente incapaz de compreender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento. Eventual compreensão intelectual do agente acerca do caráter ilícito do ato não impede o reconhecimento da inimputabilidade se a doença aboliu, no momento da ação, a capacidade de autodeterminação.
-  > 2. A tese relativa ao art. 152 do CPP não foi especificamente examinada pelo Tribunal de origem A oposição de embargos declaratórios, sem alegação de violação do art. 619 do CPP, não supre o prequestionamento. Incidência da Súmula n. 211 do STJ.
-  > 3. A pretensão de reconhecer a inimputabilidade ao tempo do fato, com base na violação do art. 151 do CPP, exige o reexame do conjunto fático-probatório, providência vedada pela Súmula n. 7 do STJ.
-  > 4. A concessão da ordem de habeas corpus de ofício se impõe quando verificada flagrante ilegalidade, como no presente caso.
-  > 5. A perita judicial confirmou o diagnóstico atual de esquizofrenia, mas declarou não poder afirmar se a doença já estava presente na data do crime, diante da ausência de acompanhamento médico e tratamento medicamentoso. Essa limitação pericial não equivale à constatação de que o acusado estivesse mentalmente hígido à época.
-  > 6. A ausência de registros médicos contemporâneos torna mais difícil a reconstrução retrospectiva do quadro psiquiátrico do acusado, mas não a torna impossível, sobretudo quando há outros elementos probatórios capazes de esclarecer o estado do acusado naquele período, cabendo ao magistrado analisar com acuidade as provas colacionadas aos autos.
-  > 7. O diagnóstico confirmado, a ausência de tratamento, a manifestação persecutória descrita por testemunha logo após a agressão, a ausência de motivo aparente relatada pela própria vítima, o testemunho de familiares quanto à comportamentos preocupavam a família e a avaliação retrospectiva da psiquiatra assistente convergem para a conclusão de que o acusado estava em surto psicótico e teve comprometida sua capacidade de autodeterminação.
-  > 5. Recurso especial não conhecido. Habeas corpus concedido de ofício para reconhecer a inimputabilidade do recorrente ao tempo do fato e afastar a condenação.
-  > (AREsp n. 2.970.824/RO, relator Ministro Og Fernandes, Sexta Turma, julgado em 10/11/2026, DJEN de 17/11/2026.)
-
-## 419. AgRg no AREsp nº 3320587 / SP (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 17/11/2026.
-- Crime / Tema: Roubo · Dosimetria
-- Resumo: Cumular majorantes do roubo na terceira fase exige fundamentação concreta; sem ela, aplica-se só o maior aumento (2/3, arma de fogo), e a pena cai para 7 anos, 9 meses e 10 dias, mantido o regime inicial fechado. Agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3320587.pdf
-- Ementa oficial:
-  > DIREITO PENAL. AGRAVO REGIMENTAL EM AGRAVO EM RECURSO ESPECIAL. ROUBO MAJORADO. DOSIMETRIA DA PENA. TERCEIRA FASE. CUMULAÇÃO DE MAJORANTES. NECESSIDADE DE FUNDAMENTAÇÃO CONCRETA. REDIMENSIONAMENTO DA PENA. MANUTENÇÃO DO REGIME FECHADO.
-  > 1. A cumulação de majorantes exige fundamentação concreta, não sendo suficiente a referência ao número de causas de aumento ou à gravidade abstrata da conduta.
-  > 2. No caso, o Juízo de primeiro grau não apresentou fundamentação concreta indicando a necessidade de maior rigor na reprimenda, consignando apenas a incidência das majorantes do art. 157, § 2º, inciso II, e § 2º-A, inciso I, do Código Penal. O Tribunal de origem tampouco destacou qualquer particularidade do caso que evidencie a necessidade de aumento sucessivo.
-  > 3. Aplicado apenas o maior dos aumentos, 2/3, correspondente à majorante do emprego de arma de fogo, reduzindo a pena do agravado para 7 anos, 9 meses e 10 dias de reclusão, mantido o regime inicial fechado.
-  > 4. Agravo regimental improvido.
-  > (AgRg no AREsp n. 3.320.587/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 17/11/2026.)
-
-## 420. AgRg no AREsp nº 3195253 / MT (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 17/11/2026.
-- Crime / Tema: Prescrição · Continuidade delitiva
-- Resumo: Prescrição retroativa reconhecida de ofício: o aumento da continuidade delitiva não entra no cálculo, feito pela pena de cada crime (Súmula 497/STF). Agravo da defesa não conhecido por falta de impugnação específica (Súmula 182/STJ); punibilidade do agravante extinta por HC de ofício.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3195253.pdf
-- Ementa oficial:
-  > AGRAVO REGIMENTAL EM AGRAVO EM RECURSO ESPECIAL. PENAL E PROCESSUAL PENAL. DIALETICIDADE RECURSAL. DECISÃO DE INADMISSÃO INCINDÍVEL. AUSÊNCIA DE IMPUGNAÇÃO ESPECÍFICA. SÚMULA 182/STJ. SÚMULA 83/STJ. SÚMULA 7/STJ. COTEJO ANALÍTICO. RISTJ. SÚMULA 284/STF. MATÉRIA CONSTITUCIONAL. VIA INADEQUADA. PRESCRIÇÃO DA PRETENSÃO PUNITIVA RETROATIVA. CONTINUIDADE DELITIVA. HABEAS CORPUS DE OFÍCIO.
-  > 1. A dialeticidade recursal exige impugnação clara e específica de todos os fundamentos da decisão de inadmissão, que é incindível, sob pena de manutenção do não conhecimento do agravo em recurso especial.
-  > 2. No caso, o agravante não demonstrou, no agravo regimental, que o agravo em recurso especial enfrentou individualmente as razões de inadmissão, atraindo a incidência da orientação consolidada da Súmula 182/STJ e preservando os óbices de consonância jurisprudencial (Súmula 83/STJ), revolvimento fático-probatório (Súmula 7/STJ), ausência de cotejo analítico exigido pelo RISTJ, deficiência de fundamentação (Súmula 284/STF) e inadequação da via para matéria constitucional.
-  > 3. A prescrição da pretensão punitiva retroativa configura matéria de ordem pública, passível de reconhecimento de ofício, tomando-se como referência a pena fixada para cada crime antes do aumento pela continuidade delitiva, a qual não integra o cômputo do prazo prescricional segundo a Súmula 497/STF.
-  > 4. Verificado lapso superior ao prazo aplicável entre o recebimento da denúncia e a sentença, com trânsito em julgado para a acusação, impõe-se reconhecer a prescrição e declarar extinta a punibilidade, com concessão de habeas corpus de ofício.
-  > 5. Agravo regimental não conhecido. Habeas corpus concedido de ofício, nos termos do dispositivo.
-  > (AgRg no AREsp n. 3.195.253/MT, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 17/11/2026.)
