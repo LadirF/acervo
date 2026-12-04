@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 93 de 101 (decisões 921 a 930)
+# Acervo de Jurisprudência — Cury Advogados — parte 93 de 104 (decisões 921 a 930)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 893 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 923 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,145 +8,126 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 921. Súmula nº 574 (STJ)
+## 921. REsp nº 1871856 / SE (STJ)
+- Decisão colegiada. Relator: Min. Nefi Cordeiro. Sexta Turma. Publicado em 30/06/2020.
+- Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
+- Resumo: No tráfico, a flagrância permanente não basta, por si só, para a busca domiciliar sem mandado. Denúncia anônima sem outros elementos, sem investigação prévia, não é justa causa. Provas nulas, assim como as derivadas; réu absolvido (art. 386, II, do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-1871856.pdf
+- Ementa oficial:
+  > RECURSO ESPECIAL. TRÁFICO DE DROGAS. BUSCA DOMICILIAR DESPROVIDA DE MANDADO JUDICIAL. ESTADO DE FLAGRÂNCIA. INEXISTÊNCIA DE INDÍCIOS DA PRÁTICA DELITIVA. DENÚNCIA ANÔNIMA. AUSÊNCIA DE INVESTIGAÇÕES PRÉVIAS E DE FUNDADAS RAZÕES. ILEGALIDADE. NULIDADE DA PROVA OBTIDA E DAQUELAS DELA DERIVADAS. ABSOLVIÇÃO DO AGENTE. RECURSO PROVIDO.
+  > 1. Nos crimes permanentes, tal como o tráfico de drogas, o estado de flagrância protrai-se no tempo, o que, todavia, não é suficiente, por si só, para justificar busca domiciliar desprovida de mandado judicial, exigindo-se a demonstração de indícios mínimos de que, naquele momento, dentro da residência, ocorra situação de flagrante delito.
+  > 2. A denúncia anônima, desacompanhada de outros elementos indicativos da ocorrência de crime, não legitima o ingresso de policiais no domicílio indicado, inexistindo, nessas situações, justa causa para a medida.
+  > 3. A prova obtida com violação à norma constitucional é imprestável a legitimar os atos dela derivados.
+  > 4. Recurso especial provido para reconhecer a ilicitude das provas obtidas por meio de violação de domicílio e dela derivadas, por conseguinte, absolver o recorrente, com fulcro no art. 386, II, do CPP.
+  > (REsp n. 1.871.856/SE, relator Ministro Nefi Cordeiro, Sexta Turma, julgado em 23/6/2020, DJe de 30/6/2020.)
+
+## 922. AgRg no HC nº 157.627 / PR (STF)
+- Decisão colegiada. Relator: Min. Edson Fachin; redator do acórdão: Min. Ricardo Lewandowski. Segunda Turma. Publicado em 17/03/2020.
+- Crime / Tema: Corrupção passiva · Lavagem de dinheiro · Colaboração premiada
+- Resumo: Memoriais dos réus colaboradores, com carga acusatória, devem preceder os dos delatados; prazo comum ofende o contraditório e a ampla defesa. Julgamento anulado a partir do fim da instrução. Precedente que originou a tese do HC nº 166.373.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-157627.pdf
+- Ementa oficial:
+  > AGRAVO REGIMENTAL EM HABEAS CORPUS. CONHECIMENTO. POSSIBILIDADE. APRESENTAÇÃO DE MEMORIAIS ESCRITOS POR RÉUS COLABORADORES E DELATADOS. PRAZO COMUM. INADMISSIBILIDADE. OFENSA ÀS REGRAS DO CONTRADITÓRIO E DA AMPLA DEFESA. NULIDADE. EXISTÊNCIA DE PREJUÍZO. EXEGESE IMEDIATA DOS DIREITOS FUNDAMENTAIS INDEPENDENTEMENTE DA NORMA INFRACONSTITUCIONAL. INTELIGÊNCIA DOS ARTS. 5º, LIV E LV, DA CONSTITUIÇÃO DA REPÚBLICA DE 1988, E 603, DO CPP. ORDEM CONCEDIDA.
+  > I – Possibilidade de impetração de habeas corpus nos casos em que, configurada flagrante ilegalidade do provimento jurisdicional, descortina-se premente o risco atual ou iminente à liberdade de locomoção, apta, pois, a gerar constrangimento ilegal. Precedentes desta Suprema Corte (HC 87.926/SP, Rel. Min. Cezar Peluso; HC 136.331, Rel. Min. Ricardo Lewandowski).
+  > II - Decisão de primeiro grau de jurisdição que indefere pedido para apresentação de memoriais escritos após o prazo dos réus colaboradores. Prejuízo demonstrado.
+  > III – Memoriais escritos de réus colaboradores, com nítida carga acusatória, deverão preceder aos dos réus delatados, sob pena de nulidade do julgamento. Exegese imediata dos preceitos fundamentais do contraditório e da ampla defesa (art. 5º, LV, da CF/88) que prescindem da previsão expressa de regras infraconstitucionais.
+  > IV – Agravo regimental provido, para conhecer e conceder a ordem.
+  > (STF, AgRg no HC n. 157.627/PR, relator Ministro Edson Fachin, redator do acórdão Ministro Ricardo Lewandowski, Segunda Turma, julgado em 27/8/2019, DJe de 17/3/2020.)
+
+## 923. Súmula nº 639 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 22/06/2016. Publicado em 27/06/2016.
-- Crime / Tema: Violação de direito autoral
-- Resumo: Na violação de direito autoral, basta perícia por amostragem dos aspectos externos do produto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-574.pdf
-- Ementa oficial:
-  > Para a configuração do delito de violação de direito autoral e a comprovação de sua materialidade, é suficiente a perícia realizada por amostragem do produto apreendido, nos aspectos externos do material, e é desnecessária a identificação dos titulares dos direitos autorais violados ou daqueles que os representem.
-  > (Súmula n. 574, Terceira Seção, julgado em 22/6/2016, DJe de 27/6/2016.)
-
-## 922. Súmula nº 575 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 22/06/2016. Publicado em 27/06/2016.
-- Crime / Tema: Crimes de trânsito
-- Resumo: Entregar a direção a pessoa não habilitada é crime (art. 310 do CTB), sem exigir perigo concreto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-575.pdf
-- Ementa oficial:
-  > Constitui crime a conduta de permitir, confiar ou entregar a direção de veículo automotor a pessoa que não seja habilitada, ou que se encontre em qualquer das situações previstas no art. 310 do CTB, independentemente da ocorrência de lesão ou de perigo de dano concreto na condução do veículo.
-  > (Súmula n. 575, Terceira Seção, julgado em 22/6/2016, DJe de 27/6/2016.)
-
-## 923. RE nº 603.616 / RO (STF)
-- Decisão colegiada (repercussão geral). Relator: Min. Gilmar Mendes. Plenário. Publicado em 10/05/2016.
-- **Resultado desfavorável à defesa:** Recurso desprovido (vale pela tese)
-- Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio · Precedente vinculante (tema repetitivo ou repercussão geral)
-- Resumo: Tema 280/STF — A entrada forçada em domicílio sem mandado judicial só é lícita, mesmo à noite, quando amparada em fundadas razões, justificadas a posteriori, de que há flagrante delito dentro da casa, sob pena de responsabilidade do agente e de nulidade dos atos praticados. A flagrância constatada só depois do ingresso não o justifica. No caso, havia fundadas razões.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-603616.pdf
-- Ementa oficial:
-  > Recurso extraordinário representativo da controvérsia. Repercussão geral.
-  > 2. Inviolabilidade de domicílio – art. 5º, XI, da CF. Busca e apreensão domiciliar sem mandado judicial em caso de crime permanente. Possibilidade. A Constituição dispensa o mandado judicial para ingresso forçado em residência em caso de flagrante delito. No crime permanente, a situação de flagrância se protrai no tempo.
-  > 3. Período noturno. A cláusula que limita o ingresso ao período do dia é aplicável apenas aos casos em que a busca é determinada por ordem judicial. Nos demais casos – flagrante delito, desastre ou para prestar socorro – a Constituição não faz exigência quanto ao período do dia.
-  > 4. Controle judicial a posteriori. Necessidade de preservação da inviolabilidade domiciliar. Interpretação da Constituição. Proteção contra ingerências arbitrárias no domicílio. Muito embora o flagrante delito legitime o ingresso forçado em casa sem determinação judicial, a medida deve ser controlada judicialmente. A inexistência de controle judicial, ainda que posterior à execução da medida, esvaziaria o núcleo fundamental da garantia contra a inviolabilidade da casa (art. 5, XI, da CF) e deixaria de proteger contra ingerências arbitrárias no domicílio (Pacto de São José da Costa Rica, artigo 11, 2, e Pacto Internacional sobre Direitos Civis e Políticos, artigo 17, 1). O controle judicial a posteriori decorre tanto da interpretação da Constituição, quanto da aplicação da proteção consagrada em tratados internacionais sobre direitos humanos incorporados ao ordenamento jurídico. Normas internacionais de caráter judicial que se incorporam à cláusula do devido processo legal.
-  > 5. Justa causa. A entrada forçada em domicílio, sem uma justificativa prévia conforme o direito, é arbitrária. Não será a constatação de situação de flagrância, posterior ao ingresso, que justificará a medida. Os agentes estatais devem demonstrar que havia elementos mínimos a caracterizar fundadas razões (justa causa) para a medida.
-  > 6. Fixada a interpretação de que a entrada forçada em domicílio sem mandado judicial só é lícita, mesmo em período noturno, quando amparada em fundadas razões, devidamente justificadas a posteriori, que indiquem que dentro da casa ocorre situação de flagrante delito, sob pena de responsabilidade disciplinar, civil e penal do agente ou da autoridade e de nulidade dos atos praticados.
-  > 7. Caso concreto. Existência de fundadas razões para suspeitar de flagrante de tráfico de drogas. Negativa de provimento ao recurso.
-  > (STF, RE n. 603.616/RO, relator Ministro Gilmar Mendes, Tribunal Pleno, julgado em 5/11/2015, DJe de 10/5/2016.)
-
-## 924. HC nº 341790 / PR (STJ)
-- Decisão colegiada. Relator: Min. Felix Fischer. Quinta Turma. Publicado em 04/05/2016.
-- **Resultado desfavorável à defesa:** HC não conhecido (vale pela tese)
-- Crime / Tema: Organização criminosa · Lavagem de dinheiro · Corrupção ativa · Colaboração premiada · Cabimento do HC · Acesso da defesa às provas
-- Resumo: Colaboração premiada é meio de obtenção de prova e não basta, sozinha, para condenar (art. 4º, § 16, da Lei 12.850/13). Negar à defesa a fase preliminar do acordo e os dados pessoais do colaborador (art. 5º) não gera nulidade sem prejuízo demonstrado (art. 563 do CPP). HC não conhecido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-341790.pdf
-- Ementa oficial:
-  > PROCESSUAL PENAL. HABEAS CORPUS SUBSTITUTIVO DE RECURSO PRÓPRIO. OPERAÇÃO "LAVA-JATO". NULIDADE. NEGATIVA DE ACESSO À INTEGRALIDADE DOS ELEMENTOS DE PROVAS COLHIDOS NA OPERAÇÃO. CERCEAMENTO DE DEFESA. INOCORRÊNCIA. PREJUÍZO NÃO DEMONSTRADO. HABEAS CORPUS NÃO CONHECIDO.
-  > I - A Primeira Turma do col. Pretório Excelso firmou orientação no sentido de não admitir a impetração de habeas corpus substitutivo ante a previsão legal de cabimento de recurso ordinário (v.g.: HC n. 109.956/PR, Rel. Min. Marco Aurélio, DJe de 11/9/2012; RHC n. 121.399/SP, Rel. Min. Dias Toffoli, DJe de 1º/8/2014 e RHC n. 117.268/SP, Rel. Min. Rosa Weber, DJe de 13/5/2014). As Turmas que integram a Terceira Seção desta Corte alinharam-se a esta dicção, e, desse modo, também passaram a repudiar a utilização desmedida do writ substitutivo em detrimento do recurso adequado (v.g.: HC n. 284.176/RJ, Quinta Turma, Rel. Min. Laurita Vaz, DJe de 2/9/2014; HC n. 297.931/MG, Quinta Turma, Rel. Min. Marco Aurélio Bellizze, DJe de 28/8/2014; HC n. 293.528/SP, Sexta Turma, Rel. Min. Nefi Cordeiro, DJe de 4/9/2014 e HC n. 253.802/MG, Sexta Turma, Rel. Min. Maria Thereza de Assis Moura, DJe de 4/6/2014).
-  > II - Portanto, não se admite mais, perfilhando esse entendimento, a utilização de habeas corpus substitutivo quando cabível o recurso próprio, situação que implica o não conhecimento da impetração. Contudo, no caso de se verificar configurada flagrante ilegalidade apta a gerar constrangimento ilegal, recomenda a jurisprudência a concessão da ordem de ofício.
-  > III - As teses referentes à nulidade do processo em razão da oitiva de um colaborador como testemunha durante a instrução, bem como acerca da ausência de manifestação do juiz de primeiro grau sobre a expedição de ofício ao Departamento de Recuperação de Ativos e Cooperação Jurídica Internacional (DRCI) dirigido às autoridades suíças não foram analisadas pelo Tribunal a quo, razão pela qual esta Corte fica impedida de manifestar-se sobre os pedidos, sob pena de supressão de instância.
-  > IV - De acordo com o artigo 5º da Lei nº 12.850/13, no bojo da colaboração premiada, é direito do colaborador ter a sua qualificação e dados pessoais preservados. No presente caso, a decisão do magistrado de vedar o acesso às informações referentes ao local de residência e às autorizações para deslocamentos do colaborador está assente com a legislação de regência, bem como não tem o condão de inviabilizar o direito defesa do ora paciente.
-  > V - É cediço que a colaboração premiada tem natureza jurídica de meio de obtenção de prova. Dessa forma, um acordo de colaboração não enseja, por si só, uma sentença condenatória, aquele precisa estar amparado por um conjunto probatório, conforme o art. 4º, § 16, da Lei nº 12.850/13. In casu, a eventual falta de acesso à fase preliminar de um acordo não tem o condão de anular o processo por cerceamento de defesa.
-  > VI - Consoante o princípio pas de nullité sans grief, evidenciado no art. 563 do CPP ("nenhum ato será declarado nulo, se da nulidade não resultar prejuízo para a acusação ou para a defesa"), não há que se falar em declaração de nulidade de ato processual se dele não resultou qualquer prejuízo concreto para a defesa do paciente. Habeas corpus não conhecido.
-  > (HC n. 341.790/PR, relator Ministro Felix Fischer, Quinta Turma, julgado em 26/4/2016, DJe de 4/5/2016.)
-
-## 925. Súmula nº 562 (STJ)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 24/02/2016. Publicado em 29/02/2016.
+- Súmula aprovada pela Terceira Seção em 27/11/2019. Publicado em 02/12/2019.
 - Crime / Tema: Execução penal
-- Resumo: Trabalho extramuros também dá remição no regime fechado ou semiaberto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-562.pdf
+- Resumo: Transferência ou permanência em presídio federal sem ouvir antes a defesa não fere o contraditório.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-639.pdf
 - Ementa oficial:
-  > É possível a remição de parte do tempo de execução da pena quando o condenado, em regime fechado ou semiaberto, desempenha atividade laborativa, ainda que extramuros.
-  > (Súmula n. 562, Terceira Seção, julgado em 24/2/2016, DJe de 29/2/2016.)
+  > Não fere o contraditório e o devido processo decisão que, sem ouvida prévia da defesa, determine transferência ou permanência de custodiado em estabelecimento penitenciário federal.
+  > (Súmula n. 639, Terceira Seção, julgado em 27/11/2019, DJe de 2/12/2019.)
 
-## 926. Súmula nº 567 (STJ)
+## 924. AgRg no REsp nº 1838513 / RS (STJ)
+- Decisão colegiada. Relator: Min. Antonio Saldanha Palheiro. Sexta Turma. Publicado em 21/11/2019.
+- Crime / Tema: Homicídio qualificado · Pronúncia · Testemunho indireto · Tribunal do Júri
+- Resumo: Pronúncia não pode se basear exclusivamente em boatos e testemunho de ouvir dizer sem indicação da fonte. Agravo do MPF desprovido; despronúncia mantida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-1838513.pdf
+- Ementa oficial:
+  > AGRAVO REGIMENTAL NO RECURSO ESPECIAL. HOMICÍDIO QUALIFICADO. PRONÚNCIA FUNDAMENTADA EXCLUSIVAMENTE EM BOATOS E EM TESTEMUNHA DE "OUVIR DIZER". AGRAVO DESPROVIDO.
+  > 1. "Muito embora a análise aprofundada dos elementos probatórios seja feita somente pelo Tribunal Popular, não se pode admitir, em um Estado Democrático de Direito, a pronúncia baseada, exclusivamente, em testemunho indireto (por ouvir dizer) como prova idônea, de per si, para submeter alguém a julgamento pelo Tribunal Popular." (REsp n. 1674198/MG, relator Ministro ROGERIO SCHIETTI CRUZ, SEXTA TURMA, julgado em 5/12/2017, DJe 12/12/2017, grifei).
+  > 2. Agravo regimental desprovido.
+  > (AgRg no REsp n. 1.838.513/RS, relator Ministro Antonio Saldanha Palheiro, Sexta Turma, julgado em 19/11/2019, DJe de 21/11/2019.)
+
+## 925. ApCrim nº 1.0024.17.131538-5/001 (TJMG)
+- Decisão colegiada. Relator: Des. Pedro Vergara. 5ª Câmara Criminal. Publicado em 07/10/2019.
+- **Verificar antes de citar:** Esta decisão consta do acervo somente pela tese: policiais que apenas repetem o relato extrajudicial da vítima, não confirmado em juízo, não provam a grave ameaça do roubo. O acórdão é inconsistente quanto à extinção da punibilidade: o voto fala em cumprimento da pena e o dispositivo, em prescrição. Não a cite por esse ponto e confira o inteiro teor antes de usar.
+- Crime / Tema: Roubo · Furto · Testemunho indireto · Dosimetria
+- Resumo: Policiais que só repetem o relato da vítima na fase policial, não confirmado em juízo, não provam a grave ameaça: roubo desclassificado para furto. Pena reduzida; regime fechado mantido pela reincidência.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-apcrim-1-0024-17-131538.pdf
+- Ementa oficial:
+  > APELAÇÃO CRIMINAL - ROUBO - DESCLASSIFICAÇÃO PARA O DELITO DE FURTO - NECESSIDADE - GRAVE AMEAÇA E VIOLÊNCIA NÃO COMPROVAS EM JUÍZO - TESTEMUNHAS DE OUVIR DIZER - REDUÇÃO DA PENA - VIABILIDADE - REPRIMENDA FIXADA DE FORMA DESPROPORCIONAL - ALTERAÇÃO DO REGIME - INADMISSIBILIDADE - NECESSIDADE DE FIXAÇÃO DO REGIME FECHADO - APELANTE REINCIDENTE - ISENÇÃO DAS CUSTAS - PEDIDO PREJUDICADO - RECURSO PARCIALMENTE PROVIDO.
+  > 1. Necessária é a desclassificação da conduta para as sanções do artigo 155 do Código Penal eis que a grave ameaça ou a violência não foram comprovadas em juízo, havendo apenas testemunhas de ouvir dizer.
+  > 2. Reduz-se a pena corporal e de multa porquanto fixadas de forma desproporcional com as balizas judiciais do artigo 59 do Código Penal.
+  > 3. Mantém-se o regime fechado diante da pena e da reincidência do apelante.
+  > 4. Prejudicado se encontra o pedido de isenção das custas já que deferido pelo magistrado primevo.
+  > 05. Recurso parcialmente provido.
+  > (TJMG, Apelação Criminal n. 1.0024.17.131538-5/001, relator Desembargador Pedro Vergara, 5ª Câmara Criminal, julgado em 1/10/2019, publicado em 7/10/2019.)
+
+## 926. Súmula nº 636 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 24/02/2016. Publicado em 29/02/2016.
-- Crime / Tema: Furto
-- Resumo: Vigilância eletrônica ou segurança na loja, por si só, não torna o furto crime impossível.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-567.pdf
+- Súmula aprovada pela Terceira Seção em 26/06/2019. Publicado em 27/06/2019.
+- Crime / Tema: Dosimetria
+- Resumo: A folha de antecedentes basta para provar maus antecedentes e reincidência.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-636.pdf
 - Ementa oficial:
-  > Sistema de vigilância realizado por monitoramento eletrônico ou por existência de segurança no interior de estabelecimento comercial, por si só, não torna impossível a configuração do crime de furto.
-  > (Súmula n. 567, Terceira Seção, julgado em 24/2/2016, DJe de 29/2/2016.)
+  > A folha de antecedentes criminais é documento suficiente a comprovar os maus antecedentes e a reincidência.
+  > (Súmula n. 636, Terceira Seção, julgado em 26/6/2019, DJe de 27/6/2019.)
 
-## 927. HC nº 127.483 / PR (STF)
-- Decisão colegiada. Relator: Min. Dias Toffoli. Plenário. Publicado em 04/02/2016.
-- **Resultado desfavorável à defesa:** Ordem denegada (vale pela tese)
-- Crime / Tema: Organização criminosa · Colaboração premiada
-- Resumo: O acordo de colaboração é negócio jurídico processual personalíssimo: o delatado não pode impugná-lo, mas pode confrontar em juízo as declarações do colaborador. A homologação só confere regularidade, voluntariedade e legalidade. Ordem denegada.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-127483.pdf
+## 927. HC nº 496533 / DF (STJ)
+- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 18/06/2019.
+- Crime / Tema: Organização criminosa · Corrupção passiva · Lavagem de dinheiro · Crimes contra o sistema financeiro e o mercado de capitais · Prisão e medidas cautelares
+- Resumo: Organização criminosa desmontada, diretoria do banco trocada e cinco meses de prisão: os riscos de reiteração seguem presentes, mas diminuídos, e as cautelares do art. 319 do CPP bastam no lugar da preventiva, mesmo para o apontado como líder do grupo. O voto ressalva que a contemporaneidade pode ser relativizada no pertencimento a organização criminosa, salvo evidência em contrário. Ordem concedida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-496533.pdf
 - Ementa oficial:
-  > Habeas corpus. Impetração contra ato de Ministro do Supremo Tribunal Federal. Conhecimento. Empate na votação. Prevalência da decisão mais favorável ao paciente (art. 146, parágrafo único, do Regimento Interno do Supremo Tribunal Federal). Inteligência do art. 102, I, i, da Constituição Federal. Mérito. Acordo de colaboração premiada. Homologação judicial (art. 4º, § 7º, da Lei nº 12.850/13). Competência do relator (art. 21, I e II, do Regimento Interno do Supremo Tribunal Federal). Decisão que, no exercício de atividade de delibação, se limita a aferir a regularidade, a voluntariedade e a legalidade do acordo. Ausência de emissão de qualquer juízo de valor sobre as declarações do colaborador. Negócio jurídico processual personalíssimo. Impugnação por coautores ou partícipes do colaborador. Inadmissibilidade. Possibilidade de, em juízo, os partícipes ou os coautores confrontarem as declarações do colaborador e de impugnarem, a qualquer tempo, medidas restritivas de direitos fundamentais adotadas em seu desfavor. Personalidade do colaborador. Pretendida valoração como requisito de validade do acordo de colaboração. Descabimento. Vetor a ser considerado no estabelecimento das cláusulas do acordo de colaboração - notadamente na escolha da sanção premial a que fará jus o colaborador -, bem como no momento da aplicação dessa sanção pelo juiz na sentença (art. 4º, § 11, da Lei nº 12.850/13). Descumprimento de anterior acordo de colaboração. Irrelevância. Inadimplemento que se restringiu ao negócio jurídico pretérito, sem o condão de contaminar, a priori, futuros acordos de mesma natureza. Confisco. Disposição, no acordo de colaboração, sobre os efeitos extrapenais de natureza patrimonial da condenação. Admissibilidade. Interpretação do art. 26.1 da Convenção das Nações Unidas contra o Crime Organizado Transnacional (Convenção de Palermo), e do art. 37.2 da Convenção das Nações Unidas Contra a Corrupção (Convenção de Mérida). Sanção premial. Direito subjetivo do colaborador caso sua colaboração seja efetiva e produza os resultados almejados. Incidência dos princípios da segurança jurídica e da proteção da confiança. Precedente. Habeas corpus do qual se conhece. Ordem denegada.
-  > 1. Diante do empate na votação quanto ao conhecimento de habeas corpus impetrado para o Pleno contra ato de Ministro, prevalece a decisão mais favorável ao paciente, nos termos do art. 146, parágrafo único, do Regimento Interno do Supremo Tribunal Federal. Conhecimento do habeas corpus, nos termos do art. 102, I, “i”, da Constituição Federal.
-  > 2. Nos termos do art. 21, I e II, do Regimento Interno do Supremo Tribunal Federal, o relator tem poderes instrutórios para ordenar, monocraticamente, a realização de quaisquer meios de obtenção de prova (v.g., busca e apreensão, interceptação telefônica, afastamento de sigilo bancário e fiscal).
-  > 3. Considerando-se que o acordo de colaboração premiada constitui meio de obtenção de prova (art. 3º da Lei nº 12.850/13), é indubitável que o relator tem poderes para, monocraticamente, homologá-lo (art. 4º, § 7º, da Lei nº 12.850/13).
-  > 4. A colaboração premiada é um negócio jurídico processual, uma vez que, além de ser qualificada expressamente pela lei como “meio de obtenção de prova”, seu objeto é a cooperação do imputado para a investigação e para o processo criminal, atividade de natureza processual, ainda que se agregue a esse negócio jurídico o efeito substancial (de direito material) concernente à sanção premial a ser atribuída a essa colaboração.
-  > 5. A homologação judicial do acordo de colaboração, por consistir em exercício de atividade de delibação, limita-se a aferir a regularidade, a voluntariedade e a legalidade do acordo, não havendo qualquer juízo de valor a respeito das declarações do colaborador.
-  > 6. Por se tratar de negócio jurídico personalíssimo, o acordo de colaboração premiada não pode ser impugnado por coautores ou partícipes do colaborador na organização criminosa e nas infrações penais por ela praticadas, ainda que venham a ser expressamente nominados no respectivo instrumento no “relato da colaboração e seus possíveis resultados” (art. 6º, I, da Lei nº 12.850/13).
-  > 7. De todo modo, nos procedimentos em que figurarem como imputados, os coautores ou partícipes delatados - no exercício do contraditório - poderão confrontar, em juízo, as declarações do colaborador e as provas por ele indicadas, bem como impugnar, a qualquer tempo, as medidas restritivas de direitos fundamentais eventualmente adotadas em seu desfavor.
-  > 8. A personalidade do colaborador não constitui requisito de validade do acordo de colaboração, mas sim vetor a ser considerado no estabelecimento de suas cláusulas, notadamente na escolha da sanção premial a que fará jus o colaborador, bem como no momento da aplicação dessa sanção pelo juiz na sentença (art. 4º, § 11, da Lei nº 12.850/13).
-  > 9. A confiança no agente colaborador não constitui elemento de existência ou requisito de validade do acordo de colaboração.
-  > 10. Havendo previsão em Convenções firmadas pelo Brasil para que sejam adotadas “as medidas adequadas para encorajar” formas de colaboração premiada (art. 26.1 da Convenção de Palermo) e para “mitigação da pena” (art. 37.2 da Convenção de Mérida), no sentido de abrandamento das consequências do crime, o acordo de colaboração, ao estabelecer as sanções premiais a que fará jus o colaborador, pode dispor sobre questões de caráter patrimonial, como o destino de bens adquiridos com o produto da infração pelo agente colaborador.
-  > 11. Os princípios da segurança jurídica e da proteção da confiança tornam indeclinável o dever estatal de honrar o compromisso assumido no acordo de colaboração, concedendo a sanção premial estipulada, legítima contraprestação ao adimplemento da obrigação por parte do colaborador.
-  > 12. Habeas corpus do qual se conhece. Ordem denegada.
-  > (STF, HC n. 127.483/PR, relator Ministro Dias Toffoli, Tribunal Pleno, julgado em 27/8/2015, DJe de 4/2/2016.)
+  > HABEAS CORPUS. ORGANIZAÇÃO CRIMINOSA. CORRUPÇÃO PASSIVA. GESTÃO FRAUDULENTA. DESVIO DE RECURSO DE INSTITUIÇÃO FINANCEIRA. LAVAGEM DE DINHEIRO. CUSTÓDIA PREVENTIVA. ART. 312 DO CPP. PERICULUM LIBERTATIS. NECESSIDADE EVIDENCIADA NO MOMENTO DA PRISÃO. FATOS PASSADOS. ORGANIZAÇÃO CRIMINOSA DESARTICULADA. RISCOS DE REITERAÇÃO DELITIVA PRESENTES, MAS DIMINUÍDOS. FINALIDADE DAS CAUTELAS PESSOAIS. FUNÇÃO NÃO PUNITIVA. ADEQUAÇÃO E SUFICIÊNCIA DE CAUTELARES MENOS GRAVOSAS. ORDEM CONCEDIDA.
+  > 1. A prisão preventiva possui natureza excepcional, sempre sujeita a reavaliação, de modo que a decisão judicial que a impõe ou a mantém, para compatibilizar-se com a presunção de não culpabilidade e com o Estado Democrático de Direito – o qual se ocupa de proteger tanto a liberdade individual quanto a segurança e a paz públicas –, deve ser suficientemente motivada, com indicação concreta das razões fáticas e jurídicas que justificam a cautela, nos termos dos arts. 312, 313 e 282, I e II, do Código de Processo Penal.
+  > 2. A decisão que impôs prisão preventiva ao paciente não possui vício de fundamentação, uma vez que, além da indicação de indícios razoáveis de cometimento de inúmeros crimes, justificou a necessidade de proteção da ordem pública ao salientar, em relação ao paciente, a existência de "indícios fortes de montagem e estruturação da organização criminosa e sua total liderança no grupo do conglomerado bancário Banco de Brasília".
+  > 3. O decreto de prisão preventiva, apoiado em representação do Ministério Público Federal, indica a prática de atos de corrupção (ativa e passiva), lavagem de dinheiro, gestão fraudulenta, em contexto de organização criminosa, da qual participariam ex-dirigentes do Banco Regional de Brasília, que promoviam o aporte de volumosos recursos de RPPS, fundos de pensão e fundos privados administrados pela BRB DTVM - braço do banco responsável pela gestão de recursos, distribuição de títulos e valores mobiliários e administração de ativos - em investimentos e empreendimentos promovidos por terceiros, de quem recolhiam propinas em vultosas quantias, como contrapartida ilícita por suas decisões.
+  > 4. Noticiam os autos que os fatos ilícitos ocorreram há cerca de 3 anos, permanecendo, todavia, a suspeita de continuidade da organização criminosa quando decretadas as cautelas. Entretanto, o grupo criminoso foi identificado e desmontado com a deflagração da Operação Circus Máximus, que culminou na prisão e bloqueio de bens dos suspeitos e o oferecimento de denúncia pelo Ministério Público Federal.
+  > 5. Passados cinco meses desde então, com a troca da diretoria e dos conselheiros por meio de quem as ilicitudes teriam sido cometidas, e com a ausência de sinais de possível interferência do paciente nas decisões políticas do atual governo do Distrito Federal, não mais se apresenta a prisão cautelar como único meio adequado e necessário para a tutela dos interesses que, no momento da prisão, se encontravam sob risco de lesão (sobretudo a evitação da prática de novos crimes), sendo suficiente, para eliminar tal risco, a imposição de medidas cautelares pessoais com igual idoneidade para preservar esses interesses, em juízo de estrita proporcionalidade, na forma dos artigos 282, I e II c/c 319, ambos do Código de Processo Penal.
+  > 6. Habeas corpus concedido para substituir a prisão preventiva por cautelares descritas no voto, sem prejuízo de imposição de outras que o prudente arbítrio do Juiz natural da causa entender cabíveis e adequadas.
+  > (HC n. 496.533/DF, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 11/6/2019, DJe de 18/6/2019.)
 
-## 928. Inq nº 4.130 QO / PR (STF)
-- Decisão colegiada. Relator: Min. Dias Toffoli. Plenário. Publicado em 03/02/2016.
-- Crime / Tema: Organização criminosa · Lavagem de dinheiro · Corrupção passiva · Colaboração premiada · Competência
-- Resumo: Colaboração premiada não fixa competência: crimes delatados sem conexão com a investigação principal são tratados como encontro fortuito de provas e seguem as regras comuns (arts. 70 e 78 do CPP). Feito remetido à Justiça Federal de SP, com atos preservados pelo juízo aparente.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-inq-4130-qo.pdf
+## 928. HC nº 495894 / DF (STJ)
+- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 17/06/2019.
+- Crime / Tema: Organização criminosa · Lavagem de dinheiro · Prisão e medidas cautelares
+- Resumo: Organização criminosa desarticulada e paciente sem maior protagonismo: os riscos de reiteração seguem presentes, mas diminuídos, e as cautelares do art. 319 do CPP bastam no lugar da preventiva. O voto ressalva que a contemporaneidade pode ser relativizada no pertencimento a organização criminosa, salvo evidência em contrário. Ordem concedida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-495894.pdf
 - Ementa oficial:
-  > Questão de ordem no inquérito. Processual Penal. Crimes relacionados ao Ministério do Planejamento, Orçamento e Gestão. Indícios de participação de Senadora da República em ilícito penal. Remessa dos autos ao Supremo Tribunal Federal. Desmembramento do feito em relação a investigados não detentores de prerrogativa de foro. Possibilidade. Inexistência de prejuízo para a causa. Precedentes. Prevenção de Ministro da Corte que supervisiona as investigações de crimes relacionados à Petrobras. Inexistência. Ausência de conexão entre os fatos reconhecida pela Presidência da Corte. Imbricação da matéria com o desmembramento do feito e seus consectários. Necessidade de seu exame para a determinação do juízo de primeiro grau competente para processar e julgar o feito desmembrado. Crimes de organização criminosa, lavagem de dinheiro, falsidade ideológica e corrupção passiva. Colaboração premiada. Delação de crimes não conexos com a investigação primária. Equiparação ao encontro fortuito de prova. Aplicação das regras de determinação, de modificação e de concentração da competência. Inexistência de prevenção, pelas mesmas razões, tanto de Ministro da Corte quanto de juízo de origem. Crimes que, em sua maioria, se consumaram em São Paulo. Circunstância que justifica a sua atração para a Seção Judiciária daquele estado. Ressalva quanto à posterior apuração de outras infrações conexas que, por força das regras do art. 78 do Código de Processo Penal, justifiquem conclusão diversa quanto ao foro competente. Remessa do feito desmembrado à Seção Judiciária de São Paulo para livre distribuição, independentemente da publicação do acórdão. Intangibilidade dos atos praticados na origem, tendo em vista a aplicação da teoria do juízo aparente. Precedente.
-  > 1. O Supremo Tribunal Federal assentou o entendimento de que o desmembramento do feito em relação a imputados que não possuam prerrogativa de foro deve ser a regra, diante da manifesta excepcionalidade da competência ratione muneris, ressalvadas as hipóteses em que a separação possa causar prejuízo relevante. Precedentes.
-  > 2. Ausente potencial e relevante prejuízo que justifique o simultaneus processus, impõe-se o desmembramento do inquérito em relação a todos os investigados que não detêm prerrogativa de foro, a fim de que a investigação prossiga perante a Suprema Corte tão somente em relação à Senadora da República.
-  > 3. A colaboração premiada, como meio de obtenção de prova, não constitui critério de determinação, de modificação ou de concentração de competência.
-  > 4. A competência para processar e julgar os crimes delatados pelo colaborador que não sejam conexos com os fatos objeto da investigação matriz dependerá do local em que consumados, de sua natureza e da condição das pessoas incriminadas (prerrogativa de foro).
-  > 5. Os elementos de informação trazidos pelo colaborador a respeito de crimes que não sejam conexos ao objeto da investigação primária devem receber o mesmo tratamento conferido à descoberta fortuita ou ao encontro fortuito de provas em outros meios de obtenção de prova, como a busca e apreensão e a interceptação telefônica.
-  > 6. A prevenção, essencialmente, não é um critério primário de determinação da competência, mas sim de sua concentração, razão por que, inicialmente, devem ser observadas as regras ordinárias de determinação da competência, tanto ratione loci (art. 70, CPP) quanto ratione materiae.
-  > 7. Nos casos de infrações conexas, praticadas em locais diversos, hão de ser observadas as regras de determinação do foro prevalente previstas no art. 78 do Código de Processo Penal, uma vez que a conexão e a continência importam em unidade de processo e julgamento.
-  > 8. A prevenção, nos termos do art. 78, II, c, do Código de Processo Penal, constitui critério residual de aferição da competência.
-  > 9. Não haverá prorrogação da competência do juiz processante - alargando-a para que conheça de uma causa para a qual, isoladamente, não seria competente -, se não estiverem presentes i) uma das hipóteses de conexão ou de continência (arts. 76 e 77, CPP) e ii) uma das hipóteses do art. 78, II, do Código de Processo Penal.
-  > 10. Como já decidido pelo Supremo Tribunal Federal, “a conexão intersubjetiva ou instrumental decorrente do simples encontro fortuito de prova que nada tem a ver com o objeto da investigação principal não tem o condão de impor o unum et idem judex”. Do mesmo modo, “o simples encontro fortuito de prova de infração que não possui relação com o objeto da investigação em andamento não enseja o simultaneus processus” (RHC nº 120.379/RO, Primeira Turma, Relator o Ministro Luiz Fux, DJe de 24/10/14).
-  > 11. Ainda que o juízo de origem, com base nos depoimentos do imputado colaborador e nas provas por ele apresentadas, tenha decretado prisões cautelares e ordenado a quebra de sigilos bancário ou fiscal e a realização de busca e apreensão ou de interceptação telefônica, essas medidas, por si sós, não geram sua prevenção, com base no art. 83 do Código de Processo Penal, caso devam ser primariamente aplicadas as regras de competência do art. 70 do Código de Processo Penal (local da consumação) ou do art. 78, II, a ou b, do Código de Processo Penal (determinação do foro prevalente, no caso de conexão ou continência).
-  > 12. Os ilícitos em apuração nos procedimentos encaminhados pelo juízo da 13ª Vara da Seção Judiciária do Paraná se referem, dentre outros fatos, a repasses de valores por empresa prestadora de serviços de informática na gestão de empréstimos consignados de servidores federais, no âmbito do Ministério do Planejamento, Orçamento e Gestão, com a utilização, em tese, de notas fiscais falsas e de empresas de fachada.
-  > 13. Não há relação de dependência entre a apuração desses fatos e a investigação de fraudes e desvios de recursos no âmbito da Petrobras, a afastar a existência de conexão (art. 76, CPP) e de continência (art. 77, CPP) que pudessem ensejar o simultaneus processus, ainda que os esquemas fraudulentos possam eventualmente ter um operador comum e destinação semelhante (repasse de recursos a partido político ou candidato a cargo eletivo).
-  > 14. O fato de a polícia judiciária ou o Ministério Público Federal denominarem de “fases da operação Lava-jato” uma sequência de investigações sobre crimes diversos - ainda que sua gênese seja a obtenção de recursos escusos para a obtenção de vantagens pessoais e financiamento de partidos políticos ou candidaturas - não se sobrepõe às normas disciplinadoras da competência.
-  > 15. Nenhum órgão jurisdicional pode-se arvorar de juízo universal de todo e qualquer crime relacionado a desvio de verbas para fins político-partidários, à revelia das regras de competência.
-  > 16. A mesma razão (inexistência de conexão) que motivou o não reconhecimento da prevenção de Ministro da Suprema Corte que supervisiona a investigação de crimes relacionados à Petrobras estende-se ao juízo de primeiro grau.
-  > 17. Na determinação do foro prevalente, constata-se a existência de veementes indícios de que a suposta organização criminosa, ora investigada, estaria radicada em São Paulo, onde também teria sido emitida a maior parte das notas fiscais supostamente falsas e ocorrido a maior parte das movimentações e repasses de recursos, por meio de condutas que, em tese, poderiam tipificar crimes de lavagem de dinheiro.
-  > 18. Ademais, a denúncia já oferecida perante o Supremo Tribunal Federal pela Procuradoria-Geral da República, contra investigado não detentor de prerrogativa de foro, por infração ao art. 2º, § 1º, da Lei nº 12.850/13, descreve que esse crime se consumou em São Paulo (capital).
-  > 19. Considerando que o ilícito tipificado no art. 12.850/13 e a maior parte dos crimes de lavagem de dinheiro e de falsidade ideológica se consumaram em São Paulo, justifica-se a atração de todos eles para a Seção Judiciária do Estado de São Paulo, ressalvada a posterior apuração de outras infrações conexas que, por força das regras do art. 78 do Código de Processo Penal, justifiquem conclusão diversa quanto ao foro prevalente.
-  > 20. A questão de ordem se resolve no sentido do desmembramento do feito, a fim de que a investigação prossiga perante a Suprema Corte somente em relação à autoridade com prerrogativa de foro, com a consequente remessa de cópia dos autos à Seção Judiciária do Estado de São Paulo, independentemente da publicação do acórdão, para livre distribuição, preservada a validade dos atos praticados na origem, inclusive medidas cautelares, dentre as quais a prisão preventiva de um dos investigados, tendo em vista a aplicação da teoria do juízo aparente (HC nº 81.260/ES, Pleno, Relator o Ministro Sepúlveda Pertence, DJ de 19/4/02).
-  > (STF, Inq n. 4.130 QO/PR, relator Ministro Dias Toffoli, Tribunal Pleno, julgado em 23/9/2015, DJe de 3/2/2016.)
+  > HABEAS CORPUS. ORGANIZAÇÃO CRIMINOSA. LAVAGEM DE DINHEIRO. CUSTÓDIA PREVENTIVA. ART. 312 DO CPP. PERICULUM LIBERTATIS. NECESSIDADE EVIDENCIADA NO MOMENTO DA PRISÃO. FATOS PASSADOS. ORGANIZAÇÃO CRIMINOSA DESARTICULADA. RISCOS DE REITERAÇÃO DELITIVA PRESENTES, MAS DIMINUÍDOS. FINALIDADE DAS CAUTELAS PESSOAIS. FUNÇÃO NÃO PUNITIVA. ADEQUAÇÃO E SUFICIÊNCIA DE CAUTELARES MENOS GRAVOSAS. ORDEM CONCEDIDA.
+  > 1. A prisão preventiva possui natureza excepcional, sempre sujeita a reavaliação, de modo que a decisão judicial que a impõe ou a mantém, para compatibilizar-se com a presunção de não culpabilidade e com o Estado Democrático de Direito – o qual se ocupa de proteger tanto a liberdade individual quanto a segurança e a paz públicas –, deve ser suficientemente motivada, com indicação concreta das razões fáticas e jurídicas que justificam a cautela, nos termos dos arts. 312, 313 e 282, I e II, do Código de Processo Penal.
+  > 2. A decisão que impôs prisão preventiva ao paciente não possui vício de fundamentação, uma vez justificada a necessidade de proteção da ordem pública ao salientar o "risco concreto de reiteração delitiva, com indícios fortes de que as ilicitudes poderiam ocorrer em outras operações, ante o modus operandi adotado".
+  > 3. Tendo sido responsável pela emissão de notas fiscais falsas para dar aparência de legalidade aos negócios relacionados ao FIP LSH/BARRA DA TIJUCA/RJ, sem, todavia, maior protagonismo na estrutura do grupo criminoso, e já tendo sido desarticulada a organização delitiva, não mais se apresenta a prisão cautelar como único meio adequado e necessário para a tutela dos interesses que, no momento da prisão, se encontravam sob risco de lesão (sobretudo a evitação da prática de novos crimes), sendo suficiente, para eliminar tal risco, a imposição de medidas cautelares pessoais com igual idoneidade para preservar esses interesses, em juízo de estrita proporcionalidade, na forma dos artigos 282, I e II c/c 319, ambos do Código de Processo Penal.
+  > 4. Habeas corpus concedido para substituir a prisão preventiva por cautelares descritas no voto, sem prejuízo de imposição de outras que o prudente arbítrio do Juiz natural da causa entender cabíveis e adequadas.
+  > (HC n. 495.894/DF, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 11/6/2019, DJe de 17/6/2019.)
 
-## 929. Súmula nº 546 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 14/10/2015. Publicado em 19/10/2015.
-- Crime / Tema: Crimes de falso · Competência
-- Resumo: Uso de documento falso: competência definida pelo órgão a quem o documento foi apresentado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-546.pdf
+## 929. REsp nº 1795341 / RS (STJ)
+- Decisão colegiada. Relator: Min. Nefi Cordeiro. Sexta Turma. Publicado em 14/05/2019.
+- Crime / Tema: Crimes militares · Quebra de sigilo · Quebra da cadeia de custódia · Acesso da defesa às provas · Prescrição
+- Resumo: A defesa tem direito de acessar todos os áudios da interceptação; a seleção dos trechos só pela acusação quebra a cadeia de custódia e viola a paridade de armas (art. 9º da Lei 9.296/96). Prova anulada e prescrição reconhecida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-1795341.pdf
 - Ementa oficial:
-  > A competência para processar e julgar o crime de uso de documento falso é firmada em razão da entidade ou órgão ao qual foi apresentado o documento público, não importando a qualificação do órgão expedidor.
-  > (Súmula n. 546, Terceira Seção, julgado em 14/10/2015, DJe de 19/10/2015.)
+  > RECURSO ESPECIAL. ART. 305 DO CPM. NULIDADE. INTERCEPTAÇÃO TELEFÔNICA. PROVA EMPRESTADA. QUEBRA DA CADEIA DE CUSTÓDIA DA PROVA. FALTA DE ACESSO À INTEGRALIDADE DAS CONVERSAS. EVIDENCIADO PELO TRIBUNAL DE ORIGEM A EXISTÊNCIA DE ÁUDIOS DESCONTINUADOS, SEM ORDENAÇÃO, SEQUENCIAL LÓGICA E COM OMISSÃO DE TRECHOS DA DEGRAVAÇÃO. FILTRAGEM ESTABELECIDA SEM A PRESENÇA DO DEFENSOR. NULIDADE RECONHECIDA. PRESCRIÇÃO CONFIGURADA. RECURSOS PROVIDOS. DECRETADA A EXTINÇÃO DA PUNIBILIDADE.
+  > 1. A quebra da cadeia de custódia tem como objetivo garantir a todos os acusados o devido processo legal e os recursos a ele inerentes, como a ampla defesa, o contraditório e principalmente o direito à prova lícita. O instituto abrange todo o caminho que deve ser percorrido pela prova até sua análise pelo magistrado, sendo certo que qualquer interferência durante o trâmite processual pode resultar na sua imprestabilidade (RHC 77.836/PA, Rel. Ministro RIBEIRO DANTAS, QUINTA TURMA, julgado em 05/02/2019, DJe 12/02/2019).
+  > 2. É dever o Estado a disponibilização da integralidade das conversas advindas nos autos de forma emprestada, sendo inadmissível a seleção pelas autoridades de persecução de partes dos áudios interceptados.
+  > 3. A apresentação de parcela do produto extraído dos áudios, cuja filtragem foi estabelecida sem a presença do defensor, acarreta ofensa ao princípio da paridade de armas e ao direito à prova, porquanto a pertinência do acervo probatório não pode ser realizado apenas pela acusação, na medida em que gera vantagem desarrazoada em detrimento da defesa.
+  > 4. Reconhecida a nulidade, inegável a superveniência da prescrição, com fundamento no art. 61 do CPP.
+  > 5. Recursos especiais providos para declarar a nulidade da interceptação telefônica e das provas dela decorrentes, reconhecendo, por consequência, a superveniência da prescrição da pretensão punitiva do Estado, de ofício.
+  > (REsp n. 1.795.341/RS, relator Ministro Nefi Cordeiro, Sexta Turma, julgado em 7/5/2019, DJe de 14/5/2019.)
 
-## 930. Súmula nº 542 (STJ)
+## 930. Súmula nº 631 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 26/08/2015. Publicado em 31/08/2015.
-- Crime / Tema: Violência doméstica
-- Resumo: Lesão corporal em violência doméstica contra a mulher: ação penal pública incondicionada.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-542.pdf
+- Súmula aprovada pela Terceira Seção em 24/04/2019. Publicado em 29/04/2019.
+- Crime / Tema: Execução penal
+- Resumo: O indulto extingue só os efeitos primários da condenação, não os secundários.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-631.pdf
 - Ementa oficial:
-  > A ação penal relativa ao crime de lesão corporal resultante de violência doméstica contra a mulher é pública incondicionada.
-  > (Súmula n. 542, Terceira Seção, julgado em 26/8/2015, DJe de 31/8/2015.)
+  > O indulto extingue os efeitos primários da condenação (pretensão executória), mas não atinge os efeitos secundários, penais ou extrapenais.
+  > (Súmula n. 631, Terceira Seção, julgado em 24/4/2019, DJe de 29/4/2019.)

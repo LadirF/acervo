@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 98 de 101 (decisões 971 a 980)
+# Acervo de Jurisprudência — Cury Advogados — parte 98 de 104 (decisões 971 a 980)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 893 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 923 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,102 +8,102 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 971. Súmula nº 269 (STJ)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 22/05/2002. Publicado em 29/05/2002.
-- Crime / Tema: Dosimetria
-- Resumo: Reincidente com pena de até 4 anos e circunstâncias judiciais favoráveis pode começar no semiaberto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-269.pdf
-- Ementa oficial:
-  > É admissível a adoção do regime prisional semi-aberto aos reincidentes condenados a pena igual ou inferior a quatro anos se favoráveis as circunstâncias judiciais.
-  > (Súmula n. 269, Terceira Seção, julgado em 22/5/2002, DJ de 29/5/2002.)
-
-## 972. Súmula nº 243 (STJ)
+## 971. Súmula Vinculante nº 35 (STF)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Corte Especial em 11/12/2000. Publicado em 05/02/2001.
-- Crime / Tema: Suspensão condicional do processo · Continuidade delitiva
-- Resumo: Sursis processual não cabe em concurso material, formal ou continuidade se a pena mínima, somada ou aumentada, passar de 1 ano.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-243.pdf
+- Súmula vinculante aprovada pelo Plenário em 16/10/2014. Publicado em 24/10/2014.
+- Crime / Tema: Suspensão condicional do processo
+- Resumo: Homologação da transação penal não faz coisa julgada; descumprida, o MP pode retomar a persecução.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sv-35.pdf
 - Ementa oficial:
-  > O benefício da suspensão do processo não é aplicável em relação às infrações penais cometidas em concurso material, concurso formal ou continuidade delitiva, quando a pena mínima cominada, seja pelo somatório, seja pela incidência da majorante, ultrapassar o limite de um (01) ano.
-  > (Súmula n. 243, Corte Especial, julgado em 11/12/2000, DJ de 5/2/2001.)
+  > A homologação da transação penal prevista no artigo 76 da Lei 9.099/1995 não faz coisa julgada material e, descumpridas suas cláusulas, retoma-se a situação anterior, possibilitando-se ao Ministério Público a continuidade da persecução penal mediante oferecimento de denúncia ou requisição de inquérito policial.
+  > (STF, Súmula Vinculante n. 35, Tribunal Pleno, aprovada em 16/10/2014, DJe de 24/10/2014.)
 
-## 973. Súmula nº 241 (STJ)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 23/08/2000. Publicado em 15/09/2000.
-- Crime / Tema: Dosimetria
-- Resumo: A reincidência não pode ser agravante e, ao mesmo tempo, circunstância judicial (bis in idem).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-241.pdf
-- Ementa oficial:
-  > A reincidência penal não pode ser considerada como circunstância agravante e, simultaneamente, como circunstância judicial.
-  > (Súmula n. 241, Terceira Seção, julgado em 23/8/2000, DJ de 15/9/2000.)
-
-## 974. Súmula nº 234 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 13/12/1999. Publicado em 07/02/2000.
-- Crime / Tema: Atuação do Ministério Público
-- Resumo: Membro do MP que participou da investigação não fica impedido nem suspeito para denunciar.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-234.pdf
-- Ementa oficial:
-  > A participação de membro do Ministério Público na fase investigatória criminal não acarreta o seu impedimento ou suspeição para o oferecimento da denúncia.
-  > (Súmula n. 234, Terceira Seção, julgado em 13/12/1999, DJ de 7/2/2000.)
-
-## 975. Súmula nº 231 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 22/09/1999. Publicado em 15/10/1999.
-- Crime / Tema: Dosimetria
-- Resumo: Atenuante não reduz a pena abaixo do mínimo legal.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-231.pdf
-- Ementa oficial:
-  > A incidência da circunstância atenuante não pode conduzir à redução da pena abaixo do mínimo legal.
-  > (Súmula n. 231, Terceira Seção, julgado em 22/9/1999, DJ de 15/10/1999.)
-
-## 976. Súmula nº 220 (STJ)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 12/05/1999. Publicado em 19/05/1999.
-- Crime / Tema: Prescrição
-- Resumo: A reincidência não influi no prazo da prescrição da pretensão punitiva.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-220.pdf
-- Ementa oficial:
-  > A reincidência não influi no prazo da prescrição da pretensão punitiva.
-  > (Súmula n. 220, Terceira Seção, julgado em 12/5/1999, DJ de 19/5/1999.)
-
-## 977. Súmula nº 208 (STJ)
+## 972. Súmula Vinculante nº 36 (STF)
 - **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 27/05/1998. Publicado em 03/06/1998.
-- Crime / Tema: Crimes contra a Administração Pública · Competência
-- Resumo: Prefeito que desvia verba sujeita a prestação de contas a órgão federal responde na Justiça Federal.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-208.pdf
+- Súmula vinculante aprovada pelo Plenário em 16/10/2014. Publicado em 24/10/2014.
+- Crime / Tema: Competência · Crimes de falso
+- Resumo: Falsificação e uso de CIR ou CHA da Marinha por civil são da Justiça Federal comum.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sv-36.pdf
 - Ementa oficial:
-  > Compete à Justiça Federal processar e julgar prefeito municipal por desvio de verba sujeita a prestação de contas perante órgão federal.
-  > (Súmula n. 208, Terceira Seção, julgado em 27/5/1998, DJ de 3/6/1998.)
+  > Compete à Justiça Federal comum processar e julgar civil denunciado pelos crimes de falsificação e de uso de documento falso quando se tratar de falsificação da Caderneta de Inscrição e Registro (CIR) ou de Carteira de Habilitação de Amador (CHA), ainda que expedidas pela Marinha do Brasil.
+  > (STF, Súmula Vinculante n. 36, Tribunal Pleno, aprovada em 16/10/2014, DJe de 24/10/2014.)
 
-## 978. Súmula nº 209 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 27/05/1998. Publicado em 03/06/1998.
-- Crime / Tema: Crimes contra a Administração Pública · Competência
-- Resumo: Prefeito que desvia verba já incorporada ao patrimônio municipal responde na Justiça Estadual.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-209.pdf
+## 973. Súmula nº 511 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 11/06/2014. Publicado em 16/06/2014.
+- Crime / Tema: Furto
+- Resumo: Furto privilegiado é possível no furto qualificado, se a qualificadora for objetiva e houver primariedade e pequeno valor.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-511.pdf
 - Ementa oficial:
-  > Compete à Justiça Estadual processar e julgar prefeito por desvio de verba transferida e incorporada ao patrimônio municipal.
-  > (Súmula n. 209, Terceira Seção, julgado em 27/5/1998, DJ de 3/6/1998.)
+  > É possível o reconhecimento do privilégio previsto no § 2º do art. 155 do CP nos casos de crime de furto qualificado, se estiverem presentes a primariedade do agente, o pequeno valor da coisa e a qualificadora for de ordem objetiva.
+  > (Súmula n. 511, Terceira Seção, julgado em 11/6/2014, DJe de 16/6/2014.)
 
-## 979. Súmula nº 200 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 22/10/1997. Publicado em 29/10/1997.
-- Crime / Tema: Crimes de falso · Competência
-- Resumo: Uso de passaporte falso: competente o juízo federal do lugar da consumação.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-200.pdf
+## 974. Súmula nº 513 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 11/06/2014. Publicado em 16/06/2014.
+- Crime / Tema: Armas de fogo (Estatuto do Desarmamento)
+- Resumo: A abolitio criminis temporária do Estatuto alcança a posse de arma com numeração raspada, até 23/10/2005.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-513.pdf
 - Ementa oficial:
-  > O juízo federal competente para processar e julgar acusado de crime de uso de passaporte falso é o do lugar onde o delito se consumou.
-  > (Súmula n. 200, Terceira Seção, julgado em 22/10/1997, DJ de 29/10/1997.)
+  > A 'abolitio criminis' temporária prevista na Lei n. 10.826/2003 aplica-se ao crime de posse de arma de fogo de uso permitido com numeração, marca ou qualquer outro sinal de identificação raspado, suprimido ou adulterado, praticado somente até 23/10/2005.
+  > (Súmula n. 513, Terceira Seção, julgado em 11/6/2014, DJe de 16/6/2014.)
 
-## 980. Súmula nº 191 (STJ)
+## 975. Súmula nº 500 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 25/06/1997. Publicado em 01/08/1997.
-- Crime / Tema: Prescrição · Pronúncia · Tribunal do Júri
-- Resumo: A pronúncia interrompe a prescrição, mesmo que o Júri depois desclassifique o crime.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-191.pdf
+- Súmula aprovada pela Terceira Seção em 23/10/2013. Publicado em 28/10/2013.
+- Crime / Tema: Corrupção de menores
+- Resumo: Corrupção de menores (art. 244-B do ECA) é crime formal: dispensa prova da efetiva corrupção.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-500.pdf
 - Ementa oficial:
-  > A pronúncia é causa interruptiva da prescrição, ainda que o Tribunal do Júri venha a desclassificar o crime.
-  > (Súmula n. 191, Terceira Seção, julgado em 25/6/1997, DJ de 1/8/1997.)
+  > A configuração do crime do art. 244-B do ECA independe da prova da efetiva corrupção do menor, por se tratar de delito formal.
+  > (Súmula n. 500, Terceira Seção, julgado em 23/10/2013, DJe de 28/10/2013.)
+
+## 976. Súmula nº 501 (STJ)
+- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
+- Súmula aprovada pela Terceira Seção em 23/10/2013. Publicado em 28/10/2013.
+- Crime / Tema: Tráfico de drogas · Dosimetria
+- Resumo: Lei 11.343/2006 retroage se, aplicada por inteiro, for mais favorável; vedada a combinação de leis.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-501.pdf
+- Ementa oficial:
+  > É cabível a aplicação retroativa da Lei n. 11.343/2006, desde que o resultado da incidência das suas disposições, na íntegra, seja mais favorável ao réu do que o advindo da aplicação da Lei n. 6.368/1976, sendo vedada a combinação de leis.
+  > (Súmula n. 501, Terceira Seção, julgado em 23/10/2013, DJe de 28/10/2013.)
+
+## 977. Súmula nº 502 (STJ)
+- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
+- Súmula aprovada pela Terceira Seção em 23/10/2013. Publicado em 28/10/2013.
+- Crime / Tema: Violação de direito autoral
+- Resumo: Expor à venda CDs e DVDs piratas é crime do art. 184, § 2º, do CP.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-502.pdf
+- Ementa oficial:
+  > Presentes a materialidade e a autoria, afigura-se típica, em relação ao crime previsto no art. 184, § 2º, do CP, a conduta de expor à venda CDs e DVDs piratas.
+  > (Súmula n. 502, Terceira Seção, julgado em 23/10/2013, DJe de 28/10/2013.)
+
+## 978. Súmula nº 491 (STJ)
+- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
+- Súmula aprovada pela Terceira Seção em 08/08/2012. Publicado em 13/08/2012.
+- Crime / Tema: Execução penal
+- Resumo: É inadmissível a progressão de regime per saltum.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-491.pdf
+- Ementa oficial:
+  > É inadmissível a chamada progressão per saltum de regime prisional.
+  > (Súmula n. 491, Terceira Seção, julgado em 8/8/2012, DJe de 13/8/2012.)
+
+## 979. Súmula nº 492 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 08/08/2012. Publicado em 13/08/2012.
+- Crime / Tema: Ato infracional (ECA) · Tráfico de drogas
+- Resumo: Ato infracional análogo ao tráfico, por si só, não impõe internação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-492.pdf
+- Ementa oficial:
+  > O ato infracional análogo ao tráfico de drogas, por si só, não conduz obrigatoriamente à imposição de medida socioeducativa de internação do adolescente.
+  > (Súmula n. 492, Terceira Seção, julgado em 8/8/2012, DJe de 13/8/2012.)
+
+## 980. Súmula nº 493 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 08/08/2012. Publicado em 13/08/2012.
+- Crime / Tema: Execução penal
+- Resumo: Pena substitutiva (art. 44 do CP) não pode ser condição especial do regime aberto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-493.pdf
+- Ementa oficial:
+  > É inadmissível a fixação de pena substitutiva (art. 44 do CP) como condição especial ao regime aberto.
+  > (Súmula n. 493, Terceira Seção, julgado em 8/8/2012, DJe de 13/8/2012.)

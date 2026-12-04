@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 35 de 101 (decisões 341 a 350)
+# Acervo de Jurisprudência — Cury Advogados — parte 35 de 104 (decisões 341 a 350)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 893 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 923 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,107 +8,91 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 341. RHC nº 253240 / SP (STJ)
-- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 19/11/2026.
-- Crime / Tema: Cannabis medicinal
-- Resumo: Cabe salvo-conduto (HC preventivo) para cultivo doméstico de Cannabis e importação de sementes com fins medicinais, quando há laudo médico, autorização da ANVISA e laudo agronômico; recurso provido para conceder 133 plantas e 152 sementes por ano.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-253240.pdf
+## 341. HC nº 1140142 / SP (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Receptação · Fundada suspeita · Busca e apreensão
+- Resumo: Nervosismo ou "atitude suspeita" genérica, sem descrever como se manifestou nem sua ligação com crime em curso, não configura fundada suspeita para a busca pessoal (arts. 240, § 2º, e 244 do CPP); provas ilícitas e ação penal trancada.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1140142.pdf
 
-## 342. REsp nº 2260696 / PA (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Tráfico de drogas · Fundada suspeita · Busca e apreensão
-- Resumo: Dispersar-se de grupo e gerar impressão subjetiva dos policiais, sem dado objetivo anterior, não configura fundada suspeita para busca pessoal (art. 244 do CPP); sentença absolutória restabelecida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2260696.pdf
-- Ementa oficial:
-  > RECURSO ESPECIAL. PENAL. PROCESSUAL PENAL. TRÁFICO DE DROGAS. BUSCA PESSOAL. AUSÊNCIA DE FUNDADA SUSPEITA. PATRULHAMENTO DE ROTINA. DISPERSÃO DE GRUPO. IMPRESSÃO SUBJETIVA DOS AGENTES. AUSÊNCIA DE CÂMERAS CORPORAIS, DENÚNCIA ANÔNIMA PRÉVIA, CAMPANA OU OPERAÇÃO POLICIAL DIRIGIDA. ILICITUDE DAS PROVAS. TEORIA DOS FRUTOS DA ÁRVORE ENVENENADA. RESTABELECIMENTO DA SENTENÇA ABSOLUTÓRIA.
-  > 1. Trata-se de recurso especial interposto contra acórdão que, ao dar provimento à apelação do Ministério Público, reformou sentença absolutória e condenou a recorrente à pena de 4 anos e 2 meses de reclusão, em regime semiaberto, e 420 dias-multa, como incursa no art. 33, caput, c/c o § 4º, da Lei n. 11.343/2006.
-  > 2. A questão em discussão consiste em definir se a busca pessoal realizada durante patrulhamento ostensivo de rotina, motivada unicamente pela dispersão de grupo ao avistar a viatura policial, sem investigação prévia, denúncia anônima especificada, campana, operação policial dirigida, câmeras corporais ou qualquer outro elemento objetivo e verificável, preenche o requisito de fundada suspeita previsto no art. 244 do Código de Processo Penal.
-  > 3. O art. 244 do Código de Processo Penal condiciona a realização de busca pessoal sem mandado judicial à existência de fundada suspeita, baseada em elementos objetivos, concretos e verificáveis que indiquem, no momento da abordagem, que o indivíduo oculta consigo arma proibida, drogas ou objetos que constituam corpo de delito. Impressões subjetivas dos agentes, tirocínio policial e a percepção de conduta suspeita genérica não preenchem esse standard probatório.
-  > 4. No caso, a abordagem decorreu de patrulhamento ostensivo de rotina em que os policiais avistaram um grupo de pessoas reunidas em via pública e, ao se aproximarem, viram os integrantes se dispersar. Não havia denúncia anônima especificada sobre o local ou sobre a recorrente, nenhuma operação policial prévia direcionada ao endereço, nenhuma campana, nem qualquer informação de inteligência policial. A dispersão do grupo foi o único elemento utilizado para justificar a revista.
-  > 5. Não há registro nos autos de que os policiais utilizavam câmeras corporais durante a diligência, o que impede qualquer controle objetivo sobre as circunstâncias da abordagem. Igualmente, não se registrou qualquer comportamento evasivo individualizado da recorrente, tentativa de fuga, ato de arremessar ou ocultar objeto, nem nenhuma outra conduta concreta que, referida especificamente a ela, pudesse gerar suspeita fundada de que portava entorpecentes.
-  > 6. A circunstância de o companheiro da recorrente ser conhecido da polícia por suposto envolvimento criminoso não se projeta automaticamente sobre ela. A suspeita há de recair sobre a pessoa efetivamente abordada, com base em dados objetivos relativos à sua conduta no momento da diligência, e não sobre vínculos pessoais ou familiares com terceiros investigados. Admitir o contrário equivaleria a validar uma forma de responsabilidade por associação incompatível com as garantias do Estado Democrático de Direito.
-  > 7. O local da abordagem é uma via pública. O acórdão recorrido não registrou que o endereço fosse reconhecido, à época, como ponto de tráfico de entorpecentes de forma estável e notória. Ainda que assim fosse, a simples permanência em localidade associada ao tráfico também não configura, por si só, fundada suspeita apta a legitimar a revista pessoal de qualquer indivíduo presente no lugar.
-  > 8. A eventual coerência dos depoimentos dos policiais militares entre si não supre a ausência de justa causa para a busca pessoal. O standard probatório exigido pelo art. 244 do Código de Processo Penal deve ser aferido com base no que existia antes da diligência, e não retroativamente validado pelo encontro fortuito de substância ilícita. A descoberta do entorpecente não convalida a revista realizada sem fundada suspeita prévia.
-  > 9. Reconhecida a ilicitude da busca pessoal, todas as provas dela decorrentes são igualmente nulas, nos termos do art. 157, § 1º, do Código de Processo Penal, pela teoria dos frutos da árvore envenenada. Sem as provas obtidas por derivação do ato ilegal, a materialidade delitiva não se sustenta, impondo-se o restabelecimento da sentença absolutória.
-  > 10. Recurso especial provido.
-  > (REsp n. 2.260.696/PA, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
-
-## 343. REsp nº 2151118 / PR (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
+## 342. AgRg no HC nº 981452 / MG (STJ)
+- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 19/11/2026.
 - Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
-- Resumo: Denúncia anônima sem investigação prévia e anuência do morador não documentada não justificam busca domiciliar (art. 157 do CPP); provas ilícitas e absolvição.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2151118.pdf
+- Resumo: A apreensão de droga na via pública, sem indício concreto de uso da casa para o tráfico, não autoriza o ingresso domiciliar (art. 5º, XI, da CF; Tema 280/STF); anuladas as provas da residência e as derivadas, ressalvada a apreensão na via, e desprovido o agravo do MP.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-981452.pdf
 - Ementa oficial:
-  > PENAL E PROCESSUAL PENAL. RECURSO ESPECIAL. TRÁFICO DE DROGAS. BUSCA DOMICILIAR SUBSIDIADA EM DENÚNCIA ANÔNIMA. AUSÊNCIA DE PRÉVIA INVESTIGAÇÃO OU CAMPANA. NULIDADE. AUSÊNCIA DE REGISTRO DA ANUÊNCIA DO MORADOR. ABSOLVIÇÃO.
-  > 1. Hipótese em que a prova decorrente do ingresso policial no domicílio deve ser reputada ilícita, porque conforme consta na sentença e no acórdão, os policiais teriam se dirigido à residência do acusado, em razão de denúncia anônima, sem nenhuma notícia de prévia investigação ou campana que justificassem as fundadas razões para a medida.
-  > 2. Embora as instâncias ordinárias tenham asseverado que o acesso dos policiais ao domicílio do acusado foi franqueado, não há comprovação de que tal acesso tenha ocorrido nos moldes delimitados no julgamento do HC n. 598.051/SP.
-  > 3. Recurso especial provido.
-  > (REsp n. 2.151.118/PR, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
+  > AGRAVO REGIMENTAL NO HABEAS CORPUS. TRÁFICO DE DROGAS. DIREÇÃO PERIGOSA. RESISTÊNCIA. DESOBEDIÊNCIA. POSSE DE MUNIÇÕES. BUSCA PESSOAL E/ OU VEICULAR. INVASÃO DOMICILIAR. JUSTA CAUSA (ART. 244 DO CPP). INVIOLABILIDADE DE DOMICÍLIO (ART. 5º, XI, CF; RE 603.616/RO). LICITUDE DA BUSCA PESSOAL/VEICULAR. ILICITUDE DO INGRESSO DOMICILIAR E DAS PROVAS DERIVADAS. AUSÊNCIA DE ELEMENTOS PRÉVIOS CONCRETOS SOBRE USO DA RESIDÊNCIA PARA O TRÁFICO. FUNDADAS RAZÕES NÃO CONFIGURADAS. AGRAVO REGIMENTAL NÃO PROVIDO.
+  > 1. A Constituição da República, em seu art. 5º, LVI, repudia as provas originalmente ilícitas, bem como as que delas derivarem, como parte de uma política criminal inibidora do uso, pelo Estado, de meios ilegais para a obtenção de provas incriminatórias.
+  > 2. Diante de flagrante ilegalidade, é possível a concessão de habeas corpus de ofício, de modo que não se sustenta a alegação de que o trânsito em julgado impediria a análise da impetração.
+  > 3. Segundo o disposto no art. 244 do CPP, “A busca pessoal independerá de mandado, no caso de prisão ou quando houver fundada suspeita de que a pessoa esteja na posse de arma proibida ou de objetos ou papéis que constituam corpo de delito, ou quando a medida for determinada no curso de busca domiciliar”. Em julgamento sobre o tema, a Sexta Turma do STJ estabeleceu critérios para a medida: “1. Exige-se, em termos de standard probatório para busca pessoal ou veicular sem mandado judicial, a existência de fundada suspeita (justa causa) […]
+  > 2. Entretanto, a normativa constante do art. 244 do CPP não se limita a exigir que a suspeita seja fundada. É preciso, também, que esteja relacionada à ‘posse de arma proibida ou de objetos ou papéis que constituam corpo de delito’ […]
+  > 3. Não satisfazem a exigência legal, por si sós, meras informações de fonte não identificada […]
+  > 4. O fato de haverem sido encontrados objetos ilícitos […] após a revista não convalida a ilegalidade prévia […]
+  > 5. A violação dessas regras e condições legais para busca pessoal resulta na ilicitude das provas obtidas […]” (RHC n. 158.580/BA, Rel. Ministro Rogerio Schietti, 6ª T., DJe 25/4/2022).
+  > 4. Com relação à busca veicular, a Corte equipara-a à busca pessoal, reafirmando que o art. 244 do CPP rege a atuação: “[…] com relação à busca veicular, sabe-se que esta Corte Superior a equipara à busca pessoal, e o art. 244 do CPP assevera que ‘a busca pessoal independerá de mandado, no caso de prisão ou quando houver fundada suspeita […]’” (HC n. 691.441/SP, Rel. Ministro Antonio Saldanha Palheiro, 6ª T., DJe 26/4/2022).
+  > 5. No caso concreto, o Ministério Público narrou que, em 12/3/2020, o denunciado desobedeceu ordem de parada, empreendeu fuga em alta velocidade, arremessou objeto posteriormente identificado como pino de cocaína, foi contido após perseguição e busca pessoal sem apreensão de ilícitos, tendo os policiais se dirigido à residência “por haver suspeitas de que pudesse haver mais substância entorpecente”, onde localizaram expressiva quantidade de drogas, munições e apetrechos.
+  > 6. A abordagem não decorreu de subjetivismo policial: os elementos indicaram fundadas suspeitas de posse de objeto que constitui corpo de delito, notadamente a desobediência à ordem de parada, a direção perigosa e a ausência de habilitação, o que evidencia justa causa para a busca pessoal e veicular.
+  > 7. Quanto à inviolabilidade de domicílio, o STF, no RE n. 603.616/RO (Tema 280), fixou que “a entrada forçada em domicílio sem mandado judicial só é lícita, mesmo em período noturno, quando amparada em fundadas razões, devidamente justificadas a posteriori, que indiquem que dentro da casa ocorre situação de flagrante delito […]” (Rel. Ministro Gilmar Mendes, DJe 10/5/2016). As fundadas razões devem ser anteriores ao ingresso, não se admitindo que a constatação posterior de flagrância justifique a medida.
+  > 8. O STJ, ao dar concretude às “fundadas razões” extraídas do art. 240, § 1º, do CPP, tem exigido elementos prévios e concretos que indiquem crime no interior do imóvel (REsp n. 1.574.681/RS, Rel. Ministro Rogerio Schietti, DJe 30/5/2017).
+  > 9. No caso, a mera apreensão de um pino de cocaína em via pública não autoriza, por si, busca no interior da residência, ausentes indicativos concretos de que a casa estivesse sendo usada como base para o tráfico naquele momento.
+  > 10. Diante disso, verifica-se que a descoberta a posteriori de situação de flagrante decorreu de ingresso ilícito na moradia, em violação ao direito fundamental à inviolabilidade de domicílio, o que torna imprestáveis as provas obtidas e as delas derivadas.
+  > 11. No agravo regimental, a acusação não trouxe elementos concretos adicionais capazes de alterar os fundamentos, sendo assente que o agravo deve apresentar novos argumentos aptos a modificar o entendimento.
+  > 12. Agravo regimental não provido.
+  > (AgRg no HC n. 981.452/MG, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 12/11/2026, DJEN de 19/11/2026.)
 
-## 344. AgRg no REsp nº 1860570 / MT (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Corrupção passiva · Lavagem de dinheiro
-- Resumo: Receber ou repassar vantagem por interposta pessoa, como exaurimento da corrupção, não configura lavagem sem atos autônomos de ocultação ou dissimulação (art. 1º da Lei 9.613/1998); absolvição restabelecida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-1860570.pdf
+## 343. AgRg no HC nº 957032 / PE (STJ)
+- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Organização criminosa · Tráfico de drogas · Lavagem de dinheiro · Armas de fogo (Estatuto do Desarmamento) · Busca e apreensão
+- Resumo: A busca e apreensão exige indícios de autoria, fundadas razões e necessidade concreta; despacho genérico que não adota fundamentos por remissão é inválido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-957032.pdf
 - Ementa oficial:
-  > AGRAVO REGIMENTAL EM RECURSO ESPECIAL. CORRUPÇÃO PASSIVA. LAVAGEM DE CAPITAIS. TRANSFERÊNCIA DE VALORES POR INTERPOSTA PESSOA. MERO EXAURIMENTO DO DELITO ANTECEDENTE. AUSÊNCIA DE ATOS AUTÔNOMOS DE OCULTAÇÃO OU DISSIMULAÇÃO. PRECEDENTE DO SUPREMO TRIBUNAL FEDERAL (AP 644). ABSOLVIÇÃO RESTABELECIDA.
-  > 1. O simples recebimento ou repasse de vantagem indevida por intermédio de interposta pessoa, quando inserido na própria dinâmica do delito antecedente, não configura, por si só, o crime de lavagem de capitais.
-  > 2. A caracterização do delito previsto no art. 1º da Lei n. 9.613/1998 exige a demonstração de atos autônomos de ocultação, dissimulação ou reintegração de bens, direitos ou valores, distintos daqueles necessários à consumação ou ao exaurimento da infração penal antecedente.
-  > 3. Hipótese em que a moldura fática delineada pelas instâncias ordinárias evidencia que a utilização da parte agravante como interposta pessoa se destinou exclusivamente a viabilizar o recebimento da vantagem indevida pelo parlamentar, sem a prática de condutas autônomas aptas a caracterizar a lavagem de capitais.
-  > 4. Agravo regimental provido para restabelecer a absolvição da parte agravante quanto ao delito de lavagem de capitais.
-  > (AgRg no REsp n. 1.860.570/MT, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
+  > AGRAVO REGIMENTAL NO HABEAS CORPUS. ORGANIZAÇÃO CRIMINOSA, TRÁFICO DE DROGAS, LAVAGEM DE CAPITAIS, POSSE/PORTE DE ARMA DE FOGO, USURA E SONEGAÇÃO FISCAL. BUSCA DOMICILIAR. FUNDAMENTAÇÃO. TÉCNICA DE FUNDAMENTAÇÃO PER RELATIONEM. PROVAS ILÍCITAS E DERIVADAS. ADEQUAÇÃO DO HABEAS CORPUS. NULIDADE. AGRAVO REGIMENTAL NÃO PROVIDO.
+  > 1. O habeas corpus é a via adequada para pleitear a nulidade de provas, como no caso em apreço, pois ainda que não se revele imediata ameaça ao direito de locomoção, a continuidade das investigações baseada em prova ilícita pode gerar início da persecução penal e, consequentemente, eventual futura restrição à liberdade da parte.
+  > 2. Consoante imposição do art. 93, IX, primeira parte, da Constituição da República de 1988, “todos os julgamentos dos órgãos do Poder Judiciário serão públicos, e fundamentadas todas as decisões, sob pena de nulidade”, exigência que funciona como garantia da atuação imparcial e secundum legis (sentido lato) do órgão julgador.
+  > 3. À luz do referido comando constitucional, é necessária fundamentação idônea a justificar a medida de busca e apreensão, mediante demonstração da presença de indícios de autoria e da existência de fundadas razões (art. 240, § 1º, do CPP), a fim de evidenciar a necessidade da medida naquele estágio da persecução penal.
+  > 4. Conforme visto, não houve fundamentação concreta e idônea a justificar a medida de busca e apreensão, porquanto o Juízo singular não demonstrou nem a presença de indícios de autoria, nem a existência de fundadas razões (art. 240, § 1º, do CPP), muito menos a necessidade da medida, evidenciando-se, assim, o caráter genérico da decisão.
+  > 5. Não se desconhece que esta Corte Superior admite o emprego da técnica de fundamentação per relationem. Contudo, no caso, nem sequer se pode falar que haja sido utilizada essa técnica de fundamentação, porquanto o Magistrado não afirmou que adotava como seus os fundamentos do pedido da autoridade policial; na verdade, limitou-se a deferi-lo com menções genéricas à observância do disposto nos arts. 240 e seguintes do CPP.
+  > 6. Ausentes fatos novos ou teses jurídicas diversas que permitam a análise do caso sob outro enfoque, deve ser mantida a decisão agravada. “É assente nesta Corte Superior de Justiça que o agravo regimental deve trazer novos argumentos capazes de alterar o entendimento anteriormente firmado, sob pena de ser mantida a r. decisão vergastada pelos próprios fundamentos” (AgRg no HC n. 749.888/RS, Rel. Ministro Jesuíno Rissato (Desembargador Convocado do TJDFT), 5ª T., DJe 26/8/2022).
+  > 7. Agravo regimental não provido.
+  > (AgRg no HC n. 957.032/PE, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 12/11/2026, DJEN de 19/11/2026.)
 
-## 345. AREsp nº 3403456 / SC (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Roubo · Reconhecimento de pessoa
-- Resumo: Reconhecimentos sem observância do art. 226 do CPP, e depoimentos que apenas os reiteram, não são prova independente (Tema 1.258/STJ); sem outra base, absolvição (art. 386, VII, do CPP).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3403456.pdf
+## 344. HC nº 1145357 / MS (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Tráfico de drogas · Porte de drogas para consumo pessoal
+- Resumo: Quantidade ínfima (8 g de maconha e 1 g de pasta-base), sem balança, anotações, compradores ou flagrante de venda, em acusados primários e usuário com internações, gera dúvida sobre a mercancia e impõe a desclassificação para o art. 28 da Lei 11.343/2006 (art. 156 do CPP); ordem concedida de ofício.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145357.pdf
 
-## 346. AREsp nº 3101127 / DF (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Abuso de autoridade e tortura · Reconhecimento de pessoa
-- Resumo: A inobservância do art. 226 do CPP invalida o reconhecimento como prova da autoria (Tema 1.258/STJ); cassada a condenação do recorrente, para o Tribunal reexaminar se há prova independente.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3101127.pdf
+## 345. HC nº 1143961 / RJ (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Dosimetria
+- Resumo: A natureza da droga (art. 42 da Lei 11.343/2006) não justifica elevar a pena-base quando a quantidade (19,65 g de cocaína) não é expressiva; pena-base ao mínimo, mantidas as condenações por tráfico e associação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1143961.pdf
 
-## 347. REsp nº 2236562 / RS (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Tráfico de drogas · Armas de fogo (Estatuto do Desarmamento) · Fundada suspeita · Busca e apreensão
-- Resumo: Infração administrativa de trânsito, sem comportamento suspeito prévio, não constitui fundada suspeita para busca pessoal e veicular (arts. 240, § 2º, e 244 do CPP); mantida a absolvição.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2236562.pdf
-- Ementa oficial:
-  > RECURSO ESPECIAL. PENAL. PROCESSO PENAL. TRÁFICO DE DROGAS. PORTE ILEGAL DE ARMA DE FOGO. BUSCA PESSOAL E VEICULAR. AUSÊNCIA DE FUNDADA SUSPEITA. ILICITUDE DAS PROVAS. ABSOLVIÇÃO MANTIDA.
-  > 1. Trata-se de recurso especial interposto contra acórdão que absolveu o réu, de ofício, em razão da nulidade da busca pessoal e veicular por ausência de fundada suspeita.
-  > 2. A questão controvertida consiste em definir se a abordagem motivada unicamente por infração administrativa de trânsito (placa de identificação dobrada), sem comportamento suspeito prévio do agente, autoriza a busca pessoal e a subsequente revista no baú da motocicleta sob alegada confissão informal.
-  > 3. Nos termos do art. 240, § 2º, e do art. 244, ambos do Código de Processo Penal, a busca pessoal sem mandado judicial exige fundada suspeita de que o indivíduo oculte consigo armas ou objetos ilícitos, não bastando a mera constatação de irregularidade administrativa de trânsito.
-  > 4. A suposta confissão informal do réu sobre a posse de drogas e arma no baú do veículo, logo após busca pessoal infrutífera, carece de verossimilhança e de comprovação idônea por meio de registro audiovisual, cujo ônus probatório incumbe ao Estado.
-  > 5. Recurso especial improvido.
-  > (REsp n. 2.236.562/RS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
+## 346. HC nº 1113446 / CE (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Homicídio qualificado · Prisão e medidas cautelares · Excesso de prazo
+- Resumo: A Súmula 21/STJ admite superação excepcional quando a prisão se prolonga sem previsão de júri (preso há mais de 4 anos, pronunciado há cerca de 2) por demora não imputável só à defesa; preventiva substituída por cautelares a fixar pelo juízo de origem.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1113446.pdf
 
-## 348. REsp nº 2185167 / GO (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Estupro de vulnerável
-- Resumo: Recurso do MP não conhecido por falta de impugnação específica e reexame de prova; mantida a extinção da ação penal por coisa julgada (segunda denúncia sobre fato já julgado, sem aditamento).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2185167.pdf
-- Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. RECURSO ESPECIAL. ESTUPRO DE VULNERÁVEL. AÇÃO PENAL EXTINTA NO JULGAMENTO DA APELAÇÃO. COISA JULGADA MATERIAL RECONHECIDA PELO TRIBUNAL DE ORIGEM. DUPLA PERSECUÇÃO PELOS MESMOS FATOS. SEGUNDA DENÚNCIA ALCANÇANDO O MESMO EVENTO JÁ ABRANGIDO NA PRIMEIRA AÇÃO PENAL. EXTENSÃO TEMPORAL DOS ABUSOS APURADA NA PRIMEIRA INSTRUÇÃO. NECESSIDADE DE ADITAMENTO DA DENÚNCIA. IMPUGNAÇÃO RECURSAL GENÉRICA. INOBSERVÂNCIA DA DIALETICIDADE RECURSAL. INCIDÊNCIA DA SÚMULA 283/STF. PRETENSÃO QUE DEMANDA REVOLVIMENTO DA MOLDURA FÁTICO-PROBATÓRIA. INCIDÊNCIA DA SÚMULA 7/STJ. Recurso especial não conhecido.
-  > (REsp n. 2.185.167/GO, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
+## 347. REsp nº 2304652 / RS (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Execução penal · Competência
+- Resumo: A unicidade da execução penal e o art. 51 do CP levam a multa cumulada com pena privativa cumprida em presídio estadual ao juízo estadual da execução, mesmo em condenação da Justiça Federal; recurso especial provido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2304652.pdf
 
-## 349. REsp nº 2256155 / MG (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Violência doméstica
-- Resumo: Segundo a premissa fixada pelo TJMG, o consentimento da vítima para contato sobre a guarda da filha, sem dolo de perturbá-la, afasta a tipicidade do art. 24-A da Lei 11.340/2006; recurso do MP desprovido por maioria (Súmula 7/STJ) e mantida a absolvição.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2256155.pdf
-- Ementa oficial:
-  > RECURSO ESPECIAL. DIREITO PENAL E PROCESSUAL PENAL. AMEAÇA E DESCUMPRIMENTO DE MEDIDAS PROTETIVAS. VIOLAÇÃO DO ART. 24-A DA LEI N. 11.340/2006. CONSENTIMENTO DA VÍTIMA. CONTATOS PARA TRATAR DA GUARDA DA FILHA. ANUÊNCIA RECONHECIDA PELO ACÓRDÃO. AUSÊNCIA DE DOLO DE PERTURBAR A INTEGRIDADE. ATIPICIDADE DA CONDUTA. ABSOLVIÇÃO COM FUNDAMENTO NO ART. 386, III, DO CPP. PRECEDENTES DO STJ. TESE DE RESTABELECIMENTO DA CONDENAÇÃO. ÓBICE DA SÚMULA 7/STJ. NECESSIDADE DE REEXAME FÁTICO-PROBATÓRIO.
-  > 1. No que se refere à tese recursal sobre o consentimento da vítima e a tipicidade do art. 24-A da Lei n. 11.340/2006, o voto condutor absolveu o recorrido com base em duas premissas essenciais: (i) anuência da vítima no contato mantido com o recorrido, exclusivamente para decidirem sobre questões atinentes à guarda da filha que possuem em comum; e (ii) ausência de dolo de perturbar a integridade física ou psíquica da ofendida, pois ele queria, tão somente, buscar a filha para passear e, assim que o fez, logo saiu do local.
-  > 2. Nos termos da jurisprudência desta Corte Superior, o consentimento da vítima para aproximação afasta ameaça ou lesão ao bem jurídico tutelado pelo art. 24-A, o que impõe o reconhecimento da atipicidade da conduta e absolvição com fundamento no art. 386, III, do Código de Processo Penal. Precedente.
-  > 3. Embora o recurso pretenda afastar a premissa de anuência da vítima no contato fixada no acórdão, à luz do voto vencido que registrou a não autorização para aproximação à residência; e redefinir o dolo do art. 24-A a partir do conhecimento e da voluntariedade do descumprimento. O acórdão recorrido, idoneamente, firmou a absolvição com base em consentimento para contatos strictu sensu ligados à guarda da filha e na ausência de intenção de importunar – qualificando a conduta como atípica –, em consonância com precedentes desta Corte que afastam a tipicidade do art. 24-A quando comprovado o consentimento da vítima.
-  > 4. O acórdão recorrido fixou, como premissa fática, que houve anuência da vítima para contatos exclusivamente atinentes à guarda da filha comum, bem como que a aproximação do recorrido teve a finalidade de buscar a criança e, após, se retirar. A tese recursal – de que o consentimento não pode ser presumido e de que jamais houve autorização para aproximação à residência – pretende afastar essa premissa, apoiando-se inclusive em trechos do voto vencido, o que demandaria reavaliação do conjunto fático-probatório para redefinir o alcance e a extensão do alegado consentimento, providência vedada na via especial.
-  > 5. Recurso especial improvido.
-  > (REsp n. 2.256.155/MG, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
+## 348. RHC nº 252685 / RN (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: A preventiva exige risco individualizado: a reiteração apontada era só do corréu, e 515,91 g de maconha e 19,44 g de cocaína, embora com indícios de mercancia, não são quantidade expressiva para prender réu primário; preventiva revogada, ressalvadas cautelares.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-252685.pdf
 
-## 350. AREsp nº 3402258 / SP (STJ)
-- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Direito ao silêncio · Dosimetria
-- Resumo: A ausência de confissão não restringe a minorante do tráfico privilegiado, sob pena de punir o exercício da não autoincriminação, e natureza e quantidade não expressivas, sem fundamentação concreta adicional, não justificam fração inferior a 2/3 (art. 33, § 4º, da Lei 11.343/2006); agravo não conhecido, mas concedido habeas corpus de ofício para aplicar 2/3.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3402258.pdf
+## 349. HC nº 1128021 / PR (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Homicídio qualificado · Lesão corporal grave · Tribunal do Júri · Dosimetria
+- Resumo: No Júri, a reincidência só incide se alegada nos debates (art. 492, I, b, do CPP); a menção do réu à condenação anterior no interrogatório não supre a omissão da acusação; agravante afastada e pena reduzida para 17 anos e 8 meses.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1128021.pdf
+
+## 350. HC nº 1117415 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: A falta grave exige prova concreta da autoria ou participação do apenado; o vínculo afetivo com a visitante que tenta introduzir droga não a presume (responsabilidade pessoal, art. 5º, XLV, da CF); restabelecida a absolvição na falta.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1117415.pdf

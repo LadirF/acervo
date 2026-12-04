@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 94 de 101 (decisões 931 a 940)
+# Acervo de Jurisprudência — Cury Advogados — parte 94 de 104 (decisões 931 a 940)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 893 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 923 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,109 +8,116 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 931. Súmula nº 534 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 10/06/2015. Publicado em 15/06/2015.
-- Crime / Tema: Execução penal
-- Resumo: Falta grave interrompe o prazo para progressão de regime, que recomeça da infração.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-534.pdf
-- Ementa oficial:
-  > A prática de falta grave interrompe a contagem do prazo para a progressão de regime de cumprimento de pena, o qual se reinicia a partir do cometimento dessa infração.
-  > (Súmula n. 534, Terceira Seção, julgado em 10/6/2015, DJe de 15/6/2015.)
-
-## 932. Súmula nº 535 (STJ)
+## 931. Súmula nº 617 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 10/06/2015. Publicado em 15/06/2015.
-- Crime / Tema: Execução penal
-- Resumo: Falta grave não interrompe o prazo para comutação de pena ou indulto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-535.pdf
+- Súmula aprovada pela Terceira Seção em 26/09/2018. Publicado em 01/10/2018.
+- Crime / Tema: Execução penal · Extinção da punibilidade
+- Resumo: Sem suspensão ou revogação do livramento condicional antes do fim do período de prova, extingue-se a punibilidade.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-617.pdf
 - Ementa oficial:
-  > A prática de falta grave não interrompe o prazo para fim de comutação de pena ou indulto.
-  > (Súmula n. 535, Terceira Seção, julgado em 10/6/2015, DJe de 15/6/2015.)
+  > A ausência de suspensão ou revogação do livramento condicional antes do término do período de prova enseja a extinção da punibilidade pelo integral cumprimento da pena.
+  > (Súmula n. 617, Terceira Seção, julgado em 26/9/2018, DJe de 1/10/2018.)
 
-## 933. Súmula nº 536 (STJ)
+## 932. Súmula nº 606 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 10/06/2015. Publicado em 15/06/2015.
-- Crime / Tema: Violência doméstica · Suspensão condicional do processo
-- Resumo: Sursis processual e transação penal não se aplicam aos delitos da Lei Maria da Penha.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-536.pdf
+- Súmula aprovada pela Terceira Seção em 11/04/2018. Publicado em 17/04/2018.
+- Crime / Tema: Princípio da insignificância
+- Resumo: Não se aplica a insignificância à transmissão clandestina de internet via radiofrequência (art. 183 da Lei 9.472/1997).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-606.pdf
 - Ementa oficial:
-  > A suspensão condicional do processo e a transação penal não se aplicam na hipótese de delitos sujeitos ao rito da Lei Maria da Penha.
-  > (Súmula n. 536, Terceira Seção, julgado em 10/6/2015, DJe de 15/6/2015.)
+  > Não se aplica o princípio da insignificância a casos de transmissão clandestina de sinal de internet via radiofrequência, que caracteriza o fato típico previsto no art. 183 da Lei n. 9.472/1997.
+  > (Súmula n. 606, Terceira Seção, julgado em 11/4/2018, DJe de 17/4/2018.)
 
-## 934. Súmula nº 526 (STJ)
+## 933. Súmula nº 607 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 13/05/2015. Publicado em 18/05/2015.
-- Crime / Tema: Execução penal
-- Resumo: Falta grave por crime doloso na execução dispensa o trânsito em julgado da condenação por esse crime.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-526.pdf
+- Súmula aprovada pela Terceira Seção em 11/04/2018. Publicado em 17/04/2018.
+- Crime / Tema: Tráfico de drogas · Dosimetria
+- Resumo: Majorante do tráfico transnacional se configura com a prova da destinação internacional, sem transpor a fronteira.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-607.pdf
 - Ementa oficial:
-  > O reconhecimento de falta grave decorrente do cometimento de fato definido como crime doloso no cumprimento da pena prescinde do trânsito em julgado de sentença penal condenatória no processo penal instaurado para apuração do fato.
-  > (Súmula n. 526, Terceira Seção, julgado em 13/5/2015, DJe de 18/5/2015.)
+  > A majorante do tráfico transnacional de drogas (art. 40, I, da Lei n. 11.343/2006) configura-se com a prova da destinação internacional das drogas, ainda que não consumada a transposição de fronteiras.
+  > (Súmula n. 607, Terceira Seção, julgado em 11/4/2018, DJe de 17/4/2018.)
 
-## 935. Súmula nº 527 (STJ)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 13/05/2015. Publicado em 18/05/2015.
-- Crime / Tema: Execução penal
-- Resumo: Medida de segurança não pode durar mais que o máximo da pena abstrata do delito.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-527.pdf
+## 934. Inq nº 3.994 / DF (STF)
+- Decisão colegiada. Relator: Min. Edson Fachin; redator do acórdão: Min. Dias Toffoli. Segunda Turma. Publicado em 06/04/2018.
+- Crime / Tema: Corrupção passiva · Lavagem de dinheiro · Colaboração premiada · Justa causa
+- Resumo: Palavra do colaborador sem corroboração não basta nem para receber a denúncia (art. 4º, § 16, da Lei 12.850/13); anotação feita pelo próprio colaborador não serve de corroboração. Denúncia rejeitada por falta de justa causa (art. 395, III, do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-inq-3994.pdf
 - Ementa oficial:
-  > O tempo de duração da medida de segurança não deve ultrapassar o limite máximo da pena abstratamente cominada ao delito praticado.
-  > (Súmula n. 527, Terceira Seção, julgado em 13/5/2015, DJe de 18/5/2015.)
+  > Inquérito. Corrupção passiva e lavagem de dinheiro (art. 317, § 1º, e art. 1º, § 4º, da Lei nº 9.613/98, c/c os arts. 29 e 69 do CP). Denúncia. Parlamentares federais. Suposto envolvimento em esquema de corrupção de agentes públicos relacionado à Diretoria de Abastecimento da Petrobras. Vantagens indevidas. Supostos recebimentos na forma de doações eleitorais oficiais, por intermédio de empresas de fachada e também em espécie. Imputações calcadas em depoimentos de réus colaboradores. Ausência de provas minimamente consistentes de corroboração. Fumus commissi delicti não demonstrado. Inexistência de justa causa para a ação penal. Denúncia rejeitada (art. 395, III, CPP) com relação aos parlamentares federais, com determinação de baixa dos autos ao primeiro grau quanto ao não detentor de prerrogativa de foro.
+  > 1. A justa causa para a ação penal consiste na exigência de suporte probatório mínimo a indicar a legitimidade da imputação e se traduz na existência, no inquérito policial ou nas peças de informação que instruem a denúncia, de elementos sérios e idôneos que demonstrem a materialidade do crime e de indícios razoáveis de autoria (Inq nº 3.719/DF, Segunda Turma, de minha relatoria, DJe de 29/10/14).
+  > 2. Na espécie, encontra-se ausente esse substrato probatório mínimo que autoriza a deflagração da ação penal.
+  > 3. Se os depoimentos do réu colaborador, sem outras provas minimamente consistentes de corroboração, não podem conduzir à condenação, também não podem autorizar a instauração da ação penal, por padecerem da presunção relativa de falta de fidedignidade.
+  > 4. A colaboração premiada, como meio de obtenção de prova, tem aptidão para autorizar a deflagração da investigação preliminar, visando adquirir coisas materiais, traços ou declarações dotadas de força probatória. Essa, em verdade, constitui sua verdadeira vocação probatória.
+  > 5. Todavia, os depoimentos do colaborador premiado, sem outras provas idôneas de corroboração, não se revestem de densidade suficiente para lastrear um juízo positivo de admissibilidade da acusação, o qual exige a presença do fumus commissi delicti.
+  > 6. O fumus commissi delicti, que se funda em um juízo de probabilidade de condenação, traduz-se, em nosso ordenamento, na prova da existência do crime e na presença de indícios suficientes de autoria.
+  > 7. Se “nenhuma sentença condenatória será proferida com fundamento apenas nas declarações de agente colaborador” (art. 4º, § 16, da Lei nº 12.850/13), é lícito concluir que essas declarações, por si sós, não autorizam a formulação de um juízo de probabilidade de condenação e, por via de consequência, não permitem um juízo positivo de admissibilidade da acusação.
+  > 8. Como não há prova do conhecimento da suposta origem ilícita dos valores, não subsiste a imputação de corrupção passiva e fenece, por arrastamento, a de lavagem de capitais.
+  > 9. Não obstante, em sua contabilidade paralela, os colaboradores premiados tenham feito anotações pessoais que supostamente traduziriam pagamentos indevidos aos parlamentares federais, uma anotação unilateralmente feita em manuscrito particular não tem o condão de corroborar, por si só, o depoimento do colaborador, ainda que para fins de recebimento da denúncia.
+  > 10. Se o depoimento do colaborador necessita ser corroborado por fontes diversas de prova, evidente que uma anotação particular dele próprio emanada não pode servir, por si só, de instrumento de validação.
+  > 11. Denúncia rejeitada quanto aos parlamentares federais, nos termos do art. 395, III, do Código de Processo Penal, com determinação de baixa dos autos ao primeiro grau para as providências que se reputarem pertinentes em relação ao denunciado sem prerrogativa de foro.
+  > (STF, Inq n. 3.994/DF, relator Ministro Edson Fachin, redator do acórdão Ministro Dias Toffoli, Segunda Turma, julgado em 18/12/2017, DJe de 6/4/2018.)
 
-## 936. Súmula Vinculante nº 45 (STF)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula vinculante aprovada pelo Plenário em 08/04/2015. Publicado em 17/04/2015.
-- Crime / Tema: Tribunal do Júri · Competência
-- Resumo: A competência do Júri prevalece sobre foro por prerrogativa previsto só na Constituição estadual.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sv-45.pdf
-- Ementa oficial:
-  > A competência constitucional do Tribunal do Júri prevalece sobre o foro por prerrogativa de função estabelecido exclusivamente pela Constituição Estadual.
-  > (STF, Súmula Vinculante n. 45, Tribunal Pleno, aprovada em 8/4/2015, DJe de 17/4/2015.)
-
-## 937. Súmula nº 520 (STJ)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 25/03/2015. Publicado em 06/04/2015.
-- Crime / Tema: Execução penal
-- Resumo: Saída temporária é ato jurisdicional; não pode ser delegada ao diretor do presídio.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-520.pdf
-- Ementa oficial:
-  > O benefício de saída temporária no âmbito da execução penal é ato jurisdicional insuscetível de delegação à autoridade administrativa do estabelecimento prisional.
-  > (Súmula n. 520, Terceira Seção, julgado em 25/3/2015, DJe de 6/4/2015.)
-
-## 938. Súmula nº 522 (STJ)
+## 935. Súmula nº 605 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 25/03/2015. Publicado em 06/04/2015.
-- Crime / Tema: Crimes de falso
-- Resumo: Atribuir-se falsa identidade perante a polícia é crime, mesmo em alegada autodefesa.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-522.pdf
+- Súmula aprovada pela Terceira Seção em 14/03/2018. Publicado em 19/03/2018.
+- Crime / Tema: Ato infracional (ECA)
+- Resumo: Maioridade superveniente não impede a apuração do ato infracional nem a medida socioeducativa em curso (até 21 anos).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-605.pdf
 - Ementa oficial:
-  > A conduta de atribuir-se falsa identidade perante autoridade policial é típica, ainda que em situação de alegada autodefesa.
-  > (Súmula n. 522, Terceira Seção, julgado em 25/3/2015, DJe de 6/4/2015.)
+  > A superveniência da maioridade penal não interfere na apuração de ato infracional nem na aplicabilidade de medida socioeducativa em curso, inclusive na liberdade assistida, enquanto não atingida a idade de 21 anos.
+  > (Súmula n. 605, Terceira Seção, julgado em 14/3/2018, DJe de 19/3/2018.)
 
-## 939. REsp nº 1388440 / ES (STJ)
-- Decisão colegiada. Relator: Min. Nefi Cordeiro. Sexta Turma. Publicado em 17/03/2015.
-- Crime / Tema: Crimes contra a saúde pública e as relações de consumo · Prescrição
-- Resumo: Mutatio libelli: se a denúncia imputa dolo, condenar por culpa exige aditamento do MP (art. 384 do CPP), mesmo com pena menor. Sentença anulada e prescrição reconhecida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-1388440.pdf
+## 936. Súmula nº 604 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 28/02/2018. Publicado em 05/03/2018.
+- Crime / Tema: Mandado de segurança criminal
+- Resumo: Mandado de segurança não serve para dar efeito suspensivo a recurso criminal do MP.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-604.pdf
 - Ementa oficial:
-  > RECURSO ESPECIAL. CRIME CONTRA AS RELAÇÕES DE CONSUMO. EXPOR À VENDA MERCADORIAS IMPRÓPRIAS AO CONSUMO. VIOLAÇÃO AO ART. 619 DO CPP. NEGATIVA DE PRESTAÇÃO JURISDICIONAL. INEXISTÊNCIA. FUNDAMENTAÇÃO SUFICIENTE AO DESLINDE DA CONTROVÉRSIA. SENTENÇA. DESCLASSIFICAÇÃO DA CONDUTA DOLOSA PARA CULPOSA. INOBSERVÂNCIA DO ART. 384, CAPUT, DO CPP. MUTATIO LIBELLI. VIOLAÇÃO AO PRINCÍPIO DA CORRELAÇÃO ENTRE A ACUSAÇÃO E A SENTENÇA. ANULAÇÃO DA SENTENÇA. SUPERVENIÊNCIA DA PRESCRIÇÃO DA PRETENSÃO PUNITIVA. EXTINÇÃO DA PUNIBILIDADE.
-  > 1. Não importa negativa de prestação jurisdicional o acórdão que adota fundamentação contrária aos interesses da parte, mas suficiente ao deslinde da controvérsia.
-  > 2. O fato imputado aos réus na inicial acusatória, em especial a forma de cometimento do delito, da qual se infere o elemento subjetivo, deve guardar correspondência com aquele reconhecido na sentença, a teor do princípio da correlação entre a acusação e a sentença.
-  > 3. Encerrada a instrução criminal, concluindo-se que as condutas dos recorrentes subsumem-se à modalidade culposa do tipo penal e ausente a descrição de circunstância elementar, atinente ao elemento subjetivo do injusto na denúncia, imperativa a observância da regra inserta no art. 384, caput, do CPP, ainda que a nova modalidade de delito comine pena inferior, baixando-se os autos ao Ministério Público para aditar a inicial, sob pena violação ao princípio da ampla defesa e contraditório.
-  > 4. Transcorrido o prazo prescricional de 4 anos (art. 109, V, c/c 110, § 1º, do CP), desde o recebimento da denúncia até a presente data, considerando-se a inexistência de outro marco interruptivo em face da anulação da sentença condenatória, verifica-se a prescrição da pretensão punitiva do Estado.
-  > 5. Recurso parcialmente provido para anular a sentença condenatória e julgar extinta a punibilidade dos recorrentes.
-  > (REsp n. 1.388.440/ES, relator Ministro Nefi Cordeiro, Sexta Turma, julgado em 5/3/2015, DJe de 17/3/2015.)
+  > O mandado de segurança não se presta para atribuir efeito suspensivo a recurso criminal interposto pelo Ministério Público.
+  > (Súmula n. 604, Terceira Seção, julgado em 28/2/2018, DJe de 5/3/2018.)
 
-## 940. ApCrim nº 1.0522.13.000319-0/001 (TJMG)
-- Decisão colegiada. Relator: Juiz convocado Amauri Pinto Ferreira; redator do acórdão: Des. Doorgal Andrada. 4ª Câmara Criminal. Publicado em 27/01/2015.
-- Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Acesso da defesa às provas
-- Resumo: Documentos juntados pela acusação nas contrarrazões, sem vista à defesa, causam nulidade absoluta por cerceamento de defesa. Processo anulado desde a remessa ao Tribunal, para a defesa se manifestar sobre eles. Decisão por maioria, vencido o relator.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-apcrim-1-0522-13-000319.pdf
+## 937. REsp nº 1674198 / MG (STJ)
+- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 12/12/2017.
+- Crime / Tema: Homicídio qualificado · Pronúncia · Testemunho indireto · Tribunal do Júri
+- Resumo: É inadmissível pronúncia fundada exclusivamente em boatos e testemunho indireto (por ouvir dizer). Recorrentes despronunciados, sem prejuízo de nova denúncia diante de provas novas.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-1674198.pdf
 - Ementa oficial:
-  > APELAÇÃO CRIMINAL. DOCUMENTOS JUNTADOS EM CONTRARRAZÕES, SEM VISTA À DEFESA. VIOLAÇÃO AOS PRINCÍPIOS CONSTITUCIONAIS DO CONTRADITÓRIO E DA AMPLA DEFESA. NULIDADE ABSOLUTA. PRELIMINAR ACOLHIDA.
-  > - A juntada de documentos pela acusação, nas contrarrazões, sem vista à defesa sobre tais documentos, ocasiona cerceamento de defesa, ensejando a nulidade absoluta do feito, por violação aos princípios constitucionais do contraditório e da ampla defesa.
-  > - Preliminar de nulidade acolhida.
-  > V.V.
-  > APELAÇÃO CRIMINAL - CRIME PREVISTO NO ART. 12 DA LEI Nº 10.826/03 - PRELIMINARES - NULIDADE DO PROCESSO - DESRESPEITO ÀS REGRAS DE CONEXÃO E VIOLAÇÃO AOS PRINCÍPIOS DO CONTRADITÓRIO E DA AMPLA DEFESA - INOCORRÊNCIA - ABSOLVIÇÃO - IMPOSSIBILIDADE - ESTADO DE NECESSIDADE E ERRO DE PROIBIÇÃO - CAUSAS EXCLUDENTES DE ILICITUDE E DE CULPABILIDADE NÃO CARACTERIZADAS - REDUÇÃO DO VALOR DA MULTA E DA PRESTAÇÃO PECUNIÁRIA - INVIABILIDADE - PRELIMINARES REJEITADAS E RECURSO DESPROVIDO - ERRO MATERIAL NA SENTENÇA - CORREÇÃO DE OFÍCIO. - Uma vez proferida sentença definitiva em um dos feitos, não há falar em conexão, pois, nesse caso, a unidade dos processos somente ocorrerá em sede de execução, nos termos do disposto no art. 82 do CPP. - Para que haja a configuração do estado de necessidade, é mister que haja uma situação de perigo atual, o que não ocorreu no caso em comento. - É pouco crível que uma pessoa de diligência normal desconheça a proibição de se portar arma de fogo sem a devida autorização legal, mormente após a grande repercussão gerada em torno da campanha pelo desarmamento. - A redução, nesta seara recursal, do valor da prestação pecuniária imposta ao apelante na sentença afigura-se francamente inoportuna, nada impedindo, contudo, que o acusado formule o pedido que entender conveniente perante o Juízo da Execução. - Constatado erro material na fixação da pena, deve-se proceder à sua correção de ofício.
-  > (TJMG, Apelação Criminal n. 1.0522.13.000319-0/001, relator Juiz de Direito Convocado Amauri Pinto Ferreira, relator para o acórdão Desembargador Doorgal Andrada, 4ª Câmara Criminal, julgado em 16/1/2014, publicado em 27/1/2015.)
+  > RECURSO ESPECIAL. HOMICÍDIO QUALIFICADO. PRONÚNCIA FUNDAMENTADA EXCLUSIVAMENTE EM BOATOS E TESTEMUNHA DE OUVIR DIZER. RECURSO ESPECIAL PARCIALMENTE CONHECIDO E, NESSA EXTENSÃO, PROVIDO.
+  > 1. A decisão de pronúncia é um mero juízo de admissibilidade da acusação, sem exigência, neste momento processual, de prova incontroversa da autoria do delito – bastam indícios suficientes de que o réu seja seu autor e a certeza quanto à materialidade do crime.
+  > 2. Muito embora a análise aprofundada dos elementos probatórios seja feita somente pelo Tribunal Popular, não se pode admitir, em um Estado Democrático de Direito, a pronúncia baseada, exclusivamente, em testemunho indireto (por ouvir dizer) como prova idônea, de per si, para submeter alguém a julgamento pelo Tribunal Popular.
+  > 3. A norma segundo a qual a testemunha deve depor pelo que sabe per proprium sensum et non per sensum alterius impede, em alguns sistemas – como o norte-americano –, o depoimento da testemunha indireta, por ouvir dizer (hearsay rule). No Brasil, ainda que não haja impedimento legal a esse tipo de depoimento, “não se pode tolerar que alguém vá a juízo repetir a vox publica. Testemunha que depusesse para dizer o que lhe constou, o que ouviu, sem apontar seus informantes, não deveria ser levada em conta” (Helio Tornaghi).
+  > 4. A primeira etapa do procedimento bifásico do Tribunal do Júri tem o objetivo de avaliar a suficiência ou não de razões (justa causa) para levar o acusado ao seu juízo natural. O juízo da acusação (iudicium accusationis) funciona como um filtro pelo qual somente passam as acusações fundadas, viáveis, plausíveis, idôneas a serem objeto de decisão pelo juízo da causa (iudicium causae). A instrução preliminar realizada na primeira fase do procedimento do Júri, leciona Mendes de Almeida, é indispensável para evitar imputações temerárias e levianas. Ao proteger o inocente, "dá à defesa a faculdade de dissipar as suspeitas, de combater os indícios, de explicar os atos e de destruir a prevenção no nascedouro; propicia-lhe meios de desvendar prontamente a mentira e de evitar a escandalosa publicidade do julgamento".
+  > 5. Recurso especial parcialmente conhecido e, nessa extensão, provido, para reformar o acórdão recorrido de modo a despronunciar os recorrentes nos autos do Processo n. 0702.08.432189-3, em trâmite no Juízo de Direito da Vara de Crimes contra a Pessoa da Comarca de Uberlândia, sem prejuízo do oferecimento de nova denúncia em eventual superveniência de provas.
+  > (REsp n. 1.674.198/MG, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 5/12/2017, DJe de 12/12/2017.)
+
+## 938. Súmula nº 600 (STJ)
+- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
+- Súmula aprovada pela Terceira Seção em 22/11/2017. Publicado em 27/11/2017.
+- Crime / Tema: Violência doméstica
+- Resumo: Violência doméstica da Lei Maria da Penha não exige coabitação entre autor e vítima.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-600.pdf
+- Ementa oficial:
+  > Para a configuração da violência doméstica e familiar prevista no artigo 5º da Lei n. 11.340/2006 (Lei Maria da Penha) não se exige a coabitação entre autor e vítima.
+  > (Súmula n. 600, Terceira Seção, julgado em 22/11/2017, DJe de 27/11/2017.)
+
+## 939. Súmula nº 593 (STJ)
+- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
+- Súmula aprovada pela Terceira Seção em 25/10/2017. Publicado em 06/11/2017.
+- Crime / Tema: Estupro de vulnerável
+- Resumo: Estupro de vulnerável com menor de 14 anos independe de consentimento, experiência sexual ou relacionamento.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-593.pdf
+- Ementa oficial:
+  > O crime de estupro de vulnerável se configura com a conjunção carnal ou prática de ato libidinoso com menor de 14 anos, sendo irrelevante eventual consentimento da vítima para a prática do ato, sua experiência sexual anterior ou existência de relacionamento amoroso com o agente.
+  > (Súmula n. 593, Terceira Seção, julgado em 25/10/2017, DJe de 6/11/2017.)
+
+## 940. Súmula nº 587 (STJ)
+- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
+- Súmula aprovada pela Terceira Seção em 13/09/2017. Publicado em 18/09/2017.
+- Crime / Tema: Tráfico de drogas · Dosimetria
+- Resumo: Majorante do tráfico interestadual dispensa a efetiva transposição da divisa; basta a destinação comprovada.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-587.pdf
+- Ementa oficial:
+  > Para a incidência da majorante prevista no art. 40, V, da Lei n. 11.343/2006, é desnecessária a efetiva transposição de fronteiras entre estados da Federação, sendo suficiente a demonstração inequívoca da intenção de realizar o tráfico interestadual.
+  > (Súmula n. 587, Terceira Seção, julgado em 13/9/2017, DJe de 18/9/2017.)

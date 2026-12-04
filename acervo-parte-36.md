@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 36 de 101 (decisões 351 a 360)
+# Acervo de Jurisprudência — Cury Advogados — parte 36 de 104 (decisões 351 a 360)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 893 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 923 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,102 +8,62 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 351. AREsp nº 3367964 / MT (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Tráfico de drogas · Testemunho indireto · Dosimetria
-- Resumo: A majorante do art. 40, VI, da Lei 11.343/2006 não se sustenta apenas em declarações extrajudiciais do adolescente, não confirmadas em juízo, e no testemunho policial que as repete (art. 155 do CPP); afastado o aumento e restabelecida a pena da sentença.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3367964.pdf
+## 351. REsp nº 2286350 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Estupro de vulnerável
+- Resumo: Nega seguimento ao recurso do MP (Súmula 83/STJ): a absolvição por atipicidade material do art. 217-A do CP, por distinguishing do Tema 918/STJ em relacionamento consentido, com ciência da família e filho em comum, está de acordo com a jurisprudência do STJ para fatos anteriores à Lei 15.353/2026; absolvição mantida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2286350.pdf
 
-## 352. REsp nº 2289287 / SC (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
-- Resumo: Quantidade de droga não exacerbada (14,5 g de MDMA e 5,1 g de cocaína), ainda que de natureza altamente deletéria, não justifica limitar a minorante a 1/3; aplicada a fração de 2/3 (art. 33, § 4º, da Lei 11.343/2006).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2289287.pdf
+## 352. REsp nº 2205536 / RS (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Furto · Dosimetria
+- Resumo: O art. 617 do CPP impede agravar qualitativamente pena substitutiva em recurso exclusivo da defesa; restabelecida a prestação pecuniária da sentença.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2205536.pdf
 
-## 353. AREsp nº 3397208 / ES (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
+## 353. HC nº 1145721 / SP (STJ)
+- Decisão monocrática (liminar). Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: Preventiva fundada em cerca de 10 g de cocaína e antecedente de 2014 é desproporcional (art. 282 do CPP); substituída liminarmente por comparecimento periódico e proibição de ausentar-se da comarca (art. 319, I e IV).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145721.pdf
+
+## 354. RHC nº 251170 / CE (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Organização criminosa · Corrupção ativa · Excesso de prazo · Prisão e medidas cautelares
+- Resumo: Encerrada a instrução, a Súmula 52/STJ não legitima demora desarrazoada para sentenciar réu preso; mantida a preventiva (ação complexa, dezenas de réus), recurso negado, mas ordem de ofício para sentença em até 60 dias.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-251170.pdf
+
+## 355. RHC nº 250743 / MG (STJ)
+- Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Violência doméstica · Prisão e medidas cautelares
+- Resumo: Quadro grave de saúde mental (ideação suicida com planejamento) sem psiquiatra nem tratamento contínuo na unidade prisional justifica a prisão domiciliar humanitária (art. 318, II, do CPP), com monitoração e medidas protetivas à vítima; recurso provido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-250743.pdf
+
+## 356. RHC nº 250482 / PR (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: Mesmo presentes os requisitos da preventiva, cautelares do art. 319 do CPP podem ser suficientes e adequadas, por proporcionalidade, quando a droga apreendida é pouca (8 g de cocaína) e o réu é primário; recurso provido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-250482.pdf
+
+## 357. HC nº 1144599 / CE (STJ)
+- Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 19/11/2026.
 - Crime / Tema: Tráfico de drogas · Dosimetria
-- Resumo: Natureza da droga e quantia apreendida, usadas para afastar o tráfico privilegiado, não podem exasperar também a pena-base como circunstâncias do crime; decotada a vetorial, pena reduzida para 5 anos e 1 mês, mantidos o regime fechado e a condenação.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3397208.pdf
+- Resumo: Pequena quantidade de droga (40 g de maconha e 7 pinos de cocaína), mesmo com variedade, não justifica elevar a pena-base do art. 33 com base no art. 42 da Lei 11.343/2006; HC não conhecido, ordem de ofício fixou a pena-base no mínimo legal e determinou o redimensionamento, mantidos os demais termos.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144599.pdf
 
-## 354. REsp nº 2289854 / SP (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria · Ato infracional (ECA)
-- Resumo: Registro de ato infracional análogo ao tráfico, sem contextualização temporal nem das circunstâncias, não evidencia dedicação a atividades criminosas; reconhecido o tráfico privilegiado em 2/3 (15,94 g de crack), com regime aberto e restritivas (SV 59); mantida a majorante do art. 40, III.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2289854.pdf
-
-## 355. AREsp nº 3428403 / SC (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Homicídio · Outros crimes · Dosimetria
-- Resumo: Concurso de crimes não motiva a culpabilidade negativa em outro delito, pois o réu já responde pelo concurso material; excluída a vetorial, a pena do incêndio cai para 4 anos (art. 59 do CP), mantida a dosimetria do homicídio.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3428403.pdf
-
-## 356. AREsp nº 3386451 / MG (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria · ANPP
-- Resumo: Quantidade de droga (360,21 g de cocaína e 10 buchas de maconha) não justifica o redutor do tráfico privilegiado no mínimo; aplicada a fração de 1/2 (art. 33, § 4º, da Lei 11.343/2006), com regime aberto e restritivas, e remetidos os autos ao MP para avaliar motivadamente o ANPP (art. 28-A do CPP).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3386451.pdf
-
-## 357. AgRg no RHC nº 202378 / RJ (STJ)
-- Decisão colegiada. Relator: Min. Joel Ilan Paciornik; redator do acórdão: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Corrupção ativa · Crimes contra a Administração Pública · Competência · Quebra de sigilo
-- Resumo: A teoria do juízo aparente exige dúvida objetiva sobre a competência no momento do ato; se o elemento da competência federal já constava dos anexos da denúncia, a ratificação não convalida (arts. 564, I, e 567 do CPP); anulados os atos decisórios e as provas derivadas, sem trancamento da ação.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-202378.pdf
-- Ementa oficial:
-  > PROCESSO PENAL. AGRAVO REGIMENTAL NO RECURSO EM HABEAS CORPUS. 1. CORRUPÇÃO ATIVA E FRUSTRAÇÃO DO CARÁTER COMPETITIVO DE LICITAÇÃO. VERBAS DO SUS REPASSADAS FUNDO A FUNDO. COMPETÊNCIA DA JUSTIÇA FEDERAL INCONTROVERSA. 2. TEORIA DO JUÍZO APARENTE. EXIGÊNCIA DE DÚVIDA OBJETIVA SOBRE A COMPETÊNCIA NO MOMENTO DO ATO. 3. ORIGEM FEDERAL DOS RECURSOS DEMONSTRADA EM DOCUMENTO ANEXADO À DENÚNCIA. RATIFICAÇÃO PELO JUÍZO FEDERAL. IMPOSSIBILIDADE QUANDO O ELEMENTO REVELADOR DA COMPETÊNCIA JÁ CONSTAVA DOS AUTOS. 4. NULIDADE DOS ATOS DECISÓRIOS DO JUÍZO ESTADUAL. ILICITUDE DAS PROVAS. PROSSEGUIMENTO DA AÇÃO PENAL NO JUÍZO FEDERAL. 5. AGRAVO REGIMENTAL PROVIDO.
-  > 1. A competência da Justiça Federal é incontroversa, pois o próprio Juízo Federal a reconheceu com base no art. 109, IV, da CF, por se tratar de recursos do SUS repassados ao Município na modalidade fundo a fundo. A controvérsia se restringe às consequências da incompetência sobre os atos praticados pelo Juízo estadual. Seu exame não demanda revolvimento fático-probatório, pois cuida-se de atribuir qualificação jurídica a fatos descritos nas próprias decisões das instâncias ordinárias.
-  > 2. A teoria do juízo aparente permite aproveitar atos praticados por juízo então tido por competente, quando a causa modificadora da competência somente se revela depois. O critério é temporal e objetivo: importa o que os autos revelavam no momento da decisão, e não o que o julgador efetivamente percebeu. A ratificação pelo juízo competente não cria retroativamente jurisdição inexistente e pressupõe dúvida objetiva no momento originário, sob pena de converter a teoria em cláusula geral de convalidação de incompetências absolutas.
-  > 3. No caso, quando a denúncia foi recebida e as medidas cautelares foram decretadas, já constava dos anexos da peça acusatória o extrato do Portal da Transparência que registrava transferências fundo a fundo de recursos federais do SUS à empresa contratada. Esse documento foi utilizado pelo próprio Ministério Público estadual e serviu de fundamento para o Juízo Federal afirmar sua competência. A ausência de remissão especial no corpo da denúncia e o erro escusável do magistrado, invocados pelas instâncias ordinárias, deslocam o critério para a percepção subjetiva do julgador, em descompasso com o princípio do juiz natural.
-  > 4. Afastada a teoria do juízo aparente, são nulos os atos decisórios do Juízo estadual, nos termos dos arts. 564, I, e 567 do CPP. Isso inclui o recebimento da denúncia e as medidas cautelares pessoais e patrimoniais, e são ilícitas as provas obtidas por meio das medidas invasivas e as delas derivadas (art. 157 do CPP e art. 5º, LVI, da CF). A nulidade não conduz ao trancamento da ação penal, cabendo ao Juízo Federal deliberar sobre a denúncia e eventuais cautelares com base em elementos autônomos.
-  > 5. Agravo regimental provido para dar provimento ao recurso em habeas corpus, a fim de cassar a decisão de ratificação e declarar a nulidade dos atos decisórios praticados pelo Juízo da 2ª Vara Criminal de Rio das Ostras/RJ, com o reconhecimento da ilicitude das provas deles decorrentes.
-  > (AgRg no RHC n. 202.378/RJ, relator Ministro Joel Ilan Paciornik, redator do acórdão Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 3/11/2026, DJEN de 18/11/2026.)
-
-## 358. HC nº 1057641 / RN (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Roubo · Execução penal
-- Resumo: A vedação do § 1º do art. 1º do Decreto 11.846/2023, que só menciona o indulto coletivo (inclusive para custodiado do sistema penitenciário federal), não alcança a comutação; ordem concedida para o juízo da execução reanalisar o pedido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1057641.pdf
-- Ementa oficial:
-  > DIREITO PENAL E EXECUÇÃO PENAL. HABEAS CORPUS. COMUTAÇÃO DE PENA. VEDAÇÃO DO § 1º, III, DO ART. 1º DECRETO N. 11.846/2023. INTERPRETAÇÃO RESTRITIVA. COMPETÊNCIA PRESIDENCIAL. ORDEM CONCEDIDA.
-  > I. Caso em exame
-  > 1. Habeas corpus impetrado em favor de condenado por crimes de roubo (art. 157, § 2º, do Código Penal), em execução de pena na Penitenciária Federal de Mossoró/RN, contra decisão do Tribunal Regional Federal da 5ª Região que negou provimento ao agravo em execução penal, mantendo a interpretação de que a vedação do art. 1º, § 1º, III, do Decreto n. 11.846/2023, dirigida ao indulto coletivo, também se aplica à comutação de pena.
-  > II. Questão em discussão
-  > 2. A questão em discussão consiste em saber se a vedação prevista no art. 1º, § 1º, III, do Decreto n. 11.846/2023, que restringe a concessão de indulto coletivo aos custodiados no Sistema Penitenciário Federal, estende-se também à comutação de pena, considerando os limites da competência presidencial estabelecida no art. 84, XII, da Constituição Federal.
-  > III. Razões de decidir
-  > 3. A comutação de pena é uma espécie de indulto parcial, operando como redução ou substituição da sanção penal por outra menos gravosa, e decorre da mesma prerrogativa constitucional prevista no art. 84, XII, da Constituição Federal.
-  > 4. O Decreto n. 11.846/2023 trata de forma distinta os institutos do indulto e da comutação, mencionando-os individualmente em diversos dispositivos, o que evidencia a intenção de excluir a comutação das vedações previstas no § 1º do art. 1º.
-  > 5. A interpretação restritiva dos decretos de indulto é necessária para evitar a invasão da competência exclusiva da Presidência da República, conforme jurisprudência do Superior Tribunal de Justiça.
-  > 6. A redação do § 1º do art. 1º do Decreto n. 11.846/2023, ao mencionar apenas o indulto coletivo, exclui a comutação de forma intencional, permitindo a concessão da comutação mesmo nas hipóteses elencadas.
-  > 7. A interpretação extensiva do § 1º do art. 1º do Decreto n. 11.846/2023 para incluir a comutação de pena configura afronta ao princípio da legalidade e à competência exclusiva da Presidência da República.
-  > IV. Dispositivo e tese
-  > 8. Ordem concedida.
-  > Tese de julgamento:
-  > 1. A comutação de pena é uma espécie de indulto parcial, operando como redução ou substituição da sanção penal por outra menos gravosa, e decorre da mesma prerrogativa constitucional prevista no art. 84, XII, da Constituição Federal.
-  > 2. A interpretação dos decretos de indulto deve ser restritiva, para evitar a invasão da competência exclusiva da Presidência da República.
-  > 3. A redação do § 1º do art. 1º do Decreto n. 11.846/2023, ao mencionar apenas o indulto coletivo, exclui a comutação de forma intencional.
-  > 4. A interpretação extensiva do § 1º do art. 1º do Decreto n. 11.846/2023 para incluir a comutação de pena configura afronta ao princípio da legalidade e à competência exclusiva da Presidência da República.
-  > (HC n. 1.057.641/RN, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
-
-## 359. RHC nº 235425 / RS (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
+## 358. HC nº 1089050 / SP (STJ)
+- Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 19/11/2026.
 - Crime / Tema: Execução penal
-- Resumo: Presumida a imprescindibilidade dos cuidados da mãe de menor de 12 anos (art. 117, III, da LEP), não cabe limitar a prisão domiciliar a prazo para reavaliações periódicas; afastado o prazo de 6 meses.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-235425.pdf
-- Ementa oficial:
-  > HABEAS CORPUS. EXECUÇÃO PENAL. PRISÃO DOMICILIAR. ART. 117, III, DA LEP. ALEGAÇÃO DE SER MÃE DE MENORES DE 12 ANOS. PRESUNÇÃO DA IMPRESCINDIBILIDADE DOS CUIDADOS. FIXAÇÃO DE PRAZO.
-  > 1. Nos termos da jurisprudência deste Tribunal Superior, possível a extensão do benefício da prisão domiciliar às mães de crianças menores de 12 anos, condenadas em regime semiaberto ou fechado, sem a demonstração da imprescindibilidade de seus cuidados aos infantes, eis que presumido, desde que obedecidos os seguintes requisitos: a) não ter cometido delito com violência ou grave ameaça; b) não ter sido o crime praticado contra seus filhos; c) ausência de situação excepcional a contraindicar a medida (precedente) – (AgRg no RHC n. 185.640/SC, Ministro Ribeiro Dantas, Quinta Turma, DJe 27/10/2023).
-  > 2. Considerando que a imprescindibilidade dos cuidados é presumida, não faz sentido condicionar a prisão domiciliar a termo, para que se façam reavaliações periódicas. A fiscalização das condições de cumprimento pelos órgãos da execução pode ocorrer independentemente da fixação de prazo.
-  > 3. Recurso ordinário provido para afastar o prazo de duração da prisão domiciliar.
-  > (RHC n. 235.425/RS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
+- Resumo: A aprovação parcelada em vários exames do ENCCEJA gera remição (Res. CNJ 391/2021 e EREsp 1.979.591/SP, Terceira Seção), na base de 1.600 horas do ensino fundamental, 1 dia a cada 12 horas, com acréscimo de 1/3 pela conclusão; ordem de ofício determinou a remição de 177 dias, sujeita à conferência das notas pelo juízo.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1089050.pdf
 
-## 360. HC nº 1077998 / MS (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Organização criminosa · Tráfico de drogas · Prisão e medidas cautelares
-- Resumo: Mesmo em organização criminosa estruturada (PCC), a preventiva de investigado possivelmente primário, sem violência ou grave ameaça e sem risco concreto, é desproporcional e cede a cautelares do art. 319 (art. 282, §§ 4º e 6º, do CPP); substituída por monitoramento eletrônico e proibição de contato.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1077998.pdf
-- Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. HABEAS CORPUS. ORGANIZAÇÃO CRIMINOSA. PRISÃO PREVENTIVA. AUSÊNCIA DE DEMONSTRAÇÃO CONCRETA DE PERICULUM LIBERTATIS. AGENTE PRIMÁRIO. CRIME SEM VIOLÊNCIA OU GRAVE AMEAÇA. PROPORCIONALIDADE E PROGRESSIVIDADE DAS CAUTELAS. SUFICIÊNCIA DE MEDIDAS ALTERNATIVAS. SUBSTITUIÇÃO POR MEDIDAS CAUTELARES (MONITORAMENTO ELETRÔNICO E PROIBIÇÃO DE CONTATO). PRECEDENTES.
-  > 1. É desproporcional a constrição corpórea quando ausente a demonstração de risco concreto à instrução processual ou à ordem pública decorrente da liberdade do acusado. Ainda mais quando se trata de agente primário e de delito praticado sem violência ou grave ameaça.
-  > 2. A prisão preventiva é excepcional e só se admite quando não for possível substituí-la por cautelar menos gravosa.
-  > 3. Ordem concedida nos termos do dispositivo.
-  > (HC n. 1.077.998/MS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
+## 359. HC nº 1131723 / MA (STJ)
+- Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Execução penal
+- Resumo: O art. 7º, VI, do Decreto 11.302/2022 excepciona o tráfico privilegiado da vedação ao indulto, sem que a pena abstrata do tráfico simples impeça o benefício; ordem de ofício afastou esse óbice para exame dos demais requisitos.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1131723.pdf
+
+## 360. HC nº 1125328 / SP (STJ)
+- Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Execução penal
+- Resumo: O art. 112, § 3º, V, da LEP exige condenação por organização criminosa (Lei 12.850/2013) e não alcança associação para o tráfico (Tema 1.374/STJ, aplicado); ordem de ofício afastou o óbice e remeteu ao juízo da execução os demais requisitos, mantido o indeferimento da prisão domiciliar.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1125328.pdf

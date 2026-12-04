@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 25 de 101 (decisões 241 a 250)
+# Acervo de Jurisprudência — Cury Advogados — parte 25 de 104 (decisões 241 a 250)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 893 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 923 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,62 +8,84 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 241. EDcl nos AREsp nº 3185399 / PE (STJ)
-- Decisão monocrática. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Receptação · Prescrição
-- Resumo: Embargos rejeitados, mas a prescrição da pretensão executória, matéria de ordem pública, é reconhecida de ofício: pelo art. 112, I, do CP e pela modulação do Tema 788/STF, o prazo de 8 anos (art. 109, IV) correu do trânsito em julgado para a acusação (3/11/2017); punibilidade extinta.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3185399.pdf
+## 241. AgRg no HC nº 1115441 / SC (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Execução penal · Tráfico de drogas
+- Resumo: A aprovação no ENCCEJA em nível distinto do já remido (médio e depois fundamental) gera nova remição, pois não reitera o fato gerador já utilizado (Tema 1.357/STJ); agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1115441.pdf
+- Ementa oficial:
+  > EXECUÇÃO PENAL. AGRAVO REGIMENTAL NO HABEAS CORPUS. REMIÇÃO DE PENA POR ESTUDO. APROVAÇÃO NO ENCCEJA/2024 (ENSINO MÉDIO) E NO ENCCEJA/2025 (ENSINO FUNDAMENTAL). NÍVEIS DE ENSINO DISTINTOS. FATO GERADOR NÃO UTILIZADO EM REMIÇÃO ANTERIOR. BIS IN IDEM NÃO CONFIGURADO. TEMA 1.357/STJ. MATÉRIA CONSTITUCIONAL. EXAME INVIÁVEL, AINDA QUE PARA FINS DE PREQUESTIONAMENTO. AGRAVO REGIMENTAL NÃO PROVIDO.
+  > 1. No julgamento do REsp n. 2.072.985/DF, sob o rito dos recursos repetitivos (Tema 1.357), a Terceira Seção fixou a tese de que "[n]ão é cabível nova remição de pena quando o fato gerador educacional - aprovação em exame ou conclusão de nível de ensino - já tiver sido integralmente utilizado para remição anteriormente concedida na mesma execução penal, configurando-se, na hipótese, indevido bis in idem", e assentou que configura duplicidade a reiteração do mesmo exame, no mesmo nível de ensino e nas mesmas áreas de conhecimento.
+  > 2. Em hipótese idêntica à dos autos - aprovação no ENCCEJA de nível fundamental por apenado que já possuía certificação do ensino médio obtida pelo mesmo exame -, esta Quinta Turma, aplicando o Tema 1.357, afastou a alegada duplicidade, por corresponderem os exames a níveis distintos de ensino, incidindo a vedação ao bis in idem apenas quando o mesmo fato gerador educacional já tiver sido integralmente utilizado para remição anteriormente concedida (AgRg no RHC n. 233.930/SC). No caso, a remição pelo ENCCEJA/2025 (ensino fundamental) não recai sobre o fato gerador já utilizado na remição pelo ENCCEJA/2024 (ensino médio).
+  > 3. A alegada ausência de lei que ampare a remição é superada pela interpretação extensiva e in bonam partem do art. 126 da Lei de Execução Penal, conjugada com o art. 3º, parágrafo único, da Resolução CNJ n. 391/2021, que prevê a remição pela aprovação nos exames nacionais que certificam a conclusão do ensino fundamental ou médio, nos termos do Tema 1.357.
+  > 4. É inviável a apreciação de matéria constitucional por esta Corte Superior, ainda que para fins de prequestionamento, por se tratar de competência reservada ao Supremo Tribunal Federal (art. 102, III, da CF).
+  > 5. Agravo regimental não provido.
+  > (AgRg no HC n. 1.115.441/SC, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
 
-## 242. HC nº 1084304 / RS (STJ)
+## 242. AgRg no HC nº 1127129 / SP (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Furto · Execução penal
+- Resumo: A assistência pela Defensoria presume hipossuficiência para o indulto e dispensa a reparação do dano nos termos do Decreto 12.790/2025, cabendo ao MP afastar essa presunção.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1127129.pdf
+- Ementa oficial:
+  > PROCESSO PENAL. AGRAVO REGIMENTAL NO HABEAS CORPUS. INDULTO COLETIVO. CRIME CONTRA O PATRIMÔNIO SEM VIOLÊNCIA OU GRAVE AMEAÇA. PRESUNÇÃO LEGAL DE HIPOSSUFICIÊNCIA ECONÔMICA (ART. 12, § 2º, DO DECRETO N. 12.790/2025). DISPENSA DA REPARAÇÃO DO DANO. TEMA 931/STJ INAPLICÁVEL PARA CRIAR REQUISITOS NÃO PREVISTOS NO DECRETO. ÔNUS PROBATÓRIO DO MINISTÉRIO PÚBLICO PARA INFIRMAR A PRESUNÇÃO LEGAL. AGRAVO REGIMENTAL NÃO PROVIDO.
+  > 1. O Decreto n. 12.790/2025, em seu art. 9º, XV, excepciona, de forma expressa, a exigência de reparação do dano como condição para o indulto quando configurada qualquer das hipóteses do art. 12, § 2º, inclusive a assistência pela Defensoria Pública, dispensando comprovação adicional de hipossuficiência.
+  > 2. Verificada a assistência pela Defensoria Pública e ausentes elementos concretos a indicar capacidade econômica do condenado, não se admite recriar requisito não previsto no decreto para restringir a graça coletiva; incumbe ao Ministério Público demonstrar, de modo específico, elementos que infirmem a presunção legal.
+  > 3. A utilização do Tema n. 931/STJ é compatível apenas para orientar a distribuição do ônus probatório em situações de hipossuficiência afirmada ou presumida, não se prestando a alterar o regime jurídico do indulto coletivo previsto no decreto presidencial.
+  > 4. Agravo regimental não provido.
+  > (AgRg no HC n. 1.127.129/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
+
+## 243. AgRg no HC nº 1096599 / DF (STJ)
+- Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: O impedimento ao indulto por falta grave exige suporte fático mínimo e não pode ser presumido sem indícios de falta disciplinar.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1096599.pdf
+- Ementa oficial:
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL. EXECUÇÃO PENAL. INDULTO. FALTA GRAVE. TEMA N. 1.195 DO STJ. CRITÉRIO FINALÍSTICO E DE EFICIÊNCIA. AUSÊNCIA DE INDÍCIOS DE FALTA DISCIPLINAR. AGRAVO REGIMENTAL IMPROVIDO.
+  > 1. A redefinição do Tema n. 1.195 do STJ estabelece critério finalístico e de eficiência, segundo o qual a falta grave obsta à concessão do benefício independentemente da data de sua apuração, desde que inexistente inércia ou mora injustificada estatal. Tal orientação não autoriza presumir falta disciplinar sem suporte fático mínimo.
+  > 2. Os elementos concretos afastam a configuração de falta disciplinar no interstício: os descumprimentos não atingiram 60 dias de atraso, parâmetro administrativo utilizado para certificação do descumprimento e marcação de audiência de advertência, e houve pagamento compensatório, inexistindo sanção disciplinar no período de 12 meses.
+  > 3. Inexistentes indícios de falta grave e ausente inércia ou mora estatal, mostra-se impertinente a exigência de apuração prévia para obstar o indulto.
+  > 4. Agravo regimental improvido.
+  > (AgRg no HC n. 1.096.599/DF, relator Ministro Og Fernandes, Sexta Turma, julgado em 12/11/2026, DJEN de 23/11/2026.)
+
+## 244. AREsp nº 3390208 / AM (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Homicídio qualificado · Ocultação de cadáver · Tribunal do Júri · Pronúncia · Testemunho indireto
-- Resumo: Pronúncia apoiada só em testemunho indireto, sem ratificação da fonte originária ouvida em juízo, não alcança o standard probatório (art. 414 do CPP; Tema 1.260/STJ, citado); paciente despronunciada, ressalvada nova denúncia.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1084304.pdf
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
+- Resumo: A condenação transitada em julgado por fato posterior, como único fundamento, não basta para afastar o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006); minorante aplicada em 2/3, com regime aberto e restritivas.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3390208.pdf
 
-## 243. HC nº 1127157 / SP (STJ)
-- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Crimes contra a Administração Pública · Quebra de sigilo · Prova digital
-- Resumo: Condenação fundada em quebra de sigilo telemático sem fundamentação idônea e em depoimento de agente de promotoria, já declarados nulos pelo STJ em HC de outra ação da mesma investigação, é nula; efeitos estendidos aos corréus (art. 580 do CPP).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1127157.pdf
-
-## 244. HC nº 1089020 / RS (STJ)
+## 245. HC nº 1092083 / ES (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
-- Resumo: Ouvir dizer cuja fonte identificada não foi ouvida em juízo, supostas confissões relatadas só por desafetos e a mera desavença não alcançam o standard da pronúncia, vedado o in dubio pro societate (art. 414 do CPP; Tema 1.260/STJ, citado); impronúncia restabelecida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1089020.pdf
+- Resumo: A pronúncia exige vínculo concreto entre o acusado e o homicídio: a posição na hierarquia da facção e testemunhos indiretos, sem corroboração da fonte ou colhidos só no inquérito, não bastam (arts. 155 e 413 do CPP); impronúncia restabelecida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1092083.pdf
 
-## 245. HC nº 1114531 / PB (STJ)
-- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Roubo · Dosimetria
-- Resumo: A personalidade não pode ser negativada com base em fama de criminoso, relatos e fatos sem condenação transitada (Súmula 444/STJ; Tema 1.077/STJ, a fortiori); HC não conhecido, ordem de ofício para afastar a vetorial e fixar o regime semiaberto, mantida a pena.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1114531.pdf
+## 246. HC nº 1129004 / CE (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
+- Resumo: Testemunho de ouvir dizer cuja fonte originária não foi identificada nem ouvida, somado a confissão extrajudicial de corréu não ratificada em juízo, não alcança o standard da pronúncia (arts. 155 e 414 do CPP); paciente despronunciado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1129004.pdf
 
-## 246. HC nº 1145583 / SP (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
-- Resumo: Quantidade e variedade de drogas em porções individuais, sem indício de profissionalismo ou logística complexa, não demonstram dedicação criminosa (art. 33, § 4º, da Lei 11.343/2006; Temas 1.154 e 1.241/STJ, citados); minorante restabelecida de ofício, em HC não conhecido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145583.pdf
+## 247. HC nº 1095765 / RS (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia
+- Resumo: Nas infrações que deixam vestígios, a falta de exame de corpo de delito, quando possível, impede a pronúncia: a materialidade deve estar demonstrada antes (art. 413 do CPP) e não se supre por promessa de prova na fase do art. 422; paciente impronunciado, sem restabelecer a condenação por lesão corporal.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1095765.pdf
 
-## 247. HC nº 1145161 / SP (STJ)
-- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria · Revisão criminal
-- Resumo: Tráfico praticado dentro do presídio não evidencia, por si só, dedicação criminosa sem elemento de habitualidade nem relação com as condutas anteriores (art. 33, § 4º, da Lei 11.343/2006); minorante aplicada em 2/3, pena reduzida e regime aberto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145161.pdf
+## 248. HC nº 1144798 / TO (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: A variedade de drogas e o material de acondicionamento, em apreensão de cerca de 13 g, sem arma, balança, compradores ou reiteração, não fundamentam a preventiva por garantia da ordem pública, pois traduzem gravidade abstrata (arts. 313, § 2º, e 315, § 2º, III, do CPP); prisão revogada, sem exame do ingresso domiciliar e da cadeia de custódia.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144798.pdf
 
-## 248. HC nº 1143541 / SC (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Armas de fogo (Estatuto do Desarmamento) · Dosimetria
-- Resumo: Natureza e diversidade da droga não bastam para exasperar a pena-base do tráfico (art. 42 da Lei 11.343/2006) quando a quantidade é não expressiva (cerca de 37 g no total); pena-base reduzida ao mínimo, mantidos os demais capítulos, inclusive a associação.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1143541.pdf
+## 249. HC nº 1144169 / RJ (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Dosimetria
+- Resumo: Domínio territorial por facção, fama do imóvel e apreensão de drogas e arma não demonstram vínculo estável e permanente para a associação (art. 35 da Lei 11.343/2006), e as majorantes do art. 40 acima de 1/6 exigem motivação concreta, não bastando o número de incisos; absolvição restabelecida e pena do tráfico reduzida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144169.pdf
 
-## 249. HC nº 1143627 / SP (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Tráfico de drogas · Dosimetria
-- Resumo: Regime mais gravoso exige motivação idônea e coerente com a dosimetria (art. 33, §§ 2º e 3º, do CP; SV 59/STF); fixado o regime aberto a paciente não reincidente, com pena de 4 anos, pena-base no mínimo e tráfico privilegiado mantido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1143627.pdf
-
-## 250. HC nº 1059305 / RJ (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Tráfico de drogas · ANPP
-- Resumo: Reconhecido o tráfico privilegiado só na apelação, o MP deve avaliar o ANPP (art. 28-A do CPP), pois o excesso de acusação não prejudica o réu e a negativa de autoria no interrogatório não impede o acordo; ordem de ofício para remessa ao MP, sem garantir o acordo.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1059305.pdf
+## 250. HC nº 1036474 / ES (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
+- Resumo: Testemunho indireto de fonte desconhecida não sustenta pronúncia mesmo quando a testemunha que o prestou faleceu (art. 413 do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1036474.pdf

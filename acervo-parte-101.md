@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 101 de 101 (decisões 1001 a 1007)
+# Acervo de Jurisprudência — Cury Advogados — parte 101 de 104 (decisões 1001 a 1010)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 893 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 923 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,72 +8,102 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 1001. Súmula nº 53 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 17/09/1992. Publicado em 24/09/1992.
-- Crime / Tema: Competência
-- Resumo: Civil acusado de crime contra instituições militares estaduais é julgado pela Justiça Comum Estadual.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-53.pdf
+## 1001. Súmula nº 269 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 22/05/2002. Publicado em 29/05/2002.
+- Crime / Tema: Dosimetria
+- Resumo: Reincidente com pena de até 4 anos e circunstâncias judiciais favoráveis pode começar no semiaberto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-269.pdf
 - Ementa oficial:
-  > Compete à Justiça Comum Estadual processar e julgar civil acusado de prática de crime contra instituições militares estaduais.
-  > (Súmula n. 53, Terceira Seção, julgado em 17/9/1992, DJ de 24/9/1992.)
+  > É admissível a adoção do regime prisional semi-aberto aos reincidentes condenados a pena igual ou inferior a quatro anos se favoráveis as circunstâncias judiciais.
+  > (Súmula n. 269, Terceira Seção, julgado em 22/5/2002, DJ de 29/5/2002.)
 
-## 1002. Súmula nº 48 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 20/08/1992. Publicado em 25/08/1992.
-- Crime / Tema: Estelionato · Competência
-- Resumo: Estelionato com cheque falsificado: competente o juízo do local da obtenção da vantagem ilícita.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-48.pdf
-- Ementa oficial:
-  > Compete ao juízo do local da obtenção da vantagem ilícita processar e julgar crime de estelionato cometido mediante falsificação de cheque.
-  > (Súmula n. 48, Terceira Seção, julgado em 20/8/1992, DJ de 25/8/1992.)
-
-## 1003. Súmula nº 42 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Corte Especial em 14/05/1992. Publicado em 20/05/1992.
-- Crime / Tema: Competência
-- Resumo: Crimes contra sociedade de economia mista são da Justiça Comum Estadual.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-42.pdf
-- Ementa oficial:
-  > Compete à Justiça Comum Estadual processar e julgar as causas cíveis em que é parte sociedade de economia mista e os crimes praticados em seu detrimento.
-  > (Súmula n. 42, Corte Especial, julgado em 14/5/1992, DJ de 20/5/1992.)
-
-## 1004. Súmula nº 38 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 19/03/1992. Publicado em 27/03/1992.
-- Crime / Tema: Competência
-- Resumo: Contravenção penal é da Justiça Estadual, mesmo em detrimento de bens, serviços ou interesse da União.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-38.pdf
-- Ementa oficial:
-  > Compete à Justiça Estadual Comum, na vigência da Constituição de 1988, o processo por contravenção penal, ainda que praticada em detrimento de bens, serviços ou interesse da União ou de suas entidades.
-  > (Súmula n. 38, Terceira Seção, julgado em 19/3/1992, DJ de 27/3/1992.)
-
-## 1005. Súmula nº 24 (STJ)
+## 1002. Súmula nº 243 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 04/04/1991. Publicado em 10/04/1991.
-- Crime / Tema: Estelionato · Dosimetria
-- Resumo: Estelionato contra autarquia da previdência social leva a causa de aumento do art. 171, § 3º, do CP.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-24.pdf
+- Súmula aprovada pela Corte Especial em 11/12/2000. Publicado em 05/02/2001.
+- Crime / Tema: Suspensão condicional do processo · Continuidade delitiva
+- Resumo: Sursis processual não cabe em concurso material, formal ou continuidade se a pena mínima, somada ou aumentada, passar de 1 ano.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-243.pdf
 - Ementa oficial:
-  > Aplica-se ao crime de estelionato, em que figure como vítima entidade autárquica da previdência social, a qualificadora do § 3º, do art. 171 do Código Penal.
-  > (Súmula n. 24, Terceira Seção, julgado em 4/4/1991, DJ de 10/4/1991.)
+  > O benefício da suspensão do processo não é aplicável em relação às infrações penais cometidas em concurso material, concurso formal ou continuidade delitiva, quando a pena mínima cominada, seja pelo somatório, seja pela incidência da majorante, ultrapassar o limite de um (01) ano.
+  > (Súmula n. 243, Corte Especial, julgado em 11/12/2000, DJ de 5/2/2001.)
 
-## 1006. Súmula nº 17 (STJ)
+## 1003. Súmula nº 241 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 20/11/1990. Publicado em 28/11/1990.
-- Crime / Tema: Estelionato · Crimes de falso
-- Resumo: Falso que se exaure no estelionato, sem mais potencialidade lesiva, é por ele absorvido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-17.pdf
+- Súmula aprovada pela Terceira Seção em 23/08/2000. Publicado em 15/09/2000.
+- Crime / Tema: Dosimetria
+- Resumo: A reincidência não pode ser agravante e, ao mesmo tempo, circunstância judicial (bis in idem).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-241.pdf
 - Ementa oficial:
-  > Quando o falso se exaure no estelionato, sem mais potencialidade lesiva, é por este absorvido.
-  > (Súmula n. 17, Terceira Seção, julgado em 20/11/1990, DJ de 28/11/1990.)
+  > A reincidência penal não pode ser considerada como circunstância agravante e, simultaneamente, como circunstância judicial.
+  > (Súmula n. 241, Terceira Seção, julgado em 23/8/2000, DJ de 15/9/2000.)
 
-## 1007. Súmula nº 18 (STJ)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 20/11/1990. Publicado em 28/11/1990.
-- Crime / Tema: Extinção da punibilidade
-- Resumo: Sentença que concede perdão judicial declara extinta a punibilidade, sem nenhum efeito condenatório.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-18.pdf
+## 1004. Súmula nº 234 (STJ)
+- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
+- Súmula aprovada pela Terceira Seção em 13/12/1999. Publicado em 07/02/2000.
+- Crime / Tema: Atuação do Ministério Público
+- Resumo: Membro do MP que participou da investigação não fica impedido nem suspeito para denunciar.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-234.pdf
 - Ementa oficial:
-  > A sentença concessiva do perdão judicial é declaratória da extinção da punibilidade, não subsistindo qualquer efeito condenatório.
-  > (Súmula n. 18, Terceira Seção, julgado em 20/11/1990, DJ de 28/11/1990.)
+  > A participação de membro do Ministério Público na fase investigatória criminal não acarreta o seu impedimento ou suspeição para o oferecimento da denúncia.
+  > (Súmula n. 234, Terceira Seção, julgado em 13/12/1999, DJ de 7/2/2000.)
+
+## 1005. Súmula nº 231 (STJ)
+- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
+- Súmula aprovada pela Terceira Seção em 22/09/1999. Publicado em 15/10/1999.
+- Crime / Tema: Dosimetria
+- Resumo: Atenuante não reduz a pena abaixo do mínimo legal.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-231.pdf
+- Ementa oficial:
+  > A incidência da circunstância atenuante não pode conduzir à redução da pena abaixo do mínimo legal.
+  > (Súmula n. 231, Terceira Seção, julgado em 22/9/1999, DJ de 15/10/1999.)
+
+## 1006. Súmula nº 220 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 12/05/1999. Publicado em 19/05/1999.
+- Crime / Tema: Prescrição
+- Resumo: A reincidência não influi no prazo da prescrição da pretensão punitiva.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-220.pdf
+- Ementa oficial:
+  > A reincidência não influi no prazo da prescrição da pretensão punitiva.
+  > (Súmula n. 220, Terceira Seção, julgado em 12/5/1999, DJ de 19/5/1999.)
+
+## 1007. Súmula nº 208 (STJ)
+- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
+- Súmula aprovada pela Terceira Seção em 27/05/1998. Publicado em 03/06/1998.
+- Crime / Tema: Crimes contra a Administração Pública · Competência
+- Resumo: Prefeito que desvia verba sujeita a prestação de contas a órgão federal responde na Justiça Federal.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-208.pdf
+- Ementa oficial:
+  > Compete à Justiça Federal processar e julgar prefeito municipal por desvio de verba sujeita a prestação de contas perante órgão federal.
+  > (Súmula n. 208, Terceira Seção, julgado em 27/5/1998, DJ de 3/6/1998.)
+
+## 1008. Súmula nº 209 (STJ)
+- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
+- Súmula aprovada pela Terceira Seção em 27/05/1998. Publicado em 03/06/1998.
+- Crime / Tema: Crimes contra a Administração Pública · Competência
+- Resumo: Prefeito que desvia verba já incorporada ao patrimônio municipal responde na Justiça Estadual.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-209.pdf
+- Ementa oficial:
+  > Compete à Justiça Estadual processar e julgar prefeito por desvio de verba transferida e incorporada ao patrimônio municipal.
+  > (Súmula n. 209, Terceira Seção, julgado em 27/5/1998, DJ de 3/6/1998.)
+
+## 1009. Súmula nº 200 (STJ)
+- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
+- Súmula aprovada pela Terceira Seção em 22/10/1997. Publicado em 29/10/1997.
+- Crime / Tema: Crimes de falso · Competência
+- Resumo: Uso de passaporte falso: competente o juízo federal do lugar da consumação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-200.pdf
+- Ementa oficial:
+  > O juízo federal competente para processar e julgar acusado de crime de uso de passaporte falso é o do lugar onde o delito se consumou.
+  > (Súmula n. 200, Terceira Seção, julgado em 22/10/1997, DJ de 29/10/1997.)
+
+## 1010. Súmula nº 191 (STJ)
+- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
+- Súmula aprovada pela Terceira Seção em 25/06/1997. Publicado em 01/08/1997.
+- Crime / Tema: Prescrição · Pronúncia · Tribunal do Júri
+- Resumo: A pronúncia interrompe a prescrição, mesmo que o Júri depois desclassifique o crime.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-191.pdf
+- Ementa oficial:
+  > A pronúncia é causa interruptiva da prescrição, ainda que o Tribunal do Júri venha a desclassificar o crime.
+  > (Súmula n. 191, Terceira Seção, julgado em 25/6/1997, DJ de 1/8/1997.)

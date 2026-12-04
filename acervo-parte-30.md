@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 30 de 101 (decisões 291 a 300)
+# Acervo de Jurisprudência — Cury Advogados — parte 30 de 104 (decisões 291 a 300)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 893 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 923 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,62 +8,62 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 291. HC nº 1145121 / SP (STJ)
+## 291. HC nº 1145862 / SC (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: No tráfico sem violência, a diversidade da droga e o local da abordagem, sem elemento concreto de risco atual e sem exame individualizado das cautelares do art. 319 do CPP, não sustentam a preventiva, sobretudo com réu primário de 18 anos; HC não conhecido, ordem de ofício para substituí-la por cautelares.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145862.pdf
+
+## 292. HC nº 1145783 / MG (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Prisão e medidas cautelares
+- Resumo: A gestante e mãe de criança de 9 anos, no tráfico sem violência, tem direito à prisão domiciliar (CPP, arts. 318-A e 318-B; HC coletivo 143.641/SP); entregar sacola de drogas à filha adolescente para escapar do flagrante, sem prova de participação dela, não é situação excepcionalíssima, e a presença de outro familiar não afasta o benefício; HC não conhecido, ordem de ofício.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145783.pdf
+
+## 293. HC nº 1134512 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Furto · Confissão espontânea · Dosimetria
+- Resumo: A confissão espontânea compensa integralmente a reincidência na segunda fase da dosimetria, específica ou não, salvo multirreincidência (Tema 585/STJ); HC não conhecido, ordem de ofício para reduzir a pena de furto de 1 ano e 2 meses para 1 ano.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1134512.pdf
+
+## 294. HC nº 1100706 / MT (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Lavagem de dinheiro · Organização criminosa · Execução penal
+- Resumo: A guia de execução definitiva deve ser expedida independentemente do cumprimento do mandado de prisão, para a defesa pedir ao juízo da execução o cálculo e a detração (precedentes do STF); HC não conhecido, ordem de ofício apenas para isso, sem suspender o mandado de prisão.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1100706.pdf
+
+## 295. HC nº 1142142 / DF (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Outros crimes · Dosimetria
+- Resumo: A reincidência, sem dado concreto além da sua constatação, não justifica aumento superior a 1/6 na segunda fase (Tema 1.172/STJ); HC não conhecido, ordem de ofício para reduzir a pena de 1 ano e 6 meses para 1 ano e 2 meses, mantida a negativa de substituição por restritivas de direitos.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1142142.pdf
+
+## 296. AgRg no RHC nº 243648 / SC (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: Mesmo reconhecida a gravidade concreta da conduta (150 g de cocaína, fuga), a preventiva pode ser substituída por cautelas do art. 319 do CPP por proporcionalidade (primário, sem violência, evasão isolada não prova risco à aplicação da lei); agravo regimental provido em retratação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-243648.pdf
+
+## 297. RHC nº 253258 / CE (STJ)
 - Decisão monocrática. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: O exame criminológico exige fatos concretos ocorridos na execução; reincidência, gravidade abstrata e longo saldo de pena não bastam; ordem de ofício cassou o acórdão e restabeleceu a progressão ao semiaberto, sem exame.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145121.pdf
-
-## 292. HC nº 1145385 / SP (STJ)
-- Decisão monocrática. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Adulteração de sinal identificador de veículo · Execução penal
-- Resumo: O art. 42 do CP e o Tema 1.155/STJ permitem detração das horas de recolhimento domiciliar noturno, convertidas em dias; ordem determinou refazer os cálculos.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145385.pdf
-
-## 293. HC nº 1111949 / SP (STJ)
-- Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Peculato · Execução penal
-- Resumo: A ressalva do art. 1º, XII, do Decreto 12.790/2025 (pena não superior a quatro anos) vale também para o crime correspondente do CPM (art. 1º, XIX); ordem de ofício cassou o acórdão e determinou novo exame do indulto, sem reconhecê-lo desde logo.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1111949.pdf
-
-## 294. HC nº 1143361 / SP (STJ)
-- Decisão monocrática. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: A vedação ao livramento condicional do art. 112, VI, "a", da LEP atinge só o lapso da progressão: ao reincidente genérico condenado por crime hediondo com resultado morte aplica-se a fração de 50% e o livramento pode ser requerido depois, com base no art. 83, V, do CP (Tema 1.196/STJ); ordem de ofício restabeleceu o cálculo da execução.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1143361.pdf
-
-## 295. HC nº 1144476 / SP (STJ)
-- Decisão monocrática (liminar). Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Cannabis medicinal
-- Resumo: O cultivo de Cannabis para tratamento médico comprovado (laudo médico, cadastro na Anvisa, laudo agronômico) pode ser amparado por salvo-conduto em habeas corpus preventivo; concedida liminar para 65 plantas por ano e importação de até 98 sementes por ano, enquanto durar o tratamento, vedada a comercialização.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144476.pdf
+- Resumo: Salvo-conduto para cultivo medicinal de cannabis (Lei 11.343/2006, art. 2º, parágrafo único), com necessidade comprovada por relatório e receituário idôneos, sem exigir especialidade médica específica nem prazo mínimo de acompanhamento; limitado a 104 plantas por ano, vedada a comercialização; recurso provido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-253258.pdf
 
-## 296. HC nº 1144384 / RS (STJ)
-- Decisão monocrática (liminar). Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: A falta de vaga em estabelecimento adequado ao regime aberto não autoriza mantê-lo em regime mais gravoso (SV 56), e a ausência de mérito não muda isso; liminar parcial restabeleceu a prisão domiciliar monitorada até nova deliberação do juízo, que pode impor condições de proteção à vítima e decidir a regressão.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144384.pdf
-
-## 297. HC nº 1140480 / SP (STJ)
-- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: Cumprido o requisito objetivo, é ilegal exigir maior vivência no regime semiaberto para progredir ao aberto, e a reincidência já foi considerada nos percentuais do art. 112 da LEP; ordem parcial determinou que o juízo reavalie a progressão.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1140480.pdf
-
-## 298. HC nº 1145595 / SP (STJ)
-- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: A Lei 14.843/2024 não retroage e exame criminológico exige elementos concretos da execução; ordem restabeleceu a progressão ao semiaberto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145595.pdf
-
-## 299. HC nº 1145495 / SP (STJ)
-- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: Não se pode exigir passagem ou permanência em regime intermediário para o livramento condicional (art. 83 do CP); ordem concedida em parte para o Juízo da execução reavaliar o pedido, sem conceder o benefício.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145495.pdf
-
-## 300. HC nº 1145379 / SP (STJ)
+## 298. RHC nº 247761 / MG (STJ)
 - Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: O período de recolhimento domiciliar noturno deve ser detraído da pena, com conversão das horas em dias, mesmo sem monitoramento eletrônico (Tema 1.155/STJ); ordem concedida liminarmente para retificar os cálculos.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145379.pdf
+- Crime / Tema: Organização criminosa · Lavagem de dinheiro · Prisão e medidas cautelares
+- Resumo: Novo ato coator e fatos supervenientes afastam o não conhecimento do HC por mera reiteração e exigem exame atual e individualizado da preventiva (arts. 312, 315 e 316 do CPP); recurso provido em menor extensão para cassar o acórdão e determinar novo julgamento na origem, sem revogar a prisão.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-247761.pdf
+
+## 299. RHC nº 252568 / DF (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: Mesmo com atos infracionais anteriores que em tese indicam habitualidade, a ínfima quantidade de droga (0,32 g de crack), a primariedade e a ausência de violência ou grave ameaça tornam cabíveis cautelares do art. 319 do CPP no lugar da preventiva; recurso provido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-252568.pdf
+
+## 300. RHC nº 253551 / TO (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: A preventiva sem fundamentação individualizada sobre o risco atual e a insuficiência de cautelares menos gravosas (arts. 312, 315 e 282, § 6º, do CPP) deve ser substituída por medidas do art. 319, em tráfico sem violência, mesmo com cerca de 59 g de cocaína e 88 g de maconha apreendidos; recurso provido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-253551.pdf
