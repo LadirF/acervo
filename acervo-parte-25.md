@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 25 de 104 (decisões 241 a 250)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 923 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 924 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,7 +8,20 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 241. AgRg no HC nº 1115441 / SC (STJ)
+## 241. AgRg no HC nº 1128972 / SP (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Estelionato · Associação criminosa · Execução penal
+- Resumo: Na execução definitiva, a mãe de criança de 10 anos, condenada sem violência ou grave ameaça, pode cumprir a pena em prisão domiciliar humanitária (art. 117, III, da LEP, e art. 318, V, do CPP), sem que isso seja progressão per saltum (Súmula 491/STJ); agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1128972.pdf
+- Ementa oficial:
+  > PROCESSO PENAL. AGRAVO REGIMENTAL DO MINISTÉRIO PÚBLICO NO HABEAS CORPUS. WRIT SUBSTITUTIVO DE RECURSO PRÓPRIO. NÃO CONHECIMENTO. CONSTRANGIMENTO ILEGAL CONFIGURADO. ORDEM CONCEDIDA DE OFÍCIO. PRISÃO DOMICILIAR HUMANITÁRIA. MÃE DE CRIANÇA DE 10 ANOS. CRIMES SEM VIOLÊNCIA OU GRAVE AMEAÇA. EXECUÇÃO DEFINITIVA. PROGRESSÃO PER SALTUM. INOCORRÊNCIA. AGRAVO REGIMENTAL NÃO PROVIDO.
+  > 1. O habeas corpus impetrado como sucedâneo de recurso próprio não comporta conhecimento. Contudo, evidenciada a flagrante ilegalidade, é possível a concessão de ordem de ofício, a fim de resguardar a liberdade de locomoção.
+  > 2. Ordem concedida de ofício. A condição de mãe de criança de 10 anos, aliada à ausência de excepcionalidade impeditiva e à condenação por delitos sem violência ou grave ameaça, autoriza, em caráter humanitário, a substituição do encarceramento por prisão domiciliar, com base nos arts. 117, III, da Lei de Execução Penal, e 318, V, do Código de Processo Penal, sem confundir-se com progressão de regime. A Súmula 491/STJ não incide na hipótese.
+  > 3. A decisão agravada está devidamente fundamentada na proteção integral da criança e no exame individualizado das circunstâncias do caso, inclusive com referência à documentação comprobatória da maternidade, sendo certo que eventual indeferimento do benefício exigiria motivação excepcional específica.
+  > 4. Agravo regimental não provido.
+  > (AgRg no HC n. 1.128.972/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
+
+## 242. AgRg no HC nº 1115441 / SC (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Execução penal · Tráfico de drogas
 - Resumo: A aprovação no ENCCEJA em nível distinto do já remido (médio e depois fundamental) gera nova remição, pois não reitera o fato gerador já utilizado (Tema 1.357/STJ); agravo do MP desprovido.
@@ -22,7 +35,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Agravo regimental não provido.
   > (AgRg no HC n. 1.115.441/SC, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
 
-## 242. AgRg no HC nº 1127129 / SP (STJ)
+## 243. AgRg no HC nº 1127129 / SP (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Furto · Execução penal
 - Resumo: A assistência pela Defensoria presume hipossuficiência para o indulto e dispensa a reparação do dano nos termos do Decreto 12.790/2025, cabendo ao MP afastar essa presunção.
@@ -35,7 +48,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. Agravo regimental não provido.
   > (AgRg no HC n. 1.127.129/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
 
-## 243. AgRg no HC nº 1096599 / DF (STJ)
+## 244. AgRg no HC nº 1096599 / DF (STJ)
 - Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Execução penal
 - Resumo: O impedimento ao indulto por falta grave exige suporte fático mínimo e não pode ser presumido sem indícios de falta disciplinar.
@@ -48,44 +61,38 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. Agravo regimental improvido.
   > (AgRg no HC n. 1.096.599/DF, relator Ministro Og Fernandes, Sexta Turma, julgado em 12/11/2026, DJEN de 23/11/2026.)
 
-## 244. AREsp nº 3390208 / AM (STJ)
+## 245. AREsp nº 3390208 / AM (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
 - Resumo: A condenação transitada em julgado por fato posterior, como único fundamento, não basta para afastar o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006); minorante aplicada em 2/3, com regime aberto e restritivas.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3390208.pdf
 
-## 245. HC nº 1092083 / ES (STJ)
+## 246. HC nº 1092083 / ES (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
 - Resumo: A pronúncia exige vínculo concreto entre o acusado e o homicídio: a posição na hierarquia da facção e testemunhos indiretos, sem corroboração da fonte ou colhidos só no inquérito, não bastam (arts. 155 e 413 do CPP); impronúncia restabelecida.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1092083.pdf
 
-## 246. HC nº 1129004 / CE (STJ)
+## 247. HC nº 1129004 / CE (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
 - Resumo: Testemunho de ouvir dizer cuja fonte originária não foi identificada nem ouvida, somado a confissão extrajudicial de corréu não ratificada em juízo, não alcança o standard da pronúncia (arts. 155 e 414 do CPP); paciente despronunciado.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1129004.pdf
 
-## 247. HC nº 1095765 / RS (STJ)
+## 248. HC nº 1095765 / RS (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia
 - Resumo: Nas infrações que deixam vestígios, a falta de exame de corpo de delito, quando possível, impede a pronúncia: a materialidade deve estar demonstrada antes (art. 413 do CPP) e não se supre por promessa de prova na fase do art. 422; paciente impronunciado, sem restabelecer a condenação por lesão corporal.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1095765.pdf
 
-## 248. HC nº 1144798 / TO (STJ)
+## 249. HC nº 1144798 / TO (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
 - Resumo: A variedade de drogas e o material de acondicionamento, em apreensão de cerca de 13 g, sem arma, balança, compradores ou reiteração, não fundamentam a preventiva por garantia da ordem pública, pois traduzem gravidade abstrata (arts. 313, § 2º, e 315, § 2º, III, do CPP); prisão revogada, sem exame do ingresso domiciliar e da cadeia de custódia.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144798.pdf
 
-## 249. HC nº 1144169 / RJ (STJ)
+## 250. HC nº 1144169 / RJ (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Tráfico de drogas · Associação para o tráfico · Dosimetria
 - Resumo: Domínio territorial por facção, fama do imóvel e apreensão de drogas e arma não demonstram vínculo estável e permanente para a associação (art. 35 da Lei 11.343/2006), e as majorantes do art. 40 acima de 1/6 exigem motivação concreta, não bastando o número de incisos; absolvição restabelecida e pena do tráfico reduzida.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144169.pdf
-
-## 250. HC nº 1036474 / ES (STJ)
-- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
-- Resumo: Testemunho indireto de fonte desconhecida não sustenta pronúncia mesmo quando a testemunha que o prestou faleceu (art. 413 do CPP).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1036474.pdf

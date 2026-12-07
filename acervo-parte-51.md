@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 51 de 104 (decisões 501 a 510)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 923 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 924 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,7 +8,21 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 501. HC nº 1113006 / PR (STJ)
+## 501. AgRg no AgRg no AREsp nº 3019476 / RN (STJ)
+- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 10/11/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
+- Resumo: Fama de traficante no meio policial e dados de celular declarados ilícitos não afastam o tráfico privilegiado; prova ilícita não serve nem na dosimetria. Minorante em 2/3 reconhecida no tráfico de insumo (art. 33, § 1º, I). Agravo provido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3019476.pdf
+- Ementa oficial:
+  > AGRAVO REGIMENTAL NO AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. TRÁFICO DE INSUMO DESTINADO À PREPARAÇÃO DE DROGAS. REVISÃO CRIMINAL. CAUSA ESPECIAL DE DIMINUIÇÃO DE PENA. AFASTAMENTO COM BASE EM DADOS DE CELULAR DECLARADOS ILÍCITOS NA PRÓPRIA AÇÃO REVISIONAL E NA FAMA DE TRAFICANTE NO MEIO POLICIAL. FUNDAMENTAÇÃO INIDÔNEA. AGRAVO REGIMENTAL PROVIDO.
+  > 1. Para a aplicação da minorante prevista no § 4º do art. 33 da Lei de Drogas, é exigido, além da primariedade e dos bons antecedentes do acusado, que este não integre organização criminosa nem se dedique a atividades delituosas.
+  > 2. Se a existência de ações penais sem trânsito em julgado não pode justificar a negativa da minorante, com mais razão não é idôneo o afastamento do redutor com base na mera fama de traficante que o acusado teria no meio policial, desacompanhada de registro de incursões pretéritas apuradas ou de um mínimo de provas, sobretudo quando se trata de réu primário e de bons antecedentes.
+  > 3. A prova declarada ilícita é inadmissível no processo e deve ser desentranhada; não pode, por isso, servir de fundamento para nenhum juízo desfavorável ao acusado, inclusive na dosimetria da pena.
+  > 4. Não incide a Súmula n. 7 do STJ quando o exame da controvérsia prescinde do reexame de provas e basta a revaloração jurídica de fatos incontroversos, expressamente descritos no acórdão recorrido e nas demais decisões proferidas na própria ação.
+  > 5. Agravo regimental provido.
+  > (AgRg no AgRg no AREsp n. 3.019.476/RN, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 3/11/2026, DJEN de 10/11/2026.)
+
+## 502. HC nº 1113006 / PR (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 10/11/2026.
 - Crime / Tema: Execução penal · Excesso de prazo
 - Resumo: A demora irrazoável do Estado em realizar o exame criminológico obrigatório (Lei 14.843/2024) é constrangimento ilegal: o apenado não pode ficar em regime mais gravoso por falta de estrutura, situação muito similar à da SV 56. Ordem concedida para restaurar a progressão.
@@ -22,7 +36,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Ordem concedida. Agravo regimental prejudicado.
   > (HC n. 1.113.006/PR, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 3/11/2026, DJEN de 10/11/2026.)
 
-## 502. REsp nº 2265953 / PR (STJ)
+## 503. REsp nº 2265953 / PR (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 10/11/2026.
 - Crime / Tema: Ameaça · Violência doméstica
 - Resumo: Repetir na apelação as teses das alegações finais não viola a dialeticidade quando elas atacam os fundamentos da sentença. Autos voltam ao TJ para julgar o mérito.
@@ -35,7 +49,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. Recurso especial provido para determinar o retorno dos autos ao Tribunal de origem, a fim de que conheça da apelação e prossiga no julgamento do mérito.
   > (REsp n. 2.265.953/PR, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 5/11/2026, DJEN de 10/11/2026.)
 
-## 503. REsp nº 2271088 / PR (STJ)
+## 504. REsp nº 2271088 / PR (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 10/11/2026.
 - Crime / Tema: Homicídio qualificado · Dosimetria
 - Resumo: O sofrimento de familiares e testemunhas, sem repercussão extraordinária, é inerente ao homicídio e não negativa as consequências do crime. Culpabilidade mantida (premeditação concreta, Tema 1.318/STJ, e múltiplos disparos). Recurso parcialmente provido; pena de 11 anos e 8 meses.
@@ -49,25 +63,25 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Recurso especial parcialmente provido.
   > (REsp n. 2.271.088/PR, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 5/11/2026, DJEN de 10/11/2026.)
 
-## 504. RHC nº 279.404 / SC (STF)
+## 505. RHC nº 279.404 / SC (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 10/11/2026.
 - Crime / Tema: Furto · Dosimetria
 - Resumo: Regime inicial fechado é ilegítimo para pena de 3 anos, sem violência ou grave ameaça, em reincidente por furto qualificado: fixado o semiaberto de ofício. Insignificância afastada e condenação mantida.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-279404.pdf
 
-## 505. HC nº 1142230 / AL (STJ)
+## 506. HC nº 1142230 / AL (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/11/2026.
 - Crime / Tema: Homicídio no trânsito · Execução penal
 - Resumo: A guia de execução definitiva deve ser expedida sem esperar o cumprimento do mandado de prisão, para a defesa pedir os benefícios ao juízo da execução. Ordem concedida de ofício.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1142230.pdf
 
-## 506. RHC nº 277.484 / GO (STF)
+## 507. RHC nº 277.484 / GO (STF)
 - Decisão monocrática. Relator: Min. André Mendonça. Segunda Turma. Publicado em 09/11/2026.
 - Crime / Tema: Roubo · Corrupção de menores
 - Resumo: Condenação baseada só em depoimento extrajudicial retratado em juízo não se sustenta. Absolvição do roubo majorado e da corrupção de menores (art. 386, VII, do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-277484.pdf
 
-## 507. AgRg no AREsp nº 3250597 / RJ (STJ)
+## 508. AgRg no AREsp nº 3250597 / RJ (STJ)
 - Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 09/11/2026.
 - Crime / Tema: Prescrição
 - Resumo: Decisão da Corte IDH não afasta prescrição já consumada nem cria imprescritibilidade retroativa (art. 5º, XL, da CF); no caso, consumada em 2010, antes da denúncia e dos pronunciamentos internacionais. Agravo do MP desprovido.
@@ -103,7 +117,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 3. A qualificação de delitos como crimes contra a humanidade não afasta, por si só, a prescrição segundo o direito brasileiro; a prescritibilidade ou imprescritibilidade depende de previsão interna, ressalvadas as hipóteses do art. 5º, XLII e XLIV, da Constituição Federal.
   > (AgRg no AREsp n. 3.250.597/RJ, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 3/11/2026, DJEN de 9/11/2026.)
 
-## 508. AgRg no REsp nº 2282565 / MG (STJ)
+## 509. AgRg no REsp nº 2282565 / MG (STJ)
 - Decisão colegiada. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 09/11/2026.
 - Crime / Tema: Tráfico de drogas · Dosimetria
 - Resumo: Em recurso exclusivo da defesa, a multa não pode subir, mesmo com redução da pena corporal (art. 617 do CPP). Agravo provido só nesse ponto; pena-base mantida (Súmula 7/STJ).
@@ -124,7 +138,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 8. Agravo regimental parcialmente provido.
   > (AgRg no REsp n. 2.282.565/MG, relatora Ministra Nilsoni de Freitas (Desembargadora Convocada do TJDFT), Sexta Turma, julgado em 5/11/2026, DJEN de 9/11/2026.)
 
-## 509. AgRg nos EDcl no REsp nº 2220379 / SP (STJ)
+## 510. AgRg nos EDcl no REsp nº 2220379 / SP (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 09/11/2026.
 - Crime / Tema: Crimes de trânsito
 - Resumo: Tese julgada prejudicada na origem não é inovação recursal: os autos voltam ao TJ para examinar dosimetria e regime, que o STJ não aprecia direto, para não suprimir instância. Agravo parcialmente provido.
@@ -138,26 +152,3 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. O exame direto da dosimetria e do regime por esta Corte Superior, contudo, não é possível: a matéria não foi apreciada pelo Tribunal de origem nem foi objeto do recurso especial e conhecer dela diretamente configuraria indevida supressão de instância.
   > 6. Agravo regimental parcialmente provido.
   > (AgRg nos EDcl no REsp n. 2.220.379/SP, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 5/11/2026, DJEN de 9/11/2026.)
-
-## 510. AgRg no AREsp nº 3282191 / DF (STJ)
-- Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 09/11/2026.
-- Crime / Tema: Justa causa
-- Resumo: Examinar materialidade e indícios de autoria, sem antecipar culpa, cabe no HC, e sem justa causa pode-se trancar a investigação (art. 648, I, do CPP). Mantido o trancamento pelo TRF1; agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3282191.pdf
-- Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. HABEAS CORPUS. TRANCAMENTO DO PROCEDIMENTO INVESTIGATÓRIO POR AUSÊNCIA DE JUSTA CAUSA. LIMITES DA COGNIÇÃO NO HABEAS CORPUS. DECISÃO MANTIDA. AGRAVO REGIMENTAL DESPROVIDO.
-  > I. Caso em exame
-  > 1. Agravo regimental interposto pelo Ministério Público Federal contra decisão monocrática que conheceu do agravo para não conhecer do recurso especial.
-  > 2. Acórdão do Tribunal de origem concedeu habeas corpus para trancar o procedimento investigatório, por ausência de justa causa, ante a inexistência de suporte probatório idôneo e de indícios suficientes de autoria e materialidade.
-  > 3. O agravante sustenta extrapolação dos limites da cognição sumária própria do habeas corpus, requerendo reconsideração da decisão agravada ou submissão do agravo regimental a julgamento colegiado para reforma do decisum.
-  > II. Questão em discussão
-  > 4. Há duas questões em discussão: (i) saber se o acórdão do Tribunal de origem, ao examinar os elementos constantes dos autos para concluir pela ausência de justa causa, excedeu os limites da cognição do habeas corpus; e (ii) saber se a constatação da ausência de indícios suficientes de autoria e materialidade autoriza o trancamento do procedimento investigatório ou da ação penal.
-  > III. Razões de decidir
-  > 5. A instância ordinária não extrapolou os limites da cognição do habeas corpus, limitando-se ao exame estritamente necessário da materialidade delitiva e da existência de indícios suficientes de autoria, sem antecipar juízo de valor sobre a culpabilidade.
-  > 6. Verificada a ausência de indícios suficientes de autoria e materialidade, configura-se falta de justa causa para a persecução penal, legitimando o trancamento do procedimento investigatório ou da ação penal (CPP, art. 648, I).
-  > IV. Dispositivo e tese
-  > 7. Resultado do Julgamento: Agravo regimental desprovido.
-  > Tese de julgamento:
-  > 1. O exame da materialidade delitiva e de indícios de autoria, sem antecipação de juízo de culpabilidade, insere-se nos limites da cognição do habeas corpus.
-  > 2. A ausência de indícios suficientes de autoria e materialidade caracteriza falta de justa causa e autoriza o trancamento do procedimento investigatório ou da ação penal, nos termos do CPP, art. 648, I.
-  > (AgRg no AREsp n. 3.282.191/DF, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 3/11/2026, DJEN de 9/11/2026.)

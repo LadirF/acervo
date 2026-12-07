@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 6 de 104 (decisões 51 a 60)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 923 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 924 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,31 +8,49 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 51. HC nº 280.082 / SP (STF)
+## 51. AgR no RE nº 1.619.886 / TO (STF)
+- Decisão colegiada. Relator: Min. Luiz Fux. Segunda Turma. Publicado em 26/11/2026.
+- Crime / Tema: Roubo · Execução penal
+- Resumo: Hediondez superveniente do roubo com arma não retroage para negar a comutação do Decreto 12.338/2024; vale a lei da data do fato; agravo do MPF desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1619886.pdf
+- Ementa oficial:
+  > AGRAVO INTERNO NO RECURSO EXTRAORDINÁRIO. EXECUÇÃO PENAL. CRIMES DE ROUBO E DE ROUBO MAJORADO. ARTIGOS 157 E 157, § 2º-A, I, DO CÓDIGO PENAL. PLEITO DE COMUTAÇÃO DA PENA. DECRETO PRESIDENCIAL Nº 12.338/2024. SUPERVENIÊNCIA DO CARÁTER HEDIONDO DO CRIME. IRRETROATIVIDADE DA LEI PENAL MAIS GRAVOSA. AGRAVO INTERNO DESPROVIDO.
+  > I. CASO EM EXAME
+  > 1. Agravo interno interposto em face de decisão que deu provimento ao recurso extraordinário, assentando que, nos termos de orientação firmada por esta Segunda Turma no julgamento do HC 267.297-AgR, o caráter hediondo do crime deve ser aferido conforme legislação vigente na data do fato.
+  > II. QUESTÃO EM DISCUSSÃO
+  > 2. A questão em discussão consiste em saber se a aferição do caráter hediondo do crime deve ser realizada com base na data da edição do decreto presidencial ou na legislação vigente na data do crime.
+  > III. RAZÕES DE DECIDIR
+  > 3. No julgamento do HC 267.297-AgR, a Segunda Turma deste Supremo Tribunal Federal sufragou entendimento no sentido de que “a vedação à comutação de pena, prevista em decreto presidencial, não pode alcançar delitos que não eram classificados como hediondos à época de sua prática, sob pena de retroatividade in malam partem”, definindo, ainda, que “a hediondez do crime, para fins de exclusão de benefícios executórios, deve ser aferida conforme a legislação vigente no momento do fato”.
+  > 4. A leitura dos fundamentos do acórdão recorrido revela que o Tribunal de origem, ao citar a jurisprudência do Superior Tribunal de Justiça e afirmar que “a natureza do crime, comum ou hediondo, para os fins de aplicação dos benefícios previstos em decretos presidenciais deve ser aferida com base na legislação vigente no momento da edição do decreto, não se aplicando o princípio da irretroatividade da lei penal mais gravosa”, divergiu da orientação recentemente firmada sobre a matéria.
+  > IV. DISPOSITIVO
+  > 5. Agravo interno desprovido.
+  > (STF, AgR no RE n. 1.619.886/TO, relator Ministro Luiz Fux, Segunda Turma, julgado em 23/11/2026, DJe de 26/11/2026.)
+
+## 52. HC nº 280.082 / SP (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 26/11/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
 - Resumo: Quantidade de droga, local conhecido de tráfico, confissão de mercancia e recebimento da droga de terceiro não bastam para afastar o tráfico privilegiado; ordem parcialmente concedida para aplicar a fração de 2/3 e reexaminar substituição da pena e regime.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-280082.pdf
 
-## 52. Rcl nº 101.907 / MS (STF)
+## 53. Rcl nº 101.907 / MS (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 26/11/2026.
 - Crime / Tema: Ameaça
 - Resumo: Ameaça (art. 147 do CP) exige promessa séria e objetivamente idônea de mal injusto e grave; fala exaltada em entrevista de rádio, em meio a disputa política, é materialmente atípica; reclamação não prospera, mas HC concedido de ofício para absolver (art. 386, III, do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-101907.pdf
 
-## 53. Rcl nº 102.661 / SP (STF)
+## 54. Rcl nº 102.661 / SP (STF)
 - Decisão monocrática. Relator: Min. Dias Toffoli. Segunda Turma. Publicado em 26/11/2026.
 - Crime / Tema: Execução penal
 - Resumo: Exame criminológico para a progressão exige elementos concretos (SV 26); fundamentação genérica o torna insubsistente: decisão cassada para o juízo da execução decidir de novo, sem exame da retroatividade da Lei 14.843/2024.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-102661.pdf
 
-## 54. HC nº 279.853 / PR (STF)
+## 55. HC nº 279.853 / PR (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 26/11/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
 - Resumo: Dedicação a atividade criminosa não se presume: pouca droga (0,5 g de maconha e 1 comprimido de ecstasy) e conversas com usuários não bastam para negar o tráfico privilegiado (art. 33, § 4º); ordem de ofício para nova dosimetria, mantida a condenação.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-279853.pdf
 
-## 55. RHC nº 248213 / BA (STJ)
+## 56. RHC nº 248213 / BA (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 25/11/2026.
 - **Resultado desfavorável à defesa:** Recurso desprovido (vale pela tese)
 - Crime / Tema: Lavagem de dinheiro · ANPP
@@ -51,7 +69,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 9. Recurso em habeas corpus não provido. Recomendação ao Ministério Público estadual para a apresentação, em prazo razoável, de proposta com condições concretas ou de recusa motivada e individualizada.
   > (RHC n. 248.213/BA, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 17/11/2026, DJEN de 25/11/2026.)
 
-## 56. AgRg no AREsp nº 3343774 / RJ (STJ)
+## 57. AgRg no AREsp nº 3343774 / RJ (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 25/11/2026.
 - Crime / Tema: Estupro de vulnerável · Continuidade delitiva
 - Resumo: Estupro de vulnerável em contexto familiar: a pluralidade de vítimas não afasta a continuidade delitiva (art. 71 do CP); agravo desprovido (Súmula 182), mas HC de ofício afasta o concurso material e reduz a pena.
@@ -72,7 +90,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 8. Resultado do Julgamento: Agravo regimental improvido; habeas corpus concedido de ofício para reconhecer a continuidade delitiva entre vítimas diversas.
   > (AgRg no AREsp n. 3.343.774/RJ, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 17/11/2026, DJEN de 25/11/2026.)
 
-## 57. REsp nº 2278382 / MG (STJ)
+## 58. REsp nº 2278382 / MG (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 25/11/2026.
 - Crime / Tema: Homicídio qualificado · Confissão espontânea · Tribunal do Júri · Dosimetria
 - Resumo: No Júri, a confissão qualificada levada ao plenário (legítima defesa putativa) gera a atenuante do art. 65, III, d, do CP; o menor peso do Tema 1.194/STJ só vale para fatos posteriores a ele; recurso do MP desprovido.
@@ -87,7 +105,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 6. Recurso especial improvido.
   > (REsp n. 2.278.382/MG, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 19/11/2026, DJEN de 25/11/2026.)
 
-## 58. AgRg no HC nº 894767 / SP (STJ)
+## 59. AgRg no HC nº 894767 / SP (STJ)
 - Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 25/11/2026.
 - Crime / Tema: Tráfico de drogas · Fundada suspeita
 - Resumo: Ser conhecido nos meios policiais e estar em ponto de tráfico não configura fundada suspeita para a busca pessoal por guarda municipal; provas ilícitas, absolvição mantida (agravo do MPF desprovido).
@@ -114,7 +132,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. Na ausência de provas válidas, impõe-se a absolvição por insuficiência probatória.
   > (AgRg no HC n. 894.767/SP, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 19/11/2026, DJEN de 25/11/2026.)
 
-## 59. AgRg no HC nº 878635 / BA (STJ)
+## 60. AgRg no HC nº 878635 / BA (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 25/11/2026.
 - Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio · Busca e apreensão
 - Resumo: O mandado de prisão autoriza entrar na casa para prender, mas não para vasculhá-la (fishing expedition): sem indício concreto de drogas no interior, a busca domiciliar e as provas são nulas; agravo do MP desprovido.
@@ -128,18 +146,3 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Ademais, o acusado foi abordado quando saía pelos fundos da residência, já no quintal, local em que estavam três policiais, o que permite concluir que não havia nenhum indício concreto do armazenamento dos materiais ilícitos, no interior de sua morada, a justificar a realização da busca domiciliar.
   > 6. Agravo regimental não provido.
   > (AgRg no HC n. 878.635/BA, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 3/11/2026, DJEN de 25/11/2026.)
-
-## 60. AgRg no HC nº 1096154 / SP (STJ)
-- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 25/11/2026.
-- Crime / Tema: Roubo · Reconhecimento de pessoa
-- Resumo: Mesmo regular o rito do art. 226 do CPP, o reconhecimento fotográfico seguido do pessoal, sem outra prova, não sustenta condenação por roubo (fragilidade epistêmica); absolvição estendida ao corréu (art. 580 do CPP).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1096154.pdf
-- Ementa oficial:
-  > AGRAVO REGIMENTAL NO HABEAS CORPUS. ROUBO MAJORADO. AUTORIA DELITIVA. RECONHECIMENTO FOTOGRÁFICO SEGUIDO DO PESSOAL. AUSÊNCIA DE PROVAS COMPLEMENTARES. FRAGILIDADE DO DECRETO CONDENATÓRIO. ABSOLVIÇÃO COM EFEITOS EXTENSIVOS AO CORRÉU. ART. 580 DO CPP. AGRAVO REGIMENTAL NÃO PROVIDO.
-  > 1. Conforme decidido por esta Sexta Turma por ocasião do HC n. 712.781/RJ (Rel. Ministro Rogerio Schietti), mesmo se realizado em conformidade com o modelo legal (art. 226 do CPP), o reconhecimento pessoal não tem força probante absoluta, de sorte que não pode induzir, por si só, à certeza da autoria delitiva, em razão de sua fragilidade epistêmica, decorrente da falibilidade da memória humana.
-  > 2. No caso, os denunciados teriam abordado as vítimas, que adentravam um automóvel depois de realizarem saque de R$ 600,00 em agência bancária, ocasião na qual anunciaram o assalto e exibiram a arma de fogo. A. S. A. e R. S. S. foram mantidas em poder deles, no interior do veículo. Depois de subtraídos o carro e os demais bens, os agentes dirigiram-se a outro município, mas, antes, durante o trajeto, abandonaram os ofendidos às margens da rodovia.
-  > 3. Ainda que se admita a regularidade do reconhecimento fotográfico e do posterior reconhecimento pessoal, os únicos elementos de convicção da autoria delitiva mencionados na sentença e no acórdão são os depoimentos das vítimas, amparados pelos referidos atos de identificação. A acusação não se desincumbiu do ônus de produzir material probatório seguro que vinculasse os denunciados aos fatos, o que não fez, quadro que enseja a absolvição.
-  > 4. Apesar de haver sido observado o rito legal no reconhecimento, não foi apontado nenhum outro elemento concreto que pudesse corroborar tal prova, a qual, por si só, não é suficiente para um decreto condenatório, em razão de sua fragilidade epistêmica.
-  > 5. Nos termos do art. 580 do CPP, "no caso de concurso de agentes, a decisão do recurso interposto por um dos réus, se fundado em motivos que não sejam de caráter exclusivamente pessoal, aproveitará aos outros". Na hipótese em análise, verifica-se identidade fático-processual entre os corréus, pois foram condenados apenas com base em atos de reconhecimento, motivo pelo qual se impõe a extensão dos efeitos da presente decisão ao réu que não figura como paciente do habeas corpus.
-  > 6. Agravo regimental não provido.
-  > (AgRg no HC n. 1.096.154/SP, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 17/11/2026, DJEN de 25/11/2026.)

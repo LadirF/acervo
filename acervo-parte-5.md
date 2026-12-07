@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 5 de 104 (decisões 41 a 50)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 923 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 924 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,7 +8,13 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 41. AgRg no AREsp nº 3319483 / SP (STJ)
+## 41. REsp nº 2294198 / SC (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 27/11/2026.
+- Crime / Tema: Crimes ambientais
+- Resumo: Crime ambiental (art. 38-A da Lei 9.605/1998) que deixa vestígios exige laudo pericial; sem justificativa para a falta da perícia, absolvição.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2294198.pdf
+
+## 42. AgRg no AREsp nº 3319483 / SP (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 27/11/2026.
 - Crime / Tema: Ameaça · Execução penal
 - Resumo: A prestação de serviços à comunidade não pode ser imposta como condição especial do regime aberto (Súmula 493/STJ e Tema 20/STJ); agravo desprovido (Súmula 182), mas HC de ofício afasta a obrigação e mantém a condenação por ameaça.
@@ -21,19 +27,19 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. Agravo regimental improvido. Habeas corpus concedido de ofício.
   > (AgRg no AREsp n. 3.319.483/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 19/11/2026, DJEN de 27/11/2026.)
 
-## 42. Rcl nº 102.347 / SP (STF)
+## 43. Rcl nº 102.347 / SP (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 27/11/2026.
 - Crime / Tema: Execução penal
 - Resumo: SV 26: exame criminológico exige motivação concreta e individualizada; a progressão deve ser examinada pelos dados atuais da execução.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-102347.pdf
 
-## 43. HC nº 1126223 / RS (STJ)
+## 44. HC nº 1126223 / RS (STJ)
 - Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 26/11/2026.
 - Crime / Tema: Outros crimes
 - Resumo: Incêndio que deixa vestígios exige perícia; sem justificativa para dispensá-la, a prova testemunhal não supre a materialidade (arts. 158 e 173 do CPP); HC não conhecido, mas ordem concedida de ofício para absolver.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1126223.pdf
 
-## 44. REsp nº 2166454 / MG (STJ)
+## 45. REsp nº 2166454 / MG (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior; redator do acórdão: Min. Og Fernandes. Sexta Turma. Publicado em 26/11/2026.
 - Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio · Tráfico privilegiado · Dosimetria
 - Resumo: Flagrante na rua não autoriza entrar na casa sem mandado, fundadas razões ou prova idônea do consentimento: provas do domicílio ilícitas (art. 157 do CPP); busca pessoal válida e condenação mantida, com pena reduzida (tráfico privilegiado em 2/3, regime aberto); maioria.
@@ -47,7 +53,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Recurso especial parcialmente provido para reconhecer a ilicitude apenas do ingresso domiciliar, mantendo-se a condenação com base nas provas remanescentes e redimensionada a pena nos termos da fundamentação.
   > (REsp n. 2.166.454/MG, relator Ministro Sebastião Reis Júnior, redator do acórdão Ministro Og Fernandes, Sexta Turma, julgado em 19/11/2026, DJEN de 26/11/2026.)
 
-## 45. AgRg no REsp nº 2172719 / SC (STJ)
+## 46. AgRg no REsp nº 2172719 / SC (STJ)
 - Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 26/11/2026.
 - Crime / Tema: Organização criminosa · Prova digital · Busca e apreensão
 - Resumo: Mandado de busca não autoriza devassar o celular de adolescente terceira não investigada, sem ordem judicial específica nem suspeita individualizada: excesso, e as provas derivadas caem por falta de fonte independente; agravo do MP desprovido.
@@ -68,7 +74,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 8. Agravo regimental não provido.
   > (AgRg no REsp n. 2.172.719/SC, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 19/11/2026, DJEN de 26/11/2026.)
 
-## 46. AgRg no REsp nº 2248664 / CE (STJ)
+## 47. AgRg no REsp nº 2248664 / CE (STJ)
 - Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 26/11/2026.
 - Crime / Tema: Ameaça · Violência doméstica · Testemunho indireto
 - Resumo: Palavra da vítima sem corroboração idônea, áudio de WhatsApp não juntado e testemunhos indiretos frágeis não bastam para condenar por ameaça e descumprimento de medida protetiva; absolvição, decretada pelo STJ, mantida no agravo do MP.
@@ -87,7 +93,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 6. Agravo regimental não provido.
   > (AgRg no REsp n. 2.248.664/CE, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 19/11/2026, DJEN de 26/11/2026.)
 
-## 47. AgRg no REsp nº 2283204 / SP (STJ)
+## 48. AgRg no REsp nº 2283204 / SP (STJ)
 - Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 26/11/2026.
 - Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
 - Resumo: A Súmula 7/STJ impede restabelecer a preventiva por tráfico que o tribunal de origem revogou por ausência de periculum libertatis concreto; juízo prospectivo sobre pena e regime não fundamenta a prisão; agravo do MP desprovido.
@@ -106,7 +112,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 6. Agravo regimental não provido.
   > (AgRg no REsp n. 2.283.204/SP, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 19/11/2026, DJEN de 26/11/2026.)
 
-## 48. AgRg no HC nº 1088069 / SC (STJ)
+## 49. AgRg no HC nº 1088069 / SC (STJ)
 - Decisão colegiada. Relator: Min. Carlos Pires Brandão; redator do acórdão: Min. Og Fernandes. Sexta Turma. Publicado em 26/11/2026.
 - Crime / Tema: Homicídio no trânsito · Tribunal do Júri · Dosimetria
 - Resumo: Homicídio no trânsito com dolo eventual: a qualificadora do recurso que dificultou a defesa (art. 121, § 2º, IV) é incompatível, pois a surpresa é inerente ao sinistro; HC de ofício, por maioria, afasta só essa qualificadora e manda refazer a dosimetria.
@@ -119,7 +125,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. Agravo regimental improvido, mas concedida a ordem de habeas corpus de ofício para determinar ao Tribunal de origem que refaça a dosimetria da pena, afastando a qualificadora do art. 121, § 2º, IV, do Código Penal.
   > (AgRg no HC n. 1.088.069/SC, relator Ministro Carlos Pires Brandão, redator do acórdão Ministro Og Fernandes, Sexta Turma, julgado em 12/11/2026, DJEN de 26/11/2026.)
 
-## 49. AgRg no HC nº 1101865 / SP (STJ)
+## 50. AgRg no HC nº 1101865 / SP (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 26/11/2026.
 - Crime / Tema: Tráfico de drogas · Associação para o tráfico · Corrupção ativa · Prisão e medidas cautelares
 - Resumo: Sentença condenatória sem fato novo e contemporâneo não basta para agravar a situação cautelar de ré mãe de filhos menores de 12 anos; mantida a prisão domiciliar monitorada (CPP, arts. 318 e 318-A); agravo do MP desprovido.
@@ -133,21 +139,3 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Apesar das considerações do regimental, em outro habeas corpus, esta Corte deferiu à paciente a prisão domiciliar, e a sentença não indica situação superveniente, excepcional e concreta, relacionada ao melhor interesse das crianças, apta a afastar a incidência dos arts. 318 e 318-A do Código de Processo Penal.
   > 6. Agravo regimental não provido.
   > (AgRg no HC n. 1.101.865/SP, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 19/11/2026, DJEN de 26/11/2026.)
-
-## 50. AgR no RE nº 1.619.886 / TO (STF)
-- Decisão colegiada. Relator: Min. Luiz Fux. Segunda Turma. Publicado em 26/11/2026.
-- Crime / Tema: Roubo · Execução penal
-- Resumo: Hediondez superveniente do roubo com arma não retroage para negar a comutação do Decreto 12.338/2024; vale a lei da data do fato; agravo do MPF desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1619886.pdf
-- Ementa oficial:
-  > AGRAVO INTERNO NO RECURSO EXTRAORDINÁRIO. EXECUÇÃO PENAL. CRIMES DE ROUBO E DE ROUBO MAJORADO. ARTIGOS 157 E 157, § 2º-A, I, DO CÓDIGO PENAL. PLEITO DE COMUTAÇÃO DA PENA. DECRETO PRESIDENCIAL Nº 12.338/2024. SUPERVENIÊNCIA DO CARÁTER HEDIONDO DO CRIME. IRRETROATIVIDADE DA LEI PENAL MAIS GRAVOSA. AGRAVO INTERNO DESPROVIDO.
-  > I. CASO EM EXAME
-  > 1. Agravo interno interposto em face de decisão que deu provimento ao recurso extraordinário, assentando que, nos termos de orientação firmada por esta Segunda Turma no julgamento do HC 267.297-AgR, o caráter hediondo do crime deve ser aferido conforme legislação vigente na data do fato.
-  > II. QUESTÃO EM DISCUSSÃO
-  > 2. A questão em discussão consiste em saber se a aferição do caráter hediondo do crime deve ser realizada com base na data da edição do decreto presidencial ou na legislação vigente na data do crime.
-  > III. RAZÕES DE DECIDIR
-  > 3. No julgamento do HC 267.297-AgR, a Segunda Turma deste Supremo Tribunal Federal sufragou entendimento no sentido de que “a vedação à comutação de pena, prevista em decreto presidencial, não pode alcançar delitos que não eram classificados como hediondos à época de sua prática, sob pena de retroatividade in malam partem”, definindo, ainda, que “a hediondez do crime, para fins de exclusão de benefícios executórios, deve ser aferida conforme a legislação vigente no momento do fato”.
-  > 4. A leitura dos fundamentos do acórdão recorrido revela que o Tribunal de origem, ao citar a jurisprudência do Superior Tribunal de Justiça e afirmar que “a natureza do crime, comum ou hediondo, para os fins de aplicação dos benefícios previstos em decretos presidenciais deve ser aferida com base na legislação vigente no momento da edição do decreto, não se aplicando o princípio da irretroatividade da lei penal mais gravosa”, divergiu da orientação recentemente firmada sobre a matéria.
-  > IV. DISPOSITIVO
-  > 5. Agravo interno desprovido.
-  > (STF, AgR no RE n. 1.619.886/TO, relator Ministro Luiz Fux, Segunda Turma, julgado em 23/11/2026, DJe de 26/11/2026.)

@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 50 de 104 (decisões 491 a 500)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 923 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 924 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,7 +8,13 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 491. EREsp nº 2211037 / SP (STJ)
+## 491. HC nº 1136349 / SC (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 11/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: Automutilação e recusa de alimentação, sem incitação dos demais presos a movimento de indisciplina, não configuram a falta grave do art. 50, I, da LEP, ainda que causem agitação. Restabelecida a decisão que não homologou a falta.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1136349.pdf
+
+## 492. EREsp nº 2211037 / SP (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Terceira Seção. Publicado em 11/11/2026.
 - Resumo: Em recurso especial criminal, alegar negativa de prestação jurisdicional com base nos arts. 489, § 1º, e 1.022 do CPC não atrai, por si só, a Súmula 284/STF: o primeiro tem comando idêntico ao do art. 315, § 2º, do CPP e o segundo se aplica supletivamente ao art. 619 do CPP. Embargos providos; autos voltam à Sexta Turma, sem reconhecer omissão.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-eresp-2211037.pdf
@@ -25,7 +31,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. Embargos de divergência providos para afastar o óbice da Súmula 284/STF no capítulo relativo à negativa de prestação jurisdicional e determinar o retorno dos autos à Sexta Turma, com a fixação da seguinte tese: "Em recurso especial criminal, a alegação de negativa de prestação jurisdicional fundada nos arts. 489, § 1º, e 1.022 do Código de Processo Civil não atrai, por si só, o óbice da Súmula 284/STF, porquanto o primeiro veicula comando idêntico ao do art. 315, § 2º, do Código de Processo Penal, e o segundo aplica-se supletivamente ao processo penal, por força do art. 3º deste diploma, para densificar o conceito de omissão previsto em seu art. 619".
   > (EREsp n. 2.211.037/SP, relator Ministro Reynaldo Soares da Fonseca, Terceira Seção, julgado em 5/11/2026, DJEN de 11/11/2026.)
 
-## 492. AgRg no AREsp nº 3331551 / SP (STJ)
+## 493. AgRg no AREsp nº 3331551 / SP (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 11/11/2026.
 - Crime / Tema: Estelionato · Prescrição
 - Resumo: Esgotado o limite da suspensão do prazo prescricional pelo art. 366 do CPP (máximo da pena cominada, Súmula 415/STJ), a prescrição volta a correr e, pela pena em concreto, consumou-se antes da sentença. Agravo intempestivo; punibilidade extinta de ofício.
@@ -39,7 +45,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Agravo regimental não provido. Habeas corpus concedido de ofício para declarar extinta a punibilidade do agravante, pela prescrição da pretensão punitiva, nos termos do art. 107, IV, do Código Penal.
   > (AgRg no AREsp n. 3.331.551/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 3/11/2026, DJEN de 11/11/2026.)
 
-## 493. RE nº 1.612.829 / SP (STF)
+## 494. RE nº 1.612.829 / SP (STF)
 - Decisão colegiada. Relator: Min. André Mendonça. Segunda Turma. Publicado em 11/11/2026.
 - Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
 - Resumo: Denúncia anônima isolada, sem investigação prévia, e autorização de ingresso negada pela mãe do réu não configuram fundadas razões (Tema 280/STF). Absolvição mantida por maioria; recurso do MPF desprovido.
@@ -52,25 +58,25 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > IV. DISPOSITIVO E TESE Recurso extraordinário ao qual se nega provimento.
   > (STF, RE n. 1.612.829/SP, relator Ministro André Mendonça, Segunda Turma, julgado em 19/10/2026, DJe de 11/11/2026.)
 
-## 494. ARE nº 1.607.672 / CE (STF)
+## 495. ARE nº 1.607.672 / CE (STF)
 - Decisão monocrática. Relator: Min. André Mendonça. Segunda Turma. Publicado em 11/11/2026.
 - Crime / Tema: Homicídio qualificado · Prisão e medidas cautelares · Excesso de prazo
 - Resumo: Recurso do MP contra a substituição da preventiva por cautelares, após cerca de 7 anos e meio sem júri, sem seguimento: matéria infraconstitucional e Súmula 279/STF.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1607672.pdf
 
-## 495. RE nº 1.630.580 / SC (STF)
+## 496. RE nº 1.630.580 / SC (STF)
 - Decisão monocrática. Relator: Min. Luiz Fux. Segunda Turma. Publicado em 11/11/2026.
 - Crime / Tema: Associação para o tráfico · ANPP
 - Resumo: Em processo sem trânsito em julgado, cabe ao MP avaliar, motivadamente, o ANPP (HC 185.913/MS): RE de um réu provido e autos à PGR. Agravo do corréu desprovido: transcrição integral e perícia de voz das interceptações dispensáveis e Súmula 279/STF quanto à associação.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1630580.pdf
 
-## 496. HC nº 1142060 / SP (STJ)
+## 497. HC nº 1142060 / SP (STJ)
 - Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 10/11/2026.
 - Crime / Tema: Execução penal
 - Resumo: A regressão definitiva por falta grave exige prévia oitiva do apenado em juízo (art. 118, § 2º, da LEP); a oitiva no PAD não basta. Regressão cassada; a falta grave em si (bateria da tornozeleira) não foi afastada.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1142060.pdf
 
-## 497. REsp nº 2286191 / RJ (STJ)
+## 498. REsp nº 2286191 / RJ (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 10/11/2026.
 - Crime / Tema: Violência doméstica · Dosimetria
 - Resumo: A agravante do art. 61, II, f, do CP não se cumula com a qualificadora do art. 129, § 13 (bis in idem); o Tema 1.197/STJ só alcança o § 9º. Recurso provido.
@@ -83,7 +89,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. Recurso especial provido para decotar a agravante do art. 61, II, f, do Código Penal e redimensionar a pena.
   > (REsp n. 2.286.191/RJ, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 5/11/2026, DJEN de 10/11/2026.)
 
-## 498. RHC nº 243744 / DF (STJ)
+## 499. RHC nº 243744 / DF (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 10/11/2026.
 - Crime / Tema: Lavagem de dinheiro · Inépcia da denúncia
 - Resumo: Autolavagem exige atos autônomos de ocultação; denúncia que descreve só o exaurimento do crime antecedente é inepta. Processo trancado quanto à lavagem, sem prejuízo de nova denúncia.
@@ -96,7 +102,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. Recurso ordinário provido.
   > (RHC n. 243.744/DF, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 3/11/2026, DJEN de 10/11/2026.)
 
-## 499. AgRg no REsp nº 2194927 / RS (STJ)
+## 500. AgRg no REsp nº 2194927 / RS (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 10/11/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
 - Resumo: A “lei do silêncio” não autoriza pronúncia só com depoimento policial retratado em juízo e relatos indiretos, sem outro elemento judicializado que corrobore (art. 155 do CPP). Despronúncia mantida; agravo do MP desprovido.
@@ -111,17 +117,3 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 6. Exige-se para a pronúncia, portanto, elevada probabilidade de que o réu seja autor ou partícipe do delito a ele imputado (REsp n. 2.091.647/DF, Rel. Ministro Rogerio Schietti, 6ª T., DJe 3/10/2023). Esse standard não foi atingido. Os únicos elementos apontados para a autoria delitiva foram extraídos do inquérito policial e infirmados quando submetidos ao contraditório. Não havia como pronunciar o acusado com base nesse acervo, tampouco como mantê-lo submetido à jurisdição do Júri após a retratação integral da única testemunha que o vinculava ao crime. A despronúncia, portanto, não importa em impunidade definitiva: impede apenas que o acusado seja levado a julgamento sem o suporte probatório mínimo exigido pelo sistema processual penal constitucional.
   > 7. Agravo regimental não provido.
   > (AgRg no REsp n. 2.194.927/RS, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 3/11/2026, DJEN de 10/11/2026.)
-
-## 500. AgRg no AgRg no AREsp nº 3019476 / RN (STJ)
-- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 10/11/2026.
-- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
-- Resumo: Fama de traficante no meio policial e dados de celular declarados ilícitos não afastam o tráfico privilegiado; prova ilícita não serve nem na dosimetria. Minorante em 2/3 reconhecida no tráfico de insumo (art. 33, § 1º, I). Agravo provido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3019476.pdf
-- Ementa oficial:
-  > AGRAVO REGIMENTAL NO AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. TRÁFICO DE INSUMO DESTINADO À PREPARAÇÃO DE DROGAS. REVISÃO CRIMINAL. CAUSA ESPECIAL DE DIMINUIÇÃO DE PENA. AFASTAMENTO COM BASE EM DADOS DE CELULAR DECLARADOS ILÍCITOS NA PRÓPRIA AÇÃO REVISIONAL E NA FAMA DE TRAFICANTE NO MEIO POLICIAL. FUNDAMENTAÇÃO INIDÔNEA. AGRAVO REGIMENTAL PROVIDO.
-  > 1. Para a aplicação da minorante prevista no § 4º do art. 33 da Lei de Drogas, é exigido, além da primariedade e dos bons antecedentes do acusado, que este não integre organização criminosa nem se dedique a atividades delituosas.
-  > 2. Se a existência de ações penais sem trânsito em julgado não pode justificar a negativa da minorante, com mais razão não é idôneo o afastamento do redutor com base na mera fama de traficante que o acusado teria no meio policial, desacompanhada de registro de incursões pretéritas apuradas ou de um mínimo de provas, sobretudo quando se trata de réu primário e de bons antecedentes.
-  > 3. A prova declarada ilícita é inadmissível no processo e deve ser desentranhada; não pode, por isso, servir de fundamento para nenhum juízo desfavorável ao acusado, inclusive na dosimetria da pena.
-  > 4. Não incide a Súmula n. 7 do STJ quando o exame da controvérsia prescinde do reexame de provas e basta a revaloração jurídica de fatos incontroversos, expressamente descritos no acórdão recorrido e nas demais decisões proferidas na própria ação.
-  > 5. Agravo regimental provido.
-  > (AgRg no AgRg no AREsp n. 3.019.476/RN, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 3/11/2026, DJEN de 10/11/2026.)

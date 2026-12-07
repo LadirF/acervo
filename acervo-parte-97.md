@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 97 de 104 (decisões 961 a 970)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 923 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 924 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,7 +8,17 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 961. Súmula nº 534 (STJ)
+## 961. Súmula nº 542 (STJ)
+- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
+- Súmula aprovada pela Terceira Seção em 26/08/2015. Publicado em 31/08/2015.
+- Crime / Tema: Violência doméstica
+- Resumo: Lesão corporal em violência doméstica contra a mulher: ação penal pública incondicionada.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-542.pdf
+- Ementa oficial:
+  > A ação penal relativa ao crime de lesão corporal resultante de violência doméstica contra a mulher é pública incondicionada.
+  > (Súmula n. 542, Terceira Seção, julgado em 26/8/2015, DJe de 31/8/2015.)
+
+## 962. Súmula nº 534 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
 - Súmula aprovada pela Terceira Seção em 10/06/2015. Publicado em 15/06/2015.
 - Crime / Tema: Execução penal
@@ -18,7 +28,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > A prática de falta grave interrompe a contagem do prazo para a progressão de regime de cumprimento de pena, o qual se reinicia a partir do cometimento dessa infração.
   > (Súmula n. 534, Terceira Seção, julgado em 10/6/2015, DJe de 15/6/2015.)
 
-## 962. Súmula nº 535 (STJ)
+## 963. Súmula nº 535 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
 - Súmula aprovada pela Terceira Seção em 10/06/2015. Publicado em 15/06/2015.
 - Crime / Tema: Execução penal
@@ -28,7 +38,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > A prática de falta grave não interrompe o prazo para fim de comutação de pena ou indulto.
   > (Súmula n. 535, Terceira Seção, julgado em 10/6/2015, DJe de 15/6/2015.)
 
-## 963. Súmula nº 536 (STJ)
+## 964. Súmula nº 536 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
 - Súmula aprovada pela Terceira Seção em 10/06/2015. Publicado em 15/06/2015.
 - Crime / Tema: Violência doméstica · Suspensão condicional do processo
@@ -38,7 +48,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > A suspensão condicional do processo e a transação penal não se aplicam na hipótese de delitos sujeitos ao rito da Lei Maria da Penha.
   > (Súmula n. 536, Terceira Seção, julgado em 10/6/2015, DJe de 15/6/2015.)
 
-## 964. Súmula nº 526 (STJ)
+## 965. Súmula nº 526 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
 - Súmula aprovada pela Terceira Seção em 13/05/2015. Publicado em 18/05/2015.
 - Crime / Tema: Execução penal
@@ -48,7 +58,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > O reconhecimento de falta grave decorrente do cometimento de fato definido como crime doloso no cumprimento da pena prescinde do trânsito em julgado de sentença penal condenatória no processo penal instaurado para apuração do fato.
   > (Súmula n. 526, Terceira Seção, julgado em 13/5/2015, DJe de 18/5/2015.)
 
-## 965. Súmula nº 527 (STJ)
+## 966. Súmula nº 527 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
 - Súmula aprovada pela Terceira Seção em 13/05/2015. Publicado em 18/05/2015.
 - Crime / Tema: Execução penal
@@ -58,7 +68,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > O tempo de duração da medida de segurança não deve ultrapassar o limite máximo da pena abstratamente cominada ao delito praticado.
   > (Súmula n. 527, Terceira Seção, julgado em 13/5/2015, DJe de 18/5/2015.)
 
-## 966. Súmula Vinculante nº 45 (STF)
+## 967. Súmula Vinculante nº 45 (STF)
 - **Posição: FAVORÁVEL à defesa.**
 - Súmula vinculante aprovada pelo Plenário em 08/04/2015. Publicado em 17/04/2015.
 - Crime / Tema: Tribunal do Júri · Competência
@@ -68,7 +78,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > A competência constitucional do Tribunal do Júri prevalece sobre o foro por prerrogativa de função estabelecido exclusivamente pela Constituição Estadual.
   > (STF, Súmula Vinculante n. 45, Tribunal Pleno, aprovada em 8/4/2015, DJe de 17/4/2015.)
 
-## 967. Súmula nº 520 (STJ)
+## 968. Súmula nº 520 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
 - Súmula aprovada pela Terceira Seção em 25/03/2015. Publicado em 06/04/2015.
 - Crime / Tema: Execução penal
@@ -78,7 +88,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > O benefício de saída temporária no âmbito da execução penal é ato jurisdicional insuscetível de delegação à autoridade administrativa do estabelecimento prisional.
   > (Súmula n. 520, Terceira Seção, julgado em 25/3/2015, DJe de 6/4/2015.)
 
-## 968. Súmula nº 522 (STJ)
+## 969. Súmula nº 522 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
 - Súmula aprovada pela Terceira Seção em 25/03/2015. Publicado em 06/04/2015.
 - Crime / Tema: Crimes de falso
@@ -88,7 +98,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > A conduta de atribuir-se falsa identidade perante autoridade policial é típica, ainda que em situação de alegada autodefesa.
   > (Súmula n. 522, Terceira Seção, julgado em 25/3/2015, DJe de 6/4/2015.)
 
-## 969. REsp nº 1388440 / ES (STJ)
+## 970. REsp nº 1388440 / ES (STJ)
 - Decisão colegiada. Relator: Min. Nefi Cordeiro. Sexta Turma. Publicado em 17/03/2015.
 - Crime / Tema: Crimes contra a saúde pública e as relações de consumo · Prescrição
 - Resumo: Mutatio libelli: se a denúncia imputa dolo, condenar por culpa exige aditamento do MP (art. 384 do CPP), mesmo com pena menor. Sentença anulada e prescrição reconhecida.
@@ -101,16 +111,3 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. Transcorrido o prazo prescricional de 4 anos (art. 109, V, c/c 110, § 1º, do CP), desde o recebimento da denúncia até a presente data, considerando-se a inexistência de outro marco interruptivo em face da anulação da sentença condenatória, verifica-se a prescrição da pretensão punitiva do Estado.
   > 5. Recurso parcialmente provido para anular a sentença condenatória e julgar extinta a punibilidade dos recorrentes.
   > (REsp n. 1.388.440/ES, relator Ministro Nefi Cordeiro, Sexta Turma, julgado em 5/3/2015, DJe de 17/3/2015.)
-
-## 970. ApCrim nº 1.0522.13.000319-0/001 (TJMG)
-- Decisão colegiada. Relator: Juiz convocado Amauri Pinto Ferreira; redator do acórdão: Des. Doorgal Andrada. 4ª Câmara Criminal. Publicado em 27/01/2015.
-- Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Acesso da defesa às provas
-- Resumo: Documentos juntados pela acusação nas contrarrazões, sem vista à defesa, causam nulidade absoluta por cerceamento de defesa. Processo anulado desde a remessa ao Tribunal, para a defesa se manifestar sobre eles. Decisão por maioria, vencido o relator.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-apcrim-1-0522-13-000319.pdf
-- Ementa oficial:
-  > APELAÇÃO CRIMINAL. DOCUMENTOS JUNTADOS EM CONTRARRAZÕES, SEM VISTA À DEFESA. VIOLAÇÃO AOS PRINCÍPIOS CONSTITUCIONAIS DO CONTRADITÓRIO E DA AMPLA DEFESA. NULIDADE ABSOLUTA. PRELIMINAR ACOLHIDA.
-  > - A juntada de documentos pela acusação, nas contrarrazões, sem vista à defesa sobre tais documentos, ocasiona cerceamento de defesa, ensejando a nulidade absoluta do feito, por violação aos princípios constitucionais do contraditório e da ampla defesa.
-  > - Preliminar de nulidade acolhida.
-  > V.V.
-  > APELAÇÃO CRIMINAL - CRIME PREVISTO NO ART. 12 DA LEI Nº 10.826/03 - PRELIMINARES - NULIDADE DO PROCESSO - DESRESPEITO ÀS REGRAS DE CONEXÃO E VIOLAÇÃO AOS PRINCÍPIOS DO CONTRADITÓRIO E DA AMPLA DEFESA - INOCORRÊNCIA - ABSOLVIÇÃO - IMPOSSIBILIDADE - ESTADO DE NECESSIDADE E ERRO DE PROIBIÇÃO - CAUSAS EXCLUDENTES DE ILICITUDE E DE CULPABILIDADE NÃO CARACTERIZADAS - REDUÇÃO DO VALOR DA MULTA E DA PRESTAÇÃO PECUNIÁRIA - INVIABILIDADE - PRELIMINARES REJEITADAS E RECURSO DESPROVIDO - ERRO MATERIAL NA SENTENÇA - CORREÇÃO DE OFÍCIO. - Uma vez proferida sentença definitiva em um dos feitos, não há falar em conexão, pois, nesse caso, a unidade dos processos somente ocorrerá em sede de execução, nos termos do disposto no art. 82 do CPP. - Para que haja a configuração do estado de necessidade, é mister que haja uma situação de perigo atual, o que não ocorreu no caso em comento. - É pouco crível que uma pessoa de diligência normal desconheça a proibição de se portar arma de fogo sem a devida autorização legal, mormente após a grande repercussão gerada em torno da campanha pelo desarmamento. - A redução, nesta seara recursal, do valor da prestação pecuniária imposta ao apelante na sentença afigura-se francamente inoportuna, nada impedindo, contudo, que o acusado formule o pedido que entender conveniente perante o Juízo da Execução. - Constatado erro material na fixação da pena, deve-se proceder à sua correção de ofício.
-  > (TJMG, Apelação Criminal n. 1.0522.13.000319-0/001, relator Juiz de Direito Convocado Amauri Pinto Ferreira, relator para o acórdão Desembargador Doorgal Andrada, 4ª Câmara Criminal, julgado em 16/1/2014, publicado em 27/1/2015.)

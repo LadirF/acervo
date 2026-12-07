@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 66 de 104 (decisões 651 a 660)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 923 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 924 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,19 +8,25 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 651. HC nº 1128385 / PR (STJ)
+## 651. HC nº 1136779 / BA (STJ)
+- Decisão monocrática (liminar). Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 16/10/2026.
+- Crime / Tema: Violência doméstica · Prisão e medidas cautelares · Cabimento do HC
+- Resumo: Quem recebe liberdade provisória com fiança e continua preso por não poder pagar, assistido pela Defensoria, não pode ficar preso por pobreza (art. 350 do CPP; HC coletivo 568.693/ES). Fiança dispensada, mantidas as protetivas e cautelares; Súmula 691 superada.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1136779.pdf
+
+## 652. HC nº 1128385 / PR (STJ)
 - Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 16/10/2026.
 - Crime / Tema: Furto · Execução penal
 - Resumo: No indulto do Decreto 12.338/2024 (art. 9º, XV), a assistência pela Defensoria presume a incapacidade econômica (art. 12, § 2º) e dispensa a reparação do dano, sem exigir arrependimento posterior. Indulto restabelecido nas condenações por furto.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1128385.pdf
 
-## 652. HC nº 1114885 / BA (STJ)
+## 653. HC nº 1114885 / BA (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 16/10/2026.
 - Crime / Tema: Roubo · Reconhecimento de pessoa
 - Resumo: Reconhecimento feito sem as cautelas do art. 226 do CPP, só confirmado em juízo, sem flagrante, apreensão de bens ou outra prova independente, não sustenta a condenação (Tema 1.258/STJ). Réu absolvido de roubo e importunação sexual (art. 386, VII, do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1114885.pdf
 
-## 653. ApCrim nº 0204142-84.2025.8.06.0312 (TJCE)
+## 654. ApCrim nº 0204142-84.2025.8.06.0312 (TJCE)
 - Decisão colegiada. Relatora: Des.ª Lira Ramos de Oliveira. 1ª Câmara Criminal. Publicado em 16/10/2026.
 - Crime / Tema: Tráfico de drogas · Armas de fogo (Estatuto do Desarmamento) · Fundada suspeita · Inviolabilidade de domicílio
 - Resumo: Busca pessoal só porque o réu 'olhava para trás e parecia nervoso', sem elemento objetivo, é ilícita (art. 244 do CPP), assim como o ingresso na casa que dela decorreu. Local ermo e notícias genéricas de tráfico na região não suprem a falta de fundada suspeita. Sem outras provas, réu absolvido de tráfico e porte de munição (art. 386, VII, do CPP).
@@ -56,25 +62,25 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > Tese de julgamento: "1. A busca pessoal sem mandado judicial exige fundada suspeita objetiva e concreta, não sendo suficientes para sua legitimação meras percepções subjetivas, comportamentos ambíguos ou o simples o fato de se encontrar em local conhecido pelo intenso tráfico de drogas. 2. Quando a busca pessoal é realizada sem fundada suspeita, em violação ao art. 244 do CPP, as provas dela decorrentes são ilícitas e devem ser desentranhadas do processo, conforme art. 157 do CPP e art. 5º, LVI, da Constituição Federal. 3. O fato de terem sido encontradas drogas após a revista ilegal não convalida a ilegalidade prévia, sendo necessário que o elemento "fundada suspeita" seja aferido com base nas circunstâncias anteriores à diligência."
   > (TJCE, Apelação Criminal n. 0204142-84.2025.8.06.0312, relatora Desembargadora Lira Ramos de Oliveira, 1ª Câmara Criminal, julgado em 6/10/2026, publicado em 16/10/2026.)
 
-## 654. AREsp nº 3352144 / SP (STJ)
+## 655. AREsp nº 3352144 / SP (STJ)
 - Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/10/2026.
 - Crime / Tema: Porte de drogas para consumo pessoal
 - Resumo: Porte de 0,9 g de cocaína para consumo pessoal, sem ofensividade penalmente relevante, é materialmente atípico (art. 28 da Lei 11.343/2006). Agravo não conhecido, mas HC de ofício: restabelecida a rejeição da denúncia (art. 395, II, do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3352144.pdf
 
-## 655. RHC nº 277.819 / SC (STF)
+## 656. RHC nº 277.819 / SC (STF)
 - Decisão monocrática. Relator: Min. André Mendonça. Segunda Turma. Publicado em 15/10/2026.
 - Crime / Tema: Roubo · Dosimetria
 - Resumo: Frações sucessivas sobre resultados parciais na primeira fase da dosimetria geram efeito cascata: devem incidir sobre a pena mínima. Ordem parcialmente concedida para redimensionar a pena.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-277819.pdf
 
-## 656. ARE nº 1.627.640 / RJ (STF)
+## 657. ARE nº 1.627.640 / RJ (STF)
 - Decisão monocrática. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 15/10/2026.
 - Crime / Tema: Extorsão · Execução penal
 - Resumo: A hediondez que impede indulto ou comutação é aferida pela lei vigente na data dos fatos (irretroatividade da lei penal mais gravosa). RE da defesa provido para reexame do benefício.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1627640.pdf
 
-## 657. RE nº 1.621.705 / MG (STF)
+## 658. RE nº 1.621.705 / MG (STF)
 - Decisão colegiada. Relator: Min. André Mendonça. Segunda Turma. Publicado em 15/10/2026.
 - Crime / Tema: Tráfico de drogas
 - Resumo: Absolvição por tráfico sem apreensão nem perícia da droga, só com interceptações sobre a negociação, mantida: a Segunda Turma negou seguimento ao RE do MP, porque a suficiência da prova da materialidade é questão infraconstitucional (Súmulas 282 e 356/STF).
@@ -94,13 +100,13 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 7. Recurso com seguimento negado.
   > (STF, RE n. 1.621.705/MG, relator Ministro André Mendonça, Segunda Turma, julgado em 2/10/2026, DJe de 15/10/2026.)
 
-## 658. ARE nº 1.621.303 / GO (STF)
+## 659. ARE nº 1.621.303 / GO (STF)
 - Decisão monocrática. Relator: Min. Flávio Dino. Primeira Turma. Publicado em 15/10/2026.
 - Crime / Tema: Homicídio · Excesso de prazo · Justa causa
 - Resumo: Mantido o trancamento de ofício de inquérito por homicídio, pela demora excessiva do MP em denunciar e pela falta de indícios mínimos de autoria; a investigação pode ser reaberta com prova nova. ARE do MP com seguimento negado.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1621303.pdf
 
-## 659. REsp nº 2246666 / SP (STJ)
+## 660. REsp nº 2246666 / SP (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/10/2026.
 - Crime / Tema: Violência doméstica
 - Resumo: Há controvérsia séria sobre o recurso cabível contra decisão sobre medidas protetivas de urgência (agravo de instrumento ou RESE). Por isso, usar o recurso 'errado' não é erro grosseiro, e ele deve ser aproveitado pela fungibilidade recursal (art. 579 do CPP).
@@ -113,16 +119,3 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. O conjunto argumentativo revelou debate centrado na natureza penal das medidas, na delimitação da fungibilidade e na compatibilidade da via eleita, culminando na adoção da orientação favorável ao aproveitamento do recurso diante da controvérsia estabelecida.
   > 5. Recurso especial provido nos termos do dispositivo.
   > (REsp n. 2.246.666/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 8/10/2026, DJEN de 15/10/2026.)
-
-## 660. HC nº 1111206 / RJ (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/10/2026.
-- Crime / Tema: Furto · Princípio da insignificância
-- Resumo: Reincidência e habitualidade não impedem, por si sós, a insignificância quando o caso é excepcional: desodorante de R$ 17,99, restituído, e réu tecnicamente primário. Ação penal trancada.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1111206.pdf
-- Ementa oficial:
-  > DIREITO PENAL. HABEAS CORPUS. FURTO SIMPLES. PRETENSÃO DE TRANCAMENTO DA AÇÃO PENAL. INEXPRESSIVIDADE DA LESÃO JURÍDICA. PEQUENO VALOR DO BEM SUBTRAÍDO. PRINCÍPIO DA INSIGNIFICÂNCIA. APLICABILIDADE.
-  > 1. Ainda que se reconheça a inadmissibilidade do habeas corpus substitutivo de recurso especial, é possível a concessão da ordem para sanar constrangimento ilegal manifesto.
-  > 2. A reincidência e a habitualidade delitiva constituem óbices iniciais à incidência do princípio da insignificância, mas não impedem seu reconhecimento diante de peculiaridades excepcionais do caso concreto. Precedentes.
-  > 3. Na espécie, embora conste que o paciente tenha sido preso em flagrante ao menos três vezes, no mesmo ano, por subtrações patrimoniais, as demais circunstâncias objetivas – pequeno valor do bem (frasco de desodorante avaliado em R$ 17,99 – dezessete reais e noventa e nove centavos), restituição da res furtiva e primariedade técnica – revelam reduzido desvalor da conduta e tornam desproporcional o prosseguimento da ação penal.
-  > 4. Ordem concedida para determinar o trancamento da ação penal.
-  > (HC n. 1.111.206/RJ, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 8/10/2026, DJEN de 15/10/2026.)

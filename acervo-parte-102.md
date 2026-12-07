@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 102 de 104 (decisões 1011 a 1020)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 923 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 924 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,7 +8,17 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 1011. Súmula nº 192 (STJ)
+## 1011. Súmula nº 191 (STJ)
+- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
+- Súmula aprovada pela Terceira Seção em 25/06/1997. Publicado em 01/08/1997.
+- Crime / Tema: Prescrição · Pronúncia · Tribunal do Júri
+- Resumo: A pronúncia interrompe a prescrição, mesmo que o Júri depois desclassifique o crime.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-191.pdf
+- Ementa oficial:
+  > A pronúncia é causa interruptiva da prescrição, ainda que o Tribunal do Júri venha a desclassificar o crime.
+  > (Súmula n. 191, Terceira Seção, julgado em 25/6/1997, DJ de 1/8/1997.)
+
+## 1012. Súmula nº 192 (STJ)
 - **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
 - Súmula aprovada pela Terceira Seção em 25/06/1997. Publicado em 01/08/1997.
 - Crime / Tema: Execução penal · Competência
@@ -18,7 +28,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > Compete ao juízo das execuções penais do Estado a execução das penas impostas a sentenciados pela Justiça Federal, Militar ou Eleitoral, quando recolhidos a estabelecimentos sujeitos a administração estadual.
   > (Súmula n. 192, Terceira Seção, julgado em 25/6/1997, DJ de 1/8/1997.)
 
-## 1012. Súmula nº 171 (STJ)
+## 1013. Súmula nº 171 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
 - Súmula aprovada pela Terceira Seção em 23/10/1996. Publicado em 31/10/1996.
 - Crime / Tema: Dosimetria
@@ -28,7 +38,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > Cominadas cumulativamente, em lei especial, penas privativa de liberdade e pecuniária, é defeso a substituição da prisão por multa.
   > (Súmula n. 171, Terceira Seção, julgado em 23/10/1996, DJ de 31/10/1996.)
 
-## 1013. Súmula nº 164 (STJ)
+## 1014. Súmula nº 164 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
 - Súmula aprovada pela Terceira Seção em 14/08/1996. Publicado em 23/08/1996.
 - Crime / Tema: Crimes contra a Administração Pública
@@ -38,7 +48,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > O prefeito municipal, após a extinção do mandato, continua sujeito a processo por crime previsto no art. 1. do Dec. Lei n. 201, de 27/02/67.
   > (Súmula n. 164, Terceira Seção, julgado em 14/8/1996, DJ de 23/8/1996.)
 
-## 1014. Súmula nº 165 (STJ)
+## 1015. Súmula nº 165 (STJ)
 - **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
 - Súmula aprovada pela Terceira Seção em 14/08/1996. Publicado em 23/08/1996.
 - Crime / Tema: Competência · Crimes contra a administração da justiça
@@ -48,7 +58,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > Compete à Justiça Federal processar e julgar crime de falso testemunho cometido no processo trabalhista.
   > (Súmula n. 165, Terceira Seção, julgado em 14/8/1996, DJ de 23/8/1996.)
 
-## 1015. Súmula nº 151 (STJ)
+## 1016. Súmula nº 151 (STJ)
 - **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
 - Súmula aprovada pela Terceira Seção em 14/02/1996. Publicado em 26/02/1996.
 - Crime / Tema: Contrabando e descaminho · Competência
@@ -58,7 +68,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > A competência para o processo e julgamento por crime de contrabando ou descaminho define-se pela prevenção do juízo federal do lugar da apreensão dos bens.
   > (Súmula n. 151, Terceira Seção, julgado em 14/2/1996, DJ de 26/2/1996.)
 
-## 1016. Súmula nº 147 (STJ)
+## 1017. Súmula nº 147 (STJ)
 - **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
 - Súmula aprovada pela Terceira Seção em 07/12/1995. Publicado em 18/12/1995.
 - Crime / Tema: Competência
@@ -68,7 +78,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > Compete à Justiça Federal processar e julgar os crimes praticados contra funcionário público federal, quando relacionados com o exercício da função.
   > (Súmula n. 147, Terceira Seção, julgado em 7/12/1995, DJ de 18/12/1995.)
 
-## 1017. Súmula nº 140 (STJ)
+## 1018. Súmula nº 140 (STJ)
 - **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
 - Súmula aprovada pela Terceira Seção em 18/05/1995. Publicado em 24/05/1995.
 - Crime / Tema: Competência
@@ -78,7 +88,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > Compete à Justiça Comum Estadual processar e julgar crime em que o indígena figure como autor ou vítima.
   > (Súmula n. 140, Terceira Seção, julgado em 18/5/1995, DJ de 24/5/1995.)
 
-## 1018. Súmula nº 122 (STJ)
+## 1019. Súmula nº 122 (STJ)
 - **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
 - Súmula aprovada pela Terceira Seção em 01/12/1994. Publicado em 07/12/1994.
 - Crime / Tema: Competência
@@ -88,7 +98,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > Compete à Justiça Federal o processo e julgamento unificado dos crimes conexos de competência federal e estadual, não se aplicando a regra do art. 78, II, "a", do Código de Processo Penal.
   > (Súmula n. 122, Terceira Seção, julgado em 1/12/1994, DJ de 7/12/1994.)
 
-## 1019. Súmula nº 107 (STJ)
+## 1020. Súmula nº 107 (STJ)
 - **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
 - Súmula aprovada pela Terceira Seção em 16/06/1994. Publicado em 22/06/1994.
 - Crime / Tema: Estelionato · Competência
@@ -97,13 +107,3 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 - Ementa oficial:
   > Compete à Justiça Comum Estadual processar e julgar crime de estelionato praticado mediante falsificação das guias de recolhimento das contribuições previdenciárias, quando não ocorrente lesão a autarquia federal.
   > (Súmula n. 107, Terceira Seção, julgado em 16/6/1994, DJ de 22/6/1994.)
-
-## 1020. Súmula nº 108 (STJ)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 16/06/1994. Publicado em 22/06/1994.
-- Crime / Tema: Ato infracional (ECA)
-- Resumo: Só o juiz pode aplicar medida socioeducativa ao adolescente infrator.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-108.pdf
-- Ementa oficial:
-  > A aplicação de medidas socio-educativas ao adolescente, pela prática de ato infracional, é da competência exclusiva do juiz.
-  > (Súmula n. 108, Terceira Seção, julgado em 16/6/1994, DJ de 22/6/1994.)

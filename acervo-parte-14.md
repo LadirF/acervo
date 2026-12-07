@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 14 de 104 (decisões 131 a 140)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 923 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 924 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,13 +8,19 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 131. AgRg no REsp nº 2262216 / PE (STJ)
+## 131. REsp nº 2283200 / AL (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Estupro de vulnerável · Dosimetria
+- Resumo: A fração da majorante pela gravidez exige fundamentação concreta que exceda as elementares e circunstâncias já valoradas (art. 234-A, III, do CP); reduzida ao mínimo legal.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2283200.pdf
+
+## 132. AgRg no REsp nº 2262216 / PE (STJ)
 - Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Inépcia da denúncia
 - Resumo: A denúncia por porte ou transporte de arma (art. 14 da Lei 10.826/2003, norma penal em branco) deve apontar a norma complementar violada (art. 41 do CPP), e a condição de CAC do réu não supre a omissão; inépcia reconhecida e processo anulado desde a denúncia, ressalvada nova denúncia.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2262216.pdf
 
-## 132. AgRg no HC nº 1088167 / AM (STJ)
+## 133. AgRg no HC nº 1088167 / AM (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Homicídio qualificado · Pronúncia · Testemunho indireto
 - Resumo: Pronúncia não pode se apoiar em testemunho indireto sem suporte suficiente para autoria (art. 413 do CPP); desprovido o agravo do MP e mantida a impronúncia.
@@ -34,7 +40,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 7. Resultado do Julgamento: Agravo regimental improvido.
   > (AgRg no HC n. 1.088.167/AM, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
 
-## 133. AgRg no RHC nº 232568 / BA (STJ)
+## 134. AgRg no RHC nº 232568 / BA (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Homicídio · Prisão e medidas cautelares · Excesso de prazo
 - Resumo: A suspensão cautelar da permissão para dirigir mantida por mais de oito anos, sem previsão de julgamento pelo júri, perde o caráter precário e instrumental e viola a duração razoável do processo (art. 5º, LXXVIII, da CF); agravo do MPF desprovido e medida revogada.
@@ -54,7 +60,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 7. Resultado do Julgamento: Agravo regimental improvido.
   > (AgRg no RHC n. 232.568/BA, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
 
-## 134. AgRg no HC nº 1067636 / AM (STJ)
+## 135. AgRg no HC nº 1067636 / AM (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas
 - Resumo: A intimação do advogado não supre a intimação pessoal do réu para a audiência em que será interrogado, e a revelia (art. 367 do CPP) exige não localização imputável ao acusado; no caso, com tentativa frustrada por não localização do número do imóvel e quase quatro anos entre as audiências, anulado o processo desde a segunda audiência e agravo do MP desprovido.
@@ -77,7 +83,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 10. Resultado do Julgamento: Agravo regimental improvido.
   > (AgRg no HC n. 1.067.636/AM, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
 
-## 135. AgRg no HC nº 1125638 / RS (STJ)
+## 136. AgRg no HC nº 1125638 / RS (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Execução penal
 - Resumo: O recolhimento domiciliar noturno e nos dias de folga cumprido como cautelar deve ser detraído da pena (art. 42 do CP; Tema 1.155/STJ), sem exigir homogeneidade com o regime fixado; agravo do MP desprovido e mantida a detração.
@@ -96,7 +102,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 6. Resultado do Julgamento: Agravo regimental improvido.
   > (AgRg no HC n. 1.125.638/RS, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
 
-## 136. AgRg no HC nº 1077752 / SP (STJ)
+## 137. AgRg no HC nº 1077752 / SP (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Homicídio qualificado · Dosimetria · Confissão espontânea
 - Resumo: A confissão qualificada usada para condenar autoriza a atenuante do art. 65, III, "d", do CP (Súmula 545 e Tema 1.194/STJ), em fração menor que 1/6 (aqui 1/12); mantida a majorante da presença de descendente, agravo do MP desprovido por maioria e pena reduzida de 22 anos, 9 meses e 10 dias para 20 anos, 10 meses e 17 dias.
@@ -121,7 +127,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 3. A causa de aumento do art. 121, § 7º, III, do Código Penal incide quando o delito é praticado na presença de descendente entendida como percepção sensorial do evento, sendo suficiente o reconhecimento pelo Conselho de Sentença e pelas instâncias ordinárias.
   > (AgRg no HC n. 1.077.752/SP, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
 
-## 137. AgRg no HC nº 1121437 / RS (STJ)
+## 138. AgRg no HC nº 1121437 / RS (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Porte de drogas para consumo pessoal
 - Resumo: Condenação por tráfico fundada só em depoimento policial isolado sobre confissão informal, negada em juízo, com apreensão de 34,3 g de maconha, não se sustenta (in dubio pro reo; CPP, art. 386, VII); mantida a desclassificação para o art. 28 da Lei 11.343/2006.
@@ -143,7 +149,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 9. Resultado do Julgamento: Agravo regimental improvido, mantida a desclassificação da conduta para o art. 28 da Lei n. 11.343/2006.
   > (AgRg no HC n. 1.121.437/RS, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
 
-## 138. AgRg no HC nº 1127202 / SP (STJ)
+## 139. AgRg no HC nº 1127202 / SP (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Dosimetria · Tráfico privilegiado
 - Resumo: Natureza e quantidade da droga são vetor judicial único (art. 42 da Lei 11.343/2006): usada a quantidade na terceira fase, a natureza sai da pena-base; reconhecido o tráfico privilegiado na fração de 1/6, pena de 4 anos e 2 meses em regime semiaberto; agravo do MP desprovido.
@@ -165,7 +171,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 9. Resultado do Julgamento: Agravo regimental improvido.
   > (AgRg no HC n. 1.127.202/SP, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
 
-## 139. AgRg no HC nº 1129788 / MS (STJ)
+## 140. AgRg no HC nº 1129788 / MS (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Associação para o tráfico · Prova digital
 - Resumo: A nulidade das decisões de interceptação, por fundamentação meramente remissiva (vício do próprio ato judicial), estende-se ao corréu em situação idêntica (CPP, art. 580), mesmo sem trânsito em julgado do acórdão paradigma; agravo do MPF desprovido, com retorno à origem para ver o que subsiste.
@@ -176,12 +182,3 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 2. O recurso extraordinário interposto contra o acórdão paradigma não impede a aplicação do art. 580 do CPP. O julgado, enquanto vigente, produz efeitos e comporta extensão aos corréus em idêntica situação, sendo dispensável o trânsito em julgado para o efeito extensivo.
   > 3. Agravo regimental não provido.
   > (AgRg no HC n. 1.129.788/MS, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
-
-## 140. AgRg no RHC nº 228643 / AL (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Tráfico de drogas · Fundada suspeita · Prisão e medidas cautelares
-- Resumo: Nervosismo e aceleração dos passos ao sair de terreno baldio, sem outro dado objetivo (local de tráfico, denúncia prévia), não configuram fundada suspeita para a busca pessoal (CPP, art. 244); prova derivada ilícita; agravo do MP desprovido, por maioria (3 x 2).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-228643.pdf
-- Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL EM RECURSO EM HABEAS CORPUS. TRÁFICO DE DROGAS. BUSCA PESSOAL. NERVOSISMO E ACELERAÇÃO DOS PASSOS. FUNDADA SUSPEITA NÃO CONFIGURADA. AUSÊNCIA DE OUTROS ELEMENTOS CONCRETOS. DECISÃO MONOCRÁTICA MANTIDA. Agravo regimental improvido.
-  > (AgRg no RHC n. 228.643/AL, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)

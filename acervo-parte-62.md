@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 62 de 104 (decisões 611 a 620)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 923 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 924 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,19 +8,25 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 611. HC nº 1138222 / MS (STJ)
+## 611. RHC nº 278.498 / PR (STF)
+- Decisão monocrática. Relator: Min. André Mendonça. Segunda Turma. Publicado em 21/10/2026.
+- Crime / Tema: Execução penal
+- Resumo: Comutação anterior não impede nova comutação pelo Decreto 11.846/2023: os arts. 3º e 4º tratam de hipóteses distintas. RHC provido para reexame do pedido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-278498.pdf
+
+## 612. HC nº 1138222 / MS (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 21/10/2026.
 - Crime / Tema: Organização criminosa · Prisão e medidas cautelares · Cabimento do HC
 - Resumo: Prisão temporária por crime fora do rol legal e com as diligências já cumpridas é ilegal. Custódia relaxada de ofício, superada a Súmula 691/STF.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1138222.pdf
 
-## 612. RE nº 1.623.966 / SC (STF)
+## 613. RE nº 1.623.966 / SC (STF)
 - Decisão monocrática. Relator: Min. Luiz Fux. Segunda Turma. Publicado em 21/10/2026.
 - Crime / Tema: Crimes contra a saúde pública e as relações de consumo · ANPP
 - Resumo: O ANPP cabe em processo sem trânsito em julgado, mesmo com denúncia recebida antes da Lei 13.964/2019 e condenação já em grau de recurso (HC 185.913/STF). RE da defesa provido: autos ao MP para avaliar o acordo.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1623966.pdf
 
-## 613. HC nº 955630 / SP (STJ)
+## 614. HC nº 955630 / SP (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 20/10/2026.
 - Crime / Tema: Estupro de vulnerável
 - Resumo: Acórdão que reforma absolvição sem enfrentar os estudos psicossociais oficiais favoráveis à defesa viola o dever de motivação e o in dubio pro reo; absolvição por estupro de vulnerável restabelecida.
@@ -40,7 +46,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 11. Ordem concedida para restabelecer a sentença absolutória de primeiro grau. Determinada a imediata expedição de alvará de soltura em favor do paciente, se por outro motivo não estiver preso.
   > (HC n. 955.630/SP, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 13/10/2026, DJEN de 20/10/2026.)
 
-## 614. AgRg no REsp nº 2224434 / SP (STJ)
+## 615. AgRg no REsp nº 2224434 / SP (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 20/10/2026.
 - Crime / Tema: Execução penal
 - Resumo: A aprovação no ENEM gera remição mesmo para quem já tem diploma de curso superior: o estudo atual é fato gerador autônomo. Agravo da defesa provido; autos voltam para o cálculo.
@@ -53,7 +59,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. Agravo regimental provido para dar provimento ao recurso especial e, ao reformar o acórdão do Tribunal de Justiça do Estado de São Paulo, reconhecer o direito do agravante à remição de pena com base na aprovação parcial no ENEM, determinando-se o retorno dos autos ao Juízo da execução para o devido cômputo da remição correspondente.
   > (AgRg no REsp n. 2.224.434/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 13/10/2026, DJEN de 20/10/2026.)
 
-## 615. REsp nº 2265467 / PR (STJ)
+## 616. REsp nº 2265467 / PR (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 20/10/2026.
 - Crime / Tema: Tráfico de drogas · Execução penal
 - Resumo: A hipossuficiência declarada se presume verdadeira: cabe ao MP provar que o condenado pode pagar a multa para barrar a reabilitação (art. 94 do CP; Tema 931/STJ). REsp da defesa provido.
@@ -69,7 +75,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 7. Recurso especial provido nos termos do dispositivo.
   > (REsp n. 2.265.467/PR, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 13/10/2026, DJEN de 20/10/2026.)
 
-## 616. AgRg no AREsp nº 3233531 / BA (STJ)
+## 617. AgRg no AREsp nº 3233531 / BA (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 20/10/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia
 - Resumo: Qualificadora sem prova judicial que a sustente deve ser afastada já na pronúncia. Mantida a exclusão; agravo do MP desprovido.
@@ -88,7 +94,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 6. Resultado do Julgamento: Agravo regimental improvido, mantida a decisão monocrática que excluiu as qualificadoras.
   > (AgRg no AREsp n. 3.233.531/BA, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 13/10/2026, DJEN de 20/10/2026.)
 
-## 617. AgRg no AgRg no AREsp nº 3321341 / RJ (STJ)
+## 618. AgRg no AgRg no AREsp nº 3321341 / RJ (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 20/10/2026.
 - Crime / Tema: Tráfico de drogas · Associação para o tráfico
 - Resumo: Prisão em área de facção, droga e rádio comunicador, sem prova de vínculo estável e permanente, não sustentam a associação para o tráfico (art. 35 da Lei 11.343/2006). Absolvição mantida; agravo do MP desprovido.
@@ -110,7 +116,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 9. Resultado do Julgamento: Agravo regimental improvido.
   > (AgRg no AgRg no AREsp n. 3.321.341/RJ, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 13/10/2026, DJEN de 20/10/2026.)
 
-## 618. AgRg no AREsp nº 3331286 / CE (STJ)
+## 619. AgRg no AREsp nº 3331286 / CE (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 20/10/2026.
 - Crime / Tema: Receptação · Armas de fogo (Estatuto do Desarmamento)
 - Resumo: Arma com numeração suprimida não basta para condenar por receptação: a acusação tem de provar que ela é produto de crime. Agravo do MP desprovido.
@@ -123,7 +129,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. Agravo regimental não provido.
   > (AgRg no AREsp n. 3.331.286/CE, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 13/10/2026, DJEN de 20/10/2026.)
 
-## 619. AgRg no AREsp nº 2532255 / GO (STJ)
+## 620. AgRg no AREsp nº 2532255 / GO (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 20/10/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri
 - Resumo: Imagens históricas do Google Maps exibidas em plenário, sem juntada no prazo do art. 479 do CPP, são prova surpresa. Júri anulado; agravo do MP desprovido.
@@ -136,20 +142,3 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. Reconhece-se o prejuízo concreto, pois a prova técnico-geográfica foi introduzida sem a antecedência legal, a obstar o contraditório pleno e a produção de contraprova; não se aplica, na espécie, a orientação que admite o uso da ferramenta apenas para confirmar informações geográficas ostensivas. Mantida, por conseguinte, a anulação do julgamento do Júri por violação do art. 479 do CPP.
   > 5. Agravo regimental não provido.
   > (AgRg no AREsp n. 2.532.255/GO, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 13/10/2026, DJEN de 20/10/2026.)
-
-## 620. AgRg no AREsp nº 2858086 / DF (STJ)
-- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 20/10/2026.
-- Crime / Tema: Crimes contra o sistema financeiro e o mercado de capitais · Justa causa
-- Resumo: Gestão temerária exige dolo e não admite responsabilidade penal objetiva; sem descrição concreta da conduta, mantido o trancamento da ação penal. Agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2858086.pdf
-- Ementa oficial:
-  > AGRAVO REGIMENTAL NO RECURSO ESPECIAL. GESTÃO TEMERÁRIA. TRANCAMENTO DA AÇÃO PENAL. ATIPICIDADE DA CONDUTA. DOLO ESPECÍFICO. INÉPCIA DA DENÚNCIA. SÚMULA N. 7 DO STJ. AGRAVO REGIMENTAL NÃO PROVIDO.
-  > 1.O trancamento da ação penal ou a suspensão de uma investigação criminal pela via do habeas corpus somente é autorizado na evidência de situação de excepcionalidade, vista como “a manifesta atipicidade da conduta, a presença de causa de extinção da punibilidade do paciente ou a ausência de indícios mínimos de autoria e materialidade delitivas” (HC 110.698 - STF).
-  > 2.Na via estreita do recurso especial, o acolhimento da tese ministerial, com o consequente afastamento da conclusão do Tribunal Regional sobre a ausência de tipicidade da conduta, exigiria imprescindível reexame do conjunto fático-probatório dos autos, o que é vedado pelo óbice da Súmula 7 do STJ.
-  > 3.No tocante à alegada violação do art. 619 do CPP, verifica-se que a decisão foi explícita quanto aos fundamentos do trancamento do processo, evidenciando-se apenas o inconformismo da parte com o resultado do julgamento, não havendo omissão, contradição ou obscuridade a ser sanada.
-  > 4.O crime do art. 4º da Lei 7.492/86 exige dolo específico, entendido como a vontade consciente do agente em praticar conduta que, aparentemente, confere viés de legalidade a negócio jurídico que, em sua natureza e concretude, é ilegal; não se afigura possível a responsabilização objetiva na seara penal, sendo necessária a comprovação da culpabilidade como elemento constitutivo da responsabilidade.
-  > 5.A falta de justa causa para a ação penal, em face da atipicidade da conduta, constitui motivo suficiente para o trancamento do processo quando não se comprovam prática delitiva ou dolo específico, não havendo dado concreto que atribua aos agentes responsabilidade pelo injusto penal imputado.
-  > 6.A gravidade de eventuais irregularidades, para fins administrativos, demanda os critérios do art. 4º da Lei 13.506/2017, que define como infrações graves aquelas que produzam ou possam produzir efeitos como: “I - causar dano à liquidez, à solvência ou à higidez ou assumir risco incompatível com a estrutura patrimonial […] II - contribuir para gerar indisciplina no mercado financeiro ou para afetar a estabilidade ou o funcionamento regular do Sistema Financeiro Nacional […] III - dificultar o conhecimento da real situação patrimonial ou financeira […] IV - afetar severamente a finalidade e a continuidade das atividades ou das operações no âmbito do Sistema Financeiro Nacional […]”, pressupostos não evidenciados no caso.
-  > 6. Ausentes fatos novos ou teses jurídicas diversas no agravo regimental que permitam alteração do entendimento anteriormente firmado.
-  > 7.Agravo regimental não provido.
-  > (AgRg no AREsp n. 2.858.086/DF, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 13/10/2026, DJEN de 20/10/2026.)

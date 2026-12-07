@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 2 de 104 (decisões 11 a 20)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 923 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 924 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,31 +8,37 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 11. REsp nº 2288352 / MT (STJ)
+## 11. REsp nº 2265943 / CE (STJ)
+- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 02/12/2026.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico
+- Resumo: Sem apreensão de droga nem laudo toxicológico, interceptações não provam a materialidade do tráfico (art. 33 da Lei 11.343/2006); absolvição, com extensão aos corréus (art. 580 do CPP), mantida a associação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2265943.pdf
+
+## 12. REsp nº 2288352 / MT (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 02/12/2026.
 - Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Inviolabilidade de domicílio
 - Resumo: Cumprir mandado de prisão civil não autoriza busca domiciliar por outros ilícitos, e admissão verbal sem consentimento comprovado não legitima a entrada; provas ilícitas e absolvição da posse de arma (art. 12 da Lei 10.826/2003).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2288352.pdf
 
-## 12. AREsp nº 3283787 / PE (STJ)
+## 13. AREsp nº 3283787 / PE (STJ)
 - Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 02/12/2026.
 - Crime / Tema: Roubo · Reconhecimento de pessoa
 - Resumo: Reconhecimento viciado só ratificado em juízo continua contaminado (art. 226 do CPP; Tema 1.258/STJ), e a posse do celular de uma das vítimas, por si só, não prova a participação no roubo; absolvição restabelecida.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3283787.pdf
 
-## 13. AREsp nº 3315758 / SP (STJ)
+## 14. AREsp nº 3315758 / SP (STJ)
 - Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 02/12/2026.
 - Crime / Tema: Crimes de falso · Reconhecimento de pessoa
 - Resumo: Reconhecimento fotográfico sem as cautelas do art. 226 do CPP e desmentido em juízo, confissão do corréu no ANPP sem contraditório (art. 155 do CPP) e laudos inconclusivos não sustentam a condenação; agravo não conhecido, mas HC de ofício restabelece a absolvição por falsidade ideológica.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3315758.pdf
 
-## 14. REsp nº 2289524 / MG (STJ)
+## 15. REsp nº 2289524 / MG (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 02/12/2026.
 - Crime / Tema: Armas de fogo (Estatuto do Desarmamento)
 - Resumo: A falta de apreensão da arma não é desaparecimento dos vestígios do disparo: sem exame de corpo de delito e sem demonstrar a impossibilidade da perícia (art. 167 do CPP), a prova testemunhal não prova a materialidade do art. 15 da Lei 10.826/2003; absolvição, mantidas as condenações por furto e ameaça.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2289524.pdf
 
-## 15. RE nº 1.624.719 / SP (STF)
+## 16. RE nº 1.624.719 / SP (STF)
 - Decisão colegiada. Relator: Min. André Mendonça; redator do acórdão: Min. Luiz Fux. Segunda Turma. Publicado em 02/12/2026.
 - Crime / Tema: Roubo · Execução penal
 - Resumo: A hediondez do crime, para excluir benefício executório como a comutação, é aferida pela lei vigente na data do fato (art. 5º, XL, da CF); TJSP deve reexaminar o pedido de comutação.
@@ -51,7 +57,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 6. Recurso provido.
   > (STF, RE n. 1.624.719/SP, relator Ministro André Mendonça, redator do acórdão Ministro Luiz Fux, Segunda Turma, julgado em 3/11/2026, DJe de 2/12/2026.)
 
-## 16. AgR no ARE nº 1.623.946 / MG (STF)
+## 17. AgR no ARE nº 1.623.946 / MG (STF)
 - Decisão colegiada. Relator: Min. Luiz Fux. Segunda Turma. Publicado em 02/12/2026.
 - Crime / Tema: ANPP
 - Resumo: Mantido o acórdão que, após reclassificar a conduta na apelação, mandou os autos ao MP para avaliar o ANPP (art. 28-A do CPP); matéria infraconstitucional e art. 227, § 4º, da CF não prequestionado; agravo do MP desprovido.
@@ -70,19 +76,19 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 6. Agravo interno desprovido.
   > (STF, AgR no ARE n. 1.623.946/MG, relator Ministro Luiz Fux, Segunda Turma, julgado em 30/11/2026, DJe de 2/12/2026.)
 
-## 17. RHC nº 280.590 / PE (STF)
+## 18. RHC nº 280.590 / PE (STF)
 - Decisão monocrática. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 02/12/2026.
 - Crime / Tema: Crimes militares · Estelionato · Crimes de falso · ANPP
 - Resumo: O ANPP (art. 28-A do CPP) é aplicável na Justiça Militar da União, contra a Súmula 18 do STM; concedida em parte a ordem, em favor da investigada civil, para o MPM verificar os requisitos no caso concreto e se manifestar motivadamente sobre o acordo.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-280590.pdf
 
-## 18. RHC nº 280.525 / MS (STF)
+## 19. RHC nº 280.525 / MS (STF)
 - Decisão monocrática. Relator: Min. Luiz Fux. Segunda Turma. Publicado em 02/12/2026.
 - Crime / Tema: Roubo · Execução penal
 - Resumo: Hediondez superveniente do roubo com arma de fogo não impede a comutação do Decreto 12.790/2025: a hediondez se afere pela lei da data do fato; RHC provido para nova análise do pedido pelo tribunal de origem.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-280525.pdf
 
-## 19. REsp nº 2263416 / SP (STJ)
+## 20. REsp nº 2263416 / SP (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 01/12/2026.
 - Crime / Tema: Roubo · Reconhecimento de pessoa
 - Resumo: Reconhecimento fotográfico em que só o suspeito tinha a tatuagem descrita pela vítima é inválido (art. 226 do CPP; Tema 1.258/STJ), e confissão informal relatada por policiais não prova a autoria; absolvição por roubo majorado.
@@ -100,20 +106,3 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 9. Prejudicado o exame das teses subsidiárias relativas à dosimetria da pena e ao regime inicial de cumprimento da pena.
   > 10. Recurso especial provido para absolver o recorrente da imputação prevista no art. 157, § 2º, II, e § 2º-A, I, do Código Penal, com fundamento no art. 386, VII, do Código de Processo Penal.
   > (REsp n. 2.263.416/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 26/11/2026, DJEN de 1/12/2026.)
-
-## 20. REsp nº 2270553 / MG (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 01/12/2026.
-- Crime / Tema: Roubo · Reconhecimento de pessoa
-- Resumo: Ratificar em juízo reconhecimento fotográfico feito sem o art. 226 do CPP não cria prova autônoma (Tema 1.258/STJ); absolvição por roubo majorado tentado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2270553.pdf
-- Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. RECURSO ESPECIAL. ROUBO MAJORADO TENTADO. RECONHECIMENTO FOTOGRÁFICO. ART. 226 DO CPP. TEMA REPETITIVO N. 1.258/STJ. NÃO OBSERVÂNCIA DAS FORMALIDADES LEGAIS. INVALIDADE DO RECONHECIMENTO INICIAL. CONFIRMAÇÃO EM JUÍZO PELA VÍTIMA. AUSÊNCIA DE AUTONOMIA PROBATÓRIA. CONTAMINAÇÃO DA MEMÓRIA DO RECONHECEDOR. TESE 3.3. DEPOIMENTOS POLICIAIS MERAMENTE CORROBORATIVOS DO ATO VICIADO. EXCEÇÃO DA TESE 3.6 NÃO CONFIGURADA. VÍTIMA QUE APENAS HAVIA VISTO O ACUSADO "DE VISTA". INEXISTÊNCIA DE PROVAS INDEPENDENTES DE AUTORIA. ABSOLVIÇÃO. ART. 386, VII, DO CPP.
-  > 1. A Terceira Seção do Superior Tribunal de Justiça, no julgamento do Tema Repetitivo n. 1.258, firmou orientação no sentido de que as formalidades previstas no art. 226 do Código de Processo Penal possuem observância obrigatória tanto na fase inquisitorial quanto em juízo, sendo inválido o reconhecimento realizado em desconformidade com o procedimento legal.
-  > 2. Hipótese em que o recorrente foi apontado como autor do delito por meio de reconhecimento fotográfico realizado na delegacia, mediante exibição de fotografias de suspeitos à vítima, sem observância das cautelas estabelecidas no art. 226 do Código de Processo Penal.
-  > 3. A mera ratificação, em juízo, da identificação anteriormente realizada em procedimento de reconhecimento inválido não constitui prova autônoma apta a sustentar a condenação, porquanto subsiste relação de dependência causal entre o ato originariamente viciado e a posterior afirmação de autoria, incidindo a Tese 3.3 do Tema n. 1.258/STJ.
-  > 4. Os depoimentos dos policiais militares que se limitam a relatar o reconhecimento realizado pela vítima e as providências adotadas no atendimento da ocorrência não configuram elemento probatório independente capaz de corroborar a autoria delitiva.
-  > 5. Inaplicável a exceção prevista na Tese 3.6 do Tema n. 1.258/STJ quando a vítima afirma apenas conhecer o acusado "de vista", sem demonstrar prévio e efetivo conhecimento pessoal apto a dispensar a realização do procedimento formal de reconhecimento.
-  > 6. Inexistindo apreensão de objetos relacionados ao crime, testemunhas independentes, registros audiovisuais ou quaisquer outras provas autônomas desvinculadas do reconhecimento fotográfico irregular, revela-se insuficiente o conjunto probatório para amparar o édito condenatório.
-  > 7. Reconhecida a invalidade do reconhecimento e ausentes elementos independentes de demonstração da autoria, impõe-se a absolvição do acusado, nos termos do art. 386, VII, do Código de Processo Penal.
-  > 8. Recurso especial provido para declarar inválido o reconhecimento fotográfico realizado em desacordo com o art. 226 do Código de Processo Penal e absolver o recorrente por insuficiência probatória.
-  > (REsp n. 2.270.553/MG, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 26/11/2026, DJEN de 1/12/2026.)

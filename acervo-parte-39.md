@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 39 de 104 (decisões 381 a 390)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 923 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 924 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,43 +8,49 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 381. AREsp nº 3367964 / MT (STJ)
+## 381. AREsp nº 3402258 / SP (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Direito ao silêncio · Dosimetria
+- Resumo: A ausência de confissão não restringe a minorante do tráfico privilegiado, sob pena de punir o exercício da não autoincriminação, e natureza e quantidade não expressivas, sem fundamentação concreta adicional, não justificam fração inferior a 2/3 (art. 33, § 4º, da Lei 11.343/2006); agravo não conhecido, mas concedido habeas corpus de ofício para aplicar 2/3.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3402258.pdf
+
+## 382. AREsp nº 3367964 / MT (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
 - Crime / Tema: Tráfico de drogas · Testemunho indireto · Dosimetria
 - Resumo: A majorante do art. 40, VI, da Lei 11.343/2006 não se sustenta apenas em declarações extrajudiciais do adolescente, não confirmadas em juízo, e no testemunho policial que as repete (art. 155 do CPP); afastado o aumento e restabelecida a pena da sentença.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3367964.pdf
 
-## 382. REsp nº 2289287 / SC (STJ)
+## 383. REsp nº 2289287 / SC (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
 - Resumo: Quantidade de droga não exacerbada (14,5 g de MDMA e 5,1 g de cocaína), ainda que de natureza altamente deletéria, não justifica limitar a minorante a 1/3; aplicada a fração de 2/3 (art. 33, § 4º, da Lei 11.343/2006).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2289287.pdf
 
-## 383. AREsp nº 3397208 / ES (STJ)
+## 384. AREsp nº 3397208 / ES (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
 - Crime / Tema: Tráfico de drogas · Dosimetria
 - Resumo: Natureza da droga e quantia apreendida, usadas para afastar o tráfico privilegiado, não podem exasperar também a pena-base como circunstâncias do crime; decotada a vetorial, pena reduzida para 5 anos e 1 mês, mantidos o regime fechado e a condenação.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3397208.pdf
 
-## 384. REsp nº 2289854 / SP (STJ)
+## 385. REsp nº 2289854 / SP (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria · Ato infracional (ECA)
 - Resumo: Registro de ato infracional análogo ao tráfico, sem contextualização temporal nem das circunstâncias, não evidencia dedicação a atividades criminosas; reconhecido o tráfico privilegiado em 2/3 (15,94 g de crack), com regime aberto e restritivas (SV 59); mantida a majorante do art. 40, III.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2289854.pdf
 
-## 385. AREsp nº 3428403 / SC (STJ)
+## 386. AREsp nº 3428403 / SC (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
 - Crime / Tema: Homicídio · Outros crimes · Dosimetria
 - Resumo: Concurso de crimes não motiva a culpabilidade negativa em outro delito, pois o réu já responde pelo concurso material; excluída a vetorial, a pena do incêndio cai para 4 anos (art. 59 do CP), mantida a dosimetria do homicídio.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3428403.pdf
 
-## 386. AREsp nº 3386451 / MG (STJ)
+## 387. AREsp nº 3386451 / MG (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria · ANPP
 - Resumo: Quantidade de droga (360,21 g de cocaína e 10 buchas de maconha) não justifica o redutor do tráfico privilegiado no mínimo; aplicada a fração de 1/2 (art. 33, § 4º, da Lei 11.343/2006), com regime aberto e restritivas, e remetidos os autos ao MP para avaliar motivadamente o ANPP (art. 28-A do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3386451.pdf
 
-## 387. AgRg no RHC nº 202378 / RJ (STJ)
+## 388. AgRg no RHC nº 202378 / RJ (STJ)
 - Decisão colegiada. Relator: Min. Joel Ilan Paciornik; redator do acórdão: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
 - Crime / Tema: Corrupção ativa · Crimes contra a Administração Pública · Competência · Quebra de sigilo
 - Resumo: A teoria do juízo aparente exige dúvida objetiva sobre a competência no momento do ato; se o elemento da competência federal já constava dos anexos da denúncia, a ratificação não convalida (arts. 564, I, e 567 do CPP); anulados os atos decisórios e as provas derivadas, sem trancamento da ação.
@@ -58,7 +64,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Agravo regimental provido para dar provimento ao recurso em habeas corpus, a fim de cassar a decisão de ratificação e declarar a nulidade dos atos decisórios praticados pelo Juízo da 2ª Vara Criminal de Rio das Ostras/RJ, com o reconhecimento da ilicitude das provas deles decorrentes.
   > (AgRg no RHC n. 202.378/RJ, relator Ministro Joel Ilan Paciornik, redator do acórdão Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 3/11/2026, DJEN de 18/11/2026.)
 
-## 388. HC nº 1057641 / RN (STJ)
+## 389. HC nº 1057641 / RN (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
 - Crime / Tema: Roubo · Execução penal
 - Resumo: A vedação do § 1º do art. 1º do Decreto 11.846/2023, que só menciona o indulto coletivo (inclusive para custodiado do sistema penitenciário federal), não alcança a comutação; ordem concedida para o juízo da execução reanalisar o pedido.
@@ -84,7 +90,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. A interpretação extensiva do § 1º do art. 1º do Decreto n. 11.846/2023 para incluir a comutação de pena configura afronta ao princípio da legalidade e à competência exclusiva da Presidência da República.
   > (HC n. 1.057.641/RN, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
 
-## 389. RHC nº 235425 / RS (STJ)
+## 390. RHC nº 235425 / RS (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
 - Crime / Tema: Execução penal
 - Resumo: Presumida a imprescindibilidade dos cuidados da mãe de menor de 12 anos (art. 117, III, da LEP), não cabe limitar a prisão domiciliar a prazo para reavaliações periódicas; afastado o prazo de 6 meses.
@@ -95,15 +101,3 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 2. Considerando que a imprescindibilidade dos cuidados é presumida, não faz sentido condicionar a prisão domiciliar a termo, para que se façam reavaliações periódicas. A fiscalização das condições de cumprimento pelos órgãos da execução pode ocorrer independentemente da fixação de prazo.
   > 3. Recurso ordinário provido para afastar o prazo de duração da prisão domiciliar.
   > (RHC n. 235.425/RS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
-
-## 390. HC nº 1077998 / MS (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Organização criminosa · Tráfico de drogas · Prisão e medidas cautelares
-- Resumo: Mesmo em organização criminosa estruturada (PCC), a preventiva de investigado possivelmente primário, sem violência ou grave ameaça e sem risco concreto, é desproporcional e cede a cautelares do art. 319 (art. 282, §§ 4º e 6º, do CPP); substituída por monitoramento eletrônico e proibição de contato.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1077998.pdf
-- Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. HABEAS CORPUS. ORGANIZAÇÃO CRIMINOSA. PRISÃO PREVENTIVA. AUSÊNCIA DE DEMONSTRAÇÃO CONCRETA DE PERICULUM LIBERTATIS. AGENTE PRIMÁRIO. CRIME SEM VIOLÊNCIA OU GRAVE AMEAÇA. PROPORCIONALIDADE E PROGRESSIVIDADE DAS CAUTELAS. SUFICIÊNCIA DE MEDIDAS ALTERNATIVAS. SUBSTITUIÇÃO POR MEDIDAS CAUTELARES (MONITORAMENTO ELETRÔNICO E PROIBIÇÃO DE CONTATO). PRECEDENTES.
-  > 1. É desproporcional a constrição corpórea quando ausente a demonstração de risco concreto à instrução processual ou à ordem pública decorrente da liberdade do acusado. Ainda mais quando se trata de agente primário e de delito praticado sem violência ou grave ameaça.
-  > 2. A prisão preventiva é excepcional e só se admite quando não for possível substituí-la por cautelar menos gravosa.
-  > 3. Ordem concedida nos termos do dispositivo.
-  > (HC n. 1.077.998/MS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)

@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 38 de 104 (decisões 371 a 380)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 923 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 924 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,13 +8,19 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 371. RHC nº 253240 / SP (STJ)
+## 371. HC nº 1116802 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: A perda de dias remidos por falta grave exige fundamentação concreta (arts. 57 e 127 da LEP), e fração máxima de 1/3 com motivação genérica é ilegal; ordem de ofício cassou a perda para nova decisão, mantidas a falta grave, a regressão e a data-base.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1116802.pdf
+
+## 372. RHC nº 253240 / SP (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 19/11/2026.
 - Crime / Tema: Cannabis medicinal
 - Resumo: Cabe salvo-conduto (HC preventivo) para cultivo doméstico de Cannabis e importação de sementes com fins medicinais, quando há laudo médico, autorização da ANVISA e laudo agronômico; recurso provido para conceder 133 plantas e 152 sementes por ano.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-253240.pdf
 
-## 372. REsp nº 2260696 / PA (STJ)
+## 373. REsp nº 2260696 / PA (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
 - Crime / Tema: Tráfico de drogas · Fundada suspeita · Busca e apreensão
 - Resumo: Dispersar-se de grupo e gerar impressão subjetiva dos policiais, sem dado objetivo anterior, não configura fundada suspeita para busca pessoal (art. 244 do CPP); sentença absolutória restabelecida.
@@ -33,7 +39,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 10. Recurso especial provido.
   > (REsp n. 2.260.696/PA, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
 
-## 373. REsp nº 2151118 / PR (STJ)
+## 374. REsp nº 2151118 / PR (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
 - Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
 - Resumo: Denúncia anônima sem investigação prévia e anuência do morador não documentada não justificam busca domiciliar (art. 157 do CPP); provas ilícitas e absolvição.
@@ -45,7 +51,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 3. Recurso especial provido.
   > (REsp n. 2.151.118/PR, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
 
-## 374. AgRg no REsp nº 1860570 / MT (STJ)
+## 375. AgRg no REsp nº 1860570 / MT (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
 - Crime / Tema: Corrupção passiva · Lavagem de dinheiro
 - Resumo: Receber ou repassar vantagem por interposta pessoa, como exaurimento da corrupção, não configura lavagem sem atos autônomos de ocultação ou dissimulação (art. 1º da Lei 9.613/1998); absolvição restabelecida.
@@ -58,19 +64,19 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. Agravo regimental provido para restabelecer a absolvição da parte agravante quanto ao delito de lavagem de capitais.
   > (AgRg no REsp n. 1.860.570/MT, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
 
-## 375. AREsp nº 3403456 / SC (STJ)
+## 376. AREsp nº 3403456 / SC (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
 - Crime / Tema: Roubo · Reconhecimento de pessoa
 - Resumo: Reconhecimentos sem observância do art. 226 do CPP, e depoimentos que apenas os reiteram, não são prova independente (Tema 1.258/STJ); sem outra base, absolvição (art. 386, VII, do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3403456.pdf
 
-## 376. AREsp nº 3101127 / DF (STJ)
+## 377. AREsp nº 3101127 / DF (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
 - Crime / Tema: Abuso de autoridade e tortura · Reconhecimento de pessoa
 - Resumo: A inobservância do art. 226 do CPP invalida o reconhecimento como prova da autoria (Tema 1.258/STJ); cassada a condenação do recorrente, para o Tribunal reexaminar se há prova independente.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3101127.pdf
 
-## 377. REsp nº 2236562 / RS (STJ)
+## 378. REsp nº 2236562 / RS (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
 - Crime / Tema: Tráfico de drogas · Armas de fogo (Estatuto do Desarmamento) · Fundada suspeita · Busca e apreensão
 - Resumo: Infração administrativa de trânsito, sem comportamento suspeito prévio, não constitui fundada suspeita para busca pessoal e veicular (arts. 240, § 2º, e 244 do CPP); mantida a absolvição.
@@ -84,7 +90,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Recurso especial improvido.
   > (REsp n. 2.236.562/RS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
 
-## 378. REsp nº 2185167 / GO (STJ)
+## 379. REsp nº 2185167 / GO (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
 - Crime / Tema: Estupro de vulnerável
 - Resumo: Recurso do MP não conhecido por falta de impugnação específica e reexame de prova; mantida a extinção da ação penal por coisa julgada (segunda denúncia sobre fato já julgado, sem aditamento).
@@ -93,7 +99,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > DIREITO PENAL E PROCESSUAL PENAL. RECURSO ESPECIAL. ESTUPRO DE VULNERÁVEL. AÇÃO PENAL EXTINTA NO JULGAMENTO DA APELAÇÃO. COISA JULGADA MATERIAL RECONHECIDA PELO TRIBUNAL DE ORIGEM. DUPLA PERSECUÇÃO PELOS MESMOS FATOS. SEGUNDA DENÚNCIA ALCANÇANDO O MESMO EVENTO JÁ ABRANGIDO NA PRIMEIRA AÇÃO PENAL. EXTENSÃO TEMPORAL DOS ABUSOS APURADA NA PRIMEIRA INSTRUÇÃO. NECESSIDADE DE ADITAMENTO DA DENÚNCIA. IMPUGNAÇÃO RECURSAL GENÉRICA. INOBSERVÂNCIA DA DIALETICIDADE RECURSAL. INCIDÊNCIA DA SÚMULA 283/STF. PRETENSÃO QUE DEMANDA REVOLVIMENTO DA MOLDURA FÁTICO-PROBATÓRIA. INCIDÊNCIA DA SÚMULA 7/STJ. Recurso especial não conhecido.
   > (REsp n. 2.185.167/GO, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
 
-## 379. REsp nº 2256155 / MG (STJ)
+## 380. REsp nº 2256155 / MG (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
 - Crime / Tema: Violência doméstica
 - Resumo: Segundo a premissa fixada pelo TJMG, o consentimento da vítima para contato sobre a guarda da filha, sem dolo de perturbá-la, afasta a tipicidade do art. 24-A da Lei 11.340/2006; recurso do MP desprovido por maioria (Súmula 7/STJ) e mantida a absolvição.
@@ -106,9 +112,3 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. O acórdão recorrido fixou, como premissa fática, que houve anuência da vítima para contatos exclusivamente atinentes à guarda da filha comum, bem como que a aproximação do recorrido teve a finalidade de buscar a criança e, após, se retirar. A tese recursal – de que o consentimento não pode ser presumido e de que jamais houve autorização para aproximação à residência – pretende afastar essa premissa, apoiando-se inclusive em trechos do voto vencido, o que demandaria reavaliação do conjunto fático-probatório para redefinir o alcance e a extensão do alegado consentimento, providência vedada na via especial.
   > 5. Recurso especial improvido.
   > (REsp n. 2.256.155/MG, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
-
-## 380. AREsp nº 3402258 / SP (STJ)
-- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Direito ao silêncio · Dosimetria
-- Resumo: A ausência de confissão não restringe a minorante do tráfico privilegiado, sob pena de punir o exercício da não autoincriminação, e natureza e quantidade não expressivas, sem fundamentação concreta adicional, não justificam fração inferior a 2/3 (art. 33, § 4º, da Lei 11.343/2006); agravo não conhecido, mas concedido habeas corpus de ofício para aplicar 2/3.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3402258.pdf

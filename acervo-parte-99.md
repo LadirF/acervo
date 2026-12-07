@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 99 de 104 (decisões 981 a 990)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 923 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 924 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,7 +8,17 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 981. Súmula nº 471 (STJ)
+## 981. Súmula nº 493 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 08/08/2012. Publicado em 13/08/2012.
+- Crime / Tema: Execução penal
+- Resumo: Pena substitutiva (art. 44 do CP) não pode ser condição especial do regime aberto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-493.pdf
+- Ementa oficial:
+  > É inadmissível a fixação de pena substitutiva (art. 44 do CP) como condição especial ao regime aberto.
+  > (Súmula n. 493, Terceira Seção, julgado em 8/8/2012, DJe de 13/8/2012.)
+
+## 982. Súmula nº 471 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
 - Súmula aprovada pela Terceira Seção em 23/02/2011. Publicado em 28/02/2011.
 - Crime / Tema: Execução penal
@@ -18,7 +28,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > Os condenados por crimes hediondos ou assemelhados cometidos antes da vigência da Lei n. 11.464/2007 sujeitam-se ao disposto no art. 112 da Lei n. 7.210/1984 (Lei de Execução Penal) para a progressão de regime prisional.
   > (Súmula n. 471, Terceira Seção, julgado em 23/2/2011, DJe de 28/2/2011.)
 
-## 982. Súmula nº 455 (STJ)
+## 983. Súmula nº 455 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
 - Súmula aprovada pela Terceira Seção em 25/08/2010. Publicado em 08/09/2010.
 - Crime / Tema: Produção antecipada de provas
@@ -28,7 +38,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > A decisão que determina a produção antecipada de provas com base no art. 366 do CPP deve ser concretamente fundamentada, não a justificando unicamente o mero decurso do tempo.
   > (Súmula n. 455, Terceira Seção, julgado em 25/8/2010, DJe de 8/9/2010.)
 
-## 983. Súmula nº 438 (STJ)
+## 984. Súmula nº 438 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
 - Súmula aprovada pela Terceira Seção em 28/04/2010. Publicado em 13/05/2010.
 - Crime / Tema: Prescrição
@@ -38,7 +48,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > É inadmissível a extinção da punibilidade pela prescrição da pretensão punitiva com fundamento em pena hipotética, independentemente da existência ou sorte do processo penal.
   > (Súmula n. 438, Terceira Seção, julgado em 28/4/2010, DJe de 13/5/2010.)
 
-## 984. Súmula nº 440 (STJ)
+## 985. Súmula nº 440 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
 - Súmula aprovada pela Terceira Seção em 28/04/2010. Publicado em 13/05/2010.
 - Crime / Tema: Dosimetria
@@ -48,7 +58,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > Fixada a pena-base no mínimo legal, é vedado o estabelecimento de regime prisional mais gravoso do que o cabível em razão da sanção imposta, com base apenas na gravidade abstrata do delito.
   > (Súmula n. 440, Terceira Seção, julgado em 28/4/2010, DJe de 13/5/2010.)
 
-## 985. Súmula nº 442 (STJ)
+## 986. Súmula nº 442 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
 - Súmula aprovada pela Terceira Seção em 28/04/2010. Publicado em 13/05/2010.
 - Crime / Tema: Furto · Dosimetria
@@ -58,7 +68,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > É inadmissível aplicar, no furto qualificado, pelo concurso de agentes, a majorante do roubo.
   > (Súmula n. 442, Terceira Seção, julgado em 28/4/2010, DJe de 13/5/2010.)
 
-## 986. Súmula nº 443 (STJ)
+## 987. Súmula nº 443 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
 - Súmula aprovada pela Terceira Seção em 28/04/2010. Publicado em 13/05/2010.
 - Crime / Tema: Roubo · Dosimetria
@@ -68,7 +78,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > O aumento na terceira fase de aplicação da pena no crime de roubo circunstanciado exige fundamentação concreta, não sendo suficiente para a sua exasperação a mera indicação do número de majorantes.
   > (Súmula n. 443, Terceira Seção, julgado em 28/4/2010, DJe de 13/5/2010.)
 
-## 987. Súmula nº 444 (STJ)
+## 988. Súmula nº 444 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
 - Súmula aprovada pela Terceira Seção em 28/04/2010. Publicado em 13/05/2010.
 - Crime / Tema: Dosimetria
@@ -78,7 +88,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > É vedada a utilização de inquéritos policiais e ações penais em curso para agravar a pena-base.
   > (Súmula n. 444, Terceira Seção, julgado em 28/4/2010, DJe de 13/5/2010.)
 
-## 988. Súmula Vinculante nº 26 (STF)
+## 989. Súmula Vinculante nº 26 (STF)
 - **Posição: FAVORÁVEL à defesa.**
 - Súmula vinculante aprovada pelo Plenário em 16/12/2009. Publicado em 23/12/2009.
 - Crime / Tema: Execução penal
@@ -88,7 +98,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > Para efeito de progressão de regime no cumprimento de pena por crime hediondo, ou equiparado, o juízo da execução observará a inconstitucionalidade do art. 2º da Lei 8.072, de 25 de julho de 1990, sem prejuízo de avaliar se o condenado preenche, ou não, os requisitos objetivos e subjetivos do benefício, podendo determinar, para tal fim, de modo fundamentado, a realização de exame criminológico.
   > (STF, Súmula Vinculante n. 26, Tribunal Pleno, aprovada em 16/12/2009, DJe de 23/12/2009.)
 
-## 989. Súmula nº 415 (STJ)
+## 990. Súmula nº 415 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
 - Súmula aprovada pela Terceira Seção em 09/12/2009. Publicado em 16/12/2009.
 - Crime / Tema: Prescrição
@@ -97,13 +107,3 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 - Ementa oficial:
   > O período de suspensão do prazo prescricional é regulado pelo máximo da pena cominada.
   > (Súmula n. 415, Terceira Seção, julgado em 9/12/2009, DJe de 16/12/2009.)
-
-## 990. Súmula Vinculante nº 24 (STF)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula vinculante aprovada pelo Plenário em 02/12/2009. Publicado em 11/12/2009.
-- Crime / Tema: Crimes contra a ordem tributária · Justa causa
-- Resumo: Crime material contra a ordem tributária (art. 1º, I a IV, da Lei 8.137/1990) só se tipifica após o lançamento definitivo do tributo.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sv-24.pdf
-- Ementa oficial:
-  > Não se tipifica crime material contra a ordem tributária, previsto no art. 1º, incisos I a IV, da Lei 8.137/1990, antes do lançamento definitivo do tributo.
-  > (STF, Súmula Vinculante n. 24, Tribunal Pleno, aprovada em 2/12/2009, DJe de 11/12/2009.)

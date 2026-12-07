@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 46 de 104 (decisões 451 a 460)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 923 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 924 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,7 +8,20 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 451. AREsp nº 2970824 / RO (STJ)
+## 451. AgRg no AREsp nº 3341185 / RN (STJ)
+- Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 17/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: Falta grave antiga e isolada, sem novas intercorrências, não impede o livramento condicional, e a gravidade abstrata dos crimes e o longo saldo de pena não bastam para negá-lo; rever o requisito subjetivo é reexame de prova (Súmula 7/STJ). Agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3341185.pdf
+- Ementa oficial:
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. EXECUÇÃO PENAL. LIVRAMENTO CONDICIONAL. REQUISITO SUBJETIVO. FALTAS GRAVES PRETÉRITAS. SUMULA N. 7 DO STJ. INVIABILIDADE DE REVOLVIMENTO FÁTICO-PROBATÓRIO. AGRAVO REGIMENTAL IMPROVIDO.
+  > 1. A gravidade abstrata dos crimes e o longo saldo de pena não constituem fundamentos idôneos, isoladamente, para afastar o benefício do livramento condicional quando evidenciado bom comportamento recente.
+  > 2. As instâncias ordinárias mantiveram a concessão do livramento condicional, reconhecendo o requisito subjetivo do bom comportamento durante a execução, diante do lapso temporal da ultima infração e da inexistência de novas intercorrências.
+  > 3. No caso, incide a Súmula n. 7 do STJ, pois a revisão do juízo de mérito sobre o requisito subjetivo do livramento condicional demanda revolvimento de matéria fático-probatória (lapso temporal da infração, evolução comportamental e ausência de novas faltas), vedado em recurso especial.
+  > 4. Agravo regimental improvido.
+  > (AgRg no AREsp n. 3.341.185/RN, relator Ministro Og Fernandes, Sexta Turma, julgado em 10/11/2026, DJEN de 17/11/2026.)
+
+## 452. AREsp nº 2970824 / RO (STJ)
 - Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 17/11/2026.
 - Crime / Tema: Homicídio qualificado
 - Resumo: Entender o caráter ilícito do fato não impede a inimputabilidade (art. 26 do CP) se a doença aboliu a capacidade de autodeterminação, e a falta de registros médicos da época não impede reconstruir o quadro por outras provas. Recurso especial não conhecido (Súmulas 7 e 211); por HC de ofício, inimputabilidade reconhecida e condenação afastada, com as providências do art. 151 do CPP.
@@ -25,7 +38,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Recurso especial não conhecido. Habeas corpus concedido de ofício para reconhecer a inimputabilidade do recorrente ao tempo do fato e afastar a condenação.
   > (AREsp n. 2.970.824/RO, relator Ministro Og Fernandes, Sexta Turma, julgado em 10/11/2026, DJEN de 17/11/2026.)
 
-## 452. AgRg no AREsp nº 3320587 / SP (STJ)
+## 453. AgRg no AREsp nº 3320587 / SP (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 17/11/2026.
 - Crime / Tema: Roubo · Dosimetria
 - Resumo: Cumular majorantes do roubo na terceira fase exige fundamentação concreta; sem ela, aplica-se só o maior aumento (2/3, arma de fogo), e a pena cai para 7 anos, 9 meses e 10 dias, mantido o regime inicial fechado. Agravo do MP desprovido.
@@ -38,7 +51,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. Agravo regimental improvido.
   > (AgRg no AREsp n. 3.320.587/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 17/11/2026.)
 
-## 453. AgRg no AREsp nº 3195253 / MT (STJ)
+## 454. AgRg no AREsp nº 3195253 / MT (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 17/11/2026.
 - Crime / Tema: Prescrição · Continuidade delitiva
 - Resumo: Prescrição retroativa reconhecida de ofício: o aumento da continuidade delitiva não entra no cálculo, feito pela pena de cada crime (Súmula 497/STF). Agravo da defesa não conhecido por falta de impugnação específica (Súmula 182/STJ); punibilidade do agravante extinta por HC de ofício.
@@ -52,7 +65,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Agravo regimental não conhecido. Habeas corpus concedido de ofício, nos termos do dispositivo.
   > (AgRg no AREsp n. 3.195.253/MT, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 17/11/2026.)
 
-## 454. AgRg no RHC nº 218925 / RS (STJ)
+## 455. AgRg no RHC nº 218925 / RS (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 17/11/2026.
 - Crime / Tema: Tráfico de drogas · Organização criminosa · Prova digital · Cabimento do HC
 - Resumo: Cabe habeas corpus para discutir a validade de prova digital (backups em nuvem Apple e Google) quando não há revolvimento de provas (art. 648, VI, do CPP). O RHC não cabe contra acórdão que não conhece do HC, mas o agravo foi parcialmente provido para o TRF4 examinar a validade das provas.
@@ -67,7 +80,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 6. Agravo regimental parcialmente provido, para, afastando o óbice do não conhecimento do habeas corpus impetrado na origem, determinar o retorno dos autos ao Tribunal Regional Federal da 4ª Região, a fim de que, prosseguindo no exame do HC n. 5008574-98.2025.4.04.0000/RS, examine a validade das provas questionadas pela defesa (provas digitais obtidas dos backups das nuvens Apple e Google), como entender de direito.
   > (AgRg no RHC n. 218.925/RS, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 12/11/2026, DJEN de 17/11/2026.)
 
-## 455. AgRg no HC nº 1123819 / SP (STJ)
+## 456. AgRg no HC nº 1123819 / SP (STJ)
 - Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 17/11/2026.
 - Crime / Tema: Homicídio · Prisão e medidas cautelares
 - Resumo: Preventiva exige perigo concreto e atual: premeditação e modo de execução (art. 312, § 3º, I, do CPP) não bastam sem fatos contemporâneos, e clamor público, credibilidade da Justiça, recebimento da denúncia e mera mudança de endereço não a justificam. Mantida a revogação da preventiva. Agravo do MP desprovido.
@@ -100,7 +113,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 6. A necessidade de assegurar a aplicação da lei penal demanda elementos concretos de risco de evasão, sendo insuficiente a mera mudança de endereço.
   > (AgRg no HC n. 1.123.819/SP, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 12/11/2026, DJEN de 17/11/2026.)
 
-## 456. AgRg nos EDcl no HC nº 1100891 / RS (STJ)
+## 457. AgRg nos EDcl no HC nº 1100891 / RS (STJ)
 - Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 17/11/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado
 - Resumo: Embargos de declaração com efeitos infringentes exigem intimação prévia da defesa para contrarrazões; a intimação da pauta não supre a falta. Anulado o acórdão que, nos embargos do MP, afastou o tráfico privilegiado, com novo julgamento após ouvir a defesa. Agravo do MP desprovido.
@@ -121,7 +134,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 8. Agravo regimental não provido.
   > (AgRg nos EDcl no HC n. 1.100.891/RS, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 12/11/2026, DJEN de 17/11/2026.)
 
-## 457. HC nº 982476 / SC (STJ)
+## 458. HC nº 982476 / SC (STJ)
 - Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 17/11/2026.
 - Crime / Tema: Roubo · Reconhecimento de pessoa
 - Resumo: O reconhecimento pessoal é prova irrepetível (Tema 1.258/STJ): sem outra prova independente de autoria e com dúvida concreta sobre o ato (o corréu reconhecido foi absolvido por álibi), absolve-se pelo in dubio pro reo. HC não conhecido (substitutivo de REsp contra revisão criminal); ordem concedida de ofício.
@@ -134,7 +147,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. Habeas Corpus não conhecido. Ordem concedida de ofício.
   > (HC n. 982.476/SC, relator Ministro Og Fernandes, Sexta Turma, julgado em 10/11/2026, DJEN de 17/11/2026.)
 
-## 458. AgRg no HC nº 1086133 / SP (STJ)
+## 459. AgRg no HC nº 1086133 / SP (STJ)
 - Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 17/11/2026.
 - Crime / Tema: Roubo · Crimes contra a administração da justiça
 - Resumo: Sem a intenção de ter a coisa para si (animus rem sibi habendi), tomar com violência bem que o agente julga ser seu é exercício arbitrário das próprias razões (art. 345 do CP), não roubo. Agravo desprovido, mas desclassificação concedida por HC de ofício, com remessa para refazer a pena.
@@ -150,14 +163,8 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 7. Agravo regimental improvido. Ordem de habeas corpus concedida de ofício para desclassificar a conduta do crime de roubo para o delito de exercício arbitrário das próprias razões, determinando-se a remessa dos autos ao Juízo de origem para readequação das penas e análise dos institutos aplicáveis da Lei n. 9.099/1995.
   > (AgRg no HC n. 1.086.133/SP, relator Ministro Og Fernandes, Sexta Turma, julgado em 10/11/2026, DJEN de 17/11/2026.)
 
-## 459. Rcl nº 100.735 / MG (STF)
+## 460. Rcl nº 100.735 / MG (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 16/11/2026.
 - Crime / Tema: Execução penal
 - Resumo: Pavilhão chamado de semiaberto, mas com rotina de regime fechado (sem trabalho nem estudo), viola a SV 56. Juízo da execução tem 5 dias para nova decisão: vaga adequada ou medidas do RE 641.320, inclusive domiciliar monitorada. Revogação da preventiva não acolhida.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-100735.pdf
-
-## 460. AREsp nº 3312803 / ES (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 16/11/2026.
-- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Dosimetria
-- Resumo: Associação para o tráfico exige prova do vínculo estável e permanente; absolvição do art. 35 da Lei 11.343/2006 e redução da fração das majorantes do art. 40, IV e VI.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3312803.pdf

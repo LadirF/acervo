@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 23 de 104 (decisões 221 a 230)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 923 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 924 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,13 +8,19 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 221. HC nº 1146629 / RJ (STJ)
+## 221. HC nº 1146100 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Execução penal
+- Resumo: A Lei 14.843/2024 (exame criminológico obrigatório) não retroage a fatos anteriores, e reincidência, gravidade abstrata e saldo de pena não justificam o exame; ordem de ofício determinou nova análise da progressão, sem o exame.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1146100.pdf
+
+## 222. HC nº 1146629 / RJ (STJ)
 - Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Extorsão · Associação criminosa · Execução penal
 - Resumo: Gravidade abstrata e longa pena não bastam para cassar progressão ao aberto ou livramento condicional; ordem de ofício restabeleceu ambos os benefícios.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1146629.pdf
 
-## 222. AREsp nº 3047366 / MG (STJ)
+## 223. AREsp nº 3047366 / MG (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Tráfico de drogas · Associação para o tráfico · Receptação · Adulteração de sinal identificador de veículo · Dosimetria
 - Resumo: Em apelação exclusiva da defesa, o tribunal não pode elevar a multa do tráfico, ainda que reduza a reclusão (art. 617 do CPP); agravo não conhecido, ordem de ofício só para restabelecer 689 dias-multa, mantida a pena de 14 anos em regime fechado.
@@ -35,7 +41,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 8. Agravo em recurso especial não conhecido. Ordem concedida de ofício. Pedido de declaração de nulidade e de expedição de alvará de soltura indeferido.
   > (AREsp n. 3.047.366/MG, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
 
-## 223. AREsp nº 2598964 / RS (STJ)
+## 224. AREsp nº 2598964 / RS (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Dosimetria
 - Resumo: Anulada a sentença em recurso exclusivo da defesa e transitada em julgado para a acusação, o novo julgamento não pode dar peso maior ao mesmo fato em cada fase da dosimetria (art. 617 do CPP); pena-base reduzida, mantida a condenação.
@@ -58,19 +64,19 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 10. Agravo conhecido para dar parcial provimento ao recurso especial.
   > (AREsp n. 2.598.964/RS, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
 
-## 224. AREsp nº 3388565 / CE (STJ)
+## 225. AREsp nº 3388565 / CE (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Roubo · Reconhecimento de pessoa
 - Resumo: Reconhecimento realizado em desconformidade com o art. 226 do CPP, sem prova independente de autoria, não sustenta condenação; réu absolvido, com extensão ao corréu.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3388565.pdf
 
-## 225. AREsp nº 3228331 / MG (STJ)
+## 226. AREsp nº 3228331 / MG (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
 - Resumo: Condenação do júri apoiada só em testemunhos indiretos ("ouvir dizer") e em relatórios do inquérito, sem prova judicializada de autoria, não se sustenta; processo anulado desde a pronúncia e réu despronunciado (arts. 155 e 414 do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3228331.pdf
 
-## 226. AgRg no AgRg no AREsp nº 3035331 / AL (STJ)
+## 227. AgRg no AgRg no AREsp nº 3035331 / AL (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Testemunho indireto
 - Resumo: Depoimento de policial que só repete o que populares não ouvidos em juízo lhe disseram é testemunho indireto e não sustenta condenação (art. 155 do CPP), e a apreensão da arma no local indicado prova só a materialidade; agravo do MP desprovido, mantida a absolvição.
@@ -91,7 +97,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 8. Agravo regimental desprovido.
   > (AgRg no AgRg no AREsp n. 3.035.331/AL, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
 
-## 227. AgRg no AREsp nº 3043517 / GO (STJ)
+## 228. AgRg no AREsp nº 3043517 / GO (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Estupro de vulnerável · Prescrição
 - Resumo: Citação por edital ordenada de plano, sem diligências para localizar o réu, é nula, e a suspensão do prazo prescricional (art. 366 do CPP) nela apoiada perde a base legal, sem convalidação pelo comparecimento posterior; agravo do MP desprovido, mantida a prescrição.
@@ -113,7 +119,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 9. Agravo regimental desprovido.
   > (AgRg no AREsp n. 3.043.517/GO, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
 
-## 228. AREsp nº 2572087 / MS (STJ)
+## 229. AREsp nº 2572087 / MS (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Tráfico de drogas · Associação para o tráfico · Quebra de sigilo
 - Resumo: Decisões que autorizam e prorrogam interceptações apenas mencionando ofício policial, relatório de inteligência e parecer do MP, sem reproduzir, ratificar ou motivar, são nulas (art. 5º da Lei 9.296/1996), e a nulidade alcança corréus na mesma situação (art. 580 do CPP); agravos não conhecidos, ordem concedida de ofício e prova desentranhada, cabendo ao juízo verificar se subsiste base para a ação penal.
@@ -136,7 +142,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 10. Agravos em recurso especial não conhecidos. Ordem concedida de ofício em favor de PETERSON e JOSSEMAR.
   > (AREsp n. 2.572.087/MS, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
 
-## 229. AREsp nº 3189539 / MG (STJ)
+## 230. AREsp nº 3189539 / MG (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Estupro de vulnerável
 - Resumo: Reclusão imposta a crime punido com detenção (art. 243 do ECA) é erro material patente, corrigível de ofício mesmo com o agravo não conhecido; espécie da pena retificada, sem alterar a quantidade nem o regime fechado, e ordem estendida aos corréus (art. 580 do CPP).
@@ -157,24 +163,3 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > IV. Dispositivo
   > 9. Agravo em recurso especial não conhecido. Ordem concedida de ofício.
   > (AREsp n. 3.189.539/MG, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
-
-## 230. AREsp nº 3183852 / PI (STJ)
-- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Estupro de vulnerável · Dosimetria
-- Resumo: Aplicar em apelação exclusiva da defesa agravante que a sentença não aplicara configura reformatio in pejus (art. 617 do CPP); ordem de ofício concedida e recurso do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3183852.pdf
-- Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVOS EM RECURSO ESPECIAL. ESTUPRO DE VULNERÁVEL MAJORADO EM CONTINUIDADE DELITIVA. ABUSOS PRATICADOS PELO PAI CONTRA A FILHA DURANTE ANOS. FUNDAMENTOS DA DECISÃO DE INADMISSÃO NÃO IMPUGNADOS PELO RÉU. PLEITO MINISTERIAL DE RESTABELECIMENTO DA CULPABILIDADE NEGATIVA. RÉU QUE SE APROVEITAVA DOS MOMENTOS A SÓS COM A VÍTIMA. CLANDESTINIDADE INERENTE AOS CRIMES SEXUAIS. AGRAVANTE DO ART. 61, II, "F", DO CP NÃO APLICADA NA SENTENÇA. INCIDÊNCIA PELO TRIBUNAL EM APELAÇÃO EXCLUSIVA DA DEFESA. REFORMATIO IN PEJUS CONFIGURADA. DESPROVIMENTO. ORDEM CONCEDIDA DE OFÍCIO.
-  > I. Caso em exame
-  > 1. Agravos em recurso especial interpostos pelo Ministério Público do Estado do Piauí e por J. J. DA S. contra decisões que inadmitiram os recursos especiais. O réu foi condenado por estupro de vulnerável majorado em continuidade delitiva, praticado contra a própria filha desde os 8 (oito) anos de idade. A sentença fixou a pena de 37 (trinta e sete) anos e 6 (seis) meses de reclusão. Reconheceu a agravante do art. 61, II, "f", do Código Penal, mas não a aplicou porque a pena-base já estava no máximo.
-  > 2. Em apelação exclusiva da defesa, o Tribunal de origem afastou a culpabilidade negativa e reduziu a pena-base. Aplicou, então, a agravante. A pena ficou em 33 (trinta e três) anos, 6 (seis) meses e 15 (quinze) dias de reclusão. O Ministério Público pretende restabelecer a culpabilidade negativa. A defesa alega nulidade pela ausência de interrogatório e impugna a pena-base, a fração de aumento e a agravante.
-  > II. Questão em discussão
-  > 3. Há três questões em discussão: (i) saber se os agravos impugnaram especificamente os fundamentos das decisões de inadmissão; (ii) saber se o aproveitamento dos momentos a sós com a vítima justifica a valoração negativa da culpabilidade; e (iii) saber se o Tribunal de origem podia aplicar, em apelação exclusiva da defesa, agravante que a sentença deixara de aplicar.
-  > III. Razões de decidir
-  > 4. O agravo de J. J. DA S. não impugnou o óbice da Súmula n. 282/STF, relativo à fração de 1/8. A impugnação da Súmula n. 7/STJ limitou-se à afirmação genérica de que se buscava a revaloração das provas. Contra a negativa de seguimento fundada no Tema n. 1.215/STJ, o recurso cabível era o agravo interno na origem. Incide a Súmula n. 182/STJ.
-  > 5. O agravo do Ministério Público indicou a premissa fática fixada pelas instâncias ordinárias e discutiu apenas sua qualificação jurídica. Cuida-se de revaloração jurídica de fato incontroverso, o que afasta a Súmula n. 7/STJ.
-  > 6. Aproveitar-se dos momentos a sós com a vítima é modo ordinário de execução dos crimes sexuais, praticados em regra na clandestinidade. A confiança de que o réu dispunha decorria da condição de pai, que já fundamenta a majorante do art. 226, II, do Código Penal. O acórdão que afastou a culpabilidade negativa não violou o art. 59 do Código Penal.
-  > 7. Em apelação exclusiva da defesa, o tribunal não pode agravar a situação do réu em fase da dosimetria, ainda que a pena final seja reduzida (art. 617 do Código de Processo Penal). A incidência de agravante que a sentença deixara de aplicar neutralizou parte da redução obtida pela defesa e configura reformatio in pejus. Afastada a agravante, a pena fica em 28 (vinte e oito) anos e 9 (nove) meses de reclusão, mantido o regime inicial fechado.
-  > IV. Dispositivo
-  > 8. Agravo de J. J. DA S. não conhecido. Ordem concedida de ofício para afastar a agravante do art. 61, II, "f", do Código Penal. Agravo do Ministério Público do Estado do Piauí conhecido para negar provimento ao recurso especial.
-  > (AREsp n. 3.183.852/PI, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)

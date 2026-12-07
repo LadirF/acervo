@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 7 de 104 (decisões 61 a 70)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 923 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 924 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,7 +8,22 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 61. AgRg no RHC nº 228940 / AM (STJ)
+## 61. AgRg no HC nº 1096154 / SP (STJ)
+- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 25/11/2026.
+- Crime / Tema: Roubo · Reconhecimento de pessoa
+- Resumo: Mesmo regular o rito do art. 226 do CPP, o reconhecimento fotográfico seguido do pessoal, sem outra prova, não sustenta condenação por roubo (fragilidade epistêmica); absolvição estendida ao corréu (art. 580 do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1096154.pdf
+- Ementa oficial:
+  > AGRAVO REGIMENTAL NO HABEAS CORPUS. ROUBO MAJORADO. AUTORIA DELITIVA. RECONHECIMENTO FOTOGRÁFICO SEGUIDO DO PESSOAL. AUSÊNCIA DE PROVAS COMPLEMENTARES. FRAGILIDADE DO DECRETO CONDENATÓRIO. ABSOLVIÇÃO COM EFEITOS EXTENSIVOS AO CORRÉU. ART. 580 DO CPP. AGRAVO REGIMENTAL NÃO PROVIDO.
+  > 1. Conforme decidido por esta Sexta Turma por ocasião do HC n. 712.781/RJ (Rel. Ministro Rogerio Schietti), mesmo se realizado em conformidade com o modelo legal (art. 226 do CPP), o reconhecimento pessoal não tem força probante absoluta, de sorte que não pode induzir, por si só, à certeza da autoria delitiva, em razão de sua fragilidade epistêmica, decorrente da falibilidade da memória humana.
+  > 2. No caso, os denunciados teriam abordado as vítimas, que adentravam um automóvel depois de realizarem saque de R$ 600,00 em agência bancária, ocasião na qual anunciaram o assalto e exibiram a arma de fogo. A. S. A. e R. S. S. foram mantidas em poder deles, no interior do veículo. Depois de subtraídos o carro e os demais bens, os agentes dirigiram-se a outro município, mas, antes, durante o trajeto, abandonaram os ofendidos às margens da rodovia.
+  > 3. Ainda que se admita a regularidade do reconhecimento fotográfico e do posterior reconhecimento pessoal, os únicos elementos de convicção da autoria delitiva mencionados na sentença e no acórdão são os depoimentos das vítimas, amparados pelos referidos atos de identificação. A acusação não se desincumbiu do ônus de produzir material probatório seguro que vinculasse os denunciados aos fatos, o que não fez, quadro que enseja a absolvição.
+  > 4. Apesar de haver sido observado o rito legal no reconhecimento, não foi apontado nenhum outro elemento concreto que pudesse corroborar tal prova, a qual, por si só, não é suficiente para um decreto condenatório, em razão de sua fragilidade epistêmica.
+  > 5. Nos termos do art. 580 do CPP, "no caso de concurso de agentes, a decisão do recurso interposto por um dos réus, se fundado em motivos que não sejam de caráter exclusivamente pessoal, aproveitará aos outros". Na hipótese em análise, verifica-se identidade fático-processual entre os corréus, pois foram condenados apenas com base em atos de reconhecimento, motivo pelo qual se impõe a extensão dos efeitos da presente decisão ao réu que não figura como paciente do habeas corpus.
+  > 6. Agravo regimental não provido.
+  > (AgRg no HC n. 1.096.154/SP, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 17/11/2026, DJEN de 25/11/2026.)
+
+## 62. AgRg no RHC nº 228940 / AM (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 25/11/2026.
 - Crime / Tema: Estupro de vulnerável · Prisão e medidas cautelares
 - Resumo: Preventiva fundada só na gravidade do crime, na vítima criança e no padrasto não basta; o tribunal não pode completar a motivação deficiente em recurso, e a proteção integral da criança não dispensa fundamentação concreta; agravo do MP desprovido.
@@ -23,7 +38,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 6. Agravo regimental não provido.
   > (AgRg no RHC n. 228.940/AM, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 17/11/2026, DJEN de 25/11/2026.)
 
-## 62. AgRg no HC nº 1060621 / SP (STJ)
+## 63. AgRg no HC nº 1060621 / SP (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 25/11/2026.
 - Crime / Tema: Tráfico de drogas · Furto · Execução penal
 - Resumo: Execução: prisão domiciliar humanitária para mãe de recém-nascido acolhido, sem rede de apoio, em crimes sem violência (intranscendência da pena).
@@ -37,7 +52,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Agravo regimental não provido.
   > (AgRg no HC n. 1.060.621/SP, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 20/10/2026, DJEN de 25/11/2026.)
 
-## 63. EDcl no RMS nº 76838 / RS (STJ)
+## 64. EDcl no RMS nº 76838 / RS (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 25/11/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri
 - Resumo: O juiz criminal não pode multar advogado por dar causa ao adiamento da sessão do Júri: a Lei 14.752/2023 tirou a multa do art. 265 do CPP e o art. 77, § 6º, do CPC exclui os advogados; eventual abuso é comunicado à OAB; embargos do MP rejeitados.
@@ -51,7 +66,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Embargos de declaração rejeitados.
   > (EDcl no RMS n. 76.838/RS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 19/11/2026, DJEN de 25/11/2026.)
 
-## 64. AgRg nos EDcl no HC nº 1063322 / SP (STJ)
+## 65. AgRg nos EDcl no HC nº 1063322 / SP (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 25/11/2026.
 - Crime / Tema: Homicídio qualificado · Prisão e medidas cautelares
 - Resumo: Não localização do réu para citação não equivale a fuga; a gravidade do fato, de quase onze anos antes e sem notícia de risco atual, não sustenta a preventiva (CPP, arts. 312 e 366); revogada, com possibilidade de cautelares do art. 319; agravo provido.
@@ -79,13 +94,13 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Revogada a prisão preventiva, o Juízo processante deve avaliar a adequação de medidas cautelares alternativas do art. 319 do CPP, podendo decretar nova custódia se sobrevierem elementos concretos.
   > (AgRg nos EDcl no HC n. 1.063.322/SP, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 17/11/2026, DJEN de 25/11/2026.)
 
-## 65. AgRg no AREsp nº 3359852 / SP (STJ)
+## 66. AgRg no AREsp nº 3359852 / SP (STJ)
 - Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 25/11/2026.
 - Crime / Tema: Crimes contra a dignidade sexual
 - Resumo: Na importunação sexual (art. 215-A do CP), relato único da vítima, sem corroboração independente e com explicação alternativa plausível, não sustenta a condenação: a dúvida favorece o réu (CPP, art. 386, VII) e exigir prova consistente para afastar o relato inverte o ônus; restabelecida a sentença absolutória.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3359852.pdf
 
-## 66. ARE nº 1.627.975 / RS (STF)
+## 67. ARE nº 1.627.975 / RS (STF)
 - Decisão colegiada. Relator: Min. André Mendonça. Segunda Turma. Publicado em 25/11/2026.
 - Crime / Tema: Tráfico de drogas · Fundada suspeita
 - Resumo: Tráfico: prova contraditória e dúvida sobre a dinâmica da abordagem policial mantêm a absolvição (Súmula 279); ARE do MP desprovido.
@@ -104,26 +119,20 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 6. Recurso extraordinário ao qual se nega provimento.
   > (STF, ARE n. 1.627.975/RS, relator Ministro André Mendonça, Segunda Turma, julgado em 10/11/2026, DJe de 25/11/2026.)
 
-## 67. RE nº 1.566.507 / MG (STF)
+## 68. RE nº 1.566.507 / MG (STF)
 - Decisão monocrática. Relator: Min. André Mendonça. Segunda Turma. Publicado em 25/11/2026.
 - Crime / Tema: Porte de drogas para consumo pessoal · Dosimetria
 - Resumo: Condenação anterior pelo art. 28 da Lei de Drogas relativa à maconha não pode negativar os antecedentes, mesmo anterior ao Tema 506; RE parcialmente provido para a origem identificar a substância e, sendo maconha, refazer a dosimetria.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1566507.pdf
 
-## 68. HC nº 279.319 / PR (STF)
+## 69. HC nº 279.319 / PR (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 25/11/2026.
 - Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Direito ao silêncio
 - Resumo: Interrogatório policial em que o investigado só é informado do direito à assistência de advogado ao final é nulo (art. 5º, LXIII e LV, da CF); ordem concedida para desentranhá-lo e às provas derivadas, que o juízo de origem identificará (art. 157 do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-279319.pdf
 
-## 69. RHC nº 279.942 / MG (STF)
+## 70. RHC nº 279.942 / MG (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 25/11/2026.
 - Crime / Tema: ANPP
 - Resumo: O ANPP (art. 28-A do CPP) se aplica na Justiça Militar da União, apesar da Súmula 18 do STM; RHC da DPU provido para remeter os autos à Câmara de Coordenação e Revisão do MPM analisar a oferta, mantido o processo.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-279942.pdf
-
-## 70. RHC nº 279.561 / GO (STF)
-- Decisão monocrática. Relator: Min. Nunes Marques. Segunda Turma. Publicado em 25/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: Indulto (Decreto 12.338/2024): hediondez posterior ao fato não impede o benefício; o STJ deve julgar de novo.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-279561.pdf

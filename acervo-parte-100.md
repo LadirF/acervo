@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 100 de 104 (decisões 991 a 1000)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 923 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 924 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,7 +8,17 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 991. Súmula Vinculante nº 14 (STF)
+## 991. Súmula Vinculante nº 24 (STF)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula vinculante aprovada pelo Plenário em 02/12/2009. Publicado em 11/12/2009.
+- Crime / Tema: Crimes contra a ordem tributária · Justa causa
+- Resumo: Crime material contra a ordem tributária (art. 1º, I a IV, da Lei 8.137/1990) só se tipifica após o lançamento definitivo do tributo.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sv-24.pdf
+- Ementa oficial:
+  > Não se tipifica crime material contra a ordem tributária, previsto no art. 1º, incisos I a IV, da Lei 8.137/1990, antes do lançamento definitivo do tributo.
+  > (STF, Súmula Vinculante n. 24, Tribunal Pleno, aprovada em 2/12/2009, DJe de 11/12/2009.)
+
+## 992. Súmula Vinculante nº 14 (STF)
 - **Posição: FAVORÁVEL à defesa.**
 - Súmula vinculante aprovada pelo Plenário em 02/02/2009. Publicado em 09/02/2009.
 - Crime / Tema: Acesso da defesa às provas
@@ -18,7 +28,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > É direito do defensor, no interesse do representado, ter acesso amplo aos elementos de prova que, já documentados em procedimento investigatório realizado por órgão com competência de polícia judiciária, digam respeito ao exercício do direito de defesa.
   > (STF, Súmula Vinculante n. 14, Tribunal Pleno, aprovada em 2/2/2009, DJe de 9/2/2009.)
 
-## 992. Súmula Vinculante nº 11 (STF)
+## 993. Súmula Vinculante nº 11 (STF)
 - **Posição: FAVORÁVEL à defesa.**
 - Súmula vinculante aprovada pelo Plenário em 13/08/2008. Publicado em 22/08/2008.
 - Crime / Tema: Prisão e medidas cautelares · Nulidade processual
@@ -28,7 +38,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > Só é lícito o uso de algemas em casos de resistência e de fundado receio de fuga ou de perigo à integridade física própria ou alheia, por parte do preso ou de terceiros, justificada a excepcionalidade por escrito, sob pena de responsabilidade disciplinar, civil e penal do agente ou da autoridade e de nulidade da prisão ou do ato processual a que se refere, sem prejuízo da responsabilidade civil do Estado.
   > (STF, Súmula Vinculante n. 11, Tribunal Pleno, aprovada em 13/8/2008, DJe de 22/8/2008.)
 
-## 993. Súmula nº 347 (STJ)
+## 994. Súmula nº 347 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
 - Súmula aprovada pela Terceira Seção em 23/04/2008. Publicado em 29/04/2008.
 - Crime / Tema: Prisão e medidas cautelares
@@ -38,7 +48,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > O conhecimento de recurso de apelação do réu independe de sua prisão.
   > (Súmula n. 347, Terceira Seção, julgado em 23/4/2008, DJe de 29/4/2008.)
 
-## 994. Súmula nº 341 (STJ)
+## 995. Súmula nº 341 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
 - Súmula aprovada pela Terceira Seção em 27/06/2007. Publicado em 13/08/2007.
 - Crime / Tema: Execução penal
@@ -48,7 +58,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > A freqüência a curso de ensino formal é causa de remição de parte do tempo de execução de pena sob regime fechado ou semi-aberto.
   > (Súmula n. 341, Terceira Seção, julgado em 27/6/2007, DJ de 13/8/2007.)
 
-## 995. Súmula nº 342 (STJ)
+## 996. Súmula nº 342 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
 - Súmula aprovada pela Terceira Seção em 27/06/2007. Publicado em 13/08/2007.
 - Crime / Tema: Ato infracional (ECA)
@@ -58,7 +68,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > No procedimento para aplicação de medida sócio-educativa, é nula a desistência de outras provas em face da confissão do adolescente.
   > (Súmula n. 342, Terceira Seção, julgado em 27/6/2007, DJ de 13/8/2007.)
 
-## 996. Súmula nº 337 (STJ)
+## 997. Súmula nº 337 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
 - Súmula aprovada pela Terceira Seção em 09/05/2007. Publicado em 16/05/2007.
 - Crime / Tema: Suspensão condicional do processo
@@ -68,7 +78,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > É cabível a suspensão condicional do processo na desclassificação do crime e na procedência parcial da pretensão punitiva.
   > (Súmula n. 337, Terceira Seção, julgado em 9/5/2007, DJ de 16/5/2007.)
 
-## 997. Súmula nº 338 (STJ)
+## 998. Súmula nº 338 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
 - Súmula aprovada pela Terceira Seção em 09/05/2007. Publicado em 16/05/2007.
 - Crime / Tema: Ato infracional (ECA) · Prescrição
@@ -78,7 +88,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > A prescrição penal é aplicável nas medidas sócio-educativas.
   > (Súmula n. 338, Terceira Seção, julgado em 9/5/2007, DJ de 16/5/2007.)
 
-## 998. Inq nº 1.674 / PA (STF)
+## 999. Inq nº 1.674 / PA (STF)
 - Decisão colegiada. Relator: Min. Ilmar Galvão; redator do acórdão: Min. Sepúlveda Pertence. Plenário. Publicado em 01/08/2003.
 - Crime / Tema: Crimes contra a honra · Imunidade do advogado
 - Resumo: Pelo art. 7º, § 2º, do Estatuto da OAB, a imunidade profissional do advogado cobre injúria e difamação dirigidas ao juiz, desde que pertinentes à causa. Isso superou a jurisprudência do art. 142 do CP; a suspensão cautelar no STF só atingiu o desacato. A imunidade alcança a manifestação à imprensa do Advogado-Geral da União sobre despacho em causa contra a União. Queixa-crime extinta, por maioria.
@@ -91,7 +101,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. A imunidade profissional cobre, assim, manifestação pela imprensa do Advogado Geral da União, que teria utilizado expressão depreciativa a despacho judicial em causa contra ela movida.
   > (STF, Inq n. 1.674/PA, relator Ministro Ilmar Galvão, redator do acórdão Ministro Sepúlveda Pertence, Tribunal Pleno, julgado em 6/9/2001, DJ de 1/8/2003.)
 
-## 999. Súmula nº 273 (STJ)
+## 1000. Súmula nº 273 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
 - Súmula aprovada pela Terceira Seção em 11/09/2002. Publicado em 19/09/2002.
 - Crime / Tema: Nulidade processual
@@ -100,13 +110,3 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 - Ementa oficial:
   > Intimada a defesa da expedição da carta precatória, torna-se desnecessária intimação da data da audiência no juízo deprecado.
   > (Súmula n. 273, Terceira Seção, julgado em 11/9/2002, DJ de 19/9/2002.)
-
-## 1000. Súmula nº 265 (STJ)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 22/05/2002. Publicado em 29/05/2002.
-- Crime / Tema: Ato infracional (ECA)
-- Resumo: Regressão de medida socioeducativa exige a oitiva prévia do adolescente.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-265.pdf
-- Ementa oficial:
-  > É necessária a oitiva do menor infrator antes de decretar-se a regressão da medida sócio-educativa.
-  > (Súmula n. 265, Terceira Seção, julgado em 22/5/2002, DJ de 29/5/2002.)

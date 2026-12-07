@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 34 de 104 (decisões 331 a 340)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 923 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 924 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,43 +8,49 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 331. HC nº 1143173 / SP (STJ)
+## 331. HC nº 1145379 / SP (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: O período de recolhimento domiciliar noturno deve ser detraído da pena, com conversão das horas em dias, mesmo sem monitoramento eletrônico (Tema 1.155/STJ); ordem concedida liminarmente para retificar os cálculos.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145379.pdf
+
+## 332. HC nº 1143173 / SP (STJ)
 - Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Tráfico de drogas · Associação para o tráfico · Armas de fogo (Estatuto do Desarmamento) · Execução penal
 - Resumo: A jurisprudência do STJ admite, excepcionalmente, expedir a guia de execução definitiva antes do recolhimento ao cárcere quando a exigência for ônus excessivo ao sentenciado; ordem liminar determinou a guia para condenada que alega ser mãe de criança em amamentação, sem decidir a prisão domiciliar.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1143173.pdf
 
-## 332. HC nº 1145692 / SP (STJ)
+## 333. HC nº 1145692 / SP (STJ)
 - Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Receptação · Execução penal
 - Resumo: O art. 9º, XV, do Decreto 12.790/2025 dispensa a reparação do dano quando presumida a incapacidade econômica (art. 12, § 2º), sem exigir arrependimento, voluntariedade ou prova adicional; HC não conhecido, ordem de ofício restabeleceu o indulto.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145692.pdf
 
-## 333. AgRg no HC nº 1026386 / MG (STJ)
+## 334. AgRg no HC nº 1026386 / MG (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Execução penal
 - Resumo: A prática de novo crime durante o período de prova do livramento condicional não configura falta grave nem gera seus consectários (regramento próprio: arts. 86 a 88 do CP e 145 da LEP); em retratação, HC não conhecido e ordem de ofício afastou a falta grave.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1026386.pdf
 
-## 334. HC nº 1132395 / MG (STJ)
+## 335. HC nº 1132395 / MG (STJ)
 - Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Associação para o tráfico · Execução penal
 - Resumo: O art. 112, §§ 3º e 4º, da LEP não impede progressão especial por associação para o tráfico, unificação de penas ou regime fechado quando ausentes os impedimentos legais; ordem determinou nova análise.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1132395.pdf
 
-## 335. HC nº 1126090 / SP (STJ)
+## 336. HC nº 1126090 / SP (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Execução penal
 - Resumo: A Lei 14.843/2024, que tornou obrigatório o exame criminológico, não retroage a quem já cumpria pena por fatos anteriores, e faltas graves muito antigas, reincidência e gravidade abstrata não justificam o exame; HC não conhecido, ordem de ofício restabeleceu a progressão ao regime aberto.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1126090.pdf
 
-## 336. RHC nº 242948 / SE (STJ)
+## 337. RHC nº 242948 / SE (STJ)
 - Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Peculato · Lavagem de dinheiro · Execução penal
 - Resumo: Em situação excepcional, a jurisprudência do STJ admite expedir a guia de execução antes do recolhimento ao cárcere quando a exigência impede o acesso ao Juízo da execução, sem antecipar o mérito da prisão domiciliar humanitária; recurso provido, mantido o mandado de prisão.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-242948.pdf
 
-## 337. AgRg no REsp nº 2064836 / PA (STJ)
+## 338. AgRg no REsp nº 2064836 / PA (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 19/11/2026.
 - Crime / Tema: Roubo · Dosimetria
 - Resumo: Em recurso exclusivo da defesa, é vedado substituir fundamentos da pena-base por novas razões mais gravosas, ainda que o quantum não mude (art. 617 do CPP); pena-base reduzida.
@@ -60,20 +66,14 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 7. Agravo regimental parcialmente provido. Determinada a redução da pena dos agravantes para 3 anos, 6 meses e 20 dias de reclusão, em regime inicial aberto, e 9 dias-multa, fixados no mínimo legal de 1/30 do salário-mínimo vigente à época do delito, mantidos os demais termos da condenação.
   > (AgRg no REsp n. 2.064.836/PA, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 12/11/2026, DJEN de 19/11/2026.)
 
-## 338. AREsp nº 3338643 / SP (STJ)
+## 339. AREsp nº 3338643 / SP (STJ)
 - Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 19/11/2026.
 - Crime / Tema: Furto · Princípio da insignificância
 - Resumo: A reincidência não afasta, por si só, a insignificância em furto qualificado de produtos de limpeza de R$ 120,00 restituídos de imediato; recurso provido para absolver (art. 386, III, do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3338643.pdf
 
-## 339. AgRg no AREsp nº 3346194 / PA (STJ)
+## 340. AgRg no AREsp nº 3346194 / PA (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
 - Crime / Tema: Associação criminosa · Justa causa
 - Resumo: O crime do art. 288 do CP exige demonstração mínima de estabilidade e permanência do vínculo, que não decorre de pluralidade de agentes nem de episódio isolado; restabelecida a rejeição da denúncia só quanto à associação criminosa, com a ação seguindo pelo roubo.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3346194.pdf
-
-## 340. AREsp nº 3291314 / ES (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
-- Crime / Tema: Tráfico de drogas · Armas de fogo (Estatuto do Desarmamento) · Dosimetria · Tráfico privilegiado
-- Resumo: Reconhecida a majorante do art. 40, IV, da Lei 11.343/2006, a condenação autônoma pela mesma arma (art. 16, § 1º, I, da Lei 10.826/2003) é indevida (Tema 1.259/STJ), e o tráfico privilegiado sem elementos concretos vai à fração de 2/3; REsp não conhecido, ordem concedida de ofício e pena reduzida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3291314.pdf

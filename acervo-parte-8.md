@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 8 de 104 (decisões 71 a 80)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 923 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 924 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,49 +8,55 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 71. RHC nº 279.395 / SC (STF)
+## 71. RHC nº 279.561 / GO (STF)
+- Decisão monocrática. Relator: Min. Nunes Marques. Segunda Turma. Publicado em 25/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: Indulto (Decreto 12.338/2024): hediondez posterior ao fato não impede o benefício; o STJ deve julgar de novo.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-279561.pdf
+
+## 72. RHC nº 279.395 / SC (STF)
 - Decisão monocrática. Relator: Min. Nunes Marques. Segunda Turma. Publicado em 25/11/2026.
 - Crime / Tema: Furto · Princípio da insignificância
 - Resumo: Reincidência, por si só, não impede a insignificância: tentativa de furto de 4 desodorantes (R$ 60,00, restituídos), sem violência, é materialmente atípica; recurso provido e recorrente absolvido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-279395.pdf
 
-## 72. RHC nº 279.418 / PR (STF)
+## 73. RHC nº 279.418 / PR (STF)
 - Decisão monocrática. Relator: Min. Nunes Marques. Segunda Turma. Publicado em 25/11/2026.
 - Crime / Tema: Execução penal
 - Resumo: O Decreto 11.846/2023 admite nova comutação a quem já foi beneficiado por decreto anterior (arts. 3º e 4º lidos em conjunto); cassados os acórdãos do STJ e do TJPR e restabelecida a decisão da VEP.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-279418.pdf
 
-## 73. AgRg no HC nº 1099302 / SC (STJ)
+## 74. AgRg no HC nº 1099302 / SC (STJ)
 - Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Crimes contra a ordem tributária · Dosimetria
 - Resumo: Em tributo estadual, a majorante do grave dano à coletividade (art. 12, I, da Lei 8.137/1990) exige critério vigente da Fazenda local ou elemento concreto além do valor sonegado; majorante afastada em reconsideração, com pena de 3 anos e 4 meses, regime aberto e substituição por restritivas.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1099302.pdf
 
-## 74. RE nº 1.585.479 / SP (STF)
+## 75. RE nº 1.585.479 / SP (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
 - Resumo: Ingresso em domicílio sem fundadas razões e sem prova, pelo Estado, do consentimento: STF nega seguimento ao RE do MP e mantém a anulação das provas decretada pelo STJ (Tema 280); o processo volta à 1ª instância.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1585479.pdf
 
-## 75. RHC nº 279.762 / SP (STF)
+## 76. RHC nº 279.762 / SP (STF)
 - Decisão monocrática. Relator: Min. Alexandre de Moraes. Primeira Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Porte de drogas para consumo pessoal
 - Resumo: Apreensão de 2,04 g de maconha, sem petrechos de tráfico e com perícia do celular sem mensagens de mercancia, torna a conduta atípica à luz do Tema 506/STF: absolvição por tráfico (art. 386, III, do CPP), reformando o acórdão do STJ que não conhecera por reexame de prova.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-279762.pdf
 
-## 76. HC nº 279.312 / SC (STF)
+## 77. HC nº 279.312 / SC (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 24/11/2026.
 - Crime / Tema: Roubo
 - Resumo: Delação de corréu, sem elementos autônomos de corroboração, não pode fundamentar sozinha a condenação por roubo majorado; ordem concedida e paciente absolvido (art. 386, VII, do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-279312.pdf
 
-## 77. HC nº 279.922 / SP (STF)
+## 78. HC nº 279.922 / SP (STF)
 - Decisão monocrática. Relator: Min. Alexandre de Moraes. Primeira Turma. Publicado em 24/11/2026.
 - Crime / Tema: Furto · Prisão e medidas cautelares
 - Resumo: Preventiva em furto qualificado sem violência, de bem de pequeno valor (R$ 336,00) e restituído, é desproporcional: revogada, com autorização para cautelares do art. 319 do CPP.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-279922.pdf
 
-## 78. AREsp nº 3401819 / SP (STJ)
+## 79. AREsp nº 3401819 / SP (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Execução penal
 - Resumo: A mãe de criança de até 12 anos tem direito à prisão domiciliar mesmo em execução definitiva e regime fechado, com os cuidados maternos presumidos (arts. 117, III, da LEP e 318, V, do CPP), salvo situação excepcionalíssima; 50 kg de pasta-base, já valorados na dosimetria, não bastaram para afastá-la; recurso provido.
@@ -72,7 +78,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 9. Agravo conhecido para dar provimento ao recurso especial e conceder à agravante a prisão domiciliar.
   > (AREsp n. 3.401.819/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
 
-## 79. AREsp nº 3336024 / SP (STJ)
+## 80. AREsp nº 3336024 / SP (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Dosimetria
 - Resumo: Natureza e quantidade de pouco mais de 67 g de drogas (10,4 g de cocaína e crack) não justificam elevar a pena-base sem reprovabilidade acima da inerente ao tipo (art. 42 da Lei 11.343/2006); pena-base ao mínimo, mantido o regime fechado pela reincidência.
@@ -92,23 +98,3 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > IV. Dispositivo
   > 8. Agravo conhecido para dar provimento ao recurso especial.
   > (AREsp n. 3.336.024/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
-
-## 80. AREsp nº 3315972 / MG (STJ)
-- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
-- Resumo: Quantidade não expressiva (82,65 g de maconha e 0,25 g de cocaína), ainda que não ínfima, não extrapola o tipo e não autoriza elevar a pena-base pelo art. 42 da Lei 11.343/2006; pena-base ao mínimo, mantidos o regime aberto e a substituição.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3315972.pdf
-- Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. CONDENAÇÃO POR TRÁFICO PRIVILEGIADO. APREENSÃO DE 82G DE MACONHA E 0,25G DE COCAÍNA. PENA-BASE ELEVADA COM APOIO NO ART. 42 DA LEI N. 11.343/2006. VOLUME NÃO EXPRESSIVO DE ENTORPECENTES. EXASPERAÇÃO DESPROPORCIONAL. REVALORAÇÃO JURÍDICA DE PREMISSAS INCONTROVERSAS. REPRIMENDA INICIAL RECONDUZIDA AO MÍNIMO LEGAL. PROVIMENTO.
-  > I. Caso em exame
-  > 1. Agravo em recurso especial interposto pelo réu contra decisão que inadmitiu o recurso especial pela incidência da Súmula n. 83/STJ. O agravante foi condenado por tráfico privilegiado à pena de 1 (um) ano, 11 (onze) meses e 10 (dez) dias de reclusão, em regime aberto, substituída por restritivas de direitos, e 195 (cento e noventa e cinco) dias-multa. A pena-base foi elevada em razão da apreensão de 82,65g de maconha e 0,25g de cocaína. O Tribunal de origem manteve a exasperação, por maioria, e rejeitou os embargos infringentes.
-  > II. Questão em discussão
-  > 2. A questão em discussão consiste em saber se a apreensão de 82,65g de maconha e 0,25g de cocaína autoriza a exasperação da pena-base com fundamento no art. 42 da Lei n. 11.343/2006.
-  > III. Razões de decidir
-  > 3. A natureza e a quantidade da droga estão fixadas pelas instâncias ordinárias. Sua repercussão na pena-base é matéria de revaloração jurídica de fatos incontroversos, que não esbarra na Súmula n. 7/STJ.
-  > 4. No Tema n. 1.262/STJ, a Terceira Seção fixou que a majoração da pena-base é desproporcional quando a droga apreendida for de ínfima quantidade, independentemente de sua natureza. A tese não autoriza o aumento sempre que a quantidade não seja ínfima. A jurisprudência da Quinta Turma exige quantidade expressiva, que extrapole o tipo penal.
-  > 5. A quantidade apreendida não é expressiva. A porção de 0,25g de cocaína não confere gravidade concreta à conduta. O acórdão recorrido diverge da orientação desta Corte Superior, o que afasta a Súmula n. 83/STJ.
-  > 6. Pena-base fixada no mínimo legal. Mantida a redução de 2/3 pelo tráfico privilegiado, a pena fica redimensionada para 1 (um) ano e 8 (oito) meses de reclusão e 166 (cento e sessenta e seis) dias-multa. Mantidos o regime aberto e a substituição da pena.
-  > IV. Dispositivo
-  > 7. Agravo conhecido para dar provimento ao recurso especial.
-  > (AREsp n. 3.315.972/MG, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)

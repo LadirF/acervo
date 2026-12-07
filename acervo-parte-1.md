@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 1 de 104 (decisões 1 a 10)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 923 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 924 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,7 +8,23 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 1. AgRg no AREsp nº 2403487 / SP (STJ)
+## 1. REsp nº 1995908 / DF (STJ)
+- Decisão colegiada. Relator: Min. João Otávio de Noronha; redator do acórdão: Min. Sebastião Reis Júnior. Corte Especial. Publicado em 04/12/2026.
+- **Verificar antes de citar:** Processo cível (Tema 1.180/STJ): não usar como precedente em matéria penal; vale só pela tese da dupla intimação, com o prazo contado da intimação pelo portal eletrônico (art. 5º da Lei 11.419/2006).
+- Crime / Tema: Precedente vinculante (tema repetitivo ou repercussão geral)
+- Resumo: Havendo duplicidade de intimações do mesmo ato (publicação no DJe ou DJEN e intimação pelo portal eletrônico), o prazo processual conta da intimação pelo portal (art. 5º da Lei 11.419/2006); tese do Tema 1.180, fixada pela Corte Especial por maioria. Processo cível: não usar como precedente criminal; vale só pela tese da dupla intimação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-1995908.pdf
+- Ementa oficial:
+  > RECURSO ESPECIAL REPETITIVO. PROCESSUAL CIVIL. TEMA 1.180. PRAZOS PROCESSUAIS. DUPLICIDADE DE INTIMAÇÕES. INTIMAÇÃO PELO PORTAL ELETRÔNICO E PUBLICAÇÃO NO DIÁRIO DA JUSTIÇA ELETRÔNICO. TERMO INICIAL DA CONTAGEM. PREVALÊNCIA DA INTIMAÇÃO REALIZADA PELO PORTAL ELETRÔNICO. ART. 5º DA LEI N. 11.419/2006. NORMA ESPECIAL. PRESERVAÇÃO DA JURISPRUDÊNCIA CONSOLIDADA DA CORTE ESPECIAL. RESERVA LEGAL. SEGURANÇA JURÍDICA. RECURSO ESPECIAL PROVIDO.
+  > 1. A controvérsia submetida ao rito dos recursos repetitivos consiste em definir o termo inicial para a contagem dos prazos processuais quando houver duplicidade de comunicações válidas do mesmo ato, mediante intimação realizada por portal eletrônico e publicação no Diário da Justiça Eletrônico.
+  > 2. A Corte Especial, no julgamento do EAREsp n. 1.663.952/RJ, firmou orientação segundo a qual, havendo coexistência de comunicações válidas, deve prevalecer a intimação realizada pelo portal eletrônico prevista no art. 5º da Lei n. 11.419/2006, por se tratar de modalidade específica de comunicação processual. Tal entendimento consolidou-se posteriormente em todas as Turmas do Superior Tribunal de Justiça, formando jurisprudência estável, íntegra e coerente.
+  > 3. As Resoluções CNJ n. 455/2022 e 569/2024, bem como os atos administrativos expedidos pelo Conselho Nacional de Justiça para disciplinar a implementação do Diário da Justiça Eletrônico Nacional (DJEN) e do Domicílio Judicial Eletrônico, possuem natureza administrativa e operacional, destinada à uniformização tecnológica dos sistemas judiciais, não lhes sendo dado inovar em matéria submetida à reserva legal federal.
+  > 4. A definição do aperfeiçoamento dos atos processuais e do termo inicial da contagem dos prazos integra conteúdo de direito processual, matéria cuja disciplina está sujeita à competência legislativa privativa da União (art. 22, I, da Constituição Federal), não podendo ser modificada por ato normativo infralegal.
+  > 5. A preservação da orientação firmada no EAREsp n. 1.663.952/RJ não constitui obstáculo à política pública de unificação nacional dos sistemas eletrônicos promovida pelo CNJ, cujos efeitos administrativos permanecem íntegros. Com a progressiva integração dos sistemas, a tendência é o desaparecimento da própria situação de duplicidade de comunicações que ensejou a controvérsia, sem necessidade de alteração da interpretação conferida à legislação federal.
+  > 6. Recurso especial provido. Tese repetitiva firmada (Tema 1.180): O termo inicial de contagem dos prazos processuais, nas hipóteses de duplicidade de intimações – publicação no Diário de Justiça Eletrônico (DJe ou DJEN) e intimação pelo portal eletrônico –, é o previsto no art. 5º da Lei n. 11.419/2006 (intimação pelo portal eletrônico), norma de caráter específico, assegurando previsibilidade e segurança na contagem de prazos, preservadas, quanto ao mais, as diretrizes para realização dos atos de comunicação constantes da Resolução CNJ n. 455/2022.
+  > (REsp n. 1.995.908/DF, relator Ministro João Otávio de Noronha, redator do acórdão Ministro Sebastião Reis Júnior, Corte Especial, julgado em 4/11/2026, DJEN de 4/12/2026.)
+
+## 2. AgRg no AREsp nº 2403487 / SP (STJ)
 - Decisão colegiada. Relator: Min. Antonio Saldanha Palheiro; redator do acórdão: Min. Og Fernandes. Sexta Turma. Publicado em 04/12/2026.
 - Crime / Tema: Roubo · Nulidade processual
 - Resumo: Gravar e juntar aos autos a entrevista reservada entre réu e defensor (art. 185, § 5º, do CPP) viola o sigilo e a ampla defesa e gera nulidade insanável; processo anulado desde a audiência de instrução.
@@ -23,19 +39,19 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 6. Agravo regimental provido para conhecer do agravo e dar provimento ao recurso especial.
   > (AgRg no AREsp n. 2.403.487/SP, relator Ministro Antonio Saldanha Palheiro, redator do acórdão Ministro Og Fernandes, Sexta Turma, julgado em 4/8/2026, DJEN de 4/12/2026.)
 
-## 2. REsp nº 2225461 / MG (STJ)
+## 3. REsp nº 2225461 / MG (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 04/12/2026.
 - Crime / Tema: Tráfico de drogas · Associação para o tráfico · Tráfico privilegiado
 - Resumo: A guarda de droga por cerca de um mês na casa de adolescente, com a ciência dela, sem prova de vínculo estável e permanente, é mero concurso de agentes, não associação para o tráfico (art. 35 da Lei 11.343/2006); absolvição do art. 35 e tráfico privilegiado em 2/3, mantidos o tráfico e o regime semiaberto.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2225461.pdf
 
-## 3. ARE nº 1.636.155 / CE (STF)
+## 4. ARE nº 1.636.155 / CE (STF)
 - Decisão monocrática. Relator: Min. Flávio Dino. Primeira Turma. Publicado em 04/12/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri · Testemunho indireto
 - Resumo: Súmula 279 e ofensa reflexa à Constituição barram o ARE do MP contra acórdão que anulou o veredicto condenatório apoiado só em testemunhos por ouvir dizer e rumores da comunidade; mantido o novo júri.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1636155.pdf
 
-## 4. AgRg no RHC nº 239036 / SP (STJ)
+## 5. AgRg no RHC nº 239036 / SP (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 03/12/2026.
 - Crime / Tema: Lavagem de dinheiro · Quebra da cadeia de custódia · Prova digital · Acesso da defesa às provas
 - Resumo: Cabe ao Estado demonstrar a integridade da prova digital: havendo impugnação individualizada e mecanismos de verificação insuficientes, não se rejeita a quebra da cadeia de custódia por falta de prova de adulteração; acórdão cassado nesse capítulo para novo julgamento, com acesso da defesa ao material, sem trancamento nem revogação da prisão.
@@ -65,19 +81,19 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. A análise dos efeitos da exclusão de elementos digitais sobre provas derivadas deve observar, por analogia, o art. 157, §§ 1º e 2º, do CPP, e o art. 563 do CPP.
   > (AgRg no RHC n. 239.036/SP, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 17/11/2026, DJEN de 3/12/2026.)
 
-## 5. AREsp nº 3330020 / SP (STJ)
+## 6. AREsp nº 3330020 / SP (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 03/12/2026.
 - Crime / Tema: Roubo · Reconhecimento de pessoa · Revisão criminal
 - Resumo: Revisão criminal contra condenação apoiada em reconhecimento pessoal viciado (art. 226 do CPP) deve ser julgada de novo à luz do Tema 1.258/STJ, que não inovou e vale mesmo para condenação anterior transitada em julgado; acórdão da revisão anulado, sem absolvição.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3330020.pdf
 
-## 6. ARE nº 1.634.454 / GO (STF)
+## 7. ARE nº 1.634.454 / GO (STF)
 - Decisão monocrática. Relator: Min. Flávio Dino. Primeira Turma. Publicado em 03/12/2026.
 - Crime / Tema: Homicídio qualificado · Ocultação de cadáver · Crimes contra a administração da justiça · Pronúncia · Tribunal do Júri · Testemunho indireto
 - Resumo: Súmula 279 e ofensa reflexa impedem o ARE do MP contra acórdão que despronunciou o réu por insuficiência de indícios de autoria (testemunhos indiretos, perícia inconclusiva e confissão informal não confirmada); mantida a despronúncia.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1634454.pdf
 
-## 7. AgR no HC nº 277.414 / SP (STF)
+## 8. AgR no HC nº 277.414 / SP (STF)
 - Decisão colegiada. Relator: Min. Flávio Dino; redator do acórdão: Min. Cristiano Zanin. Primeira Turma. Publicado em 03/12/2026.
 - Crime / Tema: Estupro de vulnerável · Violência psicológica contra a mulher · Violência doméstica · Cabimento do HC
 - Resumo: A unirrecorribilidade recursal não se aplica ao HC impetrado junto com o REsp, e o REsp não é pressuposto do HC; por empate, concedida em parte a ordem para o STJ conhecer do HC 1.110.451/SP e, não havendo outro óbice, julgar o mérito.
@@ -95,20 +111,14 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Agravo regimental parcialmente provido.
   > (STF, AgR no HC n. 277.414/SP, relator Ministro Flávio Dino, redator do acórdão Ministro Cristiano Zanin, Primeira Turma, julgado em 19/10/2026, DJe de 3/12/2026.)
 
-## 8. HC nº 280.735 / MG (STF)
+## 9. HC nº 280.735 / MG (STF)
 - Decisão monocrática. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 03/12/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria · Ato infracional (ECA)
 - Resumo: Atos infracionais anteriores, como fundamento único, não afastam o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006); nova dosimetria com a minorante.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-280735.pdf
 
-## 9. HC nº 280.734 / MG (STF)
+## 10. HC nº 280.734 / MG (STF)
 - Decisão monocrática. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 03/12/2026.
 - Crime / Tema: Furto · Dosimetria
 - Resumo: Afastada a insignificância pela reiteração em crimes patrimoniais, a reincidência em furto simples de pequeno valor não justifica o regime fechado nem impede a substituição da pena; HC denegado, concedido de ofício para regime aberto e restritivas de direitos.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-280734.pdf
-
-## 10. REsp nº 2265943 / CE (STJ)
-- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 02/12/2026.
-- Crime / Tema: Tráfico de drogas · Associação para o tráfico
-- Resumo: Sem apreensão de droga nem laudo toxicológico, interceptações não provam a materialidade do tráfico (art. 33 da Lei 11.343/2006); absolvição, com extensão aos corréus (art. 580 do CPP), mantida a associação.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2265943.pdf
