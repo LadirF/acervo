@@ -25,7 +25,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 ## 1. REsp nº 1995908 / DF (STJ)
 - Decisão colegiada. Relator: Min. João Otávio de Noronha; redator do acórdão: Min. Sebastião Reis Júnior. Corte Especial. Publicado em 04/12/2026.
 - **Verificar antes de citar:** Processo cível (Tema 1.180/STJ): não usar como precedente em matéria penal; vale só pela tese da dupla intimação, com o prazo contado da intimação pelo portal eletrônico (art. 5º da Lei 11.419/2006).
-- Crime / Tema: Precedente vinculante (tema repetitivo ou repercussão geral)
+- Crime / Tema: Prazos processuais · Precedente vinculante (tema repetitivo ou repercussão geral)
 - Resumo: Havendo duplicidade de intimações do mesmo ato (publicação no DJe ou DJEN e intimação pelo portal eletrônico), o prazo processual conta da intimação pelo portal (art. 5º da Lei 11.419/2006); tese do Tema 1.180, fixada pela Corte Especial por maioria. Processo cível: não usar como precedente criminal; vale só pela tese da dupla intimação.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-1995908.pdf
 - Ementa oficial:
