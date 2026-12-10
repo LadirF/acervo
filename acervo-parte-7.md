@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 7 de 104 (decisões 61 a 70)
+# Acervo de Jurisprudência — Cury Advogados — parte 7 de 110 (decisões 61 a 70)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 924 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 979 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,131 +8,74 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 61. AgRg no HC nº 1096154 / SP (STJ)
-- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 25/11/2026.
-- Crime / Tema: Roubo · Reconhecimento de pessoa
-- Resumo: Mesmo regular o rito do art. 226 do CPP, o reconhecimento fotográfico seguido do pessoal, sem outra prova, não sustenta condenação por roubo (fragilidade epistêmica); absolvição estendida ao corréu (art. 580 do CPP).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1096154.pdf
-- Ementa oficial:
-  > AGRAVO REGIMENTAL NO HABEAS CORPUS. ROUBO MAJORADO. AUTORIA DELITIVA. RECONHECIMENTO FOTOGRÁFICO SEGUIDO DO PESSOAL. AUSÊNCIA DE PROVAS COMPLEMENTARES. FRAGILIDADE DO DECRETO CONDENATÓRIO. ABSOLVIÇÃO COM EFEITOS EXTENSIVOS AO CORRÉU. ART. 580 DO CPP. AGRAVO REGIMENTAL NÃO PROVIDO.
-  > 1. Conforme decidido por esta Sexta Turma por ocasião do HC n. 712.781/RJ (Rel. Ministro Rogerio Schietti), mesmo se realizado em conformidade com o modelo legal (art. 226 do CPP), o reconhecimento pessoal não tem força probante absoluta, de sorte que não pode induzir, por si só, à certeza da autoria delitiva, em razão de sua fragilidade epistêmica, decorrente da falibilidade da memória humana.
-  > 2. No caso, os denunciados teriam abordado as vítimas, que adentravam um automóvel depois de realizarem saque de R$ 600,00 em agência bancária, ocasião na qual anunciaram o assalto e exibiram a arma de fogo. A. S. A. e R. S. S. foram mantidas em poder deles, no interior do veículo. Depois de subtraídos o carro e os demais bens, os agentes dirigiram-se a outro município, mas, antes, durante o trajeto, abandonaram os ofendidos às margens da rodovia.
-  > 3. Ainda que se admita a regularidade do reconhecimento fotográfico e do posterior reconhecimento pessoal, os únicos elementos de convicção da autoria delitiva mencionados na sentença e no acórdão são os depoimentos das vítimas, amparados pelos referidos atos de identificação. A acusação não se desincumbiu do ônus de produzir material probatório seguro que vinculasse os denunciados aos fatos, o que não fez, quadro que enseja a absolvição.
-  > 4. Apesar de haver sido observado o rito legal no reconhecimento, não foi apontado nenhum outro elemento concreto que pudesse corroborar tal prova, a qual, por si só, não é suficiente para um decreto condenatório, em razão de sua fragilidade epistêmica.
-  > 5. Nos termos do art. 580 do CPP, "no caso de concurso de agentes, a decisão do recurso interposto por um dos réus, se fundado em motivos que não sejam de caráter exclusivamente pessoal, aproveitará aos outros". Na hipótese em análise, verifica-se identidade fático-processual entre os corréus, pois foram condenados apenas com base em atos de reconhecimento, motivo pelo qual se impõe a extensão dos efeitos da presente decisão ao réu que não figura como paciente do habeas corpus.
-  > 6. Agravo regimental não provido.
-  > (AgRg no HC n. 1.096.154/SP, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 17/11/2026, DJEN de 25/11/2026.)
+## 61. AREsp nº 3330020 / SP (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 03/12/2026.
+- Crime / Tema: Roubo · Reconhecimento de pessoa · Revisão criminal
+- Resumo: Revisão criminal contra condenação apoiada em reconhecimento pessoal viciado (art. 226 do CPP) deve ser julgada de novo à luz do Tema 1.258/STJ, que não inovou e vale mesmo para condenação anterior transitada em julgado; acórdão da revisão anulado, sem absolvição.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3330020.pdf
 
-## 62. AgRg no RHC nº 228940 / AM (STJ)
-- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 25/11/2026.
-- Crime / Tema: Estupro de vulnerável · Prisão e medidas cautelares
-- Resumo: Preventiva fundada só na gravidade do crime, na vítima criança e no padrasto não basta; o tribunal não pode completar a motivação deficiente em recurso, e a proteção integral da criança não dispensa fundamentação concreta; agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-228940.pdf
-- Ementa oficial:
-  > AGRAVO REGIMENTAL NO RECURSO EM HABEAS CORPUS. ESTUPRO DE VULNERÁVEL. PRISÃO PREVENTIVA. FUNDAMENTAÇÃO CONCRETA. AUSÊNCIA. COMPLEMENTAÇÃO DE MOTIVAÇÃO DEFICIENTE EM ÂMBITO RECURSAL. INADMISSIBILIDADE. PRINCÍPIO DA PROTEÇÃO INTEGRAL À CRIANÇA E AO ADOLESCENTE. INAPLICABILIDADE PARA AFASTAR EXIGÊNCIA DE FUNDAMENTAÇÃO CONCRETA. AGRAVO REGIMENTAL NÃO PROVIDO.
-  > 1. A prisão preventiva é compatível com a presunção de não culpabilidade do acusado desde que não assuma natureza de antecipação da pena e não decorra, automaticamente, do caráter abstrato do crime ou do ato processual praticado (art. 313, § 2º, CPP). Além disso, a decisão judicial deve apoiar-se em motivos e fundamentos concretos, relativos a fatos novos ou contemporâneos, dos quais se possa extrair o perigo que a liberdade plena do investigado ou réu representa para os meios ou os fins do processo penal (arts. 312 e 315 do CPP).
-  > 2. A mera referência à gravidade abstrata do crime, ainda que se trate de infração de elevada reprovabilidade social, não é suficiente para fundamentar a prisão preventiva. Nesse sentido: "A prisão preventiva somente se justifica quando evidenciada, de forma concreta, a presença dos fundamentos que autorizam a custódia cautelar, nos termos do art. 312 do Código de Processo Penal" (AgRg no HC n. 823.916/PE, Rel. Ministro Rogerio Schietti Cruz, Sexta Turma, DJe 18/4/2024).
-  > 3. No caso concreto, as decisões das instâncias ordinárias se limitaram a destacar: a) a gravidade do crime; b) a condição de criança da vítima e de padrasto do investigado; d) a necessidade de acautelar o meio social. Tais elementos, em tese, não são desprezíveis. O problema consiste em que não foram desdobrados em dados concretos que explicassem, por exemplo: se há risco de reiteração delitiva em razão de comportamento anterior do investigado; se houve atos de intimidação à vítima ou aos seus familiares; se o réu demonstrou intenção de obstruir a investigação; ou se há algum elemento indicativo de que as medidas cautelares alternativas seriam ineficazes.
-  > 4. O simples fato de o crime haver sido praticado contra criança no ambiente doméstico, circunstâncias que já integram o próprio tipo penal do art. 217-A do CP e sua causa de aumento, não é, por si só, suficiente para demonstrar que o investigado, em liberdade, com restrições cautelares, representaria risco efetivo e não neutralizável à vítima ou ao meio social. Raciocínio diverso implicaria, na prática, a prisão preventiva obrigatória de todos os investigados por estupro de vulnerável, o que é vedado pelo § 2º do art. 313 do CPP. A validade da segregação cautelar deve ser aferida a partir da fundamentação que a sustenta, e não por elementos extrínsecos à decisão judicial.
-  > 5. Não se pode complementar, em instância superior, a motivação deficiente da decisão que decretou ou manteve a prisão preventiva. No tocante ao princípio da proteção integral à criança e ao adolescente, é preciso sublinhar que ele não derroga as garantias processuais constitucionais, entre as quais se inclui a vedação à prisão automática ou de natureza punitiva. A proteção da vítima vulnerável é valor que deve orientar a interpretação das normas cautelares, mas não pode servir para contornar a exigência de fundamentação concreta que a Constituição e o CPP impõem.
-  > 6. Agravo regimental não provido.
-  > (AgRg no RHC n. 228.940/AM, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 17/11/2026, DJEN de 25/11/2026.)
+## 62. ARE nº 1.634.454 / GO (STF)
+- Decisão monocrática. Relator: Min. Flávio Dino. Primeira Turma. Publicado em 03/12/2026.
+- Crime / Tema: Homicídio qualificado · Ocultação de cadáver · Crimes contra a administração da justiça · Pronúncia · Tribunal do Júri · Testemunho indireto
+- Resumo: Súmula 279 e ofensa reflexa impedem o ARE do MP contra acórdão que despronunciou o réu por insuficiência de indícios de autoria (testemunhos indiretos, perícia inconclusiva e confissão informal não confirmada); mantida a despronúncia.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1634454.pdf
 
-## 63. AgRg no HC nº 1060621 / SP (STJ)
-- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 25/11/2026.
-- Crime / Tema: Tráfico de drogas · Furto · Execução penal
-- Resumo: Execução: prisão domiciliar humanitária para mãe de recém-nascido acolhido, sem rede de apoio, em crimes sem violência (intranscendência da pena).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1060621.pdf
+## 63. AgR no HC nº 277.414 / SP (STF)
+- Decisão colegiada. Relator: Min. Flávio Dino; redator do acórdão: Min. Cristiano Zanin. Primeira Turma. Publicado em 03/12/2026.
+- Crime / Tema: Estupro de vulnerável · Violência psicológica contra a mulher · Violência doméstica · Cabimento do HC
+- Resumo: A unirrecorribilidade recursal não se aplica ao HC impetrado junto com o REsp, e o REsp não é pressuposto do HC; por empate, concedida em parte a ordem para o STJ conhecer do HC 1.110.451/SP e, não havendo outro óbice, julgar o mérito.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-277414.pdf
 - Ementa oficial:
-  > AGRAVO REGIMENTAL EM HABEAS CORPUS. TRÁFICO DE DROGAS. FURTO QUALIFICADO. EXECUÇÃO PENAL. PRISÃO DOMICILIAR. MÃE DE RECÉM-NASCIDO EM ACOLHIMENTO INSTITUCIONAL. AUSÊNCIA TOTAL DE REDE DE APOIO FAMILIAR DOCUMENTADA POR PROVA TÉCNICA. CRIMES SEM VIOLÊNCIA OU GRAVE AMEAÇA À PESSOA NEM PRATICADOS CONTRA OS DESCENDENTES. IMPRESCINDIBILIDADE DA PRESENÇA MATERNA CONCRETAMENTE DEMONSTRADA. EXCEPCIONALIDADE CONFIGURADA. PRINCÍPIO DA INTRANSCENDÊNCIA DA PENA. DIREITO CONSTITUCIONAL À CONVIVÊNCIA FAMILIAR. AGRAVO REGIMENTAL NÃO PROVIDO.
-  > 1. Durante a execução penal, a prisão domiciliar humanitária configura exceção, pois não mais prepondera o princípio da presunção de inocência nem o da excepcionalidade da prisão preventiva. Como instituto de índole excepcional, destina-se principalmente àquelas situações em que se evidencia o abandono de pessoas vulneráveis a quem sejam imprescindíveis os cuidados da apenada; a mera alegação da maternidade não é suficiente para requerer a aplicação do art. 117 da Lei de Execução Penal. A análise do conflito entre interesses contrapostos deve ser realizada conforme as circunstâncias concretas de cada caso.
-  > 2. Embora o art. 117 da Lei de Execução Penal restrinja a prisão domiciliar às pessoas que cumprem pena no regime aberto, a Terceira Seção deste Superior Tribunal superou a interpretação literal do dispositivo e passou a admitir a concessão do benefício, excepcionalmente, também a quem esteja em cumprimento de pena no regime fechado ou semiaberto, quando verificado, em juízo de ponderação dos interesses em conflito, que tal medida seja proporcional, adequada e necessária no caso concreto e que a presença da mãe seja indispensável para os cuidados da criança, salvo se a periculosidade e as condições pessoais da reeducanda indicarem que a medida não atende aos melhores interesses da criança (RHC n. 145.931/MG, relator Ministro Sebastião Reis Júnior, 3ª S., DJe de 16/3/2022).
-  > 3. No caso concreto, a reeducanda foi condenada a 10 anos e 3 meses de reclusão pela prática dos crimes de tráfico de drogas e furto qualificado, delitos que não envolvem violência ou grave ameaça à pessoa nem foram praticados contra os descendentes. O Plano Individual de Atendimento do SAICA Municipal de Ribeirão Preto documenta o esgotamento de todas as alternativas familiares e sociais de cuidado do recém-nascido: o pai biológico, indisponível, mudou de cidade sem ter realizado sequer uma visita ao filho; a avó materna é fisicamente incapaz de assumir novos cuidados, por razões de saúde graves e permanentes, e já detém a responsabilidade exclusiva sobre três outros netos; a tia materna, pela sobrecarga de trabalho e responsabilidades financeiras, declarou a impossibilidade; e a terceira pessoa indicada pelo genitor declinou expressamente da guarda. Nenhum familiar realizou visita à criança desde o acolhimento, e o relatório técnico registra a ausência de vínculo afetivo estabelecido entre o recém-nascido e os membros da família.
-  > 4. A ponderação entre o direito à segurança pública e os princípios constitucionais da proteção integral da criança e da intranscendência da pena pende, na hipótese concreta, em favor da concessão do benefício. A privação de liberdade da genitora produz efeito direto sobre a criança de meses de vida mantida em acolhimento institucional sem nenhuma perspectiva de cuidado familiar. A concessão da prisão domiciliar não implica a imediata restituição da guarda da criança à paciente, cuja reintegração familiar é objeto de processo judicial autônomo perante a Vara da Infância e Juventude competente; o que se decide é exclusivamente a modalidade de cumprimento da pena privativa de liberdade. O juízo da execução penal poderá, ao implementar a medida, fixar as condições que reputar necessárias (inclusive, se for o caso, a exigência de adesão a tratamento de saúde), a fim de que o eventual retorno ao convívio familiar ocorra em condições seguras e supervisionadas.
-  > 5. Agravo regimental não provido.
-  > (AgRg no HC n. 1.060.621/SP, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 20/10/2026, DJEN de 25/11/2026.)
-
-## 64. EDcl no RMS nº 76838 / RS (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 25/11/2026.
-- Crime / Tema: Homicídio qualificado · Tribunal do Júri
-- Resumo: O juiz criminal não pode multar advogado por dar causa ao adiamento da sessão do Júri: a Lei 14.752/2023 tirou a multa do art. 265 do CPP e o art. 77, § 6º, do CPC exclui os advogados; eventual abuso é comunicado à OAB; embargos do MP rejeitados.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rms-76838.pdf
-- Ementa oficial:
-  > EMBARGOS DE DECLARAÇÃO EM RECURSO EM MANDADO DE SEGURANÇA. HOMICÍDIO QUALIFICADO. MULTA POR DAR CAUSA AO ADIAMENTO DA SESSÃO DO TRIBUNAL DO JÚRI. CONCLUSÃO BASEADA EM PRESUNÇÃO. AUSÊNCIA DE PREVISÃO LEGAL PARA A APLICAÇÃO DA MULTA CIVIL A PROCESSOS CRIMINAIS. PUNIÇÃO CONFORME O ESTATUTO DA OAB. LEI N. 14.752/2023. PROVIMENTO DO RMS PARA AFASTAR A MULTA APLICADA. INSURGÊNCIA DO MINISTÉRIO PÚBLICO ESTADUAL. ALEGAÇÃO DE OMISSÕES. PRETENSÃO DE MODIFICAR A CONCLUSÃO ADOTADA. INADMISSIBILIDADE. OBRIGAÇÃO DE O MAGISTRADO SE MANIFESTAR SOBRE TODAS AS ALEGAÇÕES DO EMBARGANTE. AUSÊNCIA. REJEIÇÃO QUE SE IMPÕE.
-  > 1. Embargos de declaração opostos ao acórdão por meio do qual a Sexta Turma deu provimento ao recurso ordinário para cassar a multa por ato atentatório à dignidade da Justiça, decorrente do adiamento da sessão do Júri.
-  > 2. Inviável o acolhimento dos embargos, quando evidenciada a exclusiva intenção do embargante em modificar a conclusão do julgado.
-  > 3. Acórdão claro ao sustentar que além de a conduta da defesa, supostamente direcionada a adiar o julgamento pelo Tribunal do Júri, decorrer de presunção, com o advento da Lei n. 14.752/2023, que alterou a redação do art. 265 do Código de Processo Penal, falta competência direta do juiz criminal para aplicar sanções pecuniárias a advogados, devendo eventual abuso de direito ser comunicado o fato à Ordem dos Advogados do Brasil (OAB) para apuração ética e disciplinar.
-  > 4. O julgador não está obrigado a se pronunciar sobre todos os pontos suscitados, podendo se limitar àqueles considerados suficientes para fundamentar sua decisão. Precedente.
-  > 5. Embargos de declaração rejeitados.
-  > (EDcl no RMS n. 76.838/RS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 19/11/2026, DJEN de 25/11/2026.)
-
-## 65. AgRg nos EDcl no HC nº 1063322 / SP (STJ)
-- Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 25/11/2026.
-- Crime / Tema: Homicídio qualificado · Prisão e medidas cautelares
-- Resumo: Não localização do réu para citação não equivale a fuga; a gravidade do fato, de quase onze anos antes e sem notícia de risco atual, não sustenta a preventiva (CPP, arts. 312 e 366); revogada, com possibilidade de cautelares do art. 319; agravo provido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1063322.pdf
-- Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL EM HABEAS CORPUS. PRISÃO PREVENTIVA. AUSÊNCIA DE PROVA DE FUGA. CONTEMPORANEIDADE E NECESSIDADE DE ELEMENTOS CONCRETOS. MEDIDAS CAUTELARES ALTERNATIVAS. AGRAVO REGIMENTAL PROVIDO. ORDEM CONCEDIDA.
-  > I. CASO EM ExAME
-  > 1. O recurso. Agravo regimental interposto contra decisão que, ao acolher parcialmente embargos de declaração sem efeitos infringentes, não conheceu do habeas corpus e manteve a prisão preventiva do Agravante.
-  > 2. Fato relevante. Inquérito policial instaurado em setembro de 2015 sob capitulação inicial de lesão corporal grave e porte de droga para consumo pessoal. Boletim de Ocorrência indica inexistência de prisão em flagrante e liberação do Agravante mediante assinatura de termo de compromisso. Prisão preventiva decretada em 08/06/2020 para garantia da ordem pública e assegurar a aplicação da lei penal, diante da não localização para citação. Denúncia oferecida em 02/12/2019. Cumprimento do mandado de prisão apenas em setembro de 2025.
-  > 3. As decisões anteriores. Tribunal de origem manteve a custódia preventiva sob os fundamentos de gravidade concreta do modus operandi e risco à aplicação da lei penal. Ministério Público Federal opinou pelo conhecimento e desprovimento do agravo regimental.
-  > II. QUESTÃO EM DISCUSSÃO
-  > 4. Há duas questões em discussão: (i) saber se a não localização do acusado pode ser equiparada à fuga deliberada apta a justificar a decretação ou manutenção da prisão preventiva para assegurar a aplicação da lei penal; e (ii) saber se a gravidade concreta e o modus operandi pretérito, considerados em contexto de longo lapso temporal sem notícia de reiteração delitiva, bastam para manter a custódia à luz da exigência de contemporaneidade e dos requisitos do art. 312 do CPP. III. RAzõES DE DECIDIR
-  > 5. A prisão preventiva é medida excepcional e requer fundamentação concreta e individualizada quanto aos requisitos do art. 312 do CPP, não se legitimando como antecipação de pena nem pela gravidade abstrata do delito.
-  > 6. A mera não localização do Agravante não autoriza concluir pela fuga deliberada nem legitima, por si só, a custódia preventiva; o comparecimento inicial à autoridade policial e a liberação mediante termo de compromisso infirmam a premissa de evasão.
-  > 7. A contemporaneidade da medida cautelar relaciona-se à persistência de risco atual; o expressivo lapso temporal desde os fatos, a demora no oferecimento da denúncia e a ausência de notícia de reiteração delitiva evidenciam insuficiência de elementos para manter a prisão pela garantia da ordem pública.
-  > 8. A previsão do art. 366 do CPP não autoriza a imposição automática de prisão preventiva em razão de citação editalícia; permanecem indispensáveis os requisitos do art. 312.
-  > 9. A revogação da prisão preventiva não impede a imposição, pelo Juízo processante, de medidas cautelares diversas da prisão, nos termos do art. 319 do CPP, nem obsta nova decretação se sobrevierem elementos concretos.
-  > IV. DISPOSITIVO E TESE
-  > 10. Resultado do Julgamento: Agravo regimental provido para conceder a ordem de habeas corpus e revogar a prisão preventiva, salvo se por outro motivo estiver preso, facultada ao Juízo de origem a imposição de medidas cautelares diversas da prisão, mediante decisão fundamentada.
-  > Tese de julgamento:
-  > 1. A prisão preventiva exige demonstração concreta dos requisitos do art. 312 do CPP, não se legitimando pela gravidade abstrata do delito ou pelo modus operandi pretérito isolado.
-  > 2. A mera ausência de localização do acusado não se equipara à fuga deliberada e não autoriza, por si só, a decretação ou manutenção da custódia cautelar.
-  > 3. A contemporaneidade da prisão preventiva requer a persistência de risco atual à ordem pública ou à aplicação da lei penal, sendo insuficiente o lapso temporal desacompanhado de elementos atuais.
-  > 4. A citação por edital prevista no art. 366 do CPP não enseja automática prisão preventiva, impondo-se a observância dos requisitos do art. 312.
-  > 5. Revogada a prisão preventiva, o Juízo processante deve avaliar a adequação de medidas cautelares alternativas do art. 319 do CPP, podendo decretar nova custódia se sobrevierem elementos concretos.
-  > (AgRg nos EDcl no HC n. 1.063.322/SP, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 17/11/2026, DJEN de 25/11/2026.)
-
-## 66. AgRg no AREsp nº 3359852 / SP (STJ)
-- Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 25/11/2026.
-- Crime / Tema: Crimes contra a dignidade sexual
-- Resumo: Na importunação sexual (art. 215-A do CP), relato único da vítima, sem corroboração independente e com explicação alternativa plausível, não sustenta a condenação: a dúvida favorece o réu (CPP, art. 386, VII) e exigir prova consistente para afastar o relato inverte o ônus; restabelecida a sentença absolutória.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3359852.pdf
-
-## 67. ARE nº 1.627.975 / RS (STF)
-- Decisão colegiada. Relator: Min. André Mendonça. Segunda Turma. Publicado em 25/11/2026.
-- Crime / Tema: Tráfico de drogas · Fundada suspeita
-- Resumo: Tráfico: prova contraditória e dúvida sobre a dinâmica da abordagem policial mantêm a absolvição (Súmula 279); ARE do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1627975.pdf
-- Ementa oficial:
-  > DIREITO CONSTITUCIONAL E PROCESSUAL PENAL. RECURSO EXTRAORDINÁRIO. ABSOLVIÇÃO. CRIME DE TRÁFICO DE DROGAS. ABORDAGEM POLICIAL. PROVA CONTRADITÓRIA. DÚVIDAS SOBRE A DINÂMICA DA ABORDAGEM. REVOLVIMENTO PROBATÓRIO. RECURSO NÃO PROVIDO.
+  > AGRAVO REGIMENTAL. HABEAS CORPUS. INAPLICABILIDADE DO PRINCÍPIO DA UNIRRECORRIBILIDADE RECURSAL À AÇÃO CONSTITUCIONAL DO HABEAS CORPUS IMPETRADO EM CONCOMITÂNCIA COM RECURSO ESPECIAL NO SUPERIOR TRIBUNAL DE JUSTIÇA. AGRAVO PARCIALMENTE PROVIDO.
   > I. CASO EM EXAME
-  > 1. Trata-se de recurso extraordinário com agravo interposto pelo Ministério Público do Estado do Rio grande do Sul contra acórdão do TJRS pelo qual se manteve a absolvição do recorrido, acusado da prática de tráfico de drogas, nos termos do art. 33, “caput”, da Lei nº 11.343, de 2006. No recurso, o MPRS alega que a abordagem policial que culminou na localização das drogas foi legal e afirma que a absolvição infringiu o art. 5º, inc. X, da Constituição.
-  > II. QUESTÕES EM DISCUSSÃO
-  > 2. Verificar se estão presentes os óbices ao conhecimento e eventual provimento do recurso e se, de fato, no acórdão recorrido foram violados frontalmente os dispositivos constitucionais invocados.
+  > 1. Paciente “[...] condenado às penas de 30 anos, 10 meses e 15 dias de reclusão em regime inicial fechado e de pagamento de 17 dias-multa, como incurso nas sanções dos arts. 217-A, caput, c/c os arts. 226, II, e 71, e do art. 147-B, caput, c/c o art. 61, II, f, todos do Código Penal, na forma da Lei n. 11.340/2006”.
+  > II. QUESTÃO EM DISCUSSÃO
+  > 2. Pretende-se, subsidiariamente, a inaplicabilidade do princípio da unirrecorribilidade recursal ao habeas corpus impetrado em concomitância com recurso especial no Superior Tribunal de Justiça.
   > III. RAZÕES DE DECIDIR
-  > 3. No acórdão, apontou-se que, ao contrário do que constou da exordial acusatória, a prova colhida sob o crivo do contraditório redundou em dúvidas e incongruências quanto à dinâmica e às razões da abordagem policial, circunstâncias essas que, do que constou do acórdão, legitimamente atraíram o milenar adágio latino “in dubio pro reo”. Nem os policiais, pelo que constou do acórdão, souberam afirmar categoricamente como foi a ocorrência. Se contradisseram e, um deles, sequer se lembrava ao certo dos fatos. Assim, a solução aplicada está em consonância com a jurisprudência da Corte.
-  > 4. Não há que se confundir, por evidente, justa causa para a abordagem com prova suficiente para a condenação. Menos ainda, justa causa com certeza absoluta do crime, sob pena, inclusive, de praticamente se antecipar a questão do ônus probatório, de modo a restringi-la à cognição sumária do flagrante, subjugando-se todas as suas especificidades e a complexidade própria de cada caso. Trata-se de exigir, somente, fundadas razões a serem devidamente justificadas a posteriori, objetiva ou descritivamente e para além de mera ou vã suspeita.
-  > 5. A eventual desconstituição desse contorno exigiria o revolvimento do conjunto fático-probatório, vedado nesta via, nos termos do enunciado nº 279 da Súmula do STF.
+  > 3. A orientação jurisprudencial do Supremo Tribunal Federal, sob uma perspectiva garantista do processo penal, é firme no sentido de que “[a] aplicação da regra da unirrecorribilidade recursal não se aplica em caso de habeas corpus pela nobreza e peculiaridade constitucional dessa garantia fundamental”. (HC 228.330/SP, Rel. Min. Cármen Lúcia, decisão monocrática, DJe 25/5/2023, transitada em julgado em 31/5/2023).
+  > 4. Do mesmo modo, “[o] recurso especial não é pressuposto necessário ou critério para admissibilidade de habeas corpus” (HC 110.947/RS, Rel. Min. Cármen Lúcia, Primeira Turma, DJe 21/6/2012).
   > IV. DISPOSITIVO
-  > 6. Recurso extraordinário ao qual se nega provimento.
-  > (STF, ARE n. 1.627.975/RS, relator Ministro André Mendonça, Segunda Turma, julgado em 10/11/2026, DJe de 25/11/2026.)
+  > 5. Agravo regimental parcialmente provido.
+  > (STF, AgR no HC n. 277.414/SP, relator Ministro Flávio Dino, redator do acórdão Ministro Cristiano Zanin, Primeira Turma, julgado em 19/10/2026, DJe de 3/12/2026.)
 
-## 68. RE nº 1.566.507 / MG (STF)
-- Decisão monocrática. Relator: Min. André Mendonça. Segunda Turma. Publicado em 25/11/2026.
-- Crime / Tema: Porte de drogas para consumo pessoal · Dosimetria
-- Resumo: Condenação anterior pelo art. 28 da Lei de Drogas relativa à maconha não pode negativar os antecedentes, mesmo anterior ao Tema 506; RE parcialmente provido para a origem identificar a substância e, sendo maconha, refazer a dosimetria.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1566507.pdf
+## 64. HC nº 280.735 / MG (STF)
+- Decisão monocrática. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 03/12/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria · Ato infracional (ECA)
+- Resumo: Atos infracionais anteriores, como fundamento único, não afastam o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006); nova dosimetria com a minorante.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-280735.pdf
 
-## 69. HC nº 279.319 / PR (STF)
-- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 25/11/2026.
-- Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Direito ao silêncio
-- Resumo: Interrogatório policial em que o investigado só é informado do direito à assistência de advogado ao final é nulo (art. 5º, LXIII e LV, da CF); ordem concedida para desentranhá-lo e às provas derivadas, que o juízo de origem identificará (art. 157 do CPP).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-279319.pdf
+## 65. HC nº 280.734 / MG (STF)
+- Decisão monocrática. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 03/12/2026.
+- Crime / Tema: Furto · Dosimetria
+- Resumo: Afastada a insignificância pela reiteração em crimes patrimoniais, a reincidência em furto simples de pequeno valor não justifica o regime fechado nem impede a substituição da pena; HC denegado, concedido de ofício para regime aberto e restritivas de direitos.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-280734.pdf
 
-## 70. RHC nº 279.942 / MG (STF)
-- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 25/11/2026.
-- Crime / Tema: ANPP
-- Resumo: O ANPP (art. 28-A do CPP) se aplica na Justiça Militar da União, apesar da Súmula 18 do STM; RHC da DPU provido para remeter os autos à Câmara de Coordenação e Revisão do MPM analisar a oferta, mantido o processo.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-279942.pdf
+## 66. REsp nº 2265943 / CE (STJ)
+- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 02/12/2026.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico
+- Resumo: Sem apreensão de droga nem laudo toxicológico, interceptações não provam a materialidade do tráfico (art. 33 da Lei 11.343/2006); absolvição, com extensão aos corréus (art. 580 do CPP), mantida a associação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2265943.pdf
+
+## 67. REsp nº 2288352 / MT (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 02/12/2026.
+- Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Inviolabilidade de domicílio
+- Resumo: Cumprir mandado de prisão civil não autoriza busca domiciliar por outros ilícitos, e admissão verbal sem consentimento comprovado não legitima a entrada; provas ilícitas e absolvição da posse de arma (art. 12 da Lei 10.826/2003).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2288352.pdf
+
+## 68. AREsp nº 3283787 / PE (STJ)
+- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 02/12/2026.
+- Crime / Tema: Roubo · Reconhecimento de pessoa
+- Resumo: Reconhecimento viciado só ratificado em juízo continua contaminado (art. 226 do CPP; Tema 1.258/STJ), e a posse do celular de uma das vítimas, por si só, não prova a participação no roubo; absolvição restabelecida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3283787.pdf
+
+## 69. AREsp nº 3315758 / SP (STJ)
+- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 02/12/2026.
+- Crime / Tema: Crimes de falso · Reconhecimento de pessoa
+- Resumo: Reconhecimento fotográfico sem as cautelas do art. 226 do CPP e desmentido em juízo, confissão do corréu no ANPP sem contraditório (art. 155 do CPP) e laudos inconclusivos não sustentam a condenação; agravo não conhecido, mas HC de ofício restabelece a absolvição por falsidade ideológica.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3315758.pdf
+
+## 70. REsp nº 2289524 / MG (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 02/12/2026.
+- Crime / Tema: Armas de fogo (Estatuto do Desarmamento)
+- Resumo: A falta de apreensão da arma não é desaparecimento dos vestígios do disparo: sem exame de corpo de delito e sem demonstrar a impossibilidade da perícia (art. 167 do CPP), a prova testemunhal não prova a materialidade do art. 15 da Lei 10.826/2003; absolvição, mantidas as condenações por furto e ameaça.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2289524.pdf

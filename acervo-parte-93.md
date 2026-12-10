@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 93 de 104 (decisões 921 a 930)
+# Acervo de Jurisprudência — Cury Advogados — parte 93 de 110 (decisões 921 a 930)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 924 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 979 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,132 +8,105 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 921. RESE nº 1.0024.12.210216-3/001 (TJMG)
-- Decisão colegiada. Relator: Des. Nelson Missias de Morais. 2ª Câmara Criminal. Publicado em 28/08/2020.
-- Crime / Tema: Homicídio qualificado · Pronúncia · Testemunho indireto · Tribunal do Júri
-- Resumo: Pronúncia sustentada só em boatos e testemunho indireto não se mantém: 1º recorrente impronunciado. Para os outros dois, pronúncia mantida com indícios do inquérito, sem ofensa ao art. 155 do CPP, decotado o motivo fútil.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rese-1-0024-12-210216.pdf
+## 921. Súmula nº 676 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 11/12/2024. Publicado em 17/12/2024.
+- Crime / Tema: Prisão e medidas cautelares
+- Resumo: Após a Lei 13.964/2019, o juiz não pode decretar nem converter de ofício o flagrante em preventiva.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-676.pdf
 - Ementa oficial:
-  > RECURSOS EM SENTIDO ESTRITO. HOMICÍDIO QUALIFICADO. AUSÊNCIA DE INDÍCIOS MÍNIMOS ACERCA DA AUTORIA CRIMINOSA IMPUTADA AO PRIMEIRO RECORRENTE. PRONÚNCIA SUSTENTADA EXCLUSIVAMENTE EM BOATOS E TESTEMUNHAS DE OUVIR DIZER. MERAS ILAÇÕES. IMPRONÚNCIA. SEGUNDO RECURSO. MATERIALIDADE COMPROVADA. ELEMENTOS INDICIÁRIOS COLHIDOS EM FASE DE INQUÉRITO SUFICIENTES À MANUTENÇÃO DA DECISÃO. MERA ADMISSIBILIDADE DA ACUSAÇÃO QUE NÃO ENCERRA JUÍZO DE CONDENAÇÃO. QUALIFICADORA DO MOTIVO FÚTIL. INCOMPROVAÇÃO DO MÓVEL DA AÇÃO. DECOTE. RECURSO QUE DIFICULTOU A DEFESA DO OFENDIDO. DINÂMICA DO EVENTO A SUGERIR SUA OCORRÊNCIA. PRIMEIRO RECURSO PROVIDO E SEGUNDO RECURSO PROVIDO EM PARTE.
-  > - Nos procedimentos do Tribunal do Júri, conquanto se reserve aos jurados a apreciação dos elementos probatórios, é inadmissível manter-se uma decisão de pronúncia sustentada, exclusivamente, em testemunho indireto, ou seja, aquele "por ouvir dizer".
-  > - Simples probabilidades ou conjecturas não se mostram suficientes para uma decisão de pronúncia, sendo exigidos que os indícios estejam lastreados em um mínimo e idôneo suporte probatório.
-  > - Se os elementos produzidos em sede de inquérito e as declarações derivadas dos depoimentos das vítimas e testemunhas sob o crivo do contraditório não se mostram minimamente razoáveis, uma vez que vagos e imprecisos, impõe-se o decreto de impronúncia.
-  > - Presentes elementos indiciários relativamente aos outros acusados, decorrentes de depoimentos de testemunhas, secundados por outros documentos constantes dos autos, tudo a sugerir a autoria da execução, cabível a manutenção da submissão a julgamento popular sem que tal proceder possa ser interpretado como ofensa ao art. 155 do CPP.
-  > - Na primeira fase dos processos de competência do Tribunal do Júri o decote de qualquer qualificadora apenas é possível quando manifestamente improcedente, descabida ou sem qualquer apoio nos elementos indiciários contidos nos autos. Assim, ausente prova quanto ao móvel da ação, de rigor o decote da qualificadora do motivo fútil.
-  > - Havendo indícios que sugerem a ação perpetrada tenha sido executada mediante recurso que dificultou a defesa da vítima, o julgamento do recorrente pelos juízes naturais da causa quanto a referidas circunstâncias é medida de rigor.
-  > - Primeiro recurso provido e segundo recurso provido em parte.
-  > (TJMG, Recurso em Sentido Estrito n. 1.0024.12.210216-3/001, relator Desembargador Nelson Missias de Morais, 2ª Câmara Criminal, julgado em 20/8/2020, publicado em 28/8/2020.)
+  > Em razão da Lei n. 13.964/2019, não é mais possível ao juiz, de ofício, decretar ou converter prisão em flagrante em prisão preventiva.
+  > (Súmula n. 676, Terceira Seção, julgado em 11/12/2024, DJe de 17/12/2024.)
 
-## 922. REsp nº 1871856 / SE (STJ)
-- Decisão colegiada. Relator: Min. Nefi Cordeiro. Sexta Turma. Publicado em 30/06/2020.
-- Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
-- Resumo: No tráfico, a flagrância permanente não basta, por si só, para a busca domiciliar sem mandado. Denúncia anônima sem outros elementos, sem investigação prévia, não é justa causa. Provas nulas, assim como as derivadas; réu absolvido (art. 386, II, do CPP).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-1871856.pdf
+## 922. ApCrim nº 1.0000.24.303113-5/001 (TJMG)
+- Decisão colegiada. Relator: Des. Jaubert Carneiro Jaques. 6ª Câmara Criminal. Publicado em 23/10/2024.
+- Crime / Tema: Tráfico de drogas · Porte de drogas para consumo pessoal
+- Resumo: Sem prova da destinação comercial, desclassifica-se o tráfico para porte para consumo (art. 28 da Lei 11.343/2006). Pelo Tema 506/STF (RE 635.659), o porte de menos de 40 g de maconha para consumo é atípico: réu absolvido (6,59 g) e autos remetidos ao Juizado para as sanções administrativas.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-apcrim-1-0000-24-303113.pdf
 - Ementa oficial:
-  > RECURSO ESPECIAL. TRÁFICO DE DROGAS. BUSCA DOMICILIAR DESPROVIDA DE MANDADO JUDICIAL. ESTADO DE FLAGRÂNCIA. INEXISTÊNCIA DE INDÍCIOS DA PRÁTICA DELITIVA. DENÚNCIA ANÔNIMA. AUSÊNCIA DE INVESTIGAÇÕES PRÉVIAS E DE FUNDADAS RAZÕES. ILEGALIDADE. NULIDADE DA PROVA OBTIDA E DAQUELAS DELA DERIVADAS. ABSOLVIÇÃO DO AGENTE. RECURSO PROVIDO.
-  > 1. Nos crimes permanentes, tal como o tráfico de drogas, o estado de flagrância protrai-se no tempo, o que, todavia, não é suficiente, por si só, para justificar busca domiciliar desprovida de mandado judicial, exigindo-se a demonstração de indícios mínimos de que, naquele momento, dentro da residência, ocorra situação de flagrante delito.
-  > 2. A denúncia anônima, desacompanhada de outros elementos indicativos da ocorrência de crime, não legitima o ingresso de policiais no domicílio indicado, inexistindo, nessas situações, justa causa para a medida.
-  > 3. A prova obtida com violação à norma constitucional é imprestável a legitimar os atos dela derivados.
-  > 4. Recurso especial provido para reconhecer a ilicitude das provas obtidas por meio de violação de domicílio e dela derivadas, por conseguinte, absolver o recorrente, com fulcro no art. 386, II, do CPP.
-  > (REsp n. 1.871.856/SE, relator Ministro Nefi Cordeiro, Sexta Turma, julgado em 23/6/2020, DJe de 30/6/2020.)
+  > APELAÇÃO CRIMINAL - TRÁFICO DE DROGAS -- DESCLASSIFICAÇÃO PARA PORTE PARA USO PRÓPRIO - NECESSIDADE - DESTINAÇÃO MERCANTIL DO ENTORPECENTE NÃO DEMONSTRADA - QUANTIDADE INFERIOR A 40G - PRESUNÇÃO DE PORTE DE DROGAS PARA CONSUMO PRÓPRIO - ART. 28 DA LEI Nº 11.343/06 - INCONSTITUCIONALIDADE DECRETADA - DECISÃO DO SUPREMO TRIBUNAL FEDERAL NO RE Nº 635.659 - TEMA 506 - ATIPICIDADE DA CONDUTA RECONHECIDA - REMESSA AO JUIZADO ESPECIAL PARA APLICAÇÃO DAS SANÇÕES CABÍVEIS, NOS TERMOS DA DECISÃO PROFERIDA PELO STF NO JULGAMENTO DO RE Nº 635.659 - RECURSO DEFENSIVO PROVIDO.
+  > - Certa a posse, mas incerta a finalidade, não há como manter a condenação do recorrente pelo crime de tráfico de drogas.
+  > - É imprescindível para a configuração do crime de tráfico ilícito de entorpecentes prova da destinação comercial da substância, sendo necessária a desclassificação para o delito previsto no art. 28 da Lei 11.343/2006, quando não comprovado o dolo específico de mercancia.
+  > - Diante do julgamento do STF no RE nº 635.659, que, por maioria e nos termos do voto do Relator, apreciando o declarou a inconstitucionalidade, sem redução de texto, do art. 28 da Lei 11.343/2006, quando o usuário portar menos de 40g de maconha, de modo a afastar do referido dispositivo todo e qualquer efeito de natureza penal, deve ser reconhecida a atipicidade da conduta, com a consequente absolvição do apelante, devendo os autos serem remetidos ao Juizado Especial Criminal da comarca de origem, para aplicação das sanções administrativas cabíveis.
+  > (TJMG, Apelação Criminal n. 1.0000.24.303113-5/001, relator Desembargador Jaubert Carneiro Jaques, 6ª Câmara Criminal, julgado em 22/10/2024, publicado em 23/10/2024.)
 
-## 923. AgRg no HC nº 157.627 / PR (STF)
-- Decisão colegiada. Relator: Min. Edson Fachin; redator do acórdão: Min. Ricardo Lewandowski. Segunda Turma. Publicado em 17/03/2020.
-- Crime / Tema: Corrupção passiva · Lavagem de dinheiro · Colaboração premiada
-- Resumo: Memoriais dos réus colaboradores, com carga acusatória, devem preceder os dos delatados; prazo comum ofende o contraditório e a ampla defesa. Julgamento anulado a partir do fim da instrução. Precedente que originou a tese do HC nº 166.373.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-157627.pdf
+## 923. HC nº 902195 / RS (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 13/08/2024.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Quebra da cadeia de custódia · Prova digital · Pronúncia
+- Resumo: A cadeia de custódia vale também para fatos anteriores ao Pacote Anticrime, porque decorre do conceito de corpo de delito (art. 158 do CPP). A perícia não conseguiu acessar o celular da vítima, e a defesa não pode verificar a integridade nem o contexto das mensagens extraídas dele: essas provas são inadmissíveis e devem ser desentranhadas (art. 157 do CPP). A tese de ilicitude, mesmo levantada só na fase do art. 422, deve ser conhecida. Determinada nova decisão de pronúncia; preventiva mantida. Ordem concedida de ofício.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-902195.pdf
+
+## 924. Súmula nº 670 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 20/06/2024. Publicado em 24/06/2024.
+- Crime / Tema: Estupro de vulnerável · Ação penal
+- Resumo: Vulnerabilidade temporária da vítima: ação condicionada à representação para fatos na vigência da Lei 12.015/2009.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-670.pdf
 - Ementa oficial:
-  > AGRAVO REGIMENTAL EM HABEAS CORPUS. CONHECIMENTO. POSSIBILIDADE. APRESENTAÇÃO DE MEMORIAIS ESCRITOS POR RÉUS COLABORADORES E DELATADOS. PRAZO COMUM. INADMISSIBILIDADE. OFENSA ÀS REGRAS DO CONTRADITÓRIO E DA AMPLA DEFESA. NULIDADE. EXISTÊNCIA DE PREJUÍZO. EXEGESE IMEDIATA DOS DIREITOS FUNDAMENTAIS INDEPENDENTEMENTE DA NORMA INFRACONSTITUCIONAL. INTELIGÊNCIA DOS ARTS. 5º, LIV E LV, DA CONSTITUIÇÃO DA REPÚBLICA DE 1988, E 603, DO CPP. ORDEM CONCEDIDA.
-  > I – Possibilidade de impetração de habeas corpus nos casos em que, configurada flagrante ilegalidade do provimento jurisdicional, descortina-se premente o risco atual ou iminente à liberdade de locomoção, apta, pois, a gerar constrangimento ilegal. Precedentes desta Suprema Corte (HC 87.926/SP, Rel. Min. Cezar Peluso; HC 136.331, Rel. Min. Ricardo Lewandowski).
-  > II - Decisão de primeiro grau de jurisdição que indefere pedido para apresentação de memoriais escritos após o prazo dos réus colaboradores. Prejuízo demonstrado.
-  > III – Memoriais escritos de réus colaboradores, com nítida carga acusatória, deverão preceder aos dos réus delatados, sob pena de nulidade do julgamento. Exegese imediata dos preceitos fundamentais do contraditório e da ampla defesa (art. 5º, LV, da CF/88) que prescindem da previsão expressa de regras infraconstitucionais.
-  > IV – Agravo regimental provido, para conhecer e conceder a ordem.
-  > (STF, AgRg no HC n. 157.627/PR, relator Ministro Edson Fachin, redator do acórdão Ministro Ricardo Lewandowski, Segunda Turma, julgado em 27/8/2019, DJe de 17/3/2020.)
+  > Nos crimes sexuais cometidos contra a vítima em situação de vulnerabilidade temporária, em que ela recupera suas capacidades físicas e mentais e o pleno discernimento para decidir acerca da persecução penal de seu ofensor, a ação penal é pública condicionada à representação se o fato houver sido praticado na vigência da redação conferida ao art. 225 do Código Penal pela Lei n. 12.015, de 2009.
+  > (Súmula n. 670, Terceira Seção, julgado em 20/6/2024, DJe de 24/6/2024.)
 
-## 924. Súmula nº 639 (STJ)
+## 925. Súmula nº 669 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 27/11/2019. Publicado em 02/12/2019.
-- Crime / Tema: Execução penal
-- Resumo: Transferência ou permanência em presídio federal sem ouvir antes a defesa não fere o contraditório.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-639.pdf
+- Súmula aprovada pela Terceira Seção em 12/06/2024. Publicado em 17/06/2024.
+- Crime / Tema: Crimes do ECA
+- Resumo: Fornecer bebida alcoólica a criança ou adolescente, após a Lei 13.106/2015, é crime do art. 243 do ECA.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-669.pdf
 - Ementa oficial:
-  > Não fere o contraditório e o devido processo decisão que, sem ouvida prévia da defesa, determine transferência ou permanência de custodiado em estabelecimento penitenciário federal.
-  > (Súmula n. 639, Terceira Seção, julgado em 27/11/2019, DJe de 2/12/2019.)
+  > O fornecimento de bebida alcoólica a criança ou adolescente, após o advento da Lei n. 13.106, de 17 de março de 2015, configura o crime previsto no art. 243 do ECA.
+  > (Súmula n. 669, Terceira Seção, julgado em 12/6/2024, DJe de 17/6/2024.)
 
-## 925. AgRg no REsp nº 1838513 / RS (STJ)
-- Decisão colegiada. Relator: Min. Antonio Saldanha Palheiro. Sexta Turma. Publicado em 21/11/2019.
-- Crime / Tema: Homicídio qualificado · Pronúncia · Testemunho indireto · Tribunal do Júri
-- Resumo: Pronúncia não pode se basear exclusivamente em boatos e testemunho de ouvir dizer sem indicação da fonte. Agravo do MPF desprovido; despronúncia mantida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-1838513.pdf
+## 926. AgRg no HC nº 828054 / RN (STJ)
+- Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 29/04/2024.
+- Crime / Tema: Tráfico de drogas · Quebra da cadeia de custódia · Prova digital
+- Resumo: Extração de dados de celular sem metodologia que garanta a integridade (hash, software certificado; só prints de tela): a quebra da cadeia de custódia torna a prova digital inadmissível, e o ônus é do Estado. Ordem concedida de ofício.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-828054.pdf
+- Pedido de extensão: https://ladirf.github.io/acervo/pdfs/ext-hc-828054.pdf
 - Ementa oficial:
-  > AGRAVO REGIMENTAL NO RECURSO ESPECIAL. HOMICÍDIO QUALIFICADO. PRONÚNCIA FUNDAMENTADA EXCLUSIVAMENTE EM BOATOS E EM TESTEMUNHA DE "OUVIR DIZER". AGRAVO DESPROVIDO.
-  > 1. "Muito embora a análise aprofundada dos elementos probatórios seja feita somente pelo Tribunal Popular, não se pode admitir, em um Estado Democrático de Direito, a pronúncia baseada, exclusivamente, em testemunho indireto (por ouvir dizer) como prova idônea, de per si, para submeter alguém a julgamento pelo Tribunal Popular." (REsp n. 1674198/MG, relator Ministro ROGERIO SCHIETTI CRUZ, SEXTA TURMA, julgado em 5/12/2017, DJe 12/12/2017, grifei).
-  > 2. Agravo regimental desprovido.
-  > (AgRg no REsp n. 1.838.513/RS, relator Ministro Antonio Saldanha Palheiro, Sexta Turma, julgado em 19/11/2019, DJe de 21/11/2019.)
+  > PROCESSUAL PENAL. AGRAVO REGIMENTAL NO HABEAS CORPUS. TRÁFICO DE DROGAS. APREENSÃO DE CELULAR. EXTRAÇÃO DE DADOS. CAPTURA DE TELAS. QUEBRA DA CADEIA DE CUSTÓDIA. INADMISSIBILIDADE DA PROVA DIGITAL. AGRAVO REGIMENTAL PROVIDO.
+  > 1. O instituto da cadeia de custódia visa a garantir que o tratamento dos elementos probatórios, desde sua arrecadação até a análise pela autoridade judicial, seja idôneo e livre de qualquer interferência que possa macular a confiabilidade da prova.
+  > 2. Diante da volatilidade dos dados telemáticos e da maior suscetibilidade a alterações, imprescindível se faz a adoção de mecanismos que assegurem a preservação integral dos vestígios probatórios, de forma que seja possível a constatação de eventuais alterações, intencionais ou não, dos elementos inicialmente coletados, demonstrando-se a higidez do caminho percorrido pelo material.
+  > 3. A auditabilidade, a repetibilidade, a reprodutibilidade e a justificabilidade são quatro aspectos essenciais das evidências digitais, os quais buscam ser garantidos pela utilização de metodologias e procedimentos certificados, como, e.g., os recomendados pela ABNT.
+  > 4. A observação do princípio da mesmidade visa a assegurar a confiabilidade da prova, a fim de que seja possível se verificar a correspondência entre aquilo que foi colhido e o que resultou de todo o processo de extração da prova de seu substrato digital. Uma forma de se garantir a mesmidade dos elementos digitais é a utilização da técnica de algoritmo hash, a qual deve vir acompanhada da utilização de um software confiável, auditável e amplamente certificado, que possibilite o acesso, a interpretação e a extração dos dados do arquivo digital.
+  > 5. De relevo trazer à baila o entendimento majoritário desta Quinta Turma no sentido de que “é ônus do Estado comprovar a integridade e confiabilidade das fontes de prova por ele apresentadas. É incabível, aqui, simplesmente presumir a veracidade das alegações estatais, quando descumpridos os procedimentos referentes à cadeia de custódia" (AgRg no RHC n. 143.169/RJ, relator Ministro Messod Azulay Neto, relator para acórdão Ministro Ribeiro Dantas, Quinta Turma, DJe de 2/3/2023).
+  > 6. Neste caso, não houve a adoção de procedimentos que assegurassem a idoneidade e a integridade dos elementos obtidos pela extração dos dados do celular apreendido. Logo, evidentes o prejuízo causado pela quebra da cadeia de custódia e a imprestabilidade da prova digital.
+  > 7. Agravo regimental provido a fim de conceder a ordem de ofício para que sejam declaradas inadmissíveis as provas decorrentes da extração de dados do celular do corréu, bem como as delas decorrentes, devendo o Juízo singular avaliar a existência de demais elementos probatórios que sustentem a manutenção da condenação.
+  > (AgRg no HC n. 828.054/RN, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 23/4/2024, DJe de 29/4/2024.)
 
-## 926. ApCrim nº 1.0024.17.131538-5/001 (TJMG)
-- Decisão colegiada. Relator: Des. Pedro Vergara. 5ª Câmara Criminal. Publicado em 07/10/2019.
-- **Verificar antes de citar:** Esta decisão consta do acervo somente pela tese: policiais que apenas repetem o relato extrajudicial da vítima, não confirmado em juízo, não provam a grave ameaça do roubo. O acórdão é inconsistente quanto à extinção da punibilidade: o voto fala em cumprimento da pena e o dispositivo, em prescrição. Não a cite por esse ponto e confira o inteiro teor antes de usar.
-- Crime / Tema: Roubo · Furto · Testemunho indireto · Dosimetria
-- Resumo: Policiais que só repetem o relato da vítima na fase policial, não confirmado em juízo, não provam a grave ameaça: roubo desclassificado para furto. Pena reduzida; regime fechado mantido pela reincidência.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-apcrim-1-0024-17-131538.pdf
+## 927. Súmula nº 667 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 18/04/2024. Publicado em 22/04/2024.
+- Crime / Tema: Justa causa · Cabimento do HC · Suspensão condicional do processo
+- Resumo: Aceitar o sursis processual não prejudica o pedido de trancamento da ação penal.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-667.pdf
 - Ementa oficial:
-  > APELAÇÃO CRIMINAL - ROUBO - DESCLASSIFICAÇÃO PARA O DELITO DE FURTO - NECESSIDADE - GRAVE AMEAÇA E VIOLÊNCIA NÃO COMPROVAS EM JUÍZO - TESTEMUNHAS DE OUVIR DIZER - REDUÇÃO DA PENA - VIABILIDADE - REPRIMENDA FIXADA DE FORMA DESPROPORCIONAL - ALTERAÇÃO DO REGIME - INADMISSIBILIDADE - NECESSIDADE DE FIXAÇÃO DO REGIME FECHADO - APELANTE REINCIDENTE - ISENÇÃO DAS CUSTAS - PEDIDO PREJUDICADO - RECURSO PARCIALMENTE PROVIDO.
-  > 1. Necessária é a desclassificação da conduta para as sanções do artigo 155 do Código Penal eis que a grave ameaça ou a violência não foram comprovadas em juízo, havendo apenas testemunhas de ouvir dizer.
-  > 2. Reduz-se a pena corporal e de multa porquanto fixadas de forma desproporcional com as balizas judiciais do artigo 59 do Código Penal.
-  > 3. Mantém-se o regime fechado diante da pena e da reincidência do apelante.
-  > 4. Prejudicado se encontra o pedido de isenção das custas já que deferido pelo magistrado primevo.
-  > 05. Recurso parcialmente provido.
-  > (TJMG, Apelação Criminal n. 1.0024.17.131538-5/001, relator Desembargador Pedro Vergara, 5ª Câmara Criminal, julgado em 1/10/2019, publicado em 7/10/2019.)
+  > Eventual aceitação de proposta de suspensão condicional do processo não prejudica a análise do pedido de trancamento de ação penal.
+  > (Súmula n. 667, Terceira Seção, julgado em 18/4/2024, DJe de 22/4/2024.)
 
-## 927. Súmula nº 636 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 26/06/2019. Publicado em 27/06/2019.
-- Crime / Tema: Dosimetria
-- Resumo: A folha de antecedentes basta para provar maus antecedentes e reincidência.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-636.pdf
+## 928. Súmula nº 668 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 18/04/2024. Publicado em 22/04/2024.
+- Crime / Tema: Armas de fogo (Estatuto do Desarmamento)
+- Resumo: Porte ou posse de arma de uso permitido com numeração raspada não é crime hediondo.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-668.pdf
 - Ementa oficial:
-  > A folha de antecedentes criminais é documento suficiente a comprovar os maus antecedentes e a reincidência.
-  > (Súmula n. 636, Terceira Seção, julgado em 26/6/2019, DJe de 27/6/2019.)
+  > Não é hediondo o delito de porte ou posse de arma de fogo de uso permitido, ainda que com numeração, marca ou qualquer outro sinal de identificação raspado, suprimido ou adulterado.
+  > (Súmula n. 668, Terceira Seção, julgado em 18/4/2024, DJe de 22/4/2024.)
 
-## 928. HC nº 496533 / DF (STJ)
-- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 18/06/2019.
-- Crime / Tema: Organização criminosa · Corrupção passiva · Lavagem de dinheiro · Crimes contra o sistema financeiro e o mercado de capitais · Prisão e medidas cautelares
-- Resumo: Organização criminosa desmontada, diretoria do banco trocada e cinco meses de prisão: os riscos de reiteração seguem presentes, mas diminuídos, e as cautelares do art. 319 do CPP bastam no lugar da preventiva, mesmo para o apontado como líder do grupo. O voto ressalva que a contemporaneidade pode ser relativizada no pertencimento a organização criminosa, salvo evidência em contrário. Ordem concedida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-496533.pdf
+## 929. ApCrim nº 1500766-76.2020.8.26.0228 (TJSP)
+- Decisão colegiada. Relator: Des. Leme Garcia. 16ª Câmara de Direito Criminal. Publicado em 16/04/2024.
+- Crime / Tema: Tráfico de drogas
+- Resumo: Nenhuma droga foi encontrada com o réu nem houve venda presenciada; as drogas foram apreendidas em via pública e uma testemunha presencial confirmou a versão dele. Na dúvida sobre a autoria, mantida a absolvição (in dubio pro reo).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-apcrim-1500766-76-2020.pdf
 - Ementa oficial:
-  > HABEAS CORPUS. ORGANIZAÇÃO CRIMINOSA. CORRUPÇÃO PASSIVA. GESTÃO FRAUDULENTA. DESVIO DE RECURSO DE INSTITUIÇÃO FINANCEIRA. LAVAGEM DE DINHEIRO. CUSTÓDIA PREVENTIVA. ART. 312 DO CPP. PERICULUM LIBERTATIS. NECESSIDADE EVIDENCIADA NO MOMENTO DA PRISÃO. FATOS PASSADOS. ORGANIZAÇÃO CRIMINOSA DESARTICULADA. RISCOS DE REITERAÇÃO DELITIVA PRESENTES, MAS DIMINUÍDOS. FINALIDADE DAS CAUTELAS PESSOAIS. FUNÇÃO NÃO PUNITIVA. ADEQUAÇÃO E SUFICIÊNCIA DE CAUTELARES MENOS GRAVOSAS. ORDEM CONCEDIDA.
-  > 1. A prisão preventiva possui natureza excepcional, sempre sujeita a reavaliação, de modo que a decisão judicial que a impõe ou a mantém, para compatibilizar-se com a presunção de não culpabilidade e com o Estado Democrático de Direito – o qual se ocupa de proteger tanto a liberdade individual quanto a segurança e a paz públicas –, deve ser suficientemente motivada, com indicação concreta das razões fáticas e jurídicas que justificam a cautela, nos termos dos arts. 312, 313 e 282, I e II, do Código de Processo Penal.
-  > 2. A decisão que impôs prisão preventiva ao paciente não possui vício de fundamentação, uma vez que, além da indicação de indícios razoáveis de cometimento de inúmeros crimes, justificou a necessidade de proteção da ordem pública ao salientar, em relação ao paciente, a existência de "indícios fortes de montagem e estruturação da organização criminosa e sua total liderança no grupo do conglomerado bancário Banco de Brasília".
-  > 3. O decreto de prisão preventiva, apoiado em representação do Ministério Público Federal, indica a prática de atos de corrupção (ativa e passiva), lavagem de dinheiro, gestão fraudulenta, em contexto de organização criminosa, da qual participariam ex-dirigentes do Banco Regional de Brasília, que promoviam o aporte de volumosos recursos de RPPS, fundos de pensão e fundos privados administrados pela BRB DTVM - braço do banco responsável pela gestão de recursos, distribuição de títulos e valores mobiliários e administração de ativos - em investimentos e empreendimentos promovidos por terceiros, de quem recolhiam propinas em vultosas quantias, como contrapartida ilícita por suas decisões.
-  > 4. Noticiam os autos que os fatos ilícitos ocorreram há cerca de 3 anos, permanecendo, todavia, a suspeita de continuidade da organização criminosa quando decretadas as cautelas. Entretanto, o grupo criminoso foi identificado e desmontado com a deflagração da Operação Circus Máximus, que culminou na prisão e bloqueio de bens dos suspeitos e o oferecimento de denúncia pelo Ministério Público Federal.
-  > 5. Passados cinco meses desde então, com a troca da diretoria e dos conselheiros por meio de quem as ilicitudes teriam sido cometidas, e com a ausência de sinais de possível interferência do paciente nas decisões políticas do atual governo do Distrito Federal, não mais se apresenta a prisão cautelar como único meio adequado e necessário para a tutela dos interesses que, no momento da prisão, se encontravam sob risco de lesão (sobretudo a evitação da prática de novos crimes), sendo suficiente, para eliminar tal risco, a imposição de medidas cautelares pessoais com igual idoneidade para preservar esses interesses, em juízo de estrita proporcionalidade, na forma dos artigos 282, I e II c/c 319, ambos do Código de Processo Penal.
-  > 6. Habeas corpus concedido para substituir a prisão preventiva por cautelares descritas no voto, sem prejuízo de imposição de outras que o prudente arbítrio do Juiz natural da causa entender cabíveis e adequadas.
-  > (HC n. 496.533/DF, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 11/6/2019, DJe de 18/6/2019.)
+  > APELAÇÃO. Tráfico de drogas. Recurso ministerial. Apelado que foi absolvido pelo d. juízo a quo. Pleito de condenação do acusado nos termos exatos propostos na inicial acusatória. Inviabilidade. Nenhuma droga foi encontrada diretamente em poder do acusado, bem como nenhum ato de comercialização foi presenciado pelos policiais militares, de tal modo que não há elementos seguros que indiquem o seu envolvimento na prática da traficância. Substâncias ilícitas apreendidas em via pública. Testemunha presencial que confirmou a versão apresentada pelo acusado. Existência de dúvidas sobre a autoria do delito. Aplicação do princípio do in dubio pro reo. Sentença de primeiro grau mantida. Negado provimento ao recurso.
+  > (TJSP, Apelação Criminal n. 1500766-76.2020.8.26.0228, relator Desembargador Leme Garcia, 16ª Câmara de Direito Criminal, julgado em 9/4/2024, publicado em 16/4/2024.)
 
-## 929. HC nº 495894 / DF (STJ)
-- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 17/06/2019.
-- Crime / Tema: Organização criminosa · Lavagem de dinheiro · Prisão e medidas cautelares
-- Resumo: Organização criminosa desarticulada e paciente sem maior protagonismo: os riscos de reiteração seguem presentes, mas diminuídos, e as cautelares do art. 319 do CPP bastam no lugar da preventiva. O voto ressalva que a contemporaneidade pode ser relativizada no pertencimento a organização criminosa, salvo evidência em contrário. Ordem concedida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-495894.pdf
+## 930. RvCr nº 0063421-56.2023.8.19.0000 (TJRJ)
+- Decisão colegiada. Relator: Des. Alcides da Fonseca Neto. 3º Grupo de Câmaras Criminais. Publicado em 08/03/2024.
+- Crime / Tema: Roubo · Reconhecimento de pessoa · Revisão criminal
+- Resumo: Revisão deferida porque a condenação por roubo se apoiou só em reconhecimento fotográfico que não atendeu a nenhuma formalidade do art. 226 do CPP (prova isolada, nula). Rescindido o acórdão e réu absolvido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rvcr-0063421-56-2023.pdf
 - Ementa oficial:
-  > HABEAS CORPUS. ORGANIZAÇÃO CRIMINOSA. LAVAGEM DE DINHEIRO. CUSTÓDIA PREVENTIVA. ART. 312 DO CPP. PERICULUM LIBERTATIS. NECESSIDADE EVIDENCIADA NO MOMENTO DA PRISÃO. FATOS PASSADOS. ORGANIZAÇÃO CRIMINOSA DESARTICULADA. RISCOS DE REITERAÇÃO DELITIVA PRESENTES, MAS DIMINUÍDOS. FINALIDADE DAS CAUTELAS PESSOAIS. FUNÇÃO NÃO PUNITIVA. ADEQUAÇÃO E SUFICIÊNCIA DE CAUTELARES MENOS GRAVOSAS. ORDEM CONCEDIDA.
-  > 1. A prisão preventiva possui natureza excepcional, sempre sujeita a reavaliação, de modo que a decisão judicial que a impõe ou a mantém, para compatibilizar-se com a presunção de não culpabilidade e com o Estado Democrático de Direito – o qual se ocupa de proteger tanto a liberdade individual quanto a segurança e a paz públicas –, deve ser suficientemente motivada, com indicação concreta das razões fáticas e jurídicas que justificam a cautela, nos termos dos arts. 312, 313 e 282, I e II, do Código de Processo Penal.
-  > 2. A decisão que impôs prisão preventiva ao paciente não possui vício de fundamentação, uma vez justificada a necessidade de proteção da ordem pública ao salientar o "risco concreto de reiteração delitiva, com indícios fortes de que as ilicitudes poderiam ocorrer em outras operações, ante o modus operandi adotado".
-  > 3. Tendo sido responsável pela emissão de notas fiscais falsas para dar aparência de legalidade aos negócios relacionados ao FIP LSH/BARRA DA TIJUCA/RJ, sem, todavia, maior protagonismo na estrutura do grupo criminoso, e já tendo sido desarticulada a organização delitiva, não mais se apresenta a prisão cautelar como único meio adequado e necessário para a tutela dos interesses que, no momento da prisão, se encontravam sob risco de lesão (sobretudo a evitação da prática de novos crimes), sendo suficiente, para eliminar tal risco, a imposição de medidas cautelares pessoais com igual idoneidade para preservar esses interesses, em juízo de estrita proporcionalidade, na forma dos artigos 282, I e II c/c 319, ambos do Código de Processo Penal.
-  > 4. Habeas corpus concedido para substituir a prisão preventiva por cautelares descritas no voto, sem prejuízo de imposição de outras que o prudente arbítrio do Juiz natural da causa entender cabíveis e adequadas.
-  > (HC n. 495.894/DF, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 11/6/2019, DJe de 17/6/2019.)
-
-## 930. REsp nº 1795341 / RS (STJ)
-- Decisão colegiada. Relator: Min. Nefi Cordeiro. Sexta Turma. Publicado em 14/05/2019.
-- Crime / Tema: Crimes militares · Quebra de sigilo · Quebra da cadeia de custódia · Acesso da defesa às provas · Prescrição
-- Resumo: A defesa tem direito de acessar todos os áudios da interceptação; a seleção dos trechos só pela acusação quebra a cadeia de custódia e viola a paridade de armas (art. 9º da Lei 9.296/96). Prova anulada e prescrição reconhecida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-1795341.pdf
-- Ementa oficial:
-  > RECURSO ESPECIAL. ART. 305 DO CPM. NULIDADE. INTERCEPTAÇÃO TELEFÔNICA. PROVA EMPRESTADA. QUEBRA DA CADEIA DE CUSTÓDIA DA PROVA. FALTA DE ACESSO À INTEGRALIDADE DAS CONVERSAS. EVIDENCIADO PELO TRIBUNAL DE ORIGEM A EXISTÊNCIA DE ÁUDIOS DESCONTINUADOS, SEM ORDENAÇÃO, SEQUENCIAL LÓGICA E COM OMISSÃO DE TRECHOS DA DEGRAVAÇÃO. FILTRAGEM ESTABELECIDA SEM A PRESENÇA DO DEFENSOR. NULIDADE RECONHECIDA. PRESCRIÇÃO CONFIGURADA. RECURSOS PROVIDOS. DECRETADA A EXTINÇÃO DA PUNIBILIDADE.
-  > 1. A quebra da cadeia de custódia tem como objetivo garantir a todos os acusados o devido processo legal e os recursos a ele inerentes, como a ampla defesa, o contraditório e principalmente o direito à prova lícita. O instituto abrange todo o caminho que deve ser percorrido pela prova até sua análise pelo magistrado, sendo certo que qualquer interferência durante o trâmite processual pode resultar na sua imprestabilidade (RHC 77.836/PA, Rel. Ministro RIBEIRO DANTAS, QUINTA TURMA, julgado em 05/02/2019, DJe 12/02/2019).
-  > 2. É dever o Estado a disponibilização da integralidade das conversas advindas nos autos de forma emprestada, sendo inadmissível a seleção pelas autoridades de persecução de partes dos áudios interceptados.
-  > 3. A apresentação de parcela do produto extraído dos áudios, cuja filtragem foi estabelecida sem a presença do defensor, acarreta ofensa ao princípio da paridade de armas e ao direito à prova, porquanto a pertinência do acervo probatório não pode ser realizado apenas pela acusação, na medida em que gera vantagem desarrazoada em detrimento da defesa.
-  > 4. Reconhecida a nulidade, inegável a superveniência da prescrição, com fundamento no art. 61 do CPP.
-  > 5. Recursos especiais providos para declarar a nulidade da interceptação telefônica e das provas dela decorrentes, reconhecendo, por consequência, a superveniência da prescrição da pretensão punitiva do Estado, de ofício.
-  > (REsp n. 1.795.341/RS, relator Ministro Nefi Cordeiro, Sexta Turma, julgado em 7/5/2019, DJe de 14/5/2019.)
+  > REVISÃO CRIMINAL. ROUBO. CONCURSO FORMAL DE DELITOS. CONDENÇÃO. PRONUNCIAMENTO MANTIDO POR UNANIMIDADE, PELA COLENDA 2ª CÂMARA CRIMINAL. INSURGÊNCIA DEFENSIVA BUSCA A DESCONSTITUIÇÃO DA CONDENAÇÃO, COM FULCRO NO ARTIGO 621, I, DO CÓDIGO DE PROCESSO PENAL, PARA ABSOLVER O REQUERENTE DO CRIME DE ROUBO, AO ARGUMENTO DE QUE HOUVE RECONHECIMENTO EXCLUSIVAMENTE FOTOGRÁFICO E EM DESCOMPASSO COM O DETERMINADO NO ARTIGO 226, DO CÓDIGO DE PROCESSO PENAL. PROCEDÊNCIA DO PEDIDO. PROVA SOLTEIRA NOS AUTOS. AUTORIA DELITIVA ANCORADA, EXCLUSIVAMENTE, EM RECONHECIMENTO DO ACUSADO QUE EM NADA ATENDEU ÀS FORMALIDADES LEGAIS, DE MODO QUE DEVE SER CONSIDERADO NULO. HIPÓTESE DOS AUTOS QUE AUTORIZA A EXCEPCIONAL DESCONSTITUIÇÃO DO ACÓRDÃO RESCINDENDO. PRECEDENTES DO STJ. CONHECIMENTO E PROVIMENTO DO PEDIDO REVISIONAL.
+  > (TJRJ, Revisão Criminal n. 0063421-56.2023.8.19.0000, relator Desembargador Alcides da Fonseca Neto, 3º Grupo de Câmaras Criminais, julgado em 8/3/2024, publicado em 8/3/2024.)

@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 53 de 104 (decisões 521 a 530)
+# Acervo de Jurisprudência — Cury Advogados — parte 53 de 110 (decisões 521 a 530)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 924 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 979 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,109 +8,108 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 521. HC nº 1129246 / MS (STJ)
-- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 05/11/2026.
-- Crime / Tema: Organização criminosa · Dosimetria
-- Resumo: A função de batedor, já usada para demonstrar a integração à organização criminosa, não sustenta a culpabilidade negativa sem circunstância concreta e individualizada. HC não conhecido; ordem de ofício: pena de 3 anos, 7 meses e 15 dias e 53 dias-multa; mantidos a condenação e o semiaberto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1129246.pdf
+## 521. Rcl nº 102.180 / SP (STF)
+- Decisão monocrática. Relator: Min. Dias Toffoli. Segunda Turma. Publicado em 16/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: Reclamação do MP sem seguimento: o STJ não afronta a SV 26 ao dispensar o exame criminológico exigido só por gravidade abstrata, pena longa e falta antiga já reabilitada. O relator segue a Segunda Turma, com ressalva pessoal. Mantida a progressão de regime.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-102180.pdf
 
-## 522. REsp nº 2257858 / GO (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 05/11/2026.
-- Crime / Tema: Estupro de vulnerável · Revisão criminal
-- Resumo: Na justificação criminal, o áudio atribuído à vítima pode ser apurado por perícia e oitiva de terceiros, sem exigir retratação; a vítima só é ouvida se consentir e só sobre o áudio. Recurso do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2257858.pdf
+## 522. HC nº 277.901 / SP (STF)
+- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 16/11/2026.
+- Crime / Tema: Tráfico de drogas · Execução penal
+- Resumo: Em caso excepcional, a mãe condenada ao semiaberto, com quatro filhos menores de 12 anos (um bebê em amamentação, com acompanhamento médico) e sem outra pessoa apta a cuidar deles, pode cumprir a pena em domiciliar humanitária, por extensão das razões dos arts. 318 e 318-A do CPP. Ordem concedida de ofício, superado o óbice da decisão monocrática do STJ.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-277901.pdf
+
+## 523. HC nº 278.535 / RJ (STF)
+- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 16/11/2026.
+- Crime / Tema: Crimes contra a ordem tributária · Dosimetria
+- Resumo: A reincidência não leva, por si, ao regime fechado (Súmula 719/STF): com a pena de 4 anos, 6 meses e 13 dias fixada pelo STJ, o regime mais grave exige motivação concreta; fixado o semiaberto. Rejeitada a reformatio in pejus: o STJ só deslocou circunstância já valorada, sem agravar a pena. Ordem parcialmente concedida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-278535.pdf
+
+## 524. SL nº 1.967 / RS (STF)
+- Decisão monocrática. Relator: Ministro Presidente. Presidência. Publicado em 16/11/2026.
+- Crime / Tema: Homicídio qualificado · Prisão e medidas cautelares
+- Resumo: Suspensão de liminar é, em regra, incabível contra decisão em habeas corpus penal; só em caso excepcionalíssimo, e nunca como sucedâneo recursal do MP. Pedido sem seguimento; mantida a prisão domiciliar de réu pronunciado, cuja revisão exigiria reexame de fatos.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sl-1967.pdf
+
+## 525. Rcl nº 100.846 / SP (STF)
+- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 16/11/2026.
+- Crime / Tema: Organização criminosa · Furto · Prisão e medidas cautelares
+- Resumo: Gestante presa preventivamente por crime sem violência ou grave ameaça: a regra é a prisão domiciliar (HC coletivo 143.641/STF), afastada só por situação excepcional fundamentada; gestação sem alto risco e pré-natal no presídio não bastam. Reclamação procedente.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-100846.pdf
+
+## 526. RHC nº 279.704 / SP (STF)
+- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 16/11/2026.
+- Crime / Tema: Organização criminosa · Associação para o tráfico · Cabimento do HC
+- Resumo: HC de próprio punho do preso, levado à DPU pelo acordo de cooperação com o STJ, deve ter o mérito examinado pelo STJ, ainda que funcione como substitutivo de revisão criminal, para não esvaziar o acordo. RHC parcialmente provido; o STF não examinou o mérito e a condenação segue.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-279704.pdf
+
+## 527. HC nº 278.867 / SP (STF)
+- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 16/11/2026.
+- Crime / Tema: Receptação · Dosimetria
+- Resumo: Reincidência e maus antecedentes, sem explicar por que exigem regime mais rigoroso, não sustentam o fechado para pena de 1 ano, 4 meses e 24 dias (Súmula 719/STF). Restabelecida a sentença (regime aberto) por HC de ofício, superada a supressão de instância.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-278867.pdf
+
+## 528. AREsp nº 3214098 / MG (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 13/11/2026.
+- Crime / Tema: Crimes de falso · Prescrição
+- Resumo: Prescrição retroativa pela pena concreta (2 anos) consumada entre a sentença e o acórdão condenatório, depois do trânsito para a acusação; a tese, deduzida na apelação e enfrentada na origem, está prequestionada. Punibilidade extinta.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3214098.pdf
 - Ementa oficial:
-  > RECURSO ESPECIAL. DIREITO PROCESSUAL PENAL. ESTUPRO DE VULNERÁVEL. JUSTIFICAÇÃO CRIMINAL. VIOLAÇÃO DOS ARTS. 381, III E § 5º, DO CCPC; 3º E 621, PRODUÇÃO ANTECIPADA DE PROVA. ÁUDIO ATRIBUÍDO À VÍTIMA. PROVA DOCUMENTAL AUTÔNOMA. INSTRUÇÃO PROBATÓRIA LIMITADA. OITIVA DO RECEPTOR DO ÁUDIO. PERÍCIA TÉCNICA. REVITIMIZAÇÃO. CONSENTIMENTO DA VÍTIMA. CONTRADITÓRIO E AMPLA DEFESA.
-  > 1. A justificação criminal é instrumento vocacionado à produção antecipada de prova, processada sob o crivo do contraditório e da ampla defesa, quando necessária para embasar eventual revisão criminal.
-  > 2. A verificação de prova nova demanda instrução adequada para aferir autenticidade, integridade, contexto e potencialidade de influenciar o julgamento, sem exigir, como condição de prosseguimento, a retratação da vítima.
-  > 3. A proteção contra a revitimização impõe delimitar o conteúdo da oitiva da vítima e condicioná-la ao consentimento, admitindo perguntas estritas ao novo elemento apresentado, sem reabertura da discussão dos fatos delitivos.
-  > 4. A realização de perícia técnica e a oitiva de terceiros diretamente relacionados ao material probatório identificado são medidas idôneas para assegurar confiabilidade e completude da prova, evitando cerceamento de defesa.
-  > 5. A decisão recorrida reconheceu o áudio como prova documental autônoma e relevante e determinou instrução probatória limitada, com oitiva do receptor da mensagem, eventual perícia técnica e oitiva da vítima apenas se houver consentimento, com perguntas estritas sobre o áudio, afastando revitimização.
-  > 6. As razões do recurso especial pretendem condicionar toda a instrução à retratação da vítima e desqualificar o áudio por suposta falta de autenticidade e identificação do interlocutor, mas não infirmam os fundamentos do acórdão quanto à necessidade de instrução mínima para aferir a idoneidade do material sob contraditório.
-  > 7. Recurso especial improvido.
-  > (REsp n. 2.257.858/GO, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 29/10/2026, DJEN de 5/11/2026.)
-
-## 523. REsp nº 2259915 / RS (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 05/11/2026.
-- Crime / Tema: Ato infracional (ECA) · Prescrição
-- Resumo: Liberdade assistida com prazo certo prescreve pela medida fixada, com a redução legal, e não pelo limite de três anos (arts. 109, VI, e 115 do CP). Recurso provido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2259915.pdf
-- Ementa oficial:
-  > RECURSO ESPECIAL. PENAL E PROCESSUAL PENAL. ATO INFRACIONAL ANÁLOGO AO ART. 218-A DO CÓDIGO PENAL. MEDIDA SOCIOEDUCATIVA. PRESCRIÇÃO DA LIBERDADE ASSISTIDA FIXADA EM SEIS MESES. PRAZO PRESCRICIONAL DE UM ANO E SEIS MESES. VIOLAÇÃO DOS ARTS. 109, VI, E 115, AMBOS DO CP. DELIMITAÇÃO DA JURISPRUDÊNCIA QUANTO ÀS MEDIDAS SEM TERMO FINAL. PARECER MINISTERIAL CONVERGENTE COM A TESE ACOLHIDA.
-  > 1. O Superior Tribunal de Justiça adota, para medidas socioeducativas impostas sem termo final, o parâmetro do período máximo de três anos da internação para o cálculo da prescrição da pretensão socioeducativa.
-  > 2. Fixada a medida socioeducativa com termo final determinado, aplica-se o prazo prescricional correspondente ao máximo da reprimenda, com a redução prevista em lei, sendo indevida a utilização do parâmetro das medidas sem termo final.
-  > 3. No caso, a liberdade assistida foi estipulada por seis meses, impondo o reconhecimento da prescrição pelo transcurso de um ano e seis meses, em conformidade com o entendimento consolidado e com o parecer ministerial.
-  > 4. Recurso especial provido para reconhecer a prescrição da pretensão punitiva da liberdade assistida.
-  > (REsp n. 2.259.915/RS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 29/10/2026, DJEN de 5/11/2026.)
-
-## 524. REsp nº 2241472 / MG (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 05/11/2026.
-- Crime / Tema: Contravenções penais · Violência doméstica
-- Resumo: Nas contravenções, fixar o sursis acima do mínimo exige motivação concreta (art. 11 da LCP). Recurso provido para fixar um ano; condenação mantida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2241472.pdf
-- Ementa oficial:
-  > DIREITO PENAL E DIREITO PROCESSUAL PENAL. RECURSO ESPECIAL. CONTRAVENÇÃO PENAL DE VIAS DE FATO. SUSPENSÃO CONDICIONAL DA PENA. PRAZO DO SURSIS. NORMA ESPECIAL. AUSÊNCIA DE MOTIVAÇÃO IDÔNEA PARA FIXAÇÃO ACIMA DO MÍNIMO.
-  > 1. A suspensão condicional da pena nas contravenções penais observa regra específica quanto ao prazo, devendo a escolha dentro do intervalo legal ser motivada de forma idônea pelas circunstâncias do caso.
-  > 2. A elevação do período de prova acima do mínimo legal exige fundamentação concreta, baseada em elementos objetivos do caso, não bastando a afirmação genérica de compatibilidade com parâmetros legais.
-  > 3. No caso, a decisão fixou pena no mínimo e reconheceu circunstâncias favoráveis, mas estabeleceu a suspensão por dois anos sem justificar, de modo concreto, as razões para superar o prazo mínimo.
-  > 4. Recurso especial provido para fixar o sursis pelo prazo de 1 ano, em condições que serão oportunamente estabelecidas pelo juízo competente para execução.
-  > (REsp n. 2.241.472/MG, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 29/10/2026, DJEN de 5/11/2026.)
-
-## 525. REsp nº 2289130 / SP (STJ)
-- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 05/11/2026.
-- Crime / Tema: Roubo · Confissão espontânea · Dosimetria
-- Resumo: Na multirreincidência, a confissão se compensa de forma proporcional, não integral (arts. 65, III, d, e 67 do CP; Tema 585/STJ). Recurso provido; pena reduzida e regime fechado mantido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2289130.pdf
-
-## 526. ARE nº 1.619.064 / PR (STF)
-- Decisão colegiada. Relator: Min. André Mendonça; redator do acórdão: Min. Luiz Fux. Segunda Turma. Publicado em 05/11/2026.
-- Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Execução penal
-- Resumo: A hediondez que afasta benefício na execução se afere pela lei da data do fato, não pela do decreto. ARE provido para reanalisar o indulto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1619064.pdf
-- Ementa oficial:
-  > RECURSO EXTRAORDINÁRIO COM AGRAVO. EXECUÇÃO PENAL. CRIME DE TRÁFICO INTERNACIONAL DE ARMA DE FOGO. ARTIGO 18 DA LEI 10.826/2003. PLEITO DE CONCESSÃO DE INDULTO. DECRETO PRESIDENCIAL Nº 12.338/2024. SUPERVENIÊNCIA DO CARÁTER HEDIONDO DO CRIME. IRRETROATIVIDADE DA LEI PENAL MAIS GRAVOSA. RECURSO PROVIDO.
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. USO DE DOCUMENTO FALSO. TERMO DE ARROLAMENTO DE CINCO FAZENDAS INEXISTENTES APRESENTADO EM EXECUÇÃO FISCAL DE DÉBITO SUPERIOR A R$ 14 MILHÕES. REPRIMENDA REDUZIDA A 2 (DOIS) ANOS DE RECLUSÃO NOS EMBARGOS DE DECLARAÇÃO. TRÂNSITO EM JULGADO PARA A ACUSAÇÃO. PRESCRIÇÃO DA PRETENSÃO PUNITIVA PELA PENA EM CONCRETO. TESE DEDUZIDA NA APELAÇÃO E ENFRENTADA PELO TRIBUNAL DE ORIGEM. PRAZO QUADRIENAL SUPERADO ENTRE A PUBLICAÇÃO DA SENTENÇA E O ACÓRDÃO CONDENATÓRIO. EXTINÇÃO DA PUNIBILIDADE. PROVIMENTO.
   > I. Caso em exame
-  > 1. Agravo nos próprios autos objetivando a reforma de decisão que inadmitiu recurso extraordinário manejado, com arrimo na alínea a do permissivo constitucional, contra acórdão do Tribunal Regional Federal da 4ª Região que negou provimento ao agravo em execução interposto pela defesa, assentando que “A aferição da natureza hedionda do crime, para fins de concessão de indulto, deve ocorrer na data da edição do decreto presidencial, e não na data da prática do delito.”
+  > 1. Agravo em recurso especial interposto pela defesa contra decisão que inadmitiu o recurso especial por ausência de prequestionamento da tese de prescrição e pela Súmula n. 7/STJ.
+  > 2. O réu foi condenado por uso de documento falso. Em 17/8/2009, termo de arrolamento de bens com cinco fazendas inexistentes no Município de São Desidério/BA foi apresentado como garantia em execução fiscal de débito superior a R$ 14.000.000,00. A sentença fixou a pena em 1 (um) ano e 6 (seis) meses de reclusão. O Tribunal de origem elevou-a no julgamento da apelação do Ministério Público. Nos embargos de declaração da defesa, a pena foi redimensionada para 2 (dois) anos de reclusão, em regime aberto, com substituição por penas restritivas de direitos.
   > II. Questão em discussão
-  > 2. A questão em discussão consiste em saber se a aferição do caráter hediondo do crime deve ser realizada com base na data da edição do decreto presidencial ou na legislação vigente na data do crime.
+  > 3. A questão em discussão consiste em saber se a pretensão punitiva está prescrita pela pena em concreto de 2 (dois) anos de reclusão.
   > III. Razões de decidir
-  > 3. No julgamento do HC 267.297-AgR, a Segunda Turma deste Supremo Tribunal Federal sufragou entendimento no sentido de que “a vedação à comutação de pena, prevista em decreto presidencial, não pode alcançar delitos que não eram classificados como hediondos à época de sua prática, sob pena de retroatividade in malam partem”, definindo, ainda, que “a hediondez do crime, para fins de exclusão de benefícios executórios, deve ser aferida conforme a legislação vigente no momento do fato”.
-  > 4. In casu, o acórdão recorrido, quanto ao momento de aferição do caráter hediondo do crime, assentou que “A aferição da natureza hedionda do crime, para fins de concessão de indulto, deve ocorrer na data da edição do decreto presidencial, e não na data da prática do delito.”
-  > 5. a leitura dos fundamentos da decisão ora impugnada revela que o Tribunal de origem divergiu da orientação recentemente firmada sobre a matéria.
+  > 4. O agravo impugnou de forma específica os dois fundamentos da decisão de inadmissão.
+  > 5. A prescrição é matéria de ordem pública e deve ser examinada antes das demais questões. A tese foi deduzida na apelação e enfrentada pelo Tribunal de origem. A redução da pena nos embargos de declaração não alterou a questão federal debatida.
+  > 6. Fixada a pena em 2 (dois) anos de reclusão sem impugnação da acusação, o prazo prescricional é de 4 anos (arts. 109, V, e 110, § 1º, do CP). Entre a publicação da sentença, em 16/12/2019, e o acórdão condenatório, em 16/9/2025, transcorreram mais de 4 anos sem causa interruptiva.
+  > 7. Extinta a punibilidade, fica prejudicado o exame das teses de atipicidade e de absolvição.
   > IV. Dispositivo
-  > 6. Recurso provido.
-  > (STF, ARE n. 1.619.064/PR, relator Ministro André Mendonça, redator do acórdão Ministro Luiz Fux, Segunda Turma, julgado em 19/10/2026, DJe de 5/11/2026.)
+  > 8. Agravo conhecido para dar provimento ao recurso especial. Punibilidade extinta pela prescrição retroativa.
+  > (AREsp n. 3.214.098/MG, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 10/11/2026, DJEN de 13/11/2026.)
 
-## 527. ARE nº 1.315.025 / ES (STF)
-- Decisão monocrática. Relator: Min. Alexandre de Moraes. Primeira Turma. Publicado em 05/11/2026.
-- Crime / Tema: Homicídio qualificado · Tribunal do Júri
-- Resumo: Negado seguimento ao agravo do MP contra acórdão que anulou o júri por qualificadora (art. 121, § 2º, IV, do CP) contrária à prova: sem repercussão geral demonstrada, ofensa reflexa e Súmula 279/STF. Anulação mantida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1315025.pdf
-
-## 528. HC nº 278.460 / SP (STF)
-- Decisão monocrática. Relator: Min. André Mendonça. Segunda Turma. Publicado em 05/11/2026.
-- Crime / Tema: Homicídio qualificado · Ocultação de cadáver · Continuidade delitiva
-- Resumo: A continuidade específica do art. 71, parágrafo único, do CP não alcança a ocultação de cadáver, sem violência à pessoa; aplica-se a comum. Ordem parcial, mantida a dosimetria dos homicídios.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-278460.pdf
-
-## 529. AgRg no HC nº 934948 / SP (STJ)
-- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 04/11/2026.
-- Crime / Tema: Tráfico de drogas · Fundada suspeita · Busca e apreensão · Cabimento do HC
-- Resumo: Alegação verossímil de violência policial, corroborada por laudo e fotografias, passa ao Estado o ônus de provar a legalidade da abordagem; busca pessoal só por denúncia anônima e feita com violência é ilícita e anula o flagrante e as provas derivadas; absolvição por tráfico mantida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-934948.pdf
+## 529. AREsp nº 3355942 / RS (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 13/11/2026.
+- Crime / Tema: Peculato · Execução penal · Competência
+- Resumo: A pena em regime semiaberto imposta pela Justiça Federal é executada pela Justiça Estadual, a quem cabe aferir vagas e aplicar a SV 56. Recurso provido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3355942.pdf
 - Ementa oficial:
-  > AGRAVO REGIMENTAL NO HABEAS CORPUS. TRÁFICO DE DROGAS. CONHECIMENTO DO HABEAS CORPUS SUBSTITUTIVO. ADMISSIBILIDADE. BUSCA PESSOAL. FUNDADA SUSPEITA. VIOLÊNCIA POLICIAL. NULIDADE DAS PROVAS OBTIDAS MEDIANTE TRATAMENTO CRUEL, DESUMANO OU DEGRADANTE. ILICITUDE DAS PROVAS E DAS DERIVADAS. ABSOLVIÇÃO. AGRAVO REGIMENTAL NÃO PROVIDO.
-  > 1. O julgamento do HC n. 482.549/SP, pela Terceira Seção, fixou balizas para racionalizar o sistema recursal quanto ao uso concomitante do habeas corpus, assentando a legitimidade da opção defensiva pelo recurso especial ou pelo habeas corpus substitutivo, com os respectivos ônus e bônus; e que, exaurida a jurisdição especial e não conhecido o recurso especial, é possível impetrar habeas corpus, antes do trânsito em julgado, para enfrentar as alegadas ilegalidades, desde que o writ verse as mesmas questões trazidas no recurso não conhecido e não haja inovação de temas.
-  > 2. A síntese dos critérios de admissibilidade do habeas corpus substitutivo de recurso especial compreende: (i) impetração dentro do prazo do recurso especial não interposto; (ii) inexistência de concomitância de impugnações ao STJ ou pendência de julgamento de agravos internos ou embargos de declaração; (iii) impetração após o não conhecimento do REsp ou AREsp e o julgamento dos recursos internos, mas antes do trânsito em julgado; e (iv) identidade temática entre o writ e o recurso não conhecido, sem inovação.
-  > 3. A alegação verossímil de violência policial desloca ao Estado o ônus de comprovar a legalidade da atuação dos agentes, impondo a nulidade da confissão informal e das provas subsequentes quando a agressão for plausível e corroborada por elementos objetivos.
-  > 4. Nulidade do flagrante e dos elementos de informação obtidos mediante violência física, tortura ou tratamento cruel, desumano ou degradante, que devem ser desentranhadas, assim como as deles derivados.
-  > 5. A busca pessoal sem fundada suspeita, legitimada apenas por denúncia anônima, e realizada com emprego de violência, configura violação a direitos fundamentais e invalida as provas obtidas.
-  > 6. Ausentes fatos novos ou teses jurídicas diversas no agravo regimental que permitam reorientação do julgamento, mantém-se a decisão agravada: “É assente nesta Corte Superior de Justiça que o agravo regimental deve trazer novos argumentos capazes de alterar o entendimento anteriormente firmado, sob pena de ser mantida a r. decisão vergastada pelos próprios fundamentos” (AgRg no HC n. 749.888/RS, Rel. Ministro Jesuíno Rissato (Desembargador Convocado do TJDFT), 5ª T., DJe 26/8/2022).
-  > 7. Agravo regimental não provido.
-  > (AgRg no HC n. 934.948/SP, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 29/10/2026, DJEN de 4/11/2026.)
+  > EXECUÇÃO PENAL. AGRAVO EM RECURSO ESPECIAL. PECULATO. PENA IMPOSTA PELA JUSTIÇA FEDERAL EM REGIME SEMIABERTO. JUÍZO DA CONDENAÇÃO QUE RETEVE O PROCESSO EXECUTIVO E HARMONIZOU O CUMPRIMENTO COM MONITORAMENTO ELETRÔNICO ANTE A SUPERLOTAÇÃO DO SISTEMA PENITENCIÁRIO PARANAENSE. PREQUESTIONAMENTO CONFIGURADO. TESE DEBATIDA PELO ACÓRDÃO SOB O ENFOQUE DA DEFESA. QUESTÃO DE DIREITO SEM REEXAME DE PROVAS. COMPETÊNCIA ESTADUAL NOS TERMOS DA SÚMULA N. 192/STJ. AFERIÇÃO DE VAGAS E APLICAÇÃO DA SÚMULA VINCULANTE N. 56/STF RESERVADAS AO JUIZ ESTADUAL. MULTA QUE ACOMPANHA A PRIVAÇÃO DE LIBERDADE. PROVIMENTO.
+  > I. Caso em exame
+  > 1. Agravo em recurso especial interposto pelo réu contra decisão que inadmitiu o recurso especial por ausência de prequestionamento do art. 91 da Lei n. 7.210/1984. O agravante foi condenado pela Justiça Federal por peculato à pena de 5 (cinco) anos, 1 (um) mês e 15 (quinze) dias, no regime semiaberto, e 119 (cento e dezenove) dias-multa.
+  > 2. O juízo federal da execução reputou notória a pouca disponibilidade de vagas para o regime semiaberto no Paraná. Concedeu ao apenado o regime semiaberto harmonizado, com tornozeleira eletrônica, sob sua própria fiscalização. Recusou a declinação da competência para a Justiça Estadual. O Tribunal Regional Federal da 4ª Região manteve a decisão.
+  > II. Questão em discussão
+  > 3. Há duas questões em discussão: (i) saber se a tese do recurso especial foi prequestionada; e (ii) saber se compete ao juízo federal ou ao juízo estadual executar a pena privativa de liberdade em regime semiaberto, e a multa cumulativa, impostas pela Justiça Federal.
+  > III. Razões de decidir
+  > 4. O agravo enfrentou de modo específico o único fundamento da decisão de inadmissão. Demonstrou que o acórdão debateu a competência para executar a pena em regime semiaberto à luz da Súmula n. 192/STJ.
+  > 5. O prequestionamento implícito dispensa a menção expressa ao dispositivo legal quando o Tribunal de origem debate a matéria sob o enfoque do recurso especial. É o caso. A controvérsia é de direito e parte de premissas fáticas incontroversas.
+  > 6. A Terceira Seção firmou que a execução da pena imposta pela Justiça Federal a ser cumprida no regime semiaberto compete à Justiça Estadual, independentemente de o apenado estar preso. Somente o juízo estadual pode verificar a existência de vaga em estabelecimento adequado e aplicar a Súmula Vinculante n. 56/STF.
+  > 7. O juízo federal fez justamente a aferição reservada ao juízo estadual. Afirmou a ausência de vagas no sistema penitenciário do Estado e, com base nela, reteve a execução. Ato normativo da Corregedoria regional não altera a repartição de competência.
+  > 8. A Terceira Seção pacificou que a pena de multa deve ser executada perante o juízo estadual da execução penal quando a este couber a pena privativa de liberdade. A execução penal é una.
+  > IV. Dispositivo
+  > 9. Agravo conhecido para dar provimento ao recurso especial.
+  > (AREsp n. 3.355.942/RS, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 10/11/2026, DJEN de 13/11/2026.)
 
-## 530. HC nº 278.718 / PR (STF)
-- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 04/11/2026.
-- Crime / Tema: Contrabando e descaminho
-- Resumo: A prestação pecuniária pode ser parcelada se comprovada a dificuldade financeira, a ser apurada pelo juízo; a redução do valor não foi acolhida. Ordem parcial.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-278718.pdf
+## 530. AREsp nº 3425934 / SC (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 13/11/2026.
+- Crime / Tema: Lesão corporal grave · Dosimetria
+- Resumo: Erro material na pena-base da lesão corporal grave (mínimo do art. 129, § 1º, do CP tomado como 2 anos, quando é 1) corrigido de ofício: pena de cada réu reduzida de 2 anos para 1 ano. Condenação mantida (Súmula 7/STJ).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3425934.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVOS EM RECURSO ESPECIAL. LESÃO CORPORAL GRAVE. VÍTIMA AGREDIDA COM SOCOS E CHUTES POR DOIS RÉUS NA CASA DA NAMORADA DE UM DELES. FRATURAS NO BRAÇO E NA COSTELA COM INCAPACIDADE PARA AS OCUPAÇÕES HABITUAIS POR MAIS DE 30 DIAS. ABSOLVIÇÃO EM PRIMEIRO GRAU REFORMADA EM APELAÇÃO. PEDIDO DE RESTABELECIMENTO DA SENTENÇA. REEXAME DE PROVAS VEDADO PELA SÚMULA N. 7/STJ. ALEGADA VIOLAÇÃO DO ART. 155 DO CPP. CONDENAÇÃO APOIADA EM LAUDO PERICIAL E EM ELEMENTOS COLHIDOS SOB O CONTRADITÓRIO. DIVERGÊNCIA JURISPRUDENCIAL SEM COTEJO ANALÍTICO E COM PARADIGMA PROFERIDO EM HABEAS CORPUS. PENA-BASE CALCULADA SOBRE MÍNIMO DE 2 ANOS NÃO PREVISTO NO PRECEITO SECUNDÁRIO DO ART. 129, § 1º, DO CÓDIGO PENAL. ERRO MATERIAL EVIDENTE. DESPROVIMENTO. ORDEM CONCEDIDA DE OFÍCIO.
+  > I. Caso em exame
+  > 1. Agravos em recurso especial interpostos pelos réus RODRIGO e WILLIAN contra decisão que inadmitiu o recurso especial, interposto em petição conjunta, pela Súmula n. 7/STJ e à míngua de cotejo analítico. A sentença absolveu ambos da imputação de lesão corporal grave por insuficiência de provas. O Tribunal de origem deu provimento à apelação do Ministério Público e condenou cada um à pena de 2 (dois) anos de reclusão, em regime aberto, pelas agressões com socos e chutes que causaram à vítima fraturas no braço e na costela, com incapacidade para as ocupações habituais por mais de 30 (trinta) dias.
+  > II. Questão em discussão
+  > 2. A questão em discussão consiste em saber se (i) o pedido de restabelecimento da absolvição dispensa o reexame de provas; (ii) a condenação se apoiou exclusivamente em elementos do inquérito, em violação do art. 155 do CPP; e (iii) o dissídio jurisprudencial foi demonstrado.
+  > III. Razões de decidir
+  > 3. Os agravos impugnaram especificamente os fundamentos da decisão de inadmissão e devem ser conhecidos.
+  > 4. O acórdão recorrido afastou as contradições apontadas na sentença. Apoiou-se no relato da vítima corroborado pelo laudo pericial e desacreditou a versão de legítima defesa pela ausência de lesões nos réus. Rever essa conclusão para restabelecer a absolvição exige reexame de provas, vedado pela Súmula n. 7/STJ.
+  > 5. O dissídio jurisprudencial não se demonstra pela mera transcrição de ementa, sem cotejo analítico, nem por paradigma proferido em habeas corpus.
+  > 6. Não há violação do art. 155 do CPP. A condenação apoiou-se em laudo pericial e em prova produzida em juízo, inclusive nos interrogatórios em que os réus admitiram ter participado da refrega. A narrativa do boletim de ocorrência foi tida por dissociada da realidade e não fundamentou a condenação.
+  > 7. Há erro material na dosimetria. O Tribunal de origem tomou 2 (dois) anos como mínimo legal, mas o art. 129, § 1º, do CP comina reclusão de 1 (um) a 5 (cinco) anos. Refeito o cálculo com os critérios do próprio acórdão, a pena de cada réu fica em 1 (um) ano de reclusão. A prescrição não se consumou.
+  > IV. Dispositivo
+  > 8. Agravos conhecidos para conhecer em parte do recurso especial e, nessa extensão, negar-lhe provimento. Ordem concedida de ofício para redimensionar a pena de cada agravante para 1 (um) ano de reclusão.
+  > (AREsp n. 3.425.934/SC, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 10/11/2026, DJEN de 13/11/2026.)

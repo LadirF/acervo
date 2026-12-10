@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 47 de 104 (decisões 461 a 470)
+# Acervo de Jurisprudência — Cury Advogados — parte 47 de 110 (decisões 461 a 470)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 924 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 979 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,62 +8,62 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 461. AREsp nº 3312803 / ES (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 16/11/2026.
-- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Dosimetria
-- Resumo: Associação para o tráfico exige prova do vínculo estável e permanente; absolvição do art. 35 da Lei 11.343/2006 e redução da fração das majorantes do art. 40, IV e VI.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3312803.pdf
+## 461. REsp nº 2304386 / PI (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Tráfico de drogas · Dosimetria
+- Resumo: Tráfico em ambiente doméstico, com companheira gestante, não extrapola por si o tipo e não justifica negativar as circunstâncias do crime (art. 59 do CP), à vista das premissas do acórdão local; recurso especial do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2304386.pdf
 
-## 462. REsp nº 2298966 / CE (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 16/11/2026.
-- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Prova digital
-- Resumo: Sem prova de atos de traficância do próprio réu, impõe-se a absolvição do tráfico, ainda que mantida a condenação por associação. Recurso parcialmente provido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2298966.pdf
-
-## 463. REsp nº 2090913 / RN (STJ)
-- Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 16/11/2026.
-- Crime / Tema: Crimes contra a Administração Pública
-- Resumo: Os crimes do art. 1º, IV e V, do Decreto-Lei 201/1967 exigem dolo específico; reconhecido só o dolo genérico na origem, o ex-prefeito é absolvido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2090913.pdf
-
-## 464. RE nº 1.621.808 / CE (STF)
-- Decisão monocrática. Relator: Min. Alexandre de Moraes. Primeira Turma. Publicado em 16/11/2026.
-- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia
-- Resumo: RE do MP sem seguimento (repercussão geral não demonstrada, ofensa reflexa e Súmula 279/STF): fica a impronúncia concedida pelo STJ em HC, por falta de indícios de participação de quem só emprestou a caçamba usada na emboscada.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1621808.pdf
-
-## 465. ARE nº 1.632.960 / RO (STF)
-- Decisão monocrática. Relator: Min. Luiz Fux. Segunda Turma. Publicado em 16/11/2026.
-- Crime / Tema: Crimes contra a Administração Pública · Prescrição
-- Resumo: Agravo do MPF desprovido: saber se houve abolitio criminis da majorante do art. 84, § 2º, da Lei 8.666/1993, revogada pela Lei 14.133/2021, é matéria infraconstitucional. O STF não decide a tese; fica o acórdão do STJ que decotou a majorante e declarou a prescrição retroativa.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1632960.pdf
-
-## 466. Rcl nº 102.180 / SP (STF)
-- Decisão monocrática. Relator: Min. Dias Toffoli. Segunda Turma. Publicado em 16/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: Reclamação do MP sem seguimento: o STJ não afronta a SV 26 ao dispensar o exame criminológico exigido só por gravidade abstrata, pena longa e falta antiga já reabilitada. O relator segue a Segunda Turma, com ressalva pessoal. Mantida a progressão de regime.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-102180.pdf
-
-## 467. HC nº 277.901 / SP (STF)
-- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 16/11/2026.
-- Crime / Tema: Tráfico de drogas · Execução penal
-- Resumo: Em caso excepcional, a mãe condenada ao semiaberto, com quatro filhos menores de 12 anos (um bebê em amamentação, com acompanhamento médico) e sem outra pessoa apta a cuidar deles, pode cumprir a pena em domiciliar humanitária, por extensão das razões dos arts. 318 e 318-A do CPP. Ordem concedida de ofício, superado o óbice da decisão monocrática do STJ.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-277901.pdf
-
-## 468. HC nº 278.535 / RJ (STF)
-- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 16/11/2026.
-- Crime / Tema: Crimes contra a ordem tributária · Dosimetria
-- Resumo: A reincidência não leva, por si, ao regime fechado (Súmula 719/STF): com a pena de 4 anos, 6 meses e 13 dias fixada pelo STJ, o regime mais grave exige motivação concreta; fixado o semiaberto. Rejeitada a reformatio in pejus: o STJ só deslocou circunstância já valorada, sem agravar a pena. Ordem parcialmente concedida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-278535.pdf
-
-## 469. SL nº 1.967 / RS (STF)
-- Decisão monocrática. Relator: Ministro Presidente. Presidência. Publicado em 16/11/2026.
+## 462. HC nº 1116671 / SP (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 18/11/2026.
 - Crime / Tema: Homicídio qualificado · Prisão e medidas cautelares
-- Resumo: Suspensão de liminar é, em regra, incabível contra decisão em habeas corpus penal; só em caso excepcionalíssimo, e nunca como sucedâneo recursal do MP. Pedido sem seguimento; mantida a prisão domiciliar de réu pronunciado, cuja revisão exigiria reexame de fatos.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sl-1967.pdf
+- Resumo: O art. 312, § 2º, do CPP exige fatos novos e contemporâneos para a preventiva; cautelares cumpridas por seis anos sem intercorrências afastaram a necessidade da prisão.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1116671.pdf
 
-## 470. Rcl nº 100.846 / SP (STF)
-- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 16/11/2026.
-- Crime / Tema: Organização criminosa · Furto · Prisão e medidas cautelares
-- Resumo: Gestante presa preventivamente por crime sem violência ou grave ameaça: a regra é a prisão domiciliar (HC coletivo 143.641/STF), afastada só por situação excepcional fundamentada; gestação sem alto risco e pré-natal no presídio não bastam. Reclamação procedente.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-100846.pdf
+## 463. HC nº 1143980 / SP (STJ)
+- Decisão monocrática. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Prisão e medidas cautelares
+- Resumo: Primariedade e quantidade não expressiva de droga (cerca de 20 g) tornam proporcionais e suficientes as cautelas do art. 319 do CPP, em lugar da preventiva por tráfico; ordem concedida em parte.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1143980.pdf
+
+## 464. HC nº 1142779 / SE (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: A preventiva não se sustenta na mera presunção de dedicação ao tráfico (art. 312 do CPP), e 90 g de cocaína não bastam, por si, para prender agente primária; ordem concedida para responder em liberdade, sem prejuízo de nova custódia fundamentada.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1142779.pdf
+
+## 465. HC nº 1107325 / PE (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Dosimetria
+- Resumo: Anulado o júri por iniciativa exclusiva da defesa, a pena do novo julgamento não pode superar a da sentença anulada (vedação à reformatio in pejus indireta), ainda que o novo Conselho de Sentença afaste o privilégio; pena reduzida de 12 anos e 6 meses para 12 anos.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1107325.pdf
+
+## 466. HC nº 1144067 / SC (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Tráfico de drogas
+- Resumo: A omissão do tribunal sobre tese defensiva relevante, deduzida na apelação e reiterada nos embargos, é flagrante ilegalidade; anulado o julgamento dos embargos para novo exame, sem afastar a condenação e rejeitada a quebra da cadeia de custódia.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144067.pdf
+
+## 467. HC nº 1144287 / SC (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
+- Resumo: Natureza e quantidade da droga devem ser vistas em conjunto ao modular a minorante do art. 33, § 4º, e 8,1 g de cocaína é montante inerente ao tipo; fração elevada a 2/3 de ofício, mantida a condenação por tráfico.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144287.pdf
+
+## 468. HC nº 1134947 / CE (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
+- Resumo: A pronúncia não se sustenta só em elementos do inquérito e em testemunho indireto, mesmo ratificado em juízo (CPP, arts. 155 e 413; Tema 1.260/STJ); paciente impronunciado de ofício.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1134947.pdf
+
+## 469. HC nº 1130211 / SP (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Organização criminosa · Crimes contra a saúde pública e as relações de consumo · Prisão e medidas cautelares · Excesso de prazo
+- Resumo: A demora estatal em citar o réu preso (CPP, art. 360), sem relação com a complexidade da causa, configura excesso de prazo (CF, art. 5º, LXXVIII); preventiva relaxada e substituída por cautelares.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1130211.pdf
+
+## 470. RHC nº 231846 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Corrupção passiva
+- Resumo: A sustentação oral é assegurada por lei federal (Lei 8.906/1994, art. 7º, § 2º-B, VI) no agravo contra decisão monocrática que não conhece de habeas corpus, e o regimento local não a afasta; anulado o julgamento do agravo para novo, com intimação da defesa.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-231846.pdf

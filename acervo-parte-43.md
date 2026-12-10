@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 43 de 104 (decisões 421 a 430)
+# Acervo de Jurisprudência — Cury Advogados — parte 43 de 110 (decisões 421 a 430)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 924 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 979 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,62 +8,88 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 421. HC nº 1127658 / SP (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Organização criminosa · Lavagem de dinheiro · Prisão e medidas cautelares
-- Resumo: Trocar cautelares diversas já cumpridas por prisão exige fato superveniente (art. 282, §§ 5º e 6º, do CPP), e não releitura de fatos anteriores; revogada de ofício a preventiva, com cautelares diversas, pois o risco ligado a cargo extinto foi neutralizado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1127658.pdf
+## 421. HC nº 1115617 / PR (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: A portaria que regula a inserção do atestado de trabalho no sistema não pode impedir o exame da remição (art. 126 da LEP) quando a própria administração descumpre o art. 129; HC não conhecido, ordem de ofício para o juízo da execução verificar a autenticidade do atestado e examinar o pedido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1115617.pdf
 
-## 422. HC nº 1144928 / RS (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
-- Resumo: Quantidade não expressiva de droga, com réu primário e de bons antecedentes, não justifica fração menor que 2/3 no redutor do tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006); HC não conhecido, ordem de ofício para aplicar 2/3 (pena de 1 ano e 8 meses).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144928.pdf
+## 422. HC nº 1145587 / PR (STJ)
+- Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Contrabando e descaminho · Prisão e medidas cautelares · Cabimento do HC
+- Resumo: Não se mantém preso quem só não pagou a fiança, havendo cautelares do art. 319 do CPP suficientes; superada a Súmula 691, ordem concedida para aguardar o processo em liberdade, sem pagamento prévio da fiança, que continua fixada.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145587.pdf
 
-## 423. HC nº 1144110 / SP (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
+## 423. HC nº 1145208 / RS (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
 - Crime / Tema: Cannabis medicinal
-- Resumo: Comprovada a necessidade terapêutica e indicada a quantidade em laudo agronômico, cabe salvo-conduto para cultivo e importação de sementes de cannabis medicinal; ordem de ofício.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144110.pdf
+- Resumo: O plantio de maconha para fins medicinais não preenche a tipicidade material da Lei 11.343/2006 e autoriza salvo-conduto para cultivo e importação de sementes, comprovada a necessidade médica; HC não conhecido, ordem concedida de ofício nos limites do laudo agronômico e da prescrição.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145208.pdf
 
-## 424. HC nº 1143777 / SP (STJ)
-- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 18/11/2026.
+## 424. HC nº 1144527 / SP (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 19/11/2026.
 - Crime / Tema: Execução penal
-- Resumo: O recolhimento domiciliar noturno e nos dias de folga, por comprometer o status libertatis, deve ser detraído da pena, com horas convertidas em dias (CP, art. 42; Tema 1.155/STJ), mesmo com tese pendente no Tema 1.454/STF; ordem de ofício para restabelecer a detração deferida pela execução.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1143777.pdf
+- Resumo: O art. 9º, XV, do Decreto 12.790/2025 dispensa a reparação do dano quando presumida a incapacidade econômica (art. 12, § 2º, I: assistência pela Defensoria Pública), sem exigir voluntariedade ou arrependimento; HC não conhecido, ordem de ofício para o Juízo da execução prosseguir na análise do indulto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144527.pdf
 
-## 425. HC nº 1131172 / RJ (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Excesso de prazo · Crimes de trânsito
-- Resumo: Inquérito de baixa complexidade sem denúncia por anos, com investigado solto, é excesso de prazo sanável de ofício, mas sem trancamento: prazo improrrogável de 30 dias para concluir e, depois, remessa ao MP mesmo com laudos pendentes.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1131172.pdf
+## 425. HC nº 1117613 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Roubo · Receptação · Execução penal
+- Resumo: A Lei 14.843/2024 não retroage para exigir exame criminológico por fatos anteriores, e gravidade ou saldo de pena não bastam; ordem restabeleceu a progressão sem exame.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1117613.pdf
 
-## 426. RHC nº 252240 / SP (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
-- Resumo: Quantidade não exorbitante de droga, fuga momentânea e atos infracionais pretéritos, somados e sem violência, não demonstram risco que exija prisão (CPP, art. 312, § 4º); recurso provido para revogar a preventiva, ressalvadas cautelares diversas.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-252240.pdf
-
-## 427. RHC nº 252485 / BA (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Organização criminosa · Lavagem de dinheiro · Prisão e medidas cautelares
-- Resumo: A participação em organização criminosa e a natureza permanente do crime não bastam, sem elemento concreto e atual de periculosidade (CPP, art. 312, § 4º), quando afastada a premissa de fuga e soltos corréus de papel igual ou maior; recurso provido para substituir a preventiva por cautelares.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-252485.pdf
-
-## 428. RHC nº 252916 / SC (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Ameaça · Violência doméstica · Contravenções penais · Prisão e medidas cautelares
-- Resumo: Descumprimento de cautelar sem fato posterior concreto de violência não demonstra que apenas a prisão possa proteger a vítima; recurso provido para substituição por cautelares.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-252916.pdf
-
-## 429. HC nº 1143649 / PR (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
+## 426. HC nº 1116802 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
 - Crime / Tema: Execução penal
-- Resumo: Presume-se a necessidade dos cuidados maternos da condenada mãe de menor de 12 anos, e o art. 117, III, da LEP, aplicado com o art. 318, V, do CPP, autoriza a prisão domiciliar sem prova adicional de imprescindibilidade, quando não há violência, ligação com organização criminosa ou falta disciplinar; ordem de ofício concedeu domiciliar monitorada.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1143649.pdf
+- Resumo: A perda de dias remidos por falta grave exige fundamentação concreta (arts. 57 e 127 da LEP), e fração máxima de 1/3 com motivação genérica é ilegal; ordem de ofício cassou a perda para nova decisão, mantidas a falta grave, a regressão e a data-base.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1116802.pdf
 
-## 430. HC nº 1113967 / SP (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: A aprovação parcial no ENEM gera remição por estudo (art. 126 da LEP) ainda que o ensino médio já tenha sido concluído antes da pena, mas sem o acréscimo de 1/3 do § 5º; ordem de ofício determinou o deferimento de 80 dias.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1113967.pdf
+## 427. RHC nº 253240 / SP (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Cannabis medicinal
+- Resumo: Cabe salvo-conduto (HC preventivo) para cultivo doméstico de Cannabis e importação de sementes com fins medicinais, quando há laudo médico, autorização da ANVISA e laudo agronômico; recurso provido para conceder 133 plantas e 152 sementes por ano.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-253240.pdf
+
+## 428. REsp nº 2260696 / PA (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Tráfico de drogas · Fundada suspeita · Busca e apreensão
+- Resumo: Dispersar-se de grupo e gerar impressão subjetiva dos policiais, sem dado objetivo anterior, não configura fundada suspeita para busca pessoal (art. 244 do CPP); sentença absolutória restabelecida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2260696.pdf
+- Ementa oficial:
+  > RECURSO ESPECIAL. PENAL. PROCESSUAL PENAL. TRÁFICO DE DROGAS. BUSCA PESSOAL. AUSÊNCIA DE FUNDADA SUSPEITA. PATRULHAMENTO DE ROTINA. DISPERSÃO DE GRUPO. IMPRESSÃO SUBJETIVA DOS AGENTES. AUSÊNCIA DE CÂMERAS CORPORAIS, DENÚNCIA ANÔNIMA PRÉVIA, CAMPANA OU OPERAÇÃO POLICIAL DIRIGIDA. ILICITUDE DAS PROVAS. TEORIA DOS FRUTOS DA ÁRVORE ENVENENADA. RESTABELECIMENTO DA SENTENÇA ABSOLUTÓRIA.
+  > 1. Trata-se de recurso especial interposto contra acórdão que, ao dar provimento à apelação do Ministério Público, reformou sentença absolutória e condenou a recorrente à pena de 4 anos e 2 meses de reclusão, em regime semiaberto, e 420 dias-multa, como incursa no art. 33, caput, c/c o § 4º, da Lei n. 11.343/2006.
+  > 2. A questão em discussão consiste em definir se a busca pessoal realizada durante patrulhamento ostensivo de rotina, motivada unicamente pela dispersão de grupo ao avistar a viatura policial, sem investigação prévia, denúncia anônima especificada, campana, operação policial dirigida, câmeras corporais ou qualquer outro elemento objetivo e verificável, preenche o requisito de fundada suspeita previsto no art. 244 do Código de Processo Penal.
+  > 3. O art. 244 do Código de Processo Penal condiciona a realização de busca pessoal sem mandado judicial à existência de fundada suspeita, baseada em elementos objetivos, concretos e verificáveis que indiquem, no momento da abordagem, que o indivíduo oculta consigo arma proibida, drogas ou objetos que constituam corpo de delito. Impressões subjetivas dos agentes, tirocínio policial e a percepção de conduta suspeita genérica não preenchem esse standard probatório.
+  > 4. No caso, a abordagem decorreu de patrulhamento ostensivo de rotina em que os policiais avistaram um grupo de pessoas reunidas em via pública e, ao se aproximarem, viram os integrantes se dispersar. Não havia denúncia anônima especificada sobre o local ou sobre a recorrente, nenhuma operação policial prévia direcionada ao endereço, nenhuma campana, nem qualquer informação de inteligência policial. A dispersão do grupo foi o único elemento utilizado para justificar a revista.
+  > 5. Não há registro nos autos de que os policiais utilizavam câmeras corporais durante a diligência, o que impede qualquer controle objetivo sobre as circunstâncias da abordagem. Igualmente, não se registrou qualquer comportamento evasivo individualizado da recorrente, tentativa de fuga, ato de arremessar ou ocultar objeto, nem nenhuma outra conduta concreta que, referida especificamente a ela, pudesse gerar suspeita fundada de que portava entorpecentes.
+  > 6. A circunstância de o companheiro da recorrente ser conhecido da polícia por suposto envolvimento criminoso não se projeta automaticamente sobre ela. A suspeita há de recair sobre a pessoa efetivamente abordada, com base em dados objetivos relativos à sua conduta no momento da diligência, e não sobre vínculos pessoais ou familiares com terceiros investigados. Admitir o contrário equivaleria a validar uma forma de responsabilidade por associação incompatível com as garantias do Estado Democrático de Direito.
+  > 7. O local da abordagem é uma via pública. O acórdão recorrido não registrou que o endereço fosse reconhecido, à época, como ponto de tráfico de entorpecentes de forma estável e notória. Ainda que assim fosse, a simples permanência em localidade associada ao tráfico também não configura, por si só, fundada suspeita apta a legitimar a revista pessoal de qualquer indivíduo presente no lugar.
+  > 8. A eventual coerência dos depoimentos dos policiais militares entre si não supre a ausência de justa causa para a busca pessoal. O standard probatório exigido pelo art. 244 do Código de Processo Penal deve ser aferido com base no que existia antes da diligência, e não retroativamente validado pelo encontro fortuito de substância ilícita. A descoberta do entorpecente não convalida a revista realizada sem fundada suspeita prévia.
+  > 9. Reconhecida a ilicitude da busca pessoal, todas as provas dela decorrentes são igualmente nulas, nos termos do art. 157, § 1º, do Código de Processo Penal, pela teoria dos frutos da árvore envenenada. Sem as provas obtidas por derivação do ato ilegal, a materialidade delitiva não se sustenta, impondo-se o restabelecimento da sentença absolutória.
+  > 10. Recurso especial provido.
+  > (REsp n. 2.260.696/PA, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
+
+## 429. REsp nº 2151118 / PR (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
+- Resumo: Denúncia anônima sem investigação prévia e anuência do morador não documentada não justificam busca domiciliar (art. 157 do CPP); provas ilícitas e absolvição.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2151118.pdf
+- Ementa oficial:
+  > PENAL E PROCESSUAL PENAL. RECURSO ESPECIAL. TRÁFICO DE DROGAS. BUSCA DOMICILIAR SUBSIDIADA EM DENÚNCIA ANÔNIMA. AUSÊNCIA DE PRÉVIA INVESTIGAÇÃO OU CAMPANA. NULIDADE. AUSÊNCIA DE REGISTRO DA ANUÊNCIA DO MORADOR. ABSOLVIÇÃO.
+  > 1. Hipótese em que a prova decorrente do ingresso policial no domicílio deve ser reputada ilícita, porque conforme consta na sentença e no acórdão, os policiais teriam se dirigido à residência do acusado, em razão de denúncia anônima, sem nenhuma notícia de prévia investigação ou campana que justificassem as fundadas razões para a medida.
+  > 2. Embora as instâncias ordinárias tenham asseverado que o acesso dos policiais ao domicílio do acusado foi franqueado, não há comprovação de que tal acesso tenha ocorrido nos moldes delimitados no julgamento do HC n. 598.051/SP.
+  > 3. Recurso especial provido.
+  > (REsp n. 2.151.118/PR, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
+
+## 430. AgRg no REsp nº 1860570 / MT (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Corrupção passiva · Lavagem de dinheiro
+- Resumo: Receber ou repassar vantagem por interposta pessoa, como exaurimento da corrupção, não configura lavagem sem atos autônomos de ocultação ou dissimulação (art. 1º da Lei 9.613/1998); absolvição restabelecida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-1860570.pdf
+- Ementa oficial:
+  > AGRAVO REGIMENTAL EM RECURSO ESPECIAL. CORRUPÇÃO PASSIVA. LAVAGEM DE CAPITAIS. TRANSFERÊNCIA DE VALORES POR INTERPOSTA PESSOA. MERO EXAURIMENTO DO DELITO ANTECEDENTE. AUSÊNCIA DE ATOS AUTÔNOMOS DE OCULTAÇÃO OU DISSIMULAÇÃO. PRECEDENTE DO SUPREMO TRIBUNAL FEDERAL (AP 644). ABSOLVIÇÃO RESTABELECIDA.
+  > 1. O simples recebimento ou repasse de vantagem indevida por intermédio de interposta pessoa, quando inserido na própria dinâmica do delito antecedente, não configura, por si só, o crime de lavagem de capitais.
+  > 2. A caracterização do delito previsto no art. 1º da Lei n. 9.613/1998 exige a demonstração de atos autônomos de ocultação, dissimulação ou reintegração de bens, direitos ou valores, distintos daqueles necessários à consumação ou ao exaurimento da infração penal antecedente.
+  > 3. Hipótese em que a moldura fática delineada pelas instâncias ordinárias evidencia que a utilização da parte agravante como interposta pessoa se destinou exclusivamente a viabilizar o recebimento da vantagem indevida pelo parlamentar, sem a prática de condutas autônomas aptas a caracterizar a lavagem de capitais.
+  > 4. Agravo regimental provido para restabelecer a absolvição da parte agravante quanto ao delito de lavagem de capitais.
+  > (AgRg no REsp n. 1.860.570/MT, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)

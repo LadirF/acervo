@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 5 de 104 (decisões 41 a 50)
+# Acervo de Jurisprudência — Cury Advogados — parte 5 de 110 (decisões 41 a 50)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 924 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 979 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,134 +8,198 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 41. REsp nº 2294198 / SC (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 27/11/2026.
-- Crime / Tema: Crimes ambientais
-- Resumo: Crime ambiental (art. 38-A da Lei 9.605/1998) que deixa vestígios exige laudo pericial; sem justificativa para a falta da perícia, absolvição.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2294198.pdf
-
-## 42. AgRg no AREsp nº 3319483 / SP (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 27/11/2026.
-- Crime / Tema: Ameaça · Execução penal
-- Resumo: A prestação de serviços à comunidade não pode ser imposta como condição especial do regime aberto (Súmula 493/STJ e Tema 20/STJ); agravo desprovido (Súmula 182), mas HC de ofício afasta a obrigação e mantém a condenação por ameaça.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3319483.pdf
+## 41. AgRg no AREsp nº 3050727 / SC (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
+- Crime / Tema: Crimes contra a ordem tributária
+- Resumo: Autoria de sonegação de ICMS (art. 1º da Lei 8.137/1990) não decorre só do contrato social e de presunções, com o ônus transferido à defesa: vedada a responsabilidade penal objetiva; absolvição.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3050727.pdf
 - Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL EM AGRAVO EM RECURSO ESPECIAL. AMEAÇA E SUBTRAÇÃO DE INCAPAZ. IMPUGNAÇÃO INSUFICIENTE DOS FUNDAMENTOS DA INADMISSIBILIDADE. SÚMULA 182/STJ. PRECLUSÃO CONSUMATIVA. INOVAÇÃO RECURSAL.
-  > 1. Deve ser mantida a decisão que não conheceu do agravo em recurso especial diante da ausência de impugnação específica e suficiente dos óbices relativos à Súmula 283/STF, à demonstração do dissídio jurisprudencial e à Súmula 7/STJ.
-  > 2. A complementação da fundamentação apenas no agravo regimental não supera a preclusão consumativa. A inovação recursal não impede, contudo, o reconhecimento de flagrante ilegalidade para fins de concessão de habeas corpus de ofício.
-  > 3. A imposição de prestação de serviços à comunidade como condição especial do regime aberto contraria o Tema Repetitivo 20 e a Súmula 493/STJ.
-  > 4. Agravo regimental improvido. Habeas corpus concedido de ofício.
-  > (AgRg no AREsp n. 3.319.483/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 19/11/2026, DJEN de 27/11/2026.)
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. CRIME CONTRA A ORDEM TRIBUTÁRIA. SONEGAÇÃO DE ICMS POR TREZE VEZES. VENDAS EM CARTÃO OMITIDAS NAS DECLARAÇÕES FISCAIS ENTRE 2008 E 2010. SÚMULA N. 7/STJ AFASTADA. REVALORAÇÃO JURÍDICA DE PREMISSAS INCONTROVERSAS. AUTORIA FUNDADA NA CONDIÇÃO DE SÓCIA ADMINISTRADORA E EM PRESUNÇÕES. RESPONSABILIDADE PENAL OBJETIVA VEDADA. ÔNUS PROBATÓRIO TRANSFERIDO À DEFESA. ABSOLVIÇÃO QUE SE IMPÕE. PEDIDO SUBSIDIÁRIO DE ACORDO DE NÃO PERSECUÇÃO PENAL PREJUDICADO. PROVIMENTO.
+  > I. Caso em exame
+  > 1. Agravo regimental interposto contra decisão monocrática que conheceu do agravo para não conhecer do recurso especial, pela incidência das Súmulas n. 7 e 83/STJ, e manteve a condenação da agravante à pena de 3 (três) anos e 4 (quatro) meses de reclusão, em regime aberto, substituída por duas restritivas de direitos, e ao pagamento de 16 (dezesseis) dias-multa, pelo crime do art. 1º, I, II e V, da Lei n. 8.137/1990, por treze vezes, na forma do art. 71 do Código Penal.
+  > 2. A condenação refere-se à omissão, nas declarações de informação do movimento econômico da filial de empresa têxtil, de vendas realizadas com cartões de crédito e débito em janeiro e fevereiro de 2008 e de setembro de 2009 a julho de 2010, com supressão de ICMS que, em 3/8/2016, correspondia a R$ 28.088,81. O Tribunal de origem fundou a autoria no contrato social e afirmou a responsabilidade criminal da agravante mesmo na hipótese de não ter ela participado efetivamente da sonegação.
+  > II. Questão em discussão
+  > 3. A questão em discussão consiste em saber se a autoria do crime de sonegação fiscal pode ser extraída somente da condição de sócia administradora da pessoa jurídica, com atribuição à defesa do ônus de demonstrar o desconhecimento das fraudes, e se o exame dessa questão esbarra na Súmula n. 7/STJ.
+  > III. Razões de decidir
+  > 4. A Súmula n. 7/STJ não impede a revaloração jurídica de fatos incontroversos expressamente delineados no acórdão recorrido. A defesa aceita as premissas fixadas na origem e sustenta apenas que delas não se extrai a autoria.
+  > 5. Ser sócio ou administrador de pessoa jurídica é fato penalmente neutro. A responsabilidade penal é subjetiva e exige a demonstração de conduta individualizada, ligada ao resultado e animada pelo dolo.
+  > 6. O acórdão recorrido fundou a autoria apenas no contrato social, admitiu a responsabilidade criminal da agravante ainda que não tivesse participado da sonegação e atribuiu à defesa o ônus de provar o desconhecimento das fraudes. Não apontou conduta concreta que a ligasse à omissão das vendas nas declarações fiscais. Configuram-se responsabilidade penal objetiva e inversão do ônus da prova da autoria, o que impõe a absolvição.
+  > 7. Absolvida a agravante, fica prejudicado o pedido subsidiário de remessa dos autos ao Ministério Público para manifestação sobre o acordo de não persecução penal.
+  > IV. Dispositivo
+  > 8. Agravo regimental provido para dar provimento ao recurso especial e absolver a agravante.
+  > (AgRg no AREsp n. 3.050.727/SC, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
 
-## 43. Rcl nº 102.347 / SP (STF)
-- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 27/11/2026.
+## 42. AREsp nº 3432325 / DF (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
+- Crime / Tema: Crimes contra a honra · Violência doméstica · Nulidade processual
+- Resumo: O incidente de insanidade mental (art. 149 do CPP) é prova pericial em favor da defesa e não pode ser imposto contra a sua oposição; em apelação exclusiva do réu, anular a sentença para apurar inimputabilidade, com risco de medida de segurança, é reformatio in pejus (art. 617 do CPP; Súmula 525/STF); acórdão cassado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3432325.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. CONDENAÇÃO POR INJÚRIA QUALIFICADA CONTRA PESSOA IDOSA EM CONTEXTO DE VIOLÊNCIA DOMÉSTICA. FILHO COM DIAGNÓSTICO DE ESQUIZOFRENIA QUE OFENDEU A GENITORA. APELAÇÃO EXCLUSIVA DO RÉU COM PEDIDO ABSOLUTÓRIO. SENTENÇA ANULADA PELO TRIBUNAL DE ORIGEM. PRELIMINAR SUSCITADA SOMENTE PELA PROCURADORIA DE JUSTIÇA. CONVERSÃO DO JULGAMENTO EM DILIGÊNCIA PARA EXAME DE INSANIDADE MENTAL. OPOSIÇÃO EXPRESSA DA DEFESA TÉCNICA. REVALORAÇÃO JURÍDICA DE PREMISSAS INCONTROVERSAS. VIOLAÇÃO DOS ARTS. 149 E 617 DO CPP CONFIGURADA. PERÍCIA INSTITUÍDA EM FAVOR DO ACUSADO. IMPOSIÇÃO COMPULSÓRIA INADMISSÍVEL. ANULAÇÃO QUE EXPÕE O RECORRENTE A MEDIDA DE SEGURANÇA. REFORMATIO IN PEJUS NOS TERMOS DA SÚMULA N. 525/STF. PROVIMENTO.
+  > I. Caso em exame
+  > 1. Agravo em recurso especial interposto pelo réu contra decisão que inadmitiu o recurso especial pela incidência das Súmulas n. 7 e 83/STJ. O recorrente foi condenado pela prática do crime de injúria qualificada contra a própria genitora, pessoa idosa, em contexto de violência doméstica, à pena de 1 (um) ano e 2 (dois) meses de reclusão, em regime aberto, substituída por duas restritivas de direitos, e absolvido das imputações de descumprimento de medida protetiva de urgência e de violação de domicílio.
+  > 2. Em apelação exclusiva da defesa, que pleiteava a absolvição por atipicidade e por insuficiência de provas, o Tribunal de origem acolheu preliminar suscitada pela Procuradoria de Justiça, anulou a sentença e converteu o julgamento em diligência para submeter o réu a exame médico-legal, diante de indícios de esquizofrenia paranoide. Os embargos de declaração da defesa, que se opôs expressamente ao exame, foram rejeitados ao fundamento de que a anuência defensiva é prescindível.
+  > II. Questão em discussão
+  > 3. A questão em discussão consiste em saber se o Tribunal de origem, no julgamento de apelação exclusiva da defesa, pode anular a sentença condenatória e determinar a instauração de incidente de insanidade mental não requerido e expressamente recusado pela defesa técnica.
+  > III. Razões de decidir
+  > 4. O agravo impugnou especificamente os óbices da decisão de inadmissão. A controvérsia é jurídica e parte das premissas fáticas fixadas no acórdão recorrido, o que afasta a Súmula n. 7/STJ. Os precedentes invocados para aplicar a Súmula n. 83/STJ não tratam da imposição do exame em recurso exclusivo da defesa.
+  > 5. Em recurso exclusivo do réu, o tribunal não pode agravar sua situação (art. 617 do CPP). A anulação da sentença, aceita pela acusação, para apurar a inimputabilidade expõe o recorrente a absolvição imprópria com imposição de medida de segurança, gravame vedado pela Súmula n. 525/STF e reconhecido pelo Supremo Tribunal Federal em caso análogo.
+  > 6. O incidente de insanidade mental é prova pericial constituída em favor da defesa e não pode ser determinado compulsoriamente quando a defesa a ele se opõe. A nulidade por cerceamento de defesa não se declara contra a vontade da parte a quem a garantia aproveita, à míngua de prejuízo (arts. 563 e 565 do CPP).
+  > IV. Dispositivo
+  > 7. Agravo conhecido para dar provimento ao recurso especial.
+  > (AREsp n. 3.432.325/DF, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
+
+## 43. AREsp nº 3404150 / SP (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
 - Crime / Tema: Execução penal
-- Resumo: SV 26: exame criminológico exige motivação concreta e individualizada; a progressão deve ser examinada pelos dados atuais da execução.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-102347.pdf
-
-## 44. HC nº 1126223 / RS (STJ)
-- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 26/11/2026.
-- Crime / Tema: Outros crimes
-- Resumo: Incêndio que deixa vestígios exige perícia; sem justificativa para dispensá-la, a prova testemunhal não supre a materialidade (arts. 158 e 173 do CPP); HC não conhecido, mas ordem concedida de ofício para absolver.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1126223.pdf
-
-## 45. REsp nº 2166454 / MG (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior; redator do acórdão: Min. Og Fernandes. Sexta Turma. Publicado em 26/11/2026.
-- Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio · Tráfico privilegiado · Dosimetria
-- Resumo: Flagrante na rua não autoriza entrar na casa sem mandado, fundadas razões ou prova idônea do consentimento: provas do domicílio ilícitas (art. 157 do CPP); busca pessoal válida e condenação mantida, com pena reduzida (tráfico privilegiado em 2/3, regime aberto); maioria.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2166454.pdf
+- Resumo: Exame criminológico obrigatório para progressão (art. 112, § 1º, da LEP, Lei 14.843/2024) é novatio legis in pejus e não alcança crime anterior; gravidade do crime e extensão da pena não bastam para exigi-lo; exigência afastada, ressalvado novo exame por fato concreto da execução.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3404150.pdf
 - Ementa oficial:
-  > PENAL E PROCESSUAL PENAL. RECURSO ESPECIAL. TRÁFICO DE DROGAS (ART. 33, CAPUT, DA LEI N. 11.343/2006). BUSCA PESSOAL. FUNDADA SUSPEITA (ART. 244 DO CPP). LOCAL CONHECIDO PELA MERCANCIA ILÍCITA. MUDANÇA BRUSCA DE COMPORTAMENTO E DIREÇÃO AO AVISTAR POLICIAIS. LICITUDE DAS APREENSÕES EM VIA PÚBLICA. BUSCA DOMICILIAR SEM MANDADO JUDICIAL. AUSÊNCIA DE FUNDADAS RAZÕES E DE COMPROVAÇÃO DO CONSENTIMENTO DO MORADOR. ILICITUDE DAS PROVAS OBTIDAS NA RESIDÊNCIA (ART. 157 DO CPP). SUBSISTÊNCIA DA CONDENAÇÃO PELO ACERVO PROBATÓRIO REMANESCENTE. REDIMENSIONAMENTO DA PENA. APLICAÇÃO DA MINORANTE DO ART. 33, § 4º, DA LEI N. 11.343/2026. RECURSO ESPECIAL PARCIALMENTE PROVIDO.
-  > 1. Nos termos do art. 244 do CPP e da jurisprudência do Supremo Tribunal Federal e desta Corte Superior, a busca pessoal independe de mandado judicial quando amparada em fundadas razões objetivamente justificadas que indiquem a posse de arma proibida ou de objetos que constituam corpo de delito.
-  > 2. Na hipótese, a abordagem realizada em local notoriamente conhecido pela intensa traficância foi precedida de reação evasiva concreta do acusado, que, ao perceber a aproximação da viatura policial, levantou-se de onde estava sentado, atravessou a rua e afastou-se em direção oposta, legitimando a revista pessoal e a subsequente varredura nas imediações, com a validade das apreensões de dinheiro trocado e porções de maconha em via pública.
-  > 3. Por outro lado, o flagrante verificado em via pública não autoriza, por si só, o ingresso sem mandado judicial na residência do abordado situada em local diverso, quando ausentes elementos prévios que indiquem a ocorrência de crime permanente no interior do imóvel e não há comprovação idônea do consentimento livre e voluntário do morador, impondo-se a declaração de ilicitude e o desentranhamento das provas obtidas no domicílio (art. 157 do CPP).
-  > 4. Subsiste a condenação pelo delito do art. 33, caput, da Lei n. 11.343/2006, consideradas as provas válidas, impondo-se o redimensionamento da pena-base ao mínimo legal e a aplicação do redutor previsto no art. 33, § 4º, da mesma Lei na fração máxima de 2/3, diante da primariedade, dos bons antecedentes e demais dados informados pela origem.
-  > 5. Recurso especial parcialmente provido para reconhecer a ilicitude apenas do ingresso domiciliar, mantendo-se a condenação com base nas provas remanescentes e redimensionada a pena nos termos da fundamentação.
-  > (REsp n. 2.166.454/MG, relator Ministro Sebastião Reis Júnior, redator do acórdão Ministro Og Fernandes, Sexta Turma, julgado em 19/11/2026, DJEN de 26/11/2026.)
+  > EXECUÇÃO PENAL. AGRAVO EM RECURSO ESPECIAL. CONDENAÇÃO POR HOMICÍDIO QUALIFICADO, OCULTAÇÃO DE CADÁVER E CORRUPÇÃO DE MENORES. FATOS DE 2016. APENADA PRIMÁRIA COM BOM COMPORTAMENTO E SEM FALTAS DISCIPLINARES. PROGRESSÃO AO REGIME ABERTO CONDICIONADA A EXAME CRIMINOLÓGICO. ÓBICES DAS SÚMULAS N. 7 E 518/STJ AFASTADOS. REVALORAÇÃO JURÍDICA DE PREMISSAS INCONTROVERSAS. OBRIGATORIEDADE DA PERÍCIA INTRODUZIDA PELA LEI N. 14.843/2024. NOVATIO LEGIS IN PEJUS QUE NÃO RETROAGE. GRAVIDADE DOS CRIMES E EXTENSÃO DA PENA. FUNDAMENTAÇÃO INIDÔNEA. AUSÊNCIA DE FATO CONCRETO DESFAVORÁVEL NA EXECUÇÃO. PROVIMENTO.
+  > I. Caso em exame
+  > 1. Agravo em recurso especial interposto pela defesa contra decisão que inadmitiu o recurso especial pelos óbices das Súmulas n. 7 e 518/STJ. A apenada cumpre a pena de 20 (vinte) anos de reclusão por homicídio qualificado, ocultação de cadáver e corrupção de menores, crimes praticados em 18/5/2016, e teve o pedido de progressão ao regime aberto condicionado à realização de exame criminológico.
+  > 2. O Tribunal de origem manteve a exigência por reputar de natureza processual e de aplicação imediata o art. 112, § 1º, da Lei de Execução Penal, com a redação dada pela Lei n. 14.843/2024, e por considerar a gravidade dos crimes e o término da pena previsto para 2034.
+  > II. Questão em discussão
+  > 3. A questão em discussão consiste em saber (i) se o agravo impugnou especificamente os fundamentos da decisão de inadmissão; (ii) se a obrigatoriedade do exame criminológico introduzida pela Lei n. 14.843/2024 alcança crime praticado antes de sua vigência; e (iii) se a gravidade dos crimes e a extensão da pena remanescente bastam para fundamentar a exigência da perícia.
+  > III. Razões de decidir
+  > 4. O agravo impugnou de forma específica os dois fundamentos da decisão de inadmissão. A controvérsia envolve a revaloração jurídica de premissas incontroversas fixadas pelas instâncias ordinárias, o que afasta a Súmula n. 7/STJ, e o recurso especial aponta violação dos arts. 2º do Código Penal e 112 da Lei de Execução Penal, servindo a referência à Súmula n. 439/STJ apenas de reforço argumentativo, o que afasta a Súmula n. 518/STJ.
+  > 5. A exigência obrigatória do exame criminológico introduzida pela Lei n. 14.843/2024 constitui novatio legis in pejus e não alcança os crimes praticados antes de sua vigência (art. 5º, XL, da Constituição Federal e art. 2º do Código Penal). Para esses crimes, a perícia depende de decisão motivada nas peculiaridades do caso, nos termos da Súmula n. 439/STJ e da Súmula Vinculante n. 26/STF.
+  > 6. A gravidade dos crimes já foi sopesada na condenação, e a extensão da pena é considerada no cálculo do requisito objetivo. As instâncias ordinárias não apontaram nenhum fato concreto do curso da execução que justificasse o exame, e os registros prisionais são todos favoráveis à apenada: bom comportamento atestado, nenhuma falta disciplinar, trabalho contínuo e retorno regular de todas as saídas temporárias.
+  > 7. O julgado da Primeira Turma do Supremo Tribunal Federal invocado pelo acórdão recorrido, proferido em reclamação e sem efeito vinculante, não altera a orientação da Quinta Turma, que continua a exigir motivação baseada em elementos concretos e atuais da execução penal.
+  > IV. Dispositivo
+  > 8. Agravo conhecido para dar provimento ao recurso especial.
+  > (AREsp n. 3.404.150/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
 
-## 46. AgRg no REsp nº 2172719 / SC (STJ)
-- Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 26/11/2026.
-- Crime / Tema: Organização criminosa · Prova digital · Busca e apreensão
-- Resumo: Mandado de busca não autoriza devassar o celular de adolescente terceira não investigada, sem ordem judicial específica nem suspeita individualizada: excesso, e as provas derivadas caem por falta de fonte independente; agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2172719.pdf
+## 44. AgRg no AREsp nº 3212529 / MG (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Nulidade processual
+- Resumo: Excepcionalmente, a falta de intimação, por falha do Judiciário, de testemunha presencial arrolada como imprescindível, com prejuízo concreto às teses defensivas, anula o júri mesmo sem protesto em plenário; agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3212529.pdf
 - Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NO RECURSO ESPECIAL. ORGANIZAÇÃO CRIMINOSA. ACESSO A DADOS DE CELULAR DE TERCEIRO ADOLESCENTE. EXCESSO NO CUMPRIMENTO DE MANDADO. PROVAS ILÍCITAS. RECURSO NÃO PROVIDO.
-  > I. CASO EM EXAME
-  > 1. Agravo regimental interposto contra decisão que conheceu do recurso especial e negou-lhe provimento, mantendo a conclusão de ilicitude do acesso a dados de celular pertencente a adolescente terceira não investigada e a invalidação das provas derivadas.
-  > II. QUESTÃO EM DISCUSSÃO
-  > 2. Há quatro questões em discussão: (i) saber se o art. 240 do CPP autoriza apreensão e perícia ampla de aparelhos eletrônicos eventualmente encontrados, alcançando bens de terceiro não investigado; (ii) saber se a apreensão do celular configura serendipidade apta a legitimar o acesso aos dados sem justa causa individualizada; (iii) saber se é juridicamente suficiente autorização genérica para acesso ao conteúdo de dados de celular de terceiro, especialmente de adolescente; e (iv) saber se incide a regra de exclusão das provas ilícitas e das derivadas prevista no art. 157 do CPP.
-  > III. RAZÕES DE DECIDIR
-  > 3. A busca domiciliar regularmente autorizada não afasta a exigência de justa causa individualizada para medidas invasivas que atinjam terceiro não investigado, sendo insuficiente a leitura ampliativa do art. 240 do CPP para legitimar a devassa de dados.
-  > 4. A serendipidade pressupõe achado fortuito dentro dos limites da diligência, não dispensando a demonstração de suspeita concreta e vínculo objetivo com o raio subjetivo da ordem judicial; ausente essa vinculação, o acesso a dados de terceiro configura excesso na execução do mandado.
-  > 5. O acesso ao conteúdo de dados armazenados em telefone celular demanda autorização judicial específica, fundamentação concreta e delimitação da finalidade, sendo inválida a autorização genérica quando dirigida a bens de terceiros.
-  > 6. A titularidade do aparelho por adolescente impõe proteção reforçada à intimidade, exigindo maior rigor na avaliação da proporcionalidade da medida e na reserva de jurisdição.
-  > 7.Ausente fonte independente e decorrendo as imputações de elementos extraídos do celular de terceiro, incide a regra do art. 157 do CPP para exclusão da prova ilícita e das derivadas.
-  > IV. DISPOSITIVO
-  > 8. Agravo regimental não provido.
-  > (AgRg no REsp n. 2.172.719/SC, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 19/11/2026, DJEN de 26/11/2026.)
+  > PENAL E PROCESSO PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. TRIBUNAL DO JÚRI. HOMICÍDIO QUALIFICADO. NULIDADE DA SESSÃO DE JULGAMENTO. TESTEMUNHA PRESENCIAL ARROLADA PELA DEFESA COM CLÁUSULA DE IMPRESCINDIBILIDADE. AUSÊNCIA DE EXPEDIÇÃO DE MANDADO DE INTIMAÇÃO. FALHA IMPUTÁVEL AO PODER JUDICIÁRIO. CERCEAMENTO DE DEFESA. PREJUÍZO CONCRETO DEMONSTRADO. PLENITUDE DE DEFESA. RECONHECIMENTO DE OFÍCIO. POSSIBILIDADE EXCEPCIONAL. PRECLUSÃO AFASTADA. AGRAVO REGIMENTAL DESPROVIDO.
+  > 1. A ausência de intimação de testemunha arrolada para o julgamento pelo Tribunal do Júri configura, em regra, nulidade relativa, sujeita à arguição oportuna e à demonstração de prejuízo, nos termos dos arts. 563, 564, III, "h", 571 e 572 do Código de Processo Penal. Na hipótese, contudo, a defesa arrolou tempestivamente testemunha que presenciou os fatos, com cláusula de imprescindibilidade, cuja oitiva em plenário foi inviabilizada pela ausência de expedição do mandado de intimação por falha do próprio Poder Judiciário; e o prejuízo à plenitude de defesa foi concretamente reconhecido pelo Tribunal de origem, diante da relevância do depoimento para o esclarecimento da dinâmica dos fatos e sua relação direta com as teses defensivas.
+  > 2. A ausência de protesto durante a sessão plenária ou de alegação específica nas razões de apelação não impede, excepcionalmente, o reconhecimento de ofício de nulidade absoluta decorrente de violação à plenitude de defesa, quando demonstrado prejuízo relevante. A alegada continuidade da atuação do mesmo defensor e a adoção de providências quanto a outra testemunha ausente não afastam, por si sós, a gravidade da falha estatal nem o prejuízo reconhecido na origem.
+  > 3. A manutenção da nulidade reconhecida pela Corte de origem não implica afastamento generalizado das regras de preclusão ou presunção automática de prejuízo, mas reconhecimento de que, na hipótese concreta, a falha imputável ao aparelho judiciário, associada à relevância da prova testemunhal e ao prejuízo identificado pelo Tribunal estadual, justifica a preservação da nulidade em proteção ao contraditório, à plenitude de defesa e ao devido processo legal.
+  > 4. Agravo regimental a que se nega provimento.
+  > (AgRg no AREsp n. 3.212.529/MG, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
 
-## 47. AgRg no REsp nº 2248664 / CE (STJ)
-- Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 26/11/2026.
-- Crime / Tema: Ameaça · Violência doméstica · Testemunho indireto
-- Resumo: Palavra da vítima sem corroboração idônea, áudio de WhatsApp não juntado e testemunhos indiretos frágeis não bastam para condenar por ameaça e descumprimento de medida protetiva; absolvição, decretada pelo STJ, mantida no agravo do MP.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2248664.pdf
+## 45. AREsp nº 3301612 / GO (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
+- Crime / Tema: Homicídio qualificado · Prova digital · Tribunal do Júri
+- Resumo: Acesso policial, sem autorização judicial nem consentimento, aos dados de celular apreendido no flagrante é ilícito, conforme a jurisprudência do STJ (Súmula 83/STJ); REsp do MP não conhecido e mantida a anulação da pronúncia, com nova decisão só sobre provas autônomas.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3301612.pdf
 - Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL EM RECURSO ESPECIAL. VIOLÊNCIA DOMÉSTICA. AMEAÇA E DESCUMPRIMENTO DE MEDIDA PROTETIVA. PROVA ORAL NÃO CORROBORADA. ARQUIVO DE ÁUDIO NÃO JUNTADO. INSUFICIÊNCIA PROBATÓRIA. ABSOLVIÇÃO MANTIDA. AGRAVO REGIMENTAL NÃO PROVIDO.
-  > I. CASO EM EXAME
-  > 1. Trata-se de agravo regimental interposto pelo Ministério Público contra decisão monocrática que deu provimento ao recurso especial da defesa para absolver o réu da prática dos crimes previstos no art. 147 do Código Penal e no art. 24-A da Lei n. 11.340/2006, com fundamento no art. 386, VII, do CPP.
-  > II. QUESTÃO EM DISCUSSÃO
-  > 2. A controvérsia cinge-se em definir se a palavra da vítima, isoladamente ou amparada em testemunhos indiretos frágeis, é suficiente para sustentar a condenação penal, notadamente quando a prova material direta (arquivo de áudio contendo suposta ameaça via WhatsApp) não foi juntada aos autos pela acusação.
-  > III. RAZÕES DE DECIDIR
-  > 3. Embora a jurisprudência desta Corte confira especial relevância à palavra da vítima em crimes praticados no contexto de violência doméstica, tal relato deve ser minimamente corroborado por outros elementos de prova colhidos sob o crivo do contraditório.
-  > 4. Sendo a infração suscetível de deixar vestígio material digital (arquivo de áudio), a não apresentação da mídia impede a verificação técnica e frustra o exercício do contraditório, não se mostrando suficiente a prova oral isolada (CPP, arts. 155 e 158).
-  > 5. No caso dos autos, a acusação fundamentou-se no envio de uma mensagem de áudio, cuja mídia não foi anexada ao processo, impossibilitando a perícia e o exercício da ampla defesa. A prova oral indireta mostrou-se frágil e vacilante, não sendo capaz de suprir a ausência da prova material, o que impõe a manutenção da absolvição em respeito ao princípio do in dubio pro reo.
-  > IV. DISPOSITIVO
-  > 6. Agravo regimental não provido.
-  > (AgRg no REsp n. 2.248.664/CE, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 19/11/2026, DJEN de 26/11/2026.)
+  > DIREITO PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. PRONÚNCIA POR HOMICÍDIO QUALIFICADO, EXTORSÃO, OCULTAÇÃO DE CADÁVER, FURTO QUALIFICADO E TRÁFICO DE DROGAS. ANULAÇÃO PELA CORTE ESTADUAL. ACESSO A DADOS DE CELULARES APREENDIDOS NO FLAGRANTE SEM AUTORIZAÇÃO JUDICIAL. RECURSO DO MINISTÉRIO PÚBLICO. ALEGADA PRECLUSÃO DA NULIDADE. TESE NÃO EXAMINADA PELO ACÓRDÃO RECORRIDO. ART. 619 DO CPP NÃO INDICADO COMO VIOLADO. AUSÊNCIA DE PREQUESTIONAMENTO. ILICITUDE DA PROVA DIGITAL. ENTENDIMENTO ALINHADO À JURISPRUDÊNCIA DO STJ. INCIDÊNCIA DA SÚMULA N. 83/STJ. PRETENSO APROVEITAMENTO DOS ELEMENTOS POR FONTE INDEPENDENTE. NEXO CAUSAL E PREJUÍZO RESERVADOS AO MAGISTRADO DE ORIGEM NA RENOVAÇÃO DA DECISÃO. REEXAME DE PROVAS VEDADO PELA SÚMULA N. 7/STJ. NÃO CONHECIMENTO.
+  > I. Caso em exame
+  > 1. Agravo em recurso especial interposto pelo Ministério Público do Estado de Goiás contra decisão que inadmitiu, pela Súmula n. 7/STJ, recurso especial interposto contra acórdão que deu provimento ao recurso em sentido estrito da defesa para anular a decisão que pronunciou os agravados pela suposta prática de homicídio qualificado, extorsão, ocultação de cadáver e, quanto a alguns deles, furto qualificado e tráfico de drogas.
+  > 2. O Tribunal de origem reputou ilícito o acesso dos agentes policiais aos dados armazenados nos aparelhos celulares apreendidos na prisão em flagrante, sem autorização judicial prévia nem consentimento dos titulares, e assentou que a pronúncia fez referência expressa a fotografias e a comprovantes de transferências bancárias assim obtidos. Determinou o desentranhamento desse material e a prolação de nova decisão, reservando ao juízo de origem a aferição do nexo de causalidade e da eventual fonte independente.
+  > 3. O recorrente aponta violação dos arts. 157, §§ 1º e 2º, e 563 do CPP, sustentando a preclusão da nulidade, a ausência de prejuízo e o aproveitamento das provas por fonte independente ou descoberta inevitável, diante da posterior autorização judicial de quebra do sigilo e do acervo probatório autônomo.
+  > II. Questão em discussão
+  > 4. A questão em discussão consiste em saber se o recurso especial reúne condições de conhecimento quanto às teses de preclusão da nulidade, de licitude da prova digital e de aproveitamento dos elementos de convicção por fonte independente, sem prejuízo para a defesa.
+  > III. Razões de decidir
+  > 5. A tese de preclusão não foi examinada pelo acórdão recorrido, e o recurso especial não apontou violação do art. 619 do CPP, o que impede o prequestionamento ficto e atrai a Súmula n. 211/STJ.
+  > 6. A conclusão de que é ilícito o acesso, sem autorização judicial ou consentimento do titular, aos dados de aparelho celular apreendido por ocasião da prisão em flagrante alinha-se à jurisprudência do STJ, o que atrai a Súmula n. 83/STJ, aplicável também ao recurso especial fundado na alínea "a" do permissivo constitucional.
+  > 7. O acórdão recorrido não negou a possibilidade de fonte independente ou de descoberta inevitável: reservou ao juízo de origem a aferição do nexo de causalidade e determinou nova pronúncia apenas com base em provas idôneas e autônomas. Concluir que a menção da pronúncia ao material ilícito foi inócua, que tais elementos derivam de fonte autônoma ou que não houve prejuízo exigiria o reexame do conjunto probatório, vedado pela Súmula n. 7/STJ.
+  > IV. Dispositivo
+  > 8. Agravo conhecido para não conhecer do recurso especial.
+  > (AREsp n. 3.301.612/GO, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
 
-## 48. AgRg no REsp nº 2283204 / SP (STJ)
-- Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 26/11/2026.
-- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
-- Resumo: A Súmula 7/STJ impede restabelecer a preventiva por tráfico que o tribunal de origem revogou por ausência de periculum libertatis concreto; juízo prospectivo sobre pena e regime não fundamenta a prisão; agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2283204.pdf
+## 46. AREsp nº 3426568 / SP (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
+- Resumo: Peso da droga (4,1 kg de maconha), ocultação no veículo e atuação com o companheiro, nas premissas fixadas pelo acórdão, não afastam o tráfico privilegiado; natureza e quantidade só modulam a fração (Temas 1.154 e 1.241/STJ); parcial provimento: redutor de 1/6 e regime semiaberto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3426568.pdf
 - Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. TRÁFICO DE DROGAS. PRISÃO PREVENTIVA. REVOGAÇÃO PELO TRIBUNAL DE ORIGEM. AUSÊNCIA DE PERICULUM LIBERTATIS. SÚMULA 7/STJ. AGRAVO REGIMENTAL NÃO PROVIDO.
-  > I. CASO EM EXAME
-  > 1. Agravo regimental interposto pelo Ministério Público contra decisão monocrática que não conheceu de recurso especial, com fundamento na Súmula 7/STJ, mantendo acórdão do Tribunal de origem que concedeu liberdade provisória a acusado de tráfico de drogas
-  > II. QUESTÃO EM DISCUSSÃO
-  > 2. A questão em discussão consiste em saber se a revisão do acórdão recorrido para restabelecer a prisão preventiva demanda o reexame do conjunto fático-probatório (Súmula 7/STJ) ou se trata de mera revaloração jurídica.
-  > III. RAZÕES DE DECIDIR
-  > 3. A análise da prisão cautelar não admite juízo prospectivo acerca de pena, regime ou substituição de reprimenda, impondo-se fundamentação concreta e individualizada do periculum libertatis para justificar a segregação.
-  > 4. O Tribunal de origem assentou, com base na proporcionalidade e necessidade, a inexistência de perigo concreto à ordem pública, ao processo ou à aplicação da lei penal.
-  > 5. Para infirmar tais premissas e restabelecer a custódia cautelar, seria inevitável o reexame de fatos e provas, providência inviável na via eleita, incidindo o óbice da Súmula 7/STJ.
-  > IV. DISPOSITIVO
-  > 6. Agravo regimental não provido.
-  > (AgRg no REsp n. 2.283.204/SP, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 19/11/2026, DJEN de 26/11/2026.)
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. TRÁFICO DE DROGAS. RÉ PRIMÁRIA PASSAGEIRA DO VEÍCULO CONDUZIDO PELO COMPANHEIRO. 4,1KG DE MACONHA ESCONDIDOS EM CAIXA DE SOM NO PORTA-MALAS. MINORANTE DO TRÁFICO PRIVILEGIADO NEGADA PELO VOLUME E PELO ACONDICIONAMENTO. REVALORAÇÃO JURÍDICA DE PREMISSAS FIXADAS NA ORIGEM. PESO DA DROGA COMO DADO ISOLADO INAPTO A IMPEDIR O REDUTOR. OCULTAÇÃO DA CARGA E CONCURSO DE AGENTES INERENTES AO PRÓPRIO TRANSPORTE. BINÔMIO NATUREZA E QUANTIDADE RESERVADO À ESCOLHA DA FRAÇÃO. VALORAÇÃO NA TERCEIRA FASE IMPOSTA PELOS TEMAS N. 1.154 E 1.241/STJ. REDUÇÃO DE 1/6. REGIME FECHADO SEM CIRCUNSTÂNCIA AUTÔNOMA. SEMIABERTO PARA CONDENADA NÃO REINCIDENTE COM PENA-BASE NO MÍNIMO. PARCIAL PROVIMENTO.
+  > I. Caso em exame
+  > 1. Agravo em recurso especial interposto pela ré contra decisão que inadmitiu o recurso especial pelas Súmulas n. 283/STF e 7/STJ. A agravante, primária, foi condenada pela prática do crime previsto no art. 33, caput, da Lei n. 11.343/2006 à pena de 5 (cinco) anos de reclusão, em regime inicial fechado, e ao pagamento de 500 (quinhentos) dias-multa, por transportar com o companheiro cerca de 4.130 g de maconha, a maior parte escondida em caixa de som no porta-malas do veículo. O Tribunal de origem manteve a condenação e negou o redutor do tráfico privilegiado com base na quantidade da droga, na forma de acondicionamento e na atuação conjunta com o corréu.
+  > II. Questão em discussão
+  > 2. A questão em discussão consiste em saber se a quantidade de droga, sua ocultação no veículo e a atuação conjunta com o companheiro demonstram dedicação a atividades criminosas apta a afastar a minorante do art. 33, § 4º, da Lei n. 11.343/2006 e, superado esse ponto, quais são a fração de redução e o regime inicial cabíveis.
+  > III. Razões de decidir
+  > 3. O agravo impugnou de forma específica os dois fundamentos da decisão de inadmissão, e o recurso especial combateu a conclusão do acórdão sobre a dedicação a atividades criminosas, o que afasta a Súmula n. 283/STF. A controvérsia resolve-se sobre as premissas fixadas pelo Tribunal de origem, sem reexame de provas.
+  > 4. A Terceira Seção assentou que a quantidade e a natureza da droga, isoladamente, não afastam a minorante e podem servir à modulação da fração, orientação reafirmada nos Temas n. 1.154 e 1.241/STJ, segundo os quais o binômio deve ser valorado preferencialmente na terceira fase. A ocultação da droga no porta-malas e o concurso com o companheiro descrevem o próprio transporte e não revelam habitualidade criminosa. A ação penal em curso mencionada na sentença tampouco pode impedir o redutor, nos termos do Tema n. 1.139/STJ.
+  > 5. Reconhecida a minorante, a apreensão de mais de 4 kg de maconha, não valorada na primeira fase, justifica a fração de 1/6, o que conduz a pena a 4 (quatro) anos e 2 (dois) meses de reclusão e 416 (quatrocentos e dezesseis) dias-multa.
+  > 6. A condenada primária, com pena-base no mínimo legal, faz jus ao regime semiaberto (art. 33, § 2º, alínea "b", do CP), porque as circunstâncias invocadas para o regime fechado são as mesmas tidas por inidôneas para negar a minorante e a quantidade de droga já modulou a fração. A substituição da pena privativa de liberdade segue vedada pelo art. 44, I, do CP.
+  > IV. Dispositivo
+  > 7. Agravo conhecido para dar parcial provimento ao recurso especial.
+  > (AREsp n. 3.426.568/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
 
-## 49. AgRg no HC nº 1088069 / SC (STJ)
-- Decisão colegiada. Relator: Min. Carlos Pires Brandão; redator do acórdão: Min. Og Fernandes. Sexta Turma. Publicado em 26/11/2026.
-- Crime / Tema: Homicídio no trânsito · Tribunal do Júri · Dosimetria
-- Resumo: Homicídio no trânsito com dolo eventual: a qualificadora do recurso que dificultou a defesa (art. 121, § 2º, IV) é incompatível, pois a surpresa é inerente ao sinistro; HC de ofício, por maioria, afasta só essa qualificadora e manda refazer a dosimetria.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1088069.pdf
+## 47. AREsp nº 3417438 / SP (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria · Revisão criminal
+- Resumo: A mera condição de "mula" e a quantidade (cerca de 15 kg de maconha), isoladamente, não autorizam concluir integração a organização criminosa nem afastam o art. 33, § 4º, da Lei 11.343/2006, e a negativa do redutor nesse quadro autoriza a procedência parcial da revisão criminal; redutor de 1/6.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3417438.pdf
 - Ementa oficial:
-  > PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NO HABEAS CORPUS. HOMICÍDIO QUALIFICADO NO TRÂNSITO. DOLO EVENTUAL. RECURSO QUE DIFICULTOU OU TORNOU IMPOSSÍVEL A DEFESA DA VÍTIMA (ART. 121, § 2º, IV, DO CP). INCOMPATIBILIDADE. SURPRESA INERENTE À DINÂMICA DO SINISTRO. AUSÊNCIA DE EMPREGO DELIBERADO DE ARTIFÍCIO QUE DIFICULTE A DEFESA. AGRAVO REGIMENTAL IMPROVIDO. CONCESSÃO DA ORDEM DE OFÍCIO.
-  > 1. A incidência da qualificadora prevista no art. 121, § 2º, IV, do Código Penal exige o emprego consciente e deliberado, pelo agente, de meio ou modo de execução apto a dificultar ou impossibilitar a reação defensiva da vítima, não bastando a mera surpresa ou ausência de tempo de reação decorrente da dinâmica natural do evento delituoso.
-  > 2. A qualificadora do recurso que dificultou ou impossibilitou a defesa do ofendido é incompatível com o homicídio praticado na direção de veículo automotor com dolo eventual, hipótese em que o agente não utiliza ardil premeditado para surpreender a vítima, mas assume o risco de produzir o resultado em decorrência de sua conduta.
-  > 3. Na hipótese, o paciente, sob efeito de álcool, realizou manobras perigosas na condução de caminhão e perdeu o controle do veículo em curva, colidindo com árvores e causando a morte da vítima, que ocupava o banco do carona, dinâmica na qual não se verifica o uso deliberado do automóvel como instrumento de surpresa para tolher a defesa do ofendido.
-  > 4. Agravo regimental improvido, mas concedida a ordem de habeas corpus de ofício para determinar ao Tribunal de origem que refaça a dosimetria da pena, afastando a qualificadora do art. 121, § 2º, IV, do Código Penal.
-  > (AgRg no HC n. 1.088.069/SC, relator Ministro Carlos Pires Brandão, redator do acórdão Ministro Og Fernandes, Sexta Turma, julgado em 12/11/2026, DJEN de 26/11/2026.)
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. REVISÃO CRIMINAL. CONDENAÇÃO POR TRÁFICO INTERESTADUAL DE DROGAS. TRANSPORTE DE 15KG DE MACONHA EM ÔNIBUS MEDIANTE PAGA. RÉU PRIMÁRIO COM PENA-BASE NO MÍNIMO LEGAL. REDUTOR DO ART. 33, § 4º, DA LEI N. 11.343/2006 NEGADO PELA QUANTIDADE. PAPEL DE TRANSPORTADOR INVOCADO PELO ACÓRDÃO. REVALORAÇÃO JURÍDICA DE PREMISSAS INCONTROVERSAS. ÓBICE DA SÚMULA N. 7/STJ AFASTADO. DOSIMETRIA REVISÁVEL APENAS EM CONTRARIEDADE AO TEXTO EXPRESSO DA LEI. CONDIÇÃO DE MULA INSUFICIENTE PARA DEMONSTRAR INTEGRAÇÃO A ORGANIZAÇÃO CRIMINOSA. VOLUME DE ENTORPECENTE APTO SOMENTE A MODULAR A FRAÇÃO. APLICAÇÃO DO PATAMAR DE 1/6. PARCIAL PROVIMENTO.
+  > I. Caso em exame
+  > 1. Agravo em recurso especial interposto pelo réu contra decisão que inadmitiu o recurso especial pelas Súmulas n. 283/STF e 7/STJ. O recurso especial impugna acórdão que julgou improcedente revisão criminal ajuizada contra sentença, transitada em julgado sem recurso, que condenou o réu à pena de 5 (cinco) anos e 10 (dez) meses de reclusão, em regime inicial semiaberto, e 583 (quinhentos e oitenta e três) dias-multa, por transportar 14.980 g de maconha em ônibus, de Mato Grosso do Sul para São Paulo, mediante promessa de pagamento de R$ 1.500,00, e negou a minorante do art. 33, § 4º, da Lei n. 11.343/2006.
+  > II. Questão em discussão
+  > 2. A questão em discussão consiste em saber se a negativa do tráfico privilegiado, fundada na quantidade da droga e nas circunstâncias do transporte, contraria o texto expresso do art. 33, § 4º, da Lei n. 11.343/2006, de modo a autorizar a procedência da revisão criminal com base no art. 621, I, do Código de Processo Penal.
+  > III. Razões de decidir
+  > 3. O agravo impugnou especificamente os dois óbices da decisão de inadmissão, ao demonstrar que o recurso especial enfrentou os fundamentos do acórdão recorrido e ao indicar as premissas fáticas incontroversas cuja consequência jurídica se discute. O recurso especial, por sua vez, atacou ambos os fundamentos do acórdão, o que afasta a Súmula n. 283/STF, e pede apenas a revaloração jurídica dos fatos fixados na origem, o que afasta a Súmula n. 7/STJ.
+  > 4. A dosimetria da pena pode ser revista em revisão criminal quando houver contrariedade ao texto expresso da lei ou à evidência dos autos, e a ausência de apelação contra a sentença não impede o ajuizamento da ação revisional, que exige apenas o trânsito em julgado.
+  > 5. A minorante exige primariedade, bons antecedentes, não dedicação a atividades criminosas e não integração a organização criminosa. A quantidade de droga, sozinha, não a afasta, e a mera condição de "mula" tampouco autoriza, isoladamente, a conclusão de que o agente integra organização criminosa. A sentença negou o redutor somente pela quantidade de droga, referida, ademais, em volume superior ao apreendido, e o acórdão da revisão acrescentou circunstâncias que descrevem apenas a condição de transportador eventual, sem elemento concreto de vínculo estável e permanente com grupo criminoso.
+  > 6. Não valorada na primeira fase, a quantidade expressiva de maconha justifica a fração mínima de 1/6. Pena redimensionada para 4 (quatro) anos, 10 (dez) meses e 10 (dez) dias de reclusão, em regime inicial semiaberto, e 485 (quatrocentos e oitenta e cinco) dias-multa.
+  > IV. Dispositivo
+  > 7. Agravo conhecido para dar parcial provimento ao recurso especial.
+  > (AREsp n. 3.417.438/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
 
-## 50. AgRg no HC nº 1101865 / SP (STJ)
-- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 26/11/2026.
-- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Corrupção ativa · Prisão e medidas cautelares
-- Resumo: Sentença condenatória sem fato novo e contemporâneo não basta para agravar a situação cautelar de ré mãe de filhos menores de 12 anos; mantida a prisão domiciliar monitorada (CPP, arts. 318 e 318-A); agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1101865.pdf
+## 48. AREsp nº 3342253 / SP (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado
+- Resumo: Quantidade apreendida (cerca de 495 g de cocaína e maconha), único fundamento do afastamento do redutor e sem dedicação criminosa reconhecida na origem, não afasta o tráfico privilegiado; natureza e quantidade só modulam a fração (Temas 1.154 e 1.241/STJ); agravo não conhecido, HC de ofício e retorno à origem para fixar fração, regime e substituição.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3342253.pdf
 - Ementa oficial:
-  > AGRAVO REGIMENTAL NO HABEAS CORPUS. TRÁFICO DE DROGAS, ASSOCIAÇÃO PARA O TRÁFICO E CORRUPÇÃO ATIVA. RÉ BENEFICIADA COM PRISÃO DOMICILIAR E COM A FIXAÇÃO DE CAUTELARES. PRISÃO PREVENTIVA RESTABELECIDA NA SENTENÇA SEM FUNDAMENTAÇÃO NOVA. AGRAVAMENTO DA SITUAÇÃO CAUTELAR NÃO JUSTIFICADO. AGRAVO REGIMENTAL DO MINISTÉRIO PÚBLICO NÃO PROVIDO.
-  > 1. Agravo regimental interposto pelo órgão ministerial estadual contra decisão que concedeu a ordem de habeas corpus para substituir a prisão preventiva da paciente por prisão domiciliar, mediante monitoração eletrônica, cumulada com cautelares diversas.
-  > 2. A paciente foi condenada pelos crimes de tráfico de drogas, associação para o tráfico e corrupção ativa. Durante a instrução criminal, a prisão preventiva da denunciada foi substituída por prisão domiciliar, em razão de sua condição de mãe de filhos menores de 12 anos; posteriormente, o Juiz fixou cautelares diversas. Por ocasião da sentença, a custódia provisória foi restabelecida.
-  > 3. A controvérsia consiste em saber se há justificativa concreta para o agravamento da situação cautelar da paciente.
-  > 4. A superveniência de condenação sem trânsito em julgado não basta para justificar o restabelecimento de prisão preventiva anteriormente flexibilizada. Para tanto, era imprescindível a indicação de fato novo e contemporâneo, apto a demonstrar a insuficiência das medidas alternativas anteriormente impostas, o que não ocorreu na espécie.
-  > 5. Apesar das considerações do regimental, em outro habeas corpus, esta Corte deferiu à paciente a prisão domiciliar, e a sentença não indica situação superveniente, excepcional e concreta, relacionada ao melhor interesse das crianças, apta a afastar a incidência dos arts. 318 e 318-A do Código de Processo Penal.
-  > 6. Agravo regimental não provido.
-  > (AgRg no HC n. 1.101.865/SP, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 19/11/2026, DJEN de 26/11/2026.)
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. TRÁFICO DE DROGAS. APREENSÃO DE 100G DE COCAÍNA E 395G DE MACONHA EM 733 PORÇÕES. ÓBICE DA SÚMULA N. 7/STJ ATACADO DE FORMA GENÉRICA. MERO APELO À REVALORAÇÃO JURÍDICA SEM INDICAÇÃO DE PREMISSAS FÁTICAS INCONTROVERSAS. INCIDÊNCIA DA SÚMULA N. 182/STJ. MINORANTE DO TRÁFICO PRIVILEGIADO AFASTADA APENAS PELO VOLUME APREENDIDO. DEDICAÇÃO A ATIVIDADES CRIMINOSAS REJEITADA PELO PRÓPRIO ACÓRDÃO. ILEGALIDADE FLAGRANTE. DADO ISOLADO INAPTO A IMPEDIR O REDUTOR. BINÔMIO NATUREZA E QUANTIDADE RESERVADO À ESCOLHA DA FRAÇÃO. VALORAÇÃO NA TERCEIRA FASE IMPOSTA PELOS TEMAS N. 1.154 E 1.241/STJ. RETORNO À ORIGEM PARA NOVA DOSIMETRIA. NÃO CONHECIMENTO. ORDEM CONCEDIDA DE OFÍCIO.
+  > I. Caso em exame
+  > 1. Agravo em recurso especial interposto pelo réu contra decisão que inadmitiu o recurso especial pela incidência da Súmula n. 7/STJ. O réu foi condenado pelo crime de tráfico de drogas por guardar e manter em depósito 398 porções de cocaína, com peso líquido de 100 g, e 335 porções de maconha, com peso líquido de 395,4 g. A sentença aplicou a minorante do art. 33, § 4º, da Lei n. 11.343/2006 na fração de 2/3 e fixou a pena de 1 (um) ano e 8 (oito) meses de reclusão, em regime aberto, substituída por restritivas de direitos. O Tribunal de origem deu parcial provimento à apelação do Ministério Público para afastar a minorante. A pena foi redimensionada para 5 (cinco) anos de reclusão, em regime semiaberto, e 500 (quinhentos) dias-multa, sem substituição.
+  > II. Questão em discussão
+  > 2. A questão em discussão consiste em saber se o agravo impugnou de forma específica o óbice da Súmula n. 7/STJ e se o afastamento do tráfico privilegiado fundado apenas na quantidade de drogas configura ilegalidade flagrante apta à concessão de habeas corpus de ofício.
+  > III. Razões de decidir
+  > 3. A afirmação genérica de que o recurso especial busca a revaloração jurídica dos fatos, sem a indicação das premissas fáticas incontroversas do acórdão recorrido e sem relação com a tese do apelo nobre, não impugna de forma específica a Súmula n. 7/STJ. Incide a Súmula n. 182/STJ.
+  > 4. A Terceira Seção assentou que a natureza e a quantidade da droga, isoladamente, não afastam a minorante do tráfico privilegiado e podem servir à modulação da fração de redução. Nos Temas n. 1.154 e 1.241/ STJ, fixou-se que o binômio deve ser valorado preferencialmente na terceira fase da dosimetria, para modular a fração de diminuição.
+  > 5. O Tribunal de origem afastou o redutor exclusivamente pela quantidade de drogas e registrou que não ficou comprovado que o réu fizesse do crime seu meio de vida. A ilegalidade é flagrante e se extrai das premissas do próprio acórdão. Em recurso exclusivo da defesa, não cabe agregar fundamento que a origem não adotou.
+  > 6. Reconhecida a minorante, a escolha da fração, à luz do binômio natureza e quantidade, também impugnada na apelação ministerial, cabe ao Tribunal de origem, que deverá, em seguida, fixar o regime inicial e examinar a substituição da pena privativa de liberdade por restritivas de direitos.
+  > IV. Dispositivo
+  > 7. Agravo em recurso especial não conhecido. Ordem concedida de ofício para reconhecer o tráfico privilegiado.
+  > (AREsp n. 3.342.253/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
+
+## 49. AgRg no AREsp nº 3368071 / SP (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
+- Resumo: Ações penais em curso, inclusive por fatos posteriores, não afastam o tráfico privilegiado (Tema 1.139/STJ), e o fato posterior não prova dedicação ao crime ao tempo do delito; agravo regimental desprovido, mas HC de ofício restabelece o redutor de 2/3 (pena de 1 ano e 8 meses, semiaberto, sem substituição).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3368071.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. TRÁFICO DE DROGAS. 290G DE MACONHA E 65G DE COCAÍNA EM PORÇÕES INDIVIDUAIS. FUNDAMENTO DA DECISÃO DE INADMISSÃO NÃO IMPUGNADO. INCIDÊNCIA DA SÚMULA N. 182/STJ. ÓBICE DA SÚMULA N. 7/STJ ATACADO DE FORMA GENÉRICA. MERO APELO À REVALORAÇÃO JURÍDICA SEM INDICAÇÃO DE PREMISSAS FÁTICAS INCONTROVERSAS. MINORANTE DO TRÁFICO PRIVILEGIADO NEGADA APENAS POR AÇÕES PENAIS EM CURSO POR FATOS POSTERIORES. ILEGALIDADE FLAGRANTE. TESE VINCULANTE DO TEMA N. 1.139/STJ. FRAÇÃO DE 2/3. REGIME SEMIABERTO PELA PENA-BASE ACIMA DO MÍNIMO LEGAL. DESPROVIMENTO. ORDEM CONCEDIDA DE OFÍCIO.
+  > I. Caso em exame
+  > 1. Agravo regimental interposto pela defesa contra decisão da Presidência do Superior Tribunal de Justiça que não conheceu do agravo em recurso especial por ausência de impugnação específica da Súmula n. 7/STJ, um dos fundamentos da decisão que inadmitiu o recurso especial.
+  > 2. O réu foi condenado pela prática do crime de tráfico de drogas, pela apreensão de 108 porções de maconha (290 g), 49 pinos de cocaína (65 g) e 4 porções de skunk (0,4 g). A sentença aplicou a minorante do art. 33, § 4º, da Lei n. 11.343/2006 na fração de 2/3 e fixou a pena de 1 (um) ano e 8 (oito) meses de reclusão, em regime aberto, substituída por restritivas de direitos. O Tribunal de origem, em apelação do Ministério Público, afastou a minorante pelo envolvimento posterior do réu em outros delitos, inclusive roubo pelo qual estaria preso provisoriamente, e fixou a pena de 5 (cinco) anos de reclusão, em regime fechado.
+  > II. Questão em discussão
+  > 3. A questão em discussão consiste em saber (i) se o agravo em recurso especial impugnou especificamente a Súmula n. 7/STJ; e (ii) se o afastamento da minorante do tráfico privilegiado, fundado em ações penais em curso por fatos posteriores, configura ilegalidade flagrante apta à concessão de habeas corpus de ofício.
+  > III. Razões de decidir
+  > 4. A impugnação da Súmula n. 7/STJ não se satisfaz com a afirmação genérica de que o recurso especial busca a correta aplicação da lei federal à luz da moldura fática fixada na origem. O agravo não relacionou o argumento a nenhuma das teses do recurso especial nem indicou as premissas incontroversas do acórdão que, revaloradas, conduziriam ao resultado pretendido. A aplicação do óbice sem individualizar as teses não dispensava esse ônus mínimo, e a decisão de inadmissão, incindível, deve ser impugnada em sua integralidade.
+  > 5. É vedada a utilização de inquéritos e ações penais em curso para impedir a aplicação do art. 33, § 4º, da Lei n. 11.343/2006 (Tema n. 1.139/STJ). O fato posterior tampouco demonstra dedicação a atividades criminosas ao tempo do crime, e a natureza e a quantidade das drogas, já valoradas na pena-base, não sustentam, por si, o afastamento do redutor. Restabelece-se a fração de 2/3 da sentença, e a pena definitiva passa a 1 (um) ano e 8 (oito) meses de reclusão e 166 (cento e sessenta e seis) dias-multa.
+  > 6. A circunstância judicial desfavorável que elevou a pena-base autoriza o regime semiaberto e impede a substituição da pena (arts. 33, § 3º, e 44, III, do Código Penal), mas não o regime fechado, dois graus acima do previsto para a pena aplicada a réu primário.
+  > IV. Dispositivo
+  > 7. Agravo regimental desprovido. Ordem concedida de ofício para restabelecer a minorante do tráfico privilegiado e redimensionar a pena.
+  > (AgRg no AREsp n. 3.368.071/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
+
+## 50. AREsp nº 3361660 / MT (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Revisão criminal
+- Resumo: O Tema 1.139/STJ (ações em curso não afastam o tráfico privilegiado) é o entendimento pacífico e relevante que, excepcionalmente, autoriza a revisão criminal, e o trânsito em julgado não impede sua aplicação; agravo não conhecido, HC de ofício: redutor de 2/3, regime aberto e penas restritivas.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3361660.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. CONDENAÇÃO DEFINITIVA POR TRÁFICO DE DROGAS. APREENSÃO DE 9 PORÇÕES DE PASTA-BASE DE COCAÍNA. IMPROCEDÊNCIA DA REVISÃO CRIMINAL. ÓBICE DA SÚMULA N. 7/STJ ATACADO DE FORMA GENÉRICA. RAZÕES APOIADAS EM MOLDURA FÁTICA DIVERSA DAQUELA FIXADA NA ORIGEM. MINORANTE DO TRÁFICO PRIVILEGIADO NEGADA APENAS POR AÇÕES PENAIS EM CURSO. ILEGALIDADE FLAGRANTE. TESE VINCULANTE DO TEMA N. 1.139/STJ. COISA JULGADA QUE NÃO IMPEDE SUA APLICAÇÃO. PEQUENA QUANTIDADE DE DROGA. FRAÇÃO DE 2/3. REGIME ABERTO E SUBSTITUIÇÃO POR RESTRITIVAS DE DIREITOS. NÃO CONHECIMENTO. ORDEM CONCEDIDA DE OFÍCIO.
+  > I. Caso em exame
+  > 1. Agravo em recurso especial interposto pelo réu contra decisão que inadmitiu o recurso especial pela incidência da Súmula n. 7/STJ. O recurso especial impugna acórdão que julgou improcedente revisão criminal ajuizada contra condenação definitiva por tráfico de drogas, à pena de 5 (cinco) anos de reclusão, em regime inicial semiaberto, e 500 (quinhentos) dias-multa, pela apreensão de 9 (nove) porções de pasta-base de cocaína, com massa líquida de 19,5951g, em que a minorante do art. 33, § 4º, da Lei n. 11.343/2006 foi negada porque o réu respondia a outras ações penais.
+  > II. Questão em discussão
+  > 2. Há duas questões em discussão: (i) saber se o agravo impugnou de forma específica o óbice da Súmula n. 7/STJ; e (ii) saber se há ilegalidade flagrante, apta à concessão da ordem de ofício, no afastamento do tráfico privilegiado com fundamento apenas em ações penais em curso, mantido na revisão criminal sob o argumento de que o Tema n. 1.139/STJ não alcançaria a condenação transitada em julgado.
+  > III. Razões de decidir
+  > 3. Não se conhece do agravo que deixa de impugnar, de forma específica, todos os fundamentos da decisão de inadmissão (art. 932, III, do CPC; art. 253, parágrafo único, I, do RISTJ; Súmula n. 182/STJ).
+  > 4. O agravo limitou-se a afirmar que se buscaria a revaloração jurídica de fatos incontroversos e partiu de moldura fática diversa daquela fixada na origem, ao atribuir o afastamento do redutor à apreensão de 500g de cocaína e de balança de precisão, quando a sentença o negou apenas em razão de ações penais em curso.
+  > 5. É vedada a utilização de inquéritos e de ações penais em curso para impedir a aplicação do art. 33, § 4º, da Lei n. 11.343/2006 (Tema n. 1.139/STJ). A tese repetitiva constitui o entendimento pacífico e relevante que, excepcionalmente, autoriza a revisão criminal fundada em mudança de jurisprudência, e o trânsito em julgado da condenação não impede sua aplicação.
+  > 6. Ao réu primário, sem antecedentes e com todas as circunstâncias judiciais favoráveis, flagrado com pequena quantidade de droga, aplica-se a fração máxima de 2/3, com fixação do regime inicial aberto e substituição da pena privativa de liberdade por restritivas de direitos (art. 33, § 2º, alínea "c", e art. 44 do CP; Súmula Vinculante n. 59/STF).
+  > IV. Dispositivo
+  > 7. Agravo em recurso especial não conhecido. Ordem concedida de ofício para redimensionar a pena para 1 (um) ano e 8 (oito) meses de reclusão, em regime inicial aberto, e 166 (cento e sessenta e seis) dias-multa, substituída por duas restritivas de direitos.
+  > (AREsp n. 3.361.660/MT, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)

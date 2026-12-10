@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 104 de 104 (decisões 1031 a 1038)
+# Acervo de Jurisprudência — Cury Advogados — parte 104 de 110 (decisões 1031 a 1040)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 924 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 979 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,82 +8,102 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 1031. Súmula nº 51 (STJ)
+## 1031. Súmula nº 500 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 17/09/1992. Publicado em 24/09/1992.
-- Crime / Tema: Contravenções penais
-- Resumo: No jogo do bicho, a punição do intermediador independe de identificar apostador ou banqueiro.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-51.pdf
+- Súmula aprovada pela Terceira Seção em 23/10/2013. Publicado em 28/10/2013.
+- Crime / Tema: Corrupção de menores
+- Resumo: Corrupção de menores (art. 244-B do ECA) é crime formal: dispensa prova da efetiva corrupção.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-500.pdf
 - Ementa oficial:
-  > A punição do intermediador, no jogo do bicho, independe da identificação do "apostador" ou do "banqueiro".
-  > (Súmula n. 51, Terceira Seção, julgado em 17/9/1992, DJ de 24/9/1992.)
+  > A configuração do crime do art. 244-B do ECA independe da prova da efetiva corrupção do menor, por se tratar de delito formal.
+  > (Súmula n. 500, Terceira Seção, julgado em 23/10/2013, DJe de 28/10/2013.)
 
-## 1032. Súmula nº 53 (STJ)
+## 1032. Súmula nº 501 (STJ)
 - **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 17/09/1992. Publicado em 24/09/1992.
-- Crime / Tema: Competência
-- Resumo: Civil acusado de crime contra instituições militares estaduais é julgado pela Justiça Comum Estadual.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-53.pdf
+- Súmula aprovada pela Terceira Seção em 23/10/2013. Publicado em 28/10/2013.
+- Crime / Tema: Tráfico de drogas · Dosimetria
+- Resumo: Lei 11.343/2006 retroage se, aplicada por inteiro, for mais favorável; vedada a combinação de leis.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-501.pdf
 - Ementa oficial:
-  > Compete à Justiça Comum Estadual processar e julgar civil acusado de prática de crime contra instituições militares estaduais.
-  > (Súmula n. 53, Terceira Seção, julgado em 17/9/1992, DJ de 24/9/1992.)
+  > É cabível a aplicação retroativa da Lei n. 11.343/2006, desde que o resultado da incidência das suas disposições, na íntegra, seja mais favorável ao réu do que o advindo da aplicação da Lei n. 6.368/1976, sendo vedada a combinação de leis.
+  > (Súmula n. 501, Terceira Seção, julgado em 23/10/2013, DJe de 28/10/2013.)
 
-## 1033. Súmula nº 48 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 20/08/1992. Publicado em 25/08/1992.
-- Crime / Tema: Estelionato · Competência
-- Resumo: Estelionato com cheque falsificado: competente o juízo do local da obtenção da vantagem ilícita.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-48.pdf
-- Ementa oficial:
-  > Compete ao juízo do local da obtenção da vantagem ilícita processar e julgar crime de estelionato cometido mediante falsificação de cheque.
-  > (Súmula n. 48, Terceira Seção, julgado em 20/8/1992, DJ de 25/8/1992.)
-
-## 1034. Súmula nº 42 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Corte Especial em 14/05/1992. Publicado em 20/05/1992.
-- Crime / Tema: Competência
-- Resumo: Crimes contra sociedade de economia mista são da Justiça Comum Estadual.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-42.pdf
-- Ementa oficial:
-  > Compete à Justiça Comum Estadual processar e julgar as causas cíveis em que é parte sociedade de economia mista e os crimes praticados em seu detrimento.
-  > (Súmula n. 42, Corte Especial, julgado em 14/5/1992, DJ de 20/5/1992.)
-
-## 1035. Súmula nº 38 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 19/03/1992. Publicado em 27/03/1992.
-- Crime / Tema: Competência
-- Resumo: Contravenção penal é da Justiça Estadual, mesmo em detrimento de bens, serviços ou interesse da União.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-38.pdf
-- Ementa oficial:
-  > Compete à Justiça Estadual Comum, na vigência da Constituição de 1988, o processo por contravenção penal, ainda que praticada em detrimento de bens, serviços ou interesse da União ou de suas entidades.
-  > (Súmula n. 38, Terceira Seção, julgado em 19/3/1992, DJ de 27/3/1992.)
-
-## 1036. Súmula nº 24 (STJ)
+## 1033. Súmula nº 502 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 04/04/1991. Publicado em 10/04/1991.
-- Crime / Tema: Estelionato · Dosimetria
-- Resumo: Estelionato contra autarquia da previdência social leva a causa de aumento do art. 171, § 3º, do CP.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-24.pdf
+- Súmula aprovada pela Terceira Seção em 23/10/2013. Publicado em 28/10/2013.
+- Crime / Tema: Violação de direito autoral
+- Resumo: Expor à venda CDs e DVDs piratas é crime do art. 184, § 2º, do CP.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-502.pdf
 - Ementa oficial:
-  > Aplica-se ao crime de estelionato, em que figure como vítima entidade autárquica da previdência social, a qualificadora do § 3º, do art. 171 do Código Penal.
-  > (Súmula n. 24, Terceira Seção, julgado em 4/4/1991, DJ de 10/4/1991.)
+  > Presentes a materialidade e a autoria, afigura-se típica, em relação ao crime previsto no art. 184, § 2º, do CP, a conduta de expor à venda CDs e DVDs piratas.
+  > (Súmula n. 502, Terceira Seção, julgado em 23/10/2013, DJe de 28/10/2013.)
 
-## 1037. Súmula nº 17 (STJ)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 20/11/1990. Publicado em 28/11/1990.
-- Crime / Tema: Estelionato · Crimes de falso
-- Resumo: Falso que se exaure no estelionato, sem mais potencialidade lesiva, é por ele absorvido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-17.pdf
+## 1034. Súmula nº 491 (STJ)
+- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
+- Súmula aprovada pela Terceira Seção em 08/08/2012. Publicado em 13/08/2012.
+- Crime / Tema: Execução penal
+- Resumo: É inadmissível a progressão de regime per saltum.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-491.pdf
 - Ementa oficial:
-  > Quando o falso se exaure no estelionato, sem mais potencialidade lesiva, é por este absorvido.
-  > (Súmula n. 17, Terceira Seção, julgado em 20/11/1990, DJ de 28/11/1990.)
+  > É inadmissível a chamada progressão per saltum de regime prisional.
+  > (Súmula n. 491, Terceira Seção, julgado em 8/8/2012, DJe de 13/8/2012.)
 
-## 1038. Súmula nº 18 (STJ)
+## 1035. Súmula nº 492 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 20/11/1990. Publicado em 28/11/1990.
-- Crime / Tema: Extinção da punibilidade
-- Resumo: Sentença que concede perdão judicial declara extinta a punibilidade, sem nenhum efeito condenatório.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-18.pdf
+- Súmula aprovada pela Terceira Seção em 08/08/2012. Publicado em 13/08/2012.
+- Crime / Tema: Ato infracional (ECA) · Tráfico de drogas
+- Resumo: Ato infracional análogo ao tráfico, por si só, não impõe internação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-492.pdf
 - Ementa oficial:
-  > A sentença concessiva do perdão judicial é declaratória da extinção da punibilidade, não subsistindo qualquer efeito condenatório.
-  > (Súmula n. 18, Terceira Seção, julgado em 20/11/1990, DJ de 28/11/1990.)
+  > O ato infracional análogo ao tráfico de drogas, por si só, não conduz obrigatoriamente à imposição de medida socioeducativa de internação do adolescente.
+  > (Súmula n. 492, Terceira Seção, julgado em 8/8/2012, DJe de 13/8/2012.)
+
+## 1036. Súmula nº 493 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 08/08/2012. Publicado em 13/08/2012.
+- Crime / Tema: Execução penal
+- Resumo: Pena substitutiva (art. 44 do CP) não pode ser condição especial do regime aberto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-493.pdf
+- Ementa oficial:
+  > É inadmissível a fixação de pena substitutiva (art. 44 do CP) como condição especial ao regime aberto.
+  > (Súmula n. 493, Terceira Seção, julgado em 8/8/2012, DJe de 13/8/2012.)
+
+## 1037. Súmula nº 471 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 23/02/2011. Publicado em 28/02/2011.
+- Crime / Tema: Execução penal
+- Resumo: Crime hediondo anterior à Lei 11.464/2007 segue o art. 112 da LEP (1/6) para progressão.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-471.pdf
+- Ementa oficial:
+  > Os condenados por crimes hediondos ou assemelhados cometidos antes da vigência da Lei n. 11.464/2007 sujeitam-se ao disposto no art. 112 da Lei n. 7.210/1984 (Lei de Execução Penal) para a progressão de regime prisional.
+  > (Súmula n. 471, Terceira Seção, julgado em 23/2/2011, DJe de 28/2/2011.)
+
+## 1038. Súmula nº 455 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 25/08/2010. Publicado em 08/09/2010.
+- Crime / Tema: Produção antecipada de provas
+- Resumo: Produção antecipada de provas do art. 366 do CPP exige fundamentação concreta; não basta o decurso do tempo.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-455.pdf
+- Ementa oficial:
+  > A decisão que determina a produção antecipada de provas com base no art. 366 do CPP deve ser concretamente fundamentada, não a justificando unicamente o mero decurso do tempo.
+  > (Súmula n. 455, Terceira Seção, julgado em 25/8/2010, DJe de 8/9/2010.)
+
+## 1039. Súmula nº 438 (STJ)
+- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
+- Súmula aprovada pela Terceira Seção em 28/04/2010. Publicado em 13/05/2010.
+- Crime / Tema: Prescrição
+- Resumo: É inadmissível a prescrição virtual, com base em pena hipotética.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-438.pdf
+- Ementa oficial:
+  > É inadmissível a extinção da punibilidade pela prescrição da pretensão punitiva com fundamento em pena hipotética, independentemente da existência ou sorte do processo penal.
+  > (Súmula n. 438, Terceira Seção, julgado em 28/4/2010, DJe de 13/5/2010.)
+
+## 1040. Súmula nº 440 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 28/04/2010. Publicado em 13/05/2010.
+- Crime / Tema: Dosimetria
+- Resumo: Pena-base no mínimo legal impede regime mais gravoso fundado só na gravidade abstrata do delito.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-440.pdf
+- Ementa oficial:
+  > Fixada a pena-base no mínimo legal, é vedado o estabelecimento de regime prisional mais gravoso do que o cabível em razão da sanção imposta, com base apenas na gravidade abstrata do delito.
+  > (Súmula n. 440, Terceira Seção, julgado em 28/4/2010, DJe de 13/5/2010.)

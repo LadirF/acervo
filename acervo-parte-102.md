@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 102 de 104 (decisões 1011 a 1020)
+# Acervo de Jurisprudência — Cury Advogados — parte 102 de 110 (decisões 1011 a 1020)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 924 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 979 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,102 +8,133 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 1011. Súmula nº 191 (STJ)
+## 1011. Súmula nº 562 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 24/02/2016. Publicado em 29/02/2016.
+- Crime / Tema: Execução penal
+- Resumo: Trabalho extramuros também dá remição no regime fechado ou semiaberto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-562.pdf
+- Ementa oficial:
+  > É possível a remição de parte do tempo de execução da pena quando o condenado, em regime fechado ou semiaberto, desempenha atividade laborativa, ainda que extramuros.
+  > (Súmula n. 562, Terceira Seção, julgado em 24/2/2016, DJe de 29/2/2016.)
+
+## 1012. Súmula nº 567 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 25/06/1997. Publicado em 01/08/1997.
-- Crime / Tema: Prescrição · Pronúncia · Tribunal do Júri
-- Resumo: A pronúncia interrompe a prescrição, mesmo que o Júri depois desclassifique o crime.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-191.pdf
+- Súmula aprovada pela Terceira Seção em 24/02/2016. Publicado em 29/02/2016.
+- Crime / Tema: Furto
+- Resumo: Vigilância eletrônica ou segurança na loja, por si só, não torna o furto crime impossível.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-567.pdf
 - Ementa oficial:
-  > A pronúncia é causa interruptiva da prescrição, ainda que o Tribunal do Júri venha a desclassificar o crime.
-  > (Súmula n. 191, Terceira Seção, julgado em 25/6/1997, DJ de 1/8/1997.)
+  > Sistema de vigilância realizado por monitoramento eletrônico ou por existência de segurança no interior de estabelecimento comercial, por si só, não torna impossível a configuração do crime de furto.
+  > (Súmula n. 567, Terceira Seção, julgado em 24/2/2016, DJe de 29/2/2016.)
 
-## 1012. Súmula nº 192 (STJ)
+## 1013. HC nº 127.483 / PR (STF)
+- Decisão colegiada. Relator: Min. Dias Toffoli. Plenário. Publicado em 04/02/2016.
+- **Resultado desfavorável à defesa:** Ordem denegada (vale pela tese)
+- Crime / Tema: Organização criminosa · Colaboração premiada
+- Resumo: O acordo de colaboração é negócio jurídico processual personalíssimo: o delatado não pode impugná-lo, mas pode confrontar em juízo as declarações do colaborador. A homologação só confere regularidade, voluntariedade e legalidade. Ordem denegada.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-127483.pdf
+- Ementa oficial:
+  > Habeas corpus. Impetração contra ato de Ministro do Supremo Tribunal Federal. Conhecimento. Empate na votação. Prevalência da decisão mais favorável ao paciente (art. 146, parágrafo único, do Regimento Interno do Supremo Tribunal Federal). Inteligência do art. 102, I, i, da Constituição Federal. Mérito. Acordo de colaboração premiada. Homologação judicial (art. 4º, § 7º, da Lei nº 12.850/13). Competência do relator (art. 21, I e II, do Regimento Interno do Supremo Tribunal Federal). Decisão que, no exercício de atividade de delibação, se limita a aferir a regularidade, a voluntariedade e a legalidade do acordo. Ausência de emissão de qualquer juízo de valor sobre as declarações do colaborador. Negócio jurídico processual personalíssimo. Impugnação por coautores ou partícipes do colaborador. Inadmissibilidade. Possibilidade de, em juízo, os partícipes ou os coautores confrontarem as declarações do colaborador e de impugnarem, a qualquer tempo, medidas restritivas de direitos fundamentais adotadas em seu desfavor. Personalidade do colaborador. Pretendida valoração como requisito de validade do acordo de colaboração. Descabimento. Vetor a ser considerado no estabelecimento das cláusulas do acordo de colaboração - notadamente na escolha da sanção premial a que fará jus o colaborador -, bem como no momento da aplicação dessa sanção pelo juiz na sentença (art. 4º, § 11, da Lei nº 12.850/13). Descumprimento de anterior acordo de colaboração. Irrelevância. Inadimplemento que se restringiu ao negócio jurídico pretérito, sem o condão de contaminar, a priori, futuros acordos de mesma natureza. Confisco. Disposição, no acordo de colaboração, sobre os efeitos extrapenais de natureza patrimonial da condenação. Admissibilidade. Interpretação do art. 26.1 da Convenção das Nações Unidas contra o Crime Organizado Transnacional (Convenção de Palermo), e do art. 37.2 da Convenção das Nações Unidas Contra a Corrupção (Convenção de Mérida). Sanção premial. Direito subjetivo do colaborador caso sua colaboração seja efetiva e produza os resultados almejados. Incidência dos princípios da segurança jurídica e da proteção da confiança. Precedente. Habeas corpus do qual se conhece. Ordem denegada.
+  > 1. Diante do empate na votação quanto ao conhecimento de habeas corpus impetrado para o Pleno contra ato de Ministro, prevalece a decisão mais favorável ao paciente, nos termos do art. 146, parágrafo único, do Regimento Interno do Supremo Tribunal Federal. Conhecimento do habeas corpus, nos termos do art. 102, I, “i”, da Constituição Federal.
+  > 2. Nos termos do art. 21, I e II, do Regimento Interno do Supremo Tribunal Federal, o relator tem poderes instrutórios para ordenar, monocraticamente, a realização de quaisquer meios de obtenção de prova (v.g., busca e apreensão, interceptação telefônica, afastamento de sigilo bancário e fiscal).
+  > 3. Considerando-se que o acordo de colaboração premiada constitui meio de obtenção de prova (art. 3º da Lei nº 12.850/13), é indubitável que o relator tem poderes para, monocraticamente, homologá-lo (art. 4º, § 7º, da Lei nº 12.850/13).
+  > 4. A colaboração premiada é um negócio jurídico processual, uma vez que, além de ser qualificada expressamente pela lei como “meio de obtenção de prova”, seu objeto é a cooperação do imputado para a investigação e para o processo criminal, atividade de natureza processual, ainda que se agregue a esse negócio jurídico o efeito substancial (de direito material) concernente à sanção premial a ser atribuída a essa colaboração.
+  > 5. A homologação judicial do acordo de colaboração, por consistir em exercício de atividade de delibação, limita-se a aferir a regularidade, a voluntariedade e a legalidade do acordo, não havendo qualquer juízo de valor a respeito das declarações do colaborador.
+  > 6. Por se tratar de negócio jurídico personalíssimo, o acordo de colaboração premiada não pode ser impugnado por coautores ou partícipes do colaborador na organização criminosa e nas infrações penais por ela praticadas, ainda que venham a ser expressamente nominados no respectivo instrumento no “relato da colaboração e seus possíveis resultados” (art. 6º, I, da Lei nº 12.850/13).
+  > 7. De todo modo, nos procedimentos em que figurarem como imputados, os coautores ou partícipes delatados - no exercício do contraditório - poderão confrontar, em juízo, as declarações do colaborador e as provas por ele indicadas, bem como impugnar, a qualquer tempo, as medidas restritivas de direitos fundamentais eventualmente adotadas em seu desfavor.
+  > 8. A personalidade do colaborador não constitui requisito de validade do acordo de colaboração, mas sim vetor a ser considerado no estabelecimento de suas cláusulas, notadamente na escolha da sanção premial a que fará jus o colaborador, bem como no momento da aplicação dessa sanção pelo juiz na sentença (art. 4º, § 11, da Lei nº 12.850/13).
+  > 9. A confiança no agente colaborador não constitui elemento de existência ou requisito de validade do acordo de colaboração.
+  > 10. Havendo previsão em Convenções firmadas pelo Brasil para que sejam adotadas “as medidas adequadas para encorajar” formas de colaboração premiada (art. 26.1 da Convenção de Palermo) e para “mitigação da pena” (art. 37.2 da Convenção de Mérida), no sentido de abrandamento das consequências do crime, o acordo de colaboração, ao estabelecer as sanções premiais a que fará jus o colaborador, pode dispor sobre questões de caráter patrimonial, como o destino de bens adquiridos com o produto da infração pelo agente colaborador.
+  > 11. Os princípios da segurança jurídica e da proteção da confiança tornam indeclinável o dever estatal de honrar o compromisso assumido no acordo de colaboração, concedendo a sanção premial estipulada, legítima contraprestação ao adimplemento da obrigação por parte do colaborador.
+  > 12. Habeas corpus do qual se conhece. Ordem denegada.
+  > (STF, HC n. 127.483/PR, relator Ministro Dias Toffoli, Tribunal Pleno, julgado em 27/8/2015, DJe de 4/2/2016.)
+
+## 1014. Inq nº 4.130 QO / PR (STF)
+- Decisão colegiada. Relator: Min. Dias Toffoli. Plenário. Publicado em 03/02/2016.
+- Crime / Tema: Organização criminosa · Lavagem de dinheiro · Corrupção passiva · Colaboração premiada · Competência
+- Resumo: Colaboração premiada não fixa competência: crimes delatados sem conexão com a investigação principal são tratados como encontro fortuito de provas e seguem as regras comuns (arts. 70 e 78 do CPP). Feito remetido à Justiça Federal de SP, com atos preservados pelo juízo aparente.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-inq-4130-qo.pdf
+- Ementa oficial:
+  > Questão de ordem no inquérito. Processual Penal. Crimes relacionados ao Ministério do Planejamento, Orçamento e Gestão. Indícios de participação de Senadora da República em ilícito penal. Remessa dos autos ao Supremo Tribunal Federal. Desmembramento do feito em relação a investigados não detentores de prerrogativa de foro. Possibilidade. Inexistência de prejuízo para a causa. Precedentes. Prevenção de Ministro da Corte que supervisiona as investigações de crimes relacionados à Petrobras. Inexistência. Ausência de conexão entre os fatos reconhecida pela Presidência da Corte. Imbricação da matéria com o desmembramento do feito e seus consectários. Necessidade de seu exame para a determinação do juízo de primeiro grau competente para processar e julgar o feito desmembrado. Crimes de organização criminosa, lavagem de dinheiro, falsidade ideológica e corrupção passiva. Colaboração premiada. Delação de crimes não conexos com a investigação primária. Equiparação ao encontro fortuito de prova. Aplicação das regras de determinação, de modificação e de concentração da competência. Inexistência de prevenção, pelas mesmas razões, tanto de Ministro da Corte quanto de juízo de origem. Crimes que, em sua maioria, se consumaram em São Paulo. Circunstância que justifica a sua atração para a Seção Judiciária daquele estado. Ressalva quanto à posterior apuração de outras infrações conexas que, por força das regras do art. 78 do Código de Processo Penal, justifiquem conclusão diversa quanto ao foro competente. Remessa do feito desmembrado à Seção Judiciária de São Paulo para livre distribuição, independentemente da publicação do acórdão. Intangibilidade dos atos praticados na origem, tendo em vista a aplicação da teoria do juízo aparente. Precedente.
+  > 1. O Supremo Tribunal Federal assentou o entendimento de que o desmembramento do feito em relação a imputados que não possuam prerrogativa de foro deve ser a regra, diante da manifesta excepcionalidade da competência ratione muneris, ressalvadas as hipóteses em que a separação possa causar prejuízo relevante. Precedentes.
+  > 2. Ausente potencial e relevante prejuízo que justifique o simultaneus processus, impõe-se o desmembramento do inquérito em relação a todos os investigados que não detêm prerrogativa de foro, a fim de que a investigação prossiga perante a Suprema Corte tão somente em relação à Senadora da República.
+  > 3. A colaboração premiada, como meio de obtenção de prova, não constitui critério de determinação, de modificação ou de concentração de competência.
+  > 4. A competência para processar e julgar os crimes delatados pelo colaborador que não sejam conexos com os fatos objeto da investigação matriz dependerá do local em que consumados, de sua natureza e da condição das pessoas incriminadas (prerrogativa de foro).
+  > 5. Os elementos de informação trazidos pelo colaborador a respeito de crimes que não sejam conexos ao objeto da investigação primária devem receber o mesmo tratamento conferido à descoberta fortuita ou ao encontro fortuito de provas em outros meios de obtenção de prova, como a busca e apreensão e a interceptação telefônica.
+  > 6. A prevenção, essencialmente, não é um critério primário de determinação da competência, mas sim de sua concentração, razão por que, inicialmente, devem ser observadas as regras ordinárias de determinação da competência, tanto ratione loci (art. 70, CPP) quanto ratione materiae.
+  > 7. Nos casos de infrações conexas, praticadas em locais diversos, hão de ser observadas as regras de determinação do foro prevalente previstas no art. 78 do Código de Processo Penal, uma vez que a conexão e a continência importam em unidade de processo e julgamento.
+  > 8. A prevenção, nos termos do art. 78, II, c, do Código de Processo Penal, constitui critério residual de aferição da competência.
+  > 9. Não haverá prorrogação da competência do juiz processante - alargando-a para que conheça de uma causa para a qual, isoladamente, não seria competente -, se não estiverem presentes i) uma das hipóteses de conexão ou de continência (arts. 76 e 77, CPP) e ii) uma das hipóteses do art. 78, II, do Código de Processo Penal.
+  > 10. Como já decidido pelo Supremo Tribunal Federal, “a conexão intersubjetiva ou instrumental decorrente do simples encontro fortuito de prova que nada tem a ver com o objeto da investigação principal não tem o condão de impor o unum et idem judex”. Do mesmo modo, “o simples encontro fortuito de prova de infração que não possui relação com o objeto da investigação em andamento não enseja o simultaneus processus” (RHC nº 120.379/RO, Primeira Turma, Relator o Ministro Luiz Fux, DJe de 24/10/14).
+  > 11. Ainda que o juízo de origem, com base nos depoimentos do imputado colaborador e nas provas por ele apresentadas, tenha decretado prisões cautelares e ordenado a quebra de sigilos bancário ou fiscal e a realização de busca e apreensão ou de interceptação telefônica, essas medidas, por si sós, não geram sua prevenção, com base no art. 83 do Código de Processo Penal, caso devam ser primariamente aplicadas as regras de competência do art. 70 do Código de Processo Penal (local da consumação) ou do art. 78, II, a ou b, do Código de Processo Penal (determinação do foro prevalente, no caso de conexão ou continência).
+  > 12. Os ilícitos em apuração nos procedimentos encaminhados pelo juízo da 13ª Vara da Seção Judiciária do Paraná se referem, dentre outros fatos, a repasses de valores por empresa prestadora de serviços de informática na gestão de empréstimos consignados de servidores federais, no âmbito do Ministério do Planejamento, Orçamento e Gestão, com a utilização, em tese, de notas fiscais falsas e de empresas de fachada.
+  > 13. Não há relação de dependência entre a apuração desses fatos e a investigação de fraudes e desvios de recursos no âmbito da Petrobras, a afastar a existência de conexão (art. 76, CPP) e de continência (art. 77, CPP) que pudessem ensejar o simultaneus processus, ainda que os esquemas fraudulentos possam eventualmente ter um operador comum e destinação semelhante (repasse de recursos a partido político ou candidato a cargo eletivo).
+  > 14. O fato de a polícia judiciária ou o Ministério Público Federal denominarem de “fases da operação Lava-jato” uma sequência de investigações sobre crimes diversos - ainda que sua gênese seja a obtenção de recursos escusos para a obtenção de vantagens pessoais e financiamento de partidos políticos ou candidaturas - não se sobrepõe às normas disciplinadoras da competência.
+  > 15. Nenhum órgão jurisdicional pode-se arvorar de juízo universal de todo e qualquer crime relacionado a desvio de verbas para fins político-partidários, à revelia das regras de competência.
+  > 16. A mesma razão (inexistência de conexão) que motivou o não reconhecimento da prevenção de Ministro da Suprema Corte que supervisiona a investigação de crimes relacionados à Petrobras estende-se ao juízo de primeiro grau.
+  > 17. Na determinação do foro prevalente, constata-se a existência de veementes indícios de que a suposta organização criminosa, ora investigada, estaria radicada em São Paulo, onde também teria sido emitida a maior parte das notas fiscais supostamente falsas e ocorrido a maior parte das movimentações e repasses de recursos, por meio de condutas que, em tese, poderiam tipificar crimes de lavagem de dinheiro.
+  > 18. Ademais, a denúncia já oferecida perante o Supremo Tribunal Federal pela Procuradoria-Geral da República, contra investigado não detentor de prerrogativa de foro, por infração ao art. 2º, § 1º, da Lei nº 12.850/13, descreve que esse crime se consumou em São Paulo (capital).
+  > 19. Considerando que o ilícito tipificado no art. 12.850/13 e a maior parte dos crimes de lavagem de dinheiro e de falsidade ideológica se consumaram em São Paulo, justifica-se a atração de todos eles para a Seção Judiciária do Estado de São Paulo, ressalvada a posterior apuração de outras infrações conexas que, por força das regras do art. 78 do Código de Processo Penal, justifiquem conclusão diversa quanto ao foro prevalente.
+  > 20. A questão de ordem se resolve no sentido do desmembramento do feito, a fim de que a investigação prossiga perante a Suprema Corte somente em relação à autoridade com prerrogativa de foro, com a consequente remessa de cópia dos autos à Seção Judiciária do Estado de São Paulo, independentemente da publicação do acórdão, para livre distribuição, preservada a validade dos atos praticados na origem, inclusive medidas cautelares, dentre as quais a prisão preventiva de um dos investigados, tendo em vista a aplicação da teoria do juízo aparente (HC nº 81.260/ES, Pleno, Relator o Ministro Sepúlveda Pertence, DJ de 19/4/02).
+  > (STF, Inq n. 4.130 QO/PR, relator Ministro Dias Toffoli, Tribunal Pleno, julgado em 23/9/2015, DJe de 3/2/2016.)
+
+## 1015. Súmula nº 546 (STJ)
 - **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 25/06/1997. Publicado em 01/08/1997.
-- Crime / Tema: Execução penal · Competência
-- Resumo: Condenado pela Justiça Federal, Militar ou Eleitoral em presídio estadual: execução pelo juízo estadual.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-192.pdf
+- Súmula aprovada pela Terceira Seção em 14/10/2015. Publicado em 19/10/2015.
+- Crime / Tema: Crimes de falso · Competência
+- Resumo: Uso de documento falso: competência definida pelo órgão a quem o documento foi apresentado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-546.pdf
 - Ementa oficial:
-  > Compete ao juízo das execuções penais do Estado a execução das penas impostas a sentenciados pela Justiça Federal, Militar ou Eleitoral, quando recolhidos a estabelecimentos sujeitos a administração estadual.
-  > (Súmula n. 192, Terceira Seção, julgado em 25/6/1997, DJ de 1/8/1997.)
+  > A competência para processar e julgar o crime de uso de documento falso é firmada em razão da entidade ou órgão ao qual foi apresentado o documento público, não importando a qualificação do órgão expedidor.
+  > (Súmula n. 546, Terceira Seção, julgado em 14/10/2015, DJe de 19/10/2015.)
 
-## 1013. Súmula nº 171 (STJ)
+## 1016. Súmula nº 542 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 23/10/1996. Publicado em 31/10/1996.
-- Crime / Tema: Dosimetria
-- Resumo: Lei especial com prisão e multa cumulativas: é vedado substituir a prisão por multa.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-171.pdf
+- Súmula aprovada pela Terceira Seção em 26/08/2015. Publicado em 31/08/2015.
+- Crime / Tema: Violência doméstica
+- Resumo: Lesão corporal em violência doméstica contra a mulher: ação penal pública incondicionada.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-542.pdf
 - Ementa oficial:
-  > Cominadas cumulativamente, em lei especial, penas privativa de liberdade e pecuniária, é defeso a substituição da prisão por multa.
-  > (Súmula n. 171, Terceira Seção, julgado em 23/10/1996, DJ de 31/10/1996.)
+  > A ação penal relativa ao crime de lesão corporal resultante de violência doméstica contra a mulher é pública incondicionada.
+  > (Súmula n. 542, Terceira Seção, julgado em 26/8/2015, DJe de 31/8/2015.)
 
-## 1014. Súmula nº 164 (STJ)
+## 1017. Súmula nº 534 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 14/08/1996. Publicado em 23/08/1996.
-- Crime / Tema: Crimes contra a Administração Pública
-- Resumo: Ex-prefeito continua sujeito a processo pelos crimes do art. 1º do DL 201/1967 após o fim do mandato.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-164.pdf
+- Súmula aprovada pela Terceira Seção em 10/06/2015. Publicado em 15/06/2015.
+- Crime / Tema: Execução penal
+- Resumo: Falta grave interrompe o prazo para progressão de regime, que recomeça da infração.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-534.pdf
 - Ementa oficial:
-  > O prefeito municipal, após a extinção do mandato, continua sujeito a processo por crime previsto no art. 1. do Dec. Lei n. 201, de 27/02/67.
-  > (Súmula n. 164, Terceira Seção, julgado em 14/8/1996, DJ de 23/8/1996.)
+  > A prática de falta grave interrompe a contagem do prazo para a progressão de regime de cumprimento de pena, o qual se reinicia a partir do cometimento dessa infração.
+  > (Súmula n. 534, Terceira Seção, julgado em 10/6/2015, DJe de 15/6/2015.)
 
-## 1015. Súmula nº 165 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 14/08/1996. Publicado em 23/08/1996.
-- Crime / Tema: Competência · Crimes contra a administração da justiça
-- Resumo: Falso testemunho em processo trabalhista é da Justiça Federal.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-165.pdf
+## 1018. Súmula nº 535 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 10/06/2015. Publicado em 15/06/2015.
+- Crime / Tema: Execução penal
+- Resumo: Falta grave não interrompe o prazo para comutação de pena ou indulto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-535.pdf
 - Ementa oficial:
-  > Compete à Justiça Federal processar e julgar crime de falso testemunho cometido no processo trabalhista.
-  > (Súmula n. 165, Terceira Seção, julgado em 14/8/1996, DJ de 23/8/1996.)
+  > A prática de falta grave não interrompe o prazo para fim de comutação de pena ou indulto.
+  > (Súmula n. 535, Terceira Seção, julgado em 10/6/2015, DJe de 15/6/2015.)
 
-## 1016. Súmula nº 151 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 14/02/1996. Publicado em 26/02/1996.
-- Crime / Tema: Contrabando e descaminho · Competência
-- Resumo: Contrabando ou descaminho: competência pela prevenção do juízo federal do lugar da apreensão.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-151.pdf
+## 1019. Súmula nº 536 (STJ)
+- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
+- Súmula aprovada pela Terceira Seção em 10/06/2015. Publicado em 15/06/2015.
+- Crime / Tema: Violência doméstica · Suspensão condicional do processo
+- Resumo: Sursis processual e transação penal não se aplicam aos delitos da Lei Maria da Penha.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-536.pdf
 - Ementa oficial:
-  > A competência para o processo e julgamento por crime de contrabando ou descaminho define-se pela prevenção do juízo federal do lugar da apreensão dos bens.
-  > (Súmula n. 151, Terceira Seção, julgado em 14/2/1996, DJ de 26/2/1996.)
+  > A suspensão condicional do processo e a transação penal não se aplicam na hipótese de delitos sujeitos ao rito da Lei Maria da Penha.
+  > (Súmula n. 536, Terceira Seção, julgado em 10/6/2015, DJe de 15/6/2015.)
 
-## 1017. Súmula nº 147 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 07/12/1995. Publicado em 18/12/1995.
-- Crime / Tema: Competência
-- Resumo: Crime contra servidor público federal, ligado ao exercício da função, é da Justiça Federal.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-147.pdf
+## 1020. Súmula nº 526 (STJ)
+- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
+- Súmula aprovada pela Terceira Seção em 13/05/2015. Publicado em 18/05/2015.
+- Crime / Tema: Execução penal
+- Resumo: Falta grave por crime doloso na execução dispensa o trânsito em julgado da condenação por esse crime.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-526.pdf
 - Ementa oficial:
-  > Compete à Justiça Federal processar e julgar os crimes praticados contra funcionário público federal, quando relacionados com o exercício da função.
-  > (Súmula n. 147, Terceira Seção, julgado em 7/12/1995, DJ de 18/12/1995.)
-
-## 1018. Súmula nº 140 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 18/05/1995. Publicado em 24/05/1995.
-- Crime / Tema: Competência
-- Resumo: Crime com indígena como autor ou vítima é da Justiça Comum Estadual.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-140.pdf
-- Ementa oficial:
-  > Compete à Justiça Comum Estadual processar e julgar crime em que o indígena figure como autor ou vítima.
-  > (Súmula n. 140, Terceira Seção, julgado em 18/5/1995, DJ de 24/5/1995.)
-
-## 1019. Súmula nº 122 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 01/12/1994. Publicado em 07/12/1994.
-- Crime / Tema: Competência
-- Resumo: Crimes conexos federal e estadual são julgados juntos pela Justiça Federal (não se aplica o art. 78, II, a, do CPP).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-122.pdf
-- Ementa oficial:
-  > Compete à Justiça Federal o processo e julgamento unificado dos crimes conexos de competência federal e estadual, não se aplicando a regra do art. 78, II, "a", do Código de Processo Penal.
-  > (Súmula n. 122, Terceira Seção, julgado em 1/12/1994, DJ de 7/12/1994.)
-
-## 1020. Súmula nº 107 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 16/06/1994. Publicado em 22/06/1994.
-- Crime / Tema: Estelionato · Competência
-- Resumo: Estelionato com guias previdenciárias falsificadas, sem lesão à autarquia federal, é da Justiça Estadual.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-107.pdf
-- Ementa oficial:
-  > Compete à Justiça Comum Estadual processar e julgar crime de estelionato praticado mediante falsificação das guias de recolhimento das contribuições previdenciárias, quando não ocorrente lesão a autarquia federal.
-  > (Súmula n. 107, Terceira Seção, julgado em 16/6/1994, DJ de 22/6/1994.)
+  > O reconhecimento de falta grave decorrente do cometimento de fato definido como crime doloso no cumprimento da pena prescinde do trânsito em julgado de sentença penal condenatória no processo penal instaurado para apuração do fato.
+  > (Súmula n. 526, Terceira Seção, julgado em 13/5/2015, DJe de 18/5/2015.)
