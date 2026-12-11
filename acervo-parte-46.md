@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 46 de 110 (decisões 451 a 460)
+# Acervo de Jurisprudência — Cury Advogados — parte 46 de 111 (decisões 451 a 460)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 979 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 990 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,86 +8,125 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 451. HC nº 1107480 / PR (STJ)
+## 451. REsp nº 2289854 / SP (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Tráfico de drogas
-- Resumo: A materialidade do tráfico exige apreensão da droga e laudo toxicológico (ao menos preliminar), que interceptações, prova oral e confissão não suprem (arts. 158 e 386, II, do CPP); HC não conhecido, ordem de ofício e paciente absolvido do tráfico, com extensão pelo art. 580 do CPP.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1107480.pdf
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria · Ato infracional (ECA)
+- Resumo: Registro de ato infracional análogo ao tráfico, sem contextualização temporal nem das circunstâncias, não evidencia dedicação a atividades criminosas; reconhecido o tráfico privilegiado em 2/3 (15,94 g de crack), com regime aberto e restritivas (SV 59); mantida a majorante do art. 40, III.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2289854.pdf
 
-## 452. HC nº 1051594 / SP (STJ)
-- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Peculato · Prescrição · Continuidade delitiva · Dosimetria
-- Resumo: No crime continuado a prescrição é calculada pela pena de cada delito, sem o acréscimo do art. 71 do CP (art. 119 do CP; Súmula 497/STF); HC não conhecido, mas ordem de ofício para redimensionar a pena-base e reconhecer a prescrição retroativa do peculato e da fraude à licitação.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1051594.pdf
+## 452. AREsp nº 3428403 / SC (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Homicídio · Outros crimes · Dosimetria
+- Resumo: Concurso de crimes não motiva a culpabilidade negativa em outro delito, pois o réu já responde pelo concurso material; excluída a vetorial, a pena do incêndio cai para 4 anos (art. 59 do CP), mantida a dosimetria do homicídio.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3428403.pdf
 
-## 453. HC nº 1113447 / MG (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
-- Resumo: O ingresso domiciliar apoiado só em denúncia anônima exige consentimento do morador demonstrado pelo Estado; com versões conflitantes sobre a autorização e sem registro, as provas são ilícitas (art. 157, § 1º, do CPP); HC não conhecido, ordem de ofício e absolvição.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1113447.pdf
+## 453. AREsp nº 3386451 / MG (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria · ANPP
+- Resumo: Quantidade de droga (360,21 g de cocaína e 10 buchas de maconha) não justifica o redutor do tráfico privilegiado no mínimo; aplicada a fração de 1/2 (art. 33, § 4º, da Lei 11.343/2006), com regime aberto e restritivas, e remetidos os autos ao MP para avaliar motivadamente o ANPP (art. 28-A do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3386451.pdf
 
-## 454. REsp nº 2284431 / SC (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Receptação · Dosimetria
-- Resumo: O prazo depurador de cinco anos não vale para maus antecedentes (Tema 150/STF), mas condenações com penas extintas há mais de dez anos antes do novo crime podem ser afastadas por desproporção (art. 59 do CP); afastadas duas das quatro, pena-base reduzida de 1/3 para 1/5.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2284431.pdf
-
-## 455. RHC nº 246301 / MG (STJ)
-- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Violência doméstica · Excesso de prazo · Justa causa
-- Resumo: A demora excepcional e injustificada de investigação de baixa complexidade (7 anos e 7 meses até a denúncia) afasta a justa causa (art. 395, III, do CPP), e o recebimento da denúncia não a sana; RHC provido e ação penal trancada.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-246301.pdf
-
-## 456. AgRg no HC nº 1109242 / CE (STJ)
-- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Homicídio qualificado · Organização criminosa · Tribunal do Júri · Pronúncia · Testemunho indireto
-- Resumo: A pronúncia não pode se apoiar só em elementos do inquérito e testemunhos indiretos (arts. 155 e 414 do CPP); sem prova judicializada mínima, impronúncia concedida de ofício e agravos do MP desprovidos, por maioria.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1109242.pdf
+## 454. AgRg no RHC nº 202378 / RJ (STJ)
+- Decisão colegiada. Relator: Min. Joel Ilan Paciornik; redator do acórdão: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Corrupção ativa · Crimes contra a Administração Pública · Competência · Quebra de sigilo
+- Resumo: A teoria do juízo aparente exige dúvida objetiva sobre a competência no momento do ato; se o elemento da competência federal já constava dos anexos da denúncia, a ratificação não convalida (arts. 564, I, e 567 do CPP); anulados os atos decisórios e as provas derivadas, sem trancamento da ação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-202378.pdf
 - Ementa oficial:
-  > PROCESSO PENAL. AGRAVOS REGIMENTAIS EM HABEAS CORPUS. TRIBUNAL DO JÚRI. HOMICÍDIO QUALIFICADO E ORGANIZAÇÃO CRIMINOSA ARMADA. PRONÚNCIA FUNDADA EXCLUSIVAMENTE EM ELEMENTOS INQUISITORIAIS E EM TESTEMUNHOS INDIRETOS (OUVIR DIZER). PROVA JUDICIALIZADA INSUFICIENTE. ARTIGOS 155 E 414 DO CPP. INEXISTÊNCIA DE REVOLVIMENTO FÁTICO-PROBATÓRIO. TEMA N. 1392/STF. AUSENTE SUPORTE MÍNIMO PRODUZIDO SOB CONTRADITÓRIO. COMPETÊNCIA DO CONSELHO DE SENTENÇA NÃO USURPADA. DECISÃO AGRAVADA MANTIDA. AGRAVOS REGIMENTAIS NÃO PROVIDOS.
-  > 1. A decisão de pronúncia deve estar fundamentada em prova produzida sob contraditório, sendo vedada a sustentação exclusiva em elementos do inquérito policial e em testemunhos indiretos, por ouvir dizer (art. 155 do CPP).
-  > 2. No caso, o acórdão estadual assentou a “real fragilidade” dos elementos judicializados e registrou que a testemunha presencial afastou a participação do agravado, de modo que inexiste suporte mínimo apto a legitimar a pronúncia, impondo-se a impronúncia (art. 414 do CPP).
-  > 3. A conclusão pela ilegalidade não demanda revolvimento fático-probatório, mas revaloração jurídica das premissas fixadas pelo Tribunal de origem; o apontado reconhecimento fotográfico não afasta a inconsistência da prova judicializada reconhecida no acórdão.
-  > 4. O Tema n. 1392/STF condiciona a preservação da competência do Júri à existência de suporte probatório mínimo produzido sob contraditório; ausente esse patamar, não há usurpação do Conselho de Sentença.
-  > 5. Agravos regimentais não providos.
-  > (AgRg no HC n. 1.109.242/CE, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 10/11/2026, DJEN de 18/11/2026.)
+  > PROCESSO PENAL. AGRAVO REGIMENTAL NO RECURSO EM HABEAS CORPUS. 1. CORRUPÇÃO ATIVA E FRUSTRAÇÃO DO CARÁTER COMPETITIVO DE LICITAÇÃO. VERBAS DO SUS REPASSADAS FUNDO A FUNDO. COMPETÊNCIA DA JUSTIÇA FEDERAL INCONTROVERSA. 2. TEORIA DO JUÍZO APARENTE. EXIGÊNCIA DE DÚVIDA OBJETIVA SOBRE A COMPETÊNCIA NO MOMENTO DO ATO. 3. ORIGEM FEDERAL DOS RECURSOS DEMONSTRADA EM DOCUMENTO ANEXADO À DENÚNCIA. RATIFICAÇÃO PELO JUÍZO FEDERAL. IMPOSSIBILIDADE QUANDO O ELEMENTO REVELADOR DA COMPETÊNCIA JÁ CONSTAVA DOS AUTOS. 4. NULIDADE DOS ATOS DECISÓRIOS DO JUÍZO ESTADUAL. ILICITUDE DAS PROVAS. PROSSEGUIMENTO DA AÇÃO PENAL NO JUÍZO FEDERAL. 5. AGRAVO REGIMENTAL PROVIDO.
+  > 1. A competência da Justiça Federal é incontroversa, pois o próprio Juízo Federal a reconheceu com base no art. 109, IV, da CF, por se tratar de recursos do SUS repassados ao Município na modalidade fundo a fundo. A controvérsia se restringe às consequências da incompetência sobre os atos praticados pelo Juízo estadual. Seu exame não demanda revolvimento fático-probatório, pois cuida-se de atribuir qualificação jurídica a fatos descritos nas próprias decisões das instâncias ordinárias.
+  > 2. A teoria do juízo aparente permite aproveitar atos praticados por juízo então tido por competente, quando a causa modificadora da competência somente se revela depois. O critério é temporal e objetivo: importa o que os autos revelavam no momento da decisão, e não o que o julgador efetivamente percebeu. A ratificação pelo juízo competente não cria retroativamente jurisdição inexistente e pressupõe dúvida objetiva no momento originário, sob pena de converter a teoria em cláusula geral de convalidação de incompetências absolutas.
+  > 3. No caso, quando a denúncia foi recebida e as medidas cautelares foram decretadas, já constava dos anexos da peça acusatória o extrato do Portal da Transparência que registrava transferências fundo a fundo de recursos federais do SUS à empresa contratada. Esse documento foi utilizado pelo próprio Ministério Público estadual e serviu de fundamento para o Juízo Federal afirmar sua competência. A ausência de remissão especial no corpo da denúncia e o erro escusável do magistrado, invocados pelas instâncias ordinárias, deslocam o critério para a percepção subjetiva do julgador, em descompasso com o princípio do juiz natural.
+  > 4. Afastada a teoria do juízo aparente, são nulos os atos decisórios do Juízo estadual, nos termos dos arts. 564, I, e 567 do CPP. Isso inclui o recebimento da denúncia e as medidas cautelares pessoais e patrimoniais, e são ilícitas as provas obtidas por meio das medidas invasivas e as delas derivadas (art. 157 do CPP e art. 5º, LVI, da CF). A nulidade não conduz ao trancamento da ação penal, cabendo ao Juízo Federal deliberar sobre a denúncia e eventuais cautelares com base em elementos autônomos.
+  > 5. Agravo regimental provido para dar provimento ao recurso em habeas corpus, a fim de cassar a decisão de ratificação e declarar a nulidade dos atos decisórios praticados pelo Juízo da 2ª Vara Criminal de Rio das Ostras/RJ, com o reconhecimento da ilicitude das provas deles decorrentes.
+  > (AgRg no RHC n. 202.378/RJ, relator Ministro Joel Ilan Paciornik, redator do acórdão Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 3/11/2026, DJEN de 18/11/2026.)
 
-## 457. AgRg no HC nº 1047858 / RS (STJ)
+## 455. HC nº 1057641 / RN (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia
-- Resumo: A pronúncia e a condenação do Júri não se sustentam só em elementos do inquérito (art. 155 do CPP), e o depoimento inquisitorial de ofendido que não compareceu ao plenário não é prova irrepetível; agravo do MP desprovido, por maioria.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1047858.pdf
+- Crime / Tema: Roubo · Execução penal
+- Resumo: A vedação do § 1º do art. 1º do Decreto 11.846/2023, que só menciona o indulto coletivo (inclusive para custodiado do sistema penitenciário federal), não alcança a comutação; ordem concedida para o juízo da execução reanalisar o pedido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1057641.pdf
 - Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL EM HABEAS CORPUS. TRIBUNAL DO JÚRI. PRONÚNCIA E CONDENAÇÃO FUNDADAS EXCLUSIVAMENTE EM ELEMENTOS DO INQUÉRITO POLICIAL. PROVA IRREPETÍVEL. ART. 155 DO CPP. SOBERANIA DOS VEREDICTOS. DECISÃO MANTIDA.
-  > 1. A jurisprudência do Superior Tribunal de Justiça, em matéria de Tribunal do Júri, afirma que a pronúncia e a condenação não podem apoiar-se exclusivamente em elementos colhidos na fase extrajudicial, sendo imprescindível a produção de provas em contraditório judicial aptas a demonstrar a autoria delitiva.
-  > 2. No caso concreto, o acórdão de apelação evidencia que não há prova produzida em juízo capaz de fundamentar a condenação: a vítima ouvida em juízo negou a autoria atribuída ao réu e indicou terceiro como autor dos disparos; as testemunhas judiciais não presenciaram os fatos nem os corroboraram; outro ofendido não foi ouvido em juízo por desistência de sua inquirição, homologada judicialmente; e o acusado negou a imputação.
-  > 3. A condenação apoiou-se exclusivamente em declarações prestadas por um dos ofendidos na fase inquisitorial, consideradas pelo voto vencedor como prova irrepetível, embora a ata da sessão do Júri registre que o ofendido foi devidamente intimado, não compareceu e o Ministério Público desistiu de sua oitiva, com anuência da defesa, o que afasta a premissa fática de impossibilidade de sua inquirição judicial.
-  > 4. Ainda que inexistisse tal erro fático, a dificuldade de localização de vítimas ou testemunhas para depor em juízo, por si só, não basta para caracterizar seus depoimentos inquisitoriais como prova irrepetível, não sendo possível excepcionar, nessa hipótese, a regra do art. 155 do CPP que veda a condenação fundada exclusivamente em elementos informativos do inquérito policial.
-  > 5. Demonstrada a existência de provas judicializadas que apontam para a negativa de autoria e desconstituem o conteúdo da prova inquisitorial, bem como a inexistência de provas judicializadas que indiquem a autoria delitiva, impõe-se, em sede de habeas corpus, a desconstituição da pronúncia e da condenação, sem violação da soberania dos veredictos, por ausência de suporte probatório mínimo produzido sob contraditório.
-  > 6. Agravo regimental improvido.
-  > (AgRg no HC n. 1.047.858/RS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
+  > DIREITO PENAL E EXECUÇÃO PENAL. HABEAS CORPUS. COMUTAÇÃO DE PENA. VEDAÇÃO DO § 1º, III, DO ART. 1º DECRETO N. 11.846/2023. INTERPRETAÇÃO RESTRITIVA. COMPETÊNCIA PRESIDENCIAL. ORDEM CONCEDIDA.
+  > I. Caso em exame
+  > 1. Habeas corpus impetrado em favor de condenado por crimes de roubo (art. 157, § 2º, do Código Penal), em execução de pena na Penitenciária Federal de Mossoró/RN, contra decisão do Tribunal Regional Federal da 5ª Região que negou provimento ao agravo em execução penal, mantendo a interpretação de que a vedação do art. 1º, § 1º, III, do Decreto n. 11.846/2023, dirigida ao indulto coletivo, também se aplica à comutação de pena.
+  > II. Questão em discussão
+  > 2. A questão em discussão consiste em saber se a vedação prevista no art. 1º, § 1º, III, do Decreto n. 11.846/2023, que restringe a concessão de indulto coletivo aos custodiados no Sistema Penitenciário Federal, estende-se também à comutação de pena, considerando os limites da competência presidencial estabelecida no art. 84, XII, da Constituição Federal.
+  > III. Razões de decidir
+  > 3. A comutação de pena é uma espécie de indulto parcial, operando como redução ou substituição da sanção penal por outra menos gravosa, e decorre da mesma prerrogativa constitucional prevista no art. 84, XII, da Constituição Federal.
+  > 4. O Decreto n. 11.846/2023 trata de forma distinta os institutos do indulto e da comutação, mencionando-os individualmente em diversos dispositivos, o que evidencia a intenção de excluir a comutação das vedações previstas no § 1º do art. 1º.
+  > 5. A interpretação restritiva dos decretos de indulto é necessária para evitar a invasão da competência exclusiva da Presidência da República, conforme jurisprudência do Superior Tribunal de Justiça.
+  > 6. A redação do § 1º do art. 1º do Decreto n. 11.846/2023, ao mencionar apenas o indulto coletivo, exclui a comutação de forma intencional, permitindo a concessão da comutação mesmo nas hipóteses elencadas.
+  > 7. A interpretação extensiva do § 1º do art. 1º do Decreto n. 11.846/2023 para incluir a comutação de pena configura afronta ao princípio da legalidade e à competência exclusiva da Presidência da República.
+  > IV. Dispositivo e tese
+  > 8. Ordem concedida.
+  > Tese de julgamento:
+  > 1. A comutação de pena é uma espécie de indulto parcial, operando como redução ou substituição da sanção penal por outra menos gravosa, e decorre da mesma prerrogativa constitucional prevista no art. 84, XII, da Constituição Federal.
+  > 2. A interpretação dos decretos de indulto deve ser restritiva, para evitar a invasão da competência exclusiva da Presidência da República.
+  > 3. A redação do § 1º do art. 1º do Decreto n. 11.846/2023, ao mencionar apenas o indulto coletivo, exclui a comutação de forma intencional.
+  > 4. A interpretação extensiva do § 1º do art. 1º do Decreto n. 11.846/2023 para incluir a comutação de pena configura afronta ao princípio da legalidade e à competência exclusiva da Presidência da República.
+  > (HC n. 1.057.641/RN, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
 
-## 458. AgRg no HC nº 1096980 / SP (STJ)
+## 456. RHC nº 235425 / RS (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Tráfico de drogas · Fundada suspeita
-- Resumo: Mudar de direção ao avistar viatura, sem outro dado objetivo, não constitui fundada suspeita para busca pessoal (art. 244 do CPP), e o agravo do MP foi desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1096980.pdf
+- Crime / Tema: Execução penal
+- Resumo: Presumida a imprescindibilidade dos cuidados da mãe de menor de 12 anos (art. 117, III, da LEP), não cabe limitar a prisão domiciliar a prazo para reavaliações periódicas; afastado o prazo de 6 meses.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-235425.pdf
 - Ementa oficial:
-  > AGRAVO REGIMENTAL EM HABEAS CORPUS. TRÁFICO DE DROGAS. BUSCA PESSOAL. AUSÊNCIA DE FUNDADA SUSPEITA. FATOS INCONTROVERSOS, TAL COMO DESCRITOS NO PRÓPRIO ACÓRDÃO IMPUGNADO. REVALORAÇÃO JURÍDICA, E NÃO REEXAME PROBATÓRIO. MERA MUDANÇA DE DIREÇÃO ANTE A APROXIMAÇÃO DA VIATURA. ELEMENTO INSUFICIENTE PARA CARACTERIZAR FUNDADA SUSPEITA. LEGITIMAÇÃO A POSTERIORI PELO RESULTADO DA DILIGÊNCIA. IMPOSSIBILIDADE. ILICITUDE DA PROVA E DAS DELAS DERIVADAS MANTIDA.
-  > 1. A busca pessoal, nos termos do art. 244 do CPP, exige fundada suspeita lastreada em elementos objetivos prévios à abordagem, não bastando a percepção subjetiva dos agentes quanto a comportamento ambíguo do indivíduo.
-  > 2. A mera separação ou mudança de direção de dois indivíduos ao notarem a aproximação da viatura, desacompanhada de qualquer outro dado objetivo anterior à diligência, não caracteriza fundada suspeita apta a legitimar a revista pessoal.
-  > 3. A legalidade da busca pessoal deve ser aferida a partir dos elementos de que dispunham os agentes no momento da abordagem, sendo inadmissível sua convalidação a posteriori pelo simples resultado exitoso da diligência.
-  > 4. Agravo regimental improvido.
-  > (AgRg no HC n. 1.096.980/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
+  > HABEAS CORPUS. EXECUÇÃO PENAL. PRISÃO DOMICILIAR. ART. 117, III, DA LEP. ALEGAÇÃO DE SER MÃE DE MENORES DE 12 ANOS. PRESUNÇÃO DA IMPRESCINDIBILIDADE DOS CUIDADOS. FIXAÇÃO DE PRAZO.
+  > 1. Nos termos da jurisprudência deste Tribunal Superior, possível a extensão do benefício da prisão domiciliar às mães de crianças menores de 12 anos, condenadas em regime semiaberto ou fechado, sem a demonstração da imprescindibilidade de seus cuidados aos infantes, eis que presumido, desde que obedecidos os seguintes requisitos: a) não ter cometido delito com violência ou grave ameaça; b) não ter sido o crime praticado contra seus filhos; c) ausência de situação excepcional a contraindicar a medida (precedente) – (AgRg no RHC n. 185.640/SC, Ministro Ribeiro Dantas, Quinta Turma, DJe 27/10/2023).
+  > 2. Considerando que a imprescindibilidade dos cuidados é presumida, não faz sentido condicionar a prisão domiciliar a termo, para que se façam reavaliações periódicas. A fiscalização das condições de cumprimento pelos órgãos da execução pode ocorrer independentemente da fixação de prazo.
+  > 3. Recurso ordinário provido para afastar o prazo de duração da prisão domiciliar.
+  > (RHC n. 235.425/RS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
 
-## 459. AREsp nº 3448614 / RJ (STJ)
-- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Organização criminosa · Dosimetria
-- Resumo: Circunstâncias do crime, motivos, conduta social e personalidade não podem ser negativados com fundamentos genéricos, inerentes ao tipo ou já usados em outra vetorial (art. 59 do CP); pena reduzida de ofício para 3 anos e 8 meses, mantidos o semiaberto e a negativa de restritivas, com recurso especial não conhecido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3448614.pdf
+## 457. HC nº 1077998 / MS (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Organização criminosa · Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: Mesmo em organização criminosa estruturada (PCC), a preventiva de investigado possivelmente primário, sem violência ou grave ameaça e sem risco concreto, é desproporcional e cede a cautelares do art. 319 (art. 282, §§ 4º e 6º, do CPP); substituída por monitoramento eletrônico e proibição de contato.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1077998.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. HABEAS CORPUS. ORGANIZAÇÃO CRIMINOSA. PRISÃO PREVENTIVA. AUSÊNCIA DE DEMONSTRAÇÃO CONCRETA DE PERICULUM LIBERTATIS. AGENTE PRIMÁRIO. CRIME SEM VIOLÊNCIA OU GRAVE AMEAÇA. PROPORCIONALIDADE E PROGRESSIVIDADE DAS CAUTELAS. SUFICIÊNCIA DE MEDIDAS ALTERNATIVAS. SUBSTITUIÇÃO POR MEDIDAS CAUTELARES (MONITORAMENTO ELETRÔNICO E PROIBIÇÃO DE CONTATO). PRECEDENTES.
+  > 1. É desproporcional a constrição corpórea quando ausente a demonstração de risco concreto à instrução processual ou à ordem pública decorrente da liberdade do acusado. Ainda mais quando se trata de agente primário e de delito praticado sem violência ou grave ameaça.
+  > 2. A prisão preventiva é excepcional e só se admite quando não for possível substituí-la por cautelar menos gravosa.
+  > 3. Ordem concedida nos termos do dispositivo.
+  > (HC n. 1.077.998/MS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
 
-## 460. AREsp nº 3342192 / BA (STJ)
-- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Peculato · Corrupção passiva · Dosimetria
-- Resumo: A majorante do emprego de arma (art. 40, IV, da Lei 11.343/2006) exige nexo finalístico entre a arma e o tráfico (Tema 1.259/STJ); afastada de ofício nos crimes de cultivo e associação, com a pena reduzida para 16 anos e 15 dias, regime fechado mantido, e recurso especial não conhecido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3342192.pdf
+## 458. HC nº 1134566 / SP (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Homicídio qualificado · Ocultação de cadáver · Tribunal do Júri · Pronúncia · Testemunho indireto
+- Resumo: Pronúncia não pode se apoiar apenas em elementos inquisitoriais e testemunhos indiretos sem corroboração judicial (arts. 155 e 413, § 1º, do CPP); paciente despronunciado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1134566.pdf
+- Ementa oficial:
+  > PENAL E PROCESSUAL PENAL. HABEAS CORPUS. HOMICÍDIO QUALIFICADO E OCULTAÇÃO DE CADÁVER. PRONÚNCIA. IMPOSSIBILIDADE DE FUNDAMENTAÇÃO EXCLUSIVA EM ELEMENTOS INFORMATIVOS DO INQUÉRITO E EM TESTEMUNHOS INDIRETOS (DE OUVIR DIZER). NECESSIDADE DE INDÍCIOS JUDICIALIZADOS DA AUTORIA DELITIVA. INADMISSIBILIDADE DE SUPERAÇÃO PELA MÁXIMA DO IN DUBIO PRO SOCIETATE.
+  > 1. A sentença de pronúncia baseou-se apenas em relatos indiretos das testemunhas, ambos de “ouvir dizer”, sem corroboração por provas produzidas sob contraditório judicial, o que não satisfaz o standard mínimo exigido para o juízo de admissibilidade da acusação (art. 413, § 1º, do Código de Processo Penal).
+  > 2. A jurisprudência do Superior Tribunal de Justiça veda a pronúncia exclusivamente fundada em elementos informativos colhidos na fase inquisitorial e em testemunhos indiretos, por configurar violação do art. 155 do Código de Processo Penal, exigindo lastro probatório judicializado mínimo de autoria.
+  > 3. O princípio do in dubio pro societate não supre a ausência de indícios produzidos em juízo e é incompatível com a presunção de inocência quando inexistem provas idôneas sob contraditório; na falta de provas judiciais independentes, impõe-se a despronúncia.
+  > 4. Ordem concedida para despronunciar o paciente e determinar a imediata expedição de alvará de soltura, salvo se por outro motivo estiver preso.
+  > (HC n. 1.134.566/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
+
+## 459. HC nº 1111226 / SP (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: A resenha de filme exibido em projeto chancelado pela unidade prisional vale para remição, por analogia à remição pela leitura (art. 126 da LEP; Res. CNJ 391/2021); restabelecida a remição de 4 dias.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1111226.pdf
+- Ementa oficial:
+  > HABEAS CORPUS. EXECUÇÃO PENAL. REMIÇÃO DA PENA. PRÁTICAS SOCIAIS EDUCATIVAS NÃO ESCOLARES. RESENHA DE FILME. INTERPRETAÇÃO EXTENSIVA EM BENEFÍCIO DO APENADO. PROJETO A ARTE ENSINA A VIDA. VALIDAÇÃO PELA COMISSÃO TÉCNICA. FINALIDADE RESSOCIALIZADORA COMPROVADA. DISTINÇÃO ENTRE MERO ENTRETENIMENTO E ATIVIDADE PEDAGÓGICA.
+  > 1. O art. 126 da Lei de Execução Penal determina que o condenado que cumpre a pena em regime fechado ou semiaberto poderá remir, por trabalho ou por estudo, parte do tempo de execução da pena.
+  > 2. A normatização do Conselho Nacional de Justiça admite a remição por atividades escolares, práticas sociais educativas não escolares e leitura, exigindo comprovação da natureza pedagógica, integração a projeto político-pedagógico e validação por comissão competente.
+  > 3. É admissível interpretação extensiva e analogia in bonam partem para alcançar atividades ressocializadoras de cunho educativo, desde que haja demonstração objetiva de estruturação e acompanhamento da prática.
+  > 4. Considerando a interpretação ampliativa dada ao art. 126 da Lei de Execução Penal e a finalidade ressocializadora da atividade, a resenha de filmes exibidos em projetos chancelados pela unidade prisional deve ser válida para fins de remição, à semelhança da remição pela leitura.
+  > 5. Ordem concedida.
+  > (HC n. 1.111.226/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 10/11/2026, DJEN de 18/11/2026.)
+
+## 460. HC nº 1116474 / PE (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Ameaça · Crimes contra a administração da justiça · Prisão e medidas cautelares · Excesso de prazo
+- Resumo: O monitoramento eletrônico não pode ser mantido indefinidamente; após 16 meses, sem descumprimento e sem início da instrução, o juízo de provisoriedade o afasta de paciente idosa e primária, mantidas as demais cautelares.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1116474.pdf
+- Ementa oficial:
+  > PROCESSUAL PENAL. HABEAS CORPUS. AMEAÇA E COAÇÃO NO CURSO DO PROCESSO. PRISÃO PREVENTIVA SUBSTITUÍDA POR CAUTELAR DE MONITORAMENTO ELETRÔNICO, DENTRE OUTRAS. DECURSO DE 16 MESES DESDE A SUBSTITUIÇÃO DA PRISÃO POR MONITORAMENTO ELETRÔNICO. AUSÊNCIA DE DESCUMPRIMENTO DAS MEDIDAS CAUTELARES IMPOSTAS. PACIENTE IDOSA. EXCESSO DE PRAZO. EXISTÊNCIA.
+  > 1. Habeas corpus impetrado contra a manutenção da medida cautelar de monitoramento eletrônico, imposta à paciente em substituição à prisão preventiva, decorrente do prolongamento do uso da tornozeleira eletrônica, sem notícias de descumprimentos das medidas cautelares.
+  > 2. Hipótese em que a paciente é idosa, primária, permanece submetida ao uso de tornozeleira eletrônica há 16 meses, sem que a instrução processual tenha sido iniciada.
+  > 3. O decurso de tempo da substituição da prisão por medidas cautelares restritivas da liberdade, em especial o monitoramento eletrônico, sem notícia de descumprimento, diante do atual cenário, tem se mostrado determinante para a configuração do constrangimento ilegal, pois a medida está sendo mantida indefinidamente.
+  > 4. Assim como a segregação cautelar, a manutenção das cautelares alternativas não pode ocorrer de forma indefinida, de modo a transmudar-se em sanção penal sem sentença condenatória, razão pela qual o momento se mostra adequado para realizar o afastamento do monitoramento eletrônico, pois, não só em se tratando de prisão preventiva, mas de qualquer medida cautelar, deve ser observado o princípio da provisoriedade. Precedentes.
+  > 5. Ordem concedida nos termos do dispositivo.
+  > (HC n. 1.116.474/PE, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 10/11/2026, DJEN de 18/11/2026.)

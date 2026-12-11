@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 73 de 110 (decisões 721 a 730)
+# Acervo de Jurisprudência — Cury Advogados — parte 73 de 111 (decisões 721 a 730)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 979 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 990 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,88 +8,113 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 721. HC nº 1136529 / SP (STJ)
-- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 15/10/2026.
-- Crime / Tema: Execução penal
-- Resumo: Falta grave por droga enviada por terceiro ao preso exige prova de que ele a pediu ou teve contato com ela. Punir só pelo destino da encomenda é responsabilidade objetiva (intranscendência da pena, art. 5º, XLV, da CF). Falta grave afastada.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1136529.pdf
+## 721. AREsp nº 3352144 / SP (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/10/2026.
+- Crime / Tema: Porte de drogas para consumo pessoal
+- Resumo: Porte de 0,9 g de cocaína para consumo pessoal, sem ofensividade penalmente relevante, é materialmente atípico (art. 28 da Lei 11.343/2006). Agravo não conhecido, mas HC de ofício: restabelecida a rejeição da denúncia (art. 395, II, do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3352144.pdf
 
-## 722. AgRg no HC nº 1105944 / SP (STJ)
-- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 15/10/2026.
-- Crime / Tema: Associação para o tráfico
-- Resumo: Divisão de tarefas, drogas com embalagens iguais e abastecimento do mesmo ponto mostram coautoria no tráfico, não o vínculo estável e permanente da associação (art. 35 da Lei 11.343/2006). Revaloração jurídica dos fatos, sem reexame de prova. Absolvição, com extensão aos corréus.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1105944.pdf
+## 722. RHC nº 277.819 / SC (STF)
+- Decisão monocrática. Relator: Min. André Mendonça. Segunda Turma. Publicado em 15/10/2026.
+- Crime / Tema: Roubo · Dosimetria
+- Resumo: Frações sucessivas sobre resultados parciais na primeira fase da dosimetria geram efeito cascata: devem incidir sobre a pena mínima. Ordem parcialmente concedida para redimensionar a pena.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-277819.pdf
 
-## 723. HC nº 1136754 / SP (STJ)
-- Decisão monocrática (liminar). Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 15/10/2026.
-- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Execução penal
-- Resumo: Mãe de crianças menores de 12 anos, presa em regime fechado por crime sem violência, pode ter prisão domiciliar mesmo fora das hipóteses do art. 117 da LEP. Falta de previsão legal e de prova de dependência exclusiva dos filhos não bastam para negar. Domiciliar concedida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1136754.pdf
+## 723. ARE nº 1.627.640 / RJ (STF)
+- Decisão monocrática. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 15/10/2026.
+- Crime / Tema: Extorsão · Execução penal
+- Resumo: A hediondez que impede indulto ou comutação é aferida pela lei vigente na data dos fatos (irretroatividade da lei penal mais gravosa). RE da defesa provido para reexame do benefício.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1627640.pdf
 
-## 724. HC nº 1132401 / ES (STJ)
-- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 15/10/2026.
-- Crime / Tema: Organização criminosa · Lavagem de dinheiro · Crimes de falso · Prisão e medidas cautelares
-- Resumo: Se o fato novo que motivou o restabelecimento da preventiva (suposto descumprimento de cautelares empresariais) foi desmentido pela própria Fazenda, o restante do decreto, que era só reforço, não sustenta a prisão. Cautelares restabelecidas; nova reavaliação exige contraditório prévio (art. 282, § 3º, do CPP).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1132401.pdf
-
-## 725. RE nº 1.624.621 / RS (STF)
-- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 14/10/2026.
-- Crime / Tema: Execução penal
-- Resumo: Prisão domiciliar sem monitoração eletrônica para quem progrediu ao regime aberto, por falta de vagas, é compatível com a SV 56 e o Tema 423/RG: a tornozeleira se destina sobretudo ao semiaberto. RE do MP com seguimento negado, mantida a decisão do TJRS.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1624621.pdf
-
-## 726. ARE nº 1.521.716 / PR (STF)
-- Decisão monocrática. Relatora: Min.ª Cármen Lúcia. Primeira Turma. Publicado em 14/10/2026.
-- Crime / Tema: Outros crimes
-- Resumo: A fala na tribuna da Assembleia, em debate político, está coberta pela imunidade material do deputado; mantida a rejeição do pedido de investigação por apologia de crime (art. 287 do CP). ARE do MP com seguimento negado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1521716.pdf
-
-## 727. AgRg no HC nº 232.300 / PE (STF)
-- Decisão colegiada. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 14/10/2026.
-- Crime / Tema: Excesso de prazo · Justa causa · Colaboração premiada
-- Resumo: Excesso de prazo e falta de corroboração das declarações do colaborador justificam trancar o inquérito. Terceiro agravo do MPF desprovido, por maioria.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-232300.pdf
+## 724. RE nº 1.621.705 / MG (STF)
+- Decisão colegiada. Relator: Min. André Mendonça. Segunda Turma. Publicado em 15/10/2026.
+- Crime / Tema: Tráfico de drogas
+- Resumo: Absolvição por tráfico sem apreensão nem perícia da droga, só com interceptações sobre a negociação, mantida: a Segunda Turma negou seguimento ao RE do MP, porque a suficiência da prova da materialidade é questão infraconstitucional (Súmulas 282 e 356/STF).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1621705.pdf
 - Ementa oficial:
-  > Direito processual penal. Terceiro agravo regimental no habeas corpus. Pedido de retificação de erro material. Trancamento de inquérito policial. Excesso de prazo configurado. Ausência de justa causa. Rejeição da denúncia pelo juiz da causa em relação ao mesmo inquérito. Ausência de argumentos suficientes para infirmar os fundamentos da decisão agravada. Agravo regimental desprovido.
-  > I. Caso em exame
-  > 1. Trata-se de agravo regimental interposto de decisão que indeferiu pedido de retificação de erro material formulado pelo Procurador-Geral da República para excluir inquérito policial da determinação de trancamento de vários procedimentos investigativos instaurados em desfavor do agravado.
+  > DIREITO PENAL E PROCESSUAL PENAL. RECURSO EXTRAORDINÁRIO. TRÁFICO DE DROGAS. MATERIALIDADE DELITIVA. AUSÊNCIA DE APREENSÃO E PERÍCIA DA SUBSTÂNCIA ENTORPECENTE. INTERCEPTAÇÕES TELEFÔNICAS E OUTROS ELEMENTOS PROBATÓRIOS. CONTROVÉRSIA INFRACONSTITUCIONAL. OFENSA CONSTITUCIONAL INDIRETA OU REFLEXA. AUSÊNCIA DE PREQUESTIONAMENTO. SÚMULAS Nº 282 E 356 DO STF. NEGATIVA DE SEGUIMENTO.
+  > I. CASO EM EXAME
+  > 1.Recurso extraordinário interposto pelo Ministério Público do Estado de Minas Gerais contra acórdão do Tribunal de Justiça que, ao dar parcial provimento à apelação defensiva, absolveu a recorrida da imputação do crime de tráfico de drogas, previsto no art. 33, caput, da Lei nº 11.343/2006, por considerar indispensáveis a apreensão da substância entorpecente e a realização de perícia para comprovar a materialidade delitiva, embora interceptações telefônicas evidenciassem a intermediação de negociação de elevado volume de entorpecentes. O recorrente sustenta que a materialidade pode ser demonstrada por outros meios de prova idôneos e requer a reforma do acórdão absolutório e o retorno dos autos ao Tribunal de origem para prosseguimento do julgamento da apelação defensiva.
   > II. QUESTÃO EM DISCUSSÃO
-  > 2. A questão em discussão consiste em saber se, após notícia de que a denúncia já havia sido oferecida meses antes, deve ser reformada, diante da suposta ocorrência de erro material, a decisão que, com base em informações equivocadas do Juízo de origem sobre o andamento do feito, determinou o trancamento de inquérito policial por reconhecer configurados o excesso de prazo para a conclusão das investigações e a ausência de indícios mínimos aptos a corroborar as declarações do delator premiado.
+  > 2. Há duas questões em discussão: (i) definir se a controvérsia relativa à suficiência dos elementos probatórios para demonstrar a materialidade do crime de tráfico de drogas configura questão constitucional direta ou depende da interpretação da legislação infraconstitucional; e (ii) determinar se as questões constitucionais suscitadas no recurso extraordinário foram devidamente prequestionadas.
   > III. RAZÕES DE DECIDIR
-  > 3. Não ficou demonstrado o desacerto da decisão agravada, que se baseou no excesso de prazo para a conclusão das investigações e na falta de indícios mínimos aptos a corroborar as declarações do delator premiado.
-  > 4. O Juízo de primeira instância, ao tomar conhecimento da decisão agravada, assentou o excesso de prazo e a falta de justa causa, rejeitando a denúncia nos termos do art. 395, III, do CPP, o que fulminou a própria pretensão acusatória.
-  > 5. A PGR não enfrentou de forma específica o fundamento da ausência de justa causa.
-  > 6. Tentativa de rediscussão da causa já definitivamente julgada por meio processual incabível.
+  > 3. A controvérsia acerca da suficiência dos elementos probatórios para comprovar a materialidade do crime de tráfico de drogas demanda a interpretação do art. 33 da Lei nº 11.343/2006 e das normas processuais relativas à demonstração da materialidade delitiva, de modo que eventual ofensa à Constituição ocorre apenas de forma indireta ou reflexa.
+  > 4. A ofensa indireta ou reflexa a dispositivos constitucionais, cujo reconhecimento dependa do exame prévio da legislação infraconstitucional, não viabiliza a abertura da via extraordinária.
+  > 5. As questões suscitadas no recurso extraordinário não foram expressamente debatidas pelo Tribunal de origem sob o enfoque constitucional indicado pelo recorrente, circunstância que atrai a incidência das Súmulas nº 282 e 356 do STF.
+  > 6. O prequestionamento exige que a questão constitucional seja efetivamente examinada pelo Tribunal de origem e que sua solução integre as razões determinantes do acórdão recorrido, requisitos não verificados no caso.
   > IV. DISPOSITIVO
-  > 8. Agravo regimental desprovido.
-  > (STF, HC n. 232.300 AgR-terceiro/PE, relator Ministro Gilmar Mendes, Segunda Turma, julgado em 14/9/2026, DJe de 14/10/2026.)
+  > 7. Recurso com seguimento negado.
+  > (STF, RE n. 1.621.705/MG, relator Ministro André Mendonça, Segunda Turma, julgado em 2/10/2026, DJe de 15/10/2026.)
 
-## 728. HC nº 1114927 / RJ (STJ)
-- Decisão monocrática. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 14/10/2026.
-- Crime / Tema: Organização criminosa · Estelionato · Lavagem de dinheiro · Assistente de acusação · Prisão e medidas cautelares
-- Resumo: O assistente de acusação não pode recorrer da revogação de medidas cautelares, fora das hipóteses legais. Ordem concedida: revogadas as cautelares restabelecidas por recurso dele.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1114927.pdf
+## 725. ARE nº 1.621.303 / GO (STF)
+- Decisão monocrática. Relator: Min. Flávio Dino. Primeira Turma. Publicado em 15/10/2026.
+- Crime / Tema: Homicídio · Excesso de prazo · Justa causa
+- Resumo: Mantido o trancamento de ofício de inquérito por homicídio, pela demora excessiva do MP em denunciar e pela falta de indícios mínimos de autoria; a investigação pode ser reaberta com prova nova. ARE do MP com seguimento negado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1621303.pdf
 
-## 729. REsp nº 2286390 / SP (STJ)
-- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 14/10/2026.
-- Crime / Tema: Execução penal
-- Resumo: A visita com contato direto não pode ser negada de forma genérica só pela condição penal da visitante. REsp provido: autorizada a visita da companheira.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2286390.pdf
-
-## 730. AgRg no HC nº 1109495 / SP (STJ)
-- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 14/10/2026.
-- Crime / Tema: Colaboração premiada
-- Resumo: As informações que o advogado obteve pela relação de confiança com o cliente continuam protegidas pelo sigilo profissional, mesmo que ele também seja investigado. A colaboração premiada do advogado que delatou o antigo cliente é inválida quanto a este, preservadas as provas de fonte autônoma. O Tema 1.441/STF não muda a jurisprudência aplicável.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1109495.pdf
+## 726. REsp nº 2246666 / SP (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/10/2026.
+- Crime / Tema: Violência doméstica
+- Resumo: Há controvérsia séria sobre o recurso cabível contra decisão sobre medidas protetivas de urgência (agravo de instrumento ou RESE). Por isso, usar o recurso 'errado' não é erro grosseiro, e ele deve ser aproveitado pela fungibilidade recursal (art. 579 do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2246666.pdf
 - Ementa oficial:
-  > PROCESSO PENAL. AGRAVO REGIMENTAL NO HABEAS CORPUS. COLABORAÇÃO PREMIADA. ADVOGADO QUE DELATOU ANTIGO CLIENTE. SIGILO PROFISSIONAL. RELAÇÃO PROFISSIONAL PREEXISTENTE. PARTICIPAÇÃO DO ADVOGADO NOS ILÍCITOS. CIRCUNSTÂNCIA QUE NÃO AFASTA, POR SI SÓ, A PROTEÇÃO DAS INFORMAÇÕES OBTIDAS EM RAZÃO DO VÍNCULO PROFISSIONAL. DISTINÇÃO ENTRE CONFIANÇA PROFISSIONAL E MERA COMUNHÃO DE DESÍGNIOS CRIMINOSOS. MESMOS COLABORADORES DO RHC N. 194.064/SP. GABRIEL SILVEIRA D’AFONSECA CLARO. AUSÊNCIA DA CONDIÇÃO DE ADVOGADO. ATUAÇÃO NA ESTRUTURA PROFISSIONAL E ACESSO A INFORMAÇÕES PROTEGIDAS. DEVER DE CONFIDENCIALIDADE. COLABORAÇÃO PREMIADA COMO INSTRUMENTO DE AUTODEFESA. ISONOMIA E PARIDADE DE ARMAS. INEXISTÊNCIA DE VIOLAÇÃO. TEMA N. 1.441/STF. REPERCUSSÃO GERAL QUE NÃO AFASTA A JURISPRUDÊNCIA ATUALMENTE APLICÁVEL. PROVAS OBTIDAS POR FONTE AUTÔNOMA PRESERVADAS. FUNÇÃO INSTITUCIONAL DO MINISTÉRIO PÚBLICO. ART. 129, I, DA CONSTITUIÇÃO FEDERAL. AGRAVO REGIMENTAL NÃO PROVIDO.
-  > 1. A controvérsia diz respeito à validade, em relação ao agravado, das colaborações premiadas celebradas por Luiz Carlos D’Afonseca Claro e Gabriel Silveira D’Afonseca Claro e à licitude das provas delas derivadas, tendo a decisão agravada concedido a ordem de ofício para invalidar os acordos na parte referente ao paciente, sem alcançar os elementos comprovadamente obtidos por fonte autônoma.
-  > 2. A proteção do sigilo profissional não depende exclusivamente da identidade formal da pessoa que contratou os serviços jurídicos, devendo-se verificar se as informações reveladas foram obtidas em razão da relação profissional e da confiança dela decorrente. A circunstância de a atuação jurídica ter ocorrido no âmbito de pessoas jurídicas dirigidas pelo agravado não afasta, por si só, a proteção das informações abrangidas pelo vínculo profissional.
-  > 3. A circunstância de o advogado também ser investigado ou apontado como participante dos crimes não autoriza concluir, automaticamente, que todas as informações por ele conhecidas deixaram de decorrer da relação profissional. No AgRg no RHC n. 194.064/SP, envolvendo os mesmos colaboradores, a Quinta Turma afastou a alegação de que a condição de advogado seria alheia aos fatos investigados, reconhecendo a incidência do sigilo diante da relação de confiança anteriormente estabelecida.
-  > 4. A invalidação da colaboração não representa proteção a atos criminosos praticados. O que se impede é a utilização, contra o antigo cliente, de informações alcançadas pelo vínculo profissional.
-  > 5. A circunstância de Gabriel Silveira D’Afonseca Claro não ostentar a condição de advogado não conduz a solução diversa. Tendo ele obtido acesso às informações protegidas no âmbito da estrutura profissional em que atuava como assistente de Luiz Carlos Claro, estende-se a ele o dever de preservação da confidencialidade, cuja proteção se dirige ao titular das informações e à relação de confiança estabelecida, e não constitui privilégio pessoal do advogado.
-  > 6. A restrição à utilização, em colaboração premiada, de informações cobertas pelo sigilo profissional não viola a ampla defesa, a isonomia ou a paridade de armas do advogado investigado. O advogado permanece livre para exercer sua autodefesa e utilizar os meios defensivos legalmente disponíveis, não podendo, contudo, converter em instrumento de negociação informações protegidas pela relação profissional.
-  > 7. O reconhecimento da repercussão geral no Tema n. 1.441 do Supremo Tribunal Federal não afasta, por si só, a jurisprudência atualmente aplicável nem confere validade provisória a elementos probatórios reputados ilícitos. A decisão agravada, ademais, não determinou o trancamento da ação penal e preservou expressamente as provas comprovadamente obtidas por fonte autônoma.
-  > 8. A invalidação de fonte probatória obtida com violação de garantia constitucional não compromete a função institucional do Ministério Público prevista no art. 129, I, da Constituição Federal. A titularidade privativa da ação penal pública deve ser exercida com observância do devido processo legal e da inadmissibilidade das provas ilícitas.
-  > 9. Agravo regimental não provido.
-  > (AgRg no HC n. 1.109.495/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 6/10/2026, DJEN de 14/10/2026.)
+  > RECURSO ESPECIAL. DIREITO PROCESSUAL PENAL. VIOLÊNCIA DOMÉSTICA E FAMILIAR. VIOLAÇÃO DOS ARTS. 1.015, I, PARÁGRAFO ÚNICO, DO CPC; 13 DA LEI N. 11.340/2006; E 579 DO CPP. MEDIDAS PROTETIVAS DE URGÊNCIA. REVOGAÇÃO. DECISÃO INTERLOCUTÓRIA. RECURSO CABÍVEL. AGRAVO DE INSTRUMENTO. RECURSO EM SENTIDO ESTRITO. CONTROVÉRSIA DOUTRINÁRIA E JURISPRUDENCIAL. FUNGIBILIDADE RECURSAL. SUPERAÇÃO DO FUNDAMENTO DE ERRO GROSSEIRO QUE SE IMPÕE. APLICAÇÃO SUBSIDIÁRIA DO PROCESSO CIVIL.
+  > 1. A impugnação de medidas protetivas de urgência, pela sua natureza inibitória e repercussão penal, insere-se no sistema recursal penal, cabendo exame dentro das vias próprias desse subsistema.
+  > 2. O acórdão recorrido assentou a inadequação do agravo de instrumento para atacar decisão que manteve medidas protetivas, qualificando a via como erro grosseiro e indicando o recurso em sentido estrito como meio próprio.
+  > 3. O princípio da fungibilidade recursal autoriza, em situações de controvérsia objetiva sobre o recurso cabível e ausência de má-fé, o aproveitamento do recurso interposto, desde que observados os pressupostos de admissibilidade, sem transposição indevida entre sistemas recursais distintos.
+  > 4. O conjunto argumentativo revelou debate centrado na natureza penal das medidas, na delimitação da fungibilidade e na compatibilidade da via eleita, culminando na adoção da orientação favorável ao aproveitamento do recurso diante da controvérsia estabelecida.
+  > 5. Recurso especial provido nos termos do dispositivo.
+  > (REsp n. 2.246.666/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 8/10/2026, DJEN de 15/10/2026.)
+
+## 727. HC nº 1111206 / RJ (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/10/2026.
+- Crime / Tema: Furto · Princípio da insignificância
+- Resumo: Reincidência e habitualidade não impedem, por si sós, a insignificância quando o caso é excepcional: desodorante de R$ 17,99, restituído, e réu tecnicamente primário. Ação penal trancada.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1111206.pdf
+- Ementa oficial:
+  > DIREITO PENAL. HABEAS CORPUS. FURTO SIMPLES. PRETENSÃO DE TRANCAMENTO DA AÇÃO PENAL. INEXPRESSIVIDADE DA LESÃO JURÍDICA. PEQUENO VALOR DO BEM SUBTRAÍDO. PRINCÍPIO DA INSIGNIFICÂNCIA. APLICABILIDADE.
+  > 1. Ainda que se reconheça a inadmissibilidade do habeas corpus substitutivo de recurso especial, é possível a concessão da ordem para sanar constrangimento ilegal manifesto.
+  > 2. A reincidência e a habitualidade delitiva constituem óbices iniciais à incidência do princípio da insignificância, mas não impedem seu reconhecimento diante de peculiaridades excepcionais do caso concreto. Precedentes.
+  > 3. Na espécie, embora conste que o paciente tenha sido preso em flagrante ao menos três vezes, no mesmo ano, por subtrações patrimoniais, as demais circunstâncias objetivas – pequeno valor do bem (frasco de desodorante avaliado em R$ 17,99 – dezessete reais e noventa e nove centavos), restituição da res furtiva e primariedade técnica – revelam reduzido desvalor da conduta e tornam desproporcional o prosseguimento da ação penal.
+  > 4. Ordem concedida para determinar o trancamento da ação penal.
+  > (HC n. 1.111.206/RJ, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 8/10/2026, DJEN de 15/10/2026.)
+
+## 728. AgRg no REsp nº 2257004 / AL (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 15/10/2026.
+- Crime / Tema: Furto · Dosimetria
+- Resumo: No furto de cabos, a referência genérica a 'prejuízo à coletividade' e o laudo que só mede a res furtiva não elevam a pena-base pelas consequências do crime: é preciso demonstrar impacto concreto e extraordinário ao serviço público. Agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2257004.pdf
+- Ementa oficial:
+  > PROCESSO PENAL. AGRAVO REGIMENTAL NO RECURSO ESPECIAL. DOSIMETRIA. CONSEQUÊNCIAS DO CRIME. FUNDAMENTAÇÃO GENÉRICA. AUSÊNCIA DE SUPORTE PROBATÓRIO CONCRETO DE IMPACTO EXTRAORDINÁRIO AO SERVIÇO PÚBLICO. LAUDO PERICIAL QUE APENAS QUANTIFICA A RES FURTIVA. DECISÃO MONOCRÁTICA EM CONFORMIDADE COM A JURISPRUDÊNCIA. AGRAVO REGIMENTAL NÃO PROVIDO.
+  > 1. A valoração negativa das consequências do crime exige motivação concreta que demonstre resultado que extrapole os efeitos inerentes ao tipo penal, não sendo suficiente a referência genérica a “prejuízo à coletividade”.
+  > 2. O laudo pericial que apenas quantifica a extensão da res furtiva, desacompanhado de elementos objetivos que evidenciem impacto extraordinário ao serviço público (como interrupções efetivas ou danos específicos), não autoriza a exasperação da pena-base pela vetorial “consequências do crime”.
+  > 3. Não fere o princípio da colegialidade a decisão monocrática proferida em conformidade com a jurisprudência desta Corte, preservada a apreciação colegiada mediante agravo regimental (AgRg no AREsp n. 2.271.242/SP, relator Ministro Messod Azulay Neto, Quinta Turma, DJe de 27/8/2024).
+  > 4. Agravo regimental não provido.
+  > (AgRg no REsp n. 2.257.004/AL, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 6/10/2026, DJEN de 15/10/2026.)
+
+## 729. AgRg no HC nº 1077013 / RS (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 15/10/2026.
+- Crime / Tema: Violência psicológica contra a mulher · Prisão e medidas cautelares
+- Resumo: A preventiva decretada em grau de recurso exige risco concreto e atual. O réu ficou mais de 4 meses solto cumprindo cautelares rigorosas, sem descumprimento: gravidade das imputações, repercussão social e posição acadêmica e profissional não bastam. Medidas do art. 319 do CPP mantidas; agravo do MP desprovido, por maioria.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1077013.pdf
+- Ementa oficial:
+  > AGRAVO REGIMENTAL NO HABEAS CORPUS. PRISÃO PREVENTIVA DECRETADA EM SEDE RECURSAL. CRIMES CONTRA A DIGNIDADE SEXUAL, CÁRCERE PRIVADO E VIOLÊNCIA PSICOLÓGICA. GARANTIA DA ORDEM PÚBLICA E CONVENIÊNCIA DA INSTRUÇÃO CRIMINAL. AUSÊNCIA DE ELEMENTOS CONCRETOS E CONTEMPORÂNEOS. PERÍODO SUPERIOR A QUATRO MESES EM LIBERDADE. CUMPRIMENTO REGULAR DE RIGOROSAS MEDIDAS CAUTELARES. GRAVIDADE DAS IMPUTAÇÕES, REPERCUSSÃO SOCIAL E POSIÇÃO ACADÊMICA E PROFISSIONAL DO ACUSADO. FUNDAMENTOS INSUFICIENTES, ISOLADAMENTE, PARA A SEGREGAÇÃO CAUTELAR. MEDIDAS ALTERNATIVAS ADEQUADAS E PROPORCIONAIS. AGRAVO REGIMENTAL NÃO PROVIDO.
+  > 1. A prisão preventiva, por constituir medida excepcional, exige demonstração concreta da prova da materialidade, de indícios suficientes de autoria e do perigo gerado pelo estado de liberdade do imputado, além da presença de fundamento previsto no art. 312 do Código de Processo Penal.
+  > 2. No caso, entre 21/10/2025 e 2/3/2026, o agravado permaneceu em liberdade por período superior a quatro meses, submetido a medidas cautelares rigorosas e sem notícia de descumprimento ou de reiteração delitiva. A exigência de contemporaneidade não se satisfaz com a mera gravidade das imputações ou com a repercussão social do caso.
+  > 3. A correlação temporal entre o aumento de relatos durante a prisão temporária e a interrupção de novas denúncias após a liberdade não autoriza, por si só, a decretação da prisão preventiva, ausente demonstração empírica de risco atual. A segregação cautelar não pode apoiar-se em causalidade presumida.
+  > 4. A influência acadêmico-profissional do agravado, desacompanhada de atos concretos contemporâneos de ameaça, contato indevido ou interferência na colheita da prova, não basta para legitimar a custódia extrema, sobretudo quando já impostas medidas do art. 319 do CPP voltadas a mitigar tais riscos.
+  > 5. As medidas cautelares diversas se mostraram adequadas e suficientes no período em liberdade, podendo ser readequadas pelo Juízo competente, sem prejuízo de nova decretação da prisão caso sobrevenham fatos concretos e contemporâneos.
+  > 6. Agravo regimental não provido.
+  > (AgRg no HC n. 1.077.013/RS, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 8/9/2026, DJEN de 15/10/2026.)
+
+## 730. AgRg no HC nº 1121609 / RS (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/10/2026.
+- Crime / Tema: Execução penal
+- Resumo: A exigência de exame criminológico para toda progressão, trazida pela Lei 14.843/2024 ao art. 112, § 1º, da LEP, é norma mais gravosa e não retroage (art. 5º, XL, da CF, e art. 2º do CP). Agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1121609.pdf
+- Ementa oficial:
+  > AGRAVO REGIMENTAL EM HABEAS CORPUS. EXECUÇÃO PENAL. PROGRESSÃO DE REGIME. IMPOSIÇÃO DE EXAME CRIMINOLÓGICO. LEI N. 14.843/2024. NOVATIO LEGIS IN PEJUS. IMPOSSIBILIDADE DE APLICAÇÃO RETROATIVA. CONSTRANGIMENTO ILEGAL EVIDENCIADO.
+  > 1. A exigência de realização de exame criminológico para toda e qualquer progressão de regime, nos termos da Lei n. 14.843/2024, constitui novatio legis in pejus, pois incrementa requisito, tornando mais difícil alcançar regimes prisionais menos gravosos à liberdade. A retroatividade dessa norma se mostra inconstitucional, diante do art. 5º, XL, da Constituição Federal, e ilegal, nos termos do art. 2º do Código Penal.
+  > 2. A jurisprudência consolidada desta Corte Superior de Justiça entende que a alteração do § 1º do art. 112 da LEP, trazida pela Lei n. 14.843/2024, possui natureza material, porquanto estabelece nova exigência para a obtenção do direito à progressão de regime. Precedentes.
+  > 3. Agravo regimental improvido.
+  > (AgRg no HC n. 1.121.609/RS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 8/10/2026, DJEN de 15/10/2026.)

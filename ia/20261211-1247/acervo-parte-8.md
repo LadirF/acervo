@@ -1,0 +1,105 @@
+# Acervo de Jurisprudência — Cury Advogados — parte 8 de 111 (decisões 71 a 80)
+
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 990 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+
+Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
+
+Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não é texto oficial). **Ementa oficial** = texto do tribunal, seguido da referência no padrão do STJ (pronta para citar). Decisões monocráticas não têm ementa oficial. **Resultado desfavorável à defesa** = pedido da defesa rejeitado por inteiro; a decisão está no acervo pela tese. **Verificar antes de citar** = a decisão consta do acervo só pela tese indicada; há ressalva a conferir. **Súmulas** (STJ e vinculantes do STF) trazem sempre a **Posição**: **FAVORÁVEL à defesa**, **NEUTRA** (regra de competência ou procedimento, não é tese defensiva) ou **CONTRÁRIA à defesa** (está no acervo para ser conhecida e enfrentada; NUNCA é fundamento a favor da defesa).
+
+Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ia/20261211-1247/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
+
+## 71. AgRg no RHC nº 239036 / SP (STJ)
+- Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 03/12/2026.
+- Crime / Tema: Lavagem de dinheiro · Quebra da cadeia de custódia · Prova digital · Acesso da defesa às provas
+- Resumo: Cabe ao Estado demonstrar a integridade da prova digital: havendo impugnação individualizada e mecanismos de verificação insuficientes, não se rejeita a quebra da cadeia de custódia por falta de prova de adulteração; acórdão cassado nesse capítulo para novo julgamento, com acesso da defesa ao material, sem trancamento nem revogação da prisão.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-239036.pdf
+- Ementa oficial:
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL NO RECURSO ORDINÁRIO EM HABEAS CORPUS. CADEIA DE CUSTÓDIA DA PROVA DIGITAL. DEVER DE FUNDAMENTAÇÃO. ÔNUS DO ESTADO. JULGAMENTO EXTRA PETITA. PROVIMENTO PARCIAL.
+  > I. Caso em exame
+  > 1. O recurso. Agravo regimental contra decisão que negou provimento ao recurso ordinário em habeas corpus, no qual se discute a admissibilidade de acervo probatório digital diante de alegadas irregularidades na cadeia de custódia, e os reflexos de sua eventual exclusão sobre a justa causa da ação penal e a necessidade da prisão preventiva.
+  > 2. Fato relevante. A Defesa aponta ausência dos dados brutos e dos logs de aquisição relativos a extrações de três aparelhos vinculados ao Termo de Apreensão nº 2889999/2025, insuficiência da documentação de geração de códigos hash e dos registros técnicos de auditoria, divergência de número de série de HDD e indícios de manipulação indevida de aparelho celular após a apreensão, além do encerramento da instrução criminal em 28/5/2026.
+  > 3. As decisões anteriores. O Tribunal de origem reputou inviável o exame da controvérsia na via do habeas corpus por demandar revolvimento fático-probatório e condicionou o reconhecimento da quebra da cadeia de custódia à comprovação de adulteração dos vestígios; decisão monocrática examinou autonomamente a fundamentação da prisão preventiva e negou provimento ao recurso ordinário.
+  > II. Questão em discussão
+  > 4. Há duas questões em discussão: (i) saber se houve julgamento extra petita no exame autônomo da fundamentação da prisão preventiva não devolvida no apelo; e (ii) saber se o critério adotado para rejeitar a alegação de quebra da cadeia de custódia da prova digital — exigência de comprovação de adulteração sem exame prévio da suficiência dos mecanismos de verificação e sem apreciação individualizada das inconsistências técnicas — é compatível com a disciplina legal da atividade probatória e com o contraditório.
+  > III. Razões de decidir
+  > 5. Reconhece-se o julgamento extra petita na decisão monocrática ao analisar autonomamente a fundamentação da prisão preventiva, pois a insurgência limitou-se aos reflexos da eventual exclusão do acervo digital sobre a necessidade da custódia, impondo a nulidade parcial da decisão agravada.
+  > 6. O dever de fundamentação (CF, art. 93, IX; CPP, art. 315, § 2º, IV) exige enfrentamento suficiente dos argumentos pertinentes à confiabilidade das fontes de prova, especialmente em evidências digitais, cuja preservação demanda observância da cadeia de custódia e procedimentos capazes de assegurar integridade, auditabilidade, repetibilidade e justificabilidade.
+  > 7. É ônus do Estado demonstrar a integridade, completude e confiabilidade das fontes de prova que apresenta; não se pode condicionar o acolhimento da impugnação à prova de adulteração sem verificar a suficiência dos mecanismos de controle disponíveis nem apreciar individualizadamente as inconsistências técnicas apontadas, sob pena de esvaziar o contraditório.
+  > 8. A correção do vício é possível na via do recurso ordinário em habeas corpus, por se tratar de controle de legalidade dos critérios decisórios, impondo-se a cassação do acórdão recorrido no capítulo relativo à cadeia de custódia e a devolução da matéria ao Tribunal de origem para novo julgamento fundamentado.
+  > 9. No novo julgamento, deve-se assegurar à Defesa acesso ao material preservado e à documentação técnica pertinente, inclusive com assistência técnica, avaliar a necessidade de complementação de informações segundo as possibilidades concretas e conferir prioridade à apreciação por se encontrar o agravante preso.
+  > 10. Não se acolhe, neste momento, o trancamento da ação penal nem a revogação da prisão preventiva, porque dependem da definição do acervo probatório admissível e da avaliação dos efeitos de eventual exclusão sobre as provas derivadas e fontes independentes, nos termos do art. 157, §§ 1º e 2º, do CPP, por analogia, e do art. 563 do CPP.
+  > IV. Dispositivo e tese
+  > 11. Resultado do Julgamento: Agravo regimental parcialmente provido; recurso ordinário em habeas corpus parcialmente provido; decisão agravada parcialmente anulada por julgamento extra petita; acórdão recorrido cassado no capítulo relativo à cadeia de custódia da prova digital, com determinação de novo julgamento pelo Tribunal de origem, assegurado o acesso defensivo ao material e à documentação técnica.
+  > Tese de julgamento:
+  > 1. O exame da cadeia de custódia da prova digital exige fundamentação suficiente e apreciação individualizada das inconsistências técnicas relevantes, em conformidade com o dever de motivação.
+  > 2. Cabe ao Estado demonstrar a integridade, completude e confiabilidade das fontes de prova digitais apresentadas, não sendo lícita a rejeição da impugnação por ausência de prova de adulteração quando há insuficiência de mecanismos de verificação.
+  > 3. É nulo, por extra petita, o exame autônomo da fundamentação da prisão preventiva não devolvida no recurso.
+  > 4. Na via do recurso ordinário em habeas corpus, pode-se cassar acórdão que adotou critério incompatível com a disciplina probatória e determinar novo julgamento pelo Tribunal de origem, com garantia de acesso defensivo ao material preservado e à documentação técnica.
+  > 5. A análise dos efeitos da exclusão de elementos digitais sobre provas derivadas deve observar, por analogia, o art. 157, §§ 1º e 2º, do CPP, e o art. 563 do CPP.
+  > (AgRg no RHC n. 239.036/SP, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 17/11/2026, DJEN de 3/12/2026.)
+
+## 72. AREsp nº 3330020 / SP (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 03/12/2026.
+- Crime / Tema: Roubo · Reconhecimento de pessoa · Revisão criminal
+- Resumo: Revisão criminal contra condenação apoiada em reconhecimento pessoal viciado (art. 226 do CPP) deve ser julgada de novo à luz do Tema 1.258/STJ, que não inovou e vale mesmo para condenação anterior transitada em julgado; acórdão da revisão anulado, sem absolvição.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3330020.pdf
+
+## 73. ARE nº 1.634.454 / GO (STF)
+- Decisão monocrática. Relator: Min. Flávio Dino. Primeira Turma. Publicado em 03/12/2026.
+- Crime / Tema: Homicídio qualificado · Ocultação de cadáver · Crimes contra a administração da justiça · Pronúncia · Tribunal do Júri · Testemunho indireto
+- Resumo: Súmula 279 e ofensa reflexa impedem o ARE do MP contra acórdão que despronunciou o réu por insuficiência de indícios de autoria (testemunhos indiretos, perícia inconclusiva e confissão informal não confirmada); mantida a despronúncia.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1634454.pdf
+
+## 74. AgR no HC nº 277.414 / SP (STF)
+- Decisão colegiada. Relator: Min. Flávio Dino; redator do acórdão: Min. Cristiano Zanin. Primeira Turma. Publicado em 03/12/2026.
+- Crime / Tema: Estupro de vulnerável · Violência psicológica contra a mulher · Violência doméstica · Cabimento do HC
+- Resumo: A unirrecorribilidade recursal não se aplica ao HC impetrado junto com o REsp, e o REsp não é pressuposto do HC; por empate, concedida em parte a ordem para o STJ conhecer do HC 1.110.451/SP e, não havendo outro óbice, julgar o mérito.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-277414.pdf
+- Ementa oficial:
+  > AGRAVO REGIMENTAL. HABEAS CORPUS. INAPLICABILIDADE DO PRINCÍPIO DA UNIRRECORRIBILIDADE RECURSAL À AÇÃO CONSTITUCIONAL DO HABEAS CORPUS IMPETRADO EM CONCOMITÂNCIA COM RECURSO ESPECIAL NO SUPERIOR TRIBUNAL DE JUSTIÇA. AGRAVO PARCIALMENTE PROVIDO.
+  > I. CASO EM EXAME
+  > 1. Paciente “[...] condenado às penas de 30 anos, 10 meses e 15 dias de reclusão em regime inicial fechado e de pagamento de 17 dias-multa, como incurso nas sanções dos arts. 217-A, caput, c/c os arts. 226, II, e 71, e do art. 147-B, caput, c/c o art. 61, II, f, todos do Código Penal, na forma da Lei n. 11.340/2006”.
+  > II. QUESTÃO EM DISCUSSÃO
+  > 2. Pretende-se, subsidiariamente, a inaplicabilidade do princípio da unirrecorribilidade recursal ao habeas corpus impetrado em concomitância com recurso especial no Superior Tribunal de Justiça.
+  > III. RAZÕES DE DECIDIR
+  > 3. A orientação jurisprudencial do Supremo Tribunal Federal, sob uma perspectiva garantista do processo penal, é firme no sentido de que “[a] aplicação da regra da unirrecorribilidade recursal não se aplica em caso de habeas corpus pela nobreza e peculiaridade constitucional dessa garantia fundamental”. (HC 228.330/SP, Rel. Min. Cármen Lúcia, decisão monocrática, DJe 25/5/2023, transitada em julgado em 31/5/2023).
+  > 4. Do mesmo modo, “[o] recurso especial não é pressuposto necessário ou critério para admissibilidade de habeas corpus” (HC 110.947/RS, Rel. Min. Cármen Lúcia, Primeira Turma, DJe 21/6/2012).
+  > IV. DISPOSITIVO
+  > 5. Agravo regimental parcialmente provido.
+  > (STF, AgR no HC n. 277.414/SP, relator Ministro Flávio Dino, redator do acórdão Ministro Cristiano Zanin, Primeira Turma, julgado em 19/10/2026, DJe de 3/12/2026.)
+
+## 75. HC nº 280.735 / MG (STF)
+- Decisão monocrática. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 03/12/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria · Ato infracional (ECA)
+- Resumo: Atos infracionais anteriores, como fundamento único, não afastam o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006); nova dosimetria com a minorante.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-280735.pdf
+
+## 76. HC nº 280.734 / MG (STF)
+- Decisão monocrática. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 03/12/2026.
+- Crime / Tema: Furto · Dosimetria
+- Resumo: Afastada a insignificância pela reiteração em crimes patrimoniais, a reincidência em furto simples de pequeno valor não justifica o regime fechado nem impede a substituição da pena; HC denegado, concedido de ofício para regime aberto e restritivas de direitos.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-280734.pdf
+
+## 77. REsp nº 2265943 / CE (STJ)
+- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 02/12/2026.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico
+- Resumo: Sem apreensão de droga nem laudo toxicológico, interceptações não provam a materialidade do tráfico (art. 33 da Lei 11.343/2006); absolvição, com extensão aos corréus (art. 580 do CPP), mantida a associação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2265943.pdf
+
+## 78. REsp nº 2288352 / MT (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 02/12/2026.
+- Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Inviolabilidade de domicílio
+- Resumo: Cumprir mandado de prisão civil não autoriza busca domiciliar por outros ilícitos, e admissão verbal sem consentimento comprovado não legitima a entrada; provas ilícitas e absolvição da posse de arma (art. 12 da Lei 10.826/2003).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2288352.pdf
+
+## 79. AREsp nº 3283787 / PE (STJ)
+- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 02/12/2026.
+- Crime / Tema: Roubo · Reconhecimento de pessoa
+- Resumo: Reconhecimento viciado só ratificado em juízo continua contaminado (art. 226 do CPP; Tema 1.258/STJ), e a posse do celular de uma das vítimas, por si só, não prova a participação no roubo; absolvição restabelecida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3283787.pdf
+
+## 80. AREsp nº 3315758 / SP (STJ)
+- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 02/12/2026.
+- Crime / Tema: Crimes de falso · Reconhecimento de pessoa
+- Resumo: Reconhecimento fotográfico sem as cautelas do art. 226 do CPP e desmentido em juízo, confissão do corréu no ANPP sem contraditório (art. 155 do CPP) e laudos inconclusivos não sustentam a condenação; agravo não conhecido, mas HC de ofício restabelece a absolvição por falsidade ideológica.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3315758.pdf

@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 109 de 110 (decisões 1081 a 1090)
+# Acervo de Jurisprudência — Cury Advogados — parte 109 de 111 (decisões 1081 a 1090)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 979 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 990 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,102 +8,102 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 1081. Súmula nº 73 (STJ)
+## 1081. Súmula nº 165 (STJ)
+- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
+- Súmula aprovada pela Terceira Seção em 14/08/1996. Publicado em 23/08/1996.
+- Crime / Tema: Competência · Crimes contra a administração da justiça
+- Resumo: Falso testemunho em processo trabalhista é da Justiça Federal.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-165.pdf
+- Ementa oficial:
+  > Compete à Justiça Federal processar e julgar crime de falso testemunho cometido no processo trabalhista.
+  > (Súmula n. 165, Terceira Seção, julgado em 14/8/1996, DJ de 23/8/1996.)
+
+## 1082. Súmula nº 151 (STJ)
+- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
+- Súmula aprovada pela Terceira Seção em 14/02/1996. Publicado em 26/02/1996.
+- Crime / Tema: Contrabando e descaminho · Competência
+- Resumo: Contrabando ou descaminho: competência pela prevenção do juízo federal do lugar da apreensão.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-151.pdf
+- Ementa oficial:
+  > A competência para o processo e julgamento por crime de contrabando ou descaminho define-se pela prevenção do juízo federal do lugar da apreensão dos bens.
+  > (Súmula n. 151, Terceira Seção, julgado em 14/2/1996, DJ de 26/2/1996.)
+
+## 1083. Súmula nº 147 (STJ)
+- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
+- Súmula aprovada pela Terceira Seção em 07/12/1995. Publicado em 18/12/1995.
+- Crime / Tema: Competência
+- Resumo: Crime contra servidor público federal, ligado ao exercício da função, é da Justiça Federal.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-147.pdf
+- Ementa oficial:
+  > Compete à Justiça Federal processar e julgar os crimes praticados contra funcionário público federal, quando relacionados com o exercício da função.
+  > (Súmula n. 147, Terceira Seção, julgado em 7/12/1995, DJ de 18/12/1995.)
+
+## 1084. Súmula nº 140 (STJ)
+- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
+- Súmula aprovada pela Terceira Seção em 18/05/1995. Publicado em 24/05/1995.
+- Crime / Tema: Competência
+- Resumo: Crime com indígena como autor ou vítima é da Justiça Comum Estadual.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-140.pdf
+- Ementa oficial:
+  > Compete à Justiça Comum Estadual processar e julgar crime em que o indígena figure como autor ou vítima.
+  > (Súmula n. 140, Terceira Seção, julgado em 18/5/1995, DJ de 24/5/1995.)
+
+## 1085. Súmula nº 122 (STJ)
+- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
+- Súmula aprovada pela Terceira Seção em 01/12/1994. Publicado em 07/12/1994.
+- Crime / Tema: Competência
+- Resumo: Crimes conexos federal e estadual são julgados juntos pela Justiça Federal (não se aplica o art. 78, II, a, do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-122.pdf
+- Ementa oficial:
+  > Compete à Justiça Federal o processo e julgamento unificado dos crimes conexos de competência federal e estadual, não se aplicando a regra do art. 78, II, "a", do Código de Processo Penal.
+  > (Súmula n. 122, Terceira Seção, julgado em 1/12/1994, DJ de 7/12/1994.)
+
+## 1086. Súmula nº 107 (STJ)
+- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
+- Súmula aprovada pela Terceira Seção em 16/06/1994. Publicado em 22/06/1994.
+- Crime / Tema: Estelionato · Competência
+- Resumo: Estelionato com guias previdenciárias falsificadas, sem lesão à autarquia federal, é da Justiça Estadual.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-107.pdf
+- Ementa oficial:
+  > Compete à Justiça Comum Estadual processar e julgar crime de estelionato praticado mediante falsificação das guias de recolhimento das contribuições previdenciárias, quando não ocorrente lesão a autarquia federal.
+  > (Súmula n. 107, Terceira Seção, julgado em 16/6/1994, DJ de 22/6/1994.)
+
+## 1087. Súmula nº 108 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 15/04/1993. Publicado em 20/04/1993.
-- Crime / Tema: Estelionato · Competência
-- Resumo: Moeda grosseiramente falsificada configura, em tese, estelionato, da competência da Justiça Estadual (não moeda falsa).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-73.pdf
+- Súmula aprovada pela Terceira Seção em 16/06/1994. Publicado em 22/06/1994.
+- Crime / Tema: Ato infracional (ECA)
+- Resumo: Só o juiz pode aplicar medida socioeducativa ao adolescente infrator.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-108.pdf
 - Ementa oficial:
-  > A utilização de papel moeda grosseiramente falsificado configura, em tese, o crime de estelionato, da competência da Justiça Estadual.
-  > (Súmula n. 73, Terceira Seção, julgado em 15/4/1993, DJ de 20/4/1993.)
+  > A aplicação de medidas socio-educativas ao adolescente, pela prática de ato infracional, é da competência exclusiva do juiz.
+  > (Súmula n. 108, Terceira Seção, julgado em 16/6/1994, DJ de 22/6/1994.)
 
-## 1082. Súmula nº 74 (STJ)
+## 1088. Súmula nº 104 (STJ)
+- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
+- Súmula aprovada pela Terceira Seção em 19/05/1994. Publicado em 26/05/1994.
+- Crime / Tema: Crimes de falso · Competência
+- Resumo: Falsificação e uso de documento falso de escola particular são da Justiça Estadual.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-104.pdf
+- Ementa oficial:
+  > Compete à Justiça Estadual o processo e julgamento dos crimes de falsificação e uso de documento falso relativo a estabelecimento particular de ensino.
+  > (Súmula n. 104, Terceira Seção, julgado em 19/5/1994, DJ de 26/5/1994.)
+
+## 1089. Súmula nº 96 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 15/04/1993. Publicado em 20/04/1993.
-- Crime / Tema: Dosimetria · Prescrição
-- Resumo: Menoridade do réu, para efeitos penais, exige prova por documento hábil.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-74.pdf
+- Súmula aprovada pela Terceira Seção em 03/03/1994. Publicado em 10/03/1994.
+- Crime / Tema: Extorsão
+- Resumo: A extorsão se consuma independentemente da obtenção da vantagem indevida (crime formal).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-96.pdf
 - Ementa oficial:
-  > Para efeitos penais, o reconhecimento da menoridade do réu requer prova por documento hábil.
-  > (Súmula n. 74, Terceira Seção, julgado em 15/4/1993, DJ de 20/4/1993.)
+  > O crime de extorsão consuma-se independentemente da obtenção da vantagem indevida.
+  > (Súmula n. 96, Terceira Seção, julgado em 3/3/1994, DJ de 10/3/1994.)
 
-## 1083. Súmula nº 64 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 03/12/1992. Publicado em 09/12/1992.
-- Crime / Tema: Excesso de prazo · Prisão e medidas cautelares
-- Resumo: Excesso de prazo na instrução provocado pela defesa não é constrangimento ilegal.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-64.pdf
-- Ementa oficial:
-  > Não constitui constrangimento ilegal o excesso de prazo na instrução, provocado pela defesa.
-  > (Súmula n. 64, Terceira Seção, julgado em 3/12/1992, DJ de 9/12/1992.)
-
-## 1084. Súmula nº 62 (STJ)
+## 1090. Súmula nº 90 (STJ)
 - **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 19/11/1992. Publicado em 26/11/1992.
-- Crime / Tema: Competência · Crimes de falso
-- Resumo: Falsa anotação em CTPS atribuída a empresa privada é crime da Justiça Estadual.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-62.pdf
-- Ementa oficial:
-  > Compete à Justiça Estadual processar e julgar o crime de falsa anotação na carteira de trabalho e previdência social, atribuído a empresa privada.
-  > (Súmula n. 62, Terceira Seção, julgado em 19/11/1992, DJ de 26/11/1992.)
-
-## 1085. Súmula nº 59 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Corte Especial em 08/10/1992. Publicado em 14/10/1992.
+- Súmula aprovada pela Terceira Seção em 21/10/1993. Publicado em 26/10/1993.
 - Crime / Tema: Competência
-- Resumo: Não há conflito de competência se um dos juízos já proferiu sentença transitada em julgado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-59.pdf
+- Resumo: Crime militar do PM vai à Justiça Militar estadual; o crime comum simultâneo, à Justiça Comum.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-90.pdf
 - Ementa oficial:
-  > Não há conflito de competência se já existe sentença com trânsito em julgado, proferida por um dos juízos conflitantes.
-  > (Súmula n. 59, Corte Especial, julgado em 8/10/1992, DJ de 14/10/1992.)
-
-## 1086. Súmula nº 51 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 17/09/1992. Publicado em 24/09/1992.
-- Crime / Tema: Contravenções penais
-- Resumo: No jogo do bicho, a punição do intermediador independe de identificar apostador ou banqueiro.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-51.pdf
-- Ementa oficial:
-  > A punição do intermediador, no jogo do bicho, independe da identificação do "apostador" ou do "banqueiro".
-  > (Súmula n. 51, Terceira Seção, julgado em 17/9/1992, DJ de 24/9/1992.)
-
-## 1087. Súmula nº 53 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 17/09/1992. Publicado em 24/09/1992.
-- Crime / Tema: Competência
-- Resumo: Civil acusado de crime contra instituições militares estaduais é julgado pela Justiça Comum Estadual.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-53.pdf
-- Ementa oficial:
-  > Compete à Justiça Comum Estadual processar e julgar civil acusado de prática de crime contra instituições militares estaduais.
-  > (Súmula n. 53, Terceira Seção, julgado em 17/9/1992, DJ de 24/9/1992.)
-
-## 1088. Súmula nº 48 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 20/08/1992. Publicado em 25/08/1992.
-- Crime / Tema: Estelionato · Competência
-- Resumo: Estelionato com cheque falsificado: competente o juízo do local da obtenção da vantagem ilícita.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-48.pdf
-- Ementa oficial:
-  > Compete ao juízo do local da obtenção da vantagem ilícita processar e julgar crime de estelionato cometido mediante falsificação de cheque.
-  > (Súmula n. 48, Terceira Seção, julgado em 20/8/1992, DJ de 25/8/1992.)
-
-## 1089. Súmula nº 42 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Corte Especial em 14/05/1992. Publicado em 20/05/1992.
-- Crime / Tema: Competência
-- Resumo: Crimes contra sociedade de economia mista são da Justiça Comum Estadual.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-42.pdf
-- Ementa oficial:
-  > Compete à Justiça Comum Estadual processar e julgar as causas cíveis em que é parte sociedade de economia mista e os crimes praticados em seu detrimento.
-  > (Súmula n. 42, Corte Especial, julgado em 14/5/1992, DJ de 20/5/1992.)
-
-## 1090. Súmula nº 38 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 19/03/1992. Publicado em 27/03/1992.
-- Crime / Tema: Competência
-- Resumo: Contravenção penal é da Justiça Estadual, mesmo em detrimento de bens, serviços ou interesse da União.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-38.pdf
-- Ementa oficial:
-  > Compete à Justiça Estadual Comum, na vigência da Constituição de 1988, o processo por contravenção penal, ainda que praticada em detrimento de bens, serviços ou interesse da União ou de suas entidades.
-  > (Súmula n. 38, Terceira Seção, julgado em 19/3/1992, DJ de 27/3/1992.)
+  > Compete à Justiça Estadual Militar processar e julgar o policial militar pela prática do crime militar, e à Comum pela prática do crime comum simultâneo àquele.
+  > (Súmula n. 90, Terceira Seção, julgado em 21/10/1993, DJ de 26/10/1993.)

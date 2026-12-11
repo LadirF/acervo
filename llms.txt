@@ -13,7 +13,7 @@
 - [Índice STJ e STF (8 de 11)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-8.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
 - [Índice STJ e STF (9 de 11)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-9.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
 - [Índice STJ e STF (10 de 11)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-10.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
-- [Índice STJ e STF (11 de 11)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-11.md): 72 decisões com tipo de decisão, data, relator, crime / tema e resumo.
+- [Índice STJ e STF (11 de 11)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-11.md): 83 decisões com tipo de decisão, data, relator, crime / tema e resumo.
 - [Índice TRFs e tribunais estaduais](https://ladirf.github.io/acervo/acervo-indice-tribunais.md): 21 decisões com tipo de decisão, data, relator, crime / tema e resumo.
 - [Parte 1](https://ladirf.github.io/acervo/acervo-parte-1.md): ementas oficiais, referências e PDFs das decisões 1 a 10.
 - [Parte 2](https://ladirf.github.io/acervo/acervo-parte-2.md): ementas oficiais, referências e PDFs das decisões 11 a 20.
@@ -124,6 +124,7 @@
 - [Parte 107](https://ladirf.github.io/acervo/acervo-parte-107.md): ementas oficiais, referências e PDFs das decisões 1061 a 1070.
 - [Parte 108](https://ladirf.github.io/acervo/acervo-parte-108.md): ementas oficiais, referências e PDFs das decisões 1071 a 1080.
 - [Parte 109](https://ladirf.github.io/acervo/acervo-parte-109.md): ementas oficiais, referências e PDFs das decisões 1081 a 1090.
-- [Parte 110](https://ladirf.github.io/acervo/acervo-parte-110.md): ementas oficiais, referências e PDFs das decisões 1091 a 1093.
+- [Parte 110](https://ladirf.github.io/acervo/acervo-parte-110.md): ementas oficiais, referências e PDFs das decisões 1091 a 1100.
+- [Parte 111](https://ladirf.github.io/acervo/acervo-parte-111.md): ementas oficiais, referências e PDFs das decisões 1101 a 1104.
 - [Arquivo único](https://ladirf.github.io/acervo/acervo-completo.md): tudo junto (grande; para enviar a projetos).
 - [Página do acervo](https://ladirf.github.io/acervo/): busca e filtros (interface para pessoas).
