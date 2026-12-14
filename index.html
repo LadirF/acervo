@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="robots" content="noindex, nofollow">
-<link rel="alternate" type="text/markdown" href="ia/20261211-1247/acervo.md" title="Acervo em texto (para IA)">
+<link rel="alternate" type="text/markdown" href="ia/20261214-1654/acervo.md" title="Acervo em texto (para IA)">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#101010">
 <title>Acervo de Jurisprudência</title>
@@ -2091,9 +2091,110 @@
     ::view-transition-old(root), ::view-transition-new(root) { animation: none; }
   }
 </style>
+<style id="polimento-v5">
+  /* ===== Polimento v5 (14/12/2026): regras das skills emil-design-eng, apple-design,
+     baseline-ui e fixing-accessibility, aplicadas sem mudar cor, fonte, disposição
+     nem o visual aprovado (v2/v3/v4). Só acrescenta. Para voltar: apagar este bloco
+     e o script polimento-v5-js (fim da página). ===== */
+
+  :root {
+    /* saída forte para o que entra ou responde ao toque (emil-design-eng) */
+    --ease-out: cubic-bezier(.23, 1, .32, 1);
+  }
+
+  /* 1. Clique: afundar mais sutil e mais rápido (0,97; ícones 0,93 em vez de 0,86) */
+  .chips button:active, .segmented button:active, .lista-trigger:active, .lista-clear:active,
+  .limpar-filtros:active, .crimes button:active, .pdf-link:active, .viewer-btn:active,
+  .paginacao button:active:not(:disabled):not(.active), .tema-toggle:active,
+  .salvas-toggle:active, .salvas-acao:active, .ficha-ativa:active, .vazio-acao:active,
+  .filtros-toggle:active, .vf-btn:active:not(:disabled) {
+    transform: scale(.97);
+    transition-duration: .1s;
+    transition-timing-function: var(--ease-out);
+  }
+  .acao-v3:active { transform: scale(.93); transition-duration: .1s; }
+  .busca-limpar:active { transform: translateY(-50%) scale(.93); transition-duration: .1s; }
+  .topo-v3.visivel:active { transform: scale(.95); }
+
+  /* 2. Cartões que entram: mais curtos (240 ms) e com saída forte; a cascata
+     continua, mas termina antes (até 8 degraus de 24 ms) */
+  li.entry.entrando { animation-duration: .24s; animation-timing-function: var(--ease-out); }
+  li.entry.entrando { animation-delay: calc(var(--i, 0) * 24ms); }
+  /* Enquanto a pessoa digita na busca, os cartões trocam sem animar: a busca é usada
+     dezenas de vezes por dia, e animar a cada tecla deixa a lista "atrasada" */
+  html[data-digitando] li.entry.entrando { animation: none; }
+
+  /* 3. Janelinhas de Relator e Crime / Tema: abrem a partir do botão (origem no topo),
+     entram em 160 ms e fecham mais rápido (110 ms) */
+  @supports (transition-behavior: allow-discrete) {
+    .lista-pop {
+      transform-origin: top center;
+      transition: opacity .11s var(--ease), transform .11s var(--ease), display .11s allow-discrete;
+    }
+    .lista-pop:not([hidden]) {
+      transition: opacity .16s var(--ease-out), transform .16s var(--ease-out), display .16s allow-discrete;
+    }
+    .lista-pop[hidden] { transform: translateY(-4px) scale(.98); }
+    @starting-style {
+      .lista-pop:not([hidden]) { opacity: 0; transform: translateY(-4px) scale(.98); }
+    }
+
+    /* Leitor de PDF: abre em 240 ms com saída forte e fecha em 160 ms, pelo mesmo caminho */
+    dialog.viewer {
+      transition: opacity .16s var(--ease), transform .16s var(--ease),
+                  overlay .16s allow-discrete, display .16s allow-discrete;
+    }
+    dialog.viewer[open] {
+      transition: opacity .24s var(--ease-out), transform .24s var(--ease-out),
+                  overlay .24s allow-discrete, display .24s allow-discrete;
+    }
+  }
+
+  /* 4. Efeitos de passar o mouse só onde há mouse: no toque, o "hover" grudava
+     depois do toque (botões do leitor e "voltar ao topo" ainda não tinham essa trava) */
+  @media not ((hover: hover) and (pointer: fine)) {
+    .viewer-btn:hover, .topo-v3.visivel:hover, .tema-toggle:hover, .lista-trigger:hover { transform: none; }
+    .viewer-btn:hover, .lista-trigger:hover { box-shadow: none; }
+  }
+
+  /* 5. Texto: títulos e frases-resumo sem palavra sozinha na última linha;
+     números alinhados (contagem, datas, páginas, quantidades) */
+  h1, h2, .tema { text-wrap: balance; }
+  .meta, .vazio-sugestoes p { text-wrap: pretty; }
+  .count-line, .meta, .paginacao, .salvas-qtd, .filtros-qtd, .lista-opcoes li { font-variant-numeric: tabular-nums; }
+
+  /* 6. Acessibilidade: campo de filtro da lista com anel de foco visível (antes só a borda mudava) */
+  .lista-busca:focus-visible { border-color: var(--focus); box-shadow: 0 0 0 3px var(--focus-ring); }
+
+  /* Quem pede menos transparência: sem desfoque atrás do leitor */
+  @media (prefers-reduced-transparency: reduce) {
+    dialog.viewer::backdrop { -webkit-backdrop-filter: none; backdrop-filter: none; }
+  }
+
+  /* Quem pede mais contraste: bordas e textos secundários mais fortes */
+  @media (prefers-contrast: more) {
+    li.entry, .lista-trigger, .campo-v3, .search-field input { border-color: var(--rule-strong); }
+    .meta, .count-line { color: var(--ink); }
+  }
+
+  /* Menos movimento: troca por esmaecimento curto, sem deslocar nada */
+  @media (prefers-reduced-motion: reduce) {
+    .chips button:active, .segmented button:active, .lista-trigger:active, .lista-clear:active,
+    .limpar-filtros:active, .crimes button:active, .pdf-link:active, .viewer-btn:active,
+    .paginacao button:active, .tema-toggle:active, .salvas-toggle:active, .salvas-acao:active,
+    .ficha-ativa:active, .vazio-acao:active, .filtros-toggle:active, .vf-btn:active,
+    .acao-v3:active, .topo-v3.visivel:active { transform: none; }
+    .busca-limpar:active { transform: translateY(-50%); }
+    .lista-pop[hidden] { transform: none; }
+    @supports (transition-behavior: allow-discrete) {
+      .lista-pop, .lista-pop:not([hidden]) { transition: opacity .12s ease, display .12s allow-discrete; }
+      @starting-style { .lista-pop:not([hidden]) { transform: none; } }
+    }
+  }
+</style>
 </head>
 <body>
-<p class="para-ia">Versão em texto deste acervo, para ferramentas de IA: https://ladirf.github.io/acervo/ia/20261211-1247/acervo.md (instruções para encontrar as teses mais compatíveis com um caso concreto e lista dos arquivos: índice por tribunal com o resumo de cada decisão; ementas oficiais, referências e PDFs nas partes acervo-parte-1.md, acervo-parte-2.md etc.).</p>
+<p class="para-ia">Versão em texto deste acervo, para ferramentas de IA: https://ladirf.github.io/acervo/ia/20261214-1654/acervo.md (instruções para encontrar as teses mais compatíveis com um caso concreto e lista dos arquivos: índice por tribunal com o resumo de cada decisão; ementas oficiais, referências e PDFs nas partes acervo-parte-1.md, acervo-parte-2.md etc.).</p>
 <a class="pular" href="#docket">Pular para as decisões</a>
 <div class="wrap">
 
@@ -18444,6 +18545,23 @@ APELAÇÃO CRIMINAL - CRIME PREVISTO NO ART. 12 DA LEI Nº 10.826/03 - PRELIMINA
   var idPedido = lidoDoEndereco && lidoDoEndereco.get('id');
   if (idPedido) abrirDecisao(idPedido);
 })();
+</script>
+<script id="polimento-v5-js">
+  // Polimento v5: enquanto se digita na busca, os cartões trocam sem a animação de entrada.
+  // Meio segundo depois da última tecla, tudo volta ao normal (filtros e páginas continuam animando).
+  (function () {
+    var campo = document.getElementById('searchInput');
+    if (!campo) return;
+    var raiz = document.documentElement, espera = null;
+    campo.addEventListener('input', function () {
+      raiz.setAttribute('data-digitando', '');
+      clearTimeout(espera);
+      espera = setTimeout(function () {
+        document.querySelectorAll('li.entry.entrando').forEach(function (li) { li.classList.remove('entrando'); });
+        raiz.removeAttribute('data-digitando');
+      }, 500);
+    });
+  })();
 </script>
 
 <!-- PDF.js 3.11.174 (Mozilla, licença Apache-2.0) — visualizador de PDF embutido; carregado sob demanda -->
