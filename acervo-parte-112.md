@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 112 de 114 (decisões 1111 a 1120)
+# Acervo de Jurisprudência — Cury Advogados — parte 112 de 116 (decisões 1111 a 1120)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1024 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1043 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,102 +8,105 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 1111. Súmula nº 191 (STJ)
+## 1111. Súmula Vinculante nº 14 (STF)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula vinculante aprovada pelo Plenário em 02/02/2009. Publicado em 09/02/2009.
+- Crime / Tema: Acesso da defesa às provas
+- Resumo: A defesa tem direito de acesso amplo aos elementos de prova já documentados na investigação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sv-14.pdf
+- Ementa oficial:
+  > É direito do defensor, no interesse do representado, ter acesso amplo aos elementos de prova que, já documentados em procedimento investigatório realizado por órgão com competência de polícia judiciária, digam respeito ao exercício do direito de defesa.
+  > (STF, Súmula Vinculante n. 14, Tribunal Pleno, aprovada em 2/2/2009, DJe de 9/2/2009.)
+
+## 1112. Súmula Vinculante nº 11 (STF)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula vinculante aprovada pelo Plenário em 13/08/2008. Publicado em 22/08/2008.
+- Crime / Tema: Prisão e medidas cautelares · Nulidade processual
+- Resumo: Algemas só com resistência, receio de fuga ou perigo, justificados por escrito, sob pena de nulidade da prisão ou do ato.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sv-11.pdf
+- Ementa oficial:
+  > Só é lícito o uso de algemas em casos de resistência e de fundado receio de fuga ou de perigo à integridade física própria ou alheia, por parte do preso ou de terceiros, justificada a excepcionalidade por escrito, sob pena de responsabilidade disciplinar, civil e penal do agente ou da autoridade e de nulidade da prisão ou do ato processual a que se refere, sem prejuízo da responsabilidade civil do Estado.
+  > (STF, Súmula Vinculante n. 11, Tribunal Pleno, aprovada em 13/8/2008, DJe de 22/8/2008.)
+
+## 1113. Súmula nº 347 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 23/04/2008. Publicado em 29/04/2008.
+- Crime / Tema: Prisão e medidas cautelares
+- Resumo: O conhecimento da apelação do réu independe de sua prisão.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-347.pdf
+- Ementa oficial:
+  > O conhecimento de recurso de apelação do réu independe de sua prisão.
+  > (Súmula n. 347, Terceira Seção, julgado em 23/4/2008, DJe de 29/4/2008.)
+
+## 1114. Súmula nº 341 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 27/06/2007. Publicado em 13/08/2007.
+- Crime / Tema: Execução penal
+- Resumo: Frequência a curso de ensino formal dá remição de pena no regime fechado ou semiaberto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-341.pdf
+- Ementa oficial:
+  > A freqüência a curso de ensino formal é causa de remição de parte do tempo de execução de pena sob regime fechado ou semi-aberto.
+  > (Súmula n. 341, Terceira Seção, julgado em 27/6/2007, DJ de 13/8/2007.)
+
+## 1115. Súmula nº 342 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 27/06/2007. Publicado em 13/08/2007.
+- Crime / Tema: Ato infracional (ECA)
+- Resumo: No procedimento socioeducativo, é nula a desistência de outras provas diante da confissão do adolescente.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-342.pdf
+- Ementa oficial:
+  > No procedimento para aplicação de medida sócio-educativa, é nula a desistência de outras provas em face da confissão do adolescente.
+  > (Súmula n. 342, Terceira Seção, julgado em 27/6/2007, DJ de 13/8/2007.)
+
+## 1116. Súmula nº 337 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 09/05/2007. Publicado em 16/05/2007.
+- Crime / Tema: Suspensão condicional do processo
+- Resumo: Cabe sursis processual na desclassificação do crime e na procedência parcial da acusação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-337.pdf
+- Ementa oficial:
+  > É cabível a suspensão condicional do processo na desclassificação do crime e na procedência parcial da pretensão punitiva.
+  > (Súmula n. 337, Terceira Seção, julgado em 9/5/2007, DJ de 16/5/2007.)
+
+## 1117. Súmula nº 338 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 09/05/2007. Publicado em 16/05/2007.
+- Crime / Tema: Ato infracional (ECA) · Prescrição
+- Resumo: A prescrição penal se aplica às medidas socioeducativas.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-338.pdf
+- Ementa oficial:
+  > A prescrição penal é aplicável nas medidas sócio-educativas.
+  > (Súmula n. 338, Terceira Seção, julgado em 9/5/2007, DJ de 16/5/2007.)
+
+## 1118. Inq nº 1.674 / PA (STF)
+- Decisão colegiada. Relator: Min. Ilmar Galvão; redator do acórdão: Min. Sepúlveda Pertence. Plenário. Publicado em 01/08/2003.
+- Crime / Tema: Crimes contra a honra · Imunidade do advogado
+- Resumo: Pelo art. 7º, § 2º, do Estatuto da OAB, a imunidade profissional do advogado cobre injúria e difamação dirigidas ao juiz, desde que pertinentes à causa. Isso superou a jurisprudência do art. 142 do CP; a suspensão cautelar no STF só atingiu o desacato. A imunidade alcança a manifestação à imprensa do Advogado-Geral da União sobre despacho em causa contra a União. Queixa-crime extinta, por maioria.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-inq-1674.pdf
+- Ementa oficial:
+  > Crime contra a honra: imunidade profissional do advogado: compreensão da ofensa a Juiz, desde que tenha alguma pertinência à causa.
+  > 1. O artigo 7º, §2º, da L. 8.906/94(Estatuto da Advocacia e da OAB) superou a jurisprudência formada sob o art. 142, C. Penal, que excluía do âmbito da imunidade profissional do advogado a injúria ou a difamação do juiz da causa.
+  > 2. Sob a lei nova, a imunidade do advogado se estende à eventual ofensa irrogada ao juiz, desde que pertinente à causa que defende.
+  > 3. O STF só deferiu a suspensão cautelar, no referido art. 7º §2º, EAOAB, da extensão da imunidade à hipótese de desacato: nem um só voto entendeu plausível a argüição de inconstitucionalidade quanto à injúria ou à difamação.
+  > 4. A imunidade profissional cobre, assim, manifestação pela imprensa do Advogado Geral da União, que teria utilizado expressão depreciativa a despacho judicial em causa contra ela movida.
+  > (STF, Inq n. 1.674/PA, relator Ministro Ilmar Galvão, redator do acórdão Ministro Sepúlveda Pertence, Tribunal Pleno, julgado em 6/9/2001, DJ de 1/8/2003.)
+
+## 1119. Súmula nº 273 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 25/06/1997. Publicado em 01/08/1997.
-- Crime / Tema: Prescrição · Pronúncia · Tribunal do Júri
-- Resumo: A pronúncia interrompe a prescrição, mesmo que o Júri depois desclassifique o crime.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-191.pdf
+- Súmula aprovada pela Terceira Seção em 11/09/2002. Publicado em 19/09/2002.
+- Crime / Tema: Nulidade processual
+- Resumo: Intimada a defesa da expedição da precatória, não é preciso intimá-la da data da audiência no juízo deprecado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-273.pdf
 - Ementa oficial:
-  > A pronúncia é causa interruptiva da prescrição, ainda que o Tribunal do Júri venha a desclassificar o crime.
-  > (Súmula n. 191, Terceira Seção, julgado em 25/6/1997, DJ de 1/8/1997.)
+  > Intimada a defesa da expedição da carta precatória, torna-se desnecessária intimação da data da audiência no juízo deprecado.
+  > (Súmula n. 273, Terceira Seção, julgado em 11/9/2002, DJ de 19/9/2002.)
 
-## 1112. Súmula nº 192 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 25/06/1997. Publicado em 01/08/1997.
-- Crime / Tema: Execução penal · Competência
-- Resumo: Condenado pela Justiça Federal, Militar ou Eleitoral em presídio estadual: execução pelo juízo estadual.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-192.pdf
+## 1120. Súmula nº 265 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 22/05/2002. Publicado em 29/05/2002.
+- Crime / Tema: Ato infracional (ECA)
+- Resumo: Regressão de medida socioeducativa exige a oitiva prévia do adolescente.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-265.pdf
 - Ementa oficial:
-  > Compete ao juízo das execuções penais do Estado a execução das penas impostas a sentenciados pela Justiça Federal, Militar ou Eleitoral, quando recolhidos a estabelecimentos sujeitos a administração estadual.
-  > (Súmula n. 192, Terceira Seção, julgado em 25/6/1997, DJ de 1/8/1997.)
-
-## 1113. Súmula nº 171 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 23/10/1996. Publicado em 31/10/1996.
-- Crime / Tema: Dosimetria
-- Resumo: Lei especial com prisão e multa cumulativas: é vedado substituir a prisão por multa.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-171.pdf
-- Ementa oficial:
-  > Cominadas cumulativamente, em lei especial, penas privativa de liberdade e pecuniária, é defeso a substituição da prisão por multa.
-  > (Súmula n. 171, Terceira Seção, julgado em 23/10/1996, DJ de 31/10/1996.)
-
-## 1114. Súmula nº 164 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 14/08/1996. Publicado em 23/08/1996.
-- Crime / Tema: Crimes contra a Administração Pública
-- Resumo: Ex-prefeito continua sujeito a processo pelos crimes do art. 1º do DL 201/1967 após o fim do mandato.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-164.pdf
-- Ementa oficial:
-  > O prefeito municipal, após a extinção do mandato, continua sujeito a processo por crime previsto no art. 1. do Dec. Lei n. 201, de 27/02/67.
-  > (Súmula n. 164, Terceira Seção, julgado em 14/8/1996, DJ de 23/8/1996.)
-
-## 1115. Súmula nº 165 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 14/08/1996. Publicado em 23/08/1996.
-- Crime / Tema: Competência · Crimes contra a administração da justiça
-- Resumo: Falso testemunho em processo trabalhista é da Justiça Federal.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-165.pdf
-- Ementa oficial:
-  > Compete à Justiça Federal processar e julgar crime de falso testemunho cometido no processo trabalhista.
-  > (Súmula n. 165, Terceira Seção, julgado em 14/8/1996, DJ de 23/8/1996.)
-
-## 1116. Súmula nº 151 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 14/02/1996. Publicado em 26/02/1996.
-- Crime / Tema: Contrabando e descaminho · Competência
-- Resumo: Contrabando ou descaminho: competência pela prevenção do juízo federal do lugar da apreensão.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-151.pdf
-- Ementa oficial:
-  > A competência para o processo e julgamento por crime de contrabando ou descaminho define-se pela prevenção do juízo federal do lugar da apreensão dos bens.
-  > (Súmula n. 151, Terceira Seção, julgado em 14/2/1996, DJ de 26/2/1996.)
-
-## 1117. Súmula nº 147 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 07/12/1995. Publicado em 18/12/1995.
-- Crime / Tema: Competência
-- Resumo: Crime contra servidor público federal, ligado ao exercício da função, é da Justiça Federal.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-147.pdf
-- Ementa oficial:
-  > Compete à Justiça Federal processar e julgar os crimes praticados contra funcionário público federal, quando relacionados com o exercício da função.
-  > (Súmula n. 147, Terceira Seção, julgado em 7/12/1995, DJ de 18/12/1995.)
-
-## 1118. Súmula nº 140 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 18/05/1995. Publicado em 24/05/1995.
-- Crime / Tema: Competência
-- Resumo: Crime com indígena como autor ou vítima é da Justiça Comum Estadual.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-140.pdf
-- Ementa oficial:
-  > Compete à Justiça Comum Estadual processar e julgar crime em que o indígena figure como autor ou vítima.
-  > (Súmula n. 140, Terceira Seção, julgado em 18/5/1995, DJ de 24/5/1995.)
-
-## 1119. Súmula nº 122 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 01/12/1994. Publicado em 07/12/1994.
-- Crime / Tema: Competência
-- Resumo: Crimes conexos federal e estadual são julgados juntos pela Justiça Federal (não se aplica o art. 78, II, a, do CPP).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-122.pdf
-- Ementa oficial:
-  > Compete à Justiça Federal o processo e julgamento unificado dos crimes conexos de competência federal e estadual, não se aplicando a regra do art. 78, II, "a", do Código de Processo Penal.
-  > (Súmula n. 122, Terceira Seção, julgado em 1/12/1994, DJ de 7/12/1994.)
-
-## 1120. Súmula nº 107 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 16/06/1994. Publicado em 22/06/1994.
-- Crime / Tema: Estelionato · Competência
-- Resumo: Estelionato com guias previdenciárias falsificadas, sem lesão à autarquia federal, é da Justiça Estadual.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-107.pdf
-- Ementa oficial:
-  > Compete à Justiça Comum Estadual processar e julgar crime de estelionato praticado mediante falsificação das guias de recolhimento das contribuições previdenciárias, quando não ocorrente lesão a autarquia federal.
-  > (Súmula n. 107, Terceira Seção, julgado em 16/6/1994, DJ de 22/6/1994.)
+  > É necessária a oitiva do menor infrator antes de decretar-se a regressão da medida sócio-educativa.
+  > (Súmula n. 265, Terceira Seção, julgado em 22/5/2002, DJ de 29/5/2002.)

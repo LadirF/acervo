@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 9 de 114 (decisões 81 a 90)
+# Acervo de Jurisprudência — Cury Advogados — parte 9 de 116 (decisões 81 a 90)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1024 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1043 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,7 +8,42 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 81. REsp nº 2288384 / PR (STJ)
+## 81. RHC nº 254891 / RN (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 09/12/2026.
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: Preventiva fundada na natureza, quantidade e variedade da droga, sem pesagem e só com a contagem de porções, apoia-se na gravidade abstrata e não afasta as cautelares do art. 319 do CPP. Prisão revogada, com cautelares a fixar.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-254891.pdf
+
+## 82. AgR no HC nº 274.619 / ES (STF)
+- Decisão colegiada. Relator: Min. André Mendonça. Segunda Turma. Publicado em 09/12/2026.
+- Crime / Tema: Homicídio · Tribunal do Júri · Pronúncia · Testemunho indireto
+- Resumo: Testemunhos indiretos sucessivos, vindos de fontes anônimas e sem corroboração independente, não bastam como indícios de autoria para a pronúncia (art. 413 do CPP). O temor genérico de represálias não reduz esse padrão. O STF manteve a despronúncia concedida em HC e negou provimento ao agravo do MPF.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-274619.pdf
+- Ementa oficial:
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL EM HABEAS CORPUS. HOMICÍDIO. TRIBUNAL DO JÚRI. DECISÃO DE PRONÚNCIA. INDÍCIOS INSUFICIENTES DE AUTORIA. TESTEMUNHOS INDIRETOS SUCESSIVOS. INFORMAÇÕES PROVENIENTES DE FONTES ANÔNIMAS. AUSÊNCIA DE CORROBORAÇÃO PROBATÓRIA INDEPENDENTE. ALEGADO CONTEXTO DE INTIMIDAÇÃO DE TESTEMUNHAS. INSUFICIÊNCIA DE DEMONSTRAÇÃO CONCRETA. CONTROLE DE LEGALIDADE DA PRONÚNCIA. DESPRONÚNCIA MANTIDA. AGRAVO REGIMENTAL DESPROVIDO.
+  > I. CASO EM EXAME
+  > 1. Agravo regimental interposto pelo Ministério Público Federal contra decisão que concedeu ordem de habeas corpus para despronunciar acusado de homicídio, diante da insuficiência de indícios de autoria. O agravante requer o restabelecimento da decisão de pronúncia.
+  > II. QUESTÃO EM DISCUSSÃO
+  > 2. Há quatro questões em discussão: (i) definir se o habeas corpus constitui via adequada para o controle da legalidade da pronúncia e se o reconhecimento da repercussão geral no Tema nº 1.392 do STF impede o exame da impetração; (ii) estabelecer se testemunhos indiretos sucessivos, provenientes de fontes anônimas e desacompanhados de corroboração independente, satisfazem a exigência de indícios suficientes de autoria prevista no art. 413 do CPP; (iii) determinar se o contexto de criminalidade organizada e o alegado temor de represálias justificam a atribuição de maior valor probatório aos testemunhos indiretos, mesmo sem demonstração concreta de intimidação; e (iv) verificar se a despronúncia fundada nas premissas fáticas estabelecidas pelas instâncias antecedentes configura reexame probatório incompatível com o habeas corpus.
+  > III. RAZÕES DE DECIDIR
+  > 3. O habeas corpus admite o controle de manifesta ilegalidade com repercussão sobre a liberdade de locomoção, ainda que não constitua sucedâneo ordinário das vias recursais próprias.
+  > 4. O reconhecimento da repercussão geral no Tema nº 1.392 do STF não impede o exame da suficiência probatória no caso concreto, quando a decisão não estabelece regra abstrata sobre a admissibilidade dos testemunhos indiretos, mas verifica o atendimento dos requisitos legais da pronúncia.
+  > 5. A decisão de pronúncia constitui juízo de admissibilidade da acusação e exige prova da materialidade e indícios suficientes de autoria ou participação, nos termos do art. 413 do CPP. Embora inferior ao exigido para a condenação, esse standard probatório pressupõe probabilidade considerável de autoria, não bastando a mera possibilidade de envolvimento do acusado.
+  > 6. Os testemunhos indiretos sucessivos, provenientes de colaboradores não identificados que também não presenciaram o crime, não fornecem suporte probatório suficiente à pronúncia quando inexistem elementos autônomos capazes de confirmar a imputação.
+  > 7. A convergência de depoimentos policiais que reproduzem informações oriundas do mesmo núcleo anônimo não constitui corroboração independente, pois a repetição de uma notícia de origem desconhecida não potencializa sua força probatória.
+  > 8. A identificação do acusado exclusivamente por apelido, sem esclarecimento da fonte responsável por associá-lo à sua identidade civil, não constitui indício suficiente de autoria, especialmente quando inexistem reconhecimento pessoal válido, prova pericial conclusiva ou outros elementos independentes de vinculação ao delito.
+  > 9. A ausência de confirmação da autoria pelas testemunhas diretamente relacionadas ao local do crime e à vítima reforça a insuficiência probatória, sobretudo quando não se demonstra vínculo concreto entre o acusado e a alegada rivalidade utilizada como motivação do homicídio.
+  > 10. O contexto de disputa entre organizações criminosas e o temor genérico de represálias não dispensam a demonstração de indícios suficientes de autoria nem autorizam a redução do standard probatório previsto no art. 413 do CPP.
+  > 11. A atribuição excepcional de maior relevância probatória aos testemunhos indiretos em situações de intimidação pressupõe demonstração concreta das ameaças e de elementos que assegurem a confiabilidade das informações transmitidas, circunstâncias não verificadas no caso.
+  > 12. O ordenamento jurídico disponibiliza mecanismos de proteção às vítimas e testemunhas ameaçadas, previstos na Lei nº 9.807/1999, cuja existência reforça a necessidade de enfrentamento das dificuldades de produção probatória por meios legalmente adequados, sem substituição da prova por presunções de intimidação.
+  > 13. O controle da suficiência jurídica dos indícios de autoria, realizado a partir das premissas expressamente reconhecidas pelas instâncias antecedentes, não configura reexame aprofundado do conjunto fático-probatório incompatível com o habeas corpus.
+  > 14. A competência constitucional do Tribunal do Júri, a soberania dos veredictos e os direitos das vítimas e de seus familiares não afastam a necessidade de prévio atendimento dos pressupostos legais da pronúncia, cuja função é impedir a submissão de acusações sem suporte probatório minimamente consistente ao julgamento popular.
+  > 15. A despronúncia não equivale à absolvição e não impede a formulação de nova acusação, enquanto não extinta a punibilidade, caso sobrevenha prova nova, conforme o art. 414, parágrafo único, do CPP.
+  > IV. DISPOSITIVO
+  > 16. Agravo regimental desprovido. __________________________________
+  > (STF, AgR no HC n. 274.619/ES, relator Ministro André Mendonça, Segunda Turma, julgado em 30/11/2026, DJe de 9/12/2026.)
+
+## 83. REsp nº 2288384 / PR (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 09/12/2026.
 - Crime / Tema: Porte de drogas para consumo pessoal · Fundada suspeita · Busca e apreensão
 - Resumo: Nervosismo e afastamento de pessoas que conversavam na rua ao avistar a viatura, sem outros indícios objetivos, não configuram fundada suspeita para busca pessoal e veicular (arts. 240, § 2º, e 244 do CPP); provas ilícitas e absolvição dos réus do art. 28 da Lei 11.343/2006.
@@ -22,7 +57,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Recurso especial provido para reconhecer a ilicitude da prova e absolver os recorrentes, nos termos do voto.
   > (REsp n. 2.288.384/PR, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 3/12/2026, DJEN de 9/12/2026.)
 
-## 82. AREsp nº 3365596 / AP (STJ)
+## 84. AREsp nº 3365596 / AP (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
 - Crime / Tema: Homicídio qualificado · Pronúncia · Testemunho indireto · Tribunal do Júri
 - Resumo: Pronúncia não se sustenta só em reconhecimento feito na delegacia por testemunha não ouvida em juízo, repetido por relatos indiretos (art. 155 do CPP; Tema 1.260/STJ); réus impronunciados.
@@ -44,7 +79,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 9. Agravo conhecido para dar provimento ao recurso especial e impronunciar os agravantes.
   > (AREsp n. 3.365.596/AP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
 
-## 83. AREsp nº 3364452 / MG (STJ)
+## 85. AREsp nº 3364452 / MG (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
 - Crime / Tema: Violência doméstica · Testemunho indireto
 - Resumo: Relato da vítima só na delegacia, reproduzido em juízo por policiais que não presenciaram os fatos (testemunho indireto), não sustenta condenação (art. 155 do CPP); restabelecida a absolvição por lesão corporal em violência doméstica.
@@ -66,7 +101,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 9. Agravo conhecido para dar provimento ao recurso especial e restabelecer a sentença absolutória.
   > (AREsp n. 3.364.452/MG, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
 
-## 84. AREsp nº 3361575 / SP (STJ)
+## 86. AREsp nº 3361575 / SP (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
 - Crime / Tema: Receptação · Nulidade processual
 - Resumo: Condenar por receptação, imputada só nos debates, réu denunciado por furto mediante fraude, sem o rito do art. 384 do CPP, viola a correlação; em recurso exclusivo da defesa, absolvição.
@@ -86,7 +121,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 7. Agravo conhecido para dar provimento ao recurso especial.
   > (AREsp n. 3.361.575/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
 
-## 85. AREsp nº 2684774 / SC (STJ)
+## 87. AREsp nº 2684774 / SC (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
 - Crime / Tema: Crimes contra a ordem tributária
 - Resumo: Ser sócia administradora não prova autoria nem dolo no não recolhimento de ICMS declarado (art. 2º, II, da Lei 8.137/1990): vedada a responsabilidade penal objetiva; absolvição.
@@ -108,7 +143,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 9. Recurso especial provido para absolver a ré, com fundamento no art. 386, V, do CPP.
   > (AREsp n. 2.684.774/SC, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
 
-## 86. AgRg no AREsp nº 3050727 / SC (STJ)
+## 88. AgRg no AREsp nº 3050727 / SC (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
 - Crime / Tema: Crimes contra a ordem tributária
 - Resumo: Autoria de sonegação de ICMS (art. 1º da Lei 8.137/1990) não decorre só do contrato social e de presunções, com o ônus transferido à defesa: vedada a responsabilidade penal objetiva; absolvição.
@@ -129,7 +164,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 8. Agravo regimental provido para dar provimento ao recurso especial e absolver a agravante.
   > (AgRg no AREsp n. 3.050.727/SC, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
 
-## 87. AREsp nº 3432325 / DF (STJ)
+## 89. AREsp nº 3432325 / DF (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
 - Crime / Tema: Crimes contra a honra · Violência doméstica · Nulidade processual
 - Resumo: O incidente de insanidade mental (art. 149 do CPP) é prova pericial em favor da defesa e não pode ser imposto contra a sua oposição; em apelação exclusiva do réu, anular a sentença para apurar inimputabilidade, com risco de medida de segurança, é reformatio in pejus (art. 617 do CPP; Súmula 525/STF); acórdão cassado.
@@ -149,7 +184,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 7. Agravo conhecido para dar provimento ao recurso especial.
   > (AREsp n. 3.432.325/DF, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
 
-## 88. AREsp nº 3404150 / SP (STJ)
+## 90. AREsp nº 3404150 / SP (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
 - Crime / Tema: Execução penal
 - Resumo: Exame criminológico obrigatório para progressão (art. 112, § 1º, da LEP, Lei 14.843/2024) é novatio legis in pejus e não alcança crime anterior; gravidade do crime e extensão da pena não bastam para exigi-lo; exigência afastada, ressalvado novo exame por fato concreto da execução.
@@ -169,37 +204,3 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > IV. Dispositivo
   > 8. Agravo conhecido para dar provimento ao recurso especial.
   > (AREsp n. 3.404.150/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
-
-## 89. AgRg no AREsp nº 3212529 / MG (STJ)
-- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
-- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Nulidade processual
-- Resumo: Excepcionalmente, a falta de intimação, por falha do Judiciário, de testemunha presencial arrolada como imprescindível, com prejuízo concreto às teses defensivas, anula o júri mesmo sem protesto em plenário; agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3212529.pdf
-- Ementa oficial:
-  > PENAL E PROCESSO PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. TRIBUNAL DO JÚRI. HOMICÍDIO QUALIFICADO. NULIDADE DA SESSÃO DE JULGAMENTO. TESTEMUNHA PRESENCIAL ARROLADA PELA DEFESA COM CLÁUSULA DE IMPRESCINDIBILIDADE. AUSÊNCIA DE EXPEDIÇÃO DE MANDADO DE INTIMAÇÃO. FALHA IMPUTÁVEL AO PODER JUDICIÁRIO. CERCEAMENTO DE DEFESA. PREJUÍZO CONCRETO DEMONSTRADO. PLENITUDE DE DEFESA. RECONHECIMENTO DE OFÍCIO. POSSIBILIDADE EXCEPCIONAL. PRECLUSÃO AFASTADA. AGRAVO REGIMENTAL DESPROVIDO.
-  > 1. A ausência de intimação de testemunha arrolada para o julgamento pelo Tribunal do Júri configura, em regra, nulidade relativa, sujeita à arguição oportuna e à demonstração de prejuízo, nos termos dos arts. 563, 564, III, "h", 571 e 572 do Código de Processo Penal. Na hipótese, contudo, a defesa arrolou tempestivamente testemunha que presenciou os fatos, com cláusula de imprescindibilidade, cuja oitiva em plenário foi inviabilizada pela ausência de expedição do mandado de intimação por falha do próprio Poder Judiciário; e o prejuízo à plenitude de defesa foi concretamente reconhecido pelo Tribunal de origem, diante da relevância do depoimento para o esclarecimento da dinâmica dos fatos e sua relação direta com as teses defensivas.
-  > 2. A ausência de protesto durante a sessão plenária ou de alegação específica nas razões de apelação não impede, excepcionalmente, o reconhecimento de ofício de nulidade absoluta decorrente de violação à plenitude de defesa, quando demonstrado prejuízo relevante. A alegada continuidade da atuação do mesmo defensor e a adoção de providências quanto a outra testemunha ausente não afastam, por si sós, a gravidade da falha estatal nem o prejuízo reconhecido na origem.
-  > 3. A manutenção da nulidade reconhecida pela Corte de origem não implica afastamento generalizado das regras de preclusão ou presunção automática de prejuízo, mas reconhecimento de que, na hipótese concreta, a falha imputável ao aparelho judiciário, associada à relevância da prova testemunhal e ao prejuízo identificado pelo Tribunal estadual, justifica a preservação da nulidade em proteção ao contraditório, à plenitude de defesa e ao devido processo legal.
-  > 4. Agravo regimental a que se nega provimento.
-  > (AgRg no AREsp n. 3.212.529/MG, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
-
-## 90. AREsp nº 3301612 / GO (STJ)
-- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
-- Crime / Tema: Homicídio qualificado · Prova digital · Tribunal do Júri
-- Resumo: Acesso policial, sem autorização judicial nem consentimento, aos dados de celular apreendido no flagrante é ilícito, conforme a jurisprudência do STJ (Súmula 83/STJ); REsp do MP não conhecido e mantida a anulação da pronúncia, com nova decisão só sobre provas autônomas.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3301612.pdf
-- Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. PRONÚNCIA POR HOMICÍDIO QUALIFICADO, EXTORSÃO, OCULTAÇÃO DE CADÁVER, FURTO QUALIFICADO E TRÁFICO DE DROGAS. ANULAÇÃO PELA CORTE ESTADUAL. ACESSO A DADOS DE CELULARES APREENDIDOS NO FLAGRANTE SEM AUTORIZAÇÃO JUDICIAL. RECURSO DO MINISTÉRIO PÚBLICO. ALEGADA PRECLUSÃO DA NULIDADE. TESE NÃO EXAMINADA PELO ACÓRDÃO RECORRIDO. ART. 619 DO CPP NÃO INDICADO COMO VIOLADO. AUSÊNCIA DE PREQUESTIONAMENTO. ILICITUDE DA PROVA DIGITAL. ENTENDIMENTO ALINHADO À JURISPRUDÊNCIA DO STJ. INCIDÊNCIA DA SÚMULA N. 83/STJ. PRETENSO APROVEITAMENTO DOS ELEMENTOS POR FONTE INDEPENDENTE. NEXO CAUSAL E PREJUÍZO RESERVADOS AO MAGISTRADO DE ORIGEM NA RENOVAÇÃO DA DECISÃO. REEXAME DE PROVAS VEDADO PELA SÚMULA N. 7/STJ. NÃO CONHECIMENTO.
-  > I. Caso em exame
-  > 1. Agravo em recurso especial interposto pelo Ministério Público do Estado de Goiás contra decisão que inadmitiu, pela Súmula n. 7/STJ, recurso especial interposto contra acórdão que deu provimento ao recurso em sentido estrito da defesa para anular a decisão que pronunciou os agravados pela suposta prática de homicídio qualificado, extorsão, ocultação de cadáver e, quanto a alguns deles, furto qualificado e tráfico de drogas.
-  > 2. O Tribunal de origem reputou ilícito o acesso dos agentes policiais aos dados armazenados nos aparelhos celulares apreendidos na prisão em flagrante, sem autorização judicial prévia nem consentimento dos titulares, e assentou que a pronúncia fez referência expressa a fotografias e a comprovantes de transferências bancárias assim obtidos. Determinou o desentranhamento desse material e a prolação de nova decisão, reservando ao juízo de origem a aferição do nexo de causalidade e da eventual fonte independente.
-  > 3. O recorrente aponta violação dos arts. 157, §§ 1º e 2º, e 563 do CPP, sustentando a preclusão da nulidade, a ausência de prejuízo e o aproveitamento das provas por fonte independente ou descoberta inevitável, diante da posterior autorização judicial de quebra do sigilo e do acervo probatório autônomo.
-  > II. Questão em discussão
-  > 4. A questão em discussão consiste em saber se o recurso especial reúne condições de conhecimento quanto às teses de preclusão da nulidade, de licitude da prova digital e de aproveitamento dos elementos de convicção por fonte independente, sem prejuízo para a defesa.
-  > III. Razões de decidir
-  > 5. A tese de preclusão não foi examinada pelo acórdão recorrido, e o recurso especial não apontou violação do art. 619 do CPP, o que impede o prequestionamento ficto e atrai a Súmula n. 211/STJ.
-  > 6. A conclusão de que é ilícito o acesso, sem autorização judicial ou consentimento do titular, aos dados de aparelho celular apreendido por ocasião da prisão em flagrante alinha-se à jurisprudência do STJ, o que atrai a Súmula n. 83/STJ, aplicável também ao recurso especial fundado na alínea "a" do permissivo constitucional.
-  > 7. O acórdão recorrido não negou a possibilidade de fonte independente ou de descoberta inevitável: reservou ao juízo de origem a aferição do nexo de causalidade e determinou nova pronúncia apenas com base em provas idôneas e autônomas. Concluir que a menção da pronúncia ao material ilícito foi inócua, que tais elementos derivam de fonte autônoma ou que não houve prejuízo exigiria o reexame do conjunto probatório, vedado pela Súmula n. 7/STJ.
-  > IV. Dispositivo
-  > 8. Agravo conhecido para não conhecer do recurso especial.
-  > (AREsp n. 3.301.612/GO, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)

@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 12 de 114 (decisões 111 a 120)
+# Acervo de Jurisprudência — Cury Advogados — parte 12 de 116 (decisões 111 a 120)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1024 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1043 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,101 +8,98 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 111. REsp nº 2265943 / CE (STJ)
+## 111. HC nº 1148760 / RJ (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 03/12/2026.
+- Crime / Tema: Associação para o tráfico · Excesso de prazo · Prisão e medidas cautelares
+- Resumo: Réu preso há mais de 8 anos e 9 meses, mais da metade da pena, sem julgamento da apelação: a complexidade e o número de réus não bastam para justificar a demora, atribuída ao Estado. Excesso de prazo reconhecido; preventiva substituída por cautelares, com monitoração eletrônica.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1148760.pdf
+
+## 112. AgRg no RHC nº 239036 / SP (STJ)
+- Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 03/12/2026.
+- Crime / Tema: Lavagem de dinheiro · Quebra da cadeia de custódia · Prova digital · Acesso da defesa às provas
+- Resumo: Cabe ao Estado demonstrar a integridade da prova digital: havendo impugnação individualizada e mecanismos de verificação insuficientes, não se rejeita a quebra da cadeia de custódia por falta de prova de adulteração; acórdão cassado nesse capítulo para novo julgamento, com acesso da defesa ao material, sem trancamento nem revogação da prisão.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-239036.pdf
+- Ementa oficial:
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL NO RECURSO ORDINÁRIO EM HABEAS CORPUS. CADEIA DE CUSTÓDIA DA PROVA DIGITAL. DEVER DE FUNDAMENTAÇÃO. ÔNUS DO ESTADO. JULGAMENTO EXTRA PETITA. PROVIMENTO PARCIAL.
+  > I. Caso em exame
+  > 1. O recurso. Agravo regimental contra decisão que negou provimento ao recurso ordinário em habeas corpus, no qual se discute a admissibilidade de acervo probatório digital diante de alegadas irregularidades na cadeia de custódia, e os reflexos de sua eventual exclusão sobre a justa causa da ação penal e a necessidade da prisão preventiva.
+  > 2. Fato relevante. A Defesa aponta ausência dos dados brutos e dos logs de aquisição relativos a extrações de três aparelhos vinculados ao Termo de Apreensão nº 2889999/2025, insuficiência da documentação de geração de códigos hash e dos registros técnicos de auditoria, divergência de número de série de HDD e indícios de manipulação indevida de aparelho celular após a apreensão, além do encerramento da instrução criminal em 28/5/2026.
+  > 3. As decisões anteriores. O Tribunal de origem reputou inviável o exame da controvérsia na via do habeas corpus por demandar revolvimento fático-probatório e condicionou o reconhecimento da quebra da cadeia de custódia à comprovação de adulteração dos vestígios; decisão monocrática examinou autonomamente a fundamentação da prisão preventiva e negou provimento ao recurso ordinário.
+  > II. Questão em discussão
+  > 4. Há duas questões em discussão: (i) saber se houve julgamento extra petita no exame autônomo da fundamentação da prisão preventiva não devolvida no apelo; e (ii) saber se o critério adotado para rejeitar a alegação de quebra da cadeia de custódia da prova digital — exigência de comprovação de adulteração sem exame prévio da suficiência dos mecanismos de verificação e sem apreciação individualizada das inconsistências técnicas — é compatível com a disciplina legal da atividade probatória e com o contraditório.
+  > III. Razões de decidir
+  > 5. Reconhece-se o julgamento extra petita na decisão monocrática ao analisar autonomamente a fundamentação da prisão preventiva, pois a insurgência limitou-se aos reflexos da eventual exclusão do acervo digital sobre a necessidade da custódia, impondo a nulidade parcial da decisão agravada.
+  > 6. O dever de fundamentação (CF, art. 93, IX; CPP, art. 315, § 2º, IV) exige enfrentamento suficiente dos argumentos pertinentes à confiabilidade das fontes de prova, especialmente em evidências digitais, cuja preservação demanda observância da cadeia de custódia e procedimentos capazes de assegurar integridade, auditabilidade, repetibilidade e justificabilidade.
+  > 7. É ônus do Estado demonstrar a integridade, completude e confiabilidade das fontes de prova que apresenta; não se pode condicionar o acolhimento da impugnação à prova de adulteração sem verificar a suficiência dos mecanismos de controle disponíveis nem apreciar individualizadamente as inconsistências técnicas apontadas, sob pena de esvaziar o contraditório.
+  > 8. A correção do vício é possível na via do recurso ordinário em habeas corpus, por se tratar de controle de legalidade dos critérios decisórios, impondo-se a cassação do acórdão recorrido no capítulo relativo à cadeia de custódia e a devolução da matéria ao Tribunal de origem para novo julgamento fundamentado.
+  > 9. No novo julgamento, deve-se assegurar à Defesa acesso ao material preservado e à documentação técnica pertinente, inclusive com assistência técnica, avaliar a necessidade de complementação de informações segundo as possibilidades concretas e conferir prioridade à apreciação por se encontrar o agravante preso.
+  > 10. Não se acolhe, neste momento, o trancamento da ação penal nem a revogação da prisão preventiva, porque dependem da definição do acervo probatório admissível e da avaliação dos efeitos de eventual exclusão sobre as provas derivadas e fontes independentes, nos termos do art. 157, §§ 1º e 2º, do CPP, por analogia, e do art. 563 do CPP.
+  > IV. Dispositivo e tese
+  > 11. Resultado do Julgamento: Agravo regimental parcialmente provido; recurso ordinário em habeas corpus parcialmente provido; decisão agravada parcialmente anulada por julgamento extra petita; acórdão recorrido cassado no capítulo relativo à cadeia de custódia da prova digital, com determinação de novo julgamento pelo Tribunal de origem, assegurado o acesso defensivo ao material e à documentação técnica.
+  > Tese de julgamento:
+  > 1. O exame da cadeia de custódia da prova digital exige fundamentação suficiente e apreciação individualizada das inconsistências técnicas relevantes, em conformidade com o dever de motivação.
+  > 2. Cabe ao Estado demonstrar a integridade, completude e confiabilidade das fontes de prova digitais apresentadas, não sendo lícita a rejeição da impugnação por ausência de prova de adulteração quando há insuficiência de mecanismos de verificação.
+  > 3. É nulo, por extra petita, o exame autônomo da fundamentação da prisão preventiva não devolvida no recurso.
+  > 4. Na via do recurso ordinário em habeas corpus, pode-se cassar acórdão que adotou critério incompatível com a disciplina probatória e determinar novo julgamento pelo Tribunal de origem, com garantia de acesso defensivo ao material preservado e à documentação técnica.
+  > 5. A análise dos efeitos da exclusão de elementos digitais sobre provas derivadas deve observar, por analogia, o art. 157, §§ 1º e 2º, do CPP, e o art. 563 do CPP.
+  > (AgRg no RHC n. 239.036/SP, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 17/11/2026, DJEN de 3/12/2026.)
+
+## 113. AREsp nº 3330020 / SP (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 03/12/2026.
+- Crime / Tema: Roubo · Reconhecimento de pessoa · Revisão criminal
+- Resumo: Revisão criminal contra condenação apoiada em reconhecimento pessoal viciado (art. 226 do CPP) deve ser julgada de novo à luz do Tema 1.258/STJ, que não inovou e vale mesmo para condenação anterior transitada em julgado; acórdão da revisão anulado, sem absolvição.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3330020.pdf
+
+## 114. ARE nº 1.634.454 / GO (STF)
+- Decisão monocrática. Relator: Min. Flávio Dino. Primeira Turma. Publicado em 03/12/2026.
+- Crime / Tema: Homicídio qualificado · Ocultação de cadáver · Crimes contra a administração da justiça · Pronúncia · Tribunal do Júri · Testemunho indireto
+- Resumo: Súmula 279 e ofensa reflexa impedem o ARE do MP contra acórdão que despronunciou o réu por insuficiência de indícios de autoria (testemunhos indiretos, perícia inconclusiva e confissão informal não confirmada); mantida a despronúncia.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1634454.pdf
+
+## 115. AgR no HC nº 277.414 / SP (STF)
+- Decisão colegiada. Relator: Min. Flávio Dino; redator do acórdão: Min. Cristiano Zanin. Primeira Turma. Publicado em 03/12/2026.
+- Crime / Tema: Estupro de vulnerável · Violência psicológica contra a mulher · Violência doméstica · Cabimento do HC
+- Resumo: A unirrecorribilidade recursal não se aplica ao HC impetrado junto com o REsp, e o REsp não é pressuposto do HC; por empate, concedida em parte a ordem para o STJ conhecer do HC 1.110.451/SP e, não havendo outro óbice, julgar o mérito.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-277414.pdf
+- Ementa oficial:
+  > AGRAVO REGIMENTAL. HABEAS CORPUS. INAPLICABILIDADE DO PRINCÍPIO DA UNIRRECORRIBILIDADE RECURSAL À AÇÃO CONSTITUCIONAL DO HABEAS CORPUS IMPETRADO EM CONCOMITÂNCIA COM RECURSO ESPECIAL NO SUPERIOR TRIBUNAL DE JUSTIÇA. AGRAVO PARCIALMENTE PROVIDO.
+  > I. CASO EM EXAME
+  > 1. Paciente “[...] condenado às penas de 30 anos, 10 meses e 15 dias de reclusão em regime inicial fechado e de pagamento de 17 dias-multa, como incurso nas sanções dos arts. 217-A, caput, c/c os arts. 226, II, e 71, e do art. 147-B, caput, c/c o art. 61, II, f, todos do Código Penal, na forma da Lei n. 11.340/2006”.
+  > II. QUESTÃO EM DISCUSSÃO
+  > 2. Pretende-se, subsidiariamente, a inaplicabilidade do princípio da unirrecorribilidade recursal ao habeas corpus impetrado em concomitância com recurso especial no Superior Tribunal de Justiça.
+  > III. RAZÕES DE DECIDIR
+  > 3. A orientação jurisprudencial do Supremo Tribunal Federal, sob uma perspectiva garantista do processo penal, é firme no sentido de que “[a] aplicação da regra da unirrecorribilidade recursal não se aplica em caso de habeas corpus pela nobreza e peculiaridade constitucional dessa garantia fundamental”. (HC 228.330/SP, Rel. Min. Cármen Lúcia, decisão monocrática, DJe 25/5/2023, transitada em julgado em 31/5/2023).
+  > 4. Do mesmo modo, “[o] recurso especial não é pressuposto necessário ou critério para admissibilidade de habeas corpus” (HC 110.947/RS, Rel. Min. Cármen Lúcia, Primeira Turma, DJe 21/6/2012).
+  > IV. DISPOSITIVO
+  > 5. Agravo regimental parcialmente provido.
+  > (STF, AgR no HC n. 277.414/SP, relator Ministro Flávio Dino, redator do acórdão Ministro Cristiano Zanin, Primeira Turma, julgado em 19/10/2026, DJe de 3/12/2026.)
+
+## 116. HC nº 280.735 / MG (STF)
+- Decisão monocrática. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 03/12/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria · Ato infracional (ECA)
+- Resumo: Atos infracionais anteriores, como fundamento único, não afastam o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006); nova dosimetria com a minorante.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-280735.pdf
+
+## 117. HC nº 280.734 / MG (STF)
+- Decisão monocrática. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 03/12/2026.
+- Crime / Tema: Furto · Dosimetria
+- Resumo: Afastada a insignificância pela reiteração em crimes patrimoniais, a reincidência em furto simples de pequeno valor não justifica o regime fechado nem impede a substituição da pena; HC denegado, concedido de ofício para regime aberto e restritivas de direitos.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-280734.pdf
+
+## 118. AgRg no REsp nº 2263927 / MG (STJ)
+- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 02/12/2026.
+- Crime / Tema: Execução penal
+- Resumo: A mera notícia de falta grave, sem reconhecimento regular, não impede nem suspende o indulto (arts. 6º e 8º do Decreto 12.338/2024): o juiz não pode ampliar as causas impeditivas. Em retratação, negado o REsp do MP; o juízo da execução examina os demais requisitos.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2263927.pdf
+
+## 119. HC nº 1135345 / AL (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 02/12/2026.
+- Crime / Tema: Homicídio qualificado · Justa causa · Testemunho indireto
+- Resumo: Depoimentos que só repetem comentários de terceiros e a anotação policial de que o suspeito estaria foragido não bastaram para a justa causa da denúncia por homicídio (art. 395, III, do CPP); o in dubio pro societate não supre a falta de lastro. Restabelecida a rejeição da denúncia.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1135345.pdf
+
+## 120. REsp nº 2265943 / CE (STJ)
 - Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 02/12/2026.
 - Crime / Tema: Tráfico de drogas · Associação para o tráfico
 - Resumo: Sem apreensão de droga nem laudo toxicológico, interceptações não provam a materialidade do tráfico (art. 33 da Lei 11.343/2006); absolvição, com extensão aos corréus (art. 580 do CPP), mantida a associação.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2265943.pdf
-
-## 112. REsp nº 2288352 / MT (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 02/12/2026.
-- Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Inviolabilidade de domicílio
-- Resumo: Cumprir mandado de prisão civil não autoriza busca domiciliar por outros ilícitos, e admissão verbal sem consentimento comprovado não legitima a entrada; provas ilícitas e absolvição da posse de arma (art. 12 da Lei 10.826/2003).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2288352.pdf
-
-## 113. AREsp nº 3283787 / PE (STJ)
-- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 02/12/2026.
-- Crime / Tema: Roubo · Reconhecimento de pessoa
-- Resumo: Reconhecimento viciado só ratificado em juízo continua contaminado (art. 226 do CPP; Tema 1.258/STJ), e a posse do celular de uma das vítimas, por si só, não prova a participação no roubo; absolvição restabelecida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3283787.pdf
-
-## 114. AREsp nº 3315758 / SP (STJ)
-- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 02/12/2026.
-- Crime / Tema: Crimes de falso · Reconhecimento de pessoa
-- Resumo: Reconhecimento fotográfico sem as cautelas do art. 226 do CPP e desmentido em juízo, confissão do corréu no ANPP sem contraditório (art. 155 do CPP) e laudos inconclusivos não sustentam a condenação; agravo não conhecido, mas HC de ofício restabelece a absolvição por falsidade ideológica.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3315758.pdf
-
-## 115. REsp nº 2289524 / MG (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 02/12/2026.
-- Crime / Tema: Armas de fogo (Estatuto do Desarmamento)
-- Resumo: A falta de apreensão da arma não é desaparecimento dos vestígios do disparo: sem exame de corpo de delito e sem demonstrar a impossibilidade da perícia (art. 167 do CPP), a prova testemunhal não prova a materialidade do art. 15 da Lei 10.826/2003; absolvição, mantidas as condenações por furto e ameaça.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2289524.pdf
-
-## 116. RE nº 1.624.719 / SP (STF)
-- Decisão colegiada. Relator: Min. André Mendonça; redator do acórdão: Min. Luiz Fux. Segunda Turma. Publicado em 02/12/2026.
-- Crime / Tema: Roubo · Execução penal
-- Resumo: A hediondez do crime, para excluir benefício executório como a comutação, é aferida pela lei vigente na data do fato (art. 5º, XL, da CF); TJSP deve reexaminar o pedido de comutação.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1624719.pdf
-- Ementa oficial:
-  > RECURSO EXTRAORDINÁRIO. EXECUÇÃO PENAL. CRIME DE ROUBO MAJORADO. PLEITO DE COMUTAÇÃO DE PENA. DECRETO PRESIDENCIAL Nº 11.846/2023. SUPERVENIÊNCIA DO CARÁTER HEDIONDO DO CRIME. IRRETROATIVIDADE DA LEI PENAL MAIS GRAVOSA. RECURSO PROVIDO.
-  > I. CASO EM EXAME
-  > 1. Recurso extraordinário manejado, com arrimo na alínea a do permissivo constitucional, contra acórdão que deu provimento a agravo em execução penal interposto pelo Ministério Público do Estado de São Paulo, assentando que “a hediondez do crime, para efeito de análise da concessão de indulto ou comutação, deve ser aferida no momento da edição da norma que institui o benefício e não na data da prática do delito.”
-  > II. QUESTÃO EM DISCUSSÃO
-  > 2. A questão em discussão consiste em saber se a aferição do caráter hediondo do crime deve ser realizada com base na data da edição do decreto presidencial ou na legislação vigente na data do crime.
-  > III. RAZÕES DE DECIDIR
-  > 3. No julgamento do HC 267.297-AgR, a Segunda Turma deste Supremo Tribunal Federal sufragou entendimento no sentido de que “a vedação à comutação de pena, prevista em decreto presidencial, não pode alcançar delitos que não eram classificados como hediondos à época de sua prática, sob pena de retroatividade in malam partem”, definindo, ainda, que “a hediondez do crime, para fins de exclusão de benefícios executórios, deve ser aferida conforme a legislação vigente no momento do fato”.
-  > 4. In casu, o acórdão recorrido, quanto ao momento de aferição do caráter hediondo do crime, assentou que “a hediondez do crime, para efeito de análise da concessão de indulto ou comutação, deve ser aferida no momento da edição da norma que institui o benefício e não na data da prática do delito.”
-  > 5. A leitura dos fundamentos da decisão ora impugnada revela que o Tribunal de origem divergiu da orientação recentemente firmada sobre a matéria.
-  > IV. DISPOSITIVO
-  > 6. Recurso provido.
-  > (STF, RE n. 1.624.719/SP, relator Ministro André Mendonça, redator do acórdão Ministro Luiz Fux, Segunda Turma, julgado em 3/11/2026, DJe de 2/12/2026.)
-
-## 117. AgR no ARE nº 1.623.946 / MG (STF)
-- Decisão colegiada. Relator: Min. Luiz Fux. Segunda Turma. Publicado em 02/12/2026.
-- Crime / Tema: ANPP
-- Resumo: Mantido o acórdão que, após reclassificar a conduta na apelação, mandou os autos ao MP para avaliar o ANPP (art. 28-A do CPP); matéria infraconstitucional e art. 227, § 4º, da CF não prequestionado; agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1623946.pdf
-- Ementa oficial:
-  > AGRAVO INTERNO NO RECURSO EXTRAORDINÁRIO COM AGRAVO. PENAL E PROCESSUAL PENAL. ALEGAÇÃO DE VIOLAÇÃO AO ARTIGO 227, §4º, DA CONSTITUIÇÃO FEDERAL. AUSÊNCIA DE PREQUESTIONAMENTO DA NORMA CONSTITUCIONAL TIDA POR VIOLADA. INCIDÊNCIA DA SÚMULA 282 DO SUPREMO TRIBUNAL FEDERAL. ANÁLISE DO ART. 28-A DO CPP, CÓDIGO PENAL E ESTATUTO DA CRIANÇA E DO ADOLESCENTE. MATÉRIA INFRACONSTITUCIONAL. APELAÇÃO. RECLASSIFICAÇÃO DA CONDUTA ACÓRDÃO RECORRIDO QUE DETERMINA REMESSA DOS AUTOS AO MINISTÉRIO PÚBLICO. ACORDO DE NÃO PERSECUÇÃO PENAL. NÃO IMPOSIÇÃO DO ACORDO PELO PODER JUDICIÁRIO. CONSONÂNCIA COM A JURISPRUDÊNCIA DO SUPREMO TRIBUNAL FEDERAL. AGRAVO INTERNO DESPROVIDO.
-  > I. CASO EM EXAME
-  > 1. Agravo interno interposto em face de decisão que negou provimento ao agravo em recurso extraordinário, assentando a ausência de prequestionamento do dispositivo constitucional tido por violado; a índole infraconstitucional da controvérsia pertinente à análise do art. 28-A, do Código de Processo Penal, e do Estatuto da Criança e do Adolescente; e a consonância do acórdão recorrido com a jurisprudência desta Corte na matéria referente ao oferecimento de acordo de não persecução penal - ANPP - pelo Ministério Público.
-  > II. QUESTÃO EM DISCUSSÃO
-  > 2. Há três questões em discussão: (i) saber se é admissível o recurso extraordinário em que o dispositivo constitucional apontado como violado não foi debatido pelas instâncias de origem; (ii), saber se as alegações relacionadas ao oferecimento de acordo de não persecução penal, fundadas no art. 28-A, do Código de Processo Penal, e no Estatuto da Criança e do Adolescente, revelam ofensa direta à Constituição Federal; e (iii), saber se o entendimento adotado pela Corte de origem, acerca da não imposição ao Ministério Público o oferecimento de acordo de não persecução penal, está de acordo com a jurisprudência desta Corte na matéria.
-  > III. RAZÕES DE DECIDIR
-  > 3. O art.227, §4º, da Constituição Federal, tido por violado, não foi debatido no acórdão recorrido. Além disso, os embargos de declaração opostos não sanaram tal omissão, faltando, ao caso, o necessário prequestionamento da matéria constitucional, o que inviabiliza a pretensão de exame do recurso extraordinário. Incide, portanto, o óbice da Súmula 282 do Supremo Tribunal Federal: “É inadmissível o recurso extraordinário, quando não ventilada, na decisão recorrida, a questão federal suscitada”.
-  > 4. Para divergir do entendimento adotado pela Corte de origem a respeito do cabimento, em tese, do acordo de não persecução penal, seria necessária a análise da legislação infraconstitucional aplicável à espécie (Código de Processo Penal, Código Penal e Lei nº 8.069/90), o que se mostra inviável em sede de recurso extraordinário.
-  > 5. O entendimento adotado pelo acórdão recorrido se mostra em consonância com a jurisprudência desta Corte quanto à matéria, no sentido de que no sentido de que “não cabe ao Poder Judiciário impor ao Ministério Público obrigação de ofertar acordo em âmbito penal” (HC 194.677, Rel. Min. Gilmar Mendes, Segunda Turma, DJe de 13/09/2021).
-  > IV. DISPOSITIVO
-  > 6. Agravo interno desprovido.
-  > (STF, AgR no ARE n. 1.623.946/MG, relator Ministro Luiz Fux, Segunda Turma, julgado em 30/11/2026, DJe de 2/12/2026.)
-
-## 118. RHC nº 280.590 / PE (STF)
-- Decisão monocrática. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 02/12/2026.
-- Crime / Tema: Crimes militares · Estelionato · Crimes de falso · ANPP
-- Resumo: O ANPP (art. 28-A do CPP) é aplicável na Justiça Militar da União, contra a Súmula 18 do STM; concedida em parte a ordem, em favor da investigada civil, para o MPM verificar os requisitos no caso concreto e se manifestar motivadamente sobre o acordo.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-280590.pdf
-
-## 119. RHC nº 280.525 / MS (STF)
-- Decisão monocrática. Relator: Min. Luiz Fux. Segunda Turma. Publicado em 02/12/2026.
-- Crime / Tema: Roubo · Execução penal
-- Resumo: Hediondez superveniente do roubo com arma de fogo não impede a comutação do Decreto 12.790/2025: a hediondez se afere pela lei da data do fato; RHC provido para nova análise do pedido pelo tribunal de origem.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-280525.pdf
-
-## 120. REsp nº 2263416 / SP (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 01/12/2026.
-- Crime / Tema: Roubo · Reconhecimento de pessoa
-- Resumo: Reconhecimento fotográfico em que só o suspeito tinha a tatuagem descrita pela vítima é inválido (art. 226 do CPP; Tema 1.258/STJ), e confissão informal relatada por policiais não prova a autoria; absolvição por roubo majorado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2263416.pdf
-- Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. RECURSO ESPECIAL. ROUBO MAJORADO. ART. 157, § 2º, II, E § 2º-A, I, DO CP. RECONHECIMENTO FOTOGRÁFICO. ART. 226 DO CPP. NÃO OBSERVÂNCIA DAS FORMALIDADES LEGAIS. VÍTIMA QUE IDENTIFICOU O SUSPEITO EM PAINEL FOTOGRÁFICO NO QUAL APENAS ELE OSTENTAVA A CARACTERÍSTICA FÍSICA DESCRITA. TATUAGEM SOB OS OLHOS. PROCEDIMENTO DESPROVIDO DE CONFIABILIDADE. TEMA N. 1.258/ STJ. PRECEDENTES. CONFISSÃO INFORMAL. RELATO INDIRETO DE POLICIAIS. INADMISSIBILIDADE. AUSÊNCIA DE PROVAS AUTÔNOMAS E INDEPENDENTES DE AUTORIA. ABSOLVIÇÃO. ART. 386, VII, DO CPP.
-  > 1. A controvérsia restringe-se à validade do reconhecimento fotográfico realizado em desconformidade com o art. 226 do Código de Processo Penal, à possibilidade de valoração de alegada confissão informal reportada por policiais e à suficiência das provas remanescentes para sustentar a condenação pela prática do crime de roubo majorado.
-  > 2. Não incide o óbice da Súmula 7/STJ quando a controvérsia demanda apenas a revaloração jurídica de fatos expressamente reconhecidos pelas instâncias ordinárias.
-  > 3. A Terceira Seção desta Corte, ao julgar o Tema n. 1.258/STJ, reafirmou o entendimento firmado no HC n. 598.886/RS de que as formalidades previstas no art. 226 do Código de Processo Penal constituem garantia de confiabilidade do reconhecimento de pessoas, não podendo o ato produzido em desconformidade com o modelo legal servir, isoladamente ou de modo determinante, de fundamento para a condenação.
-  > 4. Hipótese em que a própria moldura fática delineada no acórdão recorrido evidencia que a vítima identificou o recorrente em conjunto fotográfico no qual apenas ele apresentava a característica física distintiva anteriormente descrita, consistente em tatuagem sob os olhos, circunstância apta a comprometer a higidez e a confiabilidade do reconhecimento.
-  > 5. Conforme assentado pela Sexta Turma no HC n. 742.112/SP, a existência de traço físico singular exige especial cautela na composição do alinhamento fotográfico, a fim de evitar direcionamentos indevidos e reduzir o risco de reconhecimentos equivocados.
-  > 6. A Terceira Seção, no julgamento do AREsp n. 2.123.334/MG, firmou orientação no sentido de que declarações autoincriminatórias extrajudiciais somente podem ser validamente valoradas quando formalmente documentadas e produzidas com observância das garantias constitucionais e processuais pertinentes, não se equiparando a confissão regularmente colhida o relato judicial de policiais acerca de suposta admissão informal da prática delitiva.
-  > 7. Afastados o reconhecimento fotográfico inválido e a alegada confissão informal, remanescem elementos insuficientes para a comprovação da autoria, uma vez que a vítima não realizou reconhecimento pessoal em juízo, os policiais não presenciaram os fatos e não houve prisão em flagrante, recuperação da res furtiva ou apreensão da arma supostamente empregada no crime.
-  > 8. Ausentes provas autônomas e judicializadas aptas a demonstrar a autoria delitiva para além de dúvida razoável, impõe-se a absolvição do recorrente, nos termos do art. 386, VII, do Código de Processo Penal.
-  > 9. Prejudicado o exame das teses subsidiárias relativas à dosimetria da pena e ao regime inicial de cumprimento da pena.
-  > 10. Recurso especial provido para absolver o recorrente da imputação prevista no art. 157, § 2º, II, e § 2º-A, I, do Código Penal, com fundamento no art. 386, VII, do Código de Processo Penal.
-  > (REsp n. 2.263.416/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 26/11/2026, DJEN de 1/12/2026.)

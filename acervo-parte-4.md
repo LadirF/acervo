@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 4 de 114 (decisões 31 a 40)
+# Acervo de Jurisprudência — Cury Advogados — parte 4 de 116 (decisões 31 a 40)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1024 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1043 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,25 +8,31 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 31. AgR na Rcl nº 101.717 / RN (STF)
+## 31. Rcl nº 103.361 / SC (STF)
+- Decisão monocrática. Relator: Min. Dias Toffoli. Segunda Turma. Publicado em 11/12/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
+- Resumo: Ato infracional pretérito não revela dedicação a atividades criminosas e não justifica a fração mínima do tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006). Reclamação procedente para refazer a dosimetria com o redutor de 2/3.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-103361.pdf
+
+## 32. AgR na Rcl nº 101.717 / RN (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 11/12/2026.
 - Crime / Tema: Crimes contra a administração da justiça · Dosimetria · Prescrição
 - Resumo: A pena mínima maior do falso testemunho (art. 342 do CP, Lei 12.850/2013) não retroage. Por HC de ofício, refeita a dosimetria, a pena de um dos réus cai para 1 ano e 2 meses e prescreve (art. 110 anterior à Lei 12.234/2010). Reclamação sem seguimento.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-101717.pdf
 
-## 32. HC nº 280.709 / SP (STF)
+## 33. HC nº 280.709 / SP (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 11/12/2026.
 - Crime / Tema: Tráfico de drogas · Associação para o tráfico · Prisão e medidas cautelares
 - Resumo: A sentença condenatória deve decidir fundamentadamente sobre a manutenção da preventiva (art. 387, § 1º, do CPP); se não o faz, a custódia fica sem título fundamentado; ordem parcialmente concedida para o juiz reavaliar a prisão. Sem revogação imediata da prisão.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-280709.pdf
 
-## 33. Rcl nº 103.402 / SP (STF)
+## 34. Rcl nº 103.402 / SP (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 11/12/2026.
 - Crime / Tema: Roubo · Furto · Execução penal
 - Resumo: Reincidência, gravidade abstrata e longo saldo de pena, isoladamente, não bastam para exigir exame criminológico na progressão (SV 26), sobretudo com bom comportamento. Reclamação do MP improcedente.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-103402.pdf
 
-## 34. AgR na Rcl nº 97.886 / RN (STF)
+## 35. AgR na Rcl nº 97.886 / RN (STF)
 - Decisão colegiada. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 11/12/2026.
 - Crime / Tema: Execução penal
 - Resumo: A reclamação do MP não serve para cassar a progressão antecipada ao semiaberto deferida por superlotação carcerária (SV 56; Tema 423/STF), sem aderência estrita nem teratologia. Agravo do MP desprovido.
@@ -49,7 +55,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 10. Agravo regimental a que se nega provimento.
   > (STF, AgR na Rcl n. 97.886/RN, relator Ministro Cristiano Zanin, Primeira Turma, julgado em 4/12/2026, DJe de 11/12/2026.)
 
-## 35. REsp nº 2269318 / RS (STJ)
+## 36. REsp nº 2269318 / RS (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 11/12/2026.
 - Crime / Tema: Roubo · Reconhecimento de pessoa
 - Resumo: A prévia visualização, pela vítima, de foto do suspeito em rede social não é prova autônoma: integra a mesma cadeia do reconhecimento feito sem as formalidades do art. 226 do CPP (Tema 1.258/STJ). Sem prova independente de autoria, réu absolvido de roubo majorado.
@@ -66,7 +72,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 8. Recurso especial provido para absolver o recorrente, nos termos da fundamentação.
   > (REsp n. 2.269.318/RS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 1/12/2026, DJEN de 11/12/2026.)
 
-## 36. HC nº 1139365 / MG (STJ)
+## 37. HC nº 1139365 / MG (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 11/12/2026.
 - Crime / Tema: Homicídio qualificado · Pronúncia · Testemunho indireto · Tribunal do Júri
 - Resumo: Condenação e pronúncia não podem se apoiar só em elementos do inquérito e em testemunhos indiretos de policiais (art. 155 do CPP); a soberania dos veredictos não convalida prova sem contraditório. Paciente despronunciado.
@@ -82,7 +88,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 7. Ordem concedida para despronunciar o paciente e revogar a prisão decorrente destes autos, sem prejuízo da aplicação do disposto no art. 414, parágrafo único, do CPP.
   > (HC n. 1.139.365/MG, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 1/12/2026, DJEN de 11/12/2026.)
 
-## 37. AgRg no HC nº 1112045 / RS (STJ)
+## 38. AgRg no HC nº 1112045 / RS (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 11/12/2026.
 - Crime / Tema: Tráfico de drogas · Armas de fogo (Estatuto do Desarmamento) · Inviolabilidade de domicílio · Cabimento do HC
 - Resumo: Denúncias anônimas conhecidas havia meses, sem investigação prévia, e o corréu entrando em casa com a mão na cintura não são fundadas razões para ingresso domiciliar sem mandado; a apreensão posterior não convalida a diligência. Mantida a absolvição por tráfico e arma.
@@ -97,20 +103,14 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 6. Agravo regimental improvido.
   > (AgRg no HC n. 1.112.045/RS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 1/12/2026, DJEN de 11/12/2026.)
 
-## 38. AREsp nº 3434671 / SC (STJ)
+## 39. AREsp nº 3434671 / SC (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 11/12/2026.
 - Crime / Tema: Crimes contra a ordem tributária
 - Resumo: Em crime contra a ordem tributária, a condição de sócio-administrador é fato penalmente neutro e não supre a prova de conduta específica e do dolo; presumi-los é responsabilidade penal objetiva. Réu absolvido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3434671.pdf
 
-## 39. AREsp nº 3345937 / MA (STJ)
+## 40. AREsp nº 3345937 / MA (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 11/12/2026.
 - Crime / Tema: Homicídio qualificado · Pronúncia · Testemunho indireto · Tribunal do Júri
 - Resumo: A pronúncia não pode se fundar só em elementos do inquérito e testemunhos indiretos, nem em conjecturas sobre a retratação da vítima (arts. 155, 413 e 414 do CPP). Restabelecida a impronúncia por homicídio qualificado consumado e tentado.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3345937.pdf
-
-## 40. REsp nº 2300423 / SC (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 11/12/2026.
-- Crime / Tema: Tráfico de drogas · Fundada suspeita · Inviolabilidade de domicílio
-- Resumo: Nervosismo, mudança de trajeto e histórico do abordado não são fundada suspeita para busca pessoal (art. 244 do CPP); a droga encontrada não legitima a busca, e o ingresso domiciliar dela derivado também é ilícito (art. 157, § 1º, do CPP). Réu absolvido de tráfico.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2300423.pdf

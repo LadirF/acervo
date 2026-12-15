@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 99 de 114 (decisões 981 a 990)
+# Acervo de Jurisprudência — Cury Advogados — parte 99 de 116 (decisões 981 a 990)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1024 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1043 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,120 +8,105 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 981. Súmula Vinculante nº 59 (STF)
+## 981. HC nº 840695 / PB (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 10/02/2025.
+- Crime / Tema: Estelionato · Continuidade delitiva · Dosimetria
+- Resumo: Pirâmide financeira: os 41 estelionatos, praticados do mesmo modo e em sequência, configuram crime continuado, e não concurso material. Em vez de somar as penas, aplica-se uma só pena aumentada. Continuidade reconhecida de ofício, com pena final de 3 anos e 4 meses em regime semiaberto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-840695.pdf
+
+## 982. AREsp nº 2508013 / MG (STJ)
+- Decisão monocrática. Relatora: Min.ª Daniela Teixeira. Quinta Turma. Publicado em 29/01/2025.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Testemunho indireto · Pronúncia
+- Resumo: A pronúncia não pode se basear só em elementos do inquérito e em testemunhos de "ouvir dizer" (art. 155 do CPP). O in dubio pro societate não supre lacuna de prova. Detectado o vício na própria pronúncia, não cabe sequer submeter o réu a novo Júri. Réu despronunciado de ofício, mesmo depois da condenação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2508013.pdf
+
+## 983. HC nº 943710 / SC (STJ)
+- Decisão colegiada. Relator: Min. Otávio de Almeida Toledo (Des. convocado do TJSP). Sexta Turma. Publicado em 23/12/2024.
+- Crime / Tema: Crimes contra o sistema financeiro e o mercado de capitais · RIF · Competência
+- Resumo: Relatório de Inteligência Financeira (RIF) solicitado diretamente pela polícia ao COAF, sem autorização judicial, é ilícito e deve ser desentranhado dos autos.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-943710.pdf
+- Ementa oficial:
+  > HABEAS CORPUS. DIREITO PROCESSUAL PENAL. OPERAÇÃO OURANÓS. DEFLAGRAÇÃO DA INVESTIGAÇÃO. DENÚNCIA ANÔNIMA VERBAL SEGUIDA DE INVESTIGAÇÕES PRELIMINARES. PLAUSIBILIDADE VERIFICADA. CABIMENTO DA INSTAURAÇÃO, INCLUSIVE EX OFFICIO. NÃO DEMONSTRAÇÃO DE PREJUÍZO. SOLICITAÇÃO DIRETA DE RELATÓRIOS DE INTELIGÊNCIA FINANCEIRA. INADMISSIBILIDADE. PRECEDENTES DA SEXTA TURMA DO STJ. DETERMINAÇÃO DE DESENTRANHAMENTO DOS RELATÓRIOS E ELEMENTOS DERIVADOS. COMPETÊNCIA DA JUSTIÇA FEDERAL. IMPUTAÇÃO DE CRIMES CONTRA O SISTEMA FINANCEIRO NACIONAL. DETERMINAÇÃO EXPRESSA DO ART. 26 DA LEI N. 7.942/1986. INSTRUÇÃO PENDENTE. NÃO CABIMENTO DE ANÁLISE DO MÉRITO EM SEDE DE HABEAS CORPUS. ACESSO DA DEFESA AOS ELEMENTOS DE PROVA. PERDA DE OBJETO. DESENTRANHAMENTO DOS RIFS. ACESSO AOS ELEMENTOS DE INQUÉRITO ATESTADO PELA ORIGEM. ORDEM PARCIALMENTE CONCEDIDA.
+  > 1. Habeas corpus impetrado contra decisão do TRF4 nos autos do HC 5002640-96.2024.4.04.0000/SC, relativo a processo em curso na Seção Judiciária de Santa Catarina, alegando constrangimento ilegal por parte do tribunal.
+  > 2. O impetrante alega: (i) constrangimento ilegal por falta de acesso aos elementos de prova existentes (Súmula Vinculante n. 14/STF); (ii) ilegalidade na requisição direta de RIFs ao COAF pela autoridade policial; (iii) ilegalidade de tal proceder como medida inaugural da investigação, baseada em denúncia anônima verbal não levada a termo e relatório que não teria apontado elementos mínimos de prática delitiva, a configurar fishing expedition, e (iv) incompetência da Justiça Federal.
+  > 3. A jurisprudência desta Corte admite a deflagração da investigação criminal a partir de notícia anônima, desde que verificada a sua plausibilidade, mediante realização de diligências complementares antes da instauração do inquérito. Investigação preliminar verificada na espécie. Possibilidade de instauração, inclusive ex officio. Prejuízo não demonstrado.
+  > 4. O atual entendimento desta Sexta Turma - que leva em consideração, inclusive, a evolução do tema perante a Suprema Corte - não admite a solicitação direta de Relatório de Inteligência Financeira pela autoridade policial sem autorização judicial (RHC n. 203.578/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 05/11/2024, DJe de 07/11/2024). Devem os relatórios e os elementos deles derivados ser desentranhados dos autos.
+  > 5. A competência da Justiça Federal decorre de disposição expressa traçado no art. 26 da Lei n. 7.492/1986, descabendo na etapa processual em que se encontra o feito - não ultimada a instrução - a análise do mérito das imputações e eventual desclassificação, incompatíveis, ademais, com a estreiteza da via eleita. Deve, ainda, ser considerada a independência entre as instâncias administrativa e criminal, não prejudicando tal conclusão eventual posicionamento da Comissão de Valores Mobiliários em procedimentos administrativos diversos (AgRg no CC n. 189.304/RJ, relator Ministro Ribeiro Dantas, Terceira Seção, julgado em 13/12/2023, DJe de 18/12/2023).
+  > 6. A Súmula Vinculante n. 14 do Supremo Tribunal Federal estabelece ser direito do defensor, no interesse do representado, ter acesso amplo aos elementos de prova que, já documentados em procedimento investigatório realizado por órgão com competência de polícia judiciária, digam respeito ao exercício do direito de defesa. Na espécie, houve a perda do objeto do pleito quanto aos RIFs, bem como se constatou na origem, com o recebimento da denúncia, determinação expressa de redução do sigilo do inquérito policial para o nível mais baixo (sigilo 1), o que possibilitou o amplo acesso às defesas dos réus. Nada a prover, no ponto.
+  > 7. Ordem concedida parcialmente para reconhecer a ilicitude da solicitação direta dos Relatórios de Inteligência Financeira pela autoridade policial ao COAF, bem como dos elementos deles derivados, cabendo ao Juízo de primeiro grau identificá-los, procedendo ao seu desentranhamento, além de analisar se persiste a justa causa para o trâmite da ação penal na sua ausência.
+  > (HC n. 943.710/SC, relator Ministro Otávio de Almeida Toledo (Desembargador Convocado do TJSP), Sexta Turma, julgado em 17/12/2024, DJEN de 23/12/2024.)
+
+## 984. Súmula nº 676 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
-- Súmula vinculante aprovada pelo Plenário em 19/10/2023. Publicado em 27/10/2023.
-- Crime / Tema: Tráfico privilegiado · Dosimetria
-- Resumo: Tráfico privilegiado sem vetores negativos na 1ª fase impõe regime aberto e pena restritiva de direitos.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sv-59.pdf
+- Súmula aprovada pela Terceira Seção em 11/12/2024. Publicado em 17/12/2024.
+- Crime / Tema: Prisão e medidas cautelares
+- Resumo: Após a Lei 13.964/2019, o juiz não pode decretar nem converter de ofício o flagrante em preventiva.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-676.pdf
 - Ementa oficial:
-  > É impositiva a fixação do regime aberto e a substituição da pena privativa de liberdade por restritiva de direitos quando reconhecida a figura do tráfico privilegiado (art. 33, § 4º, da Lei 11.343/06) e ausentes vetores negativos na primeira fase da dosimetria (art. 59 do CP), observados os requisitos do art. 33, § 2º, alínea c, e do art. 44, ambos do Código Penal.
-  > (STF, Súmula Vinculante n. 59, Tribunal Pleno, aprovada em 19/10/2023, DJe de 27/10/2023.)
+  > Em razão da Lei n. 13.964/2019, não é mais possível ao juiz, de ofício, decretar ou converter prisão em flagrante em prisão preventiva.
+  > (Súmula n. 676, Terceira Seção, julgado em 11/12/2024, DJe de 17/12/2024.)
 
-## 982. Súmula nº 660 (STJ)
+## 985. ApCrim nº 1.0000.24.303113-5/001 (TJMG)
+- Decisão colegiada. Relator: Des. Jaubert Carneiro Jaques. 6ª Câmara Criminal. Publicado em 23/10/2024.
+- Crime / Tema: Tráfico de drogas · Porte de drogas para consumo pessoal
+- Resumo: Sem prova da destinação comercial, desclassifica-se o tráfico para porte para consumo (art. 28 da Lei 11.343/2006). Pelo Tema 506/STF (RE 635.659), o porte de menos de 40 g de maconha para consumo é atípico: réu absolvido (6,59 g) e autos remetidos ao Juizado para as sanções administrativas.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-apcrim-1-0000-24-303113.pdf
+- Ementa oficial:
+  > APELAÇÃO CRIMINAL - TRÁFICO DE DROGAS -- DESCLASSIFICAÇÃO PARA PORTE PARA USO PRÓPRIO - NECESSIDADE - DESTINAÇÃO MERCANTIL DO ENTORPECENTE NÃO DEMONSTRADA - QUANTIDADE INFERIOR A 40G - PRESUNÇÃO DE PORTE DE DROGAS PARA CONSUMO PRÓPRIO - ART. 28 DA LEI Nº 11.343/06 - INCONSTITUCIONALIDADE DECRETADA - DECISÃO DO SUPREMO TRIBUNAL FEDERAL NO RE Nº 635.659 - TEMA 506 - ATIPICIDADE DA CONDUTA RECONHECIDA - REMESSA AO JUIZADO ESPECIAL PARA APLICAÇÃO DAS SANÇÕES CABÍVEIS, NOS TERMOS DA DECISÃO PROFERIDA PELO STF NO JULGAMENTO DO RE Nº 635.659 - RECURSO DEFENSIVO PROVIDO.
+  > - Certa a posse, mas incerta a finalidade, não há como manter a condenação do recorrente pelo crime de tráfico de drogas.
+  > - É imprescindível para a configuração do crime de tráfico ilícito de entorpecentes prova da destinação comercial da substância, sendo necessária a desclassificação para o delito previsto no art. 28 da Lei 11.343/2006, quando não comprovado o dolo específico de mercancia.
+  > - Diante do julgamento do STF no RE nº 635.659, que, por maioria e nos termos do voto do Relator, apreciando o declarou a inconstitucionalidade, sem redução de texto, do art. 28 da Lei 11.343/2006, quando o usuário portar menos de 40g de maconha, de modo a afastar do referido dispositivo todo e qualquer efeito de natureza penal, deve ser reconhecida a atipicidade da conduta, com a consequente absolvição do apelante, devendo os autos serem remetidos ao Juizado Especial Criminal da comarca de origem, para aplicação das sanções administrativas cabíveis.
+  > (TJMG, Apelação Criminal n. 1.0000.24.303113-5/001, relator Desembargador Jaubert Carneiro Jaques, 6ª Câmara Criminal, julgado em 22/10/2024, publicado em 23/10/2024.)
+
+## 986. HC nº 902195 / RS (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 13/08/2024.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Quebra da cadeia de custódia · Prova digital · Pronúncia
+- Resumo: A cadeia de custódia vale também para fatos anteriores ao Pacote Anticrime, porque decorre do conceito de corpo de delito (art. 158 do CPP). A perícia não conseguiu acessar o celular da vítima, e a defesa não pode verificar a integridade nem o contexto das mensagens extraídas dele: essas provas são inadmissíveis e devem ser desentranhadas (art. 157 do CPP). A tese de ilicitude, mesmo levantada só na fase do art. 422, deve ser conhecida. Determinada nova decisão de pronúncia; preventiva mantida. Ordem concedida de ofício.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-902195.pdf
+
+## 987. Súmula nº 670 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 20/06/2024. Publicado em 24/06/2024.
+- Crime / Tema: Estupro de vulnerável · Ação penal
+- Resumo: Vulnerabilidade temporária da vítima: ação condicionada à representação para fatos na vigência da Lei 12.015/2009.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-670.pdf
+- Ementa oficial:
+  > Nos crimes sexuais cometidos contra a vítima em situação de vulnerabilidade temporária, em que ela recupera suas capacidades físicas e mentais e o pleno discernimento para decidir acerca da persecução penal de seu ofensor, a ação penal é pública condicionada à representação se o fato houver sido praticado na vigência da redação conferida ao art. 225 do Código Penal pela Lei n. 12.015, de 2009.
+  > (Súmula n. 670, Terceira Seção, julgado em 20/6/2024, DJe de 24/6/2024.)
+
+## 988. Súmula nº 669 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 13/09/2023. Publicado em 18/09/2023.
-- Crime / Tema: Execução penal
-- Resumo: Posse de celular ou de seus componentes essenciais pelo preso é falta grave.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-660.pdf
+- Súmula aprovada pela Terceira Seção em 12/06/2024. Publicado em 17/06/2024.
+- Crime / Tema: Crimes do ECA
+- Resumo: Fornecer bebida alcoólica a criança ou adolescente, após a Lei 13.106/2015, é crime do art. 243 do ECA.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-669.pdf
 - Ementa oficial:
-  > A posse, pelo apenado, de aparelho celular ou de seus componentes essenciais constitui falta grave.
-  > (Súmula n. 660, Terceira Seção, julgado em 13/9/2023, DJe de 18/9/2023.)
+  > O fornecimento de bebida alcoólica a criança ou adolescente, após o advento da Lei n. 13.106, de 17 de março de 2015, configura o crime previsto no art. 243 do ECA.
+  > (Súmula n. 669, Terceira Seção, julgado em 12/6/2024, DJe de 17/6/2024.)
 
-## 983. Súmula nº 661 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 13/09/2023. Publicado em 18/09/2023.
-- Crime / Tema: Execução penal
-- Resumo: A falta grave pelo celular dispensa perícia no aparelho.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-661.pdf
+## 989. AgRg no HC nº 828054 / RN (STJ)
+- Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 29/04/2024.
+- Crime / Tema: Tráfico de drogas · Quebra da cadeia de custódia · Prova digital
+- Resumo: Extração de dados de celular sem metodologia que garanta a integridade (hash, software certificado; só prints de tela): a quebra da cadeia de custódia torna a prova digital inadmissível, e o ônus é do Estado. Ordem concedida de ofício.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-828054.pdf
+- Pedido de extensão: https://ladirf.github.io/acervo/pdfs/ext-hc-828054.pdf
 - Ementa oficial:
-  > A falta grave prescinde da perícia do celular apreendido ou de seus componentes essenciais.
-  > (Súmula n. 661, Terceira Seção, julgado em 13/9/2023, DJe de 18/9/2023.)
+  > PROCESSUAL PENAL. AGRAVO REGIMENTAL NO HABEAS CORPUS. TRÁFICO DE DROGAS. APREENSÃO DE CELULAR. EXTRAÇÃO DE DADOS. CAPTURA DE TELAS. QUEBRA DA CADEIA DE CUSTÓDIA. INADMISSIBILIDADE DA PROVA DIGITAL. AGRAVO REGIMENTAL PROVIDO.
+  > 1. O instituto da cadeia de custódia visa a garantir que o tratamento dos elementos probatórios, desde sua arrecadação até a análise pela autoridade judicial, seja idôneo e livre de qualquer interferência que possa macular a confiabilidade da prova.
+  > 2. Diante da volatilidade dos dados telemáticos e da maior suscetibilidade a alterações, imprescindível se faz a adoção de mecanismos que assegurem a preservação integral dos vestígios probatórios, de forma que seja possível a constatação de eventuais alterações, intencionais ou não, dos elementos inicialmente coletados, demonstrando-se a higidez do caminho percorrido pelo material.
+  > 3. A auditabilidade, a repetibilidade, a reprodutibilidade e a justificabilidade são quatro aspectos essenciais das evidências digitais, os quais buscam ser garantidos pela utilização de metodologias e procedimentos certificados, como, e.g., os recomendados pela ABNT.
+  > 4. A observação do princípio da mesmidade visa a assegurar a confiabilidade da prova, a fim de que seja possível se verificar a correspondência entre aquilo que foi colhido e o que resultou de todo o processo de extração da prova de seu substrato digital. Uma forma de se garantir a mesmidade dos elementos digitais é a utilização da técnica de algoritmo hash, a qual deve vir acompanhada da utilização de um software confiável, auditável e amplamente certificado, que possibilite o acesso, a interpretação e a extração dos dados do arquivo digital.
+  > 5. De relevo trazer à baila o entendimento majoritário desta Quinta Turma no sentido de que “é ônus do Estado comprovar a integridade e confiabilidade das fontes de prova por ele apresentadas. É incabível, aqui, simplesmente presumir a veracidade das alegações estatais, quando descumpridos os procedimentos referentes à cadeia de custódia" (AgRg no RHC n. 143.169/RJ, relator Ministro Messod Azulay Neto, relator para acórdão Ministro Ribeiro Dantas, Quinta Turma, DJe de 2/3/2023).
+  > 6. Neste caso, não houve a adoção de procedimentos que assegurassem a idoneidade e a integridade dos elementos obtidos pela extração dos dados do celular apreendido. Logo, evidentes o prejuízo causado pela quebra da cadeia de custódia e a imprestabilidade da prova digital.
+  > 7. Agravo regimental provido a fim de conceder a ordem de ofício para que sejam declaradas inadmissíveis as provas decorrentes da extração de dados do celular do corréu, bem como as delas decorrentes, devendo o Juízo singular avaliar a existência de demais elementos probatórios que sustentem a manutenção da condenação.
+  > (AgRg no HC n. 828.054/RN, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 23/4/2024, DJe de 29/4/2024.)
 
-## 984. Súmula nº 662 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 13/09/2023. Publicado em 18/09/2023.
-- Crime / Tema: Execução penal
-- Resumo: Prorrogação no presídio federal dispensa fato novo; basta decisão fundamentada sobre a persistência dos motivos.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-662.pdf
+## 990. Súmula nº 667 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 18/04/2024. Publicado em 22/04/2024.
+- Crime / Tema: Justa causa · Cabimento do HC · Suspensão condicional do processo
+- Resumo: Aceitar o sursis processual não prejudica o pedido de trancamento da ação penal.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-667.pdf
 - Ementa oficial:
-  > Para a prorrogação do prazo de permanência no sistema penitenciário federal, é prescindível a ocorrência de fato novo; basta constar, em decisão fundamentada, a persistência dos motivos que ensejaram a transferência inicial do preso.
-  > (Súmula n. 662, Terceira Seção, julgado em 13/9/2023, DJe de 18/9/2023.)
-
-## 985. Súmula nº 659 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 13/09/2023. Publicado em 08/09/2023 (data como consta da fonte oficial do STJ, anterior ao julgamento; provável erro material).
-- Crime / Tema: Continuidade delitiva · Dosimetria
-- Resumo: Crime continuado: aumento conforme o número de delitos, de 1/6 (dois) a 2/3 (sete ou mais).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-659.pdf
-- Ementa oficial:
-  > A fração de aumento em razão da prática de crime continuado deve ser fixada de acordo com o número de delitos cometidos, aplicando-se 1/6 pela prática de duas infrações, 1/5 para três, 1/4 para quatro, 1/3 para cinco, 1/2 para seis e 2/3 para sete ou mais infrações.
-  > (Súmula n. 659, Terceira Seção, julgado em 13/9/2023, DJe de 8/9/2023.)
-
-## 986. REsp nº 2004051 / SC (STJ)
-- Decisão colegiada. Relatora: Min.ª Laurita Vaz. Sexta Turma. Publicado em 22/08/2023.
-- Crime / Tema: Homicídio no trânsito · Tribunal do Júri
-- Resumo: Laudos periciais produzidos unilateralmente pelo MP e pela polícia, durante a instrução e sem controle judicial, são nulos e devem ser desentranhados, assim como o ofício do DNIT juntado após a pronúncia. A pronúncia foi mantida, porque não se baseou neles: embriaguez e direção perigosa indicam dolo eventual, que é compatível com a tentativa.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2004051.pdf
-- Ementa oficial:
-  > RECURSO ESPECIAL. PROCESSUAL PENAL. OFENSA. DISPOSITIVOS CONSTITUCIONAIS. ANÁLISE. INVIABILIDADE. HOMICÍDIO NA DIREÇÃO DE VEÍCULO AUTOMOTOR. PRODUÇÃO UNILATERAL DE LAUDOS PERICIAIS PELA AUTORIDADE POLICIAL E PELO MINISTÉRIO PÚBLICO SEM CONHECIMENTO DO JUÍZO. INSTRUÇÃO CRIMINAL INICIADA. NULIDADE DOS EXAMES CONFIGURADA. JUNTADA NA FASE RECURSAL. INEXISTÊNCIA DE NULIDADE DA SENTENÇA DE PRONÚNCIA. AUSÊNCIA DE MENÇÃO AOS EXAMES NULOS. OFÍCIO DO DNIT. JUNTADA POSTERIOR À PRONÚNCIA. NULIDADE. FALTA DE PREQUESTIONAMENTO. SÚMULA N. 211 DO STJ. ILEGALIDADE MANIFESTA NESSE PONTO. CORREÇÃO DE OFÍCIO. OFENSA AO CONTRADITÓRIO E À AMPLA DEFESA EVIDENCIADOS. EMBRIAGUEZ COMPROVADA POR EXAME DE ALCOOLEMIA. DEPOIMENTOS E VÍDEOS. DIREÇÃO PERIGOSA. INVASÃO DA CONTRAMÃO DE DIREÇÃO. DOLO EVENTUAL. INDÍCIOS CONFIGURADOS. COMPETÊNCIA DO TRIBUNAL DO JÚRI ESTABELECIDA. AGRAVO EM RECURSO ESPECIAL. DOLO EVENTUAL E FORMA TENTADA DO DELITO. INCOMPATIBILIDADE. INEXISTÊNCIA. AGRAVO CONHECIDO PARA NEGAR PROVIMENTO AO RECURSO ESPECIAL. RECURSO ESPECIAL PARCIALMENTE CONHECIDO E, NESSA EXTENSÃO, PROVIDO EM PARTE. HABEAS CORPUS CONCEDIDO, DE OFÍCIO.
-  > 1. A análise da alegação de ofensa a dispositivos constitucionais é inviável em recurso especial, destinada à uniformização da interpretação da lei federal.
-  > 2. É evidente a nulidade dos laudos periciais produzidos unilateralmente pelo Ministério Público e pela autoridade policial, quando já estava em curso a instrução criminal, e dos quais tomou conhecimento do Juízo quando já havia sido proferida a sentença de pronúncia, pois juntados aos autos tão-somente na fase em que a Defesa iria apresentar as razões ao seu recurso em sentido estrito dirigido contra a pronúncia.
-  > 3. Não houve controle judicial da produção das referidas perícias, e tampouco seguiram elas o regramento previsto no Código de Processo Penal, que inclui a nomeação do perito oficial ou compromissado, a possibilidade de indicação de assistentes técnicos e a formulação de quesitos, os quais são submetidos ao prévio exame judicial. Se cuida de ilegalidade na própria produção da prova. Devem tais perícias serem anuladas e desentranhadas dos autos.
-  > 4. A alegação de que também teria havido nulidade na juntada do "Ofício nº 55223/2019, enviado pelo DNIT em decorrência de diligência realizada secretamente pelo MP", após a pronúncia, não foi objeto de análise no acórdão recorrido, sem que tenha sido objeto dos embargos de declaração defensivos. Carece do necessário prequestionamento, nos termos da Súmula n. 356 do Supremo Tribunal Federal.
-  > 5. Constatação de ilegalidade manifesta nesse ponto, a ser reparada por força do art. 654, § 2.º, do Código de Processo Penal, pois a data em que foi assinado o referido Ofício é posterior à pronúncia, sendo ele juntado aos autos, a pedido do Parquet estadual, quando o feito estava em fase de recurso em sentido estrito. Ofensa ao contraditório e à ampla defesa evidenciados, nos termos da fundamentação que levou ao reconhecimento da nulidade da juntada dos laudos periciais.
-  > 6. Os referidos laudos periciais, produzidos unilateralmente pelo Ministério Público e pela autoridade policial, bem como os dados constantes do Ofício n. 55223/2019, do DNIT, não foram utilizados pelo Magistrado singular para fundamentar a pronúncia, mesmo porque foram juntados aos autos em momento a ela posterior. Assim, inexiste nulidade a ser reconhecida na pronúncia, que não se fundamentou na prova produzida unilateralmente e não submetida ao contraditório.
-  > 7. O fato de que a pronúncia mencionou imagens que já constavam dos autos, mas que também acabaram por ser analisadas nos referidos exames unilaterais, não configura nulidade ou cerceamento de defesa. Haveria nulidade da pronúncia se as conclusões contidas nesse laudos tivessem lastreado a pronúncia, o que não foi o caso. Tampouco o acórdão confirmatório da pronúncia deles lançou mão para justificar a remessa do julgamento ao Tribunal do Júri. As imagens já constavam dos autos antes da pronúncia, tendo sido colhidas ao longo da investigação policial e da instrução criminal.
-  > 8. Afirmaram as instâncias ordinárias que o Recorrente dirigia embriagado, segundo comprovado por exame de alcoolemia. E, ainda, trafegava em velocidade superior à permitida para a via, conduzindo em zigue-zague pela rodovia e invadindo a contramão de direção, por várias vezes, em uma das quais ocorreu a colisão, conforme apurado por vídeos e depoimentos de testemunhas e vítimas sobreviventes. O conjunto dessas circunstâncias configura extrapolação do dever de cuidado, próprio do crime culposo, e constitui indício de dolo eventual, de maneira a justificar a submissão do Acusado ao Tribunal do Júri.
-  > 9. Para rever as premissas fáticas apontadas como incontroversas no acórdão recorrido, bem assim verificar se haveria outros elementos probatórios que levariam a conclusão diversa, seria necessário o reexame de provas, o que se mostra inviável em recurso especial, nos termos da Súmula n. 7 do Superior Tribunal de Justiça.
-  > 10. O acórdão recorrido está em consonância com o entendimento desta Corte Superior, firmando no sentido de não haver incompatibilidade entre o dolo eventual e a forma tentada do delito de homicídio.
-  > 11. Agravo conhecido para negar provimento ao recurso especial interposto contra o acórdão proferido nos Embargos Infringentes. Recurso especial dirigido contra o acórdão proferido no Recurso em Sentido Estrito parcialmente conhecido e, nessa extensão, provido em parte, a fim de anular os exames periciais realizados pela autoridade policial e pelo Ministério Público e que foram juntados após a pronúncia, determinando que sejam desentranhados dos autos. Habeas corpus concedido, de ofício, para anular a prova produzida por meio da requisição de diligências feita pelo Ministério Público do Estado de Santa Catarina ao Departamento Nacional de Infraestrutura e Transportes - DNIT, determinando o desentranhamento do Ofício n. 55223/2019, do referido Órgão.
-  > (REsp n. 2.004.051/SC, relatora Ministra Laurita Vaz, Sexta Turma, julgado em 15/8/2023, DJe de 22/8/2023.)
-
-## 987. RvCr nº 5620 / SP (STJ)
-- Decisão colegiada. Relatora: Min.ª Laurita Vaz. Terceira Seção. Publicado em 30/06/2023.
-- **Resultado desfavorável à defesa:** Revisão criminal não conhecida (vale pela tese)
-- Crime / Tema: Tráfico de drogas · Revisão criminal
-- Resumo: Mudança de entendimento jurisprudencial não autoriza revisão criminal (art. 621, I, do CPP), salvo hipóteses excepcionalíssimas de entendimento pacífico e relevante.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rvcr-5620.pdf
-- Ementa oficial:
-  > REVISÃO CRIMINAL. TRÁFICO DE DROGAS. PLEITO PELO RECONHECIMENTO DE REFORMATIO IN PEJUS INDIRETA. INSUBSISTENTE. MUDANÇA DE ENTENDIMENTO JURISPRUDENCIAL. IMPOSSIBILIDADE. REVISÃO CRIMINAL NÃO CONHECIDA.
-  > 1. Não subsiste o pleito pelo reconhecimento de reformatio in pejus indireta, porquanto a sucumbência do Parquet estadual quanto à matéria veiculada no recurso especial ocorreu quando do julgamento e provimento parcial da apelação defensiva.
-  > 2. A jurisprudência desta Corte Superior de Justiça firmou-se no sentido de que a mudança de entendimento jurisprudencial não autoriza o ajuizamento de revisão criminal, ressalvadas hipóteses excepcionalíssimas de entendimento pacífico e relevante, o que não se vislumbra na espécie.
-  > 3. Revisão criminal não conhecida.
-  > (RvCr n. 5.620/SP, relatora Ministra Laurita Vaz, Terceira Seção, julgado em 14/6/2023, DJe de 30/6/2023.)
-
-## 988. HC nº 219.196 / GO (STF)
-- Decisão monocrática. Relator: Min. Edson Fachin. Segunda Turma. Publicado em 02/06/2023.
-- Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio · Busca e apreensão · Direito ao silêncio · Cabimento do HC
-- Resumo: Confissão informal colhida sem aviso do direito ao silêncio é ilícita, e denúncia anônima, sozinha, não autoriza o ingresso em domicílio (art. 5º, XI e LXIII, da CF). Busca anulada junto com as provas derivadas (art. 157, § 1º, do CPP); ré absolvida de ofício.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-219196.pdf
-
-## 989. HC nº 166.373 / PR (STF)
-- Decisão colegiada. Relator: Min. Edson Fachin; redator do acórdão: Min. Alexandre de Moraes. Plenário. Publicado em 18/05/2023.
-- Crime / Tema: Corrupção passiva · Lavagem de dinheiro · Colaboração premiada
-- Resumo: Réu delatado tem o direito de apresentar alegações finais depois do colaborador (direito de falar por último), desde que peça no momento processual adequado (art. 403 do CPP), sob pena de nulidade. Tese fixada pelo Plenário; retorno à fase de alegações finais.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-166373.pdf
-- Ementa oficial:
-  > CONSTITUCIONAL E PENAL. ACORDO DE COLABORAÇÃO PREMIADA. DEVIDO PROCESSO LEGAL E CONTRADITÓRIO. RÉU/DELATADO TEM O “DIREITO DE FALAR POR ÚLTIMO”. AMPLA DEFESA E APRESENTAÇÃO DE SUAS ALEGAÇÕES FINAIS APÓS A MANIFESTAÇÃO DO COLABORADOR. ORDEM CONCEDIDA.
-  > 1.O acordo de colaboração premiada é um meio de obtenção de prova (art. 3º da Lei 12.850/2013), e assim como ocorre em outros meios de obtenção de prova, como a interceptação telefônica, o contraditório é diferido e deverá ser realizado durante a ação penal, com amplas possibilidades de demonstrar eventual falsidade, erros ou exageros das declarações prestadas pelo colaborador. Haverá, portanto, total possibilidade de impugnação das afirmações e informações apresentadas pelo colaborador.
-  > 2.O interesse processual do colaborador está direta e intimamente ligado à obtenção da condenação do delatado pelo Ministério Público. O colaborador precisa da condenação baseada em informações eficazes que tenha fornecido na delação e que, concretamente, tenham possibilitado a obtenção de provas para sustentar a sentença condenatória; pois se a colaboração não for eficaz, o delator não fará jus aos benefícios prometidos.
-  > 3.A relação de antagonismo entre as versões da acusação, do colaborador e da defesa não deixa dúvidas sobre quem tem o direito de falar por último. A relação COLABORADOR X DELATADO é de antagonismo, é de contradição, é de contraditório. Trata-se de situação diversa daquela tratada pelo Código de Processo Penal em relação aos corréus.
-  > 4.O delatado tem o direito de falar por último sobre todas as imputações que possam levar à sua condenação. O direito de falar por último está contido no exercício pleno da ampla defesa englobando a possibilidade de refutar todas, absolutamente todas as informações, alegações, depoimentos, insinuações, provas e indícios em geral que possam, direta ou indiretamente, influenciar e fundamentar uma futura condenação penal, entre elas as alegações do delator.
-  > 5.Habeas Corpus deferido, com a fixação da seguinte TESE: “Havendo pedido expresso da defesa no momento processual adequado (art. 403 do CPP e art. 11 da Lei 8.038/90), os réus têm o direito de apresentar suas alegações finais após a manifestação das defesas dos colaboradores, sob pena de nulidade”.
-  > (STF, HC n. 166.373/PR, relator Ministro Edson Fachin, redator do acórdão Ministro Alexandre de Moraes, Tribunal Pleno, julgado em 30/11/2022, DJe de 18/5/2023.)
-
-## 990. AgRg no REsp nº 2009839 / MG (STJ)
-- Decisão colegiada. Relator: Min. Antonio Saldanha Palheiro. Sexta Turma. Publicado em 16/05/2023.
-- Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio · Busca e apreensão
-- Resumo: Mandado de busca e apreensão de menor não autoriza vasculhar a casa: o art. 283, § 2º, do CPP manda respeitar a inviolabilidade do domicílio. O rádio comunicador só foi visto quando os policiais já estavam dentro. O ônus de provar o consentimento voluntário do morador é do Estado. Provas nulas.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2009839.pdf
-- Ementa oficial:
-  > AGRAVO REGIMENTAL NO RECURSO ESPECIAL. PROCESSO PENAL. TRÁFICO DE ENTORPECENTES. NULIDADE. INVASÃO DE DOMICÍLIO. AUSÊNCIA DE FUNDADAS RAZÕES PARA O INGRESSO. AGRAVO REGIMENTAL DESPROVIDO.
-  > 1. O Supremo Tribunal Federal, por ocasião do julgamento do RE n. 603.616/RO, submetido à sistemática da repercussão geral, firmou o entendimento de que a "entrada forçada em domicílio sem mandado judicial só é lícita, mesmo em período noturno, quando amparada em fundadas razões, devidamente justificadas a posteriori, que indiquem que dentro da casa ocorre situação de flagrante delito, sob pena de responsabilidade disciplinar, civil e penal do agente ou da autoridade, e de nulidade dos atos praticados"
-  > 2. O Ministro Rogerio Schietti Cruz, ao discorrer acerca da controvérsia objeto desta irresignação no REsp n. 1.574.681/RS, bem destacou que "a ausência de justificativas e de elementos seguros a legitimar a ação dos agentes públicos, diante da discricionariedade policial na identificação de situações suspeitas relativas à ocorrência de tráfico de drogas, pode fragilizar e tornar írrito o direito à intimidade e à inviolabilidade domiciliar" (SEXTA TURMA, julgado em 20/4/2017, DJe 30/5/2017).
-  > 3. No caso em tela, o ingresso na casa onde foram apreendidas as drogas –16g (dezesseis gramas) de maconha e 1g (um grama) de cocaína – e o rádio comunicador não teve fundadas razões, ao contrário, porquanto a expedição de mandado de busca e apreensão de menor não autoriza o ingresso no domicílio e a realização de varredura no local.
-  > 4. Cumpre consignar, por oportuno, que o art. 283, § 2º, do CPP determina, expressamente, que em cumprimento de mandado de prisão – ou busca e apreensão de menor, como no caso em tela –, "[a] prisão poderá ser efetuada em qualquer dia e a qualquer hora, respeitadas as restrições relativas à inviolabilidade do domicílio", o que demonstra a ilegalidade da presente diligência porquanto os próprios agentes policiais informaram que perceberam a presença do rádio comunicador quando já estavam dentro da residência.
-  > 5. "Segundo a nova orientação jurisprudencial, o ônus de comprovar a higidez dessa autorização, com prova da voluntariedade do consentimento, recai sobre o estado acusador" (HC n. 685.593/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, DJe de 19/10/2021, grifei.)
-  > 6. Agravo regimental desprovido.
-  > (AgRg no REsp n. 2.009.839/MG, relator Ministro Antonio Saldanha Palheiro, Sexta Turma, julgado em 9/5/2023, DJe de 16/5/2023.)
+  > Eventual aceitação de proposta de suspensão condicional do processo não prejudica a análise do pedido de trancamento de ação penal.
+  > (Súmula n. 667, Terceira Seção, julgado em 18/4/2024, DJe de 22/4/2024.)

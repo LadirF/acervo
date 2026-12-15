@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 3 de 114 (decisões 21 a 30)
+# Acervo de Jurisprudência — Cury Advogados — parte 3 de 116 (decisões 21 a 30)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1024 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1043 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -87,14 +87,21 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Agravo interno desprovido.
   > (STF, AgR no RE n. 1.629.802/SP, relator Ministro Luiz Fux, Segunda Turma, julgado em 4/12/2026, DJe de 14/12/2026.)
 
-## 29. HC nº 253.137 / SP (STF)
+## 29. HC nº 1058493 / BA (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 11/12/2026.
+- Crime / Tema: Organização criminosa · Lavagem de dinheiro · RIF · Acesso da defesa às provas · Prisão e medidas cautelares
+- Resumo: A falta de juntada dos RIFs do Coaf e dos ofícios de requisição compromete o controle judicial (Tema 990/STF) e a Súmula Vinculante 14. De ofício, o juízo deve juntá-los em 15 dias e decidir sobre a licitude e a contaminação das provas. HC denegado quanto à preventiva e ao trancamento.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1058493.pdf
+- Ementa oficial:
+  > HABEAS CORPUS. ORGANIZAÇÃO CRIMINOSA, LAVAGEM DE CAPITAIS E CRIME CONTRA A ORDEM ECONÔMICA. PRISÃO PREVENTIVA. REPRESENTAÇÃO POLICIAL COM PARECER MINISTERIAL CONTRÁRIO. INTELIGÊNCIA DO ART. 311 DO CPP. FUNDAMENTAÇÃO IDÔNEA. CRIME PERMANENTE. RELATÓRIOS DE INTELIGÊNCIA FINANCEIRA. TEMAS 990 E 1.404 DO STF. SUSPENSÃO NACIONAL. AUSÊNCIA DE JUNTADA DOS RELATÓRIOS E DOS OFÍCIOS DE REQUISIÇÃO. SÚMULA VINCULANTE 14.
+  > 1. A representação policial autoriza a decretação da preventiva (art. 311 do CPP), e o parecer ministerial contrário não vincula o juiz. O decreto apontou fatos individualizados e afastou as cautelares do art. 319 do CPP com base em fato concreto. Na imputação de organização criminosa, crime permanente, não há falar em ausência de contemporaneidade. Condições pessoais favoráveis não bastam, isoladamente, para a revogação.
+  > 2. O Tema 990 do STF cuida do compartilhamento espontâneo de RIFs pelo Coaf; o Tema 1.404, da obtenção mediante requisição direta, sem tese de mérito fixada. Os requisitos da liminar de 2026 não se aplicam retroativamente de forma automática, e a suspensão nacional não alcança a ação penal nem o controle da liberdade.
+  > 3. A ausência de juntada dos RIFs e dos ofícios de requisição compromete o controle jurisdicional posterior (Tema 990) e a Súmula Vinculante 14, configurando constrangimento ilegal que justifica a concessão da ordem de ofício em extensão limitada. O exame originário da licitude dos relatórios por este Tribunal configuraria supressão de instância, e a ação penal tem lastro autônomo em investigação anterior, não havendo base para o trancamento.
+  > 4. Writ denegado. Ordem concedida de ofício, nos termos do dispositivo.
+  > (HC n. 1.058.493/BA, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 1/12/2026, DJEN de 11/12/2026.)
+
+## 30. HC nº 253.137 / SP (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 11/12/2026.
 - Crime / Tema: Crimes contra a Administração Pública · Peculato · Competência · Nulidade processual
 - Resumo: Cabe à Justiça Eleitoral a ação penal cuja narrativa liga contribuição de campanha às fraudes em licitações, ainda que a denúncia não impute crime eleitoral. Ordem concedida para anular os atos decisórios e remeter a ação à Justiça Eleitoral (art. 567 do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-253137.pdf
-
-## 30. Rcl nº 103.361 / SC (STF)
-- Decisão monocrática. Relator: Min. Dias Toffoli. Segunda Turma. Publicado em 11/12/2026.
-- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
-- Resumo: Ato infracional pretérito não revela dedicação a atividades criminosas e não justifica a fração mínima do tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006). Reclamação procedente para refazer a dosimetria com o redutor de 2/3.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-103361.pdf

@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 113 de 114 (decisões 1121 a 1130)
+# Acervo de Jurisprudência — Cury Advogados — parte 113 de 116 (decisões 1121 a 1130)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1024 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1043 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,102 +8,102 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 1121. Súmula nº 108 (STJ)
+## 1121. Súmula nº 269 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 16/06/1994. Publicado em 22/06/1994.
-- Crime / Tema: Ato infracional (ECA)
-- Resumo: Só o juiz pode aplicar medida socioeducativa ao adolescente infrator.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-108.pdf
+- Súmula aprovada pela Terceira Seção em 22/05/2002. Publicado em 29/05/2002.
+- Crime / Tema: Dosimetria
+- Resumo: Reincidente com pena de até 4 anos e circunstâncias judiciais favoráveis pode começar no semiaberto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-269.pdf
 - Ementa oficial:
-  > A aplicação de medidas socio-educativas ao adolescente, pela prática de ato infracional, é da competência exclusiva do juiz.
-  > (Súmula n. 108, Terceira Seção, julgado em 16/6/1994, DJ de 22/6/1994.)
+  > É admissível a adoção do regime prisional semi-aberto aos reincidentes condenados a pena igual ou inferior a quatro anos se favoráveis as circunstâncias judiciais.
+  > (Súmula n. 269, Terceira Seção, julgado em 22/5/2002, DJ de 29/5/2002.)
 
-## 1122. Súmula nº 104 (STJ)
+## 1122. Súmula nº 243 (STJ)
+- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
+- Súmula aprovada pela Corte Especial em 11/12/2000. Publicado em 05/02/2001.
+- Crime / Tema: Suspensão condicional do processo · Continuidade delitiva
+- Resumo: Sursis processual não cabe em concurso material, formal ou continuidade se a pena mínima, somada ou aumentada, passar de 1 ano.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-243.pdf
+- Ementa oficial:
+  > O benefício da suspensão do processo não é aplicável em relação às infrações penais cometidas em concurso material, concurso formal ou continuidade delitiva, quando a pena mínima cominada, seja pelo somatório, seja pela incidência da majorante, ultrapassar o limite de um (01) ano.
+  > (Súmula n. 243, Corte Especial, julgado em 11/12/2000, DJ de 5/2/2001.)
+
+## 1123. Súmula nº 241 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 23/08/2000. Publicado em 15/09/2000.
+- Crime / Tema: Dosimetria
+- Resumo: A reincidência não pode ser agravante e, ao mesmo tempo, circunstância judicial (bis in idem).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-241.pdf
+- Ementa oficial:
+  > A reincidência penal não pode ser considerada como circunstância agravante e, simultaneamente, como circunstância judicial.
+  > (Súmula n. 241, Terceira Seção, julgado em 23/8/2000, DJ de 15/9/2000.)
+
+## 1124. Súmula nº 234 (STJ)
+- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
+- Súmula aprovada pela Terceira Seção em 13/12/1999. Publicado em 07/02/2000.
+- Crime / Tema: Atuação do Ministério Público
+- Resumo: Membro do MP que participou da investigação não fica impedido nem suspeito para denunciar.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-234.pdf
+- Ementa oficial:
+  > A participação de membro do Ministério Público na fase investigatória criminal não acarreta o seu impedimento ou suspeição para o oferecimento da denúncia.
+  > (Súmula n. 234, Terceira Seção, julgado em 13/12/1999, DJ de 7/2/2000.)
+
+## 1125. Súmula nº 231 (STJ)
+- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
+- Súmula aprovada pela Terceira Seção em 22/09/1999. Publicado em 15/10/1999.
+- Crime / Tema: Dosimetria
+- Resumo: Atenuante não reduz a pena abaixo do mínimo legal.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-231.pdf
+- Ementa oficial:
+  > A incidência da circunstância atenuante não pode conduzir à redução da pena abaixo do mínimo legal.
+  > (Súmula n. 231, Terceira Seção, julgado em 22/9/1999, DJ de 15/10/1999.)
+
+## 1126. Súmula nº 220 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 12/05/1999. Publicado em 19/05/1999.
+- Crime / Tema: Prescrição
+- Resumo: A reincidência não influi no prazo da prescrição da pretensão punitiva.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-220.pdf
+- Ementa oficial:
+  > A reincidência não influi no prazo da prescrição da pretensão punitiva.
+  > (Súmula n. 220, Terceira Seção, julgado em 12/5/1999, DJ de 19/5/1999.)
+
+## 1127. Súmula nº 208 (STJ)
 - **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 19/05/1994. Publicado em 26/05/1994.
+- Súmula aprovada pela Terceira Seção em 27/05/1998. Publicado em 03/06/1998.
+- Crime / Tema: Crimes contra a Administração Pública · Competência
+- Resumo: Prefeito que desvia verba sujeita a prestação de contas a órgão federal responde na Justiça Federal.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-208.pdf
+- Ementa oficial:
+  > Compete à Justiça Federal processar e julgar prefeito municipal por desvio de verba sujeita a prestação de contas perante órgão federal.
+  > (Súmula n. 208, Terceira Seção, julgado em 27/5/1998, DJ de 3/6/1998.)
+
+## 1128. Súmula nº 209 (STJ)
+- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
+- Súmula aprovada pela Terceira Seção em 27/05/1998. Publicado em 03/06/1998.
+- Crime / Tema: Crimes contra a Administração Pública · Competência
+- Resumo: Prefeito que desvia verba já incorporada ao patrimônio municipal responde na Justiça Estadual.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-209.pdf
+- Ementa oficial:
+  > Compete à Justiça Estadual processar e julgar prefeito por desvio de verba transferida e incorporada ao patrimônio municipal.
+  > (Súmula n. 209, Terceira Seção, julgado em 27/5/1998, DJ de 3/6/1998.)
+
+## 1129. Súmula nº 200 (STJ)
+- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
+- Súmula aprovada pela Terceira Seção em 22/10/1997. Publicado em 29/10/1997.
 - Crime / Tema: Crimes de falso · Competência
-- Resumo: Falsificação e uso de documento falso de escola particular são da Justiça Estadual.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-104.pdf
+- Resumo: Uso de passaporte falso: competente o juízo federal do lugar da consumação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-200.pdf
 - Ementa oficial:
-  > Compete à Justiça Estadual o processo e julgamento dos crimes de falsificação e uso de documento falso relativo a estabelecimento particular de ensino.
-  > (Súmula n. 104, Terceira Seção, julgado em 19/5/1994, DJ de 26/5/1994.)
+  > O juízo federal competente para processar e julgar acusado de crime de uso de passaporte falso é o do lugar onde o delito se consumou.
+  > (Súmula n. 200, Terceira Seção, julgado em 22/10/1997, DJ de 29/10/1997.)
 
-## 1123. Súmula nº 96 (STJ)
+## 1130. Súmula nº 191 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 03/03/1994. Publicado em 10/03/1994.
-- Crime / Tema: Extorsão
-- Resumo: A extorsão se consuma independentemente da obtenção da vantagem indevida (crime formal).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-96.pdf
+- Súmula aprovada pela Terceira Seção em 25/06/1997. Publicado em 01/08/1997.
+- Crime / Tema: Prescrição · Pronúncia · Tribunal do Júri
+- Resumo: A pronúncia interrompe a prescrição, mesmo que o Júri depois desclassifique o crime.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-191.pdf
 - Ementa oficial:
-  > O crime de extorsão consuma-se independentemente da obtenção da vantagem indevida.
-  > (Súmula n. 96, Terceira Seção, julgado em 3/3/1994, DJ de 10/3/1994.)
-
-## 1124. Súmula nº 90 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 21/10/1993. Publicado em 26/10/1993.
-- Crime / Tema: Competência
-- Resumo: Crime militar do PM vai à Justiça Militar estadual; o crime comum simultâneo, à Justiça Comum.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-90.pdf
-- Ementa oficial:
-  > Compete à Justiça Estadual Militar processar e julgar o policial militar pela prática do crime militar, e à Comum pela prática do crime comum simultâneo àquele.
-  > (Súmula n. 90, Terceira Seção, julgado em 21/10/1993, DJ de 26/10/1993.)
-
-## 1125. Súmula nº 78 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 08/06/1993. Publicado em 16/06/1993.
-- Crime / Tema: Competência
-- Resumo: Policial militar estadual é julgado pela Justiça Militar da sua corporação, ainda que o crime ocorra em outro Estado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-78.pdf
-- Ementa oficial:
-  > Compete à Justiça Militar processar e julgar policial de corporação estadual, ainda que o delito tenha sido praticado em outra unidade federativa.
-  > (Súmula n. 78, Terceira Seção, julgado em 8/6/1993, DJ de 16/6/1993.)
-
-## 1126. Súmula nº 73 (STJ)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 15/04/1993. Publicado em 20/04/1993.
-- Crime / Tema: Estelionato · Competência
-- Resumo: Moeda grosseiramente falsificada configura, em tese, estelionato, da competência da Justiça Estadual (não moeda falsa).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-73.pdf
-- Ementa oficial:
-  > A utilização de papel moeda grosseiramente falsificado configura, em tese, o crime de estelionato, da competência da Justiça Estadual.
-  > (Súmula n. 73, Terceira Seção, julgado em 15/4/1993, DJ de 20/4/1993.)
-
-## 1127. Súmula nº 74 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 15/04/1993. Publicado em 20/04/1993.
-- Crime / Tema: Dosimetria · Prescrição
-- Resumo: Menoridade do réu, para efeitos penais, exige prova por documento hábil.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-74.pdf
-- Ementa oficial:
-  > Para efeitos penais, o reconhecimento da menoridade do réu requer prova por documento hábil.
-  > (Súmula n. 74, Terceira Seção, julgado em 15/4/1993, DJ de 20/4/1993.)
-
-## 1128. Súmula nº 64 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 03/12/1992. Publicado em 09/12/1992.
-- Crime / Tema: Excesso de prazo · Prisão e medidas cautelares
-- Resumo: Excesso de prazo na instrução provocado pela defesa não é constrangimento ilegal.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-64.pdf
-- Ementa oficial:
-  > Não constitui constrangimento ilegal o excesso de prazo na instrução, provocado pela defesa.
-  > (Súmula n. 64, Terceira Seção, julgado em 3/12/1992, DJ de 9/12/1992.)
-
-## 1129. Súmula nº 62 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 19/11/1992. Publicado em 26/11/1992.
-- Crime / Tema: Competência · Crimes de falso
-- Resumo: Falsa anotação em CTPS atribuída a empresa privada é crime da Justiça Estadual.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-62.pdf
-- Ementa oficial:
-  > Compete à Justiça Estadual processar e julgar o crime de falsa anotação na carteira de trabalho e previdência social, atribuído a empresa privada.
-  > (Súmula n. 62, Terceira Seção, julgado em 19/11/1992, DJ de 26/11/1992.)
-
-## 1130. Súmula nº 59 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Corte Especial em 08/10/1992. Publicado em 14/10/1992.
-- Crime / Tema: Competência
-- Resumo: Não há conflito de competência se um dos juízos já proferiu sentença transitada em julgado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-59.pdf
-- Ementa oficial:
-  > Não há conflito de competência se já existe sentença com trânsito em julgado, proferida por um dos juízos conflitantes.
-  > (Súmula n. 59, Corte Especial, julgado em 8/10/1992, DJ de 14/10/1992.)
+  > A pronúncia é causa interruptiva da prescrição, ainda que o Tribunal do Júri venha a desclassificar o crime.
+  > (Súmula n. 191, Terceira Seção, julgado em 25/6/1997, DJ de 1/8/1997.)

@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 110 de 114 (decisões 1091 a 1100)
+# Acervo de Jurisprudência — Cury Advogados — parte 110 de 116 (decisões 1091 a 1100)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1024 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1043 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,105 +8,102 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 1091. Súmula Vinculante nº 24 (STF)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula vinculante aprovada pelo Plenário em 02/12/2009. Publicado em 11/12/2009.
-- Crime / Tema: Crimes contra a ordem tributária · Justa causa
-- Resumo: Crime material contra a ordem tributária (art. 1º, I a IV, da Lei 8.137/1990) só se tipifica após o lançamento definitivo do tributo.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sv-24.pdf
-- Ementa oficial:
-  > Não se tipifica crime material contra a ordem tributária, previsto no art. 1º, incisos I a IV, da Lei 8.137/1990, antes do lançamento definitivo do tributo.
-  > (STF, Súmula Vinculante n. 24, Tribunal Pleno, aprovada em 2/12/2009, DJe de 11/12/2009.)
-
-## 1092. Súmula Vinculante nº 14 (STF)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula vinculante aprovada pelo Plenário em 02/02/2009. Publicado em 09/02/2009.
-- Crime / Tema: Acesso da defesa às provas
-- Resumo: A defesa tem direito de acesso amplo aos elementos de prova já documentados na investigação.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sv-14.pdf
-- Ementa oficial:
-  > É direito do defensor, no interesse do representado, ter acesso amplo aos elementos de prova que, já documentados em procedimento investigatório realizado por órgão com competência de polícia judiciária, digam respeito ao exercício do direito de defesa.
-  > (STF, Súmula Vinculante n. 14, Tribunal Pleno, aprovada em 2/2/2009, DJe de 9/2/2009.)
-
-## 1093. Súmula Vinculante nº 11 (STF)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula vinculante aprovada pelo Plenário em 13/08/2008. Publicado em 22/08/2008.
-- Crime / Tema: Prisão e medidas cautelares · Nulidade processual
-- Resumo: Algemas só com resistência, receio de fuga ou perigo, justificados por escrito, sob pena de nulidade da prisão ou do ato.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sv-11.pdf
-- Ementa oficial:
-  > Só é lícito o uso de algemas em casos de resistência e de fundado receio de fuga ou de perigo à integridade física própria ou alheia, por parte do preso ou de terceiros, justificada a excepcionalidade por escrito, sob pena de responsabilidade disciplinar, civil e penal do agente ou da autoridade e de nulidade da prisão ou do ato processual a que se refere, sem prejuízo da responsabilidade civil do Estado.
-  > (STF, Súmula Vinculante n. 11, Tribunal Pleno, aprovada em 13/8/2008, DJe de 22/8/2008.)
-
-## 1094. Súmula nº 347 (STJ)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 23/04/2008. Publicado em 29/04/2008.
-- Crime / Tema: Prisão e medidas cautelares
-- Resumo: O conhecimento da apelação do réu independe de sua prisão.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-347.pdf
-- Ementa oficial:
-  > O conhecimento de recurso de apelação do réu independe de sua prisão.
-  > (Súmula n. 347, Terceira Seção, julgado em 23/4/2008, DJe de 29/4/2008.)
-
-## 1095. Súmula nº 341 (STJ)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 27/06/2007. Publicado em 13/08/2007.
-- Crime / Tema: Execução penal
-- Resumo: Frequência a curso de ensino formal dá remição de pena no regime fechado ou semiaberto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-341.pdf
-- Ementa oficial:
-  > A freqüência a curso de ensino formal é causa de remição de parte do tempo de execução de pena sob regime fechado ou semi-aberto.
-  > (Súmula n. 341, Terceira Seção, julgado em 27/6/2007, DJ de 13/8/2007.)
-
-## 1096. Súmula nº 342 (STJ)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 27/06/2007. Publicado em 13/08/2007.
-- Crime / Tema: Ato infracional (ECA)
-- Resumo: No procedimento socioeducativo, é nula a desistência de outras provas diante da confissão do adolescente.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-342.pdf
-- Ementa oficial:
-  > No procedimento para aplicação de medida sócio-educativa, é nula a desistência de outras provas em face da confissão do adolescente.
-  > (Súmula n. 342, Terceira Seção, julgado em 27/6/2007, DJ de 13/8/2007.)
-
-## 1097. Súmula nº 337 (STJ)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 09/05/2007. Publicado em 16/05/2007.
-- Crime / Tema: Suspensão condicional do processo
-- Resumo: Cabe sursis processual na desclassificação do crime e na procedência parcial da acusação.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-337.pdf
-- Ementa oficial:
-  > É cabível a suspensão condicional do processo na desclassificação do crime e na procedência parcial da pretensão punitiva.
-  > (Súmula n. 337, Terceira Seção, julgado em 9/5/2007, DJ de 16/5/2007.)
-
-## 1098. Súmula nº 338 (STJ)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 09/05/2007. Publicado em 16/05/2007.
-- Crime / Tema: Ato infracional (ECA) · Prescrição
-- Resumo: A prescrição penal se aplica às medidas socioeducativas.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-338.pdf
-- Ementa oficial:
-  > A prescrição penal é aplicável nas medidas sócio-educativas.
-  > (Súmula n. 338, Terceira Seção, julgado em 9/5/2007, DJ de 16/5/2007.)
-
-## 1099. Inq nº 1.674 / PA (STF)
-- Decisão colegiada. Relator: Min. Ilmar Galvão; redator do acórdão: Min. Sepúlveda Pertence. Plenário. Publicado em 01/08/2003.
-- Crime / Tema: Crimes contra a honra · Imunidade do advogado
-- Resumo: Pelo art. 7º, § 2º, do Estatuto da OAB, a imunidade profissional do advogado cobre injúria e difamação dirigidas ao juiz, desde que pertinentes à causa. Isso superou a jurisprudência do art. 142 do CP; a suspensão cautelar no STF só atingiu o desacato. A imunidade alcança a manifestação à imprensa do Advogado-Geral da União sobre despacho em causa contra a União. Queixa-crime extinta, por maioria.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-inq-1674.pdf
-- Ementa oficial:
-  > Crime contra a honra: imunidade profissional do advogado: compreensão da ofensa a Juiz, desde que tenha alguma pertinência à causa.
-  > 1. O artigo 7º, §2º, da L. 8.906/94(Estatuto da Advocacia e da OAB) superou a jurisprudência formada sob o art. 142, C. Penal, que excluía do âmbito da imunidade profissional do advogado a injúria ou a difamação do juiz da causa.
-  > 2. Sob a lei nova, a imunidade do advogado se estende à eventual ofensa irrogada ao juiz, desde que pertinente à causa que defende.
-  > 3. O STF só deferiu a suspensão cautelar, no referido art. 7º §2º, EAOAB, da extensão da imunidade à hipótese de desacato: nem um só voto entendeu plausível a argüição de inconstitucionalidade quanto à injúria ou à difamação.
-  > 4. A imunidade profissional cobre, assim, manifestação pela imprensa do Advogado Geral da União, que teria utilizado expressão depreciativa a despacho judicial em causa contra ela movida.
-  > (STF, Inq n. 1.674/PA, relator Ministro Ilmar Galvão, redator do acórdão Ministro Sepúlveda Pertence, Tribunal Pleno, julgado em 6/9/2001, DJ de 1/8/2003.)
-
-## 1100. Súmula nº 273 (STJ)
+## 1091. Súmula Vinculante nº 35 (STF)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 11/09/2002. Publicado em 19/09/2002.
-- Crime / Tema: Nulidade processual
-- Resumo: Intimada a defesa da expedição da precatória, não é preciso intimá-la da data da audiência no juízo deprecado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-273.pdf
+- Súmula vinculante aprovada pelo Plenário em 16/10/2014. Publicado em 24/10/2014.
+- Crime / Tema: Suspensão condicional do processo
+- Resumo: Homologação da transação penal não faz coisa julgada; descumprida, o MP pode retomar a persecução.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sv-35.pdf
 - Ementa oficial:
-  > Intimada a defesa da expedição da carta precatória, torna-se desnecessária intimação da data da audiência no juízo deprecado.
-  > (Súmula n. 273, Terceira Seção, julgado em 11/9/2002, DJ de 19/9/2002.)
+  > A homologação da transação penal prevista no artigo 76 da Lei 9.099/1995 não faz coisa julgada material e, descumpridas suas cláusulas, retoma-se a situação anterior, possibilitando-se ao Ministério Público a continuidade da persecução penal mediante oferecimento de denúncia ou requisição de inquérito policial.
+  > (STF, Súmula Vinculante n. 35, Tribunal Pleno, aprovada em 16/10/2014, DJe de 24/10/2014.)
+
+## 1092. Súmula Vinculante nº 36 (STF)
+- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
+- Súmula vinculante aprovada pelo Plenário em 16/10/2014. Publicado em 24/10/2014.
+- Crime / Tema: Competência · Crimes de falso
+- Resumo: Falsificação e uso de CIR ou CHA da Marinha por civil são da Justiça Federal comum.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sv-36.pdf
+- Ementa oficial:
+  > Compete à Justiça Federal comum processar e julgar civil denunciado pelos crimes de falsificação e de uso de documento falso quando se tratar de falsificação da Caderneta de Inscrição e Registro (CIR) ou de Carteira de Habilitação de Amador (CHA), ainda que expedidas pela Marinha do Brasil.
+  > (STF, Súmula Vinculante n. 36, Tribunal Pleno, aprovada em 16/10/2014, DJe de 24/10/2014.)
+
+## 1093. Súmula nº 511 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 11/06/2014. Publicado em 16/06/2014.
+- Crime / Tema: Furto
+- Resumo: Furto privilegiado é possível no furto qualificado, se a qualificadora for objetiva e houver primariedade e pequeno valor.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-511.pdf
+- Ementa oficial:
+  > É possível o reconhecimento do privilégio previsto no § 2º do art. 155 do CP nos casos de crime de furto qualificado, se estiverem presentes a primariedade do agente, o pequeno valor da coisa e a qualificadora for de ordem objetiva.
+  > (Súmula n. 511, Terceira Seção, julgado em 11/6/2014, DJe de 16/6/2014.)
+
+## 1094. Súmula nº 513 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 11/06/2014. Publicado em 16/06/2014.
+- Crime / Tema: Armas de fogo (Estatuto do Desarmamento)
+- Resumo: A abolitio criminis temporária do Estatuto alcança a posse de arma com numeração raspada, até 23/10/2005.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-513.pdf
+- Ementa oficial:
+  > A 'abolitio criminis' temporária prevista na Lei n. 10.826/2003 aplica-se ao crime de posse de arma de fogo de uso permitido com numeração, marca ou qualquer outro sinal de identificação raspado, suprimido ou adulterado, praticado somente até 23/10/2005.
+  > (Súmula n. 513, Terceira Seção, julgado em 11/6/2014, DJe de 16/6/2014.)
+
+## 1095. Súmula nº 500 (STJ)
+- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
+- Súmula aprovada pela Terceira Seção em 23/10/2013. Publicado em 28/10/2013.
+- Crime / Tema: Corrupção de menores
+- Resumo: Corrupção de menores (art. 244-B do ECA) é crime formal: dispensa prova da efetiva corrupção.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-500.pdf
+- Ementa oficial:
+  > A configuração do crime do art. 244-B do ECA independe da prova da efetiva corrupção do menor, por se tratar de delito formal.
+  > (Súmula n. 500, Terceira Seção, julgado em 23/10/2013, DJe de 28/10/2013.)
+
+## 1096. Súmula nº 501 (STJ)
+- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
+- Súmula aprovada pela Terceira Seção em 23/10/2013. Publicado em 28/10/2013.
+- Crime / Tema: Tráfico de drogas · Dosimetria
+- Resumo: Lei 11.343/2006 retroage se, aplicada por inteiro, for mais favorável; vedada a combinação de leis.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-501.pdf
+- Ementa oficial:
+  > É cabível a aplicação retroativa da Lei n. 11.343/2006, desde que o resultado da incidência das suas disposições, na íntegra, seja mais favorável ao réu do que o advindo da aplicação da Lei n. 6.368/1976, sendo vedada a combinação de leis.
+  > (Súmula n. 501, Terceira Seção, julgado em 23/10/2013, DJe de 28/10/2013.)
+
+## 1097. Súmula nº 502 (STJ)
+- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
+- Súmula aprovada pela Terceira Seção em 23/10/2013. Publicado em 28/10/2013.
+- Crime / Tema: Violação de direito autoral
+- Resumo: Expor à venda CDs e DVDs piratas é crime do art. 184, § 2º, do CP.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-502.pdf
+- Ementa oficial:
+  > Presentes a materialidade e a autoria, afigura-se típica, em relação ao crime previsto no art. 184, § 2º, do CP, a conduta de expor à venda CDs e DVDs piratas.
+  > (Súmula n. 502, Terceira Seção, julgado em 23/10/2013, DJe de 28/10/2013.)
+
+## 1098. Súmula nº 491 (STJ)
+- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
+- Súmula aprovada pela Terceira Seção em 08/08/2012. Publicado em 13/08/2012.
+- Crime / Tema: Execução penal
+- Resumo: É inadmissível a progressão de regime per saltum.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-491.pdf
+- Ementa oficial:
+  > É inadmissível a chamada progressão per saltum de regime prisional.
+  > (Súmula n. 491, Terceira Seção, julgado em 8/8/2012, DJe de 13/8/2012.)
+
+## 1099. Súmula nº 492 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 08/08/2012. Publicado em 13/08/2012.
+- Crime / Tema: Ato infracional (ECA) · Tráfico de drogas
+- Resumo: Ato infracional análogo ao tráfico, por si só, não impõe internação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-492.pdf
+- Ementa oficial:
+  > O ato infracional análogo ao tráfico de drogas, por si só, não conduz obrigatoriamente à imposição de medida socioeducativa de internação do adolescente.
+  > (Súmula n. 492, Terceira Seção, julgado em 8/8/2012, DJe de 13/8/2012.)
+
+## 1100. Súmula nº 493 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 08/08/2012. Publicado em 13/08/2012.
+- Crime / Tema: Execução penal
+- Resumo: Pena substitutiva (art. 44 do CP) não pode ser condição especial do regime aberto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-493.pdf
+- Ementa oficial:
+  > É inadmissível a fixação de pena substitutiva (art. 44 do CP) como condição especial ao regime aberto.
+  > (Súmula n. 493, Terceira Seção, julgado em 8/8/2012, DJe de 13/8/2012.)

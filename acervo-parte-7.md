@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 7 de 114 (decisões 61 a 70)
+# Acervo de Jurisprudência — Cury Advogados — parte 7 de 116 (decisões 61 a 70)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1024 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1043 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,7 +8,13 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 61. EDcl no RE no AREsp nº 3139541 / DF (STJ)
+## 61. REsp nº 2306512 / MG (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 10/12/2026.
+- Crime / Tema: Tráfico de drogas · ANPP
+- Resumo: A confissão para o ANPP pode ser formalizada na assinatura do acordo (Tema 1.303/STJ), e o tribunal não pode negar a proposta por falta de confissão; presentes, em tese, os requisitos do art. 28-A do CPP, os autos vão ao MP para avaliar o ANPP, mesmo após a condenação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2306512.pdf
+
+## 62. EDcl no RE no AREsp nº 3139541 / DF (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 10/12/2026.
 - Crime / Tema: Crimes contra a Administração Pública · ANPP
 - Resumo: Em processo sem trânsito em julgado, a falta de manifestação individualizada do MP sobre o ANPP é ilegalidade corrigível de ofício (art. 647-A do CPP), mesmo quando o tema chega como inovação em embargos. HC de ofício para o MPF se manifestar sobre o acordo.
@@ -28,7 +34,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 7. Embargos de declaração rejeitados. Ordem de habeas corpus concedida de ofício.
   > (EDcl no RE no AREsp n. 3.139.541/DF, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 1/12/2026, DJEN de 10/12/2026.)
 
-## 62. AgRg no AREsp nº 3278390 / SP (STJ)
+## 63. AgRg no AREsp nº 3278390 / SP (STJ)
 - Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 10/12/2026.
 - Crime / Tema: Execução penal
 - Resumo: A aprovação no ENEM PPL dá direito à remição por estudo (art. 126 da LEP; Resolução CNJ 391/2021), mesmo para quem já tinha concluído o ensino médio. Mantidos 100 dias remidos.
@@ -56,7 +62,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 3. A escolaridade prévia do apenado não constitui restrição não prevista em lei ao reconhecimento da remição por estudo.
   > (AgRg no AREsp n. 3.278.390/SP, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 1/12/2026, DJEN de 10/12/2026.)
 
-## 63. AgRg no REsp nº 2272840 / RN (STJ)
+## 64. AgRg no REsp nº 2272840 / RN (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 10/12/2026.
 - Crime / Tema: Execução penal
 - Resumo: A remição por aprovação no ENCCEJA (nível fundamental) cabe mesmo após remição anterior pela conclusão do ensino médio no ENCCEJA: são fatos geradores distintos, sem bis in idem, pela razão de decidir do Tema 1.357/STJ. Agravo do MP desprovido; mantidos 177 dias remidos.
@@ -78,7 +84,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 9. Resultado do Julgamento: Negado provimento ao agravo regimental.
   > (AgRg no REsp n. 2.272.840/RN, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 1/12/2026, DJEN de 10/12/2026.)
 
-## 64. AREsp nº 3356659 / DF (STJ)
+## 65. AREsp nº 3356659 / DF (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 10/12/2026.
 - Crime / Tema: Crimes ambientais · Outros crimes · Busca e apreensão
 - Resumo: A apreensão só se mantém enquanto houver interesse no processo (art. 118 do CPP); comprovada a propriedade (art. 120) e sem vínculo concreto entre o bem e o ilícito apurado, nesta fase, o bem deve ser restituído, sem prejuízo de reavaliação futura. Retroescavadeira apreendida em inquérito ambiental devolvida.
@@ -103,38 +109,32 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 1. A restituição de coisa apreendida deve ser deferida quando comprovada a propriedade e ausente demonstração concreta de interesse processual na sua manutenção, nos termos do art. 120 do CPP.
   > (AREsp n. 3.356.659/DF, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 1/12/2026, DJEN de 10/12/2026.)
 
-## 65. RE nº 1.635.749 / RS (STF)
+## 66. RE nº 1.635.749 / RS (STF)
 - Decisão monocrática. Relatora: Min.ª Cármen Lúcia. Primeira Turma. Publicado em 10/12/2026.
 - Crime / Tema: Crimes militares · ANPP
 - Resumo: Segundo precedentes do STF, ainda sem decisão definitiva da Corte, o ANPP (art. 28-A do CPP) é aplicável ao processo penal militar, e a Súmula 18 do STM não o veda em abstrato. Acórdão do STM cassado; o juízo militar deve reapreciar a homologação do acordo quanto aos requisitos legais.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1635749.pdf
 
-## 66. ARE nº 1.632.959 / SC (STF)
+## 67. ARE nº 1.632.959 / SC (STF)
 - Decisão monocrática. Relator: Min. Alexandre de Moraes. Primeira Turma. Publicado em 10/12/2026.
 - Crime / Tema: Execução penal
 - Resumo: Segundo o STJ, o descumprimento do monitoramento eletrônico na prisão domiciliar (falta grave) gera só as consequências do art. 146-C, parágrafo único, da LEP, sem base legal para interromper a pena um dia por violação. O STF negou seguimento ao ARE do MP (sem repercussão geral demonstrada, ofensa reflexa, Súmula 279), sem julgar o mérito.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1632959.pdf
 
-## 67. ARE nº 1.633.050 / RS (STF)
+## 68. ARE nº 1.633.050 / RS (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 10/12/2026.
 - Crime / Tema: Execução penal
 - Resumo: Segundo o STJ, se sobrevém condenação a pena restritiva de direitos incompatível com a privativa em execução, a solução é suspender a restritiva, sem convertê-la nem unificar as penas (art. 44, §§ 4º e 5º, do CP). O STF negou seguimento ao ARE do MP por ofensa reflexa, sem julgar o mérito.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1633050.pdf
 
-## 68. ARE nº 1.635.880 / SC (STF)
+## 69. ARE nº 1.635.880 / SC (STF)
 - Decisão monocrática. Relator: Min. Edson Fachin (Presidente). Publicado em 10/12/2026.
 - Crime / Tema: Execução penal
 - Resumo: Segundo o TJSC, que aplicou o Tema 1.357/STJ, as aprovações no ENEM e no ENCCEJA são fatos geradores autônomos de remição pelo estudo e somá-las não é bis in idem, salvo reutilização do mesmo fato gerador. O Presidente do STF negou seguimento ao ARE do MP (Súmula 279), sem julgar o mérito.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1635880.pdf
 
-## 69. HC nº 277.001 / BA (STF)
+## 70. HC nº 277.001 / BA (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 10/12/2026.
 - Crime / Tema: Crimes contra a honra · Cabimento do HC
 - Resumo: Matéria jornalística de interesse público que critica magistrado, ainda que de forma dura, sem imputar fato criminoso ou desonroso, é atípica (liberdade de imprensa; arts. 5º, IV, e 220 da CF); no caso, o texto usou expressões hipotéticas e se apoiou em documentos oficiais. HC concedido de ofício contra decisão monocrática do Presidente do STJ já transitada em julgado, com absolvição de difamação e injúria (art. 386, III, do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-277001.pdf
-
-## 70. HC nº 260.960 / SP (STF)
-- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 10/12/2026.
-- Crime / Tema: Porte de drogas para consumo pessoal · Execução penal
-- Resumo: A posse de 1,5 g de maconha no presídio, sem elementos de tráfico, não é infração penal (Tema 506/STF) e por isso não configura falta grave por fato definido como crime doloso (art. 52 da LEP), ressalvado outro enquadramento disciplinar. Ordem concedida e afastados os efeitos da falta.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-260960.pdf

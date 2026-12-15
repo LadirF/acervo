@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 44 de 114 (decisões 431 a 440)
+# Acervo de Jurisprudência — Cury Advogados — parte 44 de 116 (decisões 431 a 440)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1024 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1043 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,72 +8,62 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 431. HC nº 1145379 / SP (STJ)
-- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 23/11/2026.
+## 431. HC nº 1144784 / SP (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Furto · Receptação · Execução penal
+- Resumo: O indulto da pena de multa (art. 12 do Decreto 12.338/2024) não depende do cumprimento da pena privativa nem se confunde com o Tema 931/STJ; já o indulto da pena privativa por crime patrimonial (art. 9º, XV) exige arrependimento tempestivo, que a presunção de hipossuficiência não supre. Ordem parcial: restabelecida só a extinção da multa; indulto da pena privativa negado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144784.pdf
+
+## 432. HC nº 1145121 / SP (STJ)
+- Decisão monocrática. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Execução penal
-- Resumo: O período de recolhimento domiciliar noturno deve ser detraído da pena, com conversão das horas em dias, mesmo sem monitoramento eletrônico (Tema 1.155/STJ); ordem concedida liminarmente para retificar os cálculos.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145379.pdf
+- Resumo: O exame criminológico exige fatos concretos ocorridos na execução; reincidência, gravidade abstrata e longo saldo de pena não bastam; ordem de ofício cassou o acórdão e restabeleceu a progressão ao semiaberto, sem exame.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145121.pdf
 
-## 432. HC nº 1143173 / SP (STJ)
-- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Armas de fogo (Estatuto do Desarmamento) · Execução penal
-- Resumo: A jurisprudência do STJ admite, excepcionalmente, expedir a guia de execução definitiva antes do recolhimento ao cárcere quando a exigência for ônus excessivo ao sentenciado; ordem liminar determinou a guia para condenada que alega ser mãe de criança em amamentação, sem decidir a prisão domiciliar.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1143173.pdf
+## 433. HC nº 1145385 / SP (STJ)
+- Decisão monocrática. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Adulteração de sinal identificador de veículo · Execução penal
+- Resumo: O art. 42 do CP e o Tema 1.155/STJ permitem detração das horas de recolhimento domiciliar noturno, convertidas em dias; ordem determinou refazer os cálculos.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145385.pdf
 
-## 433. HC nº 1145692 / SP (STJ)
-- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Receptação · Execução penal
-- Resumo: O art. 9º, XV, do Decreto 12.790/2025 dispensa a reparação do dano quando presumida a incapacidade econômica (art. 12, § 2º), sem exigir arrependimento, voluntariedade ou prova adicional; HC não conhecido, ordem de ofício restabeleceu o indulto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145692.pdf
+## 434. HC nº 1111949 / SP (STJ)
+- Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Peculato · Execução penal
+- Resumo: A ressalva do art. 1º, XII, do Decreto 12.790/2025 (pena não superior a quatro anos) vale também para o crime correspondente do CPM (art. 1º, XIX); ordem de ofício cassou o acórdão e determinou novo exame do indulto, sem reconhecê-lo desde logo.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1111949.pdf
 
-## 434. AgRg no HC nº 1026386 / MG (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
+## 435. HC nº 1143361 / SP (STJ)
+- Decisão monocrática. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Execução penal
-- Resumo: A prática de novo crime durante o período de prova do livramento condicional não configura falta grave nem gera seus consectários (regramento próprio: arts. 86 a 88 do CP e 145 da LEP); em retratação, HC não conhecido e ordem de ofício afastou a falta grave.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1026386.pdf
+- Resumo: A vedação ao livramento condicional do art. 112, VI, "a", da LEP atinge só o lapso da progressão: ao reincidente genérico condenado por crime hediondo com resultado morte aplica-se a fração de 50% e o livramento pode ser requerido depois, com base no art. 83, V, do CP (Tema 1.196/STJ); ordem de ofício restabeleceu o cálculo da execução.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1143361.pdf
 
-## 435. HC nº 1132395 / MG (STJ)
-- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Associação para o tráfico · Execução penal
-- Resumo: O art. 112, §§ 3º e 4º, da LEP não impede progressão especial por associação para o tráfico, unificação de penas ou regime fechado quando ausentes os impedimentos legais; ordem determinou nova análise.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1132395.pdf
+## 436. HC nº 1144476 / SP (STJ)
+- Decisão monocrática (liminar). Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Cannabis medicinal
+- Resumo: O cultivo de Cannabis para tratamento médico comprovado (laudo médico, cadastro na Anvisa, laudo agronômico) pode ser amparado por salvo-conduto em habeas corpus preventivo; concedida liminar para 65 plantas por ano e importação de até 98 sementes por ano, enquanto durar o tratamento, vedada a comercialização.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144476.pdf
 
-## 436. HC nº 1126090 / SP (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+## 437. HC nº 1144384 / RS (STJ)
+- Decisão monocrática (liminar). Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Execução penal
-- Resumo: A Lei 14.843/2024, que tornou obrigatório o exame criminológico, não retroage a quem já cumpria pena por fatos anteriores, e faltas graves muito antigas, reincidência e gravidade abstrata não justificam o exame; HC não conhecido, ordem de ofício restabeleceu a progressão ao regime aberto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1126090.pdf
+- Resumo: A falta de vaga em estabelecimento adequado ao regime aberto não autoriza mantê-lo em regime mais gravoso (SV 56), e a ausência de mérito não muda isso; liminar parcial restabeleceu a prisão domiciliar monitorada até nova deliberação do juízo, que pode impor condições de proteção à vítima e decidir a regressão.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144384.pdf
 
-## 437. RHC nº 242948 / SE (STJ)
-- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Peculato · Lavagem de dinheiro · Execução penal
-- Resumo: Em situação excepcional, a jurisprudência do STJ admite expedir a guia de execução antes do recolhimento ao cárcere quando a exigência impede o acesso ao Juízo da execução, sem antecipar o mérito da prisão domiciliar humanitária; recurso provido, mantido o mandado de prisão.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-242948.pdf
+## 438. HC nº 1140480 / SP (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: Cumprido o requisito objetivo, é ilegal exigir maior vivência no regime semiaberto para progredir ao aberto, e a reincidência já foi considerada nos percentuais do art. 112 da LEP; ordem parcial determinou que o juízo reavalie a progressão.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1140480.pdf
 
-## 438. AgRg no REsp nº 2064836 / PA (STJ)
-- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 19/11/2026.
-- Crime / Tema: Roubo · Dosimetria
-- Resumo: Em recurso exclusivo da defesa, é vedado substituir fundamentos da pena-base por novas razões mais gravosas, ainda que o quantum não mude (art. 617 do CPP); pena-base reduzida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2064836.pdf
-- Ementa oficial:
-  > AGRAVO REGIMENTAL NO RECURSO ESPECIAL. ROUBO MAJORADO TENTADO. DOSIMETRIA. PENA-BASE. REFORMATIO IN PEJUS QUALITATIVA. INOVAÇÃO DE FUNDAMENTOS DOSIMÉTRICOS EM RECURSO EXCLUSIVO DA DEFESA. VEDAÇÃO. CONFIGURAÇÃO. FUNDAMENTOS GENÉRICOS. USO DE ARMA BRANCA E PRÁTICA EM PRAÇA PÚBLICA. INSUFICIÊNCIA. REDUÇÃO DA PENA-BASE AO MÍNIMO LEGAL. FRAÇÃO DE REDUÇÃO PELA TENTATIVA. MANUTENÇÃO DA FRAÇÃO MÍNIMA DE 1/3. REEXAME DO QUADRO FÁTICO-PROBATÓRIO. INVIABILIDADE. SÚMULA N. 7 DO STJ. AGRAVO REGIMENTAL PARCIALMENTE PROVIDO.
-  > 1. A jurisprudência do Supremo Tribunal Federal, acolhida por esta Corte, é firme de que a vedação da reformatio in pejus não se restringe ao aspecto quantitativo da pena, alcança também sua dimensão qualitativa. O Tribunal ad quem, em recurso exclusivo da defesa, não pode inovar os fundamentos dosimétricos em desfavor do réu, ainda que o resultado numérico final permaneça inalterado. Ao fazê-lo, o órgão recursal cria nova e mais gravosa censura judicial sobre a conduta do condenado, compromete seu interesse recursal e seu direito à ampla defesa.
-  > 2. Esta Corte admite a revisão dos fundamentos dosimétricos em apelo exclusivo da defesa, desde que o resultado numérico não seja agravado. Cuida-se, pois, de orientação que autoriza a correção de fundamentos inidôneos, como a substituição de motivação abstrata por motivação concreta, mas não a inovação qualitativa que introduza novos elementos de censura não contemplados na sentença.
-  > 3.Embora o Tema n. 1.110 dos Recursos Repetitivos desta Corte (REsp n. 1.921.190/MG) autorize, após a Lei n. 13.654/2018, a utilização do emprego de arma branca como circunstância judicial na primeira fase, o julgador continua obrigado a apresentar fundamentação concreta e individualizada para tanto. A mera menção ao instrumento empregado, sem análise de sua especificidade no caso concreto, configura motivação genérica insuficiente a amparar a exasperação da pena-base. No que concerne à prática em praça pública em horário de grande movimentação, essa circunstância não revela, por si só, elemento de especial reprovabilidade que transcenda o tipo penal. O crime de roubo, por sua própria natureza, tende a ser praticado em espaços de acesso coletivo; a referência ao local público e ao horário de movimento, sem demonstração de que isso gerou efetivo dano adicional ou criou risco especialmente elevado às vítimas ou a terceiros, constitui valoração genérica vedada pela jurisprudência pacífica desta Corte Superior (HC n. 345.010/PE, rel. Ministro Sebastião Reis Júnior, 6ª T., DJe 4/11/2016).
-  > 4. No caso concreto, os agravantes foram condenados pela prática do crime do art. 157, § 2°, I e II, do CP, e a pena final foi fixada, após parcial provimento de suas apelações, em 4 anos, 10 meses e 20 dias de reclusão, em regime inicial semiaberto, mais multa. A defesa insurgiu-se contra dois pontos da decisão agravada: a manutenção da pena-base acima do mínimo legal, sob o argumento de que o Tribunal de origem incorreu em reformatio in pejus qualitativa ao substituir os fundamentos da sentença por novos vetores desfavoráveis — uso de arma branca e prática em praça pública —, além de ter se valido de fundamentos genéricos e inerentes ao próprio tipo penal; e a manutenção da fração de redução pela tentativa no patamar mínimo de 1/3, quando a execução do delito teria sido interrompida em fase inicial, a justificar a aplicação da fração máxima de 2/3.
-  > 5. No que toca à pena-base, o Tribunal de origem foi além da mera correção: reconheceu os erros da sentença e, em lugar de reduzi-la ao mínimo ou de corrigir os vetores já utilizados, substituiu os fundamentos por outros mais gravosos (uso de arma branca e local público), e manteve artificialmente o mesmo quantum. Isso configura, a um só tempo, violação do art. 617 do CPP e desrespeito ao dever de motivação das decisões judiciais (art. 93, IX, da CF). Afastados os novos fundamentos introduzidos pelo acórdão em grau de apelação, e reconhecida a inidoneidade dos fundamentos remanescentes da sentença que, como expressamente admitido pelo próprio Tribunal de origem, continham "equívocos", impõe-se a redução da pena-base ao mínimo legal de 4 anos de reclusão e 10 dias-multa.
-  > 6. No que toca à fração de redução pela tentativa, o acórdão não reconheceu sua interrupção em fase inicial do iter criminis. Ao contrário, concluiu que houve consumação plena e que a fração de 1/3 somente foi mantida em razão da vedação de reformatio in pejus. Rever essa conclusão, para fixar a tentativa em 2/3, demandaria necessariamente o reexame do quadro fático-probatório, providência vedada em recurso especial por força da Súmula n. 7 deste Superior Tribunal.
-  > 7. Agravo regimental parcialmente provido. Determinada a redução da pena dos agravantes para 3 anos, 6 meses e 20 dias de reclusão, em regime inicial aberto, e 9 dias-multa, fixados no mínimo legal de 1/30 do salário-mínimo vigente à época do delito, mantidos os demais termos da condenação.
-  > (AgRg no REsp n. 2.064.836/PA, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 12/11/2026, DJEN de 19/11/2026.)
+## 439. HC nº 1145595 / SP (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: A Lei 14.843/2024 não retroage e exame criminológico exige elementos concretos da execução; ordem restabeleceu a progressão ao semiaberto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145595.pdf
 
-## 439. AREsp nº 3338643 / SP (STJ)
-- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 19/11/2026.
-- Crime / Tema: Furto · Princípio da insignificância
-- Resumo: A reincidência não afasta, por si só, a insignificância em furto qualificado de produtos de limpeza de R$ 120,00 restituídos de imediato; recurso provido para absolver (art. 386, III, do CPP).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3338643.pdf
-
-## 440. AgRg no AREsp nº 3346194 / PA (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
-- Crime / Tema: Associação criminosa · Justa causa
-- Resumo: O crime do art. 288 do CP exige demonstração mínima de estabilidade e permanência do vínculo, que não decorre de pluralidade de agentes nem de episódio isolado; restabelecida a rejeição da denúncia só quanto à associação criminosa, com a ação seguindo pelo roubo.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3346194.pdf
+## 440. HC nº 1145495 / SP (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: Não se pode exigir passagem ou permanência em regime intermediário para o livramento condicional (art. 83 do CP); ordem concedida em parte para o Juízo da execução reavaliar o pedido, sem conceder o benefício.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145495.pdf

@@ -14,7 +14,7 @@
 - [Índice STJ e STF (9 de 12)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-9.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
 - [Índice STJ e STF (10 de 12)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-10.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
 - [Índice STJ e STF (11 de 12)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-11.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
-- [Índice STJ e STF (12 de 12)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-12.md): 17 decisões com tipo de decisão, data, relator, crime / tema e resumo.
+- [Índice STJ e STF (12 de 12)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-12.md): 36 decisões com tipo de decisão, data, relator, crime / tema e resumo.
 - [Índice TRFs e tribunais estaduais](https://ladirf.github.io/acervo/acervo-indice-tribunais.md): 21 decisões com tipo de decisão, data, relator, crime / tema e resumo.
 - [Parte 1](https://ladirf.github.io/acervo/acervo-parte-1.md): ementas oficiais, referências e PDFs das decisões 1 a 10.
 - [Parte 2](https://ladirf.github.io/acervo/acervo-parte-2.md): ementas oficiais, referências e PDFs das decisões 11 a 20.
@@ -129,6 +129,8 @@
 - [Parte 111](https://ladirf.github.io/acervo/acervo-parte-111.md): ementas oficiais, referências e PDFs das decisões 1101 a 1110.
 - [Parte 112](https://ladirf.github.io/acervo/acervo-parte-112.md): ementas oficiais, referências e PDFs das decisões 1111 a 1120.
 - [Parte 113](https://ladirf.github.io/acervo/acervo-parte-113.md): ementas oficiais, referências e PDFs das decisões 1121 a 1130.
-- [Parte 114](https://ladirf.github.io/acervo/acervo-parte-114.md): ementas oficiais, referências e PDFs das decisões 1131 a 1138.
+- [Parte 114](https://ladirf.github.io/acervo/acervo-parte-114.md): ementas oficiais, referências e PDFs das decisões 1131 a 1140.
+- [Parte 115](https://ladirf.github.io/acervo/acervo-parte-115.md): ementas oficiais, referências e PDFs das decisões 1141 a 1150.
+- [Parte 116](https://ladirf.github.io/acervo/acervo-parte-116.md): ementas oficiais, referências e PDFs das decisões 1151 a 1157.
 - [Arquivo único](https://ladirf.github.io/acervo/acervo-completo.md): tudo junto (grande; para enviar a projetos).
 - [Página do acervo](https://ladirf.github.io/acervo/): busca e filtros (interface para pessoas).
