@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados (versão em texto para ferramentas de IA)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 990 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1024 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -23,17 +23,18 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 ## Onde estão o índice e as ementas
 
 **Índice** (todas as decisões e súmulas com tipo, data, relator, crime / tema e resumo, divididas por tribunal; numeração única). Leia **todos** os arquivos abaixo para a triagem:
-- Índice STJ e STF (1 de 11) (100 itens): https://ladirf.github.io/acervo/acervo-indice-stj-stf.md
-- Índice STJ e STF (2 de 11) (100 itens): https://ladirf.github.io/acervo/acervo-indice-stj-stf-2.md
-- Índice STJ e STF (3 de 11) (100 itens): https://ladirf.github.io/acervo/acervo-indice-stj-stf-3.md
-- Índice STJ e STF (4 de 11) (100 itens): https://ladirf.github.io/acervo/acervo-indice-stj-stf-4.md
-- Índice STJ e STF (5 de 11) (100 itens): https://ladirf.github.io/acervo/acervo-indice-stj-stf-5.md
-- Índice STJ e STF (6 de 11) (100 itens): https://ladirf.github.io/acervo/acervo-indice-stj-stf-6.md
-- Índice STJ e STF (7 de 11) (100 itens): https://ladirf.github.io/acervo/acervo-indice-stj-stf-7.md
-- Índice STJ e STF (8 de 11) (100 itens): https://ladirf.github.io/acervo/acervo-indice-stj-stf-8.md
-- Índice STJ e STF (9 de 11) (100 itens): https://ladirf.github.io/acervo/acervo-indice-stj-stf-9.md
-- Índice STJ e STF (10 de 11) (100 itens): https://ladirf.github.io/acervo/acervo-indice-stj-stf-10.md
-- Índice STJ e STF (11 de 11) (83 itens): https://ladirf.github.io/acervo/acervo-indice-stj-stf-11.md
+- Índice STJ e STF (1 de 12) (100 itens): https://ladirf.github.io/acervo/acervo-indice-stj-stf.md
+- Índice STJ e STF (2 de 12) (100 itens): https://ladirf.github.io/acervo/acervo-indice-stj-stf-2.md
+- Índice STJ e STF (3 de 12) (100 itens): https://ladirf.github.io/acervo/acervo-indice-stj-stf-3.md
+- Índice STJ e STF (4 de 12) (100 itens): https://ladirf.github.io/acervo/acervo-indice-stj-stf-4.md
+- Índice STJ e STF (5 de 12) (100 itens): https://ladirf.github.io/acervo/acervo-indice-stj-stf-5.md
+- Índice STJ e STF (6 de 12) (100 itens): https://ladirf.github.io/acervo/acervo-indice-stj-stf-6.md
+- Índice STJ e STF (7 de 12) (100 itens): https://ladirf.github.io/acervo/acervo-indice-stj-stf-7.md
+- Índice STJ e STF (8 de 12) (100 itens): https://ladirf.github.io/acervo/acervo-indice-stj-stf-8.md
+- Índice STJ e STF (9 de 12) (100 itens): https://ladirf.github.io/acervo/acervo-indice-stj-stf-9.md
+- Índice STJ e STF (10 de 12) (100 itens): https://ladirf.github.io/acervo/acervo-indice-stj-stf-10.md
+- Índice STJ e STF (11 de 12) (100 itens): https://ladirf.github.io/acervo/acervo-indice-stj-stf-11.md
+- Índice STJ e STF (12 de 12) (17 itens): https://ladirf.github.io/acervo/acervo-indice-stj-stf-12.md
 - Índice TRFs e tribunais estaduais (21 itens): https://ladirf.github.io/acervo/acervo-indice-tribunais.md
 
 **Partes** (ementas oficiais, referências e links de PDF; 10 decisões cada, na mesma numeração do índice):
@@ -147,6 +148,9 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 - Parte 108: decisões 1071 a 1080 — https://ladirf.github.io/acervo/acervo-parte-108.md
 - Parte 109: decisões 1081 a 1090 — https://ladirf.github.io/acervo/acervo-parte-109.md
 - Parte 110: decisões 1091 a 1100 — https://ladirf.github.io/acervo/acervo-parte-110.md
-- Parte 111: decisões 1101 a 1104 — https://ladirf.github.io/acervo/acervo-parte-111.md
+- Parte 111: decisões 1101 a 1110 — https://ladirf.github.io/acervo/acervo-parte-111.md
+- Parte 112: decisões 1111 a 1120 — https://ladirf.github.io/acervo/acervo-parte-112.md
+- Parte 113: decisões 1121 a 1130 — https://ladirf.github.io/acervo/acervo-parte-113.md
+- Parte 114: decisões 1131 a 1138 — https://ladirf.github.io/acervo/acervo-parte-114.md
 
 Tudo num arquivo só (para enviar a um projeto): https://ladirf.github.io/acervo/acervo-completo.md

@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 26 de 111 (decisões 251 a 260)
+# Acervo de Jurisprudência — Cury Advogados — parte 26 de 114 (decisões 251 a 260)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 990 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1024 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,62 +8,62 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 251. RHC nº 253516 / BA (STJ)
-- Decisão monocrática. Relatora: Des.ª convocada Fátima Maranhão (TJPB). Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Furto · Prisão e medidas cautelares
-- Resumo: Os arts. 312 e 315 do CPP exigem risco cautelar contemporâneo; condenação anterior, sem fatos novos, não sustenta preventiva decretada só na sentença contra réu que respondeu solto; cautelares diversas substituem a prisão.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-253516.pdf
+## 251. REsp nº 2286098 / PA (STJ)
+- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Furto · Dosimetria
+- Resumo: REsp não conhecido por falta de prequestionamento, mas HC de ofício: o repouso noturno (art. 155, § 1º, do CP) não incide no furto qualificado (Tema 1.087/STJ), e premeditação, horário e consequências genéricas, sem motivação concreta, não elevam a pena-base (art. 59); pena reduzida de 4 para 2 anos.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2286098.pdf
 
-## 252. AgRg no HC nº 1135442 / RJ (STJ)
+## 252. AREsp nº 3427391 / TO (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Associação para o tráfico
-- Resumo: O art. 35 da Lei 11.343/2006 exige vínculo estável e permanente demonstrado por elementos concretos; absolvição da associação concedida de ofício.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1135442.pdf
+- Crime / Tema: Estupro de vulnerável · Dosimetria · Violência psicológica contra a mulher
+- Resumo: Culpabilidade lastreada no ambiente doméstico duplica a agravante do art. 61, II, "f", do CP, e consequências genéricas não elevam a pena-base (art. 59); HC de ofício reduziu a pena de 30 anos, 6 meses e 20 dias para 27 anos, 8 meses e 20 dias (AREsp não conhecido; condenação e regime fechado mantidos).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3427391.pdf
 
-## 253. HC nº 1138744 / SP (STJ)
-- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Roubo · Dosimetria
-- Resumo: O simulacro é inerente à grave ameaça do roubo e não eleva pena-base nem regime; a reincidência específica, sem fundamentação excepcional, não passa de 1/6 (Tema 1.172/STJ); ordem de ofício reduz as penas e fixa o semiaberto para um paciente, mantido o fechado ao outro.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1138744.pdf
-
-## 254. HC nº 1099186 / PB (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Receptação · Dosimetria
-- Resumo: A culpabilidade não se eleva pela ciência da origem ilícita (elementar da receptação, art. 180, caput, do CP), pela natureza pública do bem nem por prejuízo desmentido pela recuperação do equipamento; pena-base ao mínimo de ofício, mantidos o regime aberto e a substituição.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1099186.pdf
-
-## 255. HC nº 1108037 / PB (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Homicídio qualificado · Dosimetria
-- Resumo: Conduta social e personalidade não podem ser negativadas com o rótulo genérico de "índole violenta", extraído das declarações da vítima e do próprio crime, quando esses mesmos fatos já foram tidos por inidôneos para a culpabilidade e os motivos; HC não conhecido, ordem de ofício para reduzir a pena a 8 anos e fixar o semiaberto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1108037.pdf
-
-## 256. HC nº 1146104 / SP (STJ)
+## 253. HC nº 1144299 / SP (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Revisão criminal · Cabimento do HC · Roubo
-- Resumo: A rejeição liminar de revisão criminal, mantida em agravo interno sem enfrentar especificamente as teses defensivas, é negativa de prestação jurisdicional; HC não conhecido, ordem de ofício para anular o acórdão e determinar novo exame fundamentado, sem antecipar o mérito.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1146104.pdf
+- Crime / Tema: Furto · Princípio da insignificância · Cabimento do HC
+- Resumo: Em caráter excepcional, o furto de duas peças de alambrado, de valor não significativo e restituídas à vítima, é materialmente atípico (insignificância), ainda que a regra seja não aplicá-la com reiteração ou valor acima de 10% do salário mínimo; HC não conhecido, ordem concedida de ofício e paciente absolvido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144299.pdf
 
-## 257. HC nº 1107912 / SP (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
+## 254. AgRg no HC nº 1095772 / SE (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Quebra de sigilo
+- Resumo: A quebra de sigilos bancário e fiscal exige fundamentação concreta sobre a pertinência e a necessidade em relação a cada pessoa atingida, e não pode ser suprida retrospectivamente por dado conhecido só na execução (função de tesoureira); nulidade só quanto à paciente, sem prejuízo de novo pedido fundamentado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1095772.pdf
+
+## 255. HC nº 1144826 / PB (STJ)
+- Decisão monocrática. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Dosimetria
-- Resumo: A reincidência específica como único fundamento só justifica aumento superior a 1/6 em caso excepcional e com fundamentação concreta detalhada (Tema 1.172/STJ, aplicado, não fixado aqui); HC não conhecido, ordem de ofício para reduzir a agravante a 1/6, mantido o regime fechado e afastada a tese de bis in idem.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1107912.pdf
+- Resumo: Natureza da droga (cocaína) sem quantidade expressiva (25,10 g de maconha e 7,10 g de cocaína) não justifica negativar a culpabilidade nem elevar a pena-base (art. 42 da Lei 11.343/2006); pena reduzida de ofício para 8 anos e 9 meses, mantido o regime fechado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144826.pdf
 
-## 258. HC nº 1092218 / RJ (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Homicídio qualificado · Dosimetria
-- Resumo: O mesmo fato (entrada na casa da vítima de madrugada) não pode negativar as circunstâncias do crime e ainda agravar pela qualificadora do recurso que dificultou a defesa (bis in idem); HC não conhecido, ordem de ofício só para afastar essa vetorial e reduzir a pena a 32 anos, mantidas culpabilidade, consequências e regime fechado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1092218.pdf
+## 256. HC nº 1146154 / MG (STJ)
+- Decisão monocrática. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Estelionato · Dosimetria
+- Resumo: Afastados vetores negativos da pena-base em recurso exclusivo da defesa, a pena-base deve ser reduzida proporcionalmente (Tema 1.214/STJ), mesmo em habeas corpus após o trânsito em julgado; pena reduzida de ofício para 8 anos, 1 mês e 6 dias, mantido o regime fechado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1146154.pdf
 
-## 259. HC nº 1146332 / SP (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Roubo · Corrupção de menores
-- Resumo: Roubo e corrupção de menores praticados numa só abordagem, sem desígnios autônomos demonstrados, configuram concurso formal próprio (art. 70, 1ª parte, do CP), e não material; mesmo havendo desígnios autônomos, seria formal impróprio. HC não conhecido, ordem de ofício para reduzir a pena a 7 anos, 6 meses e 21 dias.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1146332.pdf
+## 257. HC nº 1145060 / PI (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Homicídio qualificado · Prisão e medidas cautelares
+- Resumo: Pronúncia e “efetividade do controle estatal” não bastam, sem fatos novos, para acrescentar monitoração eletrônica a cautelares cumpridas por anos (arts. 282, § 5º, e 319, IX, do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145060.pdf
 
-## 260. HC nº 1122159 / ES (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Homicídio qualificado · Dosimetria
-- Resumo: A elevação da pena-base por circunstância desfavorável acima de 1/8 do intervalo da pena (ou 1/6 da mínima) exige fundamentação concreta e específica; HC não conhecido, ordem de ofício para fixar as penas-base em 16 anos e 6 meses, mantidas as valorações negativas, com extensão ao corréu.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1122159.pdf
+## 258. HC nº 1127760 / SP (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Homicídio qualificado · Dosimetria · Confissão espontânea
+- Resumo: Confissão parcial, acompanhada de versão defensiva, não afasta a atenuante do art. 65, III, "d", do CP (Tema 1.194/STJ), aplicada na fração de 1/12; ordem parcialmente concedida, mantidas a pena-base e as qualificadoras.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1127760.pdf
+
+## 259. HC nº 1140244 / RJ (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Associação para o tráfico · Tráfico de drogas · Prova digital
+- Resumo: O acesso policial aos dados do celular apreendido em flagrante, sem autorização judicial, torna ilícita a prova e os atos dela decorrentes; a ilicitude, porém, não trancou o processo nem afastou a preventiva, mantida por elementos independentes.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1140244.pdf
+
+## 260. HC nº 1123875 / SP (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Confissão espontânea · Dosimetria · Colaboração premiada
+- Resumo: Colaboração do réu essencial para localizar as drogas ocultas enseja a causa de diminuição do art. 41 da Lei 11.343/2006, cumulável com a atenuante da confissão (compensada proporcionalmente com a multirreincidência); pena reduzida para 5 anos, 5 meses e 10 dias.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1123875.pdf

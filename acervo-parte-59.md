@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 59 de 111 (decisões 581 a 590)
+# Acervo de Jurisprudência — Cury Advogados — parte 59 de 114 (decisões 581 a 590)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 990 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1024 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,122 +8,69 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 581. AgRg no AgRg no AREsp nº 3105882 / AP (STJ)
-- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 06/11/2026.
+## 581. AgRg no AREsp nº 3365478 / AP (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 13/11/2026.
+- Crime / Tema: Estelionato
+- Resumo: A citação por WhatsApp só vale com identificação segura do destinatário e ciência inequívoca, aferidas pela finalidade e pela falta de prejuízo; a ausência de contato entre a Defensoria e o réu demonstrou o prejuízo. Nulidade da citação mantida; agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3365478.pdf
+- Ementa oficial:
+  > PROCESSUAL PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. ESTELIONATO. CITAÇÃO POR WHATSAPP. CERTIDÃO DO OFICIAL DE JUSTIÇA QUE NÃO INDICA O PROCEDIMENTO ADOTADO PARA IDENTIFICAR O CITANDO. AUTENTICIDADE DO DESTINATÁRIO E CIÊNCIA INEQUÍVOCA NÃO DEMONSTRADAS. DEFENSORIA PÚBLICA QUE NÃO LOGROU CONTATAR O ACUSADO. PREJUÍZO EVIDENCIADO. NULIDADE MANTIDA. AGRAVO REGIMENTAL NÃO PROVIDO.
+  > 1. A citação por aplicativo de mensagens é válida quando demonstradas a identificação segura do destinatário e a ciência inequívoca do ato, aferindo-se sua validade pelo atingimento da finalidade e pela inexistência de prejuízo à defesa.
+  > 2. No caso, o Tribunal de origem consignou que a certidão do oficial de justiça se limitou a registrar que o réu foi citado por telefone e que lhe foi enviada a contrafé por WhatsApp para determinado número, sem a juntada de qualquer documento apto a comprovar o recebimento e sem a indicação do procedimento adotado para verificar a identidade do interlocutor. Assentou, ainda, que o acusado foi representado pela Defensoria Pública ante sua inércia, não foi localizado para a audiência de instrução e somente foi intimado pessoalmente após a sentença condenatória.
+  > 3. A fé pública da certidão alcança os atos nela descritos, mas, na espécie, a certidão não descreve elemento algum de autenticação do destinatário.
+  > 4. O prejuízo foi concretamente demonstrado, uma vez que a Defensoria Pública, nomeada em razão da ausência de manifestação do réu, não conseguiu contatá-lo para a resposta à acusação, ficando a defesa impossibilitada de arrolar testemunhas e apresentar documentos. A posterior constituição de advogado, apenas para a interposição de apelação contra a sentença condenatória, não supre a ausência de ciência inequívoca no momento da citação.
+  > 5. Agravo regimental não provido.
+  > (AgRg no AREsp n. 3.365.478/AP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 10/11/2026, DJEN de 13/11/2026.)
+
+## 582. ARE nº 1.632.516 / CE (STF)
+- Decisão monocrática. Relator: Min. Dias Toffoli. Segunda Turma. Publicado em 13/11/2026.
+- Crime / Tema: Tribunal do Júri · Pronúncia · Reconhecimento de pessoa
+- Resumo: Recurso do MP contra a impronúncia sem seguimento, por exigir reexame de provas (Súmula 279/STF); mantido o acórdão do TJCE, que impronunciou por reconhecimento extrajudicial inválido e falta de prova autônoma judicializada.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1632516.pdf
+
+## 583. HC nº 278.724 / DF (STF)
+- Decisão monocrática. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 13/11/2026.
+- Crime / Tema: Prisão e medidas cautelares · Excesso de prazo
+- Resumo: Quase 2 anos de monitoramento eletrônico sem denúncia e sem demonstração concreta e atual de sua imprescindibilidade tornam a medida desproporcional: revogado o monitoramento, mantidas as demais cautelares, sem extensão automática a outros investigados. Ordem concedida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-278724.pdf
+
+## 584. Extn na Rcl nº 100.103 / SP (STF)
+- Decisão monocrática. Relator: Min. Dias Toffoli. Segunda Turma. Publicado em 12/11/2026.
+- Crime / Tema: Direito ao silêncio
+- Resumo: Convocado à CPI como testemunha, mas tratado na prática como investigado, pode deixar de comparecer e não é obrigado a firmar compromisso sobre fatos que possam incriminá-lo. Quarta extensão concedida, com salvo-conduto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-100103.pdf
+
+## 585. RE nº 1.631.265 / RS (STF)
+- Decisão monocrática. Relator: Min. Nunes Marques. Segunda Turma. Publicado em 12/11/2026.
+- Crime / Tema: Roubo · Execução penal
+- Resumo: A hediondez superveniente ao fato não impede o indulto: o TRF4 deve reanalisar o pedido de indulto da multa sem esse óbice. Recurso provido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1631265.pdf
+
+## 586. ARE nº 1.628.737 / SP (STF)
+- Decisão monocrática. Relator: Min. Nunes Marques. Segunda Turma. Publicado em 12/11/2026.
+- Resumo: Agravo do MP em RE negado por falta de prequestionamento (Súmulas 282 e 356/STF); mantido o acórdão do STJ que restabeleceu a absolvição pelo júri.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1628737.pdf
+
+## 587. ARE nº 1.630.299 / PR (STF)
+- Decisão monocrática. Relator: Min. Nunes Marques. Segunda Turma. Publicado em 12/11/2026.
+- Crime / Tema: Peculato
+- Resumo: Agravo do MP em RE negado por falta de prequestionamento (Súmula 282/STF); mantido o acórdão do TJPR que cassou a sentença por se basear em interceptação e quebra de sigilo declaradas ilícitas em HC de corréu, com nova sentença sem essa prova.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1630299.pdf
+
+## 588. ARE nº 1.630.300 / RS (STF)
+- Decisão monocrática. Relator: Min. Nunes Marques. Segunda Turma. Publicado em 12/11/2026.
 - Crime / Tema: Execução penal
-- Resumo: Restituídos os bens e sem perda patrimonial da vítima, não há dano a reparar para o indulto do art. 2º, XV, do Decreto 11.846/2023, ainda que a recuperação tenha sido pela polícia. Agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3105882.pdf
-- Ementa oficial:
-  > EXECUÇÃO PENAL. AGRAVO REGIMENTAL NO AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. INDULTO. ART. 2º, XV, DO DECRETO N. 11.846/2023. INOCORRÊNCIA DE DANO A SER REPARADO. AGRAVO REGIMENTAL IMPROVIDO..
-  > I. Caso em exame
-  > 1. Trata-se de agravo regimental interposto pelo Ministério Público contra decisão monocrática que reconsiderou a decisão agravada para conhecer do agravo em recurso especial e negar provimento ao recurso especial no qual se pleiteia a cassação de indulto natalino fundamentado no art. 2º, XV, do Decreto n. 11.846/2023.
-  > II. Questão em discussão
-  > 2. A questão em discussão consiste em saber se a restituição dos bens subtraídos à vítima por diligência policial, sem prejuízo material, configura a hipótese de inocorrência de dano ressalvada pelo art. 2º, XV, do Decreto n. 11.846/2023, de modo a dispensar a reparação do dano para a concessão do indulto.
-  > III. Razões de decidir
-  > 3. O art. 2º, XV, do Decreto n. 11.846/2023 exige, para a concessão de indulto a condenado por crime contra o patrimônio cometido sem grave ameaça ou violência a pessoa, a reparação do dano até 25/12/2023. Trata-se de requisito objetivo, dispensado apenas nas hipóteses de inocorrência de dano ou de incapacidade econômica do condenado de repará-lo.
-  > 4. A reparação do dano pressupõe a existência de prejuízo a ser recomposto. Restituídos os bens subtraídos e ausente perda patrimonial da vítima, não há dano a reparar, situação abrangida pela ressalva da inocorrência de dano.
-  > 5. O decreto não especifica a causa da ausência de prejuízo nem exige que a restituição decorra de ato espontâneo do condenado. Exigi-la implicaria acrescentar restrição não prevista no ato presidencial, em indevida invasão da competência privativa do Presidente da República.
-  > IV. Dispositivo
-  > 6. Agravo regimental improvido.
-  > (AgRg no AgRg no AREsp n. 3.105.882/AP, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 3/11/2026, DJEN de 6/11/2026.)
+- Resumo: Recurso do MP contra a progressão em prisão domiciliar sem monitoramento eletrônico desprovido, por falta de prequestionamento e reexame de fatos (Súmulas 282 e 279/STF); mantido o acórdão do TJRS.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1630300.pdf
 
-## 582. AgRg no AREsp nº 3211511 / PE (STJ)
-- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 06/11/2026.
-- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
-- Resumo: A pronúncia não se apoia só em inquérito e testemunho indireto, nem em temor presumido da testemunha sem dado concreto (arts. 155 e 413 do CPP). Agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3211511.pdf
-- Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL. TRIBUNAL DO JÚRI. PRONÚNCIA. ELEMENTOS DO INQUÉRITO. ART. 155 DO CPP. INDÍCIOS DE AUTORIA (ART. 413 DO CPP). AGRAVO IMPROVIDO.
-  > I. Caso em exame
-  > 1. Agravo regimental interposto contra decisão monocrática que deu provimento a recurso especial defensivo e despronunciou o réu.
-  > II. Questão em discussão
-  > 2. Há duas questões em discussão: (i) saber se a pronúncia pode se fundamentar exclusivamente em elementos do inquérito e testemunho indireto, à luz do art. 155 do CPP; (ii) saber se a presunção de temor da testemunha, desacompanhada de dados concretos, supre a ausência de confirmação judicial do relato e autoriza a pronúncia, nos termos do art. 413 do CPP.
-  > III. Razões de decidir
-  > 3. Elementos oriundos do inquérito e testemunhos indiretos, ressalvadas as provas irrepetíveis, cautelares e antecipadas, não são aptos, por si sós, para embasar a pronúncia, sob pena de violação aos arts. 155 e 413 do CPP.
-  > 4. No caso concreto, o único indício de autoria é o depoimento extrajudicial de uma testemunha, não confirmado em juízo. Não se produziu nenhum outro dado probatório sequer sobre a autoria.
-  > 5. Inexistem dados concretos que sustentem a presunção de que a retratação em juízo decorreu de temor da testemunha.
-  > IV. Dispositivo
-  > 6. Resultado do Julgamento: Agravo regimental improvido.
-  > (AgRg no AREsp n. 3.211.511/PE, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 3/11/2026, DJEN de 6/11/2026.)
+## 589. HC nº 1142147 / RS (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 11/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: Na unificação de penas, a prestação pecuniária só deixa de ser mantida se for incompatível com o cumprimento simultâneo da pena de prisão, e é compatível até com o regime semiaberto; HC não conhecido, mas ordem concedida de ofício para afastar a reconversão.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1142147.pdf
 
-## 583. AgRg no AREsp nº 3137829 / RN (STJ)
-- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 06/11/2026.
-- Crime / Tema: Furto · Execução penal
-- Resumo: Violação do monitoramento não homologada como falta grave é falta média e não impede a progressão; o exame criminológico da Lei 14.843/2024 não alcança crime anterior à sua vigência (art. 112, § 1º, da LEP). Agravo do MP não provido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3137829.pdf
-- Ementa oficial:
-  > AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. EXECUÇÃO PENAL. PROGRESSÃO DE REGIME. REQUISITO SUBJETIVO. VIOLAÇÕES DO MONITORAMENTO ELETRÔNICO NÃO HOMOLOGADAS COMO FALTA GRAVE. FALTA MÉDIA. AUSÊNCIA DE ÓBICE À PROGRESSÃO. EXAME CRIMINOLÓGICO. LEI N. 14.843/2024. NATUREZA MATERIAL. IRRETROATIVIDADE DA LEI PENAL MAIS GRAVOSA. AGRAVO REGIMENTAL NÃO PROVIDO.
-  > 1. A progressão de regime pressupõe o preenchimento cumulativo do requisito objetivo, consistente no cumprimento de determinado percentual da pena, e do requisito subjetivo, consubstanciado na “boa conduta carcerária, comprovada pelo diretor do estabelecimento”, nos termos do art. 112, § 1º, da Lei de Execução Penal. Somente a falta grave, por força da lei, interrompe o curso do requisito objetivo e evidencia, por si só, a ausência do requisito subjetivo, ao passo que a falta média sujeita o apenado exclusivamente às sanções previstas no art. 49, parágrafo único, da Lei de Execução Penal, entre as quais não figura a obstrução à progressão.
-  > 2. A violação do monitoramento eletrônico pode, em tese, configurar falta grave e obstar a progressão de regime, mas somente quando assim for formalmente homologada pelo juízo da execução penal. Ausente a homologação, as violações ostentam, no máximo, a natureza de faltas médias, com as consequências que a lei expressamente lhes reserva, entre as quais não figura o impedimento à progressão.
-  > 3.A jurisprudência consolidada desta Corte Superior reconhece que a Lei n. 14.843/2024, ao alterar o § 1º do art. 112 da Lei de Execução Penal, tem natureza material, na medida em que estabelece nova exigência para a obtenção do direito à progressão de regime. O exame criminológico não se limita a aspectos meramente probatórios, mas constitui requisito substancial que condiciona o próprio exercício do direito ao benefício executório.
-  > 4. Firmada a natureza material da norma, impõe-se a aplicação do princípio constitucional da irretroatividade da lei penal prejudicial, consagrado no art. 5º, XL, da Constituição Federal. Por constituir novatio legis in pejus, a Lei n. 14.843/2024 não pode retroagir para alcançar crimes praticados antes de sua vigência, sob pena de violação da garantia fundamental da irretroatividade da lei penal mais severa.
-  > 5. No caso concreto, as treze violações do monitoramento eletrônico praticadas pelo agravado foram qualificadas pelas instâncias de origem como faltas médias, sem homologação de falta grave no curso da execução, circunstância não impugnada pelo recurso especial. O crime pelo qual o agravado cumpre pena, furto qualificado pelo repouso noturno, previsto no art. 155, § 1º, do Código Penal, foi praticado em 20/1/2024, data anterior à publicação da Lei n. 14.843/2024, ocorrida em 11/4/2024.
-  > 6. Diante da ausência de falta grave homologada, a conclusão dos órgãos julgadores de origem de que o apenado preenchia o requisito subjetivo para a progressão de regime não configura violação do art. 112, § 1º, da Lei de Execução Penal. A incidência da nova exigência do exame criminológico à progressão de regime do agravado importaria, portanto, em retroatividade de lei penal mais severa, o que a Constituição Federal veda.
-  > 7. Agravo regimental não provido.
-  > (AgRg no AREsp n. 3.137.829/RN, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 20/10/2026, DJEN de 6/11/2026.)
-
-## 584. AREsp nº 3342895 / SP (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 06/11/2026.
-- Crime / Tema: Roubo · Reconhecimento de pessoa
-- Resumo: Retirado o reconhecimento fotográfico fora do art. 226 do CPP, sem prova autônoma de autoria, não resta base para a condenação (Tema 1.258/STJ). Réu absolvido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3342895.pdf
-
-## 585. AgRg no AREsp nº 3269997 / GO (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 06/11/2026.
-- Crime / Tema: Estupro de vulnerável · Prescrição
-- Resumo: Citação por edital sem esgotar as diligências (mandado dirigido a outra comarca, não ao endereço dos autos) é inválida; cai a suspensão do art. 366 do CPP e a prescrição corre desde o recebimento da denúncia. Punibilidade extinta.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3269997.pdf
-
-## 586. HC nº 279.244 / PR (STF)
-- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 06/11/2026.
-- Crime / Tema: Contrabando e descaminho
-- Resumo: Para multirreincidente condenado a pena baixíssima, inferior a quatro anos, o regime fechado é excessivo no caso concreto. Fixado o semiaberto, sem prejuízo de agravamento na unificação de penas.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-279244.pdf
-
-## 587. HC nº 1129246 / MS (STJ)
-- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 05/11/2026.
-- Crime / Tema: Organização criminosa · Dosimetria
-- Resumo: A função de batedor, já usada para demonstrar a integração à organização criminosa, não sustenta a culpabilidade negativa sem circunstância concreta e individualizada. HC não conhecido; ordem de ofício: pena de 3 anos, 7 meses e 15 dias e 53 dias-multa; mantidos a condenação e o semiaberto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1129246.pdf
-
-## 588. REsp nº 2257858 / GO (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 05/11/2026.
-- Crime / Tema: Estupro de vulnerável · Revisão criminal
-- Resumo: Na justificação criminal, o áudio atribuído à vítima pode ser apurado por perícia e oitiva de terceiros, sem exigir retratação; a vítima só é ouvida se consentir e só sobre o áudio. Recurso do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2257858.pdf
-- Ementa oficial:
-  > RECURSO ESPECIAL. DIREITO PROCESSUAL PENAL. ESTUPRO DE VULNERÁVEL. JUSTIFICAÇÃO CRIMINAL. VIOLAÇÃO DOS ARTS. 381, III E § 5º, DO CCPC; 3º E 621, PRODUÇÃO ANTECIPADA DE PROVA. ÁUDIO ATRIBUÍDO À VÍTIMA. PROVA DOCUMENTAL AUTÔNOMA. INSTRUÇÃO PROBATÓRIA LIMITADA. OITIVA DO RECEPTOR DO ÁUDIO. PERÍCIA TÉCNICA. REVITIMIZAÇÃO. CONSENTIMENTO DA VÍTIMA. CONTRADITÓRIO E AMPLA DEFESA.
-  > 1. A justificação criminal é instrumento vocacionado à produção antecipada de prova, processada sob o crivo do contraditório e da ampla defesa, quando necessária para embasar eventual revisão criminal.
-  > 2. A verificação de prova nova demanda instrução adequada para aferir autenticidade, integridade, contexto e potencialidade de influenciar o julgamento, sem exigir, como condição de prosseguimento, a retratação da vítima.
-  > 3. A proteção contra a revitimização impõe delimitar o conteúdo da oitiva da vítima e condicioná-la ao consentimento, admitindo perguntas estritas ao novo elemento apresentado, sem reabertura da discussão dos fatos delitivos.
-  > 4. A realização de perícia técnica e a oitiva de terceiros diretamente relacionados ao material probatório identificado são medidas idôneas para assegurar confiabilidade e completude da prova, evitando cerceamento de defesa.
-  > 5. A decisão recorrida reconheceu o áudio como prova documental autônoma e relevante e determinou instrução probatória limitada, com oitiva do receptor da mensagem, eventual perícia técnica e oitiva da vítima apenas se houver consentimento, com perguntas estritas sobre o áudio, afastando revitimização.
-  > 6. As razões do recurso especial pretendem condicionar toda a instrução à retratação da vítima e desqualificar o áudio por suposta falta de autenticidade e identificação do interlocutor, mas não infirmam os fundamentos do acórdão quanto à necessidade de instrução mínima para aferir a idoneidade do material sob contraditório.
-  > 7. Recurso especial improvido.
-  > (REsp n. 2.257.858/GO, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 29/10/2026, DJEN de 5/11/2026.)
-
-## 589. REsp nº 2259915 / RS (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 05/11/2026.
-- Crime / Tema: Ato infracional (ECA) · Prescrição
-- Resumo: Liberdade assistida com prazo certo prescreve pela medida fixada, com a redução legal, e não pelo limite de três anos (arts. 109, VI, e 115 do CP). Recurso provido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2259915.pdf
-- Ementa oficial:
-  > RECURSO ESPECIAL. PENAL E PROCESSUAL PENAL. ATO INFRACIONAL ANÁLOGO AO ART. 218-A DO CÓDIGO PENAL. MEDIDA SOCIOEDUCATIVA. PRESCRIÇÃO DA LIBERDADE ASSISTIDA FIXADA EM SEIS MESES. PRAZO PRESCRICIONAL DE UM ANO E SEIS MESES. VIOLAÇÃO DOS ARTS. 109, VI, E 115, AMBOS DO CP. DELIMITAÇÃO DA JURISPRUDÊNCIA QUANTO ÀS MEDIDAS SEM TERMO FINAL. PARECER MINISTERIAL CONVERGENTE COM A TESE ACOLHIDA.
-  > 1. O Superior Tribunal de Justiça adota, para medidas socioeducativas impostas sem termo final, o parâmetro do período máximo de três anos da internação para o cálculo da prescrição da pretensão socioeducativa.
-  > 2. Fixada a medida socioeducativa com termo final determinado, aplica-se o prazo prescricional correspondente ao máximo da reprimenda, com a redução prevista em lei, sendo indevida a utilização do parâmetro das medidas sem termo final.
-  > 3. No caso, a liberdade assistida foi estipulada por seis meses, impondo o reconhecimento da prescrição pelo transcurso de um ano e seis meses, em conformidade com o entendimento consolidado e com o parecer ministerial.
-  > 4. Recurso especial provido para reconhecer a prescrição da pretensão punitiva da liberdade assistida.
-  > (REsp n. 2.259.915/RS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 29/10/2026, DJEN de 5/11/2026.)
-
-## 590. REsp nº 2241472 / MG (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 05/11/2026.
-- Crime / Tema: Contravenções penais · Violência doméstica
-- Resumo: Nas contravenções, fixar o sursis acima do mínimo exige motivação concreta (art. 11 da LCP). Recurso provido para fixar um ano; condenação mantida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2241472.pdf
-- Ementa oficial:
-  > DIREITO PENAL E DIREITO PROCESSUAL PENAL. RECURSO ESPECIAL. CONTRAVENÇÃO PENAL DE VIAS DE FATO. SUSPENSÃO CONDICIONAL DA PENA. PRAZO DO SURSIS. NORMA ESPECIAL. AUSÊNCIA DE MOTIVAÇÃO IDÔNEA PARA FIXAÇÃO ACIMA DO MÍNIMO.
-  > 1. A suspensão condicional da pena nas contravenções penais observa regra específica quanto ao prazo, devendo a escolha dentro do intervalo legal ser motivada de forma idônea pelas circunstâncias do caso.
-  > 2. A elevação do período de prova acima do mínimo legal exige fundamentação concreta, baseada em elementos objetivos do caso, não bastando a afirmação genérica de compatibilidade com parâmetros legais.
-  > 3. No caso, a decisão fixou pena no mínimo e reconheceu circunstâncias favoráveis, mas estabeleceu a suspensão por dois anos sem justificar, de modo concreto, as razões para superar o prazo mínimo.
-  > 4. Recurso especial provido para fixar o sursis pelo prazo de 1 ano, em condições que serão oportunamente estabelecidas pelo juízo competente para execução.
-  > (REsp n. 2.241.472/MG, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 29/10/2026, DJEN de 5/11/2026.)
+## 590. AgRg no HC nº 1127688 / SP (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 11/11/2026.
+- Crime / Tema: Estupro de vulnerável · Revisão criminal · Testemunho indireto
+- Resumo: Retratação judicial da vítima, coerente com boletim de ocorrência da época, e falta de prova independente (os demais depoimentos só repetiam o relato dela) geram dúvida razoável. Condenado a 13 anos e 4 meses por estupro de vulnerável absolvido por HC de ofício.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1127688.pdf

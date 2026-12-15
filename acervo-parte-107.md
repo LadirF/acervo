@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 107 de 111 (decisões 1061 a 1070)
+# Acervo de Jurisprudência — Cury Advogados — parte 107 de 114 (decisões 1061 a 1070)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 990 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1024 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,105 +8,106 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 1061. Súmula nº 341 (STJ)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 27/06/2007. Publicado em 13/08/2007.
+## 1061. Súmula nº 542 (STJ)
+- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
+- Súmula aprovada pela Terceira Seção em 26/08/2015. Publicado em 31/08/2015.
+- Crime / Tema: Violência doméstica
+- Resumo: Lesão corporal em violência doméstica contra a mulher: ação penal pública incondicionada.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-542.pdf
+- Ementa oficial:
+  > A ação penal relativa ao crime de lesão corporal resultante de violência doméstica contra a mulher é pública incondicionada.
+  > (Súmula n. 542, Terceira Seção, julgado em 26/8/2015, DJe de 31/8/2015.)
+
+## 1062. Súmula nº 534 (STJ)
+- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
+- Súmula aprovada pela Terceira Seção em 10/06/2015. Publicado em 15/06/2015.
 - Crime / Tema: Execução penal
-- Resumo: Frequência a curso de ensino formal dá remição de pena no regime fechado ou semiaberto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-341.pdf
+- Resumo: Falta grave interrompe o prazo para progressão de regime, que recomeça da infração.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-534.pdf
 - Ementa oficial:
-  > A freqüência a curso de ensino formal é causa de remição de parte do tempo de execução de pena sob regime fechado ou semi-aberto.
-  > (Súmula n. 341, Terceira Seção, julgado em 27/6/2007, DJ de 13/8/2007.)
+  > A prática de falta grave interrompe a contagem do prazo para a progressão de regime de cumprimento de pena, o qual se reinicia a partir do cometimento dessa infração.
+  > (Súmula n. 534, Terceira Seção, julgado em 10/6/2015, DJe de 15/6/2015.)
 
-## 1062. Súmula nº 342 (STJ)
+## 1063. Súmula nº 535 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 27/06/2007. Publicado em 13/08/2007.
-- Crime / Tema: Ato infracional (ECA)
-- Resumo: No procedimento socioeducativo, é nula a desistência de outras provas diante da confissão do adolescente.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-342.pdf
+- Súmula aprovada pela Terceira Seção em 10/06/2015. Publicado em 15/06/2015.
+- Crime / Tema: Execução penal
+- Resumo: Falta grave não interrompe o prazo para comutação de pena ou indulto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-535.pdf
 - Ementa oficial:
-  > No procedimento para aplicação de medida sócio-educativa, é nula a desistência de outras provas em face da confissão do adolescente.
-  > (Súmula n. 342, Terceira Seção, julgado em 27/6/2007, DJ de 13/8/2007.)
+  > A prática de falta grave não interrompe o prazo para fim de comutação de pena ou indulto.
+  > (Súmula n. 535, Terceira Seção, julgado em 10/6/2015, DJe de 15/6/2015.)
 
-## 1063. Súmula nº 337 (STJ)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 09/05/2007. Publicado em 16/05/2007.
-- Crime / Tema: Suspensão condicional do processo
-- Resumo: Cabe sursis processual na desclassificação do crime e na procedência parcial da acusação.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-337.pdf
-- Ementa oficial:
-  > É cabível a suspensão condicional do processo na desclassificação do crime e na procedência parcial da pretensão punitiva.
-  > (Súmula n. 337, Terceira Seção, julgado em 9/5/2007, DJ de 16/5/2007.)
-
-## 1064. Súmula nº 338 (STJ)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 09/05/2007. Publicado em 16/05/2007.
-- Crime / Tema: Ato infracional (ECA) · Prescrição
-- Resumo: A prescrição penal se aplica às medidas socioeducativas.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-338.pdf
-- Ementa oficial:
-  > A prescrição penal é aplicável nas medidas sócio-educativas.
-  > (Súmula n. 338, Terceira Seção, julgado em 9/5/2007, DJ de 16/5/2007.)
-
-## 1065. Inq nº 1.674 / PA (STF)
-- Decisão colegiada. Relator: Min. Ilmar Galvão; redator do acórdão: Min. Sepúlveda Pertence. Plenário. Publicado em 01/08/2003.
-- Crime / Tema: Crimes contra a honra · Imunidade do advogado
-- Resumo: Pelo art. 7º, § 2º, do Estatuto da OAB, a imunidade profissional do advogado cobre injúria e difamação dirigidas ao juiz, desde que pertinentes à causa. Isso superou a jurisprudência do art. 142 do CP; a suspensão cautelar no STF só atingiu o desacato. A imunidade alcança a manifestação à imprensa do Advogado-Geral da União sobre despacho em causa contra a União. Queixa-crime extinta, por maioria.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-inq-1674.pdf
-- Ementa oficial:
-  > Crime contra a honra: imunidade profissional do advogado: compreensão da ofensa a Juiz, desde que tenha alguma pertinência à causa.
-  > 1. O artigo 7º, §2º, da L. 8.906/94(Estatuto da Advocacia e da OAB) superou a jurisprudência formada sob o art. 142, C. Penal, que excluía do âmbito da imunidade profissional do advogado a injúria ou a difamação do juiz da causa.
-  > 2. Sob a lei nova, a imunidade do advogado se estende à eventual ofensa irrogada ao juiz, desde que pertinente à causa que defende.
-  > 3. O STF só deferiu a suspensão cautelar, no referido art. 7º §2º, EAOAB, da extensão da imunidade à hipótese de desacato: nem um só voto entendeu plausível a argüição de inconstitucionalidade quanto à injúria ou à difamação.
-  > 4. A imunidade profissional cobre, assim, manifestação pela imprensa do Advogado Geral da União, que teria utilizado expressão depreciativa a despacho judicial em causa contra ela movida.
-  > (STF, Inq n. 1.674/PA, relator Ministro Ilmar Galvão, redator do acórdão Ministro Sepúlveda Pertence, Tribunal Pleno, julgado em 6/9/2001, DJ de 1/8/2003.)
-
-## 1066. Súmula nº 273 (STJ)
+## 1064. Súmula nº 536 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 11/09/2002. Publicado em 19/09/2002.
-- Crime / Tema: Nulidade processual
-- Resumo: Intimada a defesa da expedição da precatória, não é preciso intimá-la da data da audiência no juízo deprecado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-273.pdf
+- Súmula aprovada pela Terceira Seção em 10/06/2015. Publicado em 15/06/2015.
+- Crime / Tema: Violência doméstica · Suspensão condicional do processo
+- Resumo: Sursis processual e transação penal não se aplicam aos delitos da Lei Maria da Penha.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-536.pdf
 - Ementa oficial:
-  > Intimada a defesa da expedição da carta precatória, torna-se desnecessária intimação da data da audiência no juízo deprecado.
-  > (Súmula n. 273, Terceira Seção, julgado em 11/9/2002, DJ de 19/9/2002.)
+  > A suspensão condicional do processo e a transação penal não se aplicam na hipótese de delitos sujeitos ao rito da Lei Maria da Penha.
+  > (Súmula n. 536, Terceira Seção, julgado em 10/6/2015, DJe de 15/6/2015.)
 
-## 1067. Súmula nº 265 (STJ)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 22/05/2002. Publicado em 29/05/2002.
-- Crime / Tema: Ato infracional (ECA)
-- Resumo: Regressão de medida socioeducativa exige a oitiva prévia do adolescente.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-265.pdf
-- Ementa oficial:
-  > É necessária a oitiva do menor infrator antes de decretar-se a regressão da medida sócio-educativa.
-  > (Súmula n. 265, Terceira Seção, julgado em 22/5/2002, DJ de 29/5/2002.)
-
-## 1068. Súmula nº 269 (STJ)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 22/05/2002. Publicado em 29/05/2002.
-- Crime / Tema: Dosimetria
-- Resumo: Reincidente com pena de até 4 anos e circunstâncias judiciais favoráveis pode começar no semiaberto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-269.pdf
-- Ementa oficial:
-  > É admissível a adoção do regime prisional semi-aberto aos reincidentes condenados a pena igual ou inferior a quatro anos se favoráveis as circunstâncias judiciais.
-  > (Súmula n. 269, Terceira Seção, julgado em 22/5/2002, DJ de 29/5/2002.)
-
-## 1069. Súmula nº 243 (STJ)
+## 1065. Súmula nº 526 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Corte Especial em 11/12/2000. Publicado em 05/02/2001.
-- Crime / Tema: Suspensão condicional do processo · Continuidade delitiva
-- Resumo: Sursis processual não cabe em concurso material, formal ou continuidade se a pena mínima, somada ou aumentada, passar de 1 ano.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-243.pdf
+- Súmula aprovada pela Terceira Seção em 13/05/2015. Publicado em 18/05/2015.
+- Crime / Tema: Execução penal
+- Resumo: Falta grave por crime doloso na execução dispensa o trânsito em julgado da condenação por esse crime.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-526.pdf
 - Ementa oficial:
-  > O benefício da suspensão do processo não é aplicável em relação às infrações penais cometidas em concurso material, concurso formal ou continuidade delitiva, quando a pena mínima cominada, seja pelo somatório, seja pela incidência da majorante, ultrapassar o limite de um (01) ano.
-  > (Súmula n. 243, Corte Especial, julgado em 11/12/2000, DJ de 5/2/2001.)
+  > O reconhecimento de falta grave decorrente do cometimento de fato definido como crime doloso no cumprimento da pena prescinde do trânsito em julgado de sentença penal condenatória no processo penal instaurado para apuração do fato.
+  > (Súmula n. 526, Terceira Seção, julgado em 13/5/2015, DJe de 18/5/2015.)
 
-## 1070. Súmula nº 241 (STJ)
+## 1066. Súmula nº 527 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 23/08/2000. Publicado em 15/09/2000.
-- Crime / Tema: Dosimetria
-- Resumo: A reincidência não pode ser agravante e, ao mesmo tempo, circunstância judicial (bis in idem).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-241.pdf
+- Súmula aprovada pela Terceira Seção em 13/05/2015. Publicado em 18/05/2015.
+- Crime / Tema: Execução penal
+- Resumo: Medida de segurança não pode durar mais que o máximo da pena abstrata do delito.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-527.pdf
 - Ementa oficial:
-  > A reincidência penal não pode ser considerada como circunstância agravante e, simultaneamente, como circunstância judicial.
-  > (Súmula n. 241, Terceira Seção, julgado em 23/8/2000, DJ de 15/9/2000.)
+  > O tempo de duração da medida de segurança não deve ultrapassar o limite máximo da pena abstratamente cominada ao delito praticado.
+  > (Súmula n. 527, Terceira Seção, julgado em 13/5/2015, DJe de 18/5/2015.)
+
+## 1067. Súmula Vinculante nº 45 (STF)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula vinculante aprovada pelo Plenário em 08/04/2015. Publicado em 17/04/2015.
+- Crime / Tema: Tribunal do Júri · Competência
+- Resumo: A competência do Júri prevalece sobre foro por prerrogativa previsto só na Constituição estadual.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sv-45.pdf
+- Ementa oficial:
+  > A competência constitucional do Tribunal do Júri prevalece sobre o foro por prerrogativa de função estabelecido exclusivamente pela Constituição Estadual.
+  > (STF, Súmula Vinculante n. 45, Tribunal Pleno, aprovada em 8/4/2015, DJe de 17/4/2015.)
+
+## 1068. Súmula nº 520 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 25/03/2015. Publicado em 06/04/2015.
+- Crime / Tema: Execução penal
+- Resumo: Saída temporária é ato jurisdicional; não pode ser delegada ao diretor do presídio.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-520.pdf
+- Ementa oficial:
+  > O benefício de saída temporária no âmbito da execução penal é ato jurisdicional insuscetível de delegação à autoridade administrativa do estabelecimento prisional.
+  > (Súmula n. 520, Terceira Seção, julgado em 25/3/2015, DJe de 6/4/2015.)
+
+## 1069. Súmula nº 522 (STJ)
+- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
+- Súmula aprovada pela Terceira Seção em 25/03/2015. Publicado em 06/04/2015.
+- Crime / Tema: Crimes de falso
+- Resumo: Atribuir-se falsa identidade perante a polícia é crime, mesmo em alegada autodefesa.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-522.pdf
+- Ementa oficial:
+  > A conduta de atribuir-se falsa identidade perante autoridade policial é típica, ainda que em situação de alegada autodefesa.
+  > (Súmula n. 522, Terceira Seção, julgado em 25/3/2015, DJe de 6/4/2015.)
+
+## 1070. REsp nº 1388440 / ES (STJ)
+- Decisão colegiada. Relator: Min. Nefi Cordeiro. Sexta Turma. Publicado em 17/03/2015.
+- Crime / Tema: Crimes contra a saúde pública e as relações de consumo · Prescrição
+- Resumo: Mutatio libelli: se a denúncia imputa dolo, condenar por culpa exige aditamento do MP (art. 384 do CPP), mesmo com pena menor. Sentença anulada e prescrição reconhecida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-1388440.pdf
+- Ementa oficial:
+  > RECURSO ESPECIAL. CRIME CONTRA AS RELAÇÕES DE CONSUMO. EXPOR À VENDA MERCADORIAS IMPRÓPRIAS AO CONSUMO. VIOLAÇÃO AO ART. 619 DO CPP. NEGATIVA DE PRESTAÇÃO JURISDICIONAL. INEXISTÊNCIA. FUNDAMENTAÇÃO SUFICIENTE AO DESLINDE DA CONTROVÉRSIA. SENTENÇA. DESCLASSIFICAÇÃO DA CONDUTA DOLOSA PARA CULPOSA. INOBSERVÂNCIA DO ART. 384, CAPUT, DO CPP. MUTATIO LIBELLI. VIOLAÇÃO AO PRINCÍPIO DA CORRELAÇÃO ENTRE A ACUSAÇÃO E A SENTENÇA. ANULAÇÃO DA SENTENÇA. SUPERVENIÊNCIA DA PRESCRIÇÃO DA PRETENSÃO PUNITIVA. EXTINÇÃO DA PUNIBILIDADE.
+  > 1. Não importa negativa de prestação jurisdicional o acórdão que adota fundamentação contrária aos interesses da parte, mas suficiente ao deslinde da controvérsia.
+  > 2. O fato imputado aos réus na inicial acusatória, em especial a forma de cometimento do delito, da qual se infere o elemento subjetivo, deve guardar correspondência com aquele reconhecido na sentença, a teor do princípio da correlação entre a acusação e a sentença.
+  > 3. Encerrada a instrução criminal, concluindo-se que as condutas dos recorrentes subsumem-se à modalidade culposa do tipo penal e ausente a descrição de circunstância elementar, atinente ao elemento subjetivo do injusto na denúncia, imperativa a observância da regra inserta no art. 384, caput, do CPP, ainda que a nova modalidade de delito comine pena inferior, baixando-se os autos ao Ministério Público para aditar a inicial, sob pena violação ao princípio da ampla defesa e contraditório.
+  > 4. Transcorrido o prazo prescricional de 4 anos (art. 109, V, c/c 110, § 1º, do CP), desde o recebimento da denúncia até a presente data, considerando-se a inexistência de outro marco interruptivo em face da anulação da sentença condenatória, verifica-se a prescrição da pretensão punitiva do Estado.
+  > 5. Recurso parcialmente provido para anular a sentença condenatória e julgar extinta a punibilidade dos recorrentes.
+  > (REsp n. 1.388.440/ES, relator Ministro Nefi Cordeiro, Sexta Turma, julgado em 5/3/2015, DJe de 17/3/2015.)

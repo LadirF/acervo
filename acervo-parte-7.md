@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 7 de 111 (decisões 61 a 70)
+# Acervo de Jurisprudência — Cury Advogados — parte 7 de 114 (decisões 61 a 70)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 990 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1024 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,169 +8,133 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 61. AREsp nº 3361660 / MT (STJ)
-- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
-- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Revisão criminal
-- Resumo: O Tema 1.139/STJ (ações em curso não afastam o tráfico privilegiado) é o entendimento pacífico e relevante que, excepcionalmente, autoriza a revisão criminal, e o trânsito em julgado não impede sua aplicação; agravo não conhecido, HC de ofício: redutor de 2/3, regime aberto e penas restritivas.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3361660.pdf
+## 61. EDcl no RE no AREsp nº 3139541 / DF (STJ)
+- Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 10/12/2026.
+- Crime / Tema: Crimes contra a Administração Pública · ANPP
+- Resumo: Em processo sem trânsito em julgado, a falta de manifestação individualizada do MP sobre o ANPP é ilegalidade corrigível de ofício (art. 647-A do CPP), mesmo quando o tema chega como inovação em embargos. HC de ofício para o MPF se manifestar sobre o acordo.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3139541.pdf
 - Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. CONDENAÇÃO DEFINITIVA POR TRÁFICO DE DROGAS. APREENSÃO DE 9 PORÇÕES DE PASTA-BASE DE COCAÍNA. IMPROCEDÊNCIA DA REVISÃO CRIMINAL. ÓBICE DA SÚMULA N. 7/STJ ATACADO DE FORMA GENÉRICA. RAZÕES APOIADAS EM MOLDURA FÁTICA DIVERSA DAQUELA FIXADA NA ORIGEM. MINORANTE DO TRÁFICO PRIVILEGIADO NEGADA APENAS POR AÇÕES PENAIS EM CURSO. ILEGALIDADE FLAGRANTE. TESE VINCULANTE DO TEMA N. 1.139/STJ. COISA JULGADA QUE NÃO IMPEDE SUA APLICAÇÃO. PEQUENA QUANTIDADE DE DROGA. FRAÇÃO DE 2/3. REGIME ABERTO E SUBSTITUIÇÃO POR RESTRITIVAS DE DIREITOS. NÃO CONHECIMENTO. ORDEM CONCEDIDA DE OFÍCIO.
-  > I. Caso em exame
-  > 1. Agravo em recurso especial interposto pelo réu contra decisão que inadmitiu o recurso especial pela incidência da Súmula n. 7/STJ. O recurso especial impugna acórdão que julgou improcedente revisão criminal ajuizada contra condenação definitiva por tráfico de drogas, à pena de 5 (cinco) anos de reclusão, em regime inicial semiaberto, e 500 (quinhentos) dias-multa, pela apreensão de 9 (nove) porções de pasta-base de cocaína, com massa líquida de 19,5951g, em que a minorante do art. 33, § 4º, da Lei n. 11.343/2006 foi negada porque o réu respondia a outras ações penais.
-  > II. Questão em discussão
-  > 2. Há duas questões em discussão: (i) saber se o agravo impugnou de forma específica o óbice da Súmula n. 7/STJ; e (ii) saber se há ilegalidade flagrante, apta à concessão da ordem de ofício, no afastamento do tráfico privilegiado com fundamento apenas em ações penais em curso, mantido na revisão criminal sob o argumento de que o Tema n. 1.139/STJ não alcançaria a condenação transitada em julgado.
-  > III. Razões de decidir
-  > 3. Não se conhece do agravo que deixa de impugnar, de forma específica, todos os fundamentos da decisão de inadmissão (art. 932, III, do CPC; art. 253, parágrafo único, I, do RISTJ; Súmula n. 182/STJ).
-  > 4. O agravo limitou-se a afirmar que se buscaria a revaloração jurídica de fatos incontroversos e partiu de moldura fática diversa daquela fixada na origem, ao atribuir o afastamento do redutor à apreensão de 500g de cocaína e de balança de precisão, quando a sentença o negou apenas em razão de ações penais em curso.
-  > 5. É vedada a utilização de inquéritos e de ações penais em curso para impedir a aplicação do art. 33, § 4º, da Lei n. 11.343/2006 (Tema n. 1.139/STJ). A tese repetitiva constitui o entendimento pacífico e relevante que, excepcionalmente, autoriza a revisão criminal fundada em mudança de jurisprudência, e o trânsito em julgado da condenação não impede sua aplicação.
-  > 6. Ao réu primário, sem antecedentes e com todas as circunstâncias judiciais favoráveis, flagrado com pequena quantidade de droga, aplica-se a fração máxima de 2/3, com fixação do regime inicial aberto e substituição da pena privativa de liberdade por restritivas de direitos (art. 33, § 2º, alínea "c", e art. 44 do CP; Súmula Vinculante n. 59/STF).
-  > IV. Dispositivo
-  > 7. Agravo em recurso especial não conhecido. Ordem concedida de ofício para redimensionar a pena para 1 (um) ano e 8 (oito) meses de reclusão, em regime inicial aberto, e 166 (cento e sessenta e seis) dias-multa, substituída por duas restritivas de direitos.
-  > (AREsp n. 3.361.660/MT, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
+  > DIREITO PENAL E PROCESSUAL PENAL. EMBARGOS DE DECLARAÇÃO NO AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. ALEGAÇÃO DE OMISSÃO. MATÉRIAS DECIDIDAS COM BASE NA SÚMULA 7/STJ. INEXISTÊNCIA DE VÍCIOS. INOVAÇÃO RECURSAL QUANTO AO ANPP. ILEGALIDADE VERIFICADA DE OFÍCIO. EMBARGOS REJEITADOS. ORDEM DE HABEAS CORPUS CONCEDIDA DE OFÍCIO.
+  > I. CASO EM EXAME
+  > 1. Embargos de declaração opostos contra acórdão da Quinta Turma que desproveu agravo regimental, mantendo decisão que negara provimento ao recurso especial. O embargante aponta omissão quanto à continuidade delitiva, às consequências do crime e ao cálculo da pena-base e pede, ainda, a análise do acordo de não persecução penal (ANPP) e, subsidiariamente, a concessão de habeas corpus de ofício.
+  > II. QUESTÃO EM DISCUSSÃO
+  > 2. As questões em discussão consistem em saber se o acórdão embargado incorreu em omissão, contradição ou obscuridade quanto à continuidade delitiva, às consequências do crime e ao cálculo da pena-base, e se é cabível, em embargos de declaração ou de ofício, determinar a manifestação do Ministério Público Federal sobre o acordo de não persecução penal.
+  > III. RAZÕES DE DECIDIR
+  > 3. O acórdão embargado apreciou de modo suficiente e congruente as matérias devolvidas no agravo regimental, assentando a preclusão da alegação de inépcia da denúncia, a impossibilidade de reexame fático-probatório (Súmula 7/STJ), a idoneidade da fundamentação relativa às consequências do crime e a legalidade do reconhecimento da continuidade delitiva por emendatio libelli.
+  > 4. As alegações de que o pagamento em dois cheques configuraria conduta única, de que as consequências do crime seriam inerentes ao tipo e de que o acréscimo de 1 ano e 6 meses destoaria do critério de 1/8 foram afastadas pela decisão agravada com base na Súmula 7/STJ, e a sentença anunciou patamar apenas aproximado a 1/8, de modo que não há omissão, contradição ou obscuridade (CPP, art. 619).
+  > 5. A matéria referente ao acordo de não persecução penal constitui inovação recursal, insuscetível de conhecimento nos embargos de declaração; todavia, verificada a ausência de manifestação ministerial individualizada em processo ainda pendente de trânsito em julgado, impõe-se a atuação jurisdicional de ofício, conforme o HC 185.913/DF, o Tema 1.098/STJ e o art. 647-A do CPP.
+  > 6. Considerada a pena mínima abstrata do art. 1º, I, do Decreto-Lei 201/1967, acrescida da fração mínima de 1/6 relativa à continuidade delitiva, o requisito objetivo do ANPP é atendido, devendo ser oportunizada manifestação motivada do Ministério Público Federal.
+  > IV. DISPOSITIVO
+  > 7. Embargos de declaração rejeitados. Ordem de habeas corpus concedida de ofício.
+  > (EDcl no RE no AREsp n. 3.139.541/DF, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 1/12/2026, DJEN de 10/12/2026.)
 
-## 62. AgRg no AREsp nº 3348759 / RS (STJ)
-- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
+## 62. AgRg no AREsp nº 3278390 / SP (STJ)
+- Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 10/12/2026.
 - Crime / Tema: Execução penal
-- Resumo: Não há previsão legal para impor ao apenado o custeio da monitoração eletrônica (art. 39, VIII, da LEP); obrigação afastada.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3348759.pdf
+- Resumo: A aprovação no ENEM PPL dá direito à remição por estudo (art. 126 da LEP; Resolução CNJ 391/2021), mesmo para quem já tinha concluído o ensino médio. Mantidos 100 dias remidos.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3278390.pdf
 - Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. EXECUÇÃO PENAL. PENAS RESTRITIVAS DE DIREITOS CONVERTIDAS EM PRIVATIVA DE LIBERDADE. REGIME ABERTO COM MONITORAÇÃO ELETRÔNICA. CUSTEIO DA TORNOZELEIRA IMPOSTO AO APENADO. ÓBICE DA SÚMULA N. 284/STF AFASTADO. RAZÕES QUE EXPLICITAM A CONTRARIEDADE APONTADA AO ART. 39, VIII, DA LEP. REPASSE DO CUSTO DO MONITORAMENTO AO CONDENADO. AUSÊNCIA DE PREVISÃO LEGAL. DISPOSITIVO RESTRITO À INDENIZAÇÃO DAS DESPESAS DE MANUTENÇÃO DO PRESO. PROVIMENTO.
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL. EXECUÇÃO PENAL. REMIÇÃO DA PENA POR ESTUDO POR CONTA PRÓPRIA. APROVAÇÃO NO ENEM PPL. ESCOLARIDADE PRÉVIA. POSSIBILIDADE. AGRAVO DESPROVIDO.
   > I. Caso em exame
-  > 1. Agravo regimental interposto contra decisão da Presidência do Superior Tribunal de Justiça que não conheceu do agravo em recurso especial pela Súmula n. 284/STF, ao fundamento de que o recurso especial não indicou o dispositivo de lei federal tido por violado.
-  > 2. O juízo da execução converteu as penas restritivas de direitos em privativa de liberdade, com saldo de 1 (um) ano, 9 (nove) meses e 2 (dois) dias a cumprir em regime aberto, na modalidade domiciliar e sob monitoração eletrônica. Impôs ao apenado, ainda, o custeio mensal da tornozeleira, de R$ 259,00. O Tribunal Regional Federal da 4ª Região manteve a obrigação com fundamento no art. 39, VIII, da Lei de Execução Penal e no art. 12 do Provimento n. 46/2016 da Corregedoria Regional.
+  > 1. O recurso. Agravo regimental interposto contra decisão que conheceu do agravo em recurso especial, deu provimento ao recurso especial e reconheceu em favor do recorrente 100 (cem) dias de remição pela aprovação no ENEM PPL 2023.
+  > 2. Fato relevante. Tribunal de origem manteve indeferimento do pedido de remição por aprovação no ENEM, por entender que a conclusão do ensino médio anterior à execução e a natureza seletiva do exame (sem certificação desde 2017) afastariam a necessidade de avanço formativo exigido pelo art. 126 da Lei de Execução Penal. Comprovada aprovação do recorrente em todas as cinco áreas de conhecimento do ENEM PPL 2023, inclusive redação.
+  > 3. As razões do agravante. Sustentação de: (i) inviabilidade de remição por aprovação no ENEM com ensino médio previamente concluído; (ii) afronta a dispositivos constitucionais (legalidade, isonomia, colegialidade, reserva de plenário e competência privativa da União); (iii) criação jurisprudencial indevida de hipótese de remição e risco de bis in idem; (iv) dissenso com suposta orientação do Supremo Tribunal Federal; (v) ausência de avanço educacional objetivo.
   > II. Questão em discussão
-  > 3. A questão em discussão consiste em saber (i) se o recurso especial indicou o dispositivo de lei federal tido por violado e (ii) se é possível impor ao condenado o custeio do equipamento de monitoração eletrônica.
+  > 4. Há duas questões em discussão: (i) saber se o equívoco ou a ausência de indicação da alínea do permissivo constitucional impede o conhecimento do recurso especial, quando as razões recursais evidenciam violação a lei federal (art. 105, III, a, da CF); e (ii) saber se a aprovação no ENEM por pessoa privada de liberdade que já concluiu o ensino médio pode ensejar remição da pena por estudo por conta própria, nos termos do art. 126 da Lei de Execução Penal e da Resolução CNJ n. 391/2021, inclusive quanto à quantificação do tempo a remir.
   > III. Razões de decidir
-  > 4. O recurso especial reproduziu o fundamento do acórdão recorrido, transcreveu o art. 39, VIII, da LEP e expôs por que o dispositivo não autorizaria a cobrança. A controvérsia é compreensível, o que afasta a Súmula n. 284/STF.
-  > 5. O agravo em recurso especial impugnou a Súmula n. 83/STJ. Apontou julgados desta Corte Superior que vedam o repasse do custo do monitoramento ao réu ou ao apenado, questão diversa daquela tratada nos precedentes da decisão de inadmissão, relativos à compatibilidade da tornozeleira com o regime aberto.
-  > 6. O art. 39, VIII, da LEP prevê a indenização ao Estado, quando possível, das despesas de manutenção do condenado, mediante desconto proporcional da remuneração do trabalho. A norma não autoriza a cobrança de valor mensal fixo pelo equipamento de monitoração, e nenhuma lei atribui esse encargo ao apenado. Provimento de Corregedoria não supre a ausência de previsão legal.
-  > 7. A alegada ofensa a dispositivos constitucionais não comporta exame em recurso especial.
-  > IV. Dispositivo
-  > 8. Agravo regimental provido para conhecer do agravo e dar provimento ao recurso especial.
-  > (AgRg no AREsp n. 3.348.759/RS, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
+  > 5. O agravo regimental é conhecido, por tempestivo e com impugnação específica aos fundamentos da decisão agravada.
+  > 6. O equívoco na indicação da alínea do permissivo constitucional não obsta o conhecimento do recurso especial quando, das razões recursais, se infere inequivocamente a hipótese do art. 105, III, a, da Constituição, conforme inteligência do art. 1.029, II, do CPC e orientação da Corte Especial; incidência excepcional da Súmula 284 do STF.
+  > 7. O art. 126 da Lei de Execução Penal admite remição da pena por estudo e comporta interpretação extensiva e analógica in bonam partem, alinhada à finalidade ressocializadora, abrangendo estudo por conta própria objetivamente demonstrável.
+  > 8. A Resolução CNJ n. 391/2021 contempla a remição por estudo por conta própria mediante aprovação em exames nacionais, entre eles o ENEM, estabelecendo base objetiva para o cômputo das horas de estudo com remissão ao critério do art. 126, § 1º, I, da LEP.
+  > 9. A Terceira Seção firmou orientação de que a aprovação no ENEM evidencia estudo por conta própria e pode ensejar remição, ainda que o apenado já tenha concluído o ensino médio anteriormente, não havendo restrição legal que impeça o benefício; a conclusão pretérita de etapa repercute apenas no afastamento do acréscimo do § 5º do art. 126 da LEP.
+  > 10. No caso, comprovada a aprovação em todas as áreas do ENEM PPL 2023, impõe-se a manutenção da decisão agravada que, aplicando a Súmula 568 do STJ e os parâmetros legais e regulamentares, reconheceu 20 dias de remição por área aprovada, totalizando 100 dias de remição da pena.
+  > IV. Dispositivo e tese
+  > 11. Resultado do Julgamento: Agravo regimental desprovido, mantida a decisão que conheceu do agravo em recurso especial, deu provimento ao recurso especial e concedeu 100 dias de remição pela aprovação no ENEM PPL 2023.
+  > Tese de julgamento:
+  > 1. O equívoco na indicação da alínea do permissivo constitucional não impede o conhecimento do recurso especial quando as razões recursais demonstram inequivocamente a hipótese do art. 105, III, a, da Constituição.
+  > 2. A aprovação no ENEM por pessoa privada de liberdade evidencia estudo por conta própria e enseja remição da pena, nos termos do art. 126 da LEP e da Resolução CNJ n. 391/2021, ainda que já concluído o ensino médio, afastado apenas o acréscimo do § 5º.
+  > 3. A escolaridade prévia do apenado não constitui restrição não prevista em lei ao reconhecimento da remição por estudo.
+  > (AgRg no AREsp n. 3.278.390/SP, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 1/12/2026, DJEN de 10/12/2026.)
 
-## 63. AgRg no AREsp nº 3186095 / SP (STJ)
-- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
-- Crime / Tema: Execução penal · Extinção da punibilidade
-- Resumo: O inadimplemento da multa não alcançada pelo indulto não impede o indulto da pena restritiva de direitos cumulada (art. 4º, parágrafo único, do Decreto 12.338/2024); a multa continua exigível e o juízo da execução examina os demais requisitos.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3186095.pdf
-- Ementa oficial:
-  > EXECUÇÃO PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. INDULTO NATALINO DO DECRETO N. 12.338/2024. PENAS RESTRITIVAS DE DIREITOS CUMULADAS COM MULTA DE R$ 263,9 MIL. BENEFÍCIO NEGADO PELO INADIMPLEMENTO. MARCO TEMPORAL RECONHECIDO PELO JUÍZO DA EXECUÇÃO. CONTRARIEDADE AO ART. 4º, PARÁGRAFO ÚNICO, DO DECRETO N. 12.338/2024 CONFIGURADA. ART. 12 DO DECRETO N. 12.338/2024 RESTRITO AO PERDÃO DA SANÇÃO PECUNIÁRIA. DÉBITO PENDENTE QUE NÃO OBSTA A CLEMÊNCIA QUANTO ÀS DEMAIS REPRIMENDAS. CONDIÇÃO NÃO PREVISTA NO ATO PRESIDENCIAL. COBRANÇA DO VALOR PRESERVADA. PROVIMENTO.
-  > I. Caso em exame
-  > 1. Agravo regimental interposto contra decisão que conheceu do agravo para negar provimento ao recurso especial e manteve o indeferimento do indulto natalino do Decreto n. 12.338/2024 a condenado à pena de 2 (dois) anos e 6 (seis) meses de reclusão, substituída por duas penas restritivas de direitos, e a 25 (vinte e cinco) dias-multa, em razão do inadimplemento da multa, de R$ 263.940,37.
-  > 2. O juízo da execução reconheceu atingido o marco temporal do benefício, mas o indeferiu porque pendente o pagamento da multa, não enquadrada no art. 12 do decreto. O Tribunal de origem manteve a decisão.
-  > II. Questão em discussão
-  > 3. A questão em discussão consiste em saber se o inadimplemento da pena de multa não alcançada pelo indulto impede o indulto da pena restritiva de direitos com ela cumulada, à luz do art. 4º, parágrafo único, do Decreto n. 12.338/2024.
-  > III. Razões de decidir
-  > 4. O caput do art. 4º do Decreto n. 12.338/2024 condiciona a extensão do indulto à pena de multa às hipóteses do art. 12. O parágrafo único, a seu turno, dispõe que a inadimplência da multa cumulada com pena privativa de liberdade ou restritiva de direitos não impede a declaração do indulto, regra que diz respeito às demais penas.
-  > 5. Restringir o parágrafo único às multas enquadradas no art. 12 esvazia-o, pois essas multas já são indultadas ainda que não quitadas (art. 12, § 1º). A exigência de pagamento ou de prova da incapacidade econômica concerne somente ao indulto da própria multa, como reconheceu a Quinta Turma ao interpretar disposição análoga do Decreto n. 11.846/2023.
-  > 6. Condicionar o indulto da pena restritiva de direitos ao pagamento da multa acrescenta ao benefício requisito que o decreto não prevê. A orientação do Tema n. 931/STJ e da ADI n. 7.032/DF diz respeito à extinção da punibilidade pelo cumprimento da pena, e não ao indulto, causa extintiva autônoma, que não alcança a multa excluída do benefício.
-  > 7. Afastado o óbice, cabe ao juízo da execução prosseguir no exame do pedido à luz dos demais requisitos do decreto, mantida a execução da pena de multa.
-  > IV. Dispositivo
-  > 8. Agravo regimental provido para conhecer do agravo e dar provimento ao recurso especial.
-  > (AgRg no AREsp n. 3.186.095/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
-
-## 64. AREsp nº 3398619 / AP (STJ)
-- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
+## 63. AgRg no REsp nº 2272840 / RN (STJ)
+- Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 10/12/2026.
 - Crime / Tema: Execução penal
-- Resumo: Prisão preventiva em outra ação, por fato anterior ao início da execução, não é falta grave nem hipótese do art. 118 da LEP: não autoriza regressão, nova data-base nem suspensão da execução; REsp do MP desprovido, com a progressão mantida e o gozo suspenso enquanto durar a preventiva.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3398619.pdf
+- Resumo: A remição por aprovação no ENCCEJA (nível fundamental) cabe mesmo após remição anterior pela conclusão do ensino médio no ENCCEJA: são fatos geradores distintos, sem bis in idem, pela razão de decidir do Tema 1.357/STJ. Agravo do MP desprovido; mantidos 177 dias remidos.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2272840.pdf
 - Ementa oficial:
-  > EXECUÇÃO PENAL. AGRAVO EM RECURSO ESPECIAL. PROGRESSÃO AO REGIME ABERTO. PRISÃO PREVENTIVA DO APENADO EM OUTRA AÇÃO PENAL. IMPUTAÇÃO DE DELITO ANTERIOR AO INÍCIO DO CUMPRIMENTO DA PENA. REVOGAÇÃO EM PRIMEIRO GRAU. RETORNO AO SEMIABERTO E ALTERAÇÃO DA DATA-BASE. ACÓRDÃO QUE RESTABELECEU O BENEFÍCIO COM SUSPENSÃO DO GOZO. REVALORAÇÃO DE PREMISSAS FÁTICAS INCONTROVERSAS. ALEGADA VIOLAÇÃO DOS ARTS. 66, III, "A" E "B", E 112 DA LEP. REGRESSÃO SEM AMPARO NAS HIPÓTESES DO ART. 118 DA LEP. CONDUTA PRETÉRITA QUE NÃO CONFIGURA FALTA GRAVE. SEGREGAÇÃO CAUTELAR ESTRANHA AOS REQUISITOS DO ART. 112 DA LEP. PARALISAÇÃO DA EXECUÇÃO E NOVO MARCO TEMPORAL SEM PREVISÃO LEGAL. INCOMPATIBILIDADE PRÁTICA COM A CUSTÓDIA JÁ EQUACIONADA NA ORIGEM. DESPROVIMENTO.
+  > DIREITO PENAL. EXECUÇÃO PENAL. AGRAVO REGIMENTAL. REMIÇÃO DE PENA PELO ESTUDO. ENCCEJA. FATOS GERADORES DISTINTOS. BIS IN IDEM AFASTADO. INOVAÇÃO RECURSAL QUANTO AO ACRÉSCIMO DO ART. 126, § 5º, DA LEP. AGRAVO DESPROVIDO.
   > I. Caso em exame
-  > 1. Agravo em recurso especial interposto pelo Ministério Público estadual contra decisão que inadmitiu o recurso especial com fundamento na Súmula n. 7/STJ. O recurso especial impugna acórdão que, em agravo em execução da defesa, restabeleceu a progressão do apenado ao regime aberto, com a suspensão do gozo do benefício enquanto perdurar a prisão preventiva decretada em outra ação penal, pela suposta prática de homicídio qualificado em 20/2/2022, antes do início da execução. O juízo da execução havia revogado a progressão e determinado o retorno ao regime semiaberto, a expedição de mandado de prisão, a alteração da data-base para 1º/8/2023 e a suspensão da execução.
+  > 1. Agravo regimental interposto contra decisão monocrática que negou provimento a recurso especial e manteve acórdão que declarou remidos 177 dias de pena pela aprovação integral no ENCCEJA 2024 – nível fundamental.
+  > 2. O recorrido já havia obtido, durante a execução, remição pela conclusão do ensino médio via ENCCEJA 2019. Agravante sustenta ocorrência de bis in idem, ausência de evolução educacional e impossibilidade do acréscimo de 1/3 previsto no art. 126, § 5º, da LEP.
   > II. Questão em discussão
-  > 2. A questão em discussão consiste em saber (i) se a pretensão recursal esbarra na Súmula n. 7/STJ; e (ii) se a prisão preventiva decretada em outra ação penal, por fato anterior ao início da execução, autoriza a revogação da progressão já deferida, a regressão ao regime semiaberto, a alteração da data-base e a suspensão da execução, à luz dos arts. 66, III, "a" e "b", e 112 da Lei de Execução Penal.
+  > 3. Há três questões em discussão: (i) saber se é cabível remição de pena pela aprovação integral no ENCCEJA 2024 – nível fundamental, quando já houve remição anterior pela conclusão do ensino médio via ENCCEJA 2019 durante a execução, sem configuração de bis in idem e sem exigência de progressão linear da escolaridade; (ii) saber se a remição por estudo pode ser reconhecida com base em fatos geradores distintos no mesmo sistema de avaliação (ENCCEJA), ainda que o nível posterior seja diverso e inferior ao previamente certificado; e (iii) saber se é possível conhecer, em agravo regimental, insurgência autônoma contra o acréscimo de um terço do art. 126, § 5º, da LEP não deduzida nas razões do recurso especial.
   > III. Razões de decidir
-  > 3. O agravo demonstrou que os fatos foram fixados pelas instâncias ordinárias e que a controvérsia se limita à sua consequência jurídica. São incontroversos o deferimento da progressão, o preenchimento dos requisitos do art. 112 da LEP, a prisão preventiva por fato anterior e a inexistência de falta grave. A revaloração jurídica dessas premissas afasta a Súmula n. 7/STJ.
-  > 4. A progressão depende dos requisitos objetivo e subjetivo do art. 112 da LEP, reconhecidos na origem e não questionados pelo recorrente. A custódia cautelar decretada em outro processo não integra esses requisitos.
-  > 5. A regressão de regime está sujeita às hipóteses do art. 118 da LEP. O próprio juízo da execução afastou a falta grave, por se tratar de fato anterior ao início do cumprimento da pena, e a prisão preventiva não é condenação apta à soma de penas. A competência do juízo da execução prevista no art. 66, III, "a" e "b", da LEP exerce-se nos limites da lei e não cria hipótese de regressão nela não prevista.
-  > 6. A alteração da data-base e a suspensão da execução não têm previsão legal. Se nem a condenação por crime anterior altera a data-base, nos termos do Tema n. 1.006/STJ, a simples prisão preventiva por fato pretérito tampouco o faz. A suspensão da execução, a seu turno, prejudica o apenado, por impedir que o tempo de custódia seja computado no cumprimento da pena.
-  > 7. A incompatibilidade prática entre o regime aberto e a custódia cautelar foi resolvida pelo acórdão recorrido com a suspensão do gozo do benefício, que mantém o apenado custodiado enquanto subsistir a prisão preventiva.
-  > IV. Dispositivo
-  > 8. Agravo conhecido para negar provimento ao recurso especial.
-  > (AREsp n. 3.398.619/AP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
+  > 4. A Terceira Seção, no Tema 1.357, fixou teses que autorizam a remição por aprovação em exames oficiais (ENEM/ ENCCEJA) durante a execução, ainda que haja certificação prévia do mesmo nível, por representar esforço educacional autônomo e fato gerador distinto da mera certificação.
+  > 5. Não há bis in idem quando a nova remição decorre de aprovação em exame correspondente a nível diverso, pois os fatos geradores são distintos e não há reaproveitamento integral de atividade educacional já utilizada na mesma execução.
+  > 6. A remição não se destina apenas a recompensar a elevação formal da escolaridade; basta a comprovação de atividade educacional efetiva desenvolvida durante o cumprimento da pena, aferida por aprovação em exame oficial, não sendo exigida progressão linear nem ordem cronológica entre certificações (LEP, art. 126; Resolução CNJ n. 391/2021).
+  > 7. A organização administrativa de oferta dos exames pelo sistema prisional não pode prejudicar o sentenciado que comprovadamente estudou e obteve aprovação integral, em atenção à finalidade ressocializadora da remição.
+  > 8. A insurgência específica contra o acréscimo de um terço do art. 126, § 5º, da LEP não comporta conhecimento, por configurar inovação recursal apresentada apenas no agravo regimental, ausente tese subsidiária previamente deduzida nas razões do recurso especial.
+  > IV. Dispositivo e tese
+  > 9. Resultado do Julgamento: Negado provimento ao agravo regimental.
+  > (AgRg no REsp n. 2.272.840/RN, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 1/12/2026, DJEN de 10/12/2026.)
 
-## 65. AREsp nº 3025322 / PE (STJ)
-- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
-- Crime / Tema: Corrupção passiva · Corrupção ativa · Prescrição · Extinção da punibilidade
-- Resumo: Com trânsito em julgado para a acusação antes de 12/11/2020, a prescrição executória corre desse marco (art. 112, I, do CP; modulação do Tema 788/STF), sem o acréscimo da continuidade (Súmula 497/STF); HC de ofício declara extinta a punibilidade.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3025322.pdf
+## 64. AREsp nº 3356659 / DF (STJ)
+- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 10/12/2026.
+- Crime / Tema: Crimes ambientais · Outros crimes · Busca e apreensão
+- Resumo: A apreensão só se mantém enquanto houver interesse no processo (art. 118 do CPP); comprovada a propriedade (art. 120) e sem vínculo concreto entre o bem e o ilícito apurado, nesta fase, o bem deve ser restituído, sem prejuízo de reavaliação futura. Retroescavadeira apreendida em inquérito ambiental devolvida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3356659.pdf
 - Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVOS EM RECURSO ESPECIAL. CORRUPÇÃO PASSIVA E ATIVA MAJORADAS. POLICIAIS RODOVIÁRIOS FEDERAIS QUE RECEBIAM VANTAGENS INDEVIDAS PARA DISPENSAR A FISCALIZAÇÃO DE VEÍCULOS. ÓBICE DA SÚMULA N. 7/STJ ATACADO DE FORMA GENÉRICA. RAZÕES APOIADAS EM MOLDURA FÁTICA DIVERSA DAQUELA FIXADA NA ORIGEM. DEFICIÊNCIA DE FUNDAMENTAÇÃO DO RECURSO ESPECIAL NÃO INFIRMADA. FUNDAMENTO DA DECISÃO DE INADMISSÃO NÃO IMPUGNADO. INCIDÊNCIA DA SÚMULA N. 182/STJ. PRESCRIÇÃO DA PRETENSÃO EXECUTÓRIA. TRÂNSITO EM JULGADO PARA A ACUSAÇÃO EM 2014. TERMO INICIAL FIXADO PELA MODULAÇÃO DO TEMA N. 788/STF. ACRÉSCIMO DA CONTINUIDADE DELITIVA DESCONSIDERADO NOS TERMOS DA SÚMULA N. 497/STF. PRAZO DE 8 ANOS SUPERADO. NÃO CONHECIMENTO. ORDEM CONCEDIDA DE OFÍCIO. EXTINÇÃO DA PUNIBILIDADE.
+  > DIREITO PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. RELEVÂNCIA NO CASO CONCRETO (ART. 255-AE, II, DO RISTJ). RESTITUIÇÃO DE BEM APREENDIDO EM INVESTIGAÇÃO DE CRIME AMBIENTAL. REQUISITOS DO ART. 120 DO CPP. AUSÊNCIA DE INTERESSE PROCESSUAL NA MANUTENÇÃO DA APREENSÃO. AGRAVO CONHECIDO. RECURSO ESPECIAL PROVIDO.
   > I. Caso em exame
-  > 1. Agravos em recurso especial interpostos por GERALDO, LEONILDO e ADELMO contra decisão que inadmitiu os recursos especiais pela incidência da Súmula n. 284/STF, quanto a GERALDO, e da Súmula n. 7/STJ, quanto a LEONILDO e ADELMO.
-  > 2. GERALDO e ADELMO, policiais rodoviários federais, foram condenados por corrupção passiva majorada, e LEONILDO, por corrupção ativa majorada. As penas definitivas ficaram em 4 (quatro) anos e 8 (oito) meses de reclusão para GERALDO e em 2 (dois) anos e 8 (oito) meses de reclusão para ADELMO e LEONILDO. O Ministério Público Federal não recorreu da sentença, proferida em 25/8/2014.
+  > 1. O recurso. Agravo em recurso especial contra decisão que inadmitiu recurso especial interposto contra acórdão que manteve a apreensão de retroescavadeira, indeferindo pedido de restituição, no âmbito de inquérito policial instaurado para apurar supostos crimes ambientais e parcelamento irregular do solo.
+  > 2. Fato relevante. Propriedade do bem incontroversa, com registro em nome do recorrente. Apreensão amparada em relato de servidores de fiscalização sobre uso do equipamento no local, sem constatação direta, por agentes de segurança, de conduta ilícita. Ausência, até então, de laudo técnico nos autos do inquérito. Parecer do MPF favorável ao provimento do recurso.
+  > 3. As decisões anteriores. Tribunal local negou a restituição, com fundamento nos arts. 118 e 120 do Código de Processo Penal e no art. 25 da Lei 9.605/1998, em razão de interesse processual na manutenção da apreensão e eventual perdimento ao término da instrução.
   > II. Questão em discussão
-  > 3. A questão em discussão consiste em saber se os agravos impugnaram especificamente os fundamentos da decisão de inadmissão e se está prescrita a pretensão executória.
+  > 4. Saber se é devida ou não a restituição do bem ao terceiro sem envolvimento na prática do crime.
   > III. Razões de decidir
-  > 4. Não se conhece do agravo que deixa de impugnar, de forma específica, todos os fundamentos da decisão de inadmissão (art. 932, III, do CPC; art. 253, parágrafo único, I, do RISTJ; Súmula n. 182/STJ).
-  > 5. LEONILDO e ADELMO atacaram a Súmula n. 7/STJ de forma genérica e partiram de moldura fática diversa daquela fixada na origem, sem indicar premissas incontroversas do acórdão que, revaloradas, conduzissem à absolvição ou à desclassificação. GERALDO não infirmou a deficiência de fundamentação reconhecida com base na Súmula n. 284/STF nem a ausência de demonstração do dissídio jurisprudencial.
-  > 6. A prescrição é matéria de ordem pública e deve ser declarada de ofício (art. 61 do CPP). Ocorrido o trânsito em julgado para a acusação em setembro de 2014, antes de 12/11/2020, essa é a data de início da prescrição da pretensão executória (art. 112, I, do CP), nos termos da modulação dos efeitos do Tema n. 788/STF.
-  > 7. Desconsiderado o acréscimo da continuidade delitiva (Súmula n. 497/STF), as penas prescrevem em 8 (oito) anos (art. 109, IV, do CP). Os acórdãos posteriores ao trânsito em julgado para a acusação não interrompem a pretensão executória (art. 117, IV, do CP), e não há notícia de início do cumprimento das penas. O prazo consumou-se em setembro de 2022.
-  > IV. Dispositivo
-  > 8. Agravos em recurso especial não conhecidos. Ordem concedida de ofício para declarar extinta a punibilidade dos agravantes pela prescrição da pretensão executória.
-  > (AREsp n. 3.025.322/PE, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
+  > 5. A propriedade do bem está comprovada e não há controvérsia quanto ao domínio, atendendo-se ao requisito do art. 120 do CPP quanto à inexistência de dúvida sobre o direito do reclamante.
+  > 6. Inexiste demonstração concreta de interesse processual na manutenção da apreensão: não houve constatação direta, pelos policiais civis, de conduta ilícita vinculada ao uso do equipamento, e os relatos administrativos não estabelecem vínculo suficientemente específico entre o proprietário do bem e a prática delitiva em apuração.
+  > 7. O art. 118 do CPP autoriza a manutenção da apreensão apenas enquanto houver interesse no processo; ausente necessidade probatória atual que justifique a constrição, a medida mostra-se desprovida de lastro idôneo.
+  > 8. Não há, no momento, hipótese legal de perdimento apta a afastar a restituição; a aplicação do art. 25, § 5º, da Lei 9.605/1998 pressupõe a verificação da infração e a utilização do bem como instrumento do ilícito, o que não se evidencia pelos elementos constantes dos autos nesta fase investigativa - até porque não foram apontados indícios de participação do recorrente na conduta.
+  > 9. A restituição não impede reavaliação futura da medida, caso sobrevenham elementos probatórios adicionais.
+  > IV. Dispositivo e tese
+  > 10. Resultado do Julgamento: Agravo conhecido para dar provimento ao recurso especial, em sintonia com o parecer do MPF, determinando-se a restituição do bem apreendido ao recorrente.
+  > Tese de julgamento:
+  > 1. A restituição de coisa apreendida deve ser deferida quando comprovada a propriedade e ausente demonstração concreta de interesse processual na sua manutenção, nos termos do art. 120 do CPP.
+  > (AREsp n. 3.356.659/DF, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 1/12/2026, DJEN de 10/12/2026.)
 
-## 66. AREsp nº 3361030 / PI (STJ)
-- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
-- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Prescrição
-- Resumo: Pequena quantidade de droga e petrechos comuns não demonstram dedicação a atividades criminosas de ré primária; mantido o tráfico privilegiado em 2/3; REsp do MP desprovido e prescrição declarada de ofício.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3361030.pdf
-- Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. TRÁFICO DE DROGAS. APREENSÃO DE 5,4G DE COCAÍNA E 25,2G DE CRACK EM RESIDÊNCIA. SACOS PLÁSTICOS E INSTRUMENTOS CORTANTES. PRETENSÃO MINISTERIAL DE AFASTAR O REDUTOR DO ART. 33, § 4º, DA LEI N. 11.343/2006. REVALORAÇÃO DE PREMISSAS INCONTROVERSAS. RÉ PRIMÁRIA SEM ELEMENTOS CONCRETOS DE DEDICAÇÃO A ATIVIDADES CRIMINOSAS. PEQUENA QUANTIDADE E PETRECHOS COMUNS À MERCANCIA. PENA DE 1 (UM) ANO E 8 (OITO) MESES DE RECLUSÃO MANTIDA. PRESCRIÇÃO RETROATIVA. MAIS DE 4 ANOS ENTRE O RECEBIMENTO DA DENÚNCIA E A SENTENÇA. DESPROVIMENTO. EXTINÇÃO DA PUNIBILIDADE.
-  > I. Caso em exame
-  > 1. Agravo em recurso especial interposto pelo Ministério Público estadual contra decisão que inadmitiu o recurso especial fundado no art. 105, III, “a”, da Constituição Federal. O acórdão recorrido deu parcial provimento à apelação da defesa para afastar a valoração negativa da natureza e da quantidade da droga e aplicar a minorante do art. 33, § 4º, da Lei n. 11.343/2006 na fração de 2/3, com redução da pena de 6 (seis) anos e 6 (seis) meses de reclusão e 750 (setecentos e cinquenta) dias-multa para 1 (um) ano e 8 (oito) meses de reclusão e 167 (cento e sessenta e sete) dias-multa.
-  > 2. Na residência da ré foram apreendidos 5,4g de cocaína em 17 invólucros e 25,2g de crack em 1 invólucro, além de sacos plásticos, tesouras, faca e estilete. A denúncia foi recebida em 27/6/2017, e a sentença condenatória foi proferida em 23/1/2025.
-  > II. Questão em discussão
-  > 3. A questão em discussão consiste em saber (i) se a pequena quantidade de droga e a apreensão de sacos plásticos e de instrumentos cortantes demonstram dedicação da ré a atividades criminosas, apta a afastar a minorante do tráfico privilegiado; e (ii) se, mantida a pena fixada no acórdão, ocorreu a prescrição da pretensão punitiva na modalidade retroativa.
-  > III. Razões de decidir
-  > 4. O agravo impugnou o único fundamento da decisão de inadmissão. A controvérsia admite exame na via especial, porque se limita à revaloração jurídica dos fatos fixados no acórdão recorrido, e as razões do recurso especial indicam o dispositivo tido por violado e demonstram a alegada contrariedade, o que afasta a Súmula n. 7/STJ e a Súmula n. 284/STF.
-  > 5. A apreensão de petrechos para a traficância pode afastar a minorante, a depender das circunstâncias do caso concreto. No caso, a ré é primária e de bons antecedentes, a quantidade de droga é pequena e os objetos apreendidos são de uso comum, sem balança de precisão, anotações da traficância ou quantia expressiva em dinheiro. Esses elementos não demonstram dedicação a atividades criminosas.
-  > 6. A acusação não recorreu da sentença e teve o recurso especial desprovido, de modo que a prescrição se regula pela pena aplicada (art. 110, § 1º, do CP). A pena de 1 (um) ano e 8 (oito) meses de reclusão prescreve em 4 anos (art. 109, V, do CP), prazo superado entre o recebimento da denúncia e a sentença condenatória, sem marco interruptivo intermediário.
-  > IV. Dispositivo
-  > 7. Agravo conhecido para negar provimento ao recurso especial. Punibilidade extinta, de ofício, pela prescrição da pretensão punitiva, na modalidade retroativa.
-  > (AREsp n. 3.361.030/PI, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
+## 65. RE nº 1.635.749 / RS (STF)
+- Decisão monocrática. Relatora: Min.ª Cármen Lúcia. Primeira Turma. Publicado em 10/12/2026.
+- Crime / Tema: Crimes militares · ANPP
+- Resumo: Segundo precedentes do STF, ainda sem decisão definitiva da Corte, o ANPP (art. 28-A do CPP) é aplicável ao processo penal militar, e a Súmula 18 do STM não o veda em abstrato. Acórdão do STM cassado; o juízo militar deve reapreciar a homologação do acordo quanto aos requisitos legais.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1635749.pdf
 
-## 67. REsp nº 1995908 / DF (STJ)
-- Decisão colegiada. Relator: Min. João Otávio de Noronha; redator do acórdão: Min. Sebastião Reis Júnior. Corte Especial. Publicado em 04/12/2026.
-- **Verificar antes de citar:** Processo cível (Tema 1.180/STJ): não usar como precedente em matéria penal; vale só pela tese da dupla intimação, com o prazo contado da intimação pelo portal eletrônico (art. 5º da Lei 11.419/2006).
-- Crime / Tema: Prazos processuais · Precedente vinculante (tema repetitivo ou repercussão geral)
-- Resumo: Havendo duplicidade de intimações do mesmo ato (publicação no DJe ou DJEN e intimação pelo portal eletrônico), o prazo processual conta da intimação pelo portal (art. 5º da Lei 11.419/2006); tese do Tema 1.180, fixada pela Corte Especial por maioria. Processo cível: não usar como precedente criminal; vale só pela tese da dupla intimação.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-1995908.pdf
-- Ementa oficial:
-  > RECURSO ESPECIAL REPETITIVO. PROCESSUAL CIVIL. TEMA 1.180. PRAZOS PROCESSUAIS. DUPLICIDADE DE INTIMAÇÕES. INTIMAÇÃO PELO PORTAL ELETRÔNICO E PUBLICAÇÃO NO DIÁRIO DA JUSTIÇA ELETRÔNICO. TERMO INICIAL DA CONTAGEM. PREVALÊNCIA DA INTIMAÇÃO REALIZADA PELO PORTAL ELETRÔNICO. ART. 5º DA LEI N. 11.419/2006. NORMA ESPECIAL. PRESERVAÇÃO DA JURISPRUDÊNCIA CONSOLIDADA DA CORTE ESPECIAL. RESERVA LEGAL. SEGURANÇA JURÍDICA. RECURSO ESPECIAL PROVIDO.
-  > 1. A controvérsia submetida ao rito dos recursos repetitivos consiste em definir o termo inicial para a contagem dos prazos processuais quando houver duplicidade de comunicações válidas do mesmo ato, mediante intimação realizada por portal eletrônico e publicação no Diário da Justiça Eletrônico.
-  > 2. A Corte Especial, no julgamento do EAREsp n. 1.663.952/RJ, firmou orientação segundo a qual, havendo coexistência de comunicações válidas, deve prevalecer a intimação realizada pelo portal eletrônico prevista no art. 5º da Lei n. 11.419/2006, por se tratar de modalidade específica de comunicação processual. Tal entendimento consolidou-se posteriormente em todas as Turmas do Superior Tribunal de Justiça, formando jurisprudência estável, íntegra e coerente.
-  > 3. As Resoluções CNJ n. 455/2022 e 569/2024, bem como os atos administrativos expedidos pelo Conselho Nacional de Justiça para disciplinar a implementação do Diário da Justiça Eletrônico Nacional (DJEN) e do Domicílio Judicial Eletrônico, possuem natureza administrativa e operacional, destinada à uniformização tecnológica dos sistemas judiciais, não lhes sendo dado inovar em matéria submetida à reserva legal federal.
-  > 4. A definição do aperfeiçoamento dos atos processuais e do termo inicial da contagem dos prazos integra conteúdo de direito processual, matéria cuja disciplina está sujeita à competência legislativa privativa da União (art. 22, I, da Constituição Federal), não podendo ser modificada por ato normativo infralegal.
-  > 5. A preservação da orientação firmada no EAREsp n. 1.663.952/RJ não constitui obstáculo à política pública de unificação nacional dos sistemas eletrônicos promovida pelo CNJ, cujos efeitos administrativos permanecem íntegros. Com a progressiva integração dos sistemas, a tendência é o desaparecimento da própria situação de duplicidade de comunicações que ensejou a controvérsia, sem necessidade de alteração da interpretação conferida à legislação federal.
-  > 6. Recurso especial provido. Tese repetitiva firmada (Tema 1.180): O termo inicial de contagem dos prazos processuais, nas hipóteses de duplicidade de intimações – publicação no Diário de Justiça Eletrônico (DJe ou DJEN) e intimação pelo portal eletrônico –, é o previsto no art. 5º da Lei n. 11.419/2006 (intimação pelo portal eletrônico), norma de caráter específico, assegurando previsibilidade e segurança na contagem de prazos, preservadas, quanto ao mais, as diretrizes para realização dos atos de comunicação constantes da Resolução CNJ n. 455/2022.
-  > (REsp n. 1.995.908/DF, relator Ministro João Otávio de Noronha, redator do acórdão Ministro Sebastião Reis Júnior, Corte Especial, julgado em 4/11/2026, DJEN de 4/12/2026.)
+## 66. ARE nº 1.632.959 / SC (STF)
+- Decisão monocrática. Relator: Min. Alexandre de Moraes. Primeira Turma. Publicado em 10/12/2026.
+- Crime / Tema: Execução penal
+- Resumo: Segundo o STJ, o descumprimento do monitoramento eletrônico na prisão domiciliar (falta grave) gera só as consequências do art. 146-C, parágrafo único, da LEP, sem base legal para interromper a pena um dia por violação. O STF negou seguimento ao ARE do MP (sem repercussão geral demonstrada, ofensa reflexa, Súmula 279), sem julgar o mérito.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1632959.pdf
 
-## 68. AgRg no AREsp nº 2403487 / SP (STJ)
-- Decisão colegiada. Relator: Min. Antonio Saldanha Palheiro; redator do acórdão: Min. Og Fernandes. Sexta Turma. Publicado em 04/12/2026.
-- Crime / Tema: Roubo · Nulidade processual
-- Resumo: Gravar e juntar aos autos a entrevista reservada entre réu e defensor (art. 185, § 5º, do CPP) viola o sigilo e a ampla defesa e gera nulidade insanável; processo anulado desde a audiência de instrução.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2403487.pdf
-- Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. ENTREVISTA PRÉVIA E RESERVADA ENTRE RÉU E DEFENSOR. ART. 185, § 5º, DO CPP. GRAVAÇÃO E JUNTADA AOS AUTOS. VIOLAÇÃO DE SIGILO. NULIDADE DA INSTRUÇÃO. SÚMULA N. 7 DO STJ INAPLICÁVEL. AGRAVO REGIMENTAL PROVIDO.
-  > 1. O art. 185, § 5º, do Código de Processo Penal assegura ao acusado o direito de entrevistar-se reservadamente com seu defensor como exigência da ampla defesa, impondo a rigorosa preservação do sigilo da comunicação.
-  > 2. Consta expressamente do acórdão recorrido que trecho da conversa reservada mantida entre o réu e sua defesa foi gravado e disponibilizado nos autos eletrônicos, fato incontroverso na instância de origem.
-  > 3. Afasta-se o óbice da Súmula n. 7 do STJ quando os fatos relevantes encontram-se fixados no julgado impugnado, limitando-se o debate à qualificação jurídica da conduta processual.
-  > 4. A violação do sigilo da entrevista reservada quebra a paridade de armas e compromete a higidez do processo, gerando risco inadmissível de contaminação probatória pelo acesso de terceiros a conteúdo reservado da defesa.
-  > 5. Reconhecida a nulidade insanável, impõe-se anular o processo a partir da audiência de instrução, com a determinação de desentranhamento da gravação indevida e a renovação dos atos subsequentes.
-  > 6. Agravo regimental provido para conhecer do agravo e dar provimento ao recurso especial.
-  > (AgRg no AREsp n. 2.403.487/SP, relator Ministro Antonio Saldanha Palheiro, redator do acórdão Ministro Og Fernandes, Sexta Turma, julgado em 4/8/2026, DJEN de 4/12/2026.)
+## 67. ARE nº 1.633.050 / RS (STF)
+- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 10/12/2026.
+- Crime / Tema: Execução penal
+- Resumo: Segundo o STJ, se sobrevém condenação a pena restritiva de direitos incompatível com a privativa em execução, a solução é suspender a restritiva, sem convertê-la nem unificar as penas (art. 44, §§ 4º e 5º, do CP). O STF negou seguimento ao ARE do MP por ofensa reflexa, sem julgar o mérito.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1633050.pdf
 
-## 69. REsp nº 2225461 / MG (STJ)
-- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 04/12/2026.
-- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Tráfico privilegiado
-- Resumo: A guarda de droga por cerca de um mês na casa de adolescente, com a ciência dela, sem prova de vínculo estável e permanente, é mero concurso de agentes, não associação para o tráfico (art. 35 da Lei 11.343/2006); absolvição do art. 35 e tráfico privilegiado em 2/3, mantidos o tráfico e o regime semiaberto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2225461.pdf
+## 68. ARE nº 1.635.880 / SC (STF)
+- Decisão monocrática. Relator: Min. Edson Fachin (Presidente). Publicado em 10/12/2026.
+- Crime / Tema: Execução penal
+- Resumo: Segundo o TJSC, que aplicou o Tema 1.357/STJ, as aprovações no ENEM e no ENCCEJA são fatos geradores autônomos de remição pelo estudo e somá-las não é bis in idem, salvo reutilização do mesmo fato gerador. O Presidente do STF negou seguimento ao ARE do MP (Súmula 279), sem julgar o mérito.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1635880.pdf
 
-## 70. ARE nº 1.636.155 / CE (STF)
-- Decisão monocrática. Relator: Min. Flávio Dino. Primeira Turma. Publicado em 04/12/2026.
-- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Testemunho indireto
-- Resumo: Súmula 279 e ofensa reflexa à Constituição barram o ARE do MP contra acórdão que anulou o veredicto condenatório apoiado só em testemunhos por ouvir dizer e rumores da comunidade; mantido o novo júri.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1636155.pdf
+## 69. HC nº 277.001 / BA (STF)
+- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 10/12/2026.
+- Crime / Tema: Crimes contra a honra · Cabimento do HC
+- Resumo: Matéria jornalística de interesse público que critica magistrado, ainda que de forma dura, sem imputar fato criminoso ou desonroso, é atípica (liberdade de imprensa; arts. 5º, IV, e 220 da CF); no caso, o texto usou expressões hipotéticas e se apoiou em documentos oficiais. HC concedido de ofício contra decisão monocrática do Presidente do STJ já transitada em julgado, com absolvição de difamação e injúria (art. 386, III, do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-277001.pdf
+
+## 70. HC nº 260.960 / SP (STF)
+- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 10/12/2026.
+- Crime / Tema: Porte de drogas para consumo pessoal · Execução penal
+- Resumo: A posse de 1,5 g de maconha no presídio, sem elementos de tráfico, não é infração penal (Tema 506/STF) e por isso não configura falta grave por fato definido como crime doloso (art. 52 da LEP), ressalvado outro enquadramento disciplinar. Ordem concedida e afastados os efeitos da falta.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-260960.pdf
