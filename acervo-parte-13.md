@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 13 de 120 (decisões 121 a 130)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1080 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1079 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,29 +8,7 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 121. AREsp nº 3364452 / MG (STJ)
-- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
-- Crime / Tema: Violência doméstica · Testemunho indireto
-- Resumo: Relato da vítima só na delegacia, reproduzido em juízo por policiais que não presenciaram os fatos (testemunho indireto), não sustenta condenação (art. 155 do CPP); restabelecida a absolvição por lesão corporal em violência doméstica.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3364452.pdf
-- Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. LESÃO CORPORAL NO ÂMBITO DOMÉSTICO. SENTENÇA ABSOLUTÓRIA REFORMADA EM APELAÇÃO MINISTERIAL. VÍTIMA NÃO OUVIDA EM JUÍZO. AUTORIA AMPARADA NO RELATO DA OFENDIDA NA DELEGACIA. POLICIAIS QUE NÃO PRESENCIARAM A AGRESSÃO. DEPOIMENTOS LIMITADOS À REPRODUÇÃO DESSA NARRATIVA. REVALORAÇÃO JURÍDICA DE PREMISSAS FIXADAS NO ACÓRDÃO. VIOLAÇÃO DO ART. 155 DO CPP CONFIGURADA. TESTEMUNHOS DE "OUVIR DIZER" INSUFICIENTES ATÉ PARA A PRONÚNCIA. APLICAÇÃO DO TEMA N. 1.260/STJ. ABSOLVIÇÃO RESTABELECIDA. PROVIMENTO.
-  > I. Caso em exame
-  > 1. Agravo em recurso especial interposto pela defesa contra decisão que inadmitiu o recurso especial pela incidência da Súmula n. 7/STJ. O recurso especial impugna acórdão que deu provimento à apelação do Ministério Público para reformar a sentença absolutória, proferida com fundamento no art. 386, VII, do CPP, e condenar o réu como incurso no art. 129, § 9º, do CP, à pena de 3 (três) meses de detenção, em regime aberto, com suspensão condicional da pena pelo prazo de 2 (dois) anos.
-  > 2. Segundo a denúncia, o réu teria segurado a companheira pelo pescoço e desferido socos em seu rosto e em seu estômago, além de furar o pneu de sua bicicleta e empurrá-la ao chão.
-  > 3. A vítima não foi ouvida em juízo. O Tribunal de origem apoiou a autoria no relato que ela prestou na delegacia, reforçado pelos depoimentos judiciais de dois policiais militares que atenderam a ocorrência e reproduziram o que lhes foi narrado pela ofendida.
-  > II. Questão em discussão
-  > 4. A questão em discussão consiste em saber se a condenação pode apoiar-se no relato extrajudicial da vítima, não repetido em juízo, e no testemunho indireto dos policiais que apenas o reproduziram, à luz do art. 155 do CPP.
-  > III. Razões de decidir
-  > 5. A controvérsia dispensa o reexame de provas. Basta a revaloração jurídica das premissas fixadas no próprio acórdão recorrido, que registra a ausência de oitiva judicial da vítima e a natureza indireta dos depoimentos policiais.
-  > 6. O art. 155 do CPP veda a condenação fundada exclusivamente nos elementos informativos da investigação. Esses elementos somente se aproveitam quando repetidos em juízo ou corroborados por provas produzidas na instrução.
-  > 7. A Terceira Seção, no julgamento do Tema n. 1.260/STJ, firmou que o testemunho indireto, ainda que produzido em juízo, não basta isoladamente sequer para a pronúncia. Com maior razão, não sustenta a condenação.
-  > 8. No caso, os policiais limitaram-se a reproduzir a mesma narrativa colhida na fase policial, sem fonte própria de conhecimento sobre a autoria. O que perceberam diretamente, assim como a ficha de atendimento e o laudo indireto, comprova a lesão, mas não quem a causou. Em juízo, o réu negou a agressão.
-  > IV. Dispositivo
-  > 9. Agravo conhecido para dar provimento ao recurso especial e restabelecer a sentença absolutória.
-  > (AREsp n. 3.364.452/MG, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
-
-## 122. AREsp nº 3361575 / SP (STJ)
+## 121. AREsp nº 3361575 / SP (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
 - Crime / Tema: Receptação · Nulidade processual
 - Resumo: Condenar por receptação, imputada só nos debates, réu denunciado por furto mediante fraude, sem o rito do art. 384 do CPP, viola a correlação; em recurso exclusivo da defesa, absolvição.
@@ -50,7 +28,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 7. Agravo conhecido para dar provimento ao recurso especial.
   > (AREsp n. 3.361.575/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
 
-## 123. AREsp nº 2684774 / SC (STJ)
+## 122. AREsp nº 2684774 / SC (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
 - Crime / Tema: Crimes contra a ordem tributária
 - Resumo: Ser sócia administradora não prova autoria nem dolo no não recolhimento de ICMS declarado (art. 2º, II, da Lei 8.137/1990): vedada a responsabilidade penal objetiva; absolvição.
@@ -72,7 +50,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 9. Recurso especial provido para absolver a ré, com fundamento no art. 386, V, do CPP.
   > (AREsp n. 2.684.774/SC, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
 
-## 124. AgRg no AREsp nº 3050727 / SC (STJ)
+## 123. AgRg no AREsp nº 3050727 / SC (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
 - Crime / Tema: Crimes contra a ordem tributária
 - Resumo: Autoria de sonegação de ICMS (art. 1º da Lei 8.137/1990) não decorre só do contrato social e de presunções, com o ônus transferido à defesa: vedada a responsabilidade penal objetiva; absolvição.
@@ -93,7 +71,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 8. Agravo regimental provido para dar provimento ao recurso especial e absolver a agravante.
   > (AgRg no AREsp n. 3.050.727/SC, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
 
-## 125. AREsp nº 3432325 / DF (STJ)
+## 124. AREsp nº 3432325 / DF (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
 - Crime / Tema: Crimes contra a honra · Violência doméstica · Nulidade processual
 - Resumo: O incidente de insanidade mental (art. 149 do CPP) é prova pericial em favor da defesa e não pode ser imposto contra a sua oposição; em apelação exclusiva do réu, anular a sentença para apurar inimputabilidade, com risco de medida de segurança, é reformatio in pejus (art. 617 do CPP; Súmula 525/STF); acórdão cassado.
@@ -113,7 +91,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 7. Agravo conhecido para dar provimento ao recurso especial.
   > (AREsp n. 3.432.325/DF, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
 
-## 126. AREsp nº 3404150 / SP (STJ)
+## 125. AREsp nº 3404150 / SP (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
 - Crime / Tema: Execução penal
 - Resumo: Exame criminológico obrigatório para progressão (art. 112, § 1º, da LEP, Lei 14.843/2024) é novatio legis in pejus e não alcança crime anterior; gravidade do crime e extensão da pena não bastam para exigi-lo; exigência afastada, ressalvado novo exame por fato concreto da execução.
@@ -134,7 +112,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 8. Agravo conhecido para dar provimento ao recurso especial.
   > (AREsp n. 3.404.150/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
 
-## 127. AgRg no AREsp nº 3212529 / MG (STJ)
+## 126. AgRg no AREsp nº 3212529 / MG (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri · Nulidade processual
 - Resumo: Excepcionalmente, a falta de intimação, por falha do Judiciário, de testemunha presencial arrolada como imprescindível, com prejuízo concreto às teses defensivas, anula o júri mesmo sem protesto em plenário; agravo do MP desprovido.
@@ -147,7 +125,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. Agravo regimental a que se nega provimento.
   > (AgRg no AREsp n. 3.212.529/MG, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
 
-## 128. AREsp nº 3301612 / GO (STJ)
+## 127. AREsp nº 3301612 / GO (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
 - Crime / Tema: Homicídio qualificado · Prova digital · Tribunal do Júri
 - Resumo: Acesso policial, sem autorização judicial nem consentimento, aos dados de celular apreendido no flagrante é ilícito, conforme a jurisprudência do STJ (Súmula 83/STJ); REsp do MP não conhecido e mantida a anulação da pronúncia, com nova decisão só sobre provas autônomas.
@@ -168,7 +146,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 8. Agravo conhecido para não conhecer do recurso especial.
   > (AREsp n. 3.301.612/GO, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
 
-## 129. AREsp nº 3426568 / SP (STJ)
+## 128. AREsp nº 3426568 / SP (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
 - Resumo: Peso da droga (4,1 kg de maconha), ocultação no veículo e atuação com o companheiro, nas premissas fixadas pelo acórdão, não afastam o tráfico privilegiado; natureza e quantidade só modulam a fração (Temas 1.154 e 1.241/STJ); parcial provimento: redutor de 1/6 e regime semiaberto.
@@ -188,7 +166,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 7. Agravo conhecido para dar parcial provimento ao recurso especial.
   > (AREsp n. 3.426.568/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
 
-## 130. AREsp nº 3417438 / SP (STJ)
+## 129. AREsp nº 3417438 / SP (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria · Revisão criminal
 - Resumo: A mera condição de "mula" e a quantidade (cerca de 15 kg de maconha), isoladamente, não autorizam concluir integração a organização criminosa nem afastam o art. 33, § 4º, da Lei 11.343/2006, e a negativa do redutor nesse quadro autoriza a procedência parcial da revisão criminal; redutor de 1/6.
@@ -207,3 +185,23 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > IV. Dispositivo
   > 7. Agravo conhecido para dar parcial provimento ao recurso especial.
   > (AREsp n. 3.417.438/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
+
+## 130. AREsp nº 3342253 / SP (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado
+- Resumo: Quantidade apreendida (cerca de 495 g de cocaína e maconha), único fundamento do afastamento do redutor e sem dedicação criminosa reconhecida na origem, não afasta o tráfico privilegiado; natureza e quantidade só modulam a fração (Temas 1.154 e 1.241/STJ); agravo não conhecido, HC de ofício e retorno à origem para fixar fração, regime e substituição.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3342253.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. TRÁFICO DE DROGAS. APREENSÃO DE 100G DE COCAÍNA E 395G DE MACONHA EM 733 PORÇÕES. ÓBICE DA SÚMULA N. 7/STJ ATACADO DE FORMA GENÉRICA. MERO APELO À REVALORAÇÃO JURÍDICA SEM INDICAÇÃO DE PREMISSAS FÁTICAS INCONTROVERSAS. INCIDÊNCIA DA SÚMULA N. 182/STJ. MINORANTE DO TRÁFICO PRIVILEGIADO AFASTADA APENAS PELO VOLUME APREENDIDO. DEDICAÇÃO A ATIVIDADES CRIMINOSAS REJEITADA PELO PRÓPRIO ACÓRDÃO. ILEGALIDADE FLAGRANTE. DADO ISOLADO INAPTO A IMPEDIR O REDUTOR. BINÔMIO NATUREZA E QUANTIDADE RESERVADO À ESCOLHA DA FRAÇÃO. VALORAÇÃO NA TERCEIRA FASE IMPOSTA PELOS TEMAS N. 1.154 E 1.241/STJ. RETORNO À ORIGEM PARA NOVA DOSIMETRIA. NÃO CONHECIMENTO. ORDEM CONCEDIDA DE OFÍCIO.
+  > I. Caso em exame
+  > 1. Agravo em recurso especial interposto pelo réu contra decisão que inadmitiu o recurso especial pela incidência da Súmula n. 7/STJ. O réu foi condenado pelo crime de tráfico de drogas por guardar e manter em depósito 398 porções de cocaína, com peso líquido de 100 g, e 335 porções de maconha, com peso líquido de 395,4 g. A sentença aplicou a minorante do art. 33, § 4º, da Lei n. 11.343/2006 na fração de 2/3 e fixou a pena de 1 (um) ano e 8 (oito) meses de reclusão, em regime aberto, substituída por restritivas de direitos. O Tribunal de origem deu parcial provimento à apelação do Ministério Público para afastar a minorante. A pena foi redimensionada para 5 (cinco) anos de reclusão, em regime semiaberto, e 500 (quinhentos) dias-multa, sem substituição.
+  > II. Questão em discussão
+  > 2. A questão em discussão consiste em saber se o agravo impugnou de forma específica o óbice da Súmula n. 7/STJ e se o afastamento do tráfico privilegiado fundado apenas na quantidade de drogas configura ilegalidade flagrante apta à concessão de habeas corpus de ofício.
+  > III. Razões de decidir
+  > 3. A afirmação genérica de que o recurso especial busca a revaloração jurídica dos fatos, sem a indicação das premissas fáticas incontroversas do acórdão recorrido e sem relação com a tese do apelo nobre, não impugna de forma específica a Súmula n. 7/STJ. Incide a Súmula n. 182/STJ.
+  > 4. A Terceira Seção assentou que a natureza e a quantidade da droga, isoladamente, não afastam a minorante do tráfico privilegiado e podem servir à modulação da fração de redução. Nos Temas n. 1.154 e 1.241/ STJ, fixou-se que o binômio deve ser valorado preferencialmente na terceira fase da dosimetria, para modular a fração de diminuição.
+  > 5. O Tribunal de origem afastou o redutor exclusivamente pela quantidade de drogas e registrou que não ficou comprovado que o réu fizesse do crime seu meio de vida. A ilegalidade é flagrante e se extrai das premissas do próprio acórdão. Em recurso exclusivo da defesa, não cabe agregar fundamento que a origem não adotou.
+  > 6. Reconhecida a minorante, a escolha da fração, à luz do binômio natureza e quantidade, também impugnada na apelação ministerial, cabe ao Tribunal de origem, que deverá, em seguida, fixar o regime inicial e examinar a substituição da pena privativa de liberdade por restritivas de direitos.
+  > IV. Dispositivo
+  > 7. Agravo em recurso especial não conhecido. Ordem concedida de ofício para reconhecer o tráfico privilegiado.
+  > (AREsp n. 3.342.253/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)

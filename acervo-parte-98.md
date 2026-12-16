@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 98 de 120 (decisões 971 a 980)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1080 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1079 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,31 +8,7 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 971. AgRg no REsp nº 2229060 / RS (STJ)
-- Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 30/03/2026.
-- Crime / Tema: Peculato
-- Resumo: Receber vencimentos sem trabalhar ("funcionário fantasma") não é peculato (art. 312 do CP), porque a remuneração pertence ao servidor; a falta pode ser apurada na via administrativa ou cível. Agravo do MP desprovido, mantida a absolvição do servidor.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2229060.pdf
-- Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NO RECURSO ESPECIAL. PECULATO. FUNCIONÁRIO FANTASMA. ATIPICIDADE DA CONDUTA. AGRAVO REGIMENTAL DESPROVIDO.
-  > I. CASO EM EXAME
-  > 1. Agravo regimental interposto pelo Ministério Público estadual contra decisão que deu provimento ao recurso especial para restabelecer a sentença absolutória, e absolver o recorrente do crime de peculato, na forma do art. 386, III, do Código de Processo Penal.
-  > 2. O Tribunal de Justiça do Estado do Rio Grande do Sul havia reformado a sentença absolutória, condenando os réus pela prática do crime de peculato, tipificado no art. 312, caput, do Código Penal, e concussão, tipificado no art. 316, caput, do Código Penal, com base em provas que indicavam a prática de "rachadinha" e a nomeação de "servidor fantasma".
-  > 3. O recorrente alegou a atipicidade da conduta, sustentando que o recebimento de remuneração sem contraprestação laboral não se amolda ao tipo penal de peculato, e que a questão deveria ser discutida na esfera administrativa ou cível.
-  > II. QUESTÃO EM DISCUSSÃO
-  > 4. A questão em discussão consiste em saber se a conduta de nomeação e recebimento de vencimentos sem contraprestação laboral, na figura do chamado "funcionário fantasma", configura o crime de peculato ou se é penalmente atípica, devendo ser apurada na esfera administrativa ou cível.
-  > III. RAZÕES DE DECIDIR
-  > 5. A jurisprudência do Superior Tribunal de Justiça consolidou o entendimento de que o pagamento de remuneração a servidores que não executaram suas atividades não configura o delito de peculato, pois se tratava de vencimentos devidos ao servidor.
-  > 6. A conduta de nomeação e recebimento de vencimentos sem contraprestação laboral, mesmo que questionável no âmbito administrativo ou cível, não se amolda ao tipo penal de peculato, sendo considerada penalmente atípica.
-  > 7. A ausência de contraprestação funcional pode justificar apuração no âmbito administrativo e/ou cível, mas não configura ilícito penal, pois os vencimentos efetivamente pertenciam ao servidor.
-  > IV. DISPOSITIVO E TESE
-  > 8. Resultado do Julgamento: Agravo regimental desprovido.
-  > Tese de julgamento:
-  > 1. A conduta de nomeação e recebimento de vencimentos sem contraprestação laboral, na figura do chamado "funcionário fantasma", é penalmente atípica e não configura o crime de peculato.
-  > 2. A ausência de contraprestação funcional pode justificar apuração no âmbito administrativo e/ou cível, mas não configura ilícito penal, pois os vencimentos efetivamente pertenciam ao servidor.
-  > (AgRg no REsp n. 2.229.060/RS, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 25/3/2026, DJEN de 30/3/2026.)
-
-## 972. AgRg no RHC nº 228842 / MS (STJ)
+## 971. AgRg no RHC nº 228842 / MS (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 17/03/2026.
 - Crime / Tema: Organização criminosa · Crimes contra a Administração Pública · Prisão e medidas cautelares
 - Resumo: Participar de organização criminosa não torna a preventiva obrigatória, nem após a Lei 15.272/2025 (art. 312, § 3º, II, do CPP): sem fato concreto de risco à instrução, cautelares alternativas bastam para crimes ligados à função pública. Preventiva substituída, com extensão aos corréus (art. 580 do CPP); agravo do MP desprovido.
@@ -62,7 +38,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 2. A substituição da prisão preventiva por medidas cautelares alternativas é possível quando estas se mostram suficientes para preservar a ordem pública e evitar a reiteração delitiva.
   > (AgRg no RHC n. 228.842/MS, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 11/3/2026, DJEN de 17/3/2026.)
 
-## 973. HC nº 1048611 / RS (STJ)
+## 972. HC nº 1048611 / RS (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 17/03/2026.
 - Crime / Tema: Execução penal
 - Resumo: A remição pelo trabalho pode ser comprovada por prova testemunhal idônea, mesmo de outros presos, sobretudo quando o Estado falhou em registrar o trabalho (art. 126 da LEP). Proibir de antemão essa prova é ilegal. Ordem concedida para o juízo da execução reanalisar a remição.
@@ -87,7 +63,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 2. A participação do Ministério Público e da administração carcerária na produção probatória pode assegurar a idoneidade da prova testemunhal para fins de remição pelo trabalho.
   > (HC n. 1.048.611/RS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 11/3/2026, DJEN de 17/3/2026.)
 
-## 974. AgRg no REsp nº 2237192 / RJ (STJ)
+## 973. AgRg no REsp nº 2237192 / RJ (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 16/03/2026.
 - Crime / Tema: Crimes contra o sistema financeiro e o mercado de capitais · Imparcialidade do juiz
 - Resumo: Suspeição de juiz acionista da empresa ligada à investigação (manipulação de mercado): a parcialidade é aferível objetivamente, e o prejuízo decorre dela. Mantida a anulação de todos os atos do magistrado.
@@ -101,7 +77,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 3. Agravo regimental a que se nega provimento.
   > (AgRg no REsp n. 2.237.192/RJ, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 11/3/2026, DJEN de 16/3/2026.)
 
-## 975. AgRg no HC nº 1017481 / RN (STJ)
+## 974. AgRg no HC nº 1017481 / RN (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 12/03/2026.
 - Crime / Tema: Tráfico de drogas · Prova digital · Fundada suspeita · Cabimento do HC
 - Resumo: O acesso da polícia às conversas do celular do corréu sem autorização judicial é ilícito. Essa prova e as dela derivadas devem ser desentranhadas, cabendo ao juízo verificar se há prova independente que sustente a condenação. A busca pessoal, feita com fundada suspeita, foi considerada válida (art. 244 do CPP).
@@ -127,7 +103,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 3. Provas obtidas de forma ilícita, em violação ao direito constitucional de proteção à intimidade e ao sigilo das comunicações, bem como todas as provas delas derivadas, devem ser desentranhadas dos autos.
   > (AgRg no HC n. 1.017.481/RN, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 4/3/2026, DJEN de 12/3/2026.)
 
-## 976. RHC nº 223931 / PE (STJ)
+## 975. RHC nº 223931 / PE (STJ)
 - Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 11/03/2026.
 - Crime / Tema: Tráfico de drogas · Associação para o tráfico · Inépcia da denúncia
 - Resumo: Denúncia inepta: imputar genericamente tráfico e associação para o tráfico, sem descrever a coordenação, a divisão de tarefas ou o vínculo estável entre os réus, viola o art. 41 do CPP. Registros policiais antigos e apreensões sem data, local e circunstâncias não suprem a falta. Ação penal trancada, com extensão aos corréus (art. 580 do CPP).
@@ -141,7 +117,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Recurso em habeas corpus provido, para determinar o trancamento da ação penal em relação ao recorrente, com extensão de efeitos aos corréus.
   > (RHC n. 223.931/PE, relator Ministro Og Fernandes, Sexta Turma, julgado em 3/3/2026, DJEN de 11/3/2026.)
 
-## 977. APn nº 927 / DF (STJ)
+## 976. APn nº 927 / DF (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Isabel Gallotti. Corte Especial. Publicado em 10/03/2026.
 - Crime / Tema: Lavagem de dinheiro · Prescrição
 - Resumo: A lavagem é crime autônomo: pode ser julgada antes do crime antecedente (corrupção e organização criminosa), bastando prova da infração antecedente, ainda que prescrita (art. 2º, II e § 1º, da Lei 9.613/1998). Na modalidade "ocultar", é permanente, e a prescrição corre da descoberta dos valores. A majorante do art. 1º, § 4º, só incide se a própria lavagem for praticada por organização criminosa. O dano moral coletivo exige ação própria. Conselheiro do TCE-RJ condenado a 13 anos e a esposa a 3 anos e 8 meses, com absolvições parciais. Vencidos quatro ministros, entre eles o revisor, que absolviam os réus.
@@ -167,7 +143,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 17. Ação penal julgada procedente em parte, porque: (a) absolvida a corré quanto às imputações do conjunto de fatos 1; (b) afastada a continuidade delitiva alegada quanto ao conjunto de fatos 2, beneficiando ambos os réus; (c) absolvidos ambos os réus quanto às imputações do conjunto de fatos 3.
   > (APn n. 927/DF, relatora Ministra Maria Isabel Gallotti, Corte Especial, julgado em 4/2/2026, DJEN de 10/3/2026.)
 
-## 978. REsp nº 2194002 / MS (STJ)
+## 977. REsp nº 2194002 / MS (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 04/03/2026.
 - Crime / Tema: Contrabando e descaminho · Continuidade delitiva
 - Resumo: Intervalo de mais de 30 dias entre os crimes não afasta, por si, a continuidade delitiva: reconhecida entre ciclos de contrabando com o mesmo modo de agir. REsp do MPF desprovido.
@@ -193,7 +169,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 2. A jurisprudência do Superior Tribunal de Justiça admite, de maneira excepcional, a flexibilização do interstício temporal máximo de 30 dias entre as condutas criminosas para fins de reconhecimento da continuidade delitiva, considerando as peculiaridades do caso concreto.
   > (REsp n. 2.194.002/MS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 25/2/2026, DJEN de 4/3/2026.)
 
-## 979. AgRg no HC nº 1014212 / ES (STJ)
+## 978. AgRg no HC nº 1014212 / ES (STJ)
 - Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 20/02/2026.
 - Crime / Tema: Homicídio qualificado · Associação criminosa · Prova digital · Quebra da cadeia de custódia · Prisão e medidas cautelares
 - Resumo: Dúvida razoável sobre a integridade da prova digital exige perícia oficial; preventiva substituída por cautelares enquanto a prova é verificada. Agravo parcialmente provido.
@@ -219,7 +195,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 2. Quando os principais elementos probatórios de autoria consistem em dados digitais cuja fidedignidade necessita de confirmação mediante exame pericial, a proporcionalidade recomenda a substituição da prisão preventiva por medidas cautelares diversas até a conclusão da diligência técnica.
   > (AgRg no HC n. 1.014.212/ES, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 10/2/2026, DJEN de 20/2/2026.)
 
-## 980. AgRg no AREsp nº 2583516 / TO (STJ)
+## 979. AgRg no AREsp nº 2583516 / TO (STJ)
 - Decisão colegiada. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 12/02/2026.
 - Crime / Tema: Lavagem de dinheiro
 - Resumo: Mantida absolvição por lavagem de dinheiro: depósito fracionado em conta própria/terceiros, sem dolo específico de ocultar/dissimular origem ilícita nem nexo causal com o crime antecedente, não configura o delito. Reexame vedado pelas Súmulas 7 e 83/STJ.
@@ -245,3 +221,9 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 3. A Súmula 7 do STJ impede o revolvimento do conjunto fático-probatório na via do recurso especial.
   > 4. A Súmula 83 do STJ é aplicável quando o acórdão recorrido está em consonância com a jurisprudência consolidada do Superior Tribunal de Justiça.
   > (AgRg no AREsp n. 2.583.516/TO, relator Ministro Messod Azulay Neto, Quinta Turma, julgado em 3/2/2026, DJEN de 12/2/2026.)
+
+## 980. RHC nº 226065 / PA (STJ)
+- Decisão monocrática. Relator: Min. Antonio Saldanha Palheiro. Sexta Turma. Publicado em 05/02/2026.
+- Crime / Tema: Homicídio · Tribunal do Júri · Acesso da defesa às provas
+- Resumo: Provas das medidas cautelares sigilosas (interceptações, quebras de sigilo e buscas) acessadas só tardiamente: anulados os atos desde a citação, com reabertura do prazo da resposta à acusação e acesso integral aos apensos antes de qualquer novo ato.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-226065.pdf

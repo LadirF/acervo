@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 64 de 120 (decisões 631 a 640)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1080 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1079 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,54 +8,48 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 631. Extn na Rcl nº 100.103 / SP (STF)
-- Decisão monocrática. Relator: Min. Dias Toffoli. Segunda Turma. Publicado em 12/11/2026.
-- Crime / Tema: Direito ao silêncio
-- Resumo: Convocado à CPI como testemunha, mas tratado na prática como investigado, pode deixar de comparecer e não é obrigado a firmar compromisso sobre fatos que possam incriminá-lo. Quarta extensão concedida, com salvo-conduto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-100103.pdf
-
-## 632. RE nº 1.631.265 / RS (STF)
+## 631. RE nº 1.631.265 / RS (STF)
 - Decisão monocrática. Relator: Min. Nunes Marques. Segunda Turma. Publicado em 12/11/2026.
 - Crime / Tema: Roubo · Execução penal
 - Resumo: A hediondez superveniente ao fato não impede o indulto: o TRF4 deve reanalisar o pedido de indulto da multa sem esse óbice. Recurso provido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1631265.pdf
 
-## 633. ARE nº 1.628.737 / SP (STF)
+## 632. ARE nº 1.628.737 / SP (STF)
 - Decisão monocrática. Relator: Min. Nunes Marques. Segunda Turma. Publicado em 12/11/2026.
 - Resumo: Agravo do MP em RE negado por falta de prequestionamento (Súmulas 282 e 356/STF); mantido o acórdão do STJ que restabeleceu a absolvição pelo júri.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1628737.pdf
 
-## 634. ARE nº 1.630.299 / PR (STF)
+## 633. ARE nº 1.630.299 / PR (STF)
 - Decisão monocrática. Relator: Min. Nunes Marques. Segunda Turma. Publicado em 12/11/2026.
 - Crime / Tema: Peculato
 - Resumo: Agravo do MP em RE negado por falta de prequestionamento (Súmula 282/STF); mantido o acórdão do TJPR que cassou a sentença por se basear em interceptação e quebra de sigilo declaradas ilícitas em HC de corréu, com nova sentença sem essa prova.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1630299.pdf
 
-## 635. ARE nº 1.630.300 / RS (STF)
+## 634. ARE nº 1.630.300 / RS (STF)
 - Decisão monocrática. Relator: Min. Nunes Marques. Segunda Turma. Publicado em 12/11/2026.
 - Crime / Tema: Execução penal
 - Resumo: Recurso do MP contra a progressão em prisão domiciliar sem monitoramento eletrônico desprovido, por falta de prequestionamento e reexame de fatos (Súmulas 282 e 279/STF); mantido o acórdão do TJRS.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1630300.pdf
 
-## 636. HC nº 1142147 / RS (STJ)
+## 635. HC nº 1142147 / RS (STJ)
 - Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 11/11/2026.
 - Crime / Tema: Execução penal
 - Resumo: Na unificação de penas, a prestação pecuniária só deixa de ser mantida se for incompatível com o cumprimento simultâneo da pena de prisão, e é compatível até com o regime semiaberto; HC não conhecido, mas ordem concedida de ofício para afastar a reconversão.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1142147.pdf
 
-## 637. AgRg no HC nº 1127688 / SP (STJ)
+## 636. AgRg no HC nº 1127688 / SP (STJ)
 - Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 11/11/2026.
 - Crime / Tema: Estupro de vulnerável · Revisão criminal · Testemunho indireto
 - Resumo: Retratação judicial da vítima, coerente com boletim de ocorrência da época, e falta de prova independente (os demais depoimentos só repetiam o relato dela) geram dúvida razoável. Condenado a 13 anos e 4 meses por estupro de vulnerável absolvido por HC de ofício.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1127688.pdf
 
-## 638. HC nº 1136349 / SC (STJ)
+## 637. HC nº 1136349 / SC (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 11/11/2026.
 - Crime / Tema: Execução penal
 - Resumo: Automutilação e recusa de alimentação, sem incitação dos demais presos a movimento de indisciplina, não configuram a falta grave do art. 50, I, da LEP, ainda que causem agitação. Restabelecida a decisão que não homologou a falta.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1136349.pdf
 
-## 639. EREsp nº 2211037 / SP (STJ)
+## 638. EREsp nº 2211037 / SP (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Terceira Seção. Publicado em 11/11/2026.
 - Resumo: Em recurso especial criminal, alegar negativa de prestação jurisdicional com base nos arts. 489, § 1º, e 1.022 do CPC não atrai, por si só, a Súmula 284/STF: o primeiro tem comando idêntico ao do art. 315, § 2º, do CPP e o segundo se aplica supletivamente ao art. 619 do CPP. Embargos providos; autos voltam à Sexta Turma, sem reconhecer omissão.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-eresp-2211037.pdf
@@ -72,7 +66,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. Embargos de divergência providos para afastar o óbice da Súmula 284/STF no capítulo relativo à negativa de prestação jurisdicional e determinar o retorno dos autos à Sexta Turma, com a fixação da seguinte tese: "Em recurso especial criminal, a alegação de negativa de prestação jurisdicional fundada nos arts. 489, § 1º, e 1.022 do Código de Processo Civil não atrai, por si só, o óbice da Súmula 284/STF, porquanto o primeiro veicula comando idêntico ao do art. 315, § 2º, do Código de Processo Penal, e o segundo aplica-se supletivamente ao processo penal, por força do art. 3º deste diploma, para densificar o conceito de omissão previsto em seu art. 619".
   > (EREsp n. 2.211.037/SP, relator Ministro Reynaldo Soares da Fonseca, Terceira Seção, julgado em 5/11/2026, DJEN de 11/11/2026.)
 
-## 640. AgRg no AREsp nº 3331551 / SP (STJ)
+## 639. AgRg no AREsp nº 3331551 / SP (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 11/11/2026.
 - Crime / Tema: Estelionato · Prescrição
 - Resumo: Esgotado o limite da suspensão do prazo prescricional pelo art. 366 do CPP (máximo da pena cominada, Súmula 415/STJ), a prescrição volta a correr e, pela pena em concreto, consumou-se antes da sentença. Agravo intempestivo; punibilidade extinta de ofício.
@@ -85,3 +79,16 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. Fixada a pena definitiva em 1 ano, 4 meses e 10 dias de reclusão, com trânsito em julgado para a acusação, o prazo prescricional é de 4 anos (art. 109, V, c/c o art. 110, § 1º, do CP), não influindo a reincidência no prazo da prescrição da pretensão punitiva (Súmula 220/STJ). Entre 10/7/2020 e a publicação da sentença condenatória, em 19/8/2025, transcorreram mais de 4 anos, consumando-se a prescrição da pretensão punitiva, na modalidade retroativa.
   > 5. Agravo regimental não provido. Habeas corpus concedido de ofício para declarar extinta a punibilidade do agravante, pela prescrição da pretensão punitiva, nos termos do art. 107, IV, do Código Penal.
   > (AgRg no AREsp n. 3.331.551/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 3/11/2026, DJEN de 11/11/2026.)
+
+## 640. RE nº 1.612.829 / SP (STF)
+- Decisão colegiada. Relator: Min. André Mendonça. Segunda Turma. Publicado em 11/11/2026.
+- Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
+- Resumo: Denúncia anônima isolada, sem investigação prévia, e autorização de ingresso negada pela mãe do réu não configuram fundadas razões (Tema 280/STF). Absolvição mantida por maioria; recurso do MPF desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1612829.pdf
+- Ementa oficial:
+  > DIREITO CONSTITUCIONAL E PROCESSUAL PENAL. RECURSO EXTRAORDINÁRIO. CONDENAÇÃO POR CRIME DE TRÁFICO DE DROGAS. AUSÊNCIA DE FUNDADAS RAZÕES PARA O INGRESSO NO DOMICÍLIO. DENÚNCIA ANÔNIMA E AUTORIZAÇÃO DESMENTIDA. RECURSO DESPROVIDO.
+  > I. CASO EM EXAME Trata-se de recurso extraordinário contra acórdão do STJ que manteve negou agravo regimental e manteve a absolvição do recorrido, acusado de tráfico de drogas, tendo em vista a entrada domiciliar dos policiais não precedida de mandado e desprovida de fundadas razões.
+  > II. QUESTÕES EM DISCUSSÃO Verificar se estão presentes os óbices ao conhecimento e eventual provimento do recurso e se, de fato, o acórdão recorrido violou frontalmente os dispositivos constitucionais invocados.
+  > III. RAZÕES DE DECIDIR Consoante entendimento do Plenário desta Suprema Corte, assentado no julgamento do Tema nº 280 do ementário da Repercussão Geral, nos crimes de natureza permanente — como neste caso, o tráfico de drogas, cuja consumação e consequente flagrância se prolongam no tempo —, é dispensável o mandado judicial para o ingresso forçado na residência do acusado, desde que presentes fundadas razões, as quais devem ser justificadas a posteriori. Assim, afora a controversa autorização de entrada na residência pela mãe do recorrido, rechaçada pelo STJ, constata-se que, de fato, não houve investigação prévia, campana, visualização prévia do réu, atitude suspeita, tentativa de fuga. A denúncia anônima restou isolada. A mãe do réu negou a autorização de entrada, restando isoladas as palavras dos policiais, sem qualquer elemento de corroboração.
+  > IV. DISPOSITIVO E TESE Recurso extraordinário ao qual se nega provimento.
+  > (STF, RE n. 1.612.829/SP, relator Ministro André Mendonça, Segunda Turma, julgado em 19/10/2026, DJe de 11/11/2026.)

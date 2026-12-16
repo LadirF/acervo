@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 25 de 120 (decisões 241 a 250)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1080 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1079 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,28 +8,7 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 241. AgRg no AREsp nº 3354163 / GO (STJ)
-- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Tráfico de drogas · Tráfico privilegiado
-- Resumo: Cerca de 850 g de maconha, balanças e caderno de anotações não afastam, por si, o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006; Temas 1.154 e 1.241/STJ) sem alto profissionalismo ou estrutura complexa, e guardar a droga para terceiro não basta; agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3354163.pdf
-- Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. TRÁFICO DE DROGAS. APREENSÃO DE CERCA DE 850G DE MACONHA. DUAS BALANÇAS DE PRECISÃO E CADERNO DE ANOTAÇÕES. ACUSADA PRIMÁRIA QUE GUARDAVA O ENTORPECENTE PARA TERCEIRO. PEDIDO DE AFASTAMENTO DA MINORANTE DO ART. 33, § 4º, DA LEI N. 11.343/2006. QUANTIDADE NÃO EXPRESSIVA E APETRECHOS COMUNS À MERCANCIA. INEXISTÊNCIA DE ALTO GRAU DE PROFISSIONALISMO OU DE ESTRUTURA COMPLEXA. ELEMENTOS EXIGIDOS PELOS TEMAS N. 1.154 E 1.241/STJ. OBJETOS QUE A RÉ ATRIBUIU AO DONO DA DROGA. VERSÃO NÃO DESCONSTITUÍDA PELA ACUSAÇÃO. CONCLUSÃO DIVERSA QUE EXIGE REEXAME DE PROVAS VEDADO PELA SÚMULA N. 7/STJ. PRECEDENTES INVOCADOS PELO MINISTÉRIO PÚBLICO INAPLICÁVEIS À ESPÉCIE. DESPROVIMENTO.
-  > I. Caso em exame
-  > 1. Agravo regimental interposto pelo Ministério Público Federal contra decisão que conheceu do agravo do Ministério Público estadual e negou provimento ao recurso especial, mantido o reconhecimento da minorante do art. 33, § 4º, da Lei n. 11.343/2006 em favor de ré denunciada por tráfico de drogas. Foram apreendidas porções de 78,910 g, 53,927 g e 715 g de maconha, duas balanças de precisão e um caderno com anotações. O Tribunal de origem registrou que a ré, primária e de bons antecedentes, guardava a droga para terceiro.
-  > 2. O agravante sustenta que a pretensão se limita à revaloração das premissas fixadas no acórdão recorrido e que a quantidade de droga, os apetrechos e a guarda para terceiro, em conjunto, revelam dedicação a atividades criminosas, o que distinguiria o caso dos precedentes citados na decisão agravada.
-  > II. Questão em discussão
-  > 3. A questão em discussão consiste em saber se as premissas fáticas fixadas no acórdão recorrido autorizam afastar a minorante do tráfico privilegiado por dedicação da ré a atividades criminosas.
-  > III. Razões de decidir
-  > 4. Segundo a tese firmada nos Temas n. 1.154 e 1.241/STJ, a quantidade de droga somente afasta, por si, a minorante quando incompatível com a figura do pequeno traficante. Fora dessa hipótese, deve estar associada a elementos como alto grau de profissionalismo, sofisticada logística de transporte ou complexa estrutura de armazenamento.
-  > 5. A maconha apreendida não alcança quantidade expressiva a esse ponto. Balanças de precisão e caderno de anotações são apetrechos comuns ao comércio de drogas e, no caso, não revelam profissionalismo nem estrutura complexa. A guarda da droga para terceiro, isoladamente, também não basta para afastar o benefício.
-  > 6. O Tribunal de origem concluiu que a versão da ré, que atribuiu o caderno e as balanças ao dono da droga, não foi desconstituída por outra prova da acusação. Afirmar a habitualidade da guarda ou o uso desses objetos pela ré exigiria reexame de provas, vedado pela Súmula n. 7/STJ.
-  > 7. Os precedentes invocados no agravo regimental, em sua maioria proferidos em habeas corpus contra o afastamento da minorante pelas instâncias ordinárias, ou relativos à quantidade associada à variedade de drogas, não se aplicam à espécie, na qual o cerne está na valoração dos elementos de prova.
-  > IV. Dispositivo
-  > 8. Agravo regimental desprovido.
-  > (AgRg no AREsp n. 3.354.163/GO, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
-
-## 242. AgRg no AREsp nº 3355752 / GO (STJ)
+## 241. AgRg no AREsp nº 3355752 / GO (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Homicídio qualificado · Crimes contra a administração da justiça · Tribunal do Júri · Pronúncia · Testemunho indireto
 - Resumo: A pronúncia não se sustenta em relatos indiretos, sem fonte originária identificável nem elemento material independente, nem em mero possível motivo (arts. 155 e 413 do CPP); agravo do MP desprovido, mantida a impronúncia da ré.
@@ -48,7 +27,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 6. Resultado do Julgamento: Agravo regimental improvido.
   > (AgRg no AREsp n. 3.355.752/GO, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
 
-## 243. AgRg no AREsp nº 3325532 / MG (STJ)
+## 242. AgRg no AREsp nº 3325532 / MG (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Estupro de vulnerável · Continuidade delitiva
 - Resumo: A pluralidade de vítimas não impede, por si só, a continuidade delitiva quando as circunstâncias objetivas e subjetivas a autorizam (art. 71 do CP); agravo do MP desprovido.
@@ -68,7 +47,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 7. Resultado do Julgamento: Agravo regimental improvido, mantida a decisão monocrática que reconheceu a continuidade delitiva.
   > (AgRg no AREsp n. 3.325.532/MG, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
 
-## 244. AgRg no AREsp nº 3366599 / SP (STJ)
+## 243. AgRg no AREsp nº 3366599 / SP (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Roubo · Dosimetria
 - Resumo: Condenação com punibilidade extinta cerca de 13 anos antes do novo crime pode deixar de ser valorada como maus antecedentes (art. 59 do CP; Tema 150/STF), mantida a pena-base no mínimo; agravo do MPF desprovido.
@@ -89,7 +68,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 8. Resultado do Julgamento: Agravo regimental improvido.
   > (AgRg no AREsp n. 3.366.599/SP, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
 
-## 245. AgRg no AREsp nº 3243251 / PA (STJ)
+## 244. AgRg no AREsp nº 3243251 / PA (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Fundada suspeita · Busca e apreensão
 - Resumo: A busca pessoal fundada só em nervosismo e em local conhecido pelo tráfico carece de fundada suspeita (art. 244 do CPP) e gera prova ilícita; agravo do MP desprovido (Súmulas 7 e 83/STJ), mantida a absolvição.
@@ -109,7 +88,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 9. Agravo regimental desprovido.
   > (AgRg no AREsp n. 3.243.251/PA, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
 
-## 246. EDcl no AgRg no REsp nº 2247536 / AL (STJ)
+## 245. EDcl no AgRg no REsp nº 2247536 / AL (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Fundada suspeita · Busca e apreensão
 - Resumo: Referências genéricas a nervosismo, comportamento anormal ou atitude suspeita não legitimam a busca pessoal (CPP, arts. 240, § 2º, e 244) e contaminam as provas derivadas; embargos do MP rejeitados, mantida a absolvição.
@@ -130,7 +109,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 8. Resultado do Julgamento: Embargos de declaração rejeitados.
   > (EDcl no AgRg no REsp n. 2.247.536/AL, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
 
-## 247. AgRg no AREsp nº 3370491 / SP (STJ)
+## 246. AgRg no AREsp nº 3370491 / SP (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
 - Resumo: Primariedade, bons antecedentes, ausência de elementos autônomos de habitualidade e pequena quantidade afastam a dedicação criminosa e autorizam o tráfico privilegiado em 2/3 (art. 33, § 4º, da Lei 11.343/2006); agravo da defesa improvido (Súmula 182/STJ), mas ordem de ofício: 1 ano e 8 meses, regime aberto e substituição.
@@ -154,7 +133,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 11. Agravo regimental improvido, com concessão de ordem de ofício para aplicar a causa de diminuição do art. 33, § 4º, da Lei 11.343/2006, na fração de 2/3, redimensionando a pena para 1 ano e 8 meses de reclusão e 167 dias-multa, fixando o regime inicial aberto e substituindo a pena privativa de liberdade por duas restritivas de direitos.
   > (AgRg no AREsp n. 3.370.491/SP, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
 
-## 248. AgRg no REsp nº 2292131 / RS (STJ)
+## 247. AgRg no REsp nº 2292131 / RS (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado
 - Resumo: Quantidade, natureza e balança, sem elementos adicionais de profissionalismo ou dedicação estável, não afastam o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006); agravo do MP desprovido.
@@ -174,7 +153,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 7. Resultado do Julgamento: Agravo regimental improvido.
   > (AgRg no REsp n. 2.292.131/RS, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
 
-## 249. AgRg no AREsp nº 3345860 / SP (STJ)
+## 248. AgRg no AREsp nº 3345860 / SP (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Confissão espontânea · Dosimetria
 - Resumo: A confissão qualificada compensa integralmente com a reincidência específica quando não há multirreincidência (arts. 65, III, “d”, e 67 do CP); agravo do MP desprovido.
@@ -195,7 +174,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 8. Resultado do Julgamento: Agravo regimental improvido.
   > (AgRg no AREsp n. 3.345.860/SP, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
 
-## 250. AgRg no REsp nº 2283831 / AL (STJ)
+## 249. AgRg no REsp nº 2283831 / AL (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Homicídio no trânsito · Tribunal do Júri
 - Resumo: Embriaguez e excesso de velocidade, sem circunstâncias concretas de assentimento ao resultado morte, não bastam para o dolo eventual; veredito condenatório cassado por manifesta contrariedade às provas (art. 593, III, d, e § 3º, do CPP), com novo júri; agravo do MPF desprovido.
@@ -214,3 +193,25 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > IV. Dispositivo e tese
   > 7. Resultado do Julgamento: Agravo regimental improvido, mantida a decisão monocrática que cassou o veredito por manifesta contrariedade às provas e determinou novo julgamento pelo Tribunal do Júri.
   > (AgRg no REsp n. 2.283.831/AL, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
+
+## 250. AgRg no REsp nº 2191442 / PB (STJ)
+- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Crimes contra a Administração Pública
+- Resumo: Acórdão não unânime que condena em apelação do MP, com voto vencido sobre a suficiência da prova, admite embargos infringentes da defesa (art. 609, parágrafo único, do CPP; Súmula 207/STJ); agravo do MPF desprovido, com retorno à origem para julgá-los.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2191442.pdf
+- Ementa oficial:
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL NO RECURSO ESPECIAL. EMBARGOS INFRINGENTES. NÃO CONHECIMENTO. VOTO VENCIDO SOBRE O MÉRITO PENAL. VIOLAÇÃO DO ART. 609, PARÁGRAFO ÚNICO, DO CPP. INTEMPESTIVIDADE DO RECURSO ESPECIAL AFASTADA. AGRAVO DO MPF IMPROVIDO.
+  > I. Caso em exame
+  > 1. O recurso. Agravo regimental interposto contra decisão monocrática que deu parcial provimento ao recurso especial, para reconhecer ofensa ao art. 609, parágrafo único, do CPP e determinar o retorno dos autos à origem para julgamento do mérito dos embargos infringentes opostos pelas defesas.
+  > 2. Fato relevante. O MPF sustenta a intempestividade do recurso especial, sob o argumento de que a oposição de embargos infringentes não conhecidos não suspende ou interrompe o prazo para a interposição de recursos subsequentes, afirmando, ainda, que os embargos infringentes opostos na origem seriam manifestamente incabíveis.
+  > II. Questão em discussão
+  > 3. A questão em discussão consiste em saber se o recurso especial interposto pela defesa é intempestivo em razão de os embargos infringentes opostos na origem não terem sido conhecidos.
+  > III. Razões de decidir
+  > 4. O STJ possui consolidado entendimento no sentido de que a oposição de embargos infringentes, quando não conhecidos, não interrompe ou suspende o prazo para interposição do recurso especial, cujo termo inicial equivale à intimação do acórdão embargado.
+  > 5. Hipótese em que os embargos infringentes foram opostos contra acórdão não unânime desfavorável à defesa, especificamente quanto à matéria objeto de controvérsia (existência de elementos de prova suficientes para justificar a condenação pela prática de crime licitatório).
+  > 6. Diante de julgado não unânime quanto ao mérito penal, consistia em ônus processual da defesa a oposição dos embargos infringentes, sob pena de restar inviabilizado o acesso à instância recursal extraordinária, nos termos da Súmula n. 207/STJ, segundo a qual: "É inadmissível recurso especial quando cabíveis embargos infringentes contra o acórdão proferido no tribunal de origem".
+  > 7. Não pode a defesa, portanto, ser penalizada por ter cumprido o que orienta a jurisprudência. Diante de votação não unânime sobre ponto central da ação penal (existência ou não de elementos suficientes para condenar réus pela prática de crime licitatório), não apenas era faculdade, mas verdadeiro ônus processual, a oposição de embargos infringentes, não conhecidos pela Corte Regional em desacordo com o art. 609, parágrafo único, do CPP.
+  > 8. No âmbito do recurso especial, não cabe pronunciamento sobre eventual violação constitucional, ainda que para fins de prequestionamento, sob pena de usurpação da competência exclusiva do STF.
+  > IV. Dispositivo
+  > 9. Resultado do Julgamento: Agravo regimental improvido.
+  > (AgRg no REsp n. 2.191.442/PB, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)

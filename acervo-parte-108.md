@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 108 de 120 (decisões 1071 a 1080)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1080 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1079 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,26 +8,7 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 1071. HC nº 560552 / RS (STJ)
-- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 26/02/2021.
-- Crime / Tema: Homicídio qualificado · Pronúncia · Tribunal do Júri
-- Resumo: Pronúncia exige padrão probatório mais elevado e não pode se apoiar só em elementos extrajudiciais (arts. 155 e 413 do CPP). HC não conhecido; ordem concedida de ofício para despronunciar.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-560552.pdf
-- Ementa oficial:
-  > PROCESSO PENAL. HABEAS CORPUS SUBSTITUTIVO DE RECURSO PRÓPRIO. HOMICÍDIO QUALIFICADO E TENTATIVA DE HOMICÍDIO QUALIFICADO. ALEGADA OFENSA AO ART. 155 DO CÓDIGO DE PROCESSO PENAL. PRONÚNCIA FUNDADA EM ELEMENTOS EXCLUSIVAMENTE EXTRAJUDICIAIS. INSUFICIÊNCIA. PRECEDENTES. PADRÃO PROBATÓRIO ELEVADO. COGNIÇÃO APROFUNDADA. VIOLAÇÃO AOS PRINCÍPIOS DO CONTRADITÓRIO E DA PLENITUDE DE DEFESA. INVOCAÇÃO DO IN DUBIO PRO SOCIETATE PARA JUSTIFICAR A DECISÃO DE PRONÚNCIA. IMPOSSIBILIDADE. HABEAS CORPUS NÃO CONHECIDO. ORDEM CONCEDIDA DE OFÍCIO.
-  > 1. Esta Corte ― HC 535.063, Terceira Seção, Rel. Ministro Sebastião Reis Junior, julgado em 10/6/2020 ― e o Supremo Tribunal Federal ― AgRg no HC 180.365, Primeira Turma, Rel. Min. Rosa Weber, julgado em 27/3/2020; AgRg no HC 147.210, Segunda Turma, Rel. Min. Edson Fachin, julgado em 30/10/2018 ― , pacificaram orientação no sentido de que não cabe habeas corpus substitutivo do recurso legalmente previsto para a hipótese, impondo-se o não conhecimento da impetração, salvo quando constatada a existência de flagrante ilegalidade no ato judicial impugnado.
-  > 2. In casu, o Tribunal local manteve a decisão que pronunciou os réus, com base em dois depoimentos extrajudiciais, o da testemunha Kauã de Machado Machado, que não foi confirmado na fase processual e o da testemunha Welington Alves dos Santos, que assumiu caráter não repetível, em razão de seu desaparecimento durante a instrução.
-  > 3. Note-se a ausência de indícios suficientes de autoria delitiva (art. 413 do CPP) submetidos ao devido processo legal, carecendo, portanto, a referenciada prova, de judicialização apta a embasar a pronúncia.
-  > 4. Força argumentativa das convicções dos magistrados. Provas submetidas ao contraditório e à ampla defesa. No Estado Democrático de Direito, o mínimo flerte com decisões despóticas não é tolerado, e a liberdade do cidadão só pode ser restringida após a superação do princípio da presunção de inocência, medida que se dá por meio de procedimento realizado sob o crivo do devido processo legal.
-  > 5. Art. 155 do CPP. Prova produzida extrajudicialmente. Elemento cognitivo formado sem o devido processo legal, princípio garantidor das liberdades públicas e limitador do arbítrio estatal.
-  > 6. Na hipótese, optar pela pronúncia implica considerar suficiente a existência de prova inquisitorial para submeter o réu ao Tribunal do Júri sem que se precisasse, em última análise, de nenhum elemento de prova a ser produzido judicialmente. Ou seja, significa inverter a ordem de relevância das fases da persecução penal, conferindo maior juridicidade a um procedimento administrativo realizado sem as garantias do devido processo legal em detrimento do processo penal, o qual é regido por princípios democráticos e por garantias fundamentais.
-  > 7. Opção legislativa. Procedimento escalonado. Diante da possibilidade da perda de um dos bens mais caros ao cidadão ― a liberdade ― , o Código de Processo Penal submeteu o início dos trabalhos do Tribunal do Júri a uma cognição judicial antecedente. Perfunctória, é verdade, mas munida de estrutura mínima a proteger o cidadão do arbítrio e do uso do aparelho repressor do Estado para satisfação da sanha popular por vingança cega, desproporcional e injusta.
-  > 8. O standard probatório relativo à pronúncia é mais alto que o de uma decisão qualquer (exceto condenação de meritis). A cognição, nela, é ― transpondo para o processo penal as lições de Kazuo Watanabe (Cognição no Processo Civil, São Paulo: Saraiva, 2012) para o processo civil ― muito mais profunda. Por isso, a pronúncia, exigindo um padrão de prova mais elevado, dado que requer cognição mais aprofundada, não pode se contentar unicamente com elementos probatórios que não foram submetidos ao contraditório.
-  > 9. Impossibilidade de se admitir a pronúncia de acusado com base em indícios derivados do inquérito policial. Precedentes.
-  > 10. Habeas corpus não conhecido. Ordem concedida de ofício para cassar o acórdão atacado e despronunciar os pacientes.
-  > (HC n. 560.552/RS, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 23/2/2021, DJe de 26/2/2021.)
-
-## 1072. Súmula nº 643 (STJ)
+## 1071. Súmula nº 643 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
 - Súmula aprovada pela Terceira Seção em 10/02/2021. Publicado em 17/02/2021.
 - Crime / Tema: Execução penal
@@ -37,7 +18,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > A execução da pena restritiva de direitos depende do trânsito em julgado da condenação.
   > (Súmula n. 643, Terceira Seção, julgado em 10/2/2021, DJe de 17/2/2021.)
 
-## 1073. Súmula nº 644 (STJ)
+## 1072. Súmula nº 644 (STJ)
 - **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
 - Súmula aprovada pela Terceira Seção em 10/02/2021. Publicado em 17/02/2021.
 - Crime / Tema: Nulidade processual
@@ -47,7 +28,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > O núcleo de prática jurídica deve apresentar o instrumento de mandato quando constituído pelo réu hipossuficiente, salvo nas hipóteses em que é nomeado pelo juízo.
   > (Súmula n. 644, Terceira Seção, julgado em 10/2/2021, DJe de 17/2/2021.)
 
-## 1074. Súmula nº 645 (STJ)
+## 1073. Súmula nº 645 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
 - Súmula aprovada pela Terceira Seção em 10/02/2021. Publicado em 17/02/2021.
 - Crime / Tema: Crimes contra a Administração Pública
@@ -57,7 +38,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > O crime de fraude à licitação é formal, e sua consumação prescinde da comprovação do prejuízo ou da obtenção de vantagem.
   > (Súmula n. 645, Terceira Seção, julgado em 10/2/2021, DJe de 17/2/2021.)
 
-## 1075. HC nº 611918 / SP (STJ)
+## 1074. HC nº 611918 / SP (STJ)
 - Decisão colegiada. Relator: Min. Nefi Cordeiro. Sexta Turma. Publicado em 11/12/2020.
 - Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
 - Resumo: Denúncia anônima sem investigação prévia não legitima o ingresso. Ser abordado com droga em local conhecido como ponto de tráfico também não autoriza entrar na casa, porque não indica crime permanente lá dentro. Provas ilícitas e réu absolvido.
@@ -69,7 +50,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 3. Habeas corpus concedido para reconhecer a ilicitude da apreensão da droga, pela violação de domicílio, e, consequentemente, absolver o paciente RAFAEL AUGUSTO NUNES.
   > (HC n. 611.918/SP, relator Ministro Nefi Cordeiro, Sexta Turma, julgado em 7/12/2020, DJe de 11/12/2020.)
 
-## 1076. ApCrim nº 1.0702.16.075074-2/001 (TJMG)
+## 1075. ApCrim nº 1.0702.16.075074-2/001 (TJMG)
 - Decisão colegiada. Relator: Des. Rubens Gabriel Soares. 6ª Câmara Criminal. Publicado em 30/11/2020.
 - Crime / Tema: Crimes contra a administração da justiça · Colaboração premiada
 - Resumo: Não se condena só com base em delação (art. 4º, § 16, III, da Lei 12.850/13); a corroboração exige elementos específicos sobre a conduta de cada réu, não genéricos. Réu absolvido.
@@ -83,7 +64,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 05. Tendo a apelação defensiva sido provida para absolver o acusado em face de todas as imputações delitivas, resta prejudicado o recurso ministerial exclusivamente dirigido ao recrudescimento das reprimendas e do regime prisional.
   > (TJMG, Apelação Criminal n. 1.0702.16.075074-2/001, relator Desembargador Rubens Gabriel Soares, 6ª Câmara Criminal, julgado em 24/11/2020, publicado em 30/11/2020.)
 
-## 1077. RESE nº 1.0024.12.210216-3/001 (TJMG)
+## 1076. RESE nº 1.0024.12.210216-3/001 (TJMG)
 - Decisão colegiada. Relator: Des. Nelson Missias de Morais. 2ª Câmara Criminal. Publicado em 28/08/2020.
 - Crime / Tema: Homicídio qualificado · Pronúncia · Testemunho indireto · Tribunal do Júri
 - Resumo: Pronúncia sustentada só em boatos e testemunho indireto não se mantém: 1º recorrente impronunciado. Para os outros dois, pronúncia mantida com indícios do inquérito, sem ofensa ao art. 155 do CPP, decotado o motivo fútil.
@@ -99,7 +80,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > - Primeiro recurso provido e segundo recurso provido em parte.
   > (TJMG, Recurso em Sentido Estrito n. 1.0024.12.210216-3/001, relator Desembargador Nelson Missias de Morais, 2ª Câmara Criminal, julgado em 20/8/2020, publicado em 28/8/2020.)
 
-## 1078. REsp nº 1871856 / SE (STJ)
+## 1077. REsp nº 1871856 / SE (STJ)
 - Decisão colegiada. Relator: Min. Nefi Cordeiro. Sexta Turma. Publicado em 30/06/2020.
 - Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
 - Resumo: No tráfico, a flagrância permanente não basta, por si só, para a busca domiciliar sem mandado. Denúncia anônima sem outros elementos, sem investigação prévia, não é justa causa. Provas nulas, assim como as derivadas; réu absolvido (art. 386, II, do CPP).
@@ -112,7 +93,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. Recurso especial provido para reconhecer a ilicitude das provas obtidas por meio de violação de domicílio e dela derivadas, por conseguinte, absolver o recorrente, com fulcro no art. 386, II, do CPP.
   > (REsp n. 1.871.856/SE, relator Ministro Nefi Cordeiro, Sexta Turma, julgado em 23/6/2020, DJe de 30/6/2020.)
 
-## 1079. AgRg no HC nº 157.627 / PR (STF)
+## 1078. AgRg no HC nº 157.627 / PR (STF)
 - Decisão colegiada. Relator: Min. Edson Fachin; redator do acórdão: Min. Ricardo Lewandowski. Segunda Turma. Publicado em 17/03/2020.
 - Crime / Tema: Corrupção passiva · Lavagem de dinheiro · Colaboração premiada
 - Resumo: Memoriais dos réus colaboradores, com carga acusatória, devem preceder os dos delatados; prazo comum ofende o contraditório e a ampla defesa. Julgamento anulado a partir do fim da instrução. Precedente que originou a tese do HC nº 166.373.
@@ -125,7 +106,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > IV – Agravo regimental provido, para conhecer e conceder a ordem.
   > (STF, AgRg no HC n. 157.627/PR, relator Ministro Edson Fachin, redator do acórdão Ministro Ricardo Lewandowski, Segunda Turma, julgado em 27/8/2019, DJe de 17/3/2020.)
 
-## 1080. Súmula nº 639 (STJ)
+## 1079. Súmula nº 639 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
 - Súmula aprovada pela Terceira Seção em 27/11/2019. Publicado em 02/12/2019.
 - Crime / Tema: Execução penal
@@ -134,3 +115,14 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 - Ementa oficial:
   > Não fere o contraditório e o devido processo decisão que, sem ouvida prévia da defesa, determine transferência ou permanência de custodiado em estabelecimento penitenciário federal.
   > (Súmula n. 639, Terceira Seção, julgado em 27/11/2019, DJe de 2/12/2019.)
+
+## 1080. AgRg no REsp nº 1838513 / RS (STJ)
+- Decisão colegiada. Relator: Min. Antonio Saldanha Palheiro. Sexta Turma. Publicado em 21/11/2019.
+- Crime / Tema: Homicídio qualificado · Pronúncia · Testemunho indireto · Tribunal do Júri
+- Resumo: Pronúncia não pode se basear exclusivamente em boatos e testemunho de ouvir dizer sem indicação da fonte. Agravo do MPF desprovido; despronúncia mantida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-1838513.pdf
+- Ementa oficial:
+  > AGRAVO REGIMENTAL NO RECURSO ESPECIAL. HOMICÍDIO QUALIFICADO. PRONÚNCIA FUNDAMENTADA EXCLUSIVAMENTE EM BOATOS E EM TESTEMUNHA DE "OUVIR DIZER". AGRAVO DESPROVIDO.
+  > 1. "Muito embora a análise aprofundada dos elementos probatórios seja feita somente pelo Tribunal Popular, não se pode admitir, em um Estado Democrático de Direito, a pronúncia baseada, exclusivamente, em testemunho indireto (por ouvir dizer) como prova idônea, de per si, para submeter alguém a julgamento pelo Tribunal Popular." (REsp n. 1674198/MG, relator Ministro ROGERIO SCHIETTI CRUZ, SEXTA TURMA, julgado em 5/12/2017, DJe 12/12/2017, grifei).
+  > 2. Agravo regimental desprovido.
+  > (AgRg no REsp n. 1.838.513/RS, relator Ministro Antonio Saldanha Palheiro, Sexta Turma, julgado em 19/11/2019, DJe de 21/11/2019.)

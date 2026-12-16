@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 24 de 120 (decisões 231 a 240)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1080 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1079 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,22 +8,7 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 231. AgRg no AREsp nº 3252289 / PE (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Crimes contra a dignidade sexual · Dosimetria
-- Resumo: Em recurso exclusivo da defesa, não se mantém a pena-base com fundamentos novos após afastar circunstâncias negativas (arts. 617 do CPP e 59 do CP; Tema 1.214/STJ); pena reduzida a 8 anos, mantidos a condenação e o regime fechado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3252289.pdf
-- Ementa oficial:
-  > AGRAVO REGIMENTAL EM AGRAVO EM RECURSO ESPECIAL. ESTUPRO QUALIFICADO. PRETENSÃO ABSOLUTÓRIA. INSUFICIÊNCIA PROBATÓRIA. SÚMULA 7/STJ. ART. 155 DO CPP. VIOLAÇÃO NÃO CONFIGURADA. DOSIMETRIA. RECURSO EXCLUSIVO DA DEFESA. AFASTAMENTO DE CIRCUNSTÂNCIAS JUDICIAIS NEGATIVAS. MANUTENÇÃO DA PENA-BASE COM FUNDAMENTOS NOVOS. REFORMATIO IN PEJUS. ART. 617 DO CPP. TEMA N. 1.214/STJ. REDUÇÃO PROPORCIONAL DA PENA-BASE. REDIMENSIONAMENTO DA REPRIMENDA. REGIME INICIAL FECHADO MANTIDO.
-  > 1. A revisão da conclusão das instâncias ordinárias acerca da autoria delitiva e da suficiência probatória demanda revolvimento do conjunto fático-probatório, providência vedada pela Súmula 7/STJ.
-  > 2. Não há ofensa ao art. 155 do CPP quando a condenação se apoia em provas produzidas sob o contraditório judicial.
-  > 3. Configura reformatio in pejus a manutenção da pena-base, em recurso exclusivo da defesa, mediante agregação de fundamentos novos às vetoriais remanescentes após o afastamento de circunstâncias judiciais negativas anteriormente reconhecidas.
-  > 4. Nos termos do Tema Repetitivo n. 1.214/STJ, é obrigatória a redução proporcional da pena-base quando afastadas circunstâncias judiciais desfavoráveis em recurso exclusivo da defesa.
-  > 5. Pena redimensionada para 8 anos de reclusão e 10 dias-multa. Mantido o regime inicial fechado em razão das circunstâncias judiciais desfavoráveis remanescentes e das peculiaridades concretas do delito.
-  > 6. Agravo regimental parcialmente provido para reconsiderar a decisão agravada e, consequentemente, conhecer parcialmente do recurso especial e, nessa extensão, dar-lhe parcial provimento para reconhecer a ocorrência de reformatio in pejus na primeira fase da dosimetria e promover o redimensionamento da pena.
-  > (AgRg no AREsp n. 3.252.289/PE, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
-
-## 232. REsp nº 2101270 / SC (STJ)
+## 231. REsp nº 2101270 / SC (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Crimes contra a saúde pública e as relações de consumo · Organização criminosa · Receptação · Furto
 - Resumo: Os crimes do art. 7º, II e IX, da Lei 8.137/1990 deixam vestígios e exigem perícia (art. 158 do CPP); sem laudo não há materialidade e os réus são absolvidos desse crime, por maioria, mantidas as condenações por furto, receptação e organização criminosa.
@@ -32,7 +17,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > RECURSOS ESPECIAIS. PENAL E PROCESSUAL PENAL. FURTO QUALIFICADO PELO CONCURSO DE AGENTES E ABUSO DE CONFIANÇA, RECEPTAÇÃO SIMPLES E QUALIFICADA, CRIME CONTRA AS RELAÇÕES DE CONSUMO E ORGANIZAÇÃO CRIMINOSA. RESP DE ROBSON MARCONI DOS SANTOS. VIOLAÇÃO DOS ARTS. 155 DO CPP, 158 DO CPP E 7º, IX, DA LEI N. 8.137/1990. CRIME CONTRA AS RELAÇÕES DE CONSUMO (ART. 7º, II E IX, DA LEI N. 8.137/1990). PLEITO DE ABSOLVIÇÃO. ALEGAÇÃO DE AUSÊNCIA DE PERÍCIA VÁLIDA. VERIFICAÇÃO. OCORRÊNCIA. MATERIALIDADE DELITIVA NÃO DEMONSTRADA. JURISPRUDÊNCIA DO STJ. PEDIDO DE GRATUIDADE DA JUSTIÇA. INVIABILIDADE NA VIA ELEITA. VERIFICAÇÃO DE MISERABILIDADE. EXAME QUE DEVE SER FEITO PELO JUÍZO DA EXECUÇÃO. PRECEDENTES. RESP DE LUIS MATHEUS JAYMES PENNA. VIOLAÇÃO DOS ARTS. 564, IV, DO CPP; 155 DO CPP; 41 E 395, I E III, DO CPP; E 158 DO CPP. TESE DE NULIDADE DO ACÓRDÃO. ALEGAÇÃO DE QUEBRA DE SIGILO TELEFÔNICO QUE NÃO FOI AUTORIZADA JUDICIALMENTE. IMPROCEDÊNCIA. MATÉRIA ARGUIDA EM SEDE DE EMBARGOS DE DECLARAÇÃO. INOVAÇÃO RECURSAL. PRECLUSÃO. PRESENÇA DE OUTROS ELEMENTOS PROVA VÁLIDOS E INDEPENDENTES. ALEGAÇÃO DE AUSÊNCIA DE JUSTA CAUSA. INÉPCIA DA DENÚNCIA. SUPERAÇÃO PELA SUPERVENIÊNCIA DE SENTENÇA CONDENATÓRIA. PREENCHIMENTO DOS REQUISITOS NECESSÁRIOS AO INÍCIO DA PERSECUÇÃO PENAL E À GARANTIA DO PLENO EXERCÍCIO DA DEFESA. VERIFICAÇÃO. OCORRÊNCIA. PLEITO DE ABSOLVIÇÃO POR ATIPICIDADE DELITIVA E AUSÊNCIA DE PROVAS. PARCIAL PROCEDÊNCIA. CONJUNTO PROBATÓRIO QUE COMPROVOU O FURTO REITERADO E SEU MODUS OPERANDI, BEM COMO A ORGANIZAÇÃO CRIMINOSA COM DIVISÃO DE TAREFAS E ESTABILIDADE. INVIABILIDADE DE REVISÃO. SÚMULA 7/STJ. CRIME CONTRA A RELAÇÃO DE CONSUMO. ABSOLVIÇÃO. ADOTADOS OS FUNDAMENTOS COLACIONADOS NO RESP DE ROBSON MARCONI DOS SANTOS. RESP DE ANTÔNIO CARLOS DA SILVA, DELCIR ANTÔNIO DA SILVA, MAIKON DOUGLAS DA SILVA DE PAULA, MICHEL DE LIMA FERREIRA E UILITON DENIS GOMES DE SOUZA. VIOLAÇÃO DOS ARTS. 158 DO CPP; 1º, § 1º, DA LEI N. 12.850/2013; 33, § 3º, DO CP; E 85 DA LEI N. 7.210/1984. CRIME CONTRA A RELAÇÃO DE CONSUMO. ABSOLVIÇÃO. ADOTADOS OS FUNDAMENTOS COLACIONADOS NO RESP DE ROBSON MARCONI DOS SANTOS. DISSÍDIO JURISPRUDENCIAL. PREJUDICIALIDADE. PLEITO DE DETRAÇÃO PENAL AO RECORRENTE ANTÔNIO. CARÊNCIA DE PREQUESTIONAMENTO. NÃO OPOSIÇÃO DE EMBARGOS DE DECLARAÇÃO. ÓBICE DA SÚMULA 211/STJ. PEDIDO DE DESCLASSIFICAÇÃO DO CRIME DE ORGANIZAÇÃO CRIMINOSA PARA ASSOCIAÇÃO CRIMINOSA. NÃO CABIMENTO. ELEMENTARES DO ART. 1º, § 1º, DA LEI N. 12.850/2013 COMPROVADAS E REQUISITO OBJETIVO DE INFRAÇÕES COM PENA MÁXIMA SUPERIOR A 4 ANOS ATENDIDO. INVIABILIDADE DE ALTERAÇÃO. SÚMULA 7/STJ. PEDIDO DE ABRANDAMENTO DO REGIME PRISIONAL. ALEGAÇÃO DA POSSIBILIDADE DE INTERPRETAÇÃO EXTENSIVA DO ART. 33, § 3º, DO CP. COMPENSAÇÃO DE VETORES NEGATIVADOS COM OUTROS FAVORÁVEIS AO RECORRENTE. PRÁTICA NÃO ADMITIDA PELA JURISPRUDÊNCIA DO STJ. PEDIDO DE APLICAÇÃO DO REGIME SEMIABERTO HARMONIZADO. INSTÂNCIA ORDINÁRIA QUE NÃO TRATOU DA CAPACIDADE CARCERÁRIA OU DOS PARÂMETROS DA EXECUÇÃO PENAL. MATÉRIA PROPOSTA NÃO APRECIADA PELO TRIBUNAL DE ORIGEM SOB O ENFOQUE APRESENTADO PELOS RECORRENTES. NÃO CONHECIMENTO. AUSÊNCIA DE INDICAÇÃO DE VIOLAÇÃO DO ART. 619 DO CPP. PREQUESTIONAMENTO FICTO. INAPLICABILIDADE. INCIDÊNCIA DA SÚMULA 211/STJ. Recurso especial de Robson Marconi dos Santos parcialmente provido nos termos do dispositivo. Recursos especiais de Luis Matheus Jaymes Penna, Antônio Carlos da Silva, Delcir Antônio da Silva, Maikon Douglas da Silva de Paula, Michel de Lima Ferreira e Uiliton Denis Gomes de Souza parcialmente conhecidos e, nessa extensão, providos, em parte, nos termos do dispositivo.
   > (REsp n. 2.101.270/SC, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
 
-## 233. REsp nº 2249684 / MT (STJ)
+## 232. REsp nº 2249684 / MT (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Fundada suspeita · Busca e apreensão
 - Resumo: Nervosismo, mudança de direção ao avistar a viatura e local conhecido pelo tráfico não constituem fundada suspeita para a busca pessoal (arts. 157 e 244 do CPP); provas ilícitas e absolvição, por maioria, com extensão ao corréu.
@@ -41,19 +26,19 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > RECURSO ESPECIAL. LEGISLAÇÃO EXTRAVAGANTE. TRÁFICO DE DROGAS. DISSÍDIO JURISPRUDENCIAL E VIOLAÇÃO DOS ARTS. 157, CAPUT E § 1º, E 244, AMBOS DO CPP. NULIDADE. PROVAS ILÍCITAS. TEORIA DOS FRUTOS DA ÁRVORE ENVENENADA. BUSCA PESSOAL. ABORDAGEM POLICIAL SEM A APRESENTAÇÃO DE FUNDADAS RAZÕES. VERIFICAÇÃO. OCORRÊNCIA. SUPORTE NA DEMONSTRAÇÃO DE NERVOSISMO DO RECORRENTE E NO FATO DE O LOCAL SER CONHECIDO PELO COMÉRCIO DE DROGAS. NULIDADE DAS PROVAS OBTIDAS. ABSOLVIÇÃO QUE SE IMPÕE. SENTENÇA RESTABELECIDA. Recurso especial provido nos termos do dispositivo.
   > (REsp n. 2.249.684/MT, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
 
-## 234. AREsp nº 3300183 / MS (STJ)
+## 233. AREsp nº 3300183 / MS (STJ)
 - Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
 - Resumo: Ingresso domiciliar sem mandado fundado em narrativa policial inverossímil é ilegal, com exclusão das provas derivadas (art. 157 do CPP); acusados absolvidos.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3300183.pdf
 
-## 235. REsp nº 2281324 / PA (STJ)
+## 234. REsp nº 2281324 / PA (STJ)
 - Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Associação para o tráfico
 - Resumo: Sem apreensão nem laudo da droga, interceptações e depoimentos não provam a materialidade do tráfico (art. 386, II, do CPP; HC 686.312/MS, Terceira Seção); absolvição do tráfico, mantida a condenação por associação.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2281324.pdf
 
-## 236. AgRg no AREsp nº 3212948 / GO (STJ)
+## 235. AgRg no AREsp nº 3212948 / GO (STJ)
 - Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Crimes contra a ordem tributária
 - Resumo: A absolvição por ausência de dolo no art. 1º, I, da Lei 8.137/1990 não é revista em recurso especial do MP (Súmula 7/STJ); agravo ministerial desprovido, mantida a absolvição.
@@ -77,7 +62,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 3. É cabível a aplicação da Súmula n. 568/STJ para negar provimento a recurso especial em consonância com entendimento jurisprudencial dominante.
   > (AgRg no AREsp n. 3.212.948/GO, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
 
-## 237. AgRg no REsp nº 2259092 / RS (STJ)
+## 236. AgRg no REsp nº 2259092 / RS (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Armas de fogo (Estatuto do Desarmamento) · Dosimetria
 - Resumo: Munições apreendidas com petrechos do tráfico, com nexo finalístico, são absorvidas pelo tráfico e atraem a majorante do art. 40, IV, da Lei 11.343/2006, e não crime autônomo (Tema 1.259/STJ); agravo do MP desprovido.
@@ -97,7 +82,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 7. Resultado do Julgamento: Agravo regimental conhecido e não provido.
   > (AgRg no REsp n. 2.259.092/RS, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
 
-## 238. AREsp nº 3396980 / SC (STJ)
+## 237. AREsp nº 3396980 / SC (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Corrupção passiva · Corrupção ativa · Crimes contra a Administração Pública · Prescrição
 - Resumo: Afastada em definitivo a majorante do art. 84, § 2º, da Lei 8.666/1993, a pena máxima do art. 90 (4 anos) regula a prescrição (8 anos, art. 109, IV, do CP): extinta de ofício a punibilidade de um réu quanto aos crimes licitatórios, mantidas as condenações por corrupção; os demais agravos, não conhecidos ou desprovidos.
@@ -120,7 +105,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 10. Agravo de ONEIDES não conhecido. Agravo de VITOR não conhecido, com ordem concedida de ofício para declarar extinta a punibilidade quanto aos crimes do art. 90 da Lei n. 8.666/1993. Agravos de ADELCIO e EGIDIO conhecidos para conhecer em parte dos recursos especiais e, nessa extensão, negar-lhes provimento.
   > (AREsp n. 3.396.980/SC, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
 
-## 239. AgRg no AREsp nº 3330605 / RS (STJ)
+## 238. AgRg no AREsp nº 3330605 / RS (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Furto · Princípio da insignificância
 - Resumo: A insignificância pode ser aplicada excepcionalmente ao furto tentado de bens de R$ 145,28 (abaixo de 10% do salário mínimo) por réu primário e sem maus antecedentes, sem prejuízo à vítima, embora a reiteração em regra a impeça (art. 155 do CP); agravo do MP desprovido, mantida a absolvição.
@@ -136,7 +121,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 7. Agravo regimental não provido.
   > (AgRg no AREsp n. 3.330.605/RS, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
 
-## 240. AREsp nº 3444165 / SP (STJ)
+## 239. AREsp nº 3444165 / SP (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Associação para o tráfico · Organização criminosa · Dosimetria
 - Resumo: Erro de cálculo na segunda fase da dosimetria (aumento declarado de 1/6 aplicado como 1/3) é ilegalidade flagrante, corrigível por habeas corpus de ofício (art. 654, § 2º, do CPP) mesmo com o agravo não conhecido; pena reduzida de 13 anos e 8 meses para 12 anos e 10 meses, mantidos a condenação e o regime fechado.
@@ -156,3 +141,24 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > IV. Dispositivo
   > 8. Agravo em recurso especial não conhecido. Ordem concedida de ofício para corrigir erro de cálculo na segunda fase da dosimetria.
   > (AREsp n. 3.444.165/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
+
+## 240. AgRg no AREsp nº 3354163 / GO (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado
+- Resumo: Cerca de 850 g de maconha, balanças e caderno de anotações não afastam, por si, o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006; Temas 1.154 e 1.241/STJ) sem alto profissionalismo ou estrutura complexa, e guardar a droga para terceiro não basta; agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3354163.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. TRÁFICO DE DROGAS. APREENSÃO DE CERCA DE 850G DE MACONHA. DUAS BALANÇAS DE PRECISÃO E CADERNO DE ANOTAÇÕES. ACUSADA PRIMÁRIA QUE GUARDAVA O ENTORPECENTE PARA TERCEIRO. PEDIDO DE AFASTAMENTO DA MINORANTE DO ART. 33, § 4º, DA LEI N. 11.343/2006. QUANTIDADE NÃO EXPRESSIVA E APETRECHOS COMUNS À MERCANCIA. INEXISTÊNCIA DE ALTO GRAU DE PROFISSIONALISMO OU DE ESTRUTURA COMPLEXA. ELEMENTOS EXIGIDOS PELOS TEMAS N. 1.154 E 1.241/STJ. OBJETOS QUE A RÉ ATRIBUIU AO DONO DA DROGA. VERSÃO NÃO DESCONSTITUÍDA PELA ACUSAÇÃO. CONCLUSÃO DIVERSA QUE EXIGE REEXAME DE PROVAS VEDADO PELA SÚMULA N. 7/STJ. PRECEDENTES INVOCADOS PELO MINISTÉRIO PÚBLICO INAPLICÁVEIS À ESPÉCIE. DESPROVIMENTO.
+  > I. Caso em exame
+  > 1. Agravo regimental interposto pelo Ministério Público Federal contra decisão que conheceu do agravo do Ministério Público estadual e negou provimento ao recurso especial, mantido o reconhecimento da minorante do art. 33, § 4º, da Lei n. 11.343/2006 em favor de ré denunciada por tráfico de drogas. Foram apreendidas porções de 78,910 g, 53,927 g e 715 g de maconha, duas balanças de precisão e um caderno com anotações. O Tribunal de origem registrou que a ré, primária e de bons antecedentes, guardava a droga para terceiro.
+  > 2. O agravante sustenta que a pretensão se limita à revaloração das premissas fixadas no acórdão recorrido e que a quantidade de droga, os apetrechos e a guarda para terceiro, em conjunto, revelam dedicação a atividades criminosas, o que distinguiria o caso dos precedentes citados na decisão agravada.
+  > II. Questão em discussão
+  > 3. A questão em discussão consiste em saber se as premissas fáticas fixadas no acórdão recorrido autorizam afastar a minorante do tráfico privilegiado por dedicação da ré a atividades criminosas.
+  > III. Razões de decidir
+  > 4. Segundo a tese firmada nos Temas n. 1.154 e 1.241/STJ, a quantidade de droga somente afasta, por si, a minorante quando incompatível com a figura do pequeno traficante. Fora dessa hipótese, deve estar associada a elementos como alto grau de profissionalismo, sofisticada logística de transporte ou complexa estrutura de armazenamento.
+  > 5. A maconha apreendida não alcança quantidade expressiva a esse ponto. Balanças de precisão e caderno de anotações são apetrechos comuns ao comércio de drogas e, no caso, não revelam profissionalismo nem estrutura complexa. A guarda da droga para terceiro, isoladamente, também não basta para afastar o benefício.
+  > 6. O Tribunal de origem concluiu que a versão da ré, que atribuiu o caderno e as balanças ao dono da droga, não foi desconstituída por outra prova da acusação. Afirmar a habitualidade da guarda ou o uso desses objetos pela ré exigiria reexame de provas, vedado pela Súmula n. 7/STJ.
+  > 7. Os precedentes invocados no agravo regimental, em sua maioria proferidos em habeas corpus contra o afastamento da minorante pelas instâncias ordinárias, ou relativos à quantidade associada à variedade de drogas, não se aplicam à espécie, na qual o cerne está na valoração dos elementos de prova.
+  > IV. Dispositivo
+  > 8. Agravo regimental desprovido.
+  > (AgRg no AREsp n. 3.354.163/GO, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)

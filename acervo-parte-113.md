@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 113 de 120 (decisões 1121 a 1130)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1080 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1079 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,17 +8,7 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 1121. Súmula nº 526 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 13/05/2015. Publicado em 18/05/2015.
-- Crime / Tema: Execução penal
-- Resumo: Falta grave por crime doloso na execução dispensa o trânsito em julgado da condenação por esse crime.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-526.pdf
-- Ementa oficial:
-  > O reconhecimento de falta grave decorrente do cometimento de fato definido como crime doloso no cumprimento da pena prescinde do trânsito em julgado de sentença penal condenatória no processo penal instaurado para apuração do fato.
-  > (Súmula n. 526, Terceira Seção, julgado em 13/5/2015, DJe de 18/5/2015.)
-
-## 1122. Súmula nº 527 (STJ)
+## 1121. Súmula nº 527 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
 - Súmula aprovada pela Terceira Seção em 13/05/2015. Publicado em 18/05/2015.
 - Crime / Tema: Execução penal
@@ -28,7 +18,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > O tempo de duração da medida de segurança não deve ultrapassar o limite máximo da pena abstratamente cominada ao delito praticado.
   > (Súmula n. 527, Terceira Seção, julgado em 13/5/2015, DJe de 18/5/2015.)
 
-## 1123. Súmula Vinculante nº 45 (STF)
+## 1122. Súmula Vinculante nº 45 (STF)
 - **Posição: FAVORÁVEL à defesa.**
 - Súmula vinculante aprovada pelo Plenário em 08/04/2015. Publicado em 17/04/2015.
 - Crime / Tema: Tribunal do Júri · Competência
@@ -38,7 +28,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > A competência constitucional do Tribunal do Júri prevalece sobre o foro por prerrogativa de função estabelecido exclusivamente pela Constituição Estadual.
   > (STF, Súmula Vinculante n. 45, Tribunal Pleno, aprovada em 8/4/2015, DJe de 17/4/2015.)
 
-## 1124. Súmula nº 520 (STJ)
+## 1123. Súmula nº 520 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
 - Súmula aprovada pela Terceira Seção em 25/03/2015. Publicado em 06/04/2015.
 - Crime / Tema: Execução penal
@@ -48,7 +38,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > O benefício de saída temporária no âmbito da execução penal é ato jurisdicional insuscetível de delegação à autoridade administrativa do estabelecimento prisional.
   > (Súmula n. 520, Terceira Seção, julgado em 25/3/2015, DJe de 6/4/2015.)
 
-## 1125. Súmula nº 522 (STJ)
+## 1124. Súmula nº 522 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
 - Súmula aprovada pela Terceira Seção em 25/03/2015. Publicado em 06/04/2015.
 - Crime / Tema: Crimes de falso
@@ -58,7 +48,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > A conduta de atribuir-se falsa identidade perante autoridade policial é típica, ainda que em situação de alegada autodefesa.
   > (Súmula n. 522, Terceira Seção, julgado em 25/3/2015, DJe de 6/4/2015.)
 
-## 1126. REsp nº 1388440 / ES (STJ)
+## 1125. REsp nº 1388440 / ES (STJ)
 - Decisão colegiada. Relator: Min. Nefi Cordeiro. Sexta Turma. Publicado em 17/03/2015.
 - Crime / Tema: Crimes contra a saúde pública e as relações de consumo · Prescrição
 - Resumo: Mutatio libelli: se a denúncia imputa dolo, condenar por culpa exige aditamento do MP (art. 384 do CPP), mesmo com pena menor. Sentença anulada e prescrição reconhecida.
@@ -72,7 +62,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Recurso parcialmente provido para anular a sentença condenatória e julgar extinta a punibilidade dos recorrentes.
   > (REsp n. 1.388.440/ES, relator Ministro Nefi Cordeiro, Sexta Turma, julgado em 5/3/2015, DJe de 17/3/2015.)
 
-## 1127. ApCrim nº 1.0522.13.000319-0/001 (TJMG)
+## 1126. ApCrim nº 1.0522.13.000319-0/001 (TJMG)
 - Decisão colegiada. Relator: Juiz convocado Amauri Pinto Ferreira; redator do acórdão: Des. Doorgal Andrada. 4ª Câmara Criminal. Publicado em 27/01/2015.
 - Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Acesso da defesa às provas
 - Resumo: Documentos juntados pela acusação nas contrarrazões, sem vista à defesa, causam nulidade absoluta por cerceamento de defesa. Processo anulado desde a remessa ao Tribunal, para a defesa se manifestar sobre eles. Decisão por maioria, vencido o relator.
@@ -85,7 +75,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > APELAÇÃO CRIMINAL - CRIME PREVISTO NO ART. 12 DA LEI Nº 10.826/03 - PRELIMINARES - NULIDADE DO PROCESSO - DESRESPEITO ÀS REGRAS DE CONEXÃO E VIOLAÇÃO AOS PRINCÍPIOS DO CONTRADITÓRIO E DA AMPLA DEFESA - INOCORRÊNCIA - ABSOLVIÇÃO - IMPOSSIBILIDADE - ESTADO DE NECESSIDADE E ERRO DE PROIBIÇÃO - CAUSAS EXCLUDENTES DE ILICITUDE E DE CULPABILIDADE NÃO CARACTERIZADAS - REDUÇÃO DO VALOR DA MULTA E DA PRESTAÇÃO PECUNIÁRIA - INVIABILIDADE - PRELIMINARES REJEITADAS E RECURSO DESPROVIDO - ERRO MATERIAL NA SENTENÇA - CORREÇÃO DE OFÍCIO. - Uma vez proferida sentença definitiva em um dos feitos, não há falar em conexão, pois, nesse caso, a unidade dos processos somente ocorrerá em sede de execução, nos termos do disposto no art. 82 do CPP. - Para que haja a configuração do estado de necessidade, é mister que haja uma situação de perigo atual, o que não ocorreu no caso em comento. - É pouco crível que uma pessoa de diligência normal desconheça a proibição de se portar arma de fogo sem a devida autorização legal, mormente após a grande repercussão gerada em torno da campanha pelo desarmamento. - A redução, nesta seara recursal, do valor da prestação pecuniária imposta ao apelante na sentença afigura-se francamente inoportuna, nada impedindo, contudo, que o acusado formule o pedido que entender conveniente perante o Juízo da Execução. - Constatado erro material na fixação da pena, deve-se proceder à sua correção de ofício.
   > (TJMG, Apelação Criminal n. 1.0522.13.000319-0/001, relator Juiz de Direito Convocado Amauri Pinto Ferreira, relator para o acórdão Desembargador Doorgal Andrada, 4ª Câmara Criminal, julgado em 16/1/2014, publicado em 27/1/2015.)
 
-## 1128. Súmula Vinculante nº 35 (STF)
+## 1127. Súmula Vinculante nº 35 (STF)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
 - Súmula vinculante aprovada pelo Plenário em 16/10/2014. Publicado em 24/10/2014.
 - Crime / Tema: Suspensão condicional do processo
@@ -95,7 +85,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > A homologação da transação penal prevista no artigo 76 da Lei 9.099/1995 não faz coisa julgada material e, descumpridas suas cláusulas, retoma-se a situação anterior, possibilitando-se ao Ministério Público a continuidade da persecução penal mediante oferecimento de denúncia ou requisição de inquérito policial.
   > (STF, Súmula Vinculante n. 35, Tribunal Pleno, aprovada em 16/10/2014, DJe de 24/10/2014.)
 
-## 1129. Súmula Vinculante nº 36 (STF)
+## 1128. Súmula Vinculante nº 36 (STF)
 - **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
 - Súmula vinculante aprovada pelo Plenário em 16/10/2014. Publicado em 24/10/2014.
 - Crime / Tema: Competência · Crimes de falso
@@ -105,7 +95,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > Compete à Justiça Federal comum processar e julgar civil denunciado pelos crimes de falsificação e de uso de documento falso quando se tratar de falsificação da Caderneta de Inscrição e Registro (CIR) ou de Carteira de Habilitação de Amador (CHA), ainda que expedidas pela Marinha do Brasil.
   > (STF, Súmula Vinculante n. 36, Tribunal Pleno, aprovada em 16/10/2014, DJe de 24/10/2014.)
 
-## 1130. Súmula nº 511 (STJ)
+## 1129. Súmula nº 511 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
 - Súmula aprovada pela Terceira Seção em 11/06/2014. Publicado em 16/06/2014.
 - Crime / Tema: Furto
@@ -114,3 +104,13 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 - Ementa oficial:
   > É possível o reconhecimento do privilégio previsto no § 2º do art. 155 do CP nos casos de crime de furto qualificado, se estiverem presentes a primariedade do agente, o pequeno valor da coisa e a qualificadora for de ordem objetiva.
   > (Súmula n. 511, Terceira Seção, julgado em 11/6/2014, DJe de 16/6/2014.)
+
+## 1130. Súmula nº 513 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 11/06/2014. Publicado em 16/06/2014.
+- Crime / Tema: Armas de fogo (Estatuto do Desarmamento)
+- Resumo: A abolitio criminis temporária do Estatuto alcança a posse de arma com numeração raspada, até 23/10/2005.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-513.pdf
+- Ementa oficial:
+  > A 'abolitio criminis' temporária prevista na Lei n. 10.826/2003 aplica-se ao crime de posse de arma de fogo de uso permitido com numeração, marca ou qualquer outro sinal de identificação raspado, suprimido ou adulterado, praticado somente até 23/10/2005.
+  > (Súmula n. 513, Terceira Seção, julgado em 11/6/2014, DJe de 16/6/2014.)

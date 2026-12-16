@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 37 de 120 (decisões 361 a 370)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1080 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1079 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,55 +8,49 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 361. RHC nº 253214 / CE (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Organização criminosa · Prisão e medidas cautelares
-- Resumo: A mera falta de sala de Estado-Maior não impõe prisão domiciliar ao advogado, mas a acomodação deve ser condigna; recurso parcialmente provido para o juízo verificar a cela em 15 dias, com transferência ou, sem vaga, domiciliar se inadequada, mantida a preventiva.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-253214.pdf
-
-## 362. HC nº 1144936 / MG (STJ)
+## 361. HC nº 1144936 / MG (STJ)
 - Decisão monocrática (liminar). Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Execução penal
 - Resumo: A negativa de comutação baseada só na "Linha do Tempo" do SEEU exige memória de cálculo e critérios explícitos, sendo vedada a segmentação das penas da mesma execução; ordem concedida em parte, liminarmente, para novo exame fundamentado (Decreto 11.846/2023).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144936.pdf
 
-## 363. HC nº 1115852 / SP (STJ)
+## 362. HC nº 1115852 / SP (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Execução penal
 - Resumo: A restrição do art. 1º, § 3º, I, do Decreto 12.338/2024 exige liderança ou participação relevante em facção, provada por elementos objetivos; registro genérico de "envolvimento" e faltas graves anteriores ao período do art. 6º não bastam para negar a comutação; HC não conhecido, ordem concedida de ofício para novo exame pelo juízo da execução.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1115852.pdf
 
-## 364. HC nº 1124294 / ES (STJ)
+## 363. HC nº 1124294 / ES (STJ)
 - Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Crimes contra a dignidade sexual · Lesão corporal grave · Execução penal
 - Resumo: A medida de segurança não pode ultrapassar a pena máxima abstrata do delito, ainda que persista periculosidade; ordem declarou extinta a medida, sem impedir continuidade do tratamento na rede pública de saúde.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1124294.pdf
 
-## 365. HC nº 1145031 / ES (STJ)
+## 364. HC nº 1145031 / ES (STJ)
 - Decisão monocrática (liminar). Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Cannabis medicinal
 - Resumo: O cultivo de Cannabis para fins medicinais pode ser protegido por salvo-conduto quando laudos médicos e laudo agronômico comprovam a necessidade; ordem concedida liminarmente para até 116 plantas e 232 sementes por ano, enquanto durar o tratamento, vedada a comercialização.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145031.pdf
 
-## 366. HC nº 1145604 / RS (STJ)
+## 365. HC nº 1145604 / RS (STJ)
 - Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Execução penal
 - Resumo: Na execução de penas unificadas de reclusão, vale a ordem cronológica das condenações e não a gravidade da pena, hedionda ou comum (art. 76 do CP é irrelevante); HC não conhecido, ordem concedida de ofício para o juízo da execução reexaminar indulto/comutação (Decreto 12.790/2025).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145604.pdf
 
-## 367. HC nº 1146100 / SP (STJ)
+## 366. HC nº 1146100 / SP (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Execução penal
 - Resumo: A Lei 14.843/2024 (exame criminológico obrigatório) não retroage a fatos anteriores, e reincidência, gravidade abstrata e saldo de pena não justificam o exame; ordem de ofício determinou nova análise da progressão, sem o exame.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1146100.pdf
 
-## 368. HC nº 1146629 / RJ (STJ)
+## 367. HC nº 1146629 / RJ (STJ)
 - Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Extorsão · Associação criminosa · Execução penal
 - Resumo: Gravidade abstrata e longa pena não bastam para cassar progressão ao aberto ou livramento condicional; ordem de ofício restabeleceu ambos os benefícios.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1146629.pdf
 
-## 369. AREsp nº 3047366 / MG (STJ)
+## 368. AREsp nº 3047366 / MG (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Tráfico de drogas · Associação para o tráfico · Receptação · Adulteração de sinal identificador de veículo · Dosimetria
 - Resumo: Em apelação exclusiva da defesa, o tribunal não pode elevar a multa do tráfico, ainda que reduza a reclusão (art. 617 do CPP); agravo não conhecido, ordem de ofício só para restabelecer 689 dias-multa, mantida a pena de 14 anos em regime fechado.
@@ -77,7 +71,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 8. Agravo em recurso especial não conhecido. Ordem concedida de ofício. Pedido de declaração de nulidade e de expedição de alvará de soltura indeferido.
   > (AREsp n. 3.047.366/MG, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
 
-## 370. AREsp nº 2598964 / RS (STJ)
+## 369. AREsp nº 2598964 / RS (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Dosimetria
 - Resumo: Anulada a sentença em recurso exclusivo da defesa e transitada em julgado para a acusação, o novo julgamento não pode dar peso maior ao mesmo fato em cada fase da dosimetria (art. 617 do CPP); pena-base reduzida, mantida a condenação.
@@ -99,3 +93,9 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > IV. Dispositivo
   > 10. Agravo conhecido para dar parcial provimento ao recurso especial.
   > (AREsp n. 2.598.964/RS, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
+
+## 370. AREsp nº 3388565 / CE (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Roubo · Reconhecimento de pessoa
+- Resumo: Reconhecimento realizado em desconformidade com o art. 226 do CPP, sem prova independente de autoria, não sustenta condenação; réu absolvido, com extensão ao corréu.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3388565.pdf

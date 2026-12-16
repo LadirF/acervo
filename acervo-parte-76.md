@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 76 de 120 (decisões 751 a 760)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1080 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1079 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,19 +8,13 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 751. Extn na Rcl nº 98.355 / SP (STF)
-- Decisão monocrática. Relator: Min. Dias Toffoli. Segunda Turma. Publicado em 23/10/2026.
-- Crime / Tema: Direito ao silêncio
-- Resumo: Quem é convocado à CPI como testemunha, mas está de fato na posição de investigado, pode não comparecer e não prestar compromisso. Sétima extensão concedida, com salvo-conduto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-98355.pdf
-
-## 752. HC nº 278.774 / AM (STF)
+## 751. HC nº 278.774 / AM (STF)
 - Decisão monocrática. Relator: Min. André Mendonça. Segunda Turma. Publicado em 23/10/2026.
 - Crime / Tema: Crimes de falso · ANPP
 - Resumo: Na Justiça Militar, o ANPP não pode ser recusado por vedação abstrata: o juiz examina só a legalidade e a voluntariedade do acordo. Ordem concedida para novo exame da homologação.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-278774.pdf
 
-## 753. Ext nº 1.995 / DF (STF)
+## 752. Ext nº 1.995 / DF (STF)
 - Decisão colegiada. Relator: Min. Flávio Dino. Primeira Turma. Publicado em 23/10/2026.
 - Resumo: A extradição exige que o pedido descreva, para cada crime, a conduta do extraditando; imputação genérica não atende o art. 82, II, da Lei 13.445/2017. Extradição indeferida.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-ext-1995.pdf
@@ -33,25 +27,25 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Extradição indeferida. Pedido de prisão preventiva julgado prejudicado.
   > (STF, Ext n. 1.995/DF, relator Ministro Flávio Dino, Primeira Turma, julgado em 19/10/2026, DJe de 23/10/2026.)
 
-## 754. Rcl nº 59.431 / DF (STF)
+## 753. Rcl nº 59.431 / DF (STF)
 - Decisão monocrática. Relator: Min. André Mendonça. Segunda Turma. Publicado em 23/10/2026.
 - Crime / Tema: Crimes contra a honra · Competência
 - Resumo: Cabe ao STF decidir se a manifestação do parlamentar tem relação com o mandato, para definir o foro. Reclamação procedente: competência do STF para a queixa-crime contra senador.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-59431.pdf
 
-## 755. REsp nº 2286601 / SP (STJ)
+## 754. REsp nº 2286601 / SP (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 22/10/2026.
 - Crime / Tema: Dano · Execução penal
 - Resumo: Romper a tornozeleira para fugir não configura dano qualificado (art. 163, par. único, III, do CP) sem a intenção de causar prejuízo ao patrimônio (animus nocendi). REsp provido; réu absolvido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2286601.pdf
 
-## 756. RHC nº 250052 / GO (STJ)
+## 755. RHC nº 250052 / GO (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 21/10/2026.
 - Crime / Tema: Crimes de falso · Justa causa · Revisão criminal
 - Resumo: Retratação da vítima por escritura pública, sem eficácia probatória própria, não tem potencial lesivo para configurar falsidade ideológica (art. 299 do CP). RHC parcialmente provido: investigação trancada.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-250052.pdf
 
-## 757. AgRg no AREsp nº 3298877 / PI (STJ)
+## 756. AgRg no AREsp nº 3298877 / PI (STJ)
 - Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 21/10/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri
 - Resumo: A absolvição pelo quesito genérico pode acolher a clemência sustentada em plenário e registrada em ata, com apoio nas circunstâncias do caso. Veredito mantido; agravo do MP desprovido.
@@ -70,20 +64,26 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 6. Agravo regimental desprovido.
   > (AgRg no AREsp n. 3.298.877/PI, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 15/10/2026, DJEN de 21/10/2026.)
 
-## 758. RHC nº 278.575 / DF (STF)
+## 757. RHC nº 278.575 / DF (STF)
 - Decisão monocrática. Relator: Min. Dias Toffoli. Segunda Turma. Publicado em 21/10/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado
 - Resumo: Ato infracional anterior, sozinho, não afasta o tráfico privilegiado. RHC parcialmente provido para nova dosimetria.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-278575.pdf
 
-## 759. RHC nº 278.498 / PR (STF)
+## 758. RHC nº 278.498 / PR (STF)
 - Decisão monocrática. Relator: Min. André Mendonça. Segunda Turma. Publicado em 21/10/2026.
 - Crime / Tema: Execução penal
 - Resumo: Comutação anterior não impede nova comutação pelo Decreto 11.846/2023: os arts. 3º e 4º tratam de hipóteses distintas. RHC provido para reexame do pedido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-278498.pdf
 
-## 760. HC nº 1138222 / MS (STJ)
+## 759. HC nº 1138222 / MS (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 21/10/2026.
 - Crime / Tema: Organização criminosa · Prisão e medidas cautelares · Cabimento do HC
 - Resumo: Prisão temporária por crime fora do rol legal e com as diligências já cumpridas é ilegal. Custódia relaxada de ofício, superada a Súmula 691/STF.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1138222.pdf
+
+## 760. RE nº 1.623.966 / SC (STF)
+- Decisão monocrática. Relator: Min. Luiz Fux. Segunda Turma. Publicado em 21/10/2026.
+- Crime / Tema: Crimes contra a saúde pública e as relações de consumo · ANPP
+- Resumo: O ANPP cabe em processo sem trânsito em julgado, mesmo com denúncia recebida antes da Lei 13.964/2019 e condenação já em grau de recurso (HC 185.913/STF). RE da defesa provido: autos ao MP para avaliar o acordo.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1623966.pdf

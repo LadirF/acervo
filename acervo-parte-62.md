@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 62 de 120 (decisões 611 a 620)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1080 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1079 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,61 +8,55 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 611. RE nº 1.621.808 / CE (STF)
-- Decisão monocrática. Relator: Min. Alexandre de Moraes. Primeira Turma. Publicado em 16/11/2026.
-- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia
-- Resumo: RE do MP sem seguimento (repercussão geral não demonstrada, ofensa reflexa e Súmula 279/STF): fica a impronúncia concedida pelo STJ em HC, por falta de indícios de participação de quem só emprestou a caçamba usada na emboscada.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1621808.pdf
-
-## 612. ARE nº 1.632.960 / RO (STF)
+## 611. ARE nº 1.632.960 / RO (STF)
 - Decisão monocrática. Relator: Min. Luiz Fux. Segunda Turma. Publicado em 16/11/2026.
 - Crime / Tema: Crimes contra a Administração Pública · Prescrição
 - Resumo: Agravo do MPF desprovido: saber se houve abolitio criminis da majorante do art. 84, § 2º, da Lei 8.666/1993, revogada pela Lei 14.133/2021, é matéria infraconstitucional. O STF não decide a tese; fica o acórdão do STJ que decotou a majorante e declarou a prescrição retroativa.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1632960.pdf
 
-## 613. Rcl nº 102.180 / SP (STF)
+## 612. Rcl nº 102.180 / SP (STF)
 - Decisão monocrática. Relator: Min. Dias Toffoli. Segunda Turma. Publicado em 16/11/2026.
 - Crime / Tema: Execução penal
 - Resumo: Reclamação do MP sem seguimento: o STJ não afronta a SV 26 ao dispensar o exame criminológico exigido só por gravidade abstrata, pena longa e falta antiga já reabilitada. O relator segue a Segunda Turma, com ressalva pessoal. Mantida a progressão de regime.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-102180.pdf
 
-## 614. HC nº 277.901 / SP (STF)
+## 613. HC nº 277.901 / SP (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 16/11/2026.
 - Crime / Tema: Tráfico de drogas · Execução penal
 - Resumo: Em caso excepcional, a mãe condenada ao semiaberto, com quatro filhos menores de 12 anos (um bebê em amamentação, com acompanhamento médico) e sem outra pessoa apta a cuidar deles, pode cumprir a pena em domiciliar humanitária, por extensão das razões dos arts. 318 e 318-A do CPP. Ordem concedida de ofício, superado o óbice da decisão monocrática do STJ.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-277901.pdf
 
-## 615. HC nº 278.535 / RJ (STF)
+## 614. HC nº 278.535 / RJ (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 16/11/2026.
 - Crime / Tema: Crimes contra a ordem tributária · Dosimetria
 - Resumo: A reincidência não leva, por si, ao regime fechado (Súmula 719/STF): com a pena de 4 anos, 6 meses e 13 dias fixada pelo STJ, o regime mais grave exige motivação concreta; fixado o semiaberto. Rejeitada a reformatio in pejus: o STJ só deslocou circunstância já valorada, sem agravar a pena. Ordem parcialmente concedida.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-278535.pdf
 
-## 616. SL nº 1.967 / RS (STF)
+## 615. SL nº 1.967 / RS (STF)
 - Decisão monocrática. Relator: Ministro Presidente. Presidência. Publicado em 16/11/2026.
 - Crime / Tema: Homicídio qualificado · Prisão e medidas cautelares
 - Resumo: Suspensão de liminar é, em regra, incabível contra decisão em habeas corpus penal; só em caso excepcionalíssimo, e nunca como sucedâneo recursal do MP. Pedido sem seguimento; mantida a prisão domiciliar de réu pronunciado, cuja revisão exigiria reexame de fatos.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-sl-1967.pdf
 
-## 617. Rcl nº 100.846 / SP (STF)
+## 616. Rcl nº 100.846 / SP (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 16/11/2026.
 - Crime / Tema: Organização criminosa · Furto · Prisão e medidas cautelares
 - Resumo: Gestante presa preventivamente por crime sem violência ou grave ameaça: a regra é a prisão domiciliar (HC coletivo 143.641/STF), afastada só por situação excepcional fundamentada; gestação sem alto risco e pré-natal no presídio não bastam. Reclamação procedente.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-100846.pdf
 
-## 618. RHC nº 279.704 / SP (STF)
+## 617. RHC nº 279.704 / SP (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 16/11/2026.
 - Crime / Tema: Organização criminosa · Associação para o tráfico · Cabimento do HC
 - Resumo: HC de próprio punho do preso, levado à DPU pelo acordo de cooperação com o STJ, deve ter o mérito examinado pelo STJ, ainda que funcione como substitutivo de revisão criminal, para não esvaziar o acordo. RHC parcialmente provido; o STF não examinou o mérito e a condenação segue.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-279704.pdf
 
-## 619. HC nº 278.867 / SP (STF)
+## 618. HC nº 278.867 / SP (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 16/11/2026.
 - Crime / Tema: Receptação · Dosimetria
 - Resumo: Reincidência e maus antecedentes, sem explicar por que exigem regime mais rigoroso, não sustentam o fechado para pena de 1 ano, 4 meses e 24 dias (Súmula 719/STF). Restabelecida a sentença (regime aberto) por HC de ofício, superada a supressão de instância.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-278867.pdf
 
-## 620. AREsp nº 3214098 / MG (STJ)
+## 619. AREsp nº 3214098 / MG (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 13/11/2026.
 - Crime / Tema: Crimes de falso · Prescrição
 - Resumo: Prescrição retroativa pela pena concreta (2 anos) consumada entre a sentença e o acórdão condenatório, depois do trânsito para a acusação; a tese, deduzida na apelação e enfrentada na origem, está prequestionada. Punibilidade extinta.
@@ -82,3 +76,25 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > IV. Dispositivo
   > 8. Agravo conhecido para dar provimento ao recurso especial. Punibilidade extinta pela prescrição retroativa.
   > (AREsp n. 3.214.098/MG, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 10/11/2026, DJEN de 13/11/2026.)
+
+## 620. AREsp nº 3355942 / RS (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 13/11/2026.
+- Crime / Tema: Peculato · Execução penal · Competência
+- Resumo: A pena em regime semiaberto imposta pela Justiça Federal é executada pela Justiça Estadual, a quem cabe aferir vagas e aplicar a SV 56. Recurso provido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3355942.pdf
+- Ementa oficial:
+  > EXECUÇÃO PENAL. AGRAVO EM RECURSO ESPECIAL. PECULATO. PENA IMPOSTA PELA JUSTIÇA FEDERAL EM REGIME SEMIABERTO. JUÍZO DA CONDENAÇÃO QUE RETEVE O PROCESSO EXECUTIVO E HARMONIZOU O CUMPRIMENTO COM MONITORAMENTO ELETRÔNICO ANTE A SUPERLOTAÇÃO DO SISTEMA PENITENCIÁRIO PARANAENSE. PREQUESTIONAMENTO CONFIGURADO. TESE DEBATIDA PELO ACÓRDÃO SOB O ENFOQUE DA DEFESA. QUESTÃO DE DIREITO SEM REEXAME DE PROVAS. COMPETÊNCIA ESTADUAL NOS TERMOS DA SÚMULA N. 192/STJ. AFERIÇÃO DE VAGAS E APLICAÇÃO DA SÚMULA VINCULANTE N. 56/STF RESERVADAS AO JUIZ ESTADUAL. MULTA QUE ACOMPANHA A PRIVAÇÃO DE LIBERDADE. PROVIMENTO.
+  > I. Caso em exame
+  > 1. Agravo em recurso especial interposto pelo réu contra decisão que inadmitiu o recurso especial por ausência de prequestionamento do art. 91 da Lei n. 7.210/1984. O agravante foi condenado pela Justiça Federal por peculato à pena de 5 (cinco) anos, 1 (um) mês e 15 (quinze) dias, no regime semiaberto, e 119 (cento e dezenove) dias-multa.
+  > 2. O juízo federal da execução reputou notória a pouca disponibilidade de vagas para o regime semiaberto no Paraná. Concedeu ao apenado o regime semiaberto harmonizado, com tornozeleira eletrônica, sob sua própria fiscalização. Recusou a declinação da competência para a Justiça Estadual. O Tribunal Regional Federal da 4ª Região manteve a decisão.
+  > II. Questão em discussão
+  > 3. Há duas questões em discussão: (i) saber se a tese do recurso especial foi prequestionada; e (ii) saber se compete ao juízo federal ou ao juízo estadual executar a pena privativa de liberdade em regime semiaberto, e a multa cumulativa, impostas pela Justiça Federal.
+  > III. Razões de decidir
+  > 4. O agravo enfrentou de modo específico o único fundamento da decisão de inadmissão. Demonstrou que o acórdão debateu a competência para executar a pena em regime semiaberto à luz da Súmula n. 192/STJ.
+  > 5. O prequestionamento implícito dispensa a menção expressa ao dispositivo legal quando o Tribunal de origem debate a matéria sob o enfoque do recurso especial. É o caso. A controvérsia é de direito e parte de premissas fáticas incontroversas.
+  > 6. A Terceira Seção firmou que a execução da pena imposta pela Justiça Federal a ser cumprida no regime semiaberto compete à Justiça Estadual, independentemente de o apenado estar preso. Somente o juízo estadual pode verificar a existência de vaga em estabelecimento adequado e aplicar a Súmula Vinculante n. 56/STF.
+  > 7. O juízo federal fez justamente a aferição reservada ao juízo estadual. Afirmou a ausência de vagas no sistema penitenciário do Estado e, com base nela, reteve a execução. Ato normativo da Corregedoria regional não altera a repartição de competência.
+  > 8. A Terceira Seção pacificou que a pena de multa deve ser executada perante o juízo estadual da execução penal quando a este couber a pena privativa de liberdade. A execução penal é una.
+  > IV. Dispositivo
+  > 9. Agravo conhecido para dar provimento ao recurso especial.
+  > (AREsp n. 3.355.942/RS, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 10/11/2026, DJEN de 13/11/2026.)

@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 118 de 120 (decisões 1171 a 1180)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1080 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1079 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,17 +8,7 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 1171. Súmula nº 165 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 14/08/1996. Publicado em 23/08/1996.
-- Crime / Tema: Competência · Crimes contra a administração da justiça
-- Resumo: Falso testemunho em processo trabalhista é da Justiça Federal.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-165.pdf
-- Ementa oficial:
-  > Compete à Justiça Federal processar e julgar crime de falso testemunho cometido no processo trabalhista.
-  > (Súmula n. 165, Terceira Seção, julgado em 14/8/1996, DJ de 23/8/1996.)
-
-## 1172. Súmula nº 151 (STJ)
+## 1171. Súmula nº 151 (STJ)
 - **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
 - Súmula aprovada pela Terceira Seção em 14/02/1996. Publicado em 26/02/1996.
 - Crime / Tema: Contrabando e descaminho · Competência
@@ -28,7 +18,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > A competência para o processo e julgamento por crime de contrabando ou descaminho define-se pela prevenção do juízo federal do lugar da apreensão dos bens.
   > (Súmula n. 151, Terceira Seção, julgado em 14/2/1996, DJ de 26/2/1996.)
 
-## 1173. Súmula nº 147 (STJ)
+## 1172. Súmula nº 147 (STJ)
 - **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
 - Súmula aprovada pela Terceira Seção em 07/12/1995. Publicado em 18/12/1995.
 - Crime / Tema: Competência
@@ -38,7 +28,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > Compete à Justiça Federal processar e julgar os crimes praticados contra funcionário público federal, quando relacionados com o exercício da função.
   > (Súmula n. 147, Terceira Seção, julgado em 7/12/1995, DJ de 18/12/1995.)
 
-## 1174. Súmula nº 140 (STJ)
+## 1173. Súmula nº 140 (STJ)
 - **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
 - Súmula aprovada pela Terceira Seção em 18/05/1995. Publicado em 24/05/1995.
 - Crime / Tema: Competência
@@ -48,7 +38,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > Compete à Justiça Comum Estadual processar e julgar crime em que o indígena figure como autor ou vítima.
   > (Súmula n. 140, Terceira Seção, julgado em 18/5/1995, DJ de 24/5/1995.)
 
-## 1175. Súmula nº 122 (STJ)
+## 1174. Súmula nº 122 (STJ)
 - **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
 - Súmula aprovada pela Terceira Seção em 01/12/1994. Publicado em 07/12/1994.
 - Crime / Tema: Competência
@@ -58,7 +48,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > Compete à Justiça Federal o processo e julgamento unificado dos crimes conexos de competência federal e estadual, não se aplicando a regra do art. 78, II, "a", do Código de Processo Penal.
   > (Súmula n. 122, Terceira Seção, julgado em 1/12/1994, DJ de 7/12/1994.)
 
-## 1176. Súmula nº 107 (STJ)
+## 1175. Súmula nº 107 (STJ)
 - **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
 - Súmula aprovada pela Terceira Seção em 16/06/1994. Publicado em 22/06/1994.
 - Crime / Tema: Estelionato · Competência
@@ -68,7 +58,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > Compete à Justiça Comum Estadual processar e julgar crime de estelionato praticado mediante falsificação das guias de recolhimento das contribuições previdenciárias, quando não ocorrente lesão a autarquia federal.
   > (Súmula n. 107, Terceira Seção, julgado em 16/6/1994, DJ de 22/6/1994.)
 
-## 1177. Súmula nº 108 (STJ)
+## 1176. Súmula nº 108 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
 - Súmula aprovada pela Terceira Seção em 16/06/1994. Publicado em 22/06/1994.
 - Crime / Tema: Ato infracional (ECA)
@@ -78,7 +68,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > A aplicação de medidas socio-educativas ao adolescente, pela prática de ato infracional, é da competência exclusiva do juiz.
   > (Súmula n. 108, Terceira Seção, julgado em 16/6/1994, DJ de 22/6/1994.)
 
-## 1178. Súmula nº 104 (STJ)
+## 1177. Súmula nº 104 (STJ)
 - **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
 - Súmula aprovada pela Terceira Seção em 19/05/1994. Publicado em 26/05/1994.
 - Crime / Tema: Crimes de falso · Competência
@@ -88,7 +78,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > Compete à Justiça Estadual o processo e julgamento dos crimes de falsificação e uso de documento falso relativo a estabelecimento particular de ensino.
   > (Súmula n. 104, Terceira Seção, julgado em 19/5/1994, DJ de 26/5/1994.)
 
-## 1179. Súmula nº 96 (STJ)
+## 1178. Súmula nº 96 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
 - Súmula aprovada pela Terceira Seção em 03/03/1994. Publicado em 10/03/1994.
 - Crime / Tema: Extorsão
@@ -98,7 +88,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > O crime de extorsão consuma-se independentemente da obtenção da vantagem indevida.
   > (Súmula n. 96, Terceira Seção, julgado em 3/3/1994, DJ de 10/3/1994.)
 
-## 1180. Súmula nº 90 (STJ)
+## 1179. Súmula nº 90 (STJ)
 - **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
 - Súmula aprovada pela Terceira Seção em 21/10/1993. Publicado em 26/10/1993.
 - Crime / Tema: Competência
@@ -107,3 +97,13 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 - Ementa oficial:
   > Compete à Justiça Estadual Militar processar e julgar o policial militar pela prática do crime militar, e à Comum pela prática do crime comum simultâneo àquele.
   > (Súmula n. 90, Terceira Seção, julgado em 21/10/1993, DJ de 26/10/1993.)
+
+## 1180. Súmula nº 78 (STJ)
+- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
+- Súmula aprovada pela Terceira Seção em 08/06/1993. Publicado em 16/06/1993.
+- Crime / Tema: Competência
+- Resumo: Policial militar estadual é julgado pela Justiça Militar da sua corporação, ainda que o crime ocorra em outro Estado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-78.pdf
+- Ementa oficial:
+  > Compete à Justiça Militar processar e julgar policial de corporação estadual, ainda que o delito tenha sido praticado em outra unidade federativa.
+  > (Súmula n. 78, Terceira Seção, julgado em 8/6/1993, DJ de 16/6/1993.)

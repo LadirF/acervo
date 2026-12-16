@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 12 de 120 (decisões 111 a 120)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1080 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1079 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,49 +8,43 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 111. RHC nº 280.522 / PR (STF)
-- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 10/12/2026.
-- Crime / Tema: Apropriação indébita · Execução penal
-- Resumo: No indulto do art. 9º, XV, do Decreto 12.790/2025, a representação pela Defensoria Pública dispensa a reparação do dano (art. 12, § 2º, I), porque cabe ao Presidente da República definir os requisitos do indulto. Recurso provido para restabelecer o indulto concedido em 1º grau.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-280522.pdf
-
-## 112. RHC nº 279.721 / SP (STF)
+## 111. RHC nº 279.721 / SP (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 10/12/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
 - Resumo: No tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006), pouca droga (cerca de 15 g), a admissão de que o dinheiro vinha da venda e denúncias anteriores não provam dedicação a atividades criminosas, e o ônus é da acusação. Recurso parcialmente provido para aplicar o redutor.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-279721.pdf
 
-## 113. HC nº 280.327 / SC (STF)
+## 112. HC nº 280.327 / SC (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 10/12/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado
 - Resumo: A prática anterior de ato infracional não basta para caracterizar dedicação a atividades criminosas e afastar o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006). Ordem parcialmente concedida para determinar a aplicação do redutor.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-280327.pdf
 
-## 114. RHC nº 280.431 / SP (STF)
+## 113. RHC nº 280.431 / SP (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 10/12/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado
 - Resumo: A falta de ocupação lícita, a quantidade e variedade de droga (cerca de 1,15 kg de maconha e 91 g de cocaína) e o recebimento de valores pela guarda de droga de terceiro não bastam, por si sós, para provar dedicação a atividades criminosas (art. 33, § 4º, da Lei 11.343/2006). Ordem parcialmente concedida para determinar a aplicação do redutor.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-280431.pdf
 
-## 115. HC nº 280.618 / SP (STF)
+## 114. HC nº 280.618 / SP (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 10/12/2026.
 - Crime / Tema: Tráfico de drogas · Dosimetria
 - Resumo: Com pena de 4 anos, 10 meses e 10 dias, circunstâncias judiciais normais e crime sem violência ou grave ameaça, a quantidade de droga apreendida não justifica o regime inicial fechado (art. 33, § 2º, b, do CP; Súmula 719/STF). Ordem concedida de ofício para o regime semiaberto.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-280618.pdf
 
-## 116. HC nº 280.736 / PR (STF)
+## 115. HC nº 280.736 / PR (STF)
 - Decisão monocrática. Relatora: Min.ª Cármen Lúcia. Primeira Turma. Publicado em 10/12/2026.
 - Crime / Tema: Estupro de vulnerável · Cabimento do HC · Execução penal
 - Resumo: Segundo a compreensão hoje dominante no STF, a unirrecorribilidade não se aplica ao habeas corpus: o STJ não pode indeferir o HC só porque a defesa também interpôs agravo em execução. Ordem concedida de ofício, embora incabível a impetração contra decisão monocrática, para o STJ examinar o HC, que pede detração do recolhimento domiciliar noturno.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-280736.pdf
 
-## 117. RHC nº 254891 / RN (STJ)
+## 116. RHC nº 254891 / RN (STJ)
 - Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 09/12/2026.
 - Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
 - Resumo: Preventiva fundada na natureza, quantidade e variedade da droga, sem pesagem e só com a contagem de porções, apoia-se na gravidade abstrata e não afasta as cautelares do art. 319 do CPP. Prisão revogada, com cautelares a fixar.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-254891.pdf
 
-## 118. AgR no HC nº 274.619 / ES (STF)
+## 117. AgR no HC nº 274.619 / ES (STF)
 - Decisão colegiada. Relator: Min. André Mendonça. Segunda Turma. Publicado em 09/12/2026.
 - Crime / Tema: Homicídio · Tribunal do Júri · Pronúncia · Testemunho indireto
 - Resumo: Testemunhos indiretos sucessivos, vindos de fontes anônimas e sem corroboração independente, não bastam como indícios de autoria para a pronúncia (art. 413 do CPP). O temor genérico de represálias não reduz esse padrão. O STF manteve a despronúncia concedida em HC e negou provimento ao agravo do MPF.
@@ -79,7 +73,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 16. Agravo regimental desprovido. __________________________________
   > (STF, AgR no HC n. 274.619/ES, relator Ministro André Mendonça, Segunda Turma, julgado em 30/11/2026, DJe de 9/12/2026.)
 
-## 119. REsp nº 2288384 / PR (STJ)
+## 118. REsp nº 2288384 / PR (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 09/12/2026.
 - Crime / Tema: Porte de drogas para consumo pessoal · Fundada suspeita · Busca e apreensão
 - Resumo: Nervosismo e afastamento de pessoas que conversavam na rua ao avistar a viatura, sem outros indícios objetivos, não configuram fundada suspeita para busca pessoal e veicular (arts. 240, § 2º, e 244 do CPP); provas ilícitas e absolvição dos réus do art. 28 da Lei 11.343/2006.
@@ -93,7 +87,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Recurso especial provido para reconhecer a ilicitude da prova e absolver os recorrentes, nos termos do voto.
   > (REsp n. 2.288.384/PR, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 3/12/2026, DJEN de 9/12/2026.)
 
-## 120. AREsp nº 3365596 / AP (STJ)
+## 119. AREsp nº 3365596 / AP (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
 - Crime / Tema: Homicídio qualificado · Pronúncia · Testemunho indireto · Tribunal do Júri
 - Resumo: Pronúncia não se sustenta só em reconhecimento feito na delegacia por testemunha não ouvida em juízo, repetido por relatos indiretos (art. 155 do CPP; Tema 1.260/STJ); réus impronunciados.
@@ -114,3 +108,25 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > IV. Dispositivo
   > 9. Agravo conhecido para dar provimento ao recurso especial e impronunciar os agravantes.
   > (AREsp n. 3.365.596/AP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
+
+## 120. AREsp nº 3364452 / MG (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
+- Crime / Tema: Violência doméstica · Testemunho indireto
+- Resumo: Relato da vítima só na delegacia, reproduzido em juízo por policiais que não presenciaram os fatos (testemunho indireto), não sustenta condenação (art. 155 do CPP); restabelecida a absolvição por lesão corporal em violência doméstica.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3364452.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. LESÃO CORPORAL NO ÂMBITO DOMÉSTICO. SENTENÇA ABSOLUTÓRIA REFORMADA EM APELAÇÃO MINISTERIAL. VÍTIMA NÃO OUVIDA EM JUÍZO. AUTORIA AMPARADA NO RELATO DA OFENDIDA NA DELEGACIA. POLICIAIS QUE NÃO PRESENCIARAM A AGRESSÃO. DEPOIMENTOS LIMITADOS À REPRODUÇÃO DESSA NARRATIVA. REVALORAÇÃO JURÍDICA DE PREMISSAS FIXADAS NO ACÓRDÃO. VIOLAÇÃO DO ART. 155 DO CPP CONFIGURADA. TESTEMUNHOS DE "OUVIR DIZER" INSUFICIENTES ATÉ PARA A PRONÚNCIA. APLICAÇÃO DO TEMA N. 1.260/STJ. ABSOLVIÇÃO RESTABELECIDA. PROVIMENTO.
+  > I. Caso em exame
+  > 1. Agravo em recurso especial interposto pela defesa contra decisão que inadmitiu o recurso especial pela incidência da Súmula n. 7/STJ. O recurso especial impugna acórdão que deu provimento à apelação do Ministério Público para reformar a sentença absolutória, proferida com fundamento no art. 386, VII, do CPP, e condenar o réu como incurso no art. 129, § 9º, do CP, à pena de 3 (três) meses de detenção, em regime aberto, com suspensão condicional da pena pelo prazo de 2 (dois) anos.
+  > 2. Segundo a denúncia, o réu teria segurado a companheira pelo pescoço e desferido socos em seu rosto e em seu estômago, além de furar o pneu de sua bicicleta e empurrá-la ao chão.
+  > 3. A vítima não foi ouvida em juízo. O Tribunal de origem apoiou a autoria no relato que ela prestou na delegacia, reforçado pelos depoimentos judiciais de dois policiais militares que atenderam a ocorrência e reproduziram o que lhes foi narrado pela ofendida.
+  > II. Questão em discussão
+  > 4. A questão em discussão consiste em saber se a condenação pode apoiar-se no relato extrajudicial da vítima, não repetido em juízo, e no testemunho indireto dos policiais que apenas o reproduziram, à luz do art. 155 do CPP.
+  > III. Razões de decidir
+  > 5. A controvérsia dispensa o reexame de provas. Basta a revaloração jurídica das premissas fixadas no próprio acórdão recorrido, que registra a ausência de oitiva judicial da vítima e a natureza indireta dos depoimentos policiais.
+  > 6. O art. 155 do CPP veda a condenação fundada exclusivamente nos elementos informativos da investigação. Esses elementos somente se aproveitam quando repetidos em juízo ou corroborados por provas produzidas na instrução.
+  > 7. A Terceira Seção, no julgamento do Tema n. 1.260/STJ, firmou que o testemunho indireto, ainda que produzido em juízo, não basta isoladamente sequer para a pronúncia. Com maior razão, não sustenta a condenação.
+  > 8. No caso, os policiais limitaram-se a reproduzir a mesma narrativa colhida na fase policial, sem fonte própria de conhecimento sobre a autoria. O que perceberam diretamente, assim como a ficha de atendimento e o laudo indireto, comprova a lesão, mas não quem a causou. Em juízo, o réu negou a agressão.
+  > IV. Dispositivo
+  > 9. Agravo conhecido para dar provimento ao recurso especial e restabelecer a sentença absolutória.
+  > (AREsp n. 3.364.452/MG, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)

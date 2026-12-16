@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 23 de 120 (decisões 221 a 230)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1080 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1079 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,31 +8,25 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 221. RE nº 1.585.479 / SP (STF)
-- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 24/11/2026.
-- Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
-- Resumo: Ingresso em domicílio sem fundadas razões e sem prova, pelo Estado, do consentimento: STF nega seguimento ao RE do MP e mantém a anulação das provas decretada pelo STJ (Tema 280); o processo volta à 1ª instância.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1585479.pdf
-
-## 222. RHC nº 279.762 / SP (STF)
+## 221. RHC nº 279.762 / SP (STF)
 - Decisão monocrática. Relator: Min. Alexandre de Moraes. Primeira Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Porte de drogas para consumo pessoal
 - Resumo: Apreensão de 2,04 g de maconha, sem petrechos de tráfico e com perícia do celular sem mensagens de mercancia, torna a conduta atípica à luz do Tema 506/STF: absolvição por tráfico (art. 386, III, do CPP), reformando o acórdão do STJ que não conhecera por reexame de prova.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-279762.pdf
 
-## 223. HC nº 279.312 / SC (STF)
+## 222. HC nº 279.312 / SC (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 24/11/2026.
 - Crime / Tema: Roubo
 - Resumo: Delação de corréu, sem elementos autônomos de corroboração, não pode fundamentar sozinha a condenação por roubo majorado; ordem concedida e paciente absolvido (art. 386, VII, do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-279312.pdf
 
-## 224. HC nº 279.922 / SP (STF)
+## 223. HC nº 279.922 / SP (STF)
 - Decisão monocrática. Relator: Min. Alexandre de Moraes. Primeira Turma. Publicado em 24/11/2026.
 - Crime / Tema: Furto · Prisão e medidas cautelares
 - Resumo: Preventiva em furto qualificado sem violência, de bem de pequeno valor (R$ 336,00) e restituído, é desproporcional: revogada, com autorização para cautelares do art. 319 do CPP.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-279922.pdf
 
-## 225. AREsp nº 3401819 / SP (STJ)
+## 224. AREsp nº 3401819 / SP (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Execução penal
 - Resumo: A mãe de criança de até 12 anos tem direito à prisão domiciliar mesmo em execução definitiva e regime fechado, com os cuidados maternos presumidos (arts. 117, III, da LEP e 318, V, do CPP), salvo situação excepcionalíssima; 50 kg de pasta-base, já valorados na dosimetria, não bastaram para afastá-la; recurso provido.
@@ -54,7 +48,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 9. Agravo conhecido para dar provimento ao recurso especial e conceder à agravante a prisão domiciliar.
   > (AREsp n. 3.401.819/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
 
-## 226. AREsp nº 3336024 / SP (STJ)
+## 225. AREsp nº 3336024 / SP (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Dosimetria
 - Resumo: Natureza e quantidade de pouco mais de 67 g de drogas (10,4 g de cocaína e crack) não justificam elevar a pena-base sem reprovabilidade acima da inerente ao tipo (art. 42 da Lei 11.343/2006); pena-base ao mínimo, mantido o regime fechado pela reincidência.
@@ -75,7 +69,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 8. Agravo conhecido para dar provimento ao recurso especial.
   > (AREsp n. 3.336.024/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
 
-## 227. AREsp nº 3315972 / MG (STJ)
+## 226. AREsp nº 3315972 / MG (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
 - Resumo: Quantidade não expressiva (82,65 g de maconha e 0,25 g de cocaína), ainda que não ínfima, não extrapola o tipo e não autoriza elevar a pena-base pelo art. 42 da Lei 11.343/2006; pena-base ao mínimo, mantidos o regime aberto e a substituição.
@@ -95,7 +89,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 7. Agravo conhecido para dar provimento ao recurso especial.
   > (AREsp n. 3.315.972/MG, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
 
-## 228. AREsp nº 3339193 / MS (STJ)
+## 227. AREsp nº 3339193 / MS (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · ANPP
 - Resumo: Declaração do réu na fase policial, não repetida em juízo nem corroborada, não prova integração a facção para negar o tráfico privilegiado (arts. 155 do CPP e 33, § 4º, da Lei 11.343/2006); minorante aplicada em 1/2, regime aberto, pena substituída e autos remetidos ao MP para exame do ANPP.
@@ -117,7 +111,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 9. Agravo conhecido para dar parcial provimento ao recurso especial.
   > (AREsp n. 3.339.193/MS, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
 
-## 229. AgRg no AREsp nº 3151025 / RO (STJ)
+## 228. AgRg no AREsp nº 3151025 / RO (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Apropriação indébita · Confissão espontânea · Dosimetria
 - Resumo: A confissão parcial ou qualificada incide como atenuante (art. 65, III, d, do CP; Tema 1.194/STJ) e, em fato anterior à modulação do tema, compensa-se integralmente com a reincidência; pena redimensionada, mantida a conduta social negativa.
@@ -147,7 +141,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. O dissídio jurisprudencial exige cotejo analítico com identidade fática e jurídica, nos termos do art. 1.029, § 1º, do Código de Processo Civil e do art. 255, § 1º, do RISTJ.
   > (AgRg no AREsp n. 3.151.025/RO, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
 
-## 230. REsp nº 2251469 / MG (STJ)
+## 229. REsp nº 2251469 / MG (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio · Armas de fogo (Estatuto do Desarmamento)
 - Resumo: A entrada domiciliar sem mandado para apurar suposto descumprimento de medida protetiva, crime instantâneo, exige fundadas razões de crime permanente no local, e a fuga do acusado para fora do imóvel não basta; provas ilícitas e absolvição, por habeas corpus de ofício (art. 386, VII, do CPP).
@@ -161,3 +155,18 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Constatada flagrante ilegalidade, impõe-se a concessão de habeas corpus de ofício para reconhecer a ilicitude da prova obtida em busca domiciliar (sem mandado) quando a diligência policial, destinada exclusivamente à apuração de suposto descumprimento de medidas protetivas — delito de natureza instantânea —, não é precedida de elementos objetivos indicativos da prática de crime permanente no local da busca. Conclusão que se harmoniza com o parecer ministerial.
   > 6. Recurso especial parcialmente conhecido e, nessa extensão, improvido; habeas corpus concedido de ofício, para reconhecer a ilicitude das provas obtidas mediante ingresso domiciliar sem mandado judicial e absolver o recorrente, nos termos do art. 386, VII, do CPP.
   > (REsp n. 2.251.469/MG, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
+
+## 230. AgRg no AREsp nº 3252289 / PE (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Crimes contra a dignidade sexual · Dosimetria
+- Resumo: Em recurso exclusivo da defesa, não se mantém a pena-base com fundamentos novos após afastar circunstâncias negativas (arts. 617 do CPP e 59 do CP; Tema 1.214/STJ); pena reduzida a 8 anos, mantidos a condenação e o regime fechado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3252289.pdf
+- Ementa oficial:
+  > AGRAVO REGIMENTAL EM AGRAVO EM RECURSO ESPECIAL. ESTUPRO QUALIFICADO. PRETENSÃO ABSOLUTÓRIA. INSUFICIÊNCIA PROBATÓRIA. SÚMULA 7/STJ. ART. 155 DO CPP. VIOLAÇÃO NÃO CONFIGURADA. DOSIMETRIA. RECURSO EXCLUSIVO DA DEFESA. AFASTAMENTO DE CIRCUNSTÂNCIAS JUDICIAIS NEGATIVAS. MANUTENÇÃO DA PENA-BASE COM FUNDAMENTOS NOVOS. REFORMATIO IN PEJUS. ART. 617 DO CPP. TEMA N. 1.214/STJ. REDUÇÃO PROPORCIONAL DA PENA-BASE. REDIMENSIONAMENTO DA REPRIMENDA. REGIME INICIAL FECHADO MANTIDO.
+  > 1. A revisão da conclusão das instâncias ordinárias acerca da autoria delitiva e da suficiência probatória demanda revolvimento do conjunto fático-probatório, providência vedada pela Súmula 7/STJ.
+  > 2. Não há ofensa ao art. 155 do CPP quando a condenação se apoia em provas produzidas sob o contraditório judicial.
+  > 3. Configura reformatio in pejus a manutenção da pena-base, em recurso exclusivo da defesa, mediante agregação de fundamentos novos às vetoriais remanescentes após o afastamento de circunstâncias judiciais negativas anteriormente reconhecidas.
+  > 4. Nos termos do Tema Repetitivo n. 1.214/STJ, é obrigatória a redução proporcional da pena-base quando afastadas circunstâncias judiciais desfavoráveis em recurso exclusivo da defesa.
+  > 5. Pena redimensionada para 8 anos de reclusão e 10 dias-multa. Mantido o regime inicial fechado em razão das circunstâncias judiciais desfavoráveis remanescentes e das peculiaridades concretas do delito.
+  > 6. Agravo regimental parcialmente provido para reconsiderar a decisão agravada e, consequentemente, conhecer parcialmente do recurso especial e, nessa extensão, dar-lhe parcial provimento para reconhecer a ocorrência de reformatio in pejus na primeira fase da dosimetria e promover o redimensionamento da pena.
+  > (AgRg no AREsp n. 3.252.289/PE, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)

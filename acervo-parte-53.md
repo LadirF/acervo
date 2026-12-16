@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 53 de 120 (decisões 521 a 530)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1080 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1079 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,32 +8,19 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 521. AgRg no REsp nº 1860570 / MT (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Corrupção passiva · Lavagem de dinheiro
-- Resumo: Receber ou repassar vantagem por interposta pessoa, como exaurimento da corrupção, não configura lavagem sem atos autônomos de ocultação ou dissimulação (art. 1º da Lei 9.613/1998); absolvição restabelecida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-1860570.pdf
-- Ementa oficial:
-  > AGRAVO REGIMENTAL EM RECURSO ESPECIAL. CORRUPÇÃO PASSIVA. LAVAGEM DE CAPITAIS. TRANSFERÊNCIA DE VALORES POR INTERPOSTA PESSOA. MERO EXAURIMENTO DO DELITO ANTECEDENTE. AUSÊNCIA DE ATOS AUTÔNOMOS DE OCULTAÇÃO OU DISSIMULAÇÃO. PRECEDENTE DO SUPREMO TRIBUNAL FEDERAL (AP 644). ABSOLVIÇÃO RESTABELECIDA.
-  > 1. O simples recebimento ou repasse de vantagem indevida por intermédio de interposta pessoa, quando inserido na própria dinâmica do delito antecedente, não configura, por si só, o crime de lavagem de capitais.
-  > 2. A caracterização do delito previsto no art. 1º da Lei n. 9.613/1998 exige a demonstração de atos autônomos de ocultação, dissimulação ou reintegração de bens, direitos ou valores, distintos daqueles necessários à consumação ou ao exaurimento da infração penal antecedente.
-  > 3. Hipótese em que a moldura fática delineada pelas instâncias ordinárias evidencia que a utilização da parte agravante como interposta pessoa se destinou exclusivamente a viabilizar o recebimento da vantagem indevida pelo parlamentar, sem a prática de condutas autônomas aptas a caracterizar a lavagem de capitais.
-  > 4. Agravo regimental provido para restabelecer a absolvição da parte agravante quanto ao delito de lavagem de capitais.
-  > (AgRg no REsp n. 1.860.570/MT, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
-
-## 522. AREsp nº 3403456 / SC (STJ)
+## 521. AREsp nº 3403456 / SC (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
 - Crime / Tema: Roubo · Reconhecimento de pessoa
 - Resumo: Reconhecimentos sem observância do art. 226 do CPP, e depoimentos que apenas os reiteram, não são prova independente (Tema 1.258/STJ); sem outra base, absolvição (art. 386, VII, do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3403456.pdf
 
-## 523. AREsp nº 3101127 / DF (STJ)
+## 522. AREsp nº 3101127 / DF (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
 - Crime / Tema: Abuso de autoridade e tortura · Reconhecimento de pessoa
 - Resumo: A inobservância do art. 226 do CPP invalida o reconhecimento como prova da autoria (Tema 1.258/STJ); cassada a condenação do recorrente, para o Tribunal reexaminar se há prova independente.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3101127.pdf
 
-## 524. REsp nº 2236562 / RS (STJ)
+## 523. REsp nº 2236562 / RS (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
 - Crime / Tema: Tráfico de drogas · Armas de fogo (Estatuto do Desarmamento) · Fundada suspeita · Busca e apreensão
 - Resumo: Infração administrativa de trânsito, sem comportamento suspeito prévio, não constitui fundada suspeita para busca pessoal e veicular (arts. 240, § 2º, e 244 do CPP); mantida a absolvição.
@@ -47,7 +34,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Recurso especial improvido.
   > (REsp n. 2.236.562/RS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
 
-## 525. REsp nº 2185167 / GO (STJ)
+## 524. REsp nº 2185167 / GO (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
 - Crime / Tema: Estupro de vulnerável
 - Resumo: Recurso do MP não conhecido por falta de impugnação específica e reexame de prova; mantida a extinção da ação penal por coisa julgada (segunda denúncia sobre fato já julgado, sem aditamento).
@@ -56,7 +43,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > DIREITO PENAL E PROCESSUAL PENAL. RECURSO ESPECIAL. ESTUPRO DE VULNERÁVEL. AÇÃO PENAL EXTINTA NO JULGAMENTO DA APELAÇÃO. COISA JULGADA MATERIAL RECONHECIDA PELO TRIBUNAL DE ORIGEM. DUPLA PERSECUÇÃO PELOS MESMOS FATOS. SEGUNDA DENÚNCIA ALCANÇANDO O MESMO EVENTO JÁ ABRANGIDO NA PRIMEIRA AÇÃO PENAL. EXTENSÃO TEMPORAL DOS ABUSOS APURADA NA PRIMEIRA INSTRUÇÃO. NECESSIDADE DE ADITAMENTO DA DENÚNCIA. IMPUGNAÇÃO RECURSAL GENÉRICA. INOBSERVÂNCIA DA DIALETICIDADE RECURSAL. INCIDÊNCIA DA SÚMULA 283/STF. PRETENSÃO QUE DEMANDA REVOLVIMENTO DA MOLDURA FÁTICO-PROBATÓRIA. INCIDÊNCIA DA SÚMULA 7/STJ. Recurso especial não conhecido.
   > (REsp n. 2.185.167/GO, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
 
-## 526. REsp nº 2256155 / MG (STJ)
+## 525. REsp nº 2256155 / MG (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
 - Crime / Tema: Violência doméstica
 - Resumo: Segundo a premissa fixada pelo TJMG, o consentimento da vítima para contato sobre a guarda da filha, sem dolo de perturbá-la, afasta a tipicidade do art. 24-A da Lei 11.340/2006; recurso do MP desprovido por maioria (Súmula 7/STJ) e mantida a absolvição.
@@ -70,26 +57,32 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Recurso especial improvido.
   > (REsp n. 2.256.155/MG, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
 
-## 527. AREsp nº 3402258 / SP (STJ)
+## 526. AREsp nº 3402258 / SP (STJ)
 - Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Direito ao silêncio · Dosimetria
 - Resumo: A ausência de confissão não restringe a minorante do tráfico privilegiado, sob pena de punir o exercício da não autoincriminação, e natureza e quantidade não expressivas, sem fundamentação concreta adicional, não justificam fração inferior a 2/3 (art. 33, § 4º, da Lei 11.343/2006); agravo não conhecido, mas concedido habeas corpus de ofício para aplicar 2/3.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3402258.pdf
 
-## 528. AREsp nº 3367964 / MT (STJ)
+## 527. AREsp nº 3367964 / MT (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
 - Crime / Tema: Tráfico de drogas · Testemunho indireto · Dosimetria
 - Resumo: A majorante do art. 40, VI, da Lei 11.343/2006 não se sustenta apenas em declarações extrajudiciais do adolescente, não confirmadas em juízo, e no testemunho policial que as repete (art. 155 do CPP); afastado o aumento e restabelecida a pena da sentença.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3367964.pdf
 
-## 529. REsp nº 2289287 / SC (STJ)
+## 528. REsp nº 2289287 / SC (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
 - Resumo: Quantidade de droga não exacerbada (14,5 g de MDMA e 5,1 g de cocaína), ainda que de natureza altamente deletéria, não justifica limitar a minorante a 1/3; aplicada a fração de 2/3 (art. 33, § 4º, da Lei 11.343/2006).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2289287.pdf
 
-## 530. AREsp nº 3397208 / ES (STJ)
+## 529. AREsp nº 3397208 / ES (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
 - Crime / Tema: Tráfico de drogas · Dosimetria
 - Resumo: Natureza da droga e quantia apreendida, usadas para afastar o tráfico privilegiado, não podem exasperar também a pena-base como circunstâncias do crime; decotada a vetorial, pena reduzida para 5 anos e 1 mês, mantidos o regime fechado e a condenação.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3397208.pdf
+
+## 530. REsp nº 2289854 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria · Ato infracional (ECA)
+- Resumo: Registro de ato infracional análogo ao tráfico, sem contextualização temporal nem das circunstâncias, não evidencia dedicação a atividades criminosas; reconhecido o tráfico privilegiado em 2/3 (15,94 g de crack), com regime aberto e restritivas (SV 59); mantida a majorante do art. 40, III.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2289854.pdf

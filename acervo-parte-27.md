@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 27 de 120 (decisões 261 a 270)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1080 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1079 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,29 +8,7 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 261. EDcl no AgRg no REsp nº 2240664 / RS (STJ)
-- Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Confissão espontânea · Dosimetria
-- Resumo: A confissão qualificada, em que o réu admite o fato mas nega o dolo, autoriza a atenuante da confissão espontânea (art. 65, III, d, do CP; Tema 1.194/STJ e Súmula 545/STJ revisada), bastando no júri que a tese seja debatida em plenário; embargos do MP rejeitados.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2240664.pdf
-- Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. EMBARGOS DE DECLARAÇÃO NO AGRAVO REGIMENTAL NO RECURSO ESPECIAL. CONFISSÃO QUALIFICADA. ATENUANTE DA CONFISSÃO ESPONTÂNEA. PRECEDENTES DO SUPREMO TRIBUNAL FEDERAL. ALEGADA OMISSÃO. INEXISTÊNCIA. REDISCUSSÃO DO MÉRITO. EMBARGOS DE DECLARAÇÃO REJEITADOS.
-  > I. CASO EM EXAME
-  > 1. Embargos de declaração opostos pelo Ministério Público estadual contra acórdão que negou provimento ao agravo regimental, mantendo decisão que reconheceu a atenuante da confissão espontânea em hipótese de confissão qualificada, com fundamento no Tema Repetitivo n. 1.194/STJ e na Súmula n. 545/STJ.
-  > 2. O embargante sustenta omissão quanto ao exame de precedentes do Supremo Tribunal Federal que afastariam a incidência da atenuante em casos de confissão qualificada, alegando deficiência de fundamentação à luz do art. 315, § 2º, VI, do Código de Processo Penal.
-  > II. QUESTÃO EM DISCUSSÃO
-  > 3. A questão em discussão consiste em saber se a ausência de exame individualizado dos precedentes do Supremo Tribunal Federal invocados pelo Ministério Público configura omissão no acórdão embargado.
-  > III. RAZÕES DE DECIDIR
-  > 4. Nos termos do art. 619 do Código de Processo Penal, os embargos de declaração destinam-se à correção de omissão, contradição, obscuridade ou erro material, não se prestando à rediscussão de matéria já decidida.
-  > 5. O acórdão embargado enfrentou expressamente a controvérsia acerca da confissão qualificada, aplicando a orientação firmada no Tema Repetitivo n. 1.194/STJ e consolidada na redação revisada da Súmula n. 545/STJ.
-  > 6. A ausência de exame individualizado dos precedentes invocados não configura, por si só, omissão, quando o acórdão apresenta fundamentação suficiente para a solução da controvérsia, mediante aplicação de precedente qualificado desta Corte Superior.
-  > 7. A alegação de violação direta a dispositivos constitucionais também foi examinada, tendo o colegiado ressaltado a impossibilidade de apreciação dessa matéria em recurso especial, por se tratar de competência do Supremo Tribunal Federal.
-  > 8. A pretensão ministerial revela inconformismo com a orientação jurídica adotada, buscando rediscutir matéria já apreciada, sem demonstrar vício que justifique a integração do julgado.
-  > IV. DISPOSITIVO
-  > 9. Embargos de declaração rejeitados.
-  > (EDcl no AgRg no REsp n. 2.240.664/RS, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
-
-## 262. AgRg no AREsp nº 3167152 / MG (STJ)
+## 261. AgRg no AREsp nº 3167152 / MG (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Dosimetria
 - Resumo: Por maioria, bar sem divertimento coletivo não integra o rol da majorante do art. 40, III, da Lei 11.343/2006 (interpretação restritiva); agravo do MP desprovido e majorante decotada, pena de 5 anos e 10 meses em regime fechado.
@@ -42,7 +20,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 3. Agravo regimental improvido.
   > (AgRg no AREsp n. 3.167.152/MG, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
 
-## 263. REsp nº 2268392 / AM (STJ)
+## 262. REsp nº 2268392 / AM (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Crimes de falso
 - Resumo: Por maioria, é materialmente atípico usar certificado de ensino médio falso para curso de vigilante, pois a lei exige só a 4ª série do ensino fundamental e o documento não tem potencialidade lesiva à fé pública (arts. 304 e 297 do CP); recurso do MP desprovido e absolvição sumária mantida.
@@ -57,44 +35,50 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 6. Recurso especial improvido.
   > (REsp n. 2.268.392/AM, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
 
-## 264. AREsp nº 3298908 / RJ (STJ)
+## 263. AREsp nº 3298908 / RJ (STJ)
 - Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Roubo · Reconhecimento de pessoa · Revisão criminal
 - Resumo: Reconhecimentos fotográficos feitos sem observar o art. 226 do CPP não sustentam condenação sem prova independente de autoria (art. 155 do CPP; Tema 1.258/STJ); agravo não conhecido, mas HC concedido de ofício para anular o julgamento da revisão criminal e determinar novo julgamento.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3298908.pdf
 
-## 265. AgRg no REsp nº 2295135 / PA (STJ)
+## 264. AgRg no REsp nº 2295135 / PA (STJ)
 - Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Roubo · Reconhecimento de pessoa
 - Resumo: Reconhecimento pessoal feito sem as formalidades do art. 226 do CPP e apenas ratificado em juízo, sem prova independente de autoria, não sustenta condenação por roubo majorado; reconsiderada a decisão agravada e absolvido o réu (art. 386, VII, do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2295135.pdf
 
-## 266. AREsp nº 3221014 / BA (STJ)
+## 265. AREsp nº 3221014 / BA (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Homicídio qualificado · Dosimetria
 - Resumo: A aplicação da causa de diminuição da tentativa (art. 14, II, do CP) exige fundamentação concreta da fração; anulada parcialmente a dosimetria e determinado novo cálculo pelo Tribunal de origem.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3221014.pdf
 
-## 267. AREsp nº 3401804 / SP (STJ)
+## 266. AREsp nº 3401804 / SP (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Associação para o tráfico · Dosimetria
 - Resumo: Pena-base não pode ser elevada pela natureza da droga quando a quantidade é ínfima (6,21 g de cocaína; art. 42 da Lei 11.343/2006; Tema 1.262/STJ); ordem de ofício afasta a vetorial, corrige a multa e fixa o regime semiaberto, mantida a condenação por associação.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3401804.pdf
 
-## 268. AREsp nº 3369383 / RS (STJ)
+## 267. AREsp nº 3369383 / RS (STJ)
 - Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
 - Resumo: Quantidade e variedade de droga, já valoradas na pena-base, e o concurso de agentes com adolescente, sem dado de habitualidade ou organização, não afastam o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006); agravo não conhecido, com ordem de ofício e redutor de 2/3.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3369383.pdf
 
-## 269. AREsp nº 3219429 / SC (STJ)
+## 268. AREsp nº 3219429 / SC (STJ)
 - Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Corrupção ativa
 - Resumo: Na corrupção ativa, o "ato de ofício" é elementar expressa do art. 333 do CP e deve estar na competência funcional do servidor visado; réu absolvido por atipicidade (decisão monocrática, com precedente da Sexta Turma em sentido contrário).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3219429.pdf
 
-## 270. AREsp nº 3054753 / AL (STJ)
+## 269. AREsp nº 3054753 / AL (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tribunal do Júri · Pronúncia
 - Resumo: O Tribunal deve enfrentar a alegação defensiva de que a pronúncia se baseou em suposições e testemunho indireto (art. 619 do CPP); anulado o acórdão dos embargos para novo julgamento.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3054753.pdf
+
+## 270. REsp nº 2292951 / TO (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Dano
+- Resumo: No dano simples a ação é privada (art. 167 do CP): o comparecimento da vítima à polícia não substitui a queixa nem legitima a denúncia do MP, e a falta de queixa em seis meses extingue a punibilidade (arts. 103 do CP e 38 do CPP); sentença anulada e decadência reconhecida de ofício.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2292951.pdf

@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 30 de 120 (decisões 291 a 300)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1080 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1079 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,23 +8,7 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 291. AgRg na PET no RHC nº 224937 / BA (STJ)
-- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Estupro de vulnerável · Prisão e medidas cautelares
-- Resumo: Prisão preventiva decretada cerca de dez anos após os fatos exige fato novo ou contemporâneo que mostre risco atual; o temor genérico da vítima e a não localização do réu não bastam (CPP, arts. 312 e 315); agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-224937.pdf
-- Ementa oficial:
-  > AGRAVO REGIMENTAL NA PETIÇÃO NO RECURSO EM HABEAS CORPUS. ESTUPRO DE VULNERÁVEL. PRISÃO PREVENTIVA. CRIME COMETIDO HÁ CERCA DE 10 ANOS. OFENSA AO PRINCÍPIO DA CONTEMPORANEIDADE. AGRAVO REGIMENTAL NÃO PROVIDO.
-  > 1. A prisão preventiva é compatível com a presunção de não culpabilidade do acusado desde que não assuma natureza de antecipação da pena e não decorra, automaticamente, do caráter abstrato do crime ou do ato processual praticado (art. 313, § 2º, CPP). Além disso, a decisão judicial deve apoiar-se em motivos e fundamentos concretos, relativos a fatos novos ou contemporâneos, dos quais se possa extrair o perigo que a liberdade plena do investigado ou réu representa para os meios ou os fins do processo penal (arts. 312 e 315 do CPP).
-  > 2. No caso, apesar da gravidade concreta das condutas descritas na inicial, os crimes ocorreram entre os anos de 2010 e 2015, e a prisão preventiva foi decretada em 19/5/2025, aproximadamente 10 anos depois dos fatos, sem que houvesse registro de novidades fáticas que justificassem a decretação da custódia cautelar, por meio da demonstração de persistente risco à ordem pública, à conveniência da instrução criminal ou para assegurar a aplicação da lei penal, o que ofende o princípio da contemporaneidade.
-  > 3. Embora o Juízo de primeira instância mencione que a vítima foi ameaçada durante muitos anos e vive em constante medo, ele não descreveu, com base em elementos concretos dos autos, as ocasiões em que as ameaças ocorreram, a fim de permitir situá-las no tempo, e a forma como elas foram feitas, de modo que a redação do decreto prisional faz crer que se trata de ilação. A simples alusão ao temor da agredida, obviedade em crimes dessa natureza, não caracteriza fato novo apto a justificar a segregação cautelar.
-  > 4. É dever do magistrado explicitar o seu convencimento quanto à necessidade da segregação cautelar. Tal fundamentação somente será, a seu turno, válida se forem indicados os motivos concretos pelos quais se decreta ou se mantém a prisão. Precedentes.
-  > 5. A jurisprudência desta Corte é firme em assinalar que a urgência intrínseca às cautelares, sobretudo à mais severa, exige a contemporaneidade dos fatos justificadores dos riscos que se pretende com ela evitar. Todavia, as decisões prolatadas nos autos não demonstraram a existência de perigo atual gerado pelo estado de liberdade do denunciado.
-  > 6. A simples não localização do réu para responder ao chamamento judicial ou o fato de ele encontrar-se em local incerto e não sabido não constitui motivação suficiente para o encarceramento provisório, quando dissociado de qualquer outro elemento real que indique a sua condição de foragido. Não cabe deduzir que, frustrada a notificação ou a citação editalícia no processo penal, o acusado estaria evadido. Precedentes.
-  > 7. Agravo regimental não provido.
-  > (AgRg na PET no RHC n. 224.937/BA, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 10/11/2026, DJEN de 24/11/2026.)
-
-## 292. EDcl no AgRg no HC nº 1095096 / SC (STJ)
+## 291. EDcl no AgRg no HC nº 1095096 / SC (STJ)
 - Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Execução penal · Prisão e medidas cautelares
 - Resumo: A detração penal alcança o período de recolhimento domiciliar noturno e nos dias de folga cumprido como medida cautelar (CP, art. 42; Tema repetitivo 1.155/STJ, segundo o acórdão embargado); embargos do MP rejeitados, mantida a detração.
@@ -42,7 +26,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > IV. Dispositivo Embargos de declaração rejeitados.
   > (EDcl no AgRg no HC n. 1.095.096/SC, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 10/11/2026, DJEN de 24/11/2026.)
 
-## 293. EDcl no AgRg no HC nº 1126004 / RS (STJ)
+## 292. EDcl no AgRg no HC nº 1126004 / RS (STJ)
 - Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado
 - Resumo: A dedicação a atividades criminosas é aferida ao tempo do fato: condenação transitada em julgado por fato posterior não afasta o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006); mantido o redutor de 2/3 (2,2 g de crack e 18,4 g de cocaína); embargos do MPF rejeitados.
@@ -61,7 +45,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > IV. DISPOSITIVO Embargos de declaração rejeitados.
   > (EDcl no AgRg no HC n. 1.126.004/RS, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 10/11/2026, DJEN de 24/11/2026.)
 
-## 294. AgRg no HC nº 1112627 / SP (STJ)
+## 293. AgRg no HC nº 1112627 / SP (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
 - Resumo: A apreensão de drogas e munições em casa não impede, por si só, a prisão domiciliar da mãe de criança menor de 12 anos (art. 318, V, do CPP), quando o crime não teve violência e não há exceção concreta; preventiva mantida, cumprida em domiciliar, e agravo do MP desprovido.
@@ -74,7 +58,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. Agravo regimental improvido.
   > (AgRg no HC n. 1.112.627/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
 
-## 295. AgRg no HC nº 1059725 / RS (STJ)
+## 294. AgRg no HC nº 1059725 / RS (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
 - Resumo: A quantidade e a variedade de drogas, sem outro elemento concreto, não bastam para manter a preventiva de ré primária por crime sem violência (10,5 kg de maconha e 356 g de cocaína); por maioria, mantida a substituição por medidas alternativas e desprovido o agravo do MP.
@@ -88,7 +72,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Agravo regimental improvido.
   > (AgRg no HC n. 1.059.725/RS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
 
-## 296. AgRg no HC nº 1082452 / RS (STJ)
+## 295. AgRg no HC nº 1082452 / RS (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Fundada suspeita · Busca e apreensão · Justa causa
 - Resumo: A busca pessoal apoiada só na abordagem em local conhecido pelo tráfico, sem elementos objetivos individualizados, não configura fundada suspeita (art. 244 do CPP); prova ilícita, mantida a rejeição da denúncia por falta de justa causa, e desprovido o agravo do MP (por maioria).
@@ -101,26 +85,32 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. Agravo regimental improvido.
   > (AgRg no HC n. 1.082.452/RS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
 
-## 297. REsp nº 2286098 / PA (STJ)
+## 296. REsp nº 2286098 / PA (STJ)
 - Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Furto · Dosimetria
 - Resumo: REsp não conhecido por falta de prequestionamento, mas HC de ofício: o repouso noturno (art. 155, § 1º, do CP) não incide no furto qualificado (Tema 1.087/STJ), e premeditação, horário e consequências genéricas, sem motivação concreta, não elevam a pena-base (art. 59); pena reduzida de 4 para 2 anos.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2286098.pdf
 
-## 298. AREsp nº 3427391 / TO (STJ)
+## 297. AREsp nº 3427391 / TO (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Estupro de vulnerável · Dosimetria · Violência psicológica contra a mulher
 - Resumo: Culpabilidade lastreada no ambiente doméstico duplica a agravante do art. 61, II, "f", do CP, e consequências genéricas não elevam a pena-base (art. 59); HC de ofício reduziu a pena de 30 anos, 6 meses e 20 dias para 27 anos, 8 meses e 20 dias (AREsp não conhecido; condenação e regime fechado mantidos).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3427391.pdf
 
-## 299. HC nº 1144299 / SP (STJ)
+## 298. HC nº 1144299 / SP (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Furto · Princípio da insignificância · Cabimento do HC
 - Resumo: Em caráter excepcional, o furto de duas peças de alambrado, de valor não significativo e restituídas à vítima, é materialmente atípico (insignificância), ainda que a regra seja não aplicá-la com reiteração ou valor acima de 10% do salário mínimo; HC não conhecido, ordem concedida de ofício e paciente absolvido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144299.pdf
 
-## 300. AgRg no HC nº 1095772 / SE (STJ)
+## 299. AgRg no HC nº 1095772 / SE (STJ)
 - Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Quebra de sigilo
 - Resumo: A quebra de sigilos bancário e fiscal exige fundamentação concreta sobre a pertinência e a necessidade em relação a cada pessoa atingida, e não pode ser suprida retrospectivamente por dado conhecido só na execução (função de tesoureira); nulidade só quanto à paciente, sem prejuízo de novo pedido fundamentado.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1095772.pdf
+
+## 300. HC nº 1144826 / PB (STJ)
+- Decisão monocrática. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Dosimetria
+- Resumo: Natureza da droga (cocaína) sem quantidade expressiva (25,10 g de maconha e 7,10 g de cocaína) não justifica negativar a culpabilidade nem elevar a pena-base (art. 42 da Lei 11.343/2006); pena reduzida de ofício para 8 anos e 9 meses, mantido o regime fechado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144826.pdf

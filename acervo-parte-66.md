@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 66 de 120 (decisões 651 a 660)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1080 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1079 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,20 +8,7 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 651. REsp nº 2265953 / PR (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 10/11/2026.
-- Crime / Tema: Ameaça · Violência doméstica
-- Resumo: Repetir na apelação as teses das alegações finais não viola a dialeticidade quando elas atacam os fundamentos da sentença. Autos voltam ao TJ para julgar o mérito.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2265953.pdf
-- Ementa oficial:
-  > RECURSO ESPECIAL. PENAL E PROCESSUAL PENAL. PRINCÍPIO DA DIALETICIDADE NA APELAÇÃO CRIMINAL. VIOLAÇÃO DOS ARTS. 593, I, E 600, CAPUT, AMBOS DO CPP. REPETIÇÃO DE TESES DAS ALEGAÇÕES FINAIS NAS RAZÕES RECURSAIS. APTIDÃO PARA IMPUGNAR OS FUNDAMENTOS DA SENTENÇA. CONHECIMENTO DO RECURSO. EFEITO DEVOLUTIVO EM PROFUNDIDADE. PRECEDENTES DO STJ.
-  > 1. A controvérsia cinge-se à suposta violação dos arts. 593, inciso I, e 600, caput, do Código de Processo Penal, diante do não conhecimento, pelo Tribunal de origem, das teses absolutórias por ausência de dialeticidade, em razão da repetição, nas razões de apelação, de argumentos já apresentados nas alegações finais.
-  > 2. A jurisprudência do Superior Tribunal de Justiça é firme no sentido de que a reprodução das teses dos memoriais finais nas razões de apelação não configura ofensa do princípio da dialeticidade quando apta a infirmar os fundamentos da sentença condenatória, sendo suficiente para o conhecimento do recurso, à luz do efeito devolutivo em profundidade.
-  > 3. No caso, as razões recursais enfrentaram os fundamentos da condenação, de modo que o óbice processual reconhecido pelo Tribunal de origem deve ser afastado, impondo-se o exame do mérito da apelação defensiva.
-  > 4. Recurso especial provido para determinar o retorno dos autos ao Tribunal de origem, a fim de que conheça da apelação e prossiga no julgamento do mérito.
-  > (REsp n. 2.265.953/PR, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 5/11/2026, DJEN de 10/11/2026.)
-
-## 652. REsp nº 2271088 / PR (STJ)
+## 651. REsp nº 2271088 / PR (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 10/11/2026.
 - Crime / Tema: Homicídio qualificado · Dosimetria
 - Resumo: O sofrimento de familiares e testemunhas, sem repercussão extraordinária, é inerente ao homicídio e não negativa as consequências do crime. Culpabilidade mantida (premeditação concreta, Tema 1.318/STJ, e múltiplos disparos). Recurso parcialmente provido; pena de 11 anos e 8 meses.
@@ -35,25 +22,25 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Recurso especial parcialmente provido.
   > (REsp n. 2.271.088/PR, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 5/11/2026, DJEN de 10/11/2026.)
 
-## 653. RHC nº 279.404 / SC (STF)
+## 652. RHC nº 279.404 / SC (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 10/11/2026.
 - Crime / Tema: Furto · Dosimetria
 - Resumo: Regime inicial fechado é ilegítimo para pena de 3 anos, sem violência ou grave ameaça, em reincidente por furto qualificado: fixado o semiaberto de ofício. Insignificância afastada e condenação mantida.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-279404.pdf
 
-## 654. HC nº 1142230 / AL (STJ)
+## 653. HC nº 1142230 / AL (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/11/2026.
 - Crime / Tema: Homicídio no trânsito · Execução penal
 - Resumo: A guia de execução definitiva deve ser expedida sem esperar o cumprimento do mandado de prisão, para a defesa pedir os benefícios ao juízo da execução. Ordem concedida de ofício.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1142230.pdf
 
-## 655. RHC nº 277.484 / GO (STF)
+## 654. RHC nº 277.484 / GO (STF)
 - Decisão monocrática. Relator: Min. André Mendonça. Segunda Turma. Publicado em 09/11/2026.
 - Crime / Tema: Roubo · Corrupção de menores
 - Resumo: Condenação baseada só em depoimento extrajudicial retratado em juízo não se sustenta. Absolvição do roubo majorado e da corrupção de menores (art. 386, VII, do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-277484.pdf
 
-## 656. AgRg no AREsp nº 3250597 / RJ (STJ)
+## 655. AgRg no AREsp nº 3250597 / RJ (STJ)
 - Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 09/11/2026.
 - Crime / Tema: Prescrição
 - Resumo: Decisão da Corte IDH não afasta prescrição já consumada nem cria imprescritibilidade retroativa (art. 5º, XL, da CF); no caso, consumada em 2010, antes da denúncia e dos pronunciamentos internacionais. Agravo do MP desprovido.
@@ -89,7 +76,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 3. A qualificação de delitos como crimes contra a humanidade não afasta, por si só, a prescrição segundo o direito brasileiro; a prescritibilidade ou imprescritibilidade depende de previsão interna, ressalvadas as hipóteses do art. 5º, XLII e XLIV, da Constituição Federal.
   > (AgRg no AREsp n. 3.250.597/RJ, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 3/11/2026, DJEN de 9/11/2026.)
 
-## 657. AgRg no REsp nº 2282565 / MG (STJ)
+## 656. AgRg no REsp nº 2282565 / MG (STJ)
 - Decisão colegiada. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 09/11/2026.
 - Crime / Tema: Tráfico de drogas · Dosimetria
 - Resumo: Em recurso exclusivo da defesa, a multa não pode subir, mesmo com redução da pena corporal (art. 617 do CPP). Agravo provido só nesse ponto; pena-base mantida (Súmula 7/STJ).
@@ -110,7 +97,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 8. Agravo regimental parcialmente provido.
   > (AgRg no REsp n. 2.282.565/MG, relatora Ministra Nilsoni de Freitas (Desembargadora Convocada do TJDFT), Sexta Turma, julgado em 5/11/2026, DJEN de 9/11/2026.)
 
-## 658. AgRg nos EDcl no REsp nº 2220379 / SP (STJ)
+## 657. AgRg nos EDcl no REsp nº 2220379 / SP (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 09/11/2026.
 - Crime / Tema: Crimes de trânsito
 - Resumo: Tese julgada prejudicada na origem não é inovação recursal: os autos voltam ao TJ para examinar dosimetria e regime, que o STJ não aprecia direto, para não suprimir instância. Agravo parcialmente provido.
@@ -125,7 +112,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 6. Agravo regimental parcialmente provido.
   > (AgRg nos EDcl no REsp n. 2.220.379/SP, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 5/11/2026, DJEN de 9/11/2026.)
 
-## 659. AgRg no AREsp nº 3282191 / DF (STJ)
+## 658. AgRg no AREsp nº 3282191 / DF (STJ)
 - Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 09/11/2026.
 - Crime / Tema: Justa causa
 - Resumo: Examinar materialidade e indícios de autoria, sem antecipar culpa, cabe no HC, e sem justa causa pode-se trancar a investigação (art. 648, I, do CPP). Mantido o trancamento pelo TRF1; agravo do MP desprovido.
@@ -148,8 +135,14 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 2. A ausência de indícios suficientes de autoria e materialidade caracteriza falta de justa causa e autoriza o trancamento do procedimento investigatório ou da ação penal, nos termos do CPP, art. 648, I.
   > (AgRg no AREsp n. 3.282.191/DF, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 3/11/2026, DJEN de 9/11/2026.)
 
-## 660. AREsp nº 3378457 / SC (STJ)
+## 659. AREsp nº 3378457 / SC (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/11/2026.
 - Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Execução penal
 - Resumo: Semiaberto fixado só pelo tempo de pena (4 anos e 2 meses): descontada a prisão cautelar, a pena fica abaixo de 4 anos e cabe o regime aberto, mesmo com circunstância negativa na pena-base (art. 387, § 2º, do CPP). Recurso provido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3378457.pdf
+
+## 660. REsp nº 2292117 / RS (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 09/11/2026.
+- Crime / Tema: Estelionato
+- Resumo: Embargos de declaração que não enfrentam teses defensivas relevantes (art. 619 do CPP) levam à cassação do acórdão dos embargos e a novo julgamento; a condenação segue por ora. Recurso provido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2292117.pdf

@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 116 de 120 (decisões 1151 a 1160)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1080 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1079 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,17 +8,7 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 1151. Súmula nº 341 (STJ)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 27/06/2007. Publicado em 13/08/2007.
-- Crime / Tema: Execução penal
-- Resumo: Frequência a curso de ensino formal dá remição de pena no regime fechado ou semiaberto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-341.pdf
-- Ementa oficial:
-  > A freqüência a curso de ensino formal é causa de remição de parte do tempo de execução de pena sob regime fechado ou semi-aberto.
-  > (Súmula n. 341, Terceira Seção, julgado em 27/6/2007, DJ de 13/8/2007.)
-
-## 1152. Súmula nº 342 (STJ)
+## 1151. Súmula nº 342 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
 - Súmula aprovada pela Terceira Seção em 27/06/2007. Publicado em 13/08/2007.
 - Crime / Tema: Ato infracional (ECA)
@@ -28,7 +18,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > No procedimento para aplicação de medida sócio-educativa, é nula a desistência de outras provas em face da confissão do adolescente.
   > (Súmula n. 342, Terceira Seção, julgado em 27/6/2007, DJ de 13/8/2007.)
 
-## 1153. Súmula nº 337 (STJ)
+## 1152. Súmula nº 337 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
 - Súmula aprovada pela Terceira Seção em 09/05/2007. Publicado em 16/05/2007.
 - Crime / Tema: Suspensão condicional do processo
@@ -38,7 +28,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > É cabível a suspensão condicional do processo na desclassificação do crime e na procedência parcial da pretensão punitiva.
   > (Súmula n. 337, Terceira Seção, julgado em 9/5/2007, DJ de 16/5/2007.)
 
-## 1154. Súmula nº 338 (STJ)
+## 1153. Súmula nº 338 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
 - Súmula aprovada pela Terceira Seção em 09/05/2007. Publicado em 16/05/2007.
 - Crime / Tema: Ato infracional (ECA) · Prescrição
@@ -48,7 +38,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > A prescrição penal é aplicável nas medidas sócio-educativas.
   > (Súmula n. 338, Terceira Seção, julgado em 9/5/2007, DJ de 16/5/2007.)
 
-## 1155. Inq nº 1.674 / PA (STF)
+## 1154. Inq nº 1.674 / PA (STF)
 - Decisão colegiada. Relator: Min. Ilmar Galvão; redator do acórdão: Min. Sepúlveda Pertence. Plenário. Publicado em 01/08/2003.
 - Crime / Tema: Crimes contra a honra · Imunidade do advogado
 - Resumo: Pelo art. 7º, § 2º, do Estatuto da OAB, a imunidade profissional do advogado cobre injúria e difamação dirigidas ao juiz, desde que pertinentes à causa. Isso superou a jurisprudência do art. 142 do CP; a suspensão cautelar no STF só atingiu o desacato. A imunidade alcança a manifestação à imprensa do Advogado-Geral da União sobre despacho em causa contra a União. Queixa-crime extinta, por maioria.
@@ -61,7 +51,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. A imunidade profissional cobre, assim, manifestação pela imprensa do Advogado Geral da União, que teria utilizado expressão depreciativa a despacho judicial em causa contra ela movida.
   > (STF, Inq n. 1.674/PA, relator Ministro Ilmar Galvão, redator do acórdão Ministro Sepúlveda Pertence, Tribunal Pleno, julgado em 6/9/2001, DJ de 1/8/2003.)
 
-## 1156. Súmula nº 273 (STJ)
+## 1155. Súmula nº 273 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
 - Súmula aprovada pela Terceira Seção em 11/09/2002. Publicado em 19/09/2002.
 - Crime / Tema: Nulidade processual
@@ -71,7 +61,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > Intimada a defesa da expedição da carta precatória, torna-se desnecessária intimação da data da audiência no juízo deprecado.
   > (Súmula n. 273, Terceira Seção, julgado em 11/9/2002, DJ de 19/9/2002.)
 
-## 1157. Súmula nº 265 (STJ)
+## 1156. Súmula nº 265 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
 - Súmula aprovada pela Terceira Seção em 22/05/2002. Publicado em 29/05/2002.
 - Crime / Tema: Ato infracional (ECA)
@@ -81,7 +71,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > É necessária a oitiva do menor infrator antes de decretar-se a regressão da medida sócio-educativa.
   > (Súmula n. 265, Terceira Seção, julgado em 22/5/2002, DJ de 29/5/2002.)
 
-## 1158. Súmula nº 269 (STJ)
+## 1157. Súmula nº 269 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
 - Súmula aprovada pela Terceira Seção em 22/05/2002. Publicado em 29/05/2002.
 - Crime / Tema: Dosimetria
@@ -91,7 +81,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > É admissível a adoção do regime prisional semi-aberto aos reincidentes condenados a pena igual ou inferior a quatro anos se favoráveis as circunstâncias judiciais.
   > (Súmula n. 269, Terceira Seção, julgado em 22/5/2002, DJ de 29/5/2002.)
 
-## 1159. Súmula nº 243 (STJ)
+## 1158. Súmula nº 243 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
 - Súmula aprovada pela Corte Especial em 11/12/2000. Publicado em 05/02/2001.
 - Crime / Tema: Suspensão condicional do processo · Continuidade delitiva
@@ -101,7 +91,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > O benefício da suspensão do processo não é aplicável em relação às infrações penais cometidas em concurso material, concurso formal ou continuidade delitiva, quando a pena mínima cominada, seja pelo somatório, seja pela incidência da majorante, ultrapassar o limite de um (01) ano.
   > (Súmula n. 243, Corte Especial, julgado em 11/12/2000, DJ de 5/2/2001.)
 
-## 1160. Súmula nº 241 (STJ)
+## 1159. Súmula nº 241 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
 - Súmula aprovada pela Terceira Seção em 23/08/2000. Publicado em 15/09/2000.
 - Crime / Tema: Dosimetria
@@ -110,3 +100,13 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 - Ementa oficial:
   > A reincidência penal não pode ser considerada como circunstância agravante e, simultaneamente, como circunstância judicial.
   > (Súmula n. 241, Terceira Seção, julgado em 23/8/2000, DJ de 15/9/2000.)
+
+## 1160. Súmula nº 234 (STJ)
+- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
+- Súmula aprovada pela Terceira Seção em 13/12/1999. Publicado em 07/02/2000.
+- Crime / Tema: Atuação do Ministério Público
+- Resumo: Membro do MP que participou da investigação não fica impedido nem suspeito para denunciar.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-234.pdf
+- Ementa oficial:
+  > A participação de membro do Ministério Público na fase investigatória criminal não acarreta o seu impedimento ou suspeição para o oferecimento da denúncia.
+  > (Súmula n. 234, Terceira Seção, julgado em 13/12/1999, DJ de 7/2/2000.)

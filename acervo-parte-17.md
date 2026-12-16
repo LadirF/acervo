@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 17 de 120 (decisões 161 a 170)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1080 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1079 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,26 +8,7 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 161. RE nº 1.624.719 / SP (STF)
-- Decisão colegiada. Relator: Min. André Mendonça; redator do acórdão: Min. Luiz Fux. Segunda Turma. Publicado em 02/12/2026.
-- Crime / Tema: Roubo · Execução penal
-- Resumo: A hediondez do crime, para excluir benefício executório como a comutação, é aferida pela lei vigente na data do fato (art. 5º, XL, da CF); TJSP deve reexaminar o pedido de comutação.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1624719.pdf
-- Ementa oficial:
-  > RECURSO EXTRAORDINÁRIO. EXECUÇÃO PENAL. CRIME DE ROUBO MAJORADO. PLEITO DE COMUTAÇÃO DE PENA. DECRETO PRESIDENCIAL Nº 11.846/2023. SUPERVENIÊNCIA DO CARÁTER HEDIONDO DO CRIME. IRRETROATIVIDADE DA LEI PENAL MAIS GRAVOSA. RECURSO PROVIDO.
-  > I. CASO EM EXAME
-  > 1. Recurso extraordinário manejado, com arrimo na alínea a do permissivo constitucional, contra acórdão que deu provimento a agravo em execução penal interposto pelo Ministério Público do Estado de São Paulo, assentando que “a hediondez do crime, para efeito de análise da concessão de indulto ou comutação, deve ser aferida no momento da edição da norma que institui o benefício e não na data da prática do delito.”
-  > II. QUESTÃO EM DISCUSSÃO
-  > 2. A questão em discussão consiste em saber se a aferição do caráter hediondo do crime deve ser realizada com base na data da edição do decreto presidencial ou na legislação vigente na data do crime.
-  > III. RAZÕES DE DECIDIR
-  > 3. No julgamento do HC 267.297-AgR, a Segunda Turma deste Supremo Tribunal Federal sufragou entendimento no sentido de que “a vedação à comutação de pena, prevista em decreto presidencial, não pode alcançar delitos que não eram classificados como hediondos à época de sua prática, sob pena de retroatividade in malam partem”, definindo, ainda, que “a hediondez do crime, para fins de exclusão de benefícios executórios, deve ser aferida conforme a legislação vigente no momento do fato”.
-  > 4. In casu, o acórdão recorrido, quanto ao momento de aferição do caráter hediondo do crime, assentou que “a hediondez do crime, para efeito de análise da concessão de indulto ou comutação, deve ser aferida no momento da edição da norma que institui o benefício e não na data da prática do delito.”
-  > 5. A leitura dos fundamentos da decisão ora impugnada revela que o Tribunal de origem divergiu da orientação recentemente firmada sobre a matéria.
-  > IV. DISPOSITIVO
-  > 6. Recurso provido.
-  > (STF, RE n. 1.624.719/SP, relator Ministro André Mendonça, redator do acórdão Ministro Luiz Fux, Segunda Turma, julgado em 3/11/2026, DJe de 2/12/2026.)
-
-## 162. AgR no ARE nº 1.623.946 / MG (STF)
+## 161. AgR no ARE nº 1.623.946 / MG (STF)
 - Decisão colegiada. Relator: Min. Luiz Fux. Segunda Turma. Publicado em 02/12/2026.
 - Crime / Tema: ANPP
 - Resumo: Mantido o acórdão que, após reclassificar a conduta na apelação, mandou os autos ao MP para avaliar o ANPP (art. 28-A do CPP); matéria infraconstitucional e art. 227, § 4º, da CF não prequestionado; agravo do MP desprovido.
@@ -46,19 +27,19 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 6. Agravo interno desprovido.
   > (STF, AgR no ARE n. 1.623.946/MG, relator Ministro Luiz Fux, Segunda Turma, julgado em 30/11/2026, DJe de 2/12/2026.)
 
-## 163. RHC nº 280.590 / PE (STF)
+## 162. RHC nº 280.590 / PE (STF)
 - Decisão monocrática. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 02/12/2026.
 - Crime / Tema: Crimes militares · Estelionato · Crimes de falso · ANPP
 - Resumo: O ANPP (art. 28-A do CPP) é aplicável na Justiça Militar da União, contra a Súmula 18 do STM; concedida em parte a ordem, em favor da investigada civil, para o MPM verificar os requisitos no caso concreto e se manifestar motivadamente sobre o acordo.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-280590.pdf
 
-## 164. RHC nº 280.525 / MS (STF)
+## 163. RHC nº 280.525 / MS (STF)
 - Decisão monocrática. Relator: Min. Luiz Fux. Segunda Turma. Publicado em 02/12/2026.
 - Crime / Tema: Roubo · Execução penal
 - Resumo: Hediondez superveniente do roubo com arma de fogo não impede a comutação do Decreto 12.790/2025: a hediondez se afere pela lei da data do fato; RHC provido para nova análise do pedido pelo tribunal de origem.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-280525.pdf
 
-## 165. REsp nº 2263416 / SP (STJ)
+## 164. REsp nº 2263416 / SP (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 01/12/2026.
 - Crime / Tema: Roubo · Reconhecimento de pessoa
 - Resumo: Reconhecimento fotográfico em que só o suspeito tinha a tatuagem descrita pela vítima é inválido (art. 226 do CPP; Tema 1.258/STJ), e confissão informal relatada por policiais não prova a autoria; absolvição por roubo majorado.
@@ -77,7 +58,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 10. Recurso especial provido para absolver o recorrente da imputação prevista no art. 157, § 2º, II, e § 2º-A, I, do Código Penal, com fundamento no art. 386, VII, do Código de Processo Penal.
   > (REsp n. 2.263.416/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 26/11/2026, DJEN de 1/12/2026.)
 
-## 166. REsp nº 2270553 / MG (STJ)
+## 165. REsp nº 2270553 / MG (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 01/12/2026.
 - Crime / Tema: Roubo · Reconhecimento de pessoa
 - Resumo: Ratificar em juízo reconhecimento fotográfico feito sem o art. 226 do CPP não cria prova autônoma (Tema 1.258/STJ); absolvição por roubo majorado tentado.
@@ -94,26 +75,32 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 8. Recurso especial provido para declarar inválido o reconhecimento fotográfico realizado em desacordo com o art. 226 do Código de Processo Penal e absolver o recorrente por insuficiência probatória.
   > (REsp n. 2.270.553/MG, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 26/11/2026, DJEN de 1/12/2026.)
 
-## 167. RE nº 1.627.425 / SC (STF)
+## 166. RE nº 1.627.425 / SC (STF)
 - Decisão monocrática. Relator: Min. Alexandre de Moraes. Primeira Turma. Publicado em 01/12/2026.
 - Crime / Tema: Crimes ambientais · Crimes contra a Administração Pública · Corrupção passiva · Quebra de sigilo · Competência · Nulidade processual
 - Resumo: Súmula 279 e ofensa reflexa ao art. 125, § 1º, da CF barram o RE do MP contra acórdão que anulou interceptações autorizadas por juízo de 1º grau, havendo indícios concretos de envolvimento de deputado estadual (foro no TJ), e as provas derivadas (art. 157, § 1º, do CPP); mantida a absolvição.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1627425.pdf
 
-## 168. RHC nº 280.148 / PR (STF)
+## 167. RHC nº 280.148 / PR (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 01/12/2026.
 - Crime / Tema: Execução penal
 - Resumo: Pelo próprio decreto de indulto (art. 9º, XV, c/c art. 12, § 2º, I), a representação pela Defensoria presume a incapacidade econômica e dispensa a reparação do dano; restabelecido o indulto de 1º grau.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-280148.pdf
 
-## 169. HC nº 280.575 / AL (STF)
+## 168. HC nº 280.575 / AL (STF)
 - Decisão monocrática. Relator: Min. Alexandre de Moraes. Primeira Turma. Publicado em 01/12/2026.
 - Crime / Tema: Furto · Princípio da insignificância
 - Resumo: Insignificância reconhecida, pelas particularidades do caso, no furto de alimentos e item de higiene em supermercado, com os bens integralmente recuperados; ação penal trancada.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-280575.pdf
 
-## 170. RE nº 1.634.271 / RS (STF)
+## 169. RE nº 1.634.271 / RS (STF)
 - Decisão monocrática. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 01/12/2026.
 - Crime / Tema: Confissão espontânea · Dosimetria
 - Resumo: RE do MP desprovido por Súmula 279 e ofensa reflexa, sem exame de mérito: mantido o acórdão do TJRS que, em juízo de retratação (Tema 1.194/STJ), reconheceu a confissão qualificada como atenuante (art. 65, III, d, do CP) e a compensou com a reincidência.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1634271.pdf
+
+## 170. ARE nº 1.632.005 / RS (STF)
+- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 01/12/2026.
+- Crime / Tema: Crimes ambientais · Prescrição
+- Resumo: Sem examinar o mérito (Súmula 279; ofensa reflexa), nega seguimento ao ARE do MPF e mantém o acórdão do TRF4, que tratou a conduta do art. 48 da Lei 9.605/1998 como pós-fato impunível absorvido pelo art. 64 e, prescrito este, extinguiu a punibilidade.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1632005.pdf

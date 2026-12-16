@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 112 de 120 (decisões 1111 a 1120)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1080 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1079 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,23 +8,7 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 1111. HC nº 341790 / PR (STJ)
-- Decisão colegiada. Relator: Min. Felix Fischer. Quinta Turma. Publicado em 04/05/2016.
-- **Resultado desfavorável à defesa:** HC não conhecido (vale pela tese)
-- Crime / Tema: Organização criminosa · Lavagem de dinheiro · Corrupção ativa · Colaboração premiada · Cabimento do HC · Acesso da defesa às provas
-- Resumo: Colaboração premiada é meio de obtenção de prova e não basta, sozinha, para condenar (art. 4º, § 16, da Lei 12.850/13). Negar à defesa a fase preliminar do acordo e os dados pessoais do colaborador (art. 5º) não gera nulidade sem prejuízo demonstrado (art. 563 do CPP). HC não conhecido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-341790.pdf
-- Ementa oficial:
-  > PROCESSUAL PENAL. HABEAS CORPUS SUBSTITUTIVO DE RECURSO PRÓPRIO. OPERAÇÃO "LAVA-JATO". NULIDADE. NEGATIVA DE ACESSO À INTEGRALIDADE DOS ELEMENTOS DE PROVAS COLHIDOS NA OPERAÇÃO. CERCEAMENTO DE DEFESA. INOCORRÊNCIA. PREJUÍZO NÃO DEMONSTRADO. HABEAS CORPUS NÃO CONHECIDO.
-  > I - A Primeira Turma do col. Pretório Excelso firmou orientação no sentido de não admitir a impetração de habeas corpus substitutivo ante a previsão legal de cabimento de recurso ordinário (v.g.: HC n. 109.956/PR, Rel. Min. Marco Aurélio, DJe de 11/9/2012; RHC n. 121.399/SP, Rel. Min. Dias Toffoli, DJe de 1º/8/2014 e RHC n. 117.268/SP, Rel. Min. Rosa Weber, DJe de 13/5/2014). As Turmas que integram a Terceira Seção desta Corte alinharam-se a esta dicção, e, desse modo, também passaram a repudiar a utilização desmedida do writ substitutivo em detrimento do recurso adequado (v.g.: HC n. 284.176/RJ, Quinta Turma, Rel. Min. Laurita Vaz, DJe de 2/9/2014; HC n. 297.931/MG, Quinta Turma, Rel. Min. Marco Aurélio Bellizze, DJe de 28/8/2014; HC n. 293.528/SP, Sexta Turma, Rel. Min. Nefi Cordeiro, DJe de 4/9/2014 e HC n. 253.802/MG, Sexta Turma, Rel. Min. Maria Thereza de Assis Moura, DJe de 4/6/2014).
-  > II - Portanto, não se admite mais, perfilhando esse entendimento, a utilização de habeas corpus substitutivo quando cabível o recurso próprio, situação que implica o não conhecimento da impetração. Contudo, no caso de se verificar configurada flagrante ilegalidade apta a gerar constrangimento ilegal, recomenda a jurisprudência a concessão da ordem de ofício.
-  > III - As teses referentes à nulidade do processo em razão da oitiva de um colaborador como testemunha durante a instrução, bem como acerca da ausência de manifestação do juiz de primeiro grau sobre a expedição de ofício ao Departamento de Recuperação de Ativos e Cooperação Jurídica Internacional (DRCI) dirigido às autoridades suíças não foram analisadas pelo Tribunal a quo, razão pela qual esta Corte fica impedida de manifestar-se sobre os pedidos, sob pena de supressão de instância.
-  > IV - De acordo com o artigo 5º da Lei nº 12.850/13, no bojo da colaboração premiada, é direito do colaborador ter a sua qualificação e dados pessoais preservados. No presente caso, a decisão do magistrado de vedar o acesso às informações referentes ao local de residência e às autorizações para deslocamentos do colaborador está assente com a legislação de regência, bem como não tem o condão de inviabilizar o direito defesa do ora paciente.
-  > V - É cediço que a colaboração premiada tem natureza jurídica de meio de obtenção de prova. Dessa forma, um acordo de colaboração não enseja, por si só, uma sentença condenatória, aquele precisa estar amparado por um conjunto probatório, conforme o art. 4º, § 16, da Lei nº 12.850/13. In casu, a eventual falta de acesso à fase preliminar de um acordo não tem o condão de anular o processo por cerceamento de defesa.
-  > VI - Consoante o princípio pas de nullité sans grief, evidenciado no art. 563 do CPP ("nenhum ato será declarado nulo, se da nulidade não resultar prejuízo para a acusação ou para a defesa"), não há que se falar em declaração de nulidade de ato processual se dele não resultou qualquer prejuízo concreto para a defesa do paciente. Habeas corpus não conhecido.
-  > (HC n. 341.790/PR, relator Ministro Felix Fischer, Quinta Turma, julgado em 26/4/2016, DJe de 4/5/2016.)
-
-## 1112. Súmula nº 562 (STJ)
+## 1111. Súmula nº 562 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
 - Súmula aprovada pela Terceira Seção em 24/02/2016. Publicado em 29/02/2016.
 - Crime / Tema: Execução penal
@@ -34,7 +18,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > É possível a remição de parte do tempo de execução da pena quando o condenado, em regime fechado ou semiaberto, desempenha atividade laborativa, ainda que extramuros.
   > (Súmula n. 562, Terceira Seção, julgado em 24/2/2016, DJe de 29/2/2016.)
 
-## 1113. Súmula nº 567 (STJ)
+## 1112. Súmula nº 567 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
 - Súmula aprovada pela Terceira Seção em 24/02/2016. Publicado em 29/02/2016.
 - Crime / Tema: Furto
@@ -44,7 +28,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > Sistema de vigilância realizado por monitoramento eletrônico ou por existência de segurança no interior de estabelecimento comercial, por si só, não torna impossível a configuração do crime de furto.
   > (Súmula n. 567, Terceira Seção, julgado em 24/2/2016, DJe de 29/2/2016.)
 
-## 1114. HC nº 127.483 / PR (STF)
+## 1113. HC nº 127.483 / PR (STF)
 - Decisão colegiada. Relator: Min. Dias Toffoli. Plenário. Publicado em 04/02/2016.
 - **Resultado desfavorável à defesa:** Ordem denegada (vale pela tese)
 - Crime / Tema: Organização criminosa · Colaboração premiada
@@ -66,7 +50,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 12. Habeas corpus do qual se conhece. Ordem denegada.
   > (STF, HC n. 127.483/PR, relator Ministro Dias Toffoli, Tribunal Pleno, julgado em 27/8/2015, DJe de 4/2/2016.)
 
-## 1115. Inq nº 4.130 QO / PR (STF)
+## 1114. Inq nº 4.130 QO / PR (STF)
 - Decisão colegiada. Relator: Min. Dias Toffoli. Plenário. Publicado em 03/02/2016.
 - Crime / Tema: Organização criminosa · Lavagem de dinheiro · Corrupção passiva · Colaboração premiada · Competência
 - Resumo: Colaboração premiada não fixa competência: crimes delatados sem conexão com a investigação principal são tratados como encontro fortuito de provas e seguem as regras comuns (arts. 70 e 78 do CPP). Feito remetido à Justiça Federal de SP, com atos preservados pelo juízo aparente.
@@ -95,7 +79,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 20. A questão de ordem se resolve no sentido do desmembramento do feito, a fim de que a investigação prossiga perante a Suprema Corte somente em relação à autoridade com prerrogativa de foro, com a consequente remessa de cópia dos autos à Seção Judiciária do Estado de São Paulo, independentemente da publicação do acórdão, para livre distribuição, preservada a validade dos atos praticados na origem, inclusive medidas cautelares, dentre as quais a prisão preventiva de um dos investigados, tendo em vista a aplicação da teoria do juízo aparente (HC nº 81.260/ES, Pleno, Relator o Ministro Sepúlveda Pertence, DJ de 19/4/02).
   > (STF, Inq n. 4.130 QO/PR, relator Ministro Dias Toffoli, Tribunal Pleno, julgado em 23/9/2015, DJe de 3/2/2016.)
 
-## 1116. Súmula nº 546 (STJ)
+## 1115. Súmula nº 546 (STJ)
 - **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
 - Súmula aprovada pela Terceira Seção em 14/10/2015. Publicado em 19/10/2015.
 - Crime / Tema: Crimes de falso · Competência
@@ -105,7 +89,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > A competência para processar e julgar o crime de uso de documento falso é firmada em razão da entidade ou órgão ao qual foi apresentado o documento público, não importando a qualificação do órgão expedidor.
   > (Súmula n. 546, Terceira Seção, julgado em 14/10/2015, DJe de 19/10/2015.)
 
-## 1117. Súmula nº 542 (STJ)
+## 1116. Súmula nº 542 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
 - Súmula aprovada pela Terceira Seção em 26/08/2015. Publicado em 31/08/2015.
 - Crime / Tema: Violência doméstica
@@ -115,7 +99,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > A ação penal relativa ao crime de lesão corporal resultante de violência doméstica contra a mulher é pública incondicionada.
   > (Súmula n. 542, Terceira Seção, julgado em 26/8/2015, DJe de 31/8/2015.)
 
-## 1118. Súmula nº 534 (STJ)
+## 1117. Súmula nº 534 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
 - Súmula aprovada pela Terceira Seção em 10/06/2015. Publicado em 15/06/2015.
 - Crime / Tema: Execução penal
@@ -125,7 +109,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > A prática de falta grave interrompe a contagem do prazo para a progressão de regime de cumprimento de pena, o qual se reinicia a partir do cometimento dessa infração.
   > (Súmula n. 534, Terceira Seção, julgado em 10/6/2015, DJe de 15/6/2015.)
 
-## 1119. Súmula nº 535 (STJ)
+## 1118. Súmula nº 535 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
 - Súmula aprovada pela Terceira Seção em 10/06/2015. Publicado em 15/06/2015.
 - Crime / Tema: Execução penal
@@ -135,7 +119,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > A prática de falta grave não interrompe o prazo para fim de comutação de pena ou indulto.
   > (Súmula n. 535, Terceira Seção, julgado em 10/6/2015, DJe de 15/6/2015.)
 
-## 1120. Súmula nº 536 (STJ)
+## 1119. Súmula nº 536 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
 - Súmula aprovada pela Terceira Seção em 10/06/2015. Publicado em 15/06/2015.
 - Crime / Tema: Violência doméstica · Suspensão condicional do processo
@@ -144,3 +128,13 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 - Ementa oficial:
   > A suspensão condicional do processo e a transação penal não se aplicam na hipótese de delitos sujeitos ao rito da Lei Maria da Penha.
   > (Súmula n. 536, Terceira Seção, julgado em 10/6/2015, DJe de 15/6/2015.)
+
+## 1120. Súmula nº 526 (STJ)
+- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
+- Súmula aprovada pela Terceira Seção em 13/05/2015. Publicado em 18/05/2015.
+- Crime / Tema: Execução penal
+- Resumo: Falta grave por crime doloso na execução dispensa o trânsito em julgado da condenação por esse crime.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-526.pdf
+- Ementa oficial:
+  > O reconhecimento de falta grave decorrente do cometimento de fato definido como crime doloso no cumprimento da pena prescinde do trânsito em julgado de sentença penal condenatória no processo penal instaurado para apuração do fato.
+  > (Súmula n. 526, Terceira Seção, julgado em 13/5/2015, DJe de 18/5/2015.)

@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 14 de 120 (decisões 131 a 140)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1080 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1079 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,27 +8,7 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 131. AREsp nº 3342253 / SP (STJ)
-- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
-- Crime / Tema: Tráfico de drogas · Tráfico privilegiado
-- Resumo: Quantidade apreendida (cerca de 495 g de cocaína e maconha), único fundamento do afastamento do redutor e sem dedicação criminosa reconhecida na origem, não afasta o tráfico privilegiado; natureza e quantidade só modulam a fração (Temas 1.154 e 1.241/STJ); agravo não conhecido, HC de ofício e retorno à origem para fixar fração, regime e substituição.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3342253.pdf
-- Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. TRÁFICO DE DROGAS. APREENSÃO DE 100G DE COCAÍNA E 395G DE MACONHA EM 733 PORÇÕES. ÓBICE DA SÚMULA N. 7/STJ ATACADO DE FORMA GENÉRICA. MERO APELO À REVALORAÇÃO JURÍDICA SEM INDICAÇÃO DE PREMISSAS FÁTICAS INCONTROVERSAS. INCIDÊNCIA DA SÚMULA N. 182/STJ. MINORANTE DO TRÁFICO PRIVILEGIADO AFASTADA APENAS PELO VOLUME APREENDIDO. DEDICAÇÃO A ATIVIDADES CRIMINOSAS REJEITADA PELO PRÓPRIO ACÓRDÃO. ILEGALIDADE FLAGRANTE. DADO ISOLADO INAPTO A IMPEDIR O REDUTOR. BINÔMIO NATUREZA E QUANTIDADE RESERVADO À ESCOLHA DA FRAÇÃO. VALORAÇÃO NA TERCEIRA FASE IMPOSTA PELOS TEMAS N. 1.154 E 1.241/STJ. RETORNO À ORIGEM PARA NOVA DOSIMETRIA. NÃO CONHECIMENTO. ORDEM CONCEDIDA DE OFÍCIO.
-  > I. Caso em exame
-  > 1. Agravo em recurso especial interposto pelo réu contra decisão que inadmitiu o recurso especial pela incidência da Súmula n. 7/STJ. O réu foi condenado pelo crime de tráfico de drogas por guardar e manter em depósito 398 porções de cocaína, com peso líquido de 100 g, e 335 porções de maconha, com peso líquido de 395,4 g. A sentença aplicou a minorante do art. 33, § 4º, da Lei n. 11.343/2006 na fração de 2/3 e fixou a pena de 1 (um) ano e 8 (oito) meses de reclusão, em regime aberto, substituída por restritivas de direitos. O Tribunal de origem deu parcial provimento à apelação do Ministério Público para afastar a minorante. A pena foi redimensionada para 5 (cinco) anos de reclusão, em regime semiaberto, e 500 (quinhentos) dias-multa, sem substituição.
-  > II. Questão em discussão
-  > 2. A questão em discussão consiste em saber se o agravo impugnou de forma específica o óbice da Súmula n. 7/STJ e se o afastamento do tráfico privilegiado fundado apenas na quantidade de drogas configura ilegalidade flagrante apta à concessão de habeas corpus de ofício.
-  > III. Razões de decidir
-  > 3. A afirmação genérica de que o recurso especial busca a revaloração jurídica dos fatos, sem a indicação das premissas fáticas incontroversas do acórdão recorrido e sem relação com a tese do apelo nobre, não impugna de forma específica a Súmula n. 7/STJ. Incide a Súmula n. 182/STJ.
-  > 4. A Terceira Seção assentou que a natureza e a quantidade da droga, isoladamente, não afastam a minorante do tráfico privilegiado e podem servir à modulação da fração de redução. Nos Temas n. 1.154 e 1.241/ STJ, fixou-se que o binômio deve ser valorado preferencialmente na terceira fase da dosimetria, para modular a fração de diminuição.
-  > 5. O Tribunal de origem afastou o redutor exclusivamente pela quantidade de drogas e registrou que não ficou comprovado que o réu fizesse do crime seu meio de vida. A ilegalidade é flagrante e se extrai das premissas do próprio acórdão. Em recurso exclusivo da defesa, não cabe agregar fundamento que a origem não adotou.
-  > 6. Reconhecida a minorante, a escolha da fração, à luz do binômio natureza e quantidade, também impugnada na apelação ministerial, cabe ao Tribunal de origem, que deverá, em seguida, fixar o regime inicial e examinar a substituição da pena privativa de liberdade por restritivas de direitos.
-  > IV. Dispositivo
-  > 7. Agravo em recurso especial não conhecido. Ordem concedida de ofício para reconhecer o tráfico privilegiado.
-  > (AREsp n. 3.342.253/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
-
-## 132. AgRg no AREsp nº 3368071 / SP (STJ)
+## 131. AgRg no AREsp nº 3368071 / SP (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
 - Resumo: Ações penais em curso, inclusive por fatos posteriores, não afastam o tráfico privilegiado (Tema 1.139/STJ), e o fato posterior não prova dedicação ao crime ao tempo do delito; agravo regimental desprovido, mas HC de ofício restabelece o redutor de 2/3 (pena de 1 ano e 8 meses, semiaberto, sem substituição).
@@ -48,7 +28,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 7. Agravo regimental desprovido. Ordem concedida de ofício para restabelecer a minorante do tráfico privilegiado e redimensionar a pena.
   > (AgRg no AREsp n. 3.368.071/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
 
-## 133. AREsp nº 3361660 / MT (STJ)
+## 132. AREsp nº 3361660 / MT (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Revisão criminal
 - Resumo: O Tema 1.139/STJ (ações em curso não afastam o tráfico privilegiado) é o entendimento pacífico e relevante que, excepcionalmente, autoriza a revisão criminal, e o trânsito em julgado não impede sua aplicação; agravo não conhecido, HC de ofício: redutor de 2/3, regime aberto e penas restritivas.
@@ -68,7 +48,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 7. Agravo em recurso especial não conhecido. Ordem concedida de ofício para redimensionar a pena para 1 (um) ano e 8 (oito) meses de reclusão, em regime inicial aberto, e 166 (cento e sessenta e seis) dias-multa, substituída por duas restritivas de direitos.
   > (AREsp n. 3.361.660/MT, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
 
-## 134. AgRg no AREsp nº 3348759 / RS (STJ)
+## 133. AgRg no AREsp nº 3348759 / RS (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
 - Crime / Tema: Execução penal
 - Resumo: Não há previsão legal para impor ao apenado o custeio da monitoração eletrônica (art. 39, VIII, da LEP); obrigação afastada.
@@ -89,7 +69,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 8. Agravo regimental provido para conhecer do agravo e dar provimento ao recurso especial.
   > (AgRg no AREsp n. 3.348.759/RS, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
 
-## 135. AgRg no AREsp nº 3186095 / SP (STJ)
+## 134. AgRg no AREsp nº 3186095 / SP (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
 - Crime / Tema: Execução penal · Extinção da punibilidade
 - Resumo: O inadimplemento da multa não alcançada pelo indulto não impede o indulto da pena restritiva de direitos cumulada (art. 4º, parágrafo único, do Decreto 12.338/2024); a multa continua exigível e o juízo da execução examina os demais requisitos.
@@ -110,7 +90,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 8. Agravo regimental provido para conhecer do agravo e dar provimento ao recurso especial.
   > (AgRg no AREsp n. 3.186.095/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
 
-## 136. AREsp nº 3398619 / AP (STJ)
+## 135. AREsp nº 3398619 / AP (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
 - Crime / Tema: Execução penal
 - Resumo: Prisão preventiva em outra ação, por fato anterior ao início da execução, não é falta grave nem hipótese do art. 118 da LEP: não autoriza regressão, nova data-base nem suspensão da execução; REsp do MP desprovido, com a progressão mantida e o gozo suspenso enquanto durar a preventiva.
@@ -131,7 +111,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 8. Agravo conhecido para negar provimento ao recurso especial.
   > (AREsp n. 3.398.619/AP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
 
-## 137. AREsp nº 3025322 / PE (STJ)
+## 136. AREsp nº 3025322 / PE (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
 - Crime / Tema: Corrupção passiva · Corrupção ativa · Prescrição · Extinção da punibilidade
 - Resumo: Com trânsito em julgado para a acusação antes de 12/11/2020, a prescrição executória corre desse marco (art. 112, I, do CP; modulação do Tema 788/STF), sem o acréscimo da continuidade (Súmula 497/STF); HC de ofício declara extinta a punibilidade.
@@ -152,7 +132,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 8. Agravos em recurso especial não conhecidos. Ordem concedida de ofício para declarar extinta a punibilidade dos agravantes pela prescrição da pretensão executória.
   > (AREsp n. 3.025.322/PE, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
 
-## 138. AREsp nº 3361030 / PI (STJ)
+## 137. AREsp nº 3361030 / PI (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Prescrição
 - Resumo: Pequena quantidade de droga e petrechos comuns não demonstram dedicação a atividades criminosas de ré primária; mantido o tráfico privilegiado em 2/3; REsp do MP desprovido e prescrição declarada de ofício.
@@ -172,14 +152,21 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 7. Agravo conhecido para negar provimento ao recurso especial. Punibilidade extinta, de ofício, pela prescrição da pretensão punitiva, na modalidade retroativa.
   > (AREsp n. 3.361.030/PI, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
 
-## 139. HC nº 1039448 / SP (STJ)
+## 138. HC nº 1039448 / SP (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 04/12/2026.
 - Crime / Tema: Roubo · Associação criminosa · Corrupção de menores · Dosimetria
 - Resumo: O número de latrocínios é dado pelos patrimônios atingidos, e não pelas vítimas da violência; sem desígnios autônomos nas subtrações, o concurso formal é o próprio (art. 70 do CP). De ofício, dois latrocínios em vez de quatro e pena de 148 para 83 anos, com extensão às corrés.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1039448.pdf
 
-## 140. RMS nº 80301 / SC (STJ)
+## 139. RMS nº 80301 / SC (STJ)
 - Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 04/12/2026.
 - Crime / Tema: Tribunal do Júri · Mandado de segurança criminal
 - Resumo: Sem previsão legal, o juiz criminal não pode atribuir ao advogado, no próprio processo, as despesas da nova sessão do Júri: o art. 93 do CPC não o inclui nem admite analogia, e a Lei 14.752/2023 suprimiu a multa do art. 265 do CPP. Segurança concedida; mantida a comunicação à OAB.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rms-80301.pdf
+
+## 140. RHC nº 250963 / MT (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 04/12/2026.
+- **Resultado desfavorável à defesa:** Recurso desprovido (vale pela tese)
+- Crime / Tema: Organização criminosa · Tráfico de drogas · Associação para o tráfico · Lavagem de dinheiro · Quebra da cadeia de custódia · Prova digital · Acesso da defesa às provas
+- Resumo: O acesso da defesa aos dados extraídos de celular não se satisfaz, em regra, com o recorte da acusação: abrange os arquivos da extração e os metadados. Nulidade da audiência e desentranhamento negados; recurso prejudicado em parte e, no mais, desprovido, com recomendação de prazo para a defesa.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-250963.pdf

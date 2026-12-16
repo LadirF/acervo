@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 5 de 120 (decisões 41 a 50)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1080 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1079 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -54,22 +54,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 - Resumo: Denúncia anônima sem diligências prévias, busca pessoal infrutífera e autorização verbal não comprovada não legitimam o ingresso em domicílio sem mandado; provas ilícitas e derivadas (art. 157 do CPP). Réu absolvido do tráfico.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3228603.pdf
 
-## 46. AgRg no HC nº 1130319 / SP (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/12/2026.
-- Crime / Tema: Apropriação indébita · Violência doméstica
-- Resumo: A escusa absolutória do art. 181, II, do CP só é afastada (art. 183, I) quando o próprio crime patrimonial é cometido com violência ou grave ameaça; o contexto de outro crime violento ou de violência doméstica não amplia a exceção (vedada a analogia in malam partem). Agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1130319.pdf
-- Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL EM HABEAS CORPUS. CÁRCERE PRIVADO QUALIFICADO E APROPRIAÇÃO INDÉBITA MAJORADA. ESCUSA ABSOLUTÓRIA. ART. 181, II, DO CÓDIGO PENAL. HABEAS CORPUS SUBSTITUTIVO DE RECURSO PRÓPRIO. FLAGRANTE ILEGALIDADE. ART. 183, I E III, DO CÓDIGO PENAL. INTERPRETAÇÃO RESTRITIVA. VIOLÊNCIA OU GRAVE AMEAÇA NÃO EMPREGADA COMO MEIO DE EXECUÇÃO DO DELITO PATRIMONIAL. VIOLÊNCIA DOMÉSTICA. VÍTIMA MENOR DE 60 ANOS AO TEMPO DOS FATOS.
-  > 1. A utilização do habeas corpus como substitutivo de recurso próprio não impede a concessão da ordem quando constatada flagrante ilegalidade.
-  > 2. A exceção do art. 183, I, do Código Penal somente afasta a escusa absolutória, fora das hipóteses expressamente previstas, quando o próprio delito patrimonial é cometido mediante violência ou grave ameaça, não bastando sua prática no mesmo contexto de outro crime violento.
-  > 3. No caso, as instâncias ordinárias registraram que a apropriação indébita foi praticada paralelamente ao cárcere privado qualificado e em contexto de violência psicológica, sem assentar que a violência ou a grave ameaça tenha constituído meio de execução do delito patrimonial.
-  > 4. A proteção conferida à mulher em situação de violência doméstica e familiar não autoriza ampliar, em prejuízo do acusado, as hipóteses legais de afastamento da escusa absolutória.
-  > 5. Inaplicável o art. 183, III, do Código Penal, pois a vítima ainda não havia completado 60 anos ao tempo dos fatos.
-  > 6. Agravo regimental improvido.
-  > (AgRg no HC n. 1.130.319/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 10/12/2026, DJEN de 15/12/2026.)
-
-## 47. AgRg no HC nº 1124847 / SP (STJ)
+## 46. AgRg no HC nº 1124847 / SP (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/12/2026.
 - Crime / Tema: Roubo · Extorsão · Execução penal
 - Resumo: Para crimes anteriores à Lei 14.843/2024, o exame criminológico exige fundamentação concreta (Súmula 439/STJ; SV 26); gravidade abstrata, pena longa, reincidência ou falta já reabilitada não bastam, e a exigência geral do novo art. 112, § 1º, da LEP não retroage. Agravo do MP desprovido.
@@ -84,20 +69,26 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 6. Agravo regimental improvido.
   > (AgRg no HC n. 1.124.847/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 10/12/2026, DJEN de 15/12/2026.)
 
-## 48. HC nº 1151394 / RJ (STJ)
+## 47. HC nº 1151394 / RJ (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 15/12/2026.
 - Crime / Tema: Roubo · Reconhecimento de pessoa
 - Resumo: O reconhecimento feito só com os dois suspeitos (show-up) é vício que pode contaminar a memória da vítima (art. 226 do CPP; Tema 1.258/STJ); sem prova independente, impõe-se a absolvição, e condenar com vítima não ouvida em juízo viola o art. 155 do CPP. Sentença absolutória restabelecida, com extensão ao corréu.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1151394.pdf
 
-## 49. HC nº 1114777 / MS (STJ)
+## 48. HC nº 1114777 / MS (STJ)
 - Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/12/2026.
 - Crime / Tema: Tráfico de drogas · Porte de drogas para consumo pessoal
 - Resumo: Quantidade ínfima (3 g de maconha e 3,9 g de cocaína), sem atos de mercancia e com réu usuário, não sustenta o tráfico; exigir da defesa a prova do consumo inverte o ônus da prova. Desclassificação para o art. 28 da Lei 11.343/2006.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1114777.pdf
 
-## 50. HC nº 1142848 / AL (STJ)
+## 49. HC nº 1142848 / AL (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 15/12/2026.
 - Crime / Tema: Tráfico de drogas · Ato infracional (ECA)
 - Resumo: Sem laudo definitivo, o auto de constatação feito por "peritos ad hoc" nomeados na delegacia, sem qualificação técnica comprovada (art. 159, § 1º, do CPP) e sem descrição de procedimento técnico, não prova a materialidade do tráfico, e outras provas não suprem o exame. Ordem concedida de ofício para absolver adolescentes do ato infracional análogo ao art. 33 da Lei 11.343/2006 (art. 386, II, do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1142848.pdf
+
+## 50. REsp nº 2217232 / SP (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 15/12/2026.
+- Crime / Tema: Cannabis medicinal
+- Resumo: Laudo e receita médicos, autorização da Anvisa para importar canabidiol e curso de extração bastam para demonstrar a finalidade medicinal do cultivo de Cannabis; não se exigem os requisitos do Tema 106/STJ. Salvo-conduto restabelecido, vedadas a comercialização, a doação e a transferência a terceiros.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2217232.pdf

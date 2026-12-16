@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 8 de 120 (decisões 71 a 80)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1080 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1079 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,30 +8,7 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 71. AgR na Rcl nº 97.886 / RN (STF)
-- Decisão colegiada. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 11/12/2026.
-- Crime / Tema: Execução penal
-- Resumo: A reclamação do MP não serve para cassar a progressão antecipada ao semiaberto deferida por superlotação carcerária (SV 56; Tema 423/STF), sem aderência estrita nem teratologia. Agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-97886.pdf
-- Ementa oficial:
-  > DIREITO CONSTITUCIONAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NA RECLAMAÇÃO. PROGRESSÃO ANTECIPADA DE REGIME PRISIONAL. RECLAMAÇÃO PROPOSTA PARA GARANTIR A AUTORIDADE DA DECISÃO PROFERIDA SOB A SISTEMÁTICA DA REPERCUSSÃO GERAL. RE 641.320/RS. TEMA 423. AUSÊNCIA DE TERATOLOGIA DA DECISÃO RECLAMADA. SÚMULA VINCULANTE 56. APENADO QUE NÃO CUMPRE PENA EM REGIME PRISIONAL MAIS GRAVOSO DO QUE AQUELE QUE LHE FOI IMPOSTO. AUSÊNCIA DE ESTRITA ADERÊNCIA TEMÁTICA. AGRAVO REGIMENTAL A QUE SE NEGA PROVIMENTO.
-  > I. CASO EM EXAME
-  > 1. O juízo da execução penal determinou a progressão antecipada do apenado, do regime fechado para o regime semiaberto, diante da conjugação dos seguintes fatores: superlotação prisional na Região Oeste do Estado do Rio Grande do Norte, reconhecimento do estado de coisas inconstitucional na ADPF 347/DF, preenchimento do requisito subjetivo, proximidade do implemento do requisito objetivo (11/1/2026) e submissão do apenado ao uso de tornozeleira eletrônica.
-  > II. QUESTÃO EM DISCUSSÃO
-  > 2. A questão em discussão consiste em saber se a progressão antecipada do apenado viola a Súmula Vinculante 56 e o Tema 423 da Repercussão Geral.
-  > III. RAZÕES DE DECIDIR
-  > 3. No julgamento do RE 641.320/RS, recurso extraordinário que deu lastro à edição da Súmula Vinculante 56, os Ministros do Supremo Tribunal Federal assentaram que a falta de estabelecimento penal adequado não autoriza a manutenção do condenado em regime prisional mais gravoso.
-  > 4. Consignou-se, então, que, havendo déficit de vagas, caberia ao juízo da execução penal determinar as seguintes medidas alternativas: (i) a saída antecipada de sentenciado no regime com falta de vagas; (ii) a liberdade eletronicamente monitorada ao sentenciado que sai antecipadamente ou é posto em prisão domiciliar por falta de vagas; (iii) o cumprimento de penas restritivas de direito e/ou estudo ao sentenciado que progride ao regime aberto.
-  > 5. Ponderou-se, também, que tais medidas não pretendiam esgotar alternativas a ser adotadas pelos juízos da execução penal para equacionar o déficit de vagas nos regimes de cumprimento de pena, confiando às instâncias ordinárias margem para complementação e execução das medidas, destacando que o fundamental seria afastar o excesso de execução.
-  > 6. No caso dos autos, é impróprio ao Supremo Tribunal Federal, substituindo-se ao juízo de origem, cassar a decisão reclamada diante do que apontam os autos: superlotação carcerária e apenado que não cumpre pena em regime prisional mais gravoso do que aquele que lhe foi imposto por falta de estabelecimento penal adequado.
-  > 7. O beneficiário da decisão reclamada já cumpriu a quantidade de pena necessária para progressão ao regime semiaberto. Logo, não há estrita aderência temática entre a manifestação do autoridade reclamada e a Súmula Vinculante 56 e nem mesmo teratologia na subsunção do caso concreto aos fundamentos do RE 641.320/RS, de modo que é impróprio falar-se em equívoco na implementação da sistemática da repercussão geral.
-  > 8. A jurisprudência firme do Supremo Tribunal Federal exige, para o cabimento da reclamação, que fique demonstrada a aderência estrita entre o ato reclamado e o conteúdo do paradigma apontado como violado. Julgados no mesmo sentido.
-  > 9. De igual modo, apenas se admite a reclamação proposta com a específica finalidade de corrigir eventuais equívocos na aplicação pelos tribunais do instituto da repercussão geral em casos de manifesta teratologia. Julgados no mesmo sentido.
-  > IV. DISPOSITIVO
-  > 10. Agravo regimental a que se nega provimento.
-  > (STF, AgR na Rcl n. 97.886/RN, relator Ministro Cristiano Zanin, Primeira Turma, julgado em 4/12/2026, DJe de 11/12/2026.)
-
-## 72. REsp nº 2269318 / RS (STJ)
+## 71. REsp nº 2269318 / RS (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 11/12/2026.
 - Crime / Tema: Roubo · Reconhecimento de pessoa
 - Resumo: A prévia visualização, pela vítima, de foto do suspeito em rede social não é prova autônoma: integra a mesma cadeia do reconhecimento feito sem as formalidades do art. 226 do CPP (Tema 1.258/STJ). Sem prova independente de autoria, réu absolvido de roubo majorado.
@@ -48,7 +25,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 8. Recurso especial provido para absolver o recorrente, nos termos da fundamentação.
   > (REsp n. 2.269.318/RS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 1/12/2026, DJEN de 11/12/2026.)
 
-## 73. HC nº 1139365 / MG (STJ)
+## 72. HC nº 1139365 / MG (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 11/12/2026.
 - Crime / Tema: Homicídio qualificado · Pronúncia · Testemunho indireto · Tribunal do Júri
 - Resumo: Condenação e pronúncia não podem se apoiar só em elementos do inquérito e em testemunhos indiretos de policiais (art. 155 do CPP); a soberania dos veredictos não convalida prova sem contraditório. Paciente despronunciado.
@@ -64,7 +41,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 7. Ordem concedida para despronunciar o paciente e revogar a prisão decorrente destes autos, sem prejuízo da aplicação do disposto no art. 414, parágrafo único, do CPP.
   > (HC n. 1.139.365/MG, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 1/12/2026, DJEN de 11/12/2026.)
 
-## 74. AgRg no HC nº 1112045 / RS (STJ)
+## 73. AgRg no HC nº 1112045 / RS (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 11/12/2026.
 - Crime / Tema: Tráfico de drogas · Armas de fogo (Estatuto do Desarmamento) · Inviolabilidade de domicílio · Cabimento do HC
 - Resumo: Denúncias anônimas conhecidas havia meses, sem investigação prévia, e o corréu entrando em casa com a mão na cintura não são fundadas razões para ingresso domiciliar sem mandado; a apreensão posterior não convalida a diligência. Mantida a absolvição por tráfico e arma.
@@ -79,25 +56,25 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 6. Agravo regimental improvido.
   > (AgRg no HC n. 1.112.045/RS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 1/12/2026, DJEN de 11/12/2026.)
 
-## 75. AREsp nº 3434671 / SC (STJ)
+## 74. AREsp nº 3434671 / SC (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 11/12/2026.
 - Crime / Tema: Crimes contra a ordem tributária
 - Resumo: Em crime contra a ordem tributária, a condição de sócio-administrador é fato penalmente neutro e não supre a prova de conduta específica e do dolo; presumi-los é responsabilidade penal objetiva. Réu absolvido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3434671.pdf
 
-## 76. AREsp nº 3345937 / MA (STJ)
+## 75. AREsp nº 3345937 / MA (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 11/12/2026.
 - Crime / Tema: Homicídio qualificado · Pronúncia · Testemunho indireto · Tribunal do Júri
 - Resumo: A pronúncia não pode se fundar só em elementos do inquérito e testemunhos indiretos, nem em conjecturas sobre a retratação da vítima (arts. 155, 413 e 414 do CPP). Restabelecida a impronúncia por homicídio qualificado consumado e tentado.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3345937.pdf
 
-## 77. REsp nº 2300423 / SC (STJ)
+## 76. REsp nº 2300423 / SC (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 11/12/2026.
 - Crime / Tema: Tráfico de drogas · Fundada suspeita · Inviolabilidade de domicílio
 - Resumo: Nervosismo, mudança de trajeto e histórico do abordado não são fundada suspeita para busca pessoal (art. 244 do CPP); a droga encontrada não legitima a busca, e o ingresso domiciliar dela derivado também é ilícito (art. 157, § 1º, do CPP). Réu absolvido de tráfico.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2300423.pdf
 
-## 78. AgRg no AREsp nº 3374560 / SP (STJ)
+## 77. AgRg no AREsp nº 3374560 / SP (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 11/12/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
 - Resumo: Quantidade e natureza da droga já valoradas na pena-base não podem reduzir a fração do tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006), e a revaloração jurídica de fatos incontroversos não esbarra na Súmula 7. Réu primário e sem elementos concretos de dedicação criminosa: mantida a fração de 2/3.
@@ -111,7 +88,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Agravo regimental improvido.
   > (AgRg no AREsp n. 3.374.560/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 1/12/2026, DJEN de 11/12/2026.)
 
-## 79. AgRg no HC nº 1107347 / SP (STJ)
+## 78. AgRg no HC nº 1107347 / SP (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 11/12/2026.
 - Crime / Tema: Homicídio qualificado · Ocultação de cadáver · Confissão espontânea · Dosimetria
 - Resumo: A confissão qualificada (o réu admite a agressão, mas alega legítima defesa) gera a atenuante do art. 65, III, d, do CP (Súmula 545/STJ) e se compensa integralmente com a agravante do meio cruel (art. 67 do CP). Mantida a ordem; pena redimensionada para 15 anos.
@@ -126,7 +103,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 6. Agravo regimental não provido.
   > (AgRg no HC n. 1.107.347/SP, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 1/12/2026, DJEN de 11/12/2026.)
 
-## 80. AgRg no HC nº 1125203 / RS (STJ)
+## 79. AgRg no HC nº 1125203 / RS (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 11/12/2026.
 - Crime / Tema: Execução penal
 - Resumo: Negar a progressão de regime só pela falta de confissão e de arrependimento é fundamento inidôneo: a lei não exige nenhum dos dois, e gravidade abstrata e longa pena a cumprir, sem maiores detalhes, também não justificam a negativa. Mantida a ordem.
@@ -139,3 +116,16 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. É manifestamente inidônea a fundamentação apresentada pelas instâncias de origem para indeferir a progressão de regime ao apenado, com base, somente, na ausência de efetiva confissão quanto à prática dos crimes e demonstração de arrependimento.
   > 5. Agravo regimental não provido.
   > (AgRg no HC n. 1.125.203/RS, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 1/12/2026, DJEN de 11/12/2026.)
+
+## 80. AgRg no HC nº 1051506 / MS (STJ)
+- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 11/12/2026.
+- Crime / Tema: Estupro de vulnerável · Execução penal
+- Resumo: Na absolvição imprópria, a gravidade do crime não basta para impor internação: sem dados clínicos concretos que a justifiquem, e com laudo que avalia a periculosidade como moderada, a internação é ilegal e fica mantido o tratamento ambulatorial (art. 97 do CP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1051506.pdf
+- Ementa oficial:
+  > AGRAVO REGIMENTAL NO HABEAS CORPUS. ABSOLVIÇÃO IMPRÓPRIA. ESTUPRO DE VULNERÁVEL. SUBSTITUIÇÃO DA MEDIDA DE INTERNAÇÃO POR TRATAMENTO AMBULATORIAL. DECISÃO MANTIDA. AGRAVO REGIMENTAL NÃO PROVIDO.
+  > 1. No caso em apreço, trata-se de crime cuja sanção máxima prevista, abstratamente, é de 18 anos de reclusão (redação dada pela Lei n. 15.280/2025). Todavia, como o delito foi consumado em 29/10/2021, o quantum in abstrato da pena era de 8 a 15 anos de reclusão (Lei n. 12.015/2000). A conduta que deu ensejo ao cumprimento da medida de segurança de internação pelo acusado ocorreu há mais de 4 anos e a decisão de absolvição imprópria do ora paciente foi prolatada em consequência de a prova pericial haver constatado que o agente no momento da ação, era incapaz de entender o caráter criminoso dos fatos ou de determinar-se de acordo com esse entendimento, sendo, pois, inimputável, nos termos do art. 26 do Código Penal.
+  > 2. O tratamento apropriado para a patologia mental que acomete o paciente foi demonstrado a partir de elementos referentes à sua periculosidade, ou seja, que o ambulatorial não colocaria em risco a comunidade.
+  > 3. Não se trata de revolvimento do material fático-probatório dos autos, providência, inclusive, obstada na via estreita do habeas corpus. Mas as conclusões foram estabelecidas nas decisões originárias e nos documentos que acompanham o writ. Dessa maneira, há ilegalidade manifesta na aplicação de medida de segurança de internação, pois não existe indicação de dados clínicos concretos sobre a adequação dessa medida mais gravosa, a partir de elementos referentes à periculosidade do paciente, que foi avaliada como moderada e de fraca repercussão para crimes sexuais.
+  > 4. Agravo regimental não provido.
+  > (AgRg no HC n. 1.051.506/MS, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 1/12/2026, DJEN de 11/12/2026.)

@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 6 de 120 (decisões 51 a 60)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1080 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1079 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,25 +8,19 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 51. REsp nº 2217232 / SP (STJ)
-- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 15/12/2026.
-- Crime / Tema: Cannabis medicinal
-- Resumo: Laudo e receita médicos, autorização da Anvisa para importar canabidiol e curso de extração bastam para demonstrar a finalidade medicinal do cultivo de Cannabis; não se exigem os requisitos do Tema 106/STJ. Salvo-conduto restabelecido, vedadas a comercialização, a doação e a transferência a terceiros.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2217232.pdf
-
-## 52. AREsp nº 2965770 / PE (STJ)
+## 51. AREsp nº 2965770 / PE (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 14/12/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
 - Resumo: A pronúncia não pode se apoiar só em elementos do inquérito não confirmados em juízo e em testemunhos de "ouvir dizer" sem corroboração da fonte (arts. 155 e 413 do CPP; Tema 1.260/STJ), nem resolver a dúvida pelo in dubio pro societate. Réu despronunciado.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2965770.pdf
 
-## 53. AREsp nº 2889508 / PB (STJ)
+## 52. AREsp nº 2889508 / PB (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 14/12/2026.
 - Crime / Tema: Homicídio · Tribunal do Júri · Assistente de acusação · Dosimetria
 - Resumo: No recurso da acusação, inclusive do assistente, o tribunal não pode reconhecer contra o réu o que não foi pedido (Súmula 713/STF e, por analogia, 160/STF). De ofício, afastadas as balizas do homicídio qualificado aplicadas sem pedido; pena reduzida de 10 para 5 anos, regime semiaberto.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2889508.pdf
 
-## 54. AgRg no HC nº 1137259 / RJ (STJ)
+## 53. AgRg no HC nº 1137259 / RJ (STJ)
 - Decisão colegiada. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 14/12/2026.
 - Crime / Tema: Roubo · Execução penal
 - Resumo: A vedação de saídas temporárias trazida pela Lei 14.843/2024 (art. 122, § 2º, da LEP) é novatio legis in pejus e não retroage; gravidade abstrata, pena longa e "prematuridade" no semiaberto não justificam negar a visita periódica ao lar (art. 123 da LEP). Agravo do MPF desprovido.
@@ -48,13 +42,13 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 9. Agravo regimental desprovido.
   > (AgRg no HC n. 1.137.259/RJ, relatora Ministra Nilsoni de Freitas (Desembargadora Convocada do TJDFT), Sexta Turma, julgado em 10/12/2026, DJEN de 14/12/2026.)
 
-## 55. AREsp nº 2972361 / SP (STJ)
+## 54. AREsp nº 2972361 / SP (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 14/12/2026.
 - Crime / Tema: Roubo · Dosimetria
 - Resumo: Réu primário, com pena-base no mínimo e pena inferior a 8 anos, só recebe regime mais gravoso com gravidade concreta (art. 33, § 3º, do CP; Súmulas 440/STJ e 719/STF); liberdade provisória em outros autos e presença de crianças, não valorada na dosimetria, não bastam. De ofício, afastada a cumulação das majorantes do roubo sem fundamentação concreta. Regime semiaberto.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2972361.pdf
 
-## 56. AgRg no HC nº 1130947 / SP (STJ)
+## 55. AgRg no HC nº 1130947 / SP (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 14/12/2026.
 - Crime / Tema: Tráfico de drogas · Armas de fogo (Estatuto do Desarmamento) · Inviolabilidade de domicílio
 - Resumo: A droga achada na busca pessoal em via pública não autoriza, por si só, entrar na casa (art. 5º, XI, da CF; Tema 280/STF); sem prova do consentimento do morador, as provas da busca domiciliar são ilícitas. Agravo do MP desprovido; mantida a apreensão da busca pessoal, sem trancamento.
@@ -70,13 +64,13 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 7. Agravo regimental não provido.
   > (AgRg no HC n. 1.130.947/SP, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 10/12/2026, DJEN de 14/12/2026.)
 
-## 57. AgRg no HC nº 1050592 / SP (STJ)
+## 56. AgRg no HC nº 1050592 / SP (STJ)
 - Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 14/12/2026.
 - Crime / Tema: Tráfico de drogas · Busca e apreensão · Inviolabilidade de domicílio
 - Resumo: É nula a decisão que autoriza busca e apreensão domiciliar remetendo só aos "argumentos trazidos pela autoridade policial", sem indicar diligências ou elementos concretos (arts. 5º, XI, e 93, IX, da CF; art. 240, § 1º, do CPP); a droga achada depois não convalida a medida. Em reconsideração, ordem concedida de ofício: provas ilícitas e absolvição pelo tráfico.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1050592.pdf
 
-## 58. AgRg no HC nº 1124301 / SP (STJ)
+## 57. AgRg no HC nº 1124301 / SP (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 14/12/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
 - Resumo: Ação penal em curso, falta de prova de atividade lícita, local de tráfico e pouca droga não bastam, por si sós, para afastar o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006). Agravo do MP desprovido: mantidos a minorante, o regime aberto e a substituição.
@@ -91,14 +85,20 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 6. Agravo regimental não provido.
   > (AgRg no HC n. 1.124.301/SP, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 10/12/2026, DJEN de 14/12/2026.)
 
-## 59. REsp nº 2299948 / SP (STJ)
+## 58. REsp nº 2299948 / SP (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 14/12/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
 - Resumo: Apreensão pontual e não expressiva (100 ml de citrato de fentanila, 20 ml de propofol, 10 litros de éter e 12 embalagens de pó branco), sem outros elementos de dedicação ao crime, não afasta o tráfico privilegiado (Temas 1.154 e 1.241/STJ). REsp provido: minorante de 2/3, pena de 1 ano, 10 meses e 6 dias, regime aberto e substituição por restritivas de direitos.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2299948.pdf
 
-## 60. AgRg no AREsp nº 3335846 / SC (STJ)
+## 59. AgRg no AREsp nº 3335846 / SC (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 14/12/2026.
 - Crime / Tema: Crimes contra a ordem tributária · Prazos processuais
 - Resumo: Embargos de declaração tempestivos que apontam vício próprio de embargabilidade interrompem o prazo recursal, ainda que rejeitados ou não conhecidos na origem (art. 1.026 do CPC c/c art. 3º do CPP; EAREsp 2.691.422/RJ). Em reconsideração, REsp provido: apelação defensiva tempestiva e retorno ao TJSC para julgá-la.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3335846.pdf
+
+## 60. REsp nº 2295822 / RJ (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 14/12/2026.
+- Crime / Tema: Furto · Dosimetria
+- Resumo: A reincidência não específica (anterior por receptação) não impede, por si só, a substituição da pena (art. 44, § 3º, do CP): as instâncias precisam mostrar, com dados concretos, por que ela não é socialmente recomendável. REsp parcialmente provido para substituir a pena; de ofício, corrigido erro material na pena-base (furto simples tentado: 4 meses e 20 dias). Regime semiaberto mantido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2295822.pdf

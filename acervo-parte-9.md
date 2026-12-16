@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 9 de 120 (decisões 81 a 90)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1080 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1079 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,26 +8,13 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 81. AgRg no HC nº 1051506 / MS (STJ)
-- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 11/12/2026.
-- Crime / Tema: Estupro de vulnerável · Execução penal
-- Resumo: Na absolvição imprópria, a gravidade do crime não basta para impor internação: sem dados clínicos concretos que a justifiquem, e com laudo que avalia a periculosidade como moderada, a internação é ilegal e fica mantido o tratamento ambulatorial (art. 97 do CP).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1051506.pdf
-- Ementa oficial:
-  > AGRAVO REGIMENTAL NO HABEAS CORPUS. ABSOLVIÇÃO IMPRÓPRIA. ESTUPRO DE VULNERÁVEL. SUBSTITUIÇÃO DA MEDIDA DE INTERNAÇÃO POR TRATAMENTO AMBULATORIAL. DECISÃO MANTIDA. AGRAVO REGIMENTAL NÃO PROVIDO.
-  > 1. No caso em apreço, trata-se de crime cuja sanção máxima prevista, abstratamente, é de 18 anos de reclusão (redação dada pela Lei n. 15.280/2025). Todavia, como o delito foi consumado em 29/10/2021, o quantum in abstrato da pena era de 8 a 15 anos de reclusão (Lei n. 12.015/2000). A conduta que deu ensejo ao cumprimento da medida de segurança de internação pelo acusado ocorreu há mais de 4 anos e a decisão de absolvição imprópria do ora paciente foi prolatada em consequência de a prova pericial haver constatado que o agente no momento da ação, era incapaz de entender o caráter criminoso dos fatos ou de determinar-se de acordo com esse entendimento, sendo, pois, inimputável, nos termos do art. 26 do Código Penal.
-  > 2. O tratamento apropriado para a patologia mental que acomete o paciente foi demonstrado a partir de elementos referentes à sua periculosidade, ou seja, que o ambulatorial não colocaria em risco a comunidade.
-  > 3. Não se trata de revolvimento do material fático-probatório dos autos, providência, inclusive, obstada na via estreita do habeas corpus. Mas as conclusões foram estabelecidas nas decisões originárias e nos documentos que acompanham o writ. Dessa maneira, há ilegalidade manifesta na aplicação de medida de segurança de internação, pois não existe indicação de dados clínicos concretos sobre a adequação dessa medida mais gravosa, a partir de elementos referentes à periculosidade do paciente, que foi avaliada como moderada e de fraca repercussão para crimes sexuais.
-  > 4. Agravo regimental não provido.
-  > (AgRg no HC n. 1.051.506/MS, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 1/12/2026, DJEN de 11/12/2026.)
-
-## 82. REsp nº 2307857 / GO (STJ)
+## 81. REsp nº 2307857 / GO (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 11/12/2026.
 - Crime / Tema: Homicídio qualificado · Dosimetria
 - Resumo: O tempo de prisão cautelar deve ser descontado para fixar o regime inicial (art. 387, § 2º, do CPP); descontado, o saldo ficou abaixo de 8 anos, e o réu é primário e sem circunstâncias negativas. Regime inicial semiaberto.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2307857.pdf
 
-## 83. AREsp nº 2920057 / RS (STJ)
+## 82. AREsp nº 2920057 / RS (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 10/12/2026.
 - Crime / Tema: Crimes contra a ordem tributária
 - Resumo: Os crimes dos arts. 337-A, I, do CP e 1º, I, da Lei 8.137/1990 exigem dolo de fraudar o Fisco, que não se presume de administração comum, vínculos familiares e estrutura compartilhada, nem da posição societária (fato penalmente neutro); o contexto admitia explicação empresarial não criminosa. Restabelecida a absolvição.
@@ -53,7 +40,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 13. Resultado do Julgamento: Agravo conhecido; recurso especial provido, para restabelecer a sentença absolutória.
   > (AREsp n. 2.920.057/RS, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 1/12/2026, DJEN de 10/12/2026.)
 
-## 84. AREsp nº 3358335 / SP (STJ)
+## 83. AREsp nº 3358335 / SP (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 10/12/2026.
 - Crime / Tema: Roubo
 - Resumo: Estar no carro da vítima na manhã seguinte não basta para condenar por latrocínio; perícia genética requerida por todas as partes, deferida e não feita por omissão estatal configura perda da chance probatória, e o ônus da prova é da acusação (art. 156 do CPP). Réu absolvido.
@@ -76,7 +63,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 10. Resultado do Julgamento: Agravo conhecido e recurso especial provido para absolver o recorrente, nos termos do art. 386, V, do CPP, com revogação da prisão preventiva.
   > (AREsp n. 3.358.335/SP, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 1/12/2026, DJEN de 10/12/2026.)
 
-## 85. AgRg no AREsp nº 3103257 / RR (STJ)
+## 84. AgRg no AREsp nº 3103257 / RR (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 10/12/2026.
 - Crime / Tema: Homicídio qualificado · Pronúncia · Tribunal do Júri
 - Resumo: A pronúncia por homicídio com dolo eventual exige suporte probatório idôneo do elemento subjetivo (art. 413 do CPP); a mera impossibilidade de excluir a hipótese acusatória e o in dubio pro societate não bastam. Restabelecida a desclassificação para policiais acusados por morte em operação.
@@ -105,7 +92,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. Ausente demonstração suficiente do dolo, impõe-se a desclassificação para infração da competência do juízo singular, conforme o art. 419 do CPP.
   > (AgRg no AREsp n. 3.103.257/RR, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 1/12/2026, DJEN de 10/12/2026.)
 
-## 86. RHC nº 229330 / SP (STJ)
+## 85. RHC nº 229330 / SP (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 10/12/2026.
 - Crime / Tema: Lavagem de dinheiro · Justa causa
 - Resumo: A autonomia da lavagem (art. 2º, II, da Lei 9.613/1998) não dispensa indícios mínimos da infração antecedente; operação imobiliária atípica não sustenta investigação indefinida. Inquérito trancado, após cerca de sete anos e relatório policial sem linha investigativa, por falta de justa causa, e levantada a constrição mantida desde 2019.
@@ -126,7 +113,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 11. Recurso ordinário em habeas corpus provido para determinar o trancamento do Inquérito Policial n. 5001703-16.2020.4.03.6124 e o levantamento da constrição incidente sobre o valor de R$ 10.500.000,00, ressalvada a possibilidade de instauração de nova investigação fundada em elementos concretos novos.
   > (RHC n. 229.330/SP, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 1/12/2026, DJEN de 10/12/2026.)
 
-## 87. REsp nº 2247668 / MA (STJ)
+## 86. REsp nº 2247668 / MA (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 10/12/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri · Nulidade processual
 - Resumo: No Júri, reconhecer a materialidade e negar a autoria não é contradição (art. 483, I e II, do CPP); negada a autoria, encerra-se a votação e absolve-se (art. 483, § 1º), sem aplicar o art. 490. Afastada a nulidade, mas o TJ ainda examinará se a absolvição foi manifestamente contrária à prova.
@@ -152,13 +139,13 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 13. Resultado do Julgamento: Recurso parcialmente provido para afastar a nulidade reconhecida na origem e determinar o retorno dos autos ao tribunal de origem, a fim de que prossiga no julgamento da apelação ministerial, com exame do mérito quanto à alegação de decisão manifestamente contrária à prova dos autos.
   > (REsp n. 2.247.668/MA, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 1/12/2026, DJEN de 10/12/2026.)
 
-## 88. REsp nº 2305568 / SP (STJ)
+## 87. REsp nº 2305568 / SP (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 10/12/2026.
 - Crime / Tema: Tráfico de drogas · Fundada suspeita · Inviolabilidade de domicílio
 - Resumo: Sem fundada suspeita individualizada nem fuga, a busca e o ingresso no domicílio sem mandado são ilegais (art. 244 do CPP e art. 5º, XI, da CF); a droga achada depois não convalida a diligência. Réu absolvido de tráfico.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2305568.pdf
 
-## 89. AgRg no REsp nº 2257104 / AP (STJ)
+## 88. AgRg no REsp nº 2257104 / AP (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 10/12/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado
 - Resumo: Inquéritos e ações penais em curso não afastam o tráfico privilegiado (Tema 1.139/STJ); reparação mínima por danos morais coletivos no tráfico (art. 387, IV, do CPP) exige instrução probatória específica. Agravo do MP desprovido.
@@ -179,7 +166,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 8. Resultado do Julgamento: Agravo regimental desprovido, mantida a decisão monocrática que negou provimento ao recurso especial.
   > (AgRg no REsp n. 2.257.104/AP, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 1/12/2026, DJEN de 10/12/2026.)
 
-## 90. AgRg no AREsp nº 3144817 / AP (STJ)
+## 89. AgRg no AREsp nº 3144817 / AP (STJ)
 - Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 10/12/2026.
 - Crime / Tema: Roubo · Dosimetria
 - Resumo: A aplicação cumulativa das majorantes do roubo (art. 157, § 2º, II, e § 2º-A, I, do CP) exige fundamentação concreta (art. 68, parágrafo único, do CP). Mantido o decote da majorante da arma de fogo e a pena redimensionada.
@@ -202,3 +189,33 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 1. A cumulação de causas de aumento na terceira fase da dosimetria somente se admite mediante fundamentação concreta, nos termos do art. 68, parágrafo único, do Código Penal.
   > 2. Ausente fundamentação concreta para a majoração cumulativa das causas do art. 157, § 2º, II, e § 2º-A, I, deve-se decotar a segunda majorante, aplicar apenas uma fração de aumento sobre a pena intermediária e redimensionar a pena, sem reflexos nos regimes fixados por reincidência e circunstâncias judiciais.
   > (AgRg no AREsp n. 3.144.817/AP, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 1/12/2026, DJEN de 10/12/2026.)
+
+## 90. AgRg no AREsp nº 3197507 / PB (STJ)
+- Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 10/12/2026.
+- Crime / Tema: Crimes contra a dignidade sexual · Contravenções penais
+- Resumo: O art. 215-A do CP (Lei 13.718/2018) não retroage a fato anterior, sem violência ou grave ameaça contra maior de 14 anos, que se enquadrava na contravenção do art. 61 da LCP. Mantida a desclassificação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3197507.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL. IMPORTUNAÇÃO SEXUAL. FATO ANTERIOR À LEI N. 13.718/2018. IRRETROATIVIDADE DA LEI PENAL MAIS GRAVOSA. DESCLASSIFICAÇÃO PARA CONTRAVENÇÃO PENAL. AGRAVO DESPROVIDO.
+  > I. Caso em exame
+  > 1. O recurso. Agravo regimental interposto pelo Agravante contra decisão monocrática que conheceu do agravo, conheceu do recurso especial e deu-lhe parcial provimento para desclassificar a conduta imputada ao Recorrente para a contravenção penal de importunação ofensiva ao pudor (art. 61 da Lei das Contravenções Penais).
+  > 2. Fato relevante. Fatos ocorridos em 13/12/2017, envolvendo conduta sem violência ou grave ameaça, praticada contra pessoa maior de 14 anos, consistente em tocar o corpo por cima das roupas e encostar o órgão genital nas nádegas por cima da roupa.
+  > 3. Fundamentos do agravo. O Agravante sustenta: (i) a aplicação retroativa benéfica do art. 215-A do Código Penal por se tratar de novatio legis in mellius em face do art. 213 do Código Penal; e (ii) a necessidade de preservação da integridade e uniformidade da jurisprudência (art. 926 do CPC).
+  > 4. As decisões anteriores. O Tribunal de origem manteve a condenação por importunação sexual (art. 215-A do Código Penal). A decisão monocrática no recurso especial desclassificou a conduta para a contravenção penal do art. 61 da Lei das Contravenções Penais.
+  > II. Questão em discussão
+  > 5. Há duas questões em discussão: (i) saber se é possível aplicar retroativamente o art. 215-A do Código Penal a fato ocorrido em 13/12/2017, como novatio legis in mellius, ou se deve prevalecer a tipificação vigente à época no art. 61 da Lei das Contravenções Penais; e (ii) saber se a ausência de violência ou grave ameaça impede a subsunção da conduta ao art. 213 do Código Penal, afastando a tese de retroatividade benéfica.
+  > III. Razões de decidir
+  > 6. O agravo regimental é conhecido por tempestividade e impugnação específica aos fundamentos da decisão agravada, nos limites da controvérsia do recurso especial.
+  > 7. Os elementos fáticos são incontroversos: fato anterior à Lei nº 13.718/2018, vítima maior de 14 anos e conduta sem violência ou grave ameaça, o que afasta a incidência do art. 213 do Código Penal.
+  > 8. À época dos fatos, a conduta amoldava-se ao art. 61 da Lei das Contravenções Penais (importunação ofensiva ao pudor). A figura do art. 215-A do Código Penal inexistia e, por ser mais gravosa do que a contravenção então vigente, não pode retroagir (CF/1988, art. 5º, XL; CP, art. 2º).
+  > 9. A retroatividade benéfica do art. 215-A do Código Penal pressupõe que o fato estivesse originalmente subsumido a tipo mais severo, como o art. 213 do Código Penal, o que não ocorre diante da ausência de violência ou grave ameaça.
+  > 10. A readequação jurídica dos fatos, com desclassificação para contravenção penal, observa o princípio de que o processo penal se volta contra os fatos e não contra a capitulação, sendo admitida emendatio libelli (CPP, art. 383), sem necessidade de revolvimento probatório.
+  > 11. Inexiste violação ao dever de integridade e uniformidade jurisprudencial (CPC, art. 926), pois a solução adotada harmoniza-se com os princípios de irretroatividade da lei penal mais gravosa e com a definição típica vigente ao tempo do fato.
+  > IV. Dispositivo e tese
+  > 12. Resultado do Julgamento: Agravo regimental desprovido, mantida a desclassificação da conduta para a contravenção penal de importunação ofensiva ao pudor (art. 61 da Lei das Contravenções Penais).
+  > Tese de julgamento:
+  > 1. O art. 215-A do Código Penal, introduzido pela Lei nº 13.718/2018, não retroage para alcançar fatos anteriores quando a aplicação se revela mais gravosa em relação à contravenção penal vigente à época.
+  > 2. A conduta sem violência ou grave ameaça, praticada antes da Lei nº 13.718/2018 e contra pessoa maior de 14 anos, subsume-se ao art. 61 da Lei das Contravenções Penais.
+  > 3. A novatio legis in mellius do art. 215-A do Código Penal somente é admissível quando o fato originalmente se subsumir a tipo penal mais severo, como o art. 213 do Código Penal.
+  > 4. A readequação jurídica dos fatos pode ser realizada sem revolvimento probatório quando os elementos fáticos são incontroversos, nos termos do art. 383 do Código de Processo Penal.
+  > (AgRg no AREsp n. 3.197.507/PB, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 1/12/2026, DJEN de 10/12/2026.)

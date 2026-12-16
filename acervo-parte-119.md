@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 119 de 120 (decisões 1181 a 1190)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1080 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1079 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,17 +8,7 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 1181. Súmula nº 78 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 08/06/1993. Publicado em 16/06/1993.
-- Crime / Tema: Competência
-- Resumo: Policial militar estadual é julgado pela Justiça Militar da sua corporação, ainda que o crime ocorra em outro Estado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-78.pdf
-- Ementa oficial:
-  > Compete à Justiça Militar processar e julgar policial de corporação estadual, ainda que o delito tenha sido praticado em outra unidade federativa.
-  > (Súmula n. 78, Terceira Seção, julgado em 8/6/1993, DJ de 16/6/1993.)
-
-## 1182. Súmula nº 73 (STJ)
+## 1181. Súmula nº 73 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
 - Súmula aprovada pela Terceira Seção em 15/04/1993. Publicado em 20/04/1993.
 - Crime / Tema: Estelionato · Competência
@@ -28,7 +18,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > A utilização de papel moeda grosseiramente falsificado configura, em tese, o crime de estelionato, da competência da Justiça Estadual.
   > (Súmula n. 73, Terceira Seção, julgado em 15/4/1993, DJ de 20/4/1993.)
 
-## 1183. Súmula nº 74 (STJ)
+## 1182. Súmula nº 74 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
 - Súmula aprovada pela Terceira Seção em 15/04/1993. Publicado em 20/04/1993.
 - Crime / Tema: Dosimetria · Prescrição
@@ -38,7 +28,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > Para efeitos penais, o reconhecimento da menoridade do réu requer prova por documento hábil.
   > (Súmula n. 74, Terceira Seção, julgado em 15/4/1993, DJ de 20/4/1993.)
 
-## 1184. Súmula nº 64 (STJ)
+## 1183. Súmula nº 64 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
 - Súmula aprovada pela Terceira Seção em 03/12/1992. Publicado em 09/12/1992.
 - Crime / Tema: Excesso de prazo · Prisão e medidas cautelares
@@ -48,7 +38,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > Não constitui constrangimento ilegal o excesso de prazo na instrução, provocado pela defesa.
   > (Súmula n. 64, Terceira Seção, julgado em 3/12/1992, DJ de 9/12/1992.)
 
-## 1185. Súmula nº 62 (STJ)
+## 1184. Súmula nº 62 (STJ)
 - **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
 - Súmula aprovada pela Terceira Seção em 19/11/1992. Publicado em 26/11/1992.
 - Crime / Tema: Competência · Crimes de falso
@@ -58,7 +48,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > Compete à Justiça Estadual processar e julgar o crime de falsa anotação na carteira de trabalho e previdência social, atribuído a empresa privada.
   > (Súmula n. 62, Terceira Seção, julgado em 19/11/1992, DJ de 26/11/1992.)
 
-## 1186. Súmula nº 59 (STJ)
+## 1185. Súmula nº 59 (STJ)
 - **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
 - Súmula aprovada pela Corte Especial em 08/10/1992. Publicado em 14/10/1992.
 - Crime / Tema: Competência
@@ -68,7 +58,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > Não há conflito de competência se já existe sentença com trânsito em julgado, proferida por um dos juízos conflitantes.
   > (Súmula n. 59, Corte Especial, julgado em 8/10/1992, DJ de 14/10/1992.)
 
-## 1187. Súmula nº 51 (STJ)
+## 1186. Súmula nº 51 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
 - Súmula aprovada pela Terceira Seção em 17/09/1992. Publicado em 24/09/1992.
 - Crime / Tema: Contravenções penais
@@ -78,7 +68,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > A punição do intermediador, no jogo do bicho, independe da identificação do "apostador" ou do "banqueiro".
   > (Súmula n. 51, Terceira Seção, julgado em 17/9/1992, DJ de 24/9/1992.)
 
-## 1188. Súmula nº 53 (STJ)
+## 1187. Súmula nº 53 (STJ)
 - **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
 - Súmula aprovada pela Terceira Seção em 17/09/1992. Publicado em 24/09/1992.
 - Crime / Tema: Competência
@@ -88,7 +78,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > Compete à Justiça Comum Estadual processar e julgar civil acusado de prática de crime contra instituições militares estaduais.
   > (Súmula n. 53, Terceira Seção, julgado em 17/9/1992, DJ de 24/9/1992.)
 
-## 1189. Súmula nº 48 (STJ)
+## 1188. Súmula nº 48 (STJ)
 - **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
 - Súmula aprovada pela Terceira Seção em 20/08/1992. Publicado em 25/08/1992.
 - Crime / Tema: Estelionato · Competência
@@ -98,7 +88,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > Compete ao juízo do local da obtenção da vantagem ilícita processar e julgar crime de estelionato cometido mediante falsificação de cheque.
   > (Súmula n. 48, Terceira Seção, julgado em 20/8/1992, DJ de 25/8/1992.)
 
-## 1190. Súmula nº 42 (STJ)
+## 1189. Súmula nº 42 (STJ)
 - **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
 - Súmula aprovada pela Corte Especial em 14/05/1992. Publicado em 20/05/1992.
 - Crime / Tema: Competência
@@ -107,3 +97,13 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 - Ementa oficial:
   > Compete à Justiça Comum Estadual processar e julgar as causas cíveis em que é parte sociedade de economia mista e os crimes praticados em seu detrimento.
   > (Súmula n. 42, Corte Especial, julgado em 14/5/1992, DJ de 20/5/1992.)
+
+## 1190. Súmula nº 38 (STJ)
+- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
+- Súmula aprovada pela Terceira Seção em 19/03/1992. Publicado em 27/03/1992.
+- Crime / Tema: Competência
+- Resumo: Contravenção penal é da Justiça Estadual, mesmo em detrimento de bens, serviços ou interesse da União.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-38.pdf
+- Ementa oficial:
+  > Compete à Justiça Estadual Comum, na vigência da Constituição de 1988, o processo por contravenção penal, ainda que praticada em detrimento de bens, serviços ou interesse da União ou de suas entidades.
+  > (Súmula n. 38, Terceira Seção, julgado em 19/3/1992, DJ de 27/3/1992.)

@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 39 de 120 (decisões 381 a 390)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1080 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1079 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,43 +8,37 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 381. REsp nº 2303996 / RS (STJ)
-- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Extorsão · Dosimetria
-- Resumo: A reincidência, sem fundamentação concreta e excepcional, não autoriza agravamento acima de 1/6 (art. 61, I, do CP; Tema 1.172/STJ); pena da extorsão reduzida de 5 anos e 4 meses para 5 anos e 3 meses, mantida a condenação.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2303996.pdf
-
-## 382. AREsp nº 3423779 / RS (STJ)
+## 381. AREsp nº 3423779 / RS (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria · ANPP
 - Resumo: Quantidade não expressiva de droga não justifica o redutor do tráfico privilegiado no mínimo; aplicada a fração de 1/2 (art. 33, § 4º, da Lei 11.343/2006), com regime aberto e restritivas, e remetidos os autos ao MP para avaliar motivadamente o ANPP (art. 28-A do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3423779.pdf
 
-## 383. REsp nº 2294268 / PA (STJ)
+## 382. REsp nº 2294268 / PA (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria · ANPP
 - Resumo: Ação penal em curso não afasta o tráfico privilegiado (Tema 1.139/STJ); aplicada a fração de 2/3 (art. 33, § 4º, da Lei 11.343/2006) e remetidos os autos ao MP para avaliar ANPP, sem exigir confissão no inquérito (Tema 1.303/STJ); condenação mantida.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2294268.pdf
 
-## 384. AREsp nº 3232176 / SP (STJ)
+## 383. AREsp nº 3232176 / SP (STJ)
 - Decisão monocrática. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Homicídio qualificado · Dosimetria · Confissão espontânea · Violência doméstica
 - Resumo: Fração de aumento por agravante acima de 1/6 exige fundamentação concreta e não pode reutilizar elementos já valorados, e a confissão compensa integralmente uma agravante (arts. 61, 65, III, "d", e 67 do CP); recurso especial improvido quanto à pena-base, mas pena reduzida de 27 para 24 anos por habeas corpus de ofício.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3232176.pdf
 
-## 385. HC nº 1145717 / SP (STJ)
+## 384. HC nº 1145717 / SP (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Tráfico de drogas · Fundada suspeita · Busca e apreensão
 - Resumo: Local conhecido como ponto de tráfico e pessoa sentada em escada com uma bolsa não configuram fundada suspeita para busca pessoal (art. 244 do CPP); provas ilícitas, sem fonte independente, e paciente absolvida.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145717.pdf
 
-## 386. REsp nº 2191924 / PR (STJ)
+## 385. REsp nº 2191924 / PR (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
 - Resumo: A fração do tráfico privilegiado inferior a 2/3 exige fundamentação concreta; a referência genérica a "local e condições da ação", num caso de 22 g de cocaína, não basta (art. 33, § 4º, da Lei 11.343/2006); aplicada a fração de 2/3, pena de 1 ano e 8 meses.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2191924.pdf
 
-## 387. AgRg no HC nº 1128972 / SP (STJ)
+## 386. AgRg no HC nº 1128972 / SP (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Estelionato · Associação criminosa · Execução penal
 - Resumo: Na execução definitiva, a mãe de criança de 10 anos, condenada sem violência ou grave ameaça, pode cumprir a pena em prisão domiciliar humanitária (art. 117, III, da LEP, e art. 318, V, do CPP), sem que isso seja progressão per saltum (Súmula 491/STJ); agravo do MP desprovido.
@@ -57,7 +51,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. Agravo regimental não provido.
   > (AgRg no HC n. 1.128.972/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
 
-## 388. AgRg no HC nº 1115441 / SC (STJ)
+## 387. AgRg no HC nº 1115441 / SC (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Execução penal · Tráfico de drogas
 - Resumo: A aprovação no ENCCEJA em nível distinto do já remido (médio e depois fundamental) gera nova remição, pois não reitera o fato gerador já utilizado (Tema 1.357/STJ); agravo do MP desprovido.
@@ -71,7 +65,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Agravo regimental não provido.
   > (AgRg no HC n. 1.115.441/SC, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
 
-## 389. AgRg no HC nº 1127129 / SP (STJ)
+## 388. AgRg no HC nº 1127129 / SP (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Furto · Execução penal
 - Resumo: A assistência pela Defensoria presume hipossuficiência para o indulto e dispensa a reparação do dano nos termos do Decreto 12.790/2025, cabendo ao MP afastar essa presunção.
@@ -84,7 +78,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. Agravo regimental não provido.
   > (AgRg no HC n. 1.127.129/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
 
-## 390. AgRg no HC nº 1096599 / DF (STJ)
+## 389. AgRg no HC nº 1096599 / DF (STJ)
 - Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Execução penal
 - Resumo: O impedimento ao indulto por falta grave exige suporte fático mínimo e não pode ser presumido sem indícios de falta disciplinar.
@@ -96,3 +90,9 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 3. Inexistentes indícios de falta grave e ausente inércia ou mora estatal, mostra-se impertinente a exigência de apuração prévia para obstar o indulto.
   > 4. Agravo regimental improvido.
   > (AgRg no HC n. 1.096.599/DF, relator Ministro Og Fernandes, Sexta Turma, julgado em 12/11/2026, DJEN de 23/11/2026.)
+
+## 390. AREsp nº 3390208 / AM (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
+- Resumo: A condenação transitada em julgado por fato posterior, como único fundamento, não basta para afastar o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006); minorante aplicada em 2/3, com regime aberto e restritivas.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3390208.pdf
