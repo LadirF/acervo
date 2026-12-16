@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 4 de 116 (decisões 31 a 40)
+# Acervo de Jurisprudência — Cury Advogados — parte 4 de 120 (decisões 31 a 40)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1043 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1080 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,109 +8,113 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 31. Rcl nº 103.361 / SC (STF)
-- Decisão monocrática. Relator: Min. Dias Toffoli. Segunda Turma. Publicado em 11/12/2026.
+## 31. ARE nº 1.635.150 / RS (STF)
+- Decisão monocrática. Relatora: Min.ª Cármen Lúcia. Primeira Turma. Publicado em 15/12/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia
+- Resumo: Rever a despronúncia por falta de indícios de autoria exigiria reexame de provas (Súmula 279/STF), e a ofensa à Constituição seria indireta. Recurso do MP com seguimento negado: mantida a despronúncia do TJRS, que considerou insuficientes dados de celular e elementos do inquérito não confirmados em juízo (art. 155 do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1635150.pdf
+
+## 32. ARE nº 1.636.518 / GO (STF)
+- Decisão monocrática. Relator: Min. Flávio Dino. Primeira Turma. Publicado em 15/12/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia
+- Resumo: A orientação de que a pronúncia não pode se apoiar só em elementos do inquérito, sem respaldo em prova judicial (art. 155 do CPP), alinha-se à jurisprudência do STF (Tema 154); rever a impronúncia exigiria reexame de provas (Súmula 279/STF). Recurso do MP com seguimento negado, impronúncia mantida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1636518.pdf
+
+## 33. HC nº 280.958 / CE (STF)
+- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 15/12/2026.
+- Crime / Tema: Tráfico de drogas · Porte de drogas para consumo pessoal
+- Resumo: A apreensão de 58 g de maconha em 6 porções, em local conhecido por tráfico e sem prova de venda, não conduz necessariamente à conclusão de mercancia. Conduta desclassificada para o art. 28 da Lei 11.343/2006 (Tema 506/STF).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-280958.pdf
+
+## 34. RHC nº 280.781 / SP (STF)
+- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 15/12/2026.
+- Crime / Tema: Tráfico de drogas · Receptação · Tráfico privilegiado · Cabimento do HC
+- Resumo: A quantidade e a natureza da droga, por si sós, não provam dedicação ao crime nem afastam o redutor do art. 33, § 4º, da Lei 11.343/2006; e o recurso especial pendente não impede o habeas corpus contra o mesmo acórdão. Recurso provido para aplicar o redutor; fração e regime ficam para o juízo de origem.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-280781.pdf
+
+## 35. HC nº 280.881 / SC (STF)
+- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 15/12/2026.
+- Crime / Tema: Furto · Dosimetria · Cabimento do HC
+- Resumo: Reincidência e maus antecedentes não justificam o regime fechado quando a pena não passa de 4 anos e o crime não teve violência ou grave ameaça (art. 33 do CP). Ordem de ofício para fixar o semiaberto em furto qualificado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-280881.pdf
+
+## 36. AgRg no HC nº 1114739 / MG (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/12/2026.
+- Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio · Justa causa
+- Resumo: Havendo controvérsia sobre o consentimento do morador, cabe ao Estado provar sua voluntariedade; denúncia anônima sem elementos objetivos prévios não autoriza o ingresso, e a apreensão posterior não o convalida (Tema 280/STF). Provas ilícitas e ação penal trancada.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1114739.pdf
+- Ementa oficial:
+  > AGRAVO REGIMENTAL EM HABEAS CORPUS. TRÁFICO DE DROGAS. BUSCA DOMICILIAR. DENÚNCIA ANÔNIMA. AUSÊNCIA DE ELEMENTOS OBJETIVOS PRÉVIOS A CORROBORAR A NOTÍCIA. CONSENTIMENTO CONTROVERTIDO. ÔNUS ESTATAL DE DEMONSTRAR A VOLUNTARIEDADE DA AUTORIZAÇÃO. MORADORA QUE AFIRMA ESTAR AUSENTE NO MOMENTO DO INGRESSO. RELATOS POLICIAIS. VALIDADE PROBATÓRIA QUE NÃO AFASTA O ÔNUS DO ESTADO. TEMA 280 DO STF. INEXIGÊNCIA DE DILIGÊNCIAS PRÉVIAS COMO REQUISITO AUTÔNOMO. AUSÊNCIA, NO CASO, DE FUNDADAS RAZÕES ANTERIORES AO INGRESSO. APREENSÃO POSTERIOR QUE NÃO CONVALIDA A MEDIDA. PROVAS ILÍCITAS. ESVAZIAMENTO DO SUPORTE PROBATÓRIO DA ACUSAÇÃO. TRANCAMENTO.
+  > 1. A utilização do habeas corpus em substituição ao recurso ordinário não impede o reconhecimento de constrangimento ilegal manifesto, aferível mediante prova pré-constituída.
+  > 2. A ausência de diligências prévias não foi erigida a requisito autônomo para o ingresso domiciliar. O que se verifica é a inexistência, antes da entrada no imóvel, de elementos objetivos independentes aptos a corroborar a denúncia anônima e a indicar situação de flagrante delito no interior da residência.
+  > 3. Embora a Constituição não imponha forma escrita ou registro audiovisual como condição absoluta de validade do consentimento, havendo controvérsia concreta sobre a própria existência da autorização, incumbe ao Estado demonstrar sua voluntariedade de modo idôneo.
+  > 4. Os depoimentos policiais constituem meio de prova válido, mas não dispensam a demonstração da regularidade do ingresso quando a moradora afirma que sequer estava presente no início da diligência. A incerteza acerca do consentimento não pode ser resolvida em desfavor da garantia constitucional da inviolabilidade domiciliar.
+  > 5. A apreensão de drogas e balança de precisão, por constituir resultado da busca, não fornece fundamento retrospectivo para legitimar o ingresso.
+  > 6. Excluídas as provas obtidas na diligência e aquelas delas derivadas, e inexistindo fonte probatória independente indicada nos autos, subsiste ausência de justa causa para a persecução penal.
+  > 7. Agravo regimental improvido.
+  > (AgRg no HC n. 1.114.739/MG, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 10/12/2026, DJEN de 15/12/2026.)
+
+## 37. HC nº 1112047 / RS (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/12/2026.
+- Crime / Tema: Tráfico de drogas · Fundada suspeita
+- Resumo: A fundada suspeita do art. 244 do CPP exige elementos concretos anteriores à busca. No caso, o acórdão que reformou a absolvição não superou o que a sentença extraiu das imagens da abordagem, e o local de traficância não supriu a suspeita. Busca pessoal ilícita; absolvição restabelecida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1112047.pdf
+- Ementa oficial:
+  > PENAL E PROCESSUAL PENAL. HABEAS CORPUS. TRÁFICO DE DROGAS. BUSCA PESSOAL. AUSÊNCIA DE FUNDADA SUSPEITA. ART. 244 DO CÓDIGO DE PROCESSO PENAL. SENTENÇA ABSOLUTÓRIA. ANÁLISE DAS IMAGENS DA ABORDAGEM. ACÓRDÃO QUE CONSIDEROU LEGÍTIMA A BUSCA A PARTIR DA ALTERAÇÃO DE DIREÇÃO E DA SIMULAÇÃO DE CONVERSA COM PESSOA EM SACADA. CIRCUNSTÂNCIAS NÃO CONFIRMADAS PELAS IMAGENS, CONFORME CONSIGNADO NA SENTENÇA. LOCAL DE INTENSA TRAFICÂNCIA. ELEMENTO QUE, NAS CIRCUNSTÂNCIAS DO CASO, NÃO SUPRE A AUSÊNCIA DE FUNDADA SUSPEITA INDIVIDUALIZADA. ILICITUDE DA BUSCA PESSOAL. PROVAS DELA DECORRENTES. RESTABELECIMENTO DA SENTENÇA ABSOLUTÓRIA.
+  > 1. A fundada suspeita exigida pelo art. 244 do Código de Processo Penal deve decorrer de elementos concretos existentes antes da realização da busca pessoal.
+  > 2. A sentença, após examinar os registros audiovisuais apresentados pela defesa, concluiu que o paciente não havia alterado sua direção ao avistar a guarnição, mas apenas parado na via, sendo imediatamente abordado pelos policiais que se aproximavam em sentido contrário. Também consignou que as imagens não confirmavam a alegada simulação de conversa com pessoa em uma sacada e que somente um dos policiais mencionara a existência de volume na região da cintura.
+  > 3. O acórdão, ao reformar a absolvição, considerou que a alteração da dinâmica de deslocamento do paciente e a simulação de conversa, somadas à circunstância de a abordagem ter ocorrido em local de intensa traficância, caracterizariam fundada suspeita. Todavia, não afastou as constatações extraídas das imagens pelo Juízo de primeiro grau, conferindo-lhes interpretação diversa.
+  > 4. Ausente fundada suspeita, são ilícitas a busca pessoal e as provas dela decorrentes, impondo-se o restabelecimento da sentença absolutória.
+  > 5. Ordem concedida.
+  > (HC n. 1.112.047/RS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 10/12/2026, DJEN de 15/12/2026.)
+
+## 38. REsp nº 2282706 / PR (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/12/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
-- Resumo: Ato infracional pretérito não revela dedicação a atividades criminosas e não justifica a fração mínima do tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006). Reclamação procedente para refazer a dosimetria com o redutor de 2/3.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-103361.pdf
-
-## 32. AgR na Rcl nº 101.717 / RN (STF)
-- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 11/12/2026.
-- Crime / Tema: Crimes contra a administração da justiça · Dosimetria · Prescrição
-- Resumo: A pena mínima maior do falso testemunho (art. 342 do CP, Lei 12.850/2013) não retroage. Por HC de ofício, refeita a dosimetria, a pena de um dos réus cai para 1 ano e 2 meses e prescreve (art. 110 anterior à Lei 12.234/2010). Reclamação sem seguimento.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-101717.pdf
-
-## 33. HC nº 280.709 / SP (STF)
-- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 11/12/2026.
-- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Prisão e medidas cautelares
-- Resumo: A sentença condenatória deve decidir fundamentadamente sobre a manutenção da preventiva (art. 387, § 1º, do CPP); se não o faz, a custódia fica sem título fundamentado; ordem parcialmente concedida para o juiz reavaliar a prisão. Sem revogação imediata da prisão.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-280709.pdf
-
-## 34. Rcl nº 103.402 / SP (STF)
-- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 11/12/2026.
-- Crime / Tema: Roubo · Furto · Execução penal
-- Resumo: Reincidência, gravidade abstrata e longo saldo de pena, isoladamente, não bastam para exigir exame criminológico na progressão (SV 26), sobretudo com bom comportamento. Reclamação do MP improcedente.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-103402.pdf
-
-## 35. AgR na Rcl nº 97.886 / RN (STF)
-- Decisão colegiada. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 11/12/2026.
-- Crime / Tema: Execução penal
-- Resumo: A reclamação do MP não serve para cassar a progressão antecipada ao semiaberto deferida por superlotação carcerária (SV 56; Tema 423/STF), sem aderência estrita nem teratologia. Agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-97886.pdf
+- Resumo: Usar a quantidade da droga para elevar a pena-base e de novo para fixar o tráfico privilegiado no mínimo é bis in idem (art. 33, § 4º, da Lei 11.343/2006; Temas 1.154 e 1.241/STJ). Recurso provido para nova dosimetria.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2282706.pdf
 - Ementa oficial:
-  > DIREITO CONSTITUCIONAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NA RECLAMAÇÃO. PROGRESSÃO ANTECIPADA DE REGIME PRISIONAL. RECLAMAÇÃO PROPOSTA PARA GARANTIR A AUTORIDADE DA DECISÃO PROFERIDA SOB A SISTEMÁTICA DA REPERCUSSÃO GERAL. RE 641.320/RS. TEMA 423. AUSÊNCIA DE TERATOLOGIA DA DECISÃO RECLAMADA. SÚMULA VINCULANTE 56. APENADO QUE NÃO CUMPRE PENA EM REGIME PRISIONAL MAIS GRAVOSO DO QUE AQUELE QUE LHE FOI IMPOSTO. AUSÊNCIA DE ESTRITA ADERÊNCIA TEMÁTICA. AGRAVO REGIMENTAL A QUE SE NEGA PROVIMENTO.
-  > I. CASO EM EXAME
-  > 1. O juízo da execução penal determinou a progressão antecipada do apenado, do regime fechado para o regime semiaberto, diante da conjugação dos seguintes fatores: superlotação prisional na Região Oeste do Estado do Rio Grande do Norte, reconhecimento do estado de coisas inconstitucional na ADPF 347/DF, preenchimento do requisito subjetivo, proximidade do implemento do requisito objetivo (11/1/2026) e submissão do apenado ao uso de tornozeleira eletrônica.
-  > II. QUESTÃO EM DISCUSSÃO
-  > 2. A questão em discussão consiste em saber se a progressão antecipada do apenado viola a Súmula Vinculante 56 e o Tema 423 da Repercussão Geral.
-  > III. RAZÕES DE DECIDIR
-  > 3. No julgamento do RE 641.320/RS, recurso extraordinário que deu lastro à edição da Súmula Vinculante 56, os Ministros do Supremo Tribunal Federal assentaram que a falta de estabelecimento penal adequado não autoriza a manutenção do condenado em regime prisional mais gravoso.
-  > 4. Consignou-se, então, que, havendo déficit de vagas, caberia ao juízo da execução penal determinar as seguintes medidas alternativas: (i) a saída antecipada de sentenciado no regime com falta de vagas; (ii) a liberdade eletronicamente monitorada ao sentenciado que sai antecipadamente ou é posto em prisão domiciliar por falta de vagas; (iii) o cumprimento de penas restritivas de direito e/ou estudo ao sentenciado que progride ao regime aberto.
-  > 5. Ponderou-se, também, que tais medidas não pretendiam esgotar alternativas a ser adotadas pelos juízos da execução penal para equacionar o déficit de vagas nos regimes de cumprimento de pena, confiando às instâncias ordinárias margem para complementação e execução das medidas, destacando que o fundamental seria afastar o excesso de execução.
-  > 6. No caso dos autos, é impróprio ao Supremo Tribunal Federal, substituindo-se ao juízo de origem, cassar a decisão reclamada diante do que apontam os autos: superlotação carcerária e apenado que não cumpre pena em regime prisional mais gravoso do que aquele que lhe foi imposto por falta de estabelecimento penal adequado.
-  > 7. O beneficiário da decisão reclamada já cumpriu a quantidade de pena necessária para progressão ao regime semiaberto. Logo, não há estrita aderência temática entre a manifestação do autoridade reclamada e a Súmula Vinculante 56 e nem mesmo teratologia na subsunção do caso concreto aos fundamentos do RE 641.320/RS, de modo que é impróprio falar-se em equívoco na implementação da sistemática da repercussão geral.
-  > 8. A jurisprudência firme do Supremo Tribunal Federal exige, para o cabimento da reclamação, que fique demonstrada a aderência estrita entre o ato reclamado e o conteúdo do paradigma apontado como violado. Julgados no mesmo sentido.
-  > 9. De igual modo, apenas se admite a reclamação proposta com a específica finalidade de corrigir eventuais equívocos na aplicação pelos tribunais do instituto da repercussão geral em casos de manifesta teratologia. Julgados no mesmo sentido.
-  > IV. DISPOSITIVO
-  > 10. Agravo regimental a que se nega provimento.
-  > (STF, AgR na Rcl n. 97.886/RN, relator Ministro Cristiano Zanin, Primeira Turma, julgado em 4/12/2026, DJe de 11/12/2026.)
+  > RECURSO ESPECIAL. TRÁFICO INTERESTADUAL DE DROGAS. ART. 33, CAPUT, C/C O ART. 40, V, DA LEI N. 11.343/2006. TRÁFICO PRIVILEGIADO. ART. 33, § 4º. APREENSÃO DE 2,192 KG DE MACONHA. QUANTIDADE DO ENTORPECENTE UTILIZADA PARA EXASPERAR A PENA-BASE E, NOVAMENTE, PARA FIXAR A MINORANTE NO PATAMAR MÍNIMO. BIS IN IDEM. TEMAS 1.154 E 1.241/STJ. NECESSIDADE DE NOVA DOSIMETRIA.
+  > 1. Configura bis in idem a utilização da quantidade da droga apreendida para elevar a pena-base e, posteriormente, para fixar a causa especial de diminuição prevista no art. 33, § 4º, da Lei n. 11.343/2006 em seu patamar mínimo.
+  > 2. A natureza e a quantidade do entorpecente devem ser valoradas em apenas uma etapa da dosimetria da pena, nos termos da jurisprudência consolidada do STF e do STJ.
+  > 3. A controvérsia envolve mera revaloração jurídica dos fatos expressamente reconhecidos pelas instâncias ordinárias, dispensando revolvimento do conjunto probatório.
+  > 4. Recurso especial provido para determinar o retorno dos autos ao Tribunal de origem, a fim de que proceda à nova dosimetria da pena, utilizando a quantidade da droga apreendida em apenas uma das fases da individualização da reprimenda.
+  > (REsp n. 2.282.706/PR, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 10/12/2026, DJEN de 15/12/2026.)
 
-## 36. REsp nº 2269318 / RS (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 11/12/2026.
-- Crime / Tema: Roubo · Reconhecimento de pessoa
-- Resumo: A prévia visualização, pela vítima, de foto do suspeito em rede social não é prova autônoma: integra a mesma cadeia do reconhecimento feito sem as formalidades do art. 226 do CPP (Tema 1.258/STJ). Sem prova independente de autoria, réu absolvido de roubo majorado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2269318.pdf
+## 39. REsp nº 2268372 / SP (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/12/2026.
+- Crime / Tema: Execução penal · Prisão e medidas cautelares
+- Resumo: O recolhimento domiciliar noturno e nos dias de folga imposto como cautelar conta para a detração (art. 42 do CP; Tema 1.155/STJ), sem exigir equivalência com o regime da condenação. Recurso provido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2268372.pdf
 - Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. RECURSO ESPECIAL. ROUBO MAJORADO PELO EMPREGO DE ARMA DE FOGO. RECONHECIMENTO PESSOAL. ART. 226 DO CPP. TEMA REPETITIVO N. 1.258/STJ. PRÉVIA VISUALIZAÇÃO DE FOTOGRAFIA DO SUSPEITO EM REDE SOCIAL. ELEMENTO INTEGRANTE DA MESMA CADEIA IDENTIFICATÓRIA. AUSÊNCIA DE PROVA AUTÔNOMA E INDEPENDENTE DA AUTORIA. CONDENAÇÃO LASTREADA EM RECONHECIMENTO INVÁLIDO. ABSOLVIÇÃO. ART. 386, VII, DO CPP.
-  > 1. A controvérsia consiste em definir se a prévia visualização, pela vítima, de fotografia do acusado em rede social configura prova autônoma apta a sustentar a condenação, apesar da invalidade do reconhecimento pessoal realizado em desacordo com o art. 226 do Código de Processo Penal, à luz das teses firmadas no Tema Repetitivo n. 1.258/STJ.
-  > 2. A discussão não demanda revolvimento do conjunto fático-probatório, mas apenas a qualificação jurídica de fatos expressamente reconhecidos pelas instâncias ordinárias, circunstância que afasta a incidência da Súmula 7/STJ.
-  > 3. Nos termos do Tema Repetitivo n. 1.258/STJ, as formalidades previstas no art. 226 do Código de Processo Penal possuem caráter cogente, e a condenação não pode subsistir quando fundada em reconhecimento inválido desacompanhado de provas autônomas e independentes de autoria.
-  > 4. A identificação do suspeito pela vítima em fotografia visualizada em rede social anteriormente ao reconhecimento formal não constitui elemento probatório autônomo, por integrar a mesma cadeia cognitiva e identificatória que culminou no ato posteriormente realizado em desconformidade com as exigências legais.
-  > 5. A prévia exposição da vítima à imagem do investigado, especialmente por meio de fotografias visualizadas informalmente em ambientes digitais, representa fator apto a comprometer a confiabilidade do reconhecimento subsequente, não podendo ser tratada como fonte independente de convencimento.
-  > 6. Hipótese em que as instâncias ordinárias consignaram inexistirem prisão em flagrante, apreensão da res furtiva, localização da arma supostamente empregada ou quaisquer outros elementos probatórios desvinculados da cadeia identificatória formada pela visualização da fotografia e pelo posterior reconhecimento policial irregular.
-  > 7. Ausentes provas independentes aptas a corroborar a autoria delitiva após a desconsideração do reconhecimento inválido, impõe-se a aplicação da orientação firmada no Tema Repetitivo n. 1.258/STJ, com a absolvição do recorrente, nos termos do art. 386, VII, do Código de Processo Penal. Prejudicado o exame das demais teses recursais.
-  > 8. Recurso especial provido para absolver o recorrente, nos termos da fundamentação.
-  > (REsp n. 2.269.318/RS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 1/12/2026, DJEN de 11/12/2026.)
+  > RECURSO ESPECIAL. EXECUÇÃO PENAL. DETRAÇÃO PENAL. RECOLHIMENTO DOMICILIAR NOTURNO E NOS DIAS DE FOLGA IMPOSTO COMO MEDIDA CAUTELAR. TEMA REPETITIVO N. 1.155/STJ. COMPROMETIMENTO DO STATUS LIBERTATIS. DESNECESSIDADE DE HOMOGENEIDADE ENTRE A MEDIDA CAUTELAR E O REGIME PRISIONAL FIXADO NA CONDENAÇÃO. ACÓRDÃO RECORRIDO EM DESCONFORMIDADE COM A JURISPRUDÊNCIA DO STJ.
+  > 1. A Terceira Seção do Superior Tribunal de Justiça, no julgamento do Tema Repetitivo n. 1.155, firmou compreensão de que o período de recolhimento domiciliar noturno e nos dias de folga imposto como medida cautelar diversa da prisão deve ser computado para fins de detração penal, em observância aos princípios da proporcionalidade e do non bis in idem.
+  > 2. A restrição à liberdade de locomoção decorrente da submissão ao recolhimento domiciliar noturno e nos dias de folga caracteriza efetivo comprometimento do status libertatis, justificando o cômputo do período correspondente na pena privativa de liberdade.
+  > 3. A jurisprudência desta Corte consolidou-se no sentido de que a aplicação da detração não está condicionada à homogeneidade entre a natureza da medida cautelar cumprida e o regime prisional fixado na sentença condenatória.
+  > 4. Hipótese em que o Tribunal de origem afastou a detração do período de recolhimento domiciliar noturno e nos dias de folga por entender inexistente equivalência com a pena executada em regime semiaberto, em desacordo com a orientação firmada no Tema Repetitivo n. 1.155/STJ.
+  > 5. Recurso especial provido nos termos do dispositivo.
+  > (REsp n. 2.268.372/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 10/12/2026, DJEN de 15/12/2026.)
 
-## 37. HC nº 1139365 / MG (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 11/12/2026.
-- Crime / Tema: Homicídio qualificado · Pronúncia · Testemunho indireto · Tribunal do Júri
-- Resumo: Condenação e pronúncia não podem se apoiar só em elementos do inquérito e em testemunhos indiretos de policiais (art. 155 do CPP); a soberania dos veredictos não convalida prova sem contraditório. Paciente despronunciado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1139365.pdf
+## 40. AgRg no REsp nº 2286749 / MG (STJ)
+- Decisão colegiada. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 15/12/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Confissão espontânea · Dosimetria
+- Resumo: A confissão qualificada (com alegação de excludente) atrai a atenuante do art. 65, III, d, do CP, em menor proporção e sem preponderância (Tema 1.194/STJ); agravo regimental não serve para controle de constitucionalidade de tese repetitiva. Agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2286749.pdf
 - Ementa oficial:
-  > PENAL E PROCESSUAL PENAL. HABEAS CORPUS. HOMICÍDIO QUALIFICADO CONSUMADO E HOMICÍDIO QUALIFICADO TENTADO. TRIBUNAL DO JÚRI. AUTORIA DELITIVA. CONDENAÇÃO FUNDADA ESSENCIALMENTE EM ELEMENTOS INFORMATIVOS COLHIDOS NA FASE INQUISITORIAL. VÍTIMA SOBREVIVENTE E CORRÉU NÃO OUVIDOS EM JUÍZO. DEPOIMENTOS POLICIAIS INDIRETOS. HEARSAY TESTIMONY. AUSÊNCIA DE PROVA JUDICIALIZADA IDÔNEA. VIOLAÇÃO DO ART. 155 DO CPP. SOBERANIA DOS VEREDICTOS. INAPLICABILIDADE PARA CONVALIDAR PROVA PRODUZIDA À MARGEM DO CONTRADITÓRIO. INSUFICIÊNCIA PROBATÓRIA PARA A PRONÚNCIA. DESPRONÚNCIA. ART. 414 DO CPP.
-  > 1. A condenação criminal não pode estar fundada exclusivamente em elementos informativos produzidos na fase inquisitorial, nos termos do art. 155 do Código de Processo Penal.
-  > 2. Hipótese em que o próprio acórdão impugnado reconhece que a vítima sobrevivente e o corréu, únicas fontes diretas da imputação, não foram ouvidos em juízo, tendo a autoria sido afirmada a partir de depoimentos de policiais que apenas reproduziram declarações prestadas durante a investigação.
-  > 3. O testemunho indireto (hearsay testimony), desacompanhado de elementos probatórios independentes produzidos sob o crivo do contraditório, não constitui suporte idôneo para a condenação criminal nem para a submissão do acusado a julgamento pelo Tribunal do Júri.
-  > 4. A reprodução, por diversos agentes estatais, da mesma narrativa extrajudicial não configura corroboração independente apta a converter elemento informativo em prova judicializada.
-  > 5. A soberania dos veredictos não impede o controle jurisdicional acerca da legalidade e da suficiência mínima das provas submetidas ao Conselho de Sentença, não sendo possível preservar condenação fundada preponderantemente em prova não submetida ao contraditório.
-  > 6. Ausente lastro probatório minimamente idôneo acerca da autoria delitiva, revela-se inviável não apenas a manutenção da condenação, mas também a própria subsistência da decisão de pronúncia, impondo-se a despronúncia do acusado, nos termos do art. 414 do Código de Processo Penal.
-  > 7. Ordem concedida para despronunciar o paciente e revogar a prisão decorrente destes autos, sem prejuízo da aplicação do disposto no art. 414, parágrafo único, do CPP.
-  > (HC n. 1.139.365/MG, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 1/12/2026, DJEN de 11/12/2026.)
-
-## 38. AgRg no HC nº 1112045 / RS (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 11/12/2026.
-- Crime / Tema: Tráfico de drogas · Armas de fogo (Estatuto do Desarmamento) · Inviolabilidade de domicílio · Cabimento do HC
-- Resumo: Denúncias anônimas conhecidas havia meses, sem investigação prévia, e o corréu entrando em casa com a mão na cintura não são fundadas razões para ingresso domiciliar sem mandado; a apreensão posterior não convalida a diligência. Mantida a absolvição por tráfico e arma.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1112045.pdf
-- Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL EM HABEAS CORPUS INTERPOSTO PELO MINISTÉRIO PÚBLICO DO RIO GRANDE DO SUL. TRÁFICO DE DROGAS E PORTE ILEGAL DE ARMA DE FOGO. WRIT IMPETRADO APÓS O TRÂNSITO EM JULGADO. SUBSTITUTIVO DE REVISÃO CRIMINAL. INADMISSIBILIDADE. CONCESSÃO DA ORDEM DE OFÍCIO. POSSIBILIDADE DIANTE DE FLAGRANTE ILEGALIDADE. VIOLAÇÃO DE DOMICÍLIO. INGRESSO SEM MANDADO JUDICIAL. DENÚNCIAS ANÔNIMAS CONHECIDAS HÁ MESES. AUSÊNCIA DE INVESTIGAÇÃO PRÉVIA. FUNDADAS RAZÕES E SITUAÇÃO DE URGÊNCIA NÃO DEMONSTRADAS. APREENSÃO POSTERIOR DE DROGAS, ARMAS E MUNIÇÕES. IMPOSSIBILIDADE DE JUSTIFICAÇÃO RETROSPECTIVA DA DILIGÊNCIA. ILICITUDE DAS PROVAS. RESTABELECIMENTO DA SENTENÇA ABSOLUTÓRIA. DECISÃO AGRAVADA MANTIDA.
-  > 1. Embora não se admita habeas corpus impetrado após o trânsito em julgado como sucedâneo de revisão criminal, é possível a concessão da ordem de ofício quando constatada flagrante ilegalidade.
-  > 2. O ingresso forçado em domicílio sem mandado judicial exige fundadas razões, aferidas objetivamente a partir das circunstâncias anteriores à diligência, indicativas da ocorrência de situação de flagrante delito no interior da residência e da urgência que justifique a atuação policial imediata.
-  > 3. No caso, o ingresso domiciliar foi motivado por denúncias anônimas de que os acusados armazenavam drogas e armas no imóvel, conhecidas pelos policiais havia meses e não corroboradas por investigação prévia, somadas à visualização do corréu ingressando na residência com a mão na cintura. Tais circunstâncias não evidenciam situação de urgência nem constituem elementos objetivos e contemporâneos suficientes para legitimar a medida, sobretudo porque havia tempo hábil para o aprofundamento das investigações e a obtenção de autorização judicial.
-  > 4. A apreensão, no interior da residência, de drogas, armas, munições e objetos relacionados à traficância não convalida a ilegalidade antecedente, pois a validade do ingresso domiciliar deve ser aferida à luz dos elementos existentes antes da diligência, não sendo admissível utilizar o resultado da busca para justificá-la retroativamente.
-  > 5. Reconhecida a ilicitude do ingresso domiciliar e das provas dele decorrentes, deve ser mantido o restabelecimento da sentença absolutória.
-  > 6. Agravo regimental improvido.
-  > (AgRg no HC n. 1.112.045/RS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 1/12/2026, DJEN de 11/12/2026.)
-
-## 39. AREsp nº 3434671 / SC (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 11/12/2026.
-- Crime / Tema: Crimes contra a ordem tributária
-- Resumo: Em crime contra a ordem tributária, a condição de sócio-administrador é fato penalmente neutro e não supre a prova de conduta específica e do dolo; presumi-los é responsabilidade penal objetiva. Réu absolvido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3434671.pdf
-
-## 40. AREsp nº 3345937 / MA (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 11/12/2026.
-- Crime / Tema: Homicídio qualificado · Pronúncia · Testemunho indireto · Tribunal do Júri
-- Resumo: A pronúncia não pode se fundar só em elementos do inquérito e testemunhos indiretos, nem em conjecturas sobre a retratação da vítima (arts. 155, 413 e 414 do CPP). Restabelecida a impronúncia por homicídio qualificado consumado e tentado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3345937.pdf
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL EM RECURSO ESPECIAL. ATENUANTE DA CONFISSÃO ESPONTÂNEA QUALIFICADA. TEMA REPETITIVO 1.194/STJ. AGRAVO REGIMENTAL DESPROVIDO.
+  > I. Caso em exame
+  > 1. Agravo regimental interposto contra decisão monocrática que deu provimento a recurso especial para reconhecer a atenuante da confissão espontânea, na forma qualificada, e readequar a pena do recorrente.
+  > 2. Condenação pelo Tribunal do Júri por homicídio qualificado consumado e tentado, com pena inicialmente fixada em 22 anos e 4 meses de reclusão, posteriormente redimensionada, em apelação, para 20 anos e 4 meses de reclusão mediante aplicação da fração máxima de 2/3 pela tentativa.
+  > 3. Reconhecimento da atenuante da confissão espontânea com fundamento no Tema Repetitivo 1.194/STJ e na Súmula 545 do STJ, inclusive nas hipóteses de confissão qualificada, com aplicação em menor proporção e sem preponderância.
+  > 4. Alegação de divergência do Tema 1.194/STJ em relação à orientação do Supremo Tribunal Federal sobre confissão qualificada; invocação dos princípios da individualização da pena e da proporcionalidade (CF/1988, art. 5º, XLVI e LIV); pedido de afastamento da atenuante quanto ao homicídio consumado e de restabelecimento da pena total, com prequestionamento constitucional.
+  > II. Questão em discussão
+  > 5. Há duas questões em discussão: (i) saber se a atenuante da confissão espontânea incide quando a confissão é qualificada, com invocação de excludente de ilicitude ou culpabilidade, e independentemente de sua utilização para formar o convencimento; e (ii) saber se o agravo regimental é via adequada para afastar, por controle de constitucionalidade, tese fixada em recurso repetitivo pelo Superior Tribunal de Justiça.
+  > III. Razões de decidir
+  > 6. A Terceira Seção, no julgamento do REsp 2.001.973/RS (Tema 1.194), firmou tese vinculante de que a confissão espontânea, prevista no art. 65, III, d, do Código Penal, é apta a abrandar a pena independentemente de ter sido utilizada na formação do convencimento, desde que não haja retratação ou, havendo, que a confissão tenha servido à apuração dos fatos.
+  > 7. A confissão qualificada, em que o agente admite os fatos e invoca excludente, está abrangida pela atenuante, a qual deve ser aplicada em menor proporção e sem preponderância no concurso com agravantes quando o fato confessado for tipificado com menor pena ou caracterizar excludentes.
+  > 8. A modulação da intensidade da atenuante na confissão qualificada concretiza a individualização da pena e respeita a proporcionalidade, ao permitir a valoração do efetivo grau de colaboração do acusado para a elucidação dos fatos.
+  > 9. O agravo regimental não se presta ao controle de constitucionalidade de tese fixada em recurso repetitivo; eventual contrariedade com precedentes do Supremo Tribunal Federal deve ser suscitada pelas vias próprias, notadamente por meio de recurso extraordinário.
+  > 10. Inexistem argumentos novos aptos a infirmar os fundamentos da decisão agravada, que permanece hígida.
+  > IV. Dispositivo
+  > 11. Resultado do Julgamento: Agravo regimental desprovido.
+  > (AgRg no REsp n. 2.286.749/MG, relator Ministro Messod Azulay Neto, Quinta Turma, julgado em 10/12/2026, DJEN de 15/12/2026.)

@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 2 de 116 (decisões 11 a 20)
+# Acervo de Jurisprudência — Cury Advogados — parte 2 de 120 (decisões 11 a 20)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1043 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1080 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,96 +8,62 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 11. AgRg no HC nº 1130319 / SP (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/12/2026.
-- Crime / Tema: Apropriação indébita · Violência doméstica
-- Resumo: A escusa absolutória do art. 181, II, do CP só é afastada (art. 183, I) quando o próprio crime patrimonial é cometido com violência ou grave ameaça; o contexto de outro crime violento ou de violência doméstica não amplia a exceção (vedada a analogia in malam partem). Agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1130319.pdf
-- Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL EM HABEAS CORPUS. CÁRCERE PRIVADO QUALIFICADO E APROPRIAÇÃO INDÉBITA MAJORADA. ESCUSA ABSOLUTÓRIA. ART. 181, II, DO CÓDIGO PENAL. HABEAS CORPUS SUBSTITUTIVO DE RECURSO PRÓPRIO. FLAGRANTE ILEGALIDADE. ART. 183, I E III, DO CÓDIGO PENAL. INTERPRETAÇÃO RESTRITIVA. VIOLÊNCIA OU GRAVE AMEAÇA NÃO EMPREGADA COMO MEIO DE EXECUÇÃO DO DELITO PATRIMONIAL. VIOLÊNCIA DOMÉSTICA. VÍTIMA MENOR DE 60 ANOS AO TEMPO DOS FATOS.
-  > 1. A utilização do habeas corpus como substitutivo de recurso próprio não impede a concessão da ordem quando constatada flagrante ilegalidade.
-  > 2. A exceção do art. 183, I, do Código Penal somente afasta a escusa absolutória, fora das hipóteses expressamente previstas, quando o próprio delito patrimonial é cometido mediante violência ou grave ameaça, não bastando sua prática no mesmo contexto de outro crime violento.
-  > 3. No caso, as instâncias ordinárias registraram que a apropriação indébita foi praticada paralelamente ao cárcere privado qualificado e em contexto de violência psicológica, sem assentar que a violência ou a grave ameaça tenha constituído meio de execução do delito patrimonial.
-  > 4. A proteção conferida à mulher em situação de violência doméstica e familiar não autoriza ampliar, em prejuízo do acusado, as hipóteses legais de afastamento da escusa absolutória.
-  > 5. Inaplicável o art. 183, III, do Código Penal, pois a vítima ainda não havia completado 60 anos ao tempo dos fatos.
-  > 6. Agravo regimental improvido.
-  > (AgRg no HC n. 1.130.319/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 10/12/2026, DJEN de 15/12/2026.)
+## 11. HC nº 1140363 / SP (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/12/2026.
+- Crime / Tema: Tráfico de drogas · Armas de fogo (Estatuto do Desarmamento) · Inviolabilidade de domicílio
+- Resumo: Denúncia anônima, revista pessoal negativa e mandado inexistente apontado por aplicativo não dão fundadas razões para entrar na casa; sem termo assinado, gravação ou oitiva da moradora, o consentimento não está provado (art. 5º, XI, da CF; Tema 280/STF). Provas ilícitas e réu absolvido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1140363.pdf
 
-## 12. AgRg no HC nº 1124847 / SP (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/12/2026.
-- Crime / Tema: Roubo · Extorsão · Execução penal
-- Resumo: Para crimes anteriores à Lei 14.843/2024, o exame criminológico exige fundamentação concreta (Súmula 439/STJ; SV 26); gravidade abstrata, pena longa, reincidência ou falta já reabilitada não bastam, e a exigência geral do novo art. 112, § 1º, da LEP não retroage. Agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1124847.pdf
-- Ementa oficial:
-  > AGRAVO REGIMENTAL EM HABEAS CORPUS. EXECUÇÃO PENAL. PROGRESSÃO DE REGIME. IMPOSIÇÃO DO EXAME CRIMINOLÓGICO. CRIMES PRATICADOS ANTES DA LEI N. 14.843/2024. NECESSIDADE DE FUNDAMENTAÇÃO IDÔNEA. GRAVIDADE ABSTRATA DOS DELITOS, REINCIDÊNCIA OU LONGA PENA A CUMPRIR. FUNDAMENTAÇÃO INIDÔNEA. PRECEDENTES. FALTA MÉDIA REABILITADA. NOVATIO LEGIS IN PEJUS. IMPOSSIBILIDADE DE APLICAÇÃO RETROATIVA.
-  > 1. Para os crimes praticados antes da vigência da Lei n. 14.843/2024, permanece aplicável o entendimento consolidado na Súmula n. 439 do Superior Tribunal de Justiça - STJ, segundo a qual se admite o exame criminológico pelas peculiaridades do caso, desde que em decisão motivada, e na Súmula Vinculante n. 26 do Supremo Tribunal Federal - STF, que assegura ao Juízo da execução a faculdade de determinar, de modo fundamentado, a realização de exame criminológico. A exigência do exame baseada exclusivamente na gravidade abstrata do delito ou no tempo de pena remanescente não constitui fundamento idôneo; é indispensável a indicação de elementos concretos da execução penal (AgRg no HC n. 1.016.107/GO, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 12/8/2026, DJEN de 17/8/2026).
-  > 2. A gravidade abstrata do delito, a longa pena a cumprir e a reincidência não são fundamentos idôneos para exigir exame criminológico, ausentes elementos concretos e contemporâneos da execução.
-  > 3. Não justifica a imposição do exame a referência à prática de falta média já reabilitada ou de faltas graves antigas já reabilitadas.
-  > 4. Em relação ao § 1º do art. 112 da Lei de Execução Penal, com redação dada pela Lei n. 14.843/2024, a Sexta Turma desta Corte decidiu que a exigência de realização do exame criminológico para qualquer progressão de regime constitui novatio legis in pejus, pois incrementa requisito, tornando mais difícil alcançar regimes prisionais menos gravosos à liberdade. A retroatividade dessa norma se mostra inconstitucional, diante do art. 5º, XL, da Constituição Federal, e ilegal, nos termos do art. 2º do Código Penal.
-  > 5. No caso, o Tribunal não indicou elementos idôneos da execução para impor a realização do exame criminológico, mas a gravidade em abstrato do delito, o saldo de pena a cumprir e a prática de falta média reabilitada em 31/1/2024, fundamentos que não encontram aporte na jurisprudência.
-  > 6. Agravo regimental improvido.
-  > (AgRg no HC n. 1.124.847/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 10/12/2026, DJEN de 15/12/2026.)
+## 12. HC nº 1074320 / SP (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/12/2026.
+- Crime / Tema: Furto · Roubo · Execução penal
+- Resumo: Na progressão, a fração do reincidente só incide se a reincidência for em crime da mesma natureza do que está em execução; sem correspondência, usa-se a do primário (art. 112 da LEP; Temas 1.084 e 1.354/STJ). Ordem de ofício para novo cálculo, com 16% no furto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1074320.pdf
 
-## 13. HC nº 1151394 / RJ (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 15/12/2026.
-- Crime / Tema: Roubo · Reconhecimento de pessoa
-- Resumo: O reconhecimento feito só com os dois suspeitos (show-up) é vício que pode contaminar a memória da vítima (art. 226 do CPP; Tema 1.258/STJ); sem prova independente, impõe-se a absolvição, e condenar com vítima não ouvida em juízo viola o art. 155 do CPP. Sentença absolutória restabelecida, com extensão ao corréu.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1151394.pdf
+## 13. RHC nº 250999 / RS (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/12/2026.
+- Crime / Tema: Crimes contra a Administração Pública · Acesso da defesa às provas · Nulidade processual
+- Resumo: Se a defesa não sabe quais provas restaram após o extravio de mídias da investigação, não se declara preclusa a resposta à acusação (art. 396-A do CPP): ela precisa conhecer o acervo para definir provas e testemunhas. RHC provido em parte: prazo reaberto e atos atingidos renovados; recebimento da denúncia mantido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-250999.pdf
 
-## 14. HC nº 1114777 / MS (STJ)
-- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/12/2026.
-- Crime / Tema: Tráfico de drogas · Porte de drogas para consumo pessoal
-- Resumo: Quantidade ínfima (3 g de maconha e 3,9 g de cocaína), sem atos de mercancia e com réu usuário, não sustenta o tráfico; exigir da defesa a prova do consumo inverte o ônus da prova. Desclassificação para o art. 28 da Lei 11.343/2006.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1114777.pdf
+## 14. HC nº 1101131 / SP (STJ)
+- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 16/12/2026.
+- Crime / Tema: Estelionato · Nulidade processual
+- Resumo: É nula a sentença que condena sem descrever o fato, individualizar a conduta de cada réu nem enfrentar a tese de ausência de dolo (arts. 93, IX, da CF, 315, § 2º, 381 e 564, V, do CPP); o acórdão da apelação não supre o vício. Sentença e acórdão anulados, com extensão aos corréus; nova sentença será proferida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1101131.pdf
 
-## 15. HC nº 1142848 / AL (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 15/12/2026.
-- Crime / Tema: Tráfico de drogas · Ato infracional (ECA)
-- Resumo: Sem laudo definitivo, o auto de constatação feito por "peritos ad hoc" nomeados na delegacia, sem qualificação técnica comprovada (art. 159, § 1º, do CPP) e sem descrição de procedimento técnico, não prova a materialidade do tráfico, e outras provas não suprem o exame. Ordem concedida de ofício para absolver adolescentes do ato infracional análogo ao art. 33 da Lei 11.343/2006 (art. 386, II, do CPP).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1142848.pdf
+## 15. RCD no HC nº 1142135 / MS (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 16/12/2026.
+- Crime / Tema: Estupro de vulnerável · Nulidade processual · Cabimento do HC
+- Resumo: É nulo o julgamento virtual da apelação sem intimação pessoal da Defensoria (art. 370, § 4º, do CPP; art. 128, I, da LC 80/1994); procuração a advogado particular só para vista e estudo dos autos não a afasta da causa. Ordem concedida: julgamento e trânsito em julgado anulados, alvará de soltura e apelação a ser rejulgada.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1142135.pdf
 
-## 16. REsp nº 2217232 / SP (STJ)
-- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 15/12/2026.
-- Crime / Tema: Cannabis medicinal
-- Resumo: Laudo e receita médicos, autorização da Anvisa para importar canabidiol e curso de extração bastam para demonstrar a finalidade medicinal do cultivo de Cannabis; não se exigem os requisitos do Tema 106/STJ. Salvo-conduto restabelecido, vedadas a comercialização, a doação e a transferência a terceiros.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2217232.pdf
+## 16. RHC nº 243169 / PB (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/12/2026.
+- Crime / Tema: Estelionato · Crimes de falso · Atuação do Ministério Público
+- Resumo: Falha cartorária ou contradição nas manifestações do MP não autorizam o juiz a recusar o arquivamento do inquérito e mandar cumprir diligências; havendo patente ilegalidade ou teratologia, cabe remeter o caso à revisão do próprio MP (art. 28 do CPP; ADIs 6.298, 6.299, 6.300 e 6.305/STF). RHC provido em parte: decisão cassada, sem trancamento por excesso de prazo.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-243169.pdf
 
-## 17. AREsp nº 2965770 / PE (STJ)
-- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 14/12/2026.
-- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
-- Resumo: A pronúncia não pode se apoiar só em elementos do inquérito não confirmados em juízo e em testemunhos de "ouvir dizer" sem corroboração da fonte (arts. 155 e 413 do CPP; Tema 1.260/STJ), nem resolver a dúvida pelo in dubio pro societate. Réu despronunciado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2965770.pdf
+## 17. RHC nº 249488 / MG (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/12/2026.
+- Crime / Tema: Corrupção passiva · Crimes contra a Administração Pública · ANPP
+- Resumo: A remessa da recusa do ANPP ao órgão superior do MP (art. 28-A, § 14, do CPP) só pode ser negada quando for evidente a falta de requisito objetivo; motivação apresentada depois de recebida a denúncia não supre a recusa genérica. Recurso provido para a revisão ministerial, suspensas a ação penal e a eficácia da sentença condenatória.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-249488.pdf
 
-## 18. AREsp nº 2889508 / PB (STJ)
-- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 14/12/2026.
-- Crime / Tema: Homicídio · Tribunal do Júri · Assistente de acusação · Dosimetria
-- Resumo: No recurso da acusação, inclusive do assistente, o tribunal não pode reconhecer contra o réu o que não foi pedido (Súmula 713/STF e, por analogia, 160/STF). De ofício, afastadas as balizas do homicídio qualificado aplicadas sem pedido; pena reduzida de 10 para 5 anos, regime semiaberto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2889508.pdf
+## 18. AgRg no HC nº 1109463 / BA (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/12/2026.
+- Crime / Tema: Roubo · Crimes contra a dignidade sexual · Ameaça · Execução penal
+- Resumo: A reincidência é condição pessoal e alcança toda a execução, mas a fração do reincidente (art. 112 da LEP) só incide na condenação por crime da mesma categoria daquela em que a reincidência se configurou; nas demais vale a do primário, por analogia in bonam partem (Temas 1.084 e 1.354/STJ). Ordem de ofício para novo cálculo da progressão.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1109463.pdf
 
-## 19. AgRg no HC nº 1137259 / RJ (STJ)
-- Decisão colegiada. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 14/12/2026.
-- Crime / Tema: Roubo · Execução penal
-- Resumo: A vedação de saídas temporárias trazida pela Lei 14.843/2024 (art. 122, § 2º, da LEP) é novatio legis in pejus e não retroage; gravidade abstrata, pena longa e "prematuridade" no semiaberto não justificam negar a visita periódica ao lar (art. 123 da LEP). Agravo do MPF desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1137259.pdf
-- Ementa oficial:
-  > DIREITO PENAL E EXECUÇÃO PENAL. AGRAVO REGIMENTAL EM HABEAS CORPUS. SAÍDAS TEMPORÁRIAS. LEI N. 14.843/2024. NOVATIO LEGIS IN PEJUS. IRRETROATIVIDADE. FUNDAMENTAÇÃO IDÔNEA PARA INDEFERIMENTO. BENEFÍCIO RESTABELECIDO. AGRAVO REGIMENTAL DESPROVIDO.
-  > I. Caso em exame
-  > 1. Agravo regimental interposto pelo Ministério Público Federal contra decisão que, em habeas corpus, restabeleceu o benefício de saídas temporárias ao apenado.
-  > 2. O Juízo da execução deferiu visita periódica ao lar com base no art. 123 da LEP, registrando cumprimento de pena em regime semiaberto, lapso superior a 12 anos de execução de reprimenda total de 33 anos, inexistência de faltas disciplinares recentes, remição de dias e manutenção de vínculos familiares.
-  > 3. O Tribunal de origem deu provimento a agravo em execução ministerial e cassou a benesse, apontando longa pena remanescente, prematuridade no regime semiaberto e gravidade dos delitos; decisão concessiva de habeas corpus restabeleceu o benefício; o Ministério Público Federal agravou.
-  > II. Questão em discussão
-  > 4. As questões em discussão consistem em saber: i) se as alterações introduzidas pela Lei n. 14.843/2024 ao regime de saídas temporárias, por configurarem novatio legis in pejus, podem ser aplicadas retroativamente a fatos anteriores à sua vigência; ii) se a gravidade abstrata dos delitos, a longa pena a cumprir e a prematuridade da concessão, sem apoio em elementos concretos da execução, constituem fundamentação idônea para indeferir a visita periódica ao lar; e (ii) se, na apreciação do benefício, deve prevalecer a análise dos requisitos do art. 123 da LEP à luz dos objetivos da pena.
-  > III. Razões de decidir
-  > 5. A Lei n. 14.843/2024, ao vedar saídas temporárias a condenados por crime hediondo ou com violência ou grave ameaça contra pessoa (art. 122, § 2º, da LEP), introduz novatio legis in pejus e, por sua natureza penal, não pode retroagir para alcançar crimes praticados antes de sua vigência (CP, art. 2º, parágrafo único).
-  > 6. Benefícios da execução penal devem observar legalidade estrita e os objetivos da pena, impondo-se a análise de requisitos objetivos e subjetivos previstos no art. 123 da LEP, com base em elementos concretos da execução e no comportamento carcerário.
-  > 7. A gravidade em abstrato dos delitos, o longo tempo de pena remanescente e a alegada prematuridade no regime semiaberto não constituem fundamentos idôneos para indeferir a visita periódica ao lar, ausentes elementos concretos que indiquem incompatibilidade com os objetivos da pena.
-  > 8. No caso, o registro de inexistência de faltas disciplinares, o cumprimento contínuo da pena em regime intermediário sem intercorrências e a existência de vínculos familiares corroboram a compatibilidade do benefício com a finalidade de reinserção social.
-  > IV. Dispositivo
-  > 9. Agravo regimental desprovido.
-  > (AgRg no HC n. 1.137.259/RJ, relatora Ministra Nilsoni de Freitas (Desembargadora Convocada do TJDFT), Sexta Turma, julgado em 10/12/2026, DJEN de 14/12/2026.)
+## 19. HC nº 1096688 / RS (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 16/12/2026.
+- Crime / Tema: Receptação · Execução penal · Extinção da punibilidade
+- Resumo: Condenação por crime impeditivo na mesma execução não impede o indulto dos crimes não impeditivos, desde que cumpridos dois terços da pena do impeditivo (art. 7º, parágrafo único, do Decreto 12.338/2024); a soma das penas não "contamina" toda a execução. Ordem de ofício restabeleceu o indulto das condenações por receptação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1096688.pdf
 
-## 20. AREsp nº 2972361 / SP (STJ)
-- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 14/12/2026.
-- Crime / Tema: Roubo · Dosimetria
-- Resumo: Réu primário, com pena-base no mínimo e pena inferior a 8 anos, só recebe regime mais gravoso com gravidade concreta (art. 33, § 3º, do CP; Súmulas 440/STJ e 719/STF); liberdade provisória em outros autos e presença de crianças, não valorada na dosimetria, não bastam. De ofício, afastada a cumulação das majorantes do roubo sem fundamentação concreta. Regime semiaberto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2972361.pdf
+## 20. AgRg no HC nº 1121693 / MG (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 16/12/2026.
+- Crime / Tema: Homicídio no trânsito · Prescrição · Execução penal · Extinção da punibilidade
+- Resumo: Ainda que a entrega da CNH em juízo tenha interrompido a prescrição da pretensão executória (art. 117, V, do CP), o prazo volta a correr e se consuma em 4 anos se as penas restritivas de direitos não começam a ser cumpridas (arts. 109, V e parágrafo único, e 110 do CP). Ordem concedida para extinguir a punibilidade.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1121693.pdf

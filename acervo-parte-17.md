@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 17 de 116 (decisões 161 a 170)
+# Acervo de Jurisprudência — Cury Advogados — parte 17 de 120 (decisões 161 a 170)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1043 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1080 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,138 +8,112 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 161. HC nº 280.082 / SP (STF)
-- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 26/11/2026.
-- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
-- Resumo: Quantidade de droga, local conhecido de tráfico, confissão de mercancia e recebimento da droga de terceiro não bastam para afastar o tráfico privilegiado; ordem parcialmente concedida para aplicar a fração de 2/3 e reexaminar substituição da pena e regime.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-280082.pdf
-
-## 162. Rcl nº 101.907 / MS (STF)
-- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 26/11/2026.
-- Crime / Tema: Ameaça
-- Resumo: Ameaça (art. 147 do CP) exige promessa séria e objetivamente idônea de mal injusto e grave; fala exaltada em entrevista de rádio, em meio a disputa política, é materialmente atípica; reclamação não prospera, mas HC concedido de ofício para absolver (art. 386, III, do CPP).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-101907.pdf
-
-## 163. Rcl nº 102.661 / SP (STF)
-- Decisão monocrática. Relator: Min. Dias Toffoli. Segunda Turma. Publicado em 26/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: Exame criminológico para a progressão exige elementos concretos (SV 26); fundamentação genérica o torna insubsistente: decisão cassada para o juízo da execução decidir de novo, sem exame da retroatividade da Lei 14.843/2024.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-102661.pdf
-
-## 164. HC nº 279.853 / PR (STF)
-- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 26/11/2026.
-- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
-- Resumo: Dedicação a atividade criminosa não se presume: pouca droga (0,5 g de maconha e 1 comprimido de ecstasy) e conversas com usuários não bastam para negar o tráfico privilegiado (art. 33, § 4º); ordem de ofício para nova dosimetria, mantida a condenação.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-279853.pdf
-
-## 165. RHC nº 248213 / BA (STJ)
-- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 25/11/2026.
-- **Resultado desfavorável à defesa:** Recurso desprovido (vale pela tese)
-- Crime / Tema: Lavagem de dinheiro · ANPP
-- Resumo: ANPP: contam-se as causas de aumento e de diminuição (art. 28-A, § 1º, do CPP), e a majorante da lavagem, por si só, afasta o requisito objetivo; acordo com corréus no curso da ação exige do MP manifestação individualizada ao réu excluído, mas não anula o processo desde a denúncia; recurso desprovido, com recomendação ao MP.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-248213.pdf
+## 161. RE nº 1.624.719 / SP (STF)
+- Decisão colegiada. Relator: Min. André Mendonça; redator do acórdão: Min. Luiz Fux. Segunda Turma. Publicado em 02/12/2026.
+- Crime / Tema: Roubo · Execução penal
+- Resumo: A hediondez do crime, para excluir benefício executório como a comutação, é aferida pela lei vigente na data do fato (art. 5º, XL, da CF); TJSP deve reexaminar o pedido de comutação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1624719.pdf
 - Ementa oficial:
-  > RECURSO EM HABEAS CORPUS. LAVAGEM DE CAPITAIS. ACORDOS DE NÃO PERSECUÇÃO PENAL CELEBRADOS COM CORRÉUS NO CURSO DA AÇÃO PENAL. AUSÊNCIA DE MANIFESTAÇÃO MINISTERIAL QUANTO AO RECORRENTE. SUSPENSÃO DO PROCESSO E REMESSA DOS AUTOS AO ÓRGÃO ACUSATÓRIO. PRETENSÃO DE ANULAÇÃO DO FEITO DESDE A DENÚNCIA. REQUISITO OBJETIVO NÃO PREENCHIDO AO TEMPO DO RECEBIMENTO. FALTA DE INTERESSE DE AGIR NÃO CONFIGURADA. ADITAMENTO TÁCITO DA PEÇA ACUSATÓRIA. NÃO CONFIGURAÇÃO. PERDA DO OBJETO NÃO VERIFICADA. RECURSO EM HABEAS CORPUS NÃO PROVIDO. RECOMENDAÇÃO AO MINISTÉRIO PÙBLICO.
-  > 1. O acordo de não persecução penal constitui dever-poder do Ministério Público, ao qual incumbe, antes do oferecimento da denúncia, justificar, de forma concreta e idônea, o não cabimento do instituto, sob pena de ausência de interesse de agir para o exercício da ação penal. Uma vez constatado o vício, a consequência anulatória, contudo, pressupõe que o ajuste fosse objetivamente cabível quando a peça acusatória foi recebida.
-  > 2. Para a aferição do requisito quantitativo do art. 28-A do CPP, consideram-se as causas de aumento e de diminuição (art. 28-A, § 1º, do CPP), na fração mais favorável legalmente prevista.
-  > 3. Na espécie, imputada ao réu a lavagem de capitais com a majorante do art. 1º, § 4º, da Lei n. 9.613/1998, a qual está respaldada em elementos concretos descritos na denúncia, a pena mínima resultante passa a ser de 4 anos, patamar que, por si só, afastava o requisito objetivo do ANPP.
-  > 4. A exordial foi recebida em 9/12/2024, e os acordos com cinco corréus foram celebrados posteriormente, no curso da ação penal. O tratamento desigual surgiu nesse momento, e a solução adotada pelo Tribunal de origem, de suspender o processo em relação ao recorrente e remeter os autos ao Ministério Público para proposta ou recusa motivada, com a revisão do art. 28-A, § 14, do CPP, harmoniza-se com a tese 4 do Tema Repetitivo n. 1.098 do STJ.
-  > 5. A hipótese distingue-se daquela examinada no HC n. 1.024.858/AP (Rel. Ministro Sebastião Reis Júnior, 6ª T., DJEN 13/5/2026), em que o ajuste era cabível desde a apresentação da denúncia, mas foi ignorado. Ausente vício no recebimento, não se mostra necessária a invalidação do feito desde o início, sobretudo porque não houve atos de instrução e o processo está suspenso em relação ao postulante.
-  > 6. O registro, no termo da tratativa firmada com corréus, de pena mínima inferior a 4 anos não altera os termos da denúncia dirigida ao recorrente, mas exige do Ministério Público manifestação individualizada sobre o tratamento desigual, como determinou o Tribunal de origem.
-  > 7. O acordo de não persecução penal tem natureza personalíssima e não implica aditamento tácito da acusação formulada contra os demais corréus. Ademais, o pedido de afastamento da causa de aumento ou da continuidade delitiva, quando a reiteração está concretamente descrita na denúncia, não é viável em habeas corpus.
-  > 8. O convite formulado pelo Ministério Público estadual para que o réu manifestasse interesse no acordo, depois da prolação do acórdão impugnado, não configura perda superveniente do objeto, porque não alcança a pretensão de nulidade deduzida no recurso.
-  > 9. Recurso em habeas corpus não provido. Recomendação ao Ministério Público estadual para a apresentação, em prazo razoável, de proposta com condições concretas ou de recusa motivada e individualizada.
-  > (RHC n. 248.213/BA, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 17/11/2026, DJEN de 25/11/2026.)
+  > RECURSO EXTRAORDINÁRIO. EXECUÇÃO PENAL. CRIME DE ROUBO MAJORADO. PLEITO DE COMUTAÇÃO DE PENA. DECRETO PRESIDENCIAL Nº 11.846/2023. SUPERVENIÊNCIA DO CARÁTER HEDIONDO DO CRIME. IRRETROATIVIDADE DA LEI PENAL MAIS GRAVOSA. RECURSO PROVIDO.
+  > I. CASO EM EXAME
+  > 1. Recurso extraordinário manejado, com arrimo na alínea a do permissivo constitucional, contra acórdão que deu provimento a agravo em execução penal interposto pelo Ministério Público do Estado de São Paulo, assentando que “a hediondez do crime, para efeito de análise da concessão de indulto ou comutação, deve ser aferida no momento da edição da norma que institui o benefício e não na data da prática do delito.”
+  > II. QUESTÃO EM DISCUSSÃO
+  > 2. A questão em discussão consiste em saber se a aferição do caráter hediondo do crime deve ser realizada com base na data da edição do decreto presidencial ou na legislação vigente na data do crime.
+  > III. RAZÕES DE DECIDIR
+  > 3. No julgamento do HC 267.297-AgR, a Segunda Turma deste Supremo Tribunal Federal sufragou entendimento no sentido de que “a vedação à comutação de pena, prevista em decreto presidencial, não pode alcançar delitos que não eram classificados como hediondos à época de sua prática, sob pena de retroatividade in malam partem”, definindo, ainda, que “a hediondez do crime, para fins de exclusão de benefícios executórios, deve ser aferida conforme a legislação vigente no momento do fato”.
+  > 4. In casu, o acórdão recorrido, quanto ao momento de aferição do caráter hediondo do crime, assentou que “a hediondez do crime, para efeito de análise da concessão de indulto ou comutação, deve ser aferida no momento da edição da norma que institui o benefício e não na data da prática do delito.”
+  > 5. A leitura dos fundamentos da decisão ora impugnada revela que o Tribunal de origem divergiu da orientação recentemente firmada sobre a matéria.
+  > IV. DISPOSITIVO
+  > 6. Recurso provido.
+  > (STF, RE n. 1.624.719/SP, relator Ministro André Mendonça, redator do acórdão Ministro Luiz Fux, Segunda Turma, julgado em 3/11/2026, DJe de 2/12/2026.)
 
-## 166. AgRg no AREsp nº 3343774 / RJ (STJ)
-- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 25/11/2026.
-- Crime / Tema: Estupro de vulnerável · Continuidade delitiva
-- Resumo: Estupro de vulnerável em contexto familiar: a pluralidade de vítimas não afasta a continuidade delitiva (art. 71 do CP); agravo desprovido (Súmula 182), mas HC de ofício afasta o concurso material e reduz a pena.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3343774.pdf
+## 162. AgR no ARE nº 1.623.946 / MG (STF)
+- Decisão colegiada. Relator: Min. Luiz Fux. Segunda Turma. Publicado em 02/12/2026.
+- Crime / Tema: ANPP
+- Resumo: Mantido o acórdão que, após reclassificar a conduta na apelação, mandou os autos ao MP para avaliar o ANPP (art. 28-A do CPP); matéria infraconstitucional e art. 227, § 4º, da CF não prequestionado; agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1623946.pdf
 - Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL. AGRAVO EM RECURSO ESPECIAL. IMPUGNAÇÃO ESPECÍFICA. SÚMULA 182/STJ. HABEAS CORPUS DE OFÍCIO. CONTINUIDADE DELITIVA EM CONTEXTO INTRAFAMILIAR COM VÍTIMAS DIVERSAS. AFASTAMENTO DO CONCURSO MATERIAL. PENA REDIMENSIONADA. AGRAVO IMPROVIDO. ORDEM DE HABEAS CORPUS CONCEDIDO DE OFÍCIO.
-  > I. Caso em exame
-  > 1. O recurso. Agravo regimental interposto contra decisão monocrática que não conheceu do agravo em recurso especial, por incidência da Súmula 182/STJ.
-  > 2. Fato relevante. Em apelação, o Tribunal de origem reconheceu continuidade delitiva apenas relativamente a cada vítima e, ao final, aplicou concurso material entre séries delitivas de estupro de vulnerável praticadas em ambiente familiar contra vítimas distintas, com somatório das penas.
-  > II. Questão em discussão
-  > 3. Há duas questões em discussão: (i) saber se a ausência de impugnação específica de todos os fundamentos da decisão que inadmitiu o recurso especial impede o conhecimento do agravo do art. 1.042 do CPC, com incidência da Súmula 182/STJ; e (ii) saber se, em delitos sexuais praticados em ambiente familiar, a pluralidade de vítimas afasta o reconhecimento da continuidade delitiva;
-  > III. Razões de decidir
-  > 4. A ausência de impugnação específica de todos os fundamentos da decisão agravada, notadamente a incidência da Súmula 83/STJ e a não comprovação do dissídio, atrai a aplicação da Súmula 182/STJ e impede o conhecimento do agravo em recurso especial (CPC/2015, art. 932; CPC/1973, art. 544, § 4º, I).
-  > 5. Constatada ilegalidade flagrante, decorrente da adoção indevida do concurso material, cabe concessão de habeas corpus de ofício para correção, nos termos do art. 654, § 2º, do CPP.
-  > 6. A pluralidade de vítimas, por si só, não afasta o crime continuado quando presentes os requisitos objetivos e subjetivos do art. 71 do Código Penal em contexto doméstico-familiar comum, com condutas praticas em condições similares de tempo, lugar e modo de execução e unidade de desígnios.
-  > 7. Ausente demonstração de quebra da unidade de desígnios, impõe-se afastar o concurso material e reconhecer a continuidade delitiva entre as séries praticadas contra vítimas distintas.
-  > IV. Dispositivo
-  > 8. Resultado do Julgamento: Agravo regimental improvido; habeas corpus concedido de ofício para reconhecer a continuidade delitiva entre vítimas diversas.
-  > (AgRg no AREsp n. 3.343.774/RJ, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 17/11/2026, DJEN de 25/11/2026.)
+  > AGRAVO INTERNO NO RECURSO EXTRAORDINÁRIO COM AGRAVO. PENAL E PROCESSUAL PENAL. ALEGAÇÃO DE VIOLAÇÃO AO ARTIGO 227, §4º, DA CONSTITUIÇÃO FEDERAL. AUSÊNCIA DE PREQUESTIONAMENTO DA NORMA CONSTITUCIONAL TIDA POR VIOLADA. INCIDÊNCIA DA SÚMULA 282 DO SUPREMO TRIBUNAL FEDERAL. ANÁLISE DO ART. 28-A DO CPP, CÓDIGO PENAL E ESTATUTO DA CRIANÇA E DO ADOLESCENTE. MATÉRIA INFRACONSTITUCIONAL. APELAÇÃO. RECLASSIFICAÇÃO DA CONDUTA ACÓRDÃO RECORRIDO QUE DETERMINA REMESSA DOS AUTOS AO MINISTÉRIO PÚBLICO. ACORDO DE NÃO PERSECUÇÃO PENAL. NÃO IMPOSIÇÃO DO ACORDO PELO PODER JUDICIÁRIO. CONSONÂNCIA COM A JURISPRUDÊNCIA DO SUPREMO TRIBUNAL FEDERAL. AGRAVO INTERNO DESPROVIDO.
+  > I. CASO EM EXAME
+  > 1. Agravo interno interposto em face de decisão que negou provimento ao agravo em recurso extraordinário, assentando a ausência de prequestionamento do dispositivo constitucional tido por violado; a índole infraconstitucional da controvérsia pertinente à análise do art. 28-A, do Código de Processo Penal, e do Estatuto da Criança e do Adolescente; e a consonância do acórdão recorrido com a jurisprudência desta Corte na matéria referente ao oferecimento de acordo de não persecução penal - ANPP - pelo Ministério Público.
+  > II. QUESTÃO EM DISCUSSÃO
+  > 2. Há três questões em discussão: (i) saber se é admissível o recurso extraordinário em que o dispositivo constitucional apontado como violado não foi debatido pelas instâncias de origem; (ii), saber se as alegações relacionadas ao oferecimento de acordo de não persecução penal, fundadas no art. 28-A, do Código de Processo Penal, e no Estatuto da Criança e do Adolescente, revelam ofensa direta à Constituição Federal; e (iii), saber se o entendimento adotado pela Corte de origem, acerca da não imposição ao Ministério Público o oferecimento de acordo de não persecução penal, está de acordo com a jurisprudência desta Corte na matéria.
+  > III. RAZÕES DE DECIDIR
+  > 3. O art.227, §4º, da Constituição Federal, tido por violado, não foi debatido no acórdão recorrido. Além disso, os embargos de declaração opostos não sanaram tal omissão, faltando, ao caso, o necessário prequestionamento da matéria constitucional, o que inviabiliza a pretensão de exame do recurso extraordinário. Incide, portanto, o óbice da Súmula 282 do Supremo Tribunal Federal: “É inadmissível o recurso extraordinário, quando não ventilada, na decisão recorrida, a questão federal suscitada”.
+  > 4. Para divergir do entendimento adotado pela Corte de origem a respeito do cabimento, em tese, do acordo de não persecução penal, seria necessária a análise da legislação infraconstitucional aplicável à espécie (Código de Processo Penal, Código Penal e Lei nº 8.069/90), o que se mostra inviável em sede de recurso extraordinário.
+  > 5. O entendimento adotado pelo acórdão recorrido se mostra em consonância com a jurisprudência desta Corte quanto à matéria, no sentido de que no sentido de que “não cabe ao Poder Judiciário impor ao Ministério Público obrigação de ofertar acordo em âmbito penal” (HC 194.677, Rel. Min. Gilmar Mendes, Segunda Turma, DJe de 13/09/2021).
+  > IV. DISPOSITIVO
+  > 6. Agravo interno desprovido.
+  > (STF, AgR no ARE n. 1.623.946/MG, relator Ministro Luiz Fux, Segunda Turma, julgado em 30/11/2026, DJe de 2/12/2026.)
 
-## 167. REsp nº 2278382 / MG (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 25/11/2026.
-- Crime / Tema: Homicídio qualificado · Confissão espontânea · Tribunal do Júri · Dosimetria
-- Resumo: No Júri, a confissão qualificada levada ao plenário (legítima defesa putativa) gera a atenuante do art. 65, III, d, do CP; o menor peso do Tema 1.194/STJ só vale para fatos posteriores a ele; recurso do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2278382.pdf
-- Ementa oficial:
-  > PENAL E PROCESSUAL PENAL. RECURSO ESPECIAL. HOMICÍDIO QUALIFICADO. TRIBUNAL DO JÚRI. NEGATIVA DE PRESTAÇÃO JURISDICIONAL. NÃO OCORRÊNCIA. ATENUANTE DA CONFISSÃO ESPONTÂNEA. CONFISSÃO QUALIFICADA. TESE DE LEGÍTIMA DEFESA PUTATIVA DEBATIDA EM PLENÁRIO. ART. 492, I, B, DO CPP. RECONHECIMENTO CABÍVEL. TEMA 1.194/STJ. MODULAÇÃO DE EFEITOS. IMPOSSIBILIDADE DE INCIDÊNCIA RETROATIVA EM PREJUÍZO DO RÉU.
-  > 1. Não há violação dos arts. 315, § 2º, IV e VI, e 619 do CPP quando o Tribunal de origem enfrenta de forma expressa e fundamentada as teses suscitadas pela parte, ainda que em sentido contrário à pretensão deduzida.
-  > 2. No procedimento do Tribunal do Júri, o reconhecimento da atenuante da confissão espontânea pressupõe que a confissão ou a tese defensiva dela decorrente tenha sido submetida ao Conselho de Sentença, nos termos do art. 492, I, b, do CPP.
-  > 3. A sustentação, em plenário, da tese de legítima defesa putativa caracteriza hipótese de confissão qualificada, por envolver a admissão da conduta acompanhada da alegação de circunstância destinada a afastar a ilicitude do fato.
-  > 4. Registrado pelas instâncias ordinárias que o acusado apresentou versão confessória perante os jurados e constando da ata da sessão de julgamento que a defesa sustentou, em plenário, a tese de legítima defesa putativa, mostra-se legítimo o reconhecimento da atenuante prevista no art. 65, III, d, do Código Penal, por se tratar de confissão qualificada efetivamente submetida ao Conselho de Sentença, em conformidade com a jurisprudência do Superior Tribunal de Justiça.
-  > 5. A orientação firmada no Tema 1.194/STJ, segundo a qual a confissão qualificada deve ensejar atenuação em menor proporção, foi acompanhada de modulação de efeitos, não sendo possível sua incidência retroativa para agravar a situação do réu.
-  > 6. Recurso especial improvido.
-  > (REsp n. 2.278.382/MG, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 19/11/2026, DJEN de 25/11/2026.)
+## 163. RHC nº 280.590 / PE (STF)
+- Decisão monocrática. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 02/12/2026.
+- Crime / Tema: Crimes militares · Estelionato · Crimes de falso · ANPP
+- Resumo: O ANPP (art. 28-A do CPP) é aplicável na Justiça Militar da União, contra a Súmula 18 do STM; concedida em parte a ordem, em favor da investigada civil, para o MPM verificar os requisitos no caso concreto e se manifestar motivadamente sobre o acordo.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-280590.pdf
 
-## 168. AgRg no HC nº 894767 / SP (STJ)
-- Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 25/11/2026.
-- Crime / Tema: Tráfico de drogas · Fundada suspeita
-- Resumo: Ser conhecido nos meios policiais e estar em ponto de tráfico não configura fundada suspeita para a busca pessoal por guarda municipal; provas ilícitas, absolvição mantida (agravo do MPF desprovido).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-894767.pdf
-- Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL. GUARDA MUNICIPAL. BUSCA PESSOAL. AUSÊNCIA DE FUNDADA SUSPEITA. PROVAS ILÍCITAS. ABSOLVIÇÃO MANTIDA. AGRAVO DESPROVIDO.
-  > I. Caso em exame
-  > 1. O recurso. Agravo regimental interposto pelo Ministério Público Federal contra decisão que concedeu a ordem, de ofício, para reconhecer a nulidade das provas obtidas durante prisão em flagrante realizada por guardas municipais, bem como das delas derivadas, e absolver o acusado do crime previsto no art. 33 da Lei n. 11.343/2006.
-  > 2. Fato relevante. Em patrulhamento de rotina em via pública reputada como ponto de tráfico, agentes da guarda municipal abordaram o paciente em razão de ser conhecido nos meios policiais, sem elementos objetivos imediatamente verificáveis de flagrante delito, realizando busca pessoal.
-  > 3. As decisões anteriores. Instâncias ordinárias afastaram a nulidade arguida; decisão agravada reconheceu a ilicitude da diligência e das provas dela derivadas e absolveu o acusado. O agravante requer a reforma para restabelecer o acórdão impugnado no habeas corpus.
-  > II. Questão em discussão
-  > 4. A questão em discussão consiste em saber se a busca pessoal realizada por guardas municipais, fundada apenas na reputação do abordado nos meios policiais configura fundada suspeita apta a legitimar a diligência (CPP, art. 244).
-  > III. Razões de decidir
-  > 5. A atuação das guardas municipais em ações de segurança urbana, inclusive policiamento ostensivo, é constitucional (STF, RE 608.588, Tema 656), mas não dispensa a observância das garantias processuais e dos requisitos legais exigidos para medidas invasivas.
-  > 6. A busca pessoal exige fundada suspeita concreta e objetivamente demonstrável, não se legitimando pela mera condição de o abordado ser conhecido nos meios policiais ou pela sua presença em local apontado como ponto de tráfico (CPP, art. 244).
-  > 7. Ausentes elementos objetivos imediatamente verificáveis de flagrante delito, a diligência de busca pessoal é ilícita, o que contamina as provas obtidas e as delas derivadas, impondo sua exclusão (CPP, art. 157, caput e § 1º).
-  > 8. Inexistentes provas válidas remanescentes, mantém-se a absolvição por insuficiência probatória (CPP, art. 386, II).
-  > IV. Dispositivo e tese
-  > 9. Resultado do Julgamento: Agravo regimental desprovido.
-  > Tese de julgamento:
-  > 1. A guarda municipal pode atuar em segurança urbana, inclusive com policiamento ostensivo, devendo observar os requisitos legais para medidas invasivas.
-  > 2. A reputação de o abordado ser conhecido nos meios policiais e a sua presença em local apontado como ponto de tráfico não configuram, por si, fundada suspeita apta a autorizar busca pessoal.
-  > 3. São ilícitas as provas obtidas mediante busca pessoal sem fundada suspeita, bem como as delas derivadas, devendo ser excluídas do processo.
-  > 4. Na ausência de provas válidas, impõe-se a absolvição por insuficiência probatória.
-  > (AgRg no HC n. 894.767/SP, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 19/11/2026, DJEN de 25/11/2026.)
+## 164. RHC nº 280.525 / MS (STF)
+- Decisão monocrática. Relator: Min. Luiz Fux. Segunda Turma. Publicado em 02/12/2026.
+- Crime / Tema: Roubo · Execução penal
+- Resumo: Hediondez superveniente do roubo com arma de fogo não impede a comutação do Decreto 12.790/2025: a hediondez se afere pela lei da data do fato; RHC provido para nova análise do pedido pelo tribunal de origem.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-280525.pdf
 
-## 169. AgRg no HC nº 878635 / BA (STJ)
-- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 25/11/2026.
-- Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio · Busca e apreensão
-- Resumo: O mandado de prisão autoriza entrar na casa para prender, mas não para vasculhá-la (fishing expedition): sem indício concreto de drogas no interior, a busca domiciliar e as provas são nulas; agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-878635.pdf
-- Ementa oficial:
-  > AGRAVO REGIMENTAL NO HABEAS CORPUS. TRÁFICO DE DROGAS. FLAGRANTE. DOMICÍLIO COMO EXPRESSÃO DO DIREITO À INTIMIDADE. ASILO INVIOLÁVEL. EXCEÇÕES CONSTITUCIONAIS. INTERPRETAÇÃO RESTRITIVA. AUSÊNCIA DE FUNDADAS RAZÕES. CUMPRIMENTO DE MANDADO DE PRISÃO. FISHING EXPEDITION. NULIDADE DAS PROVAS OBTIDAS. TEORIA DOS FRUTOS DA ÁRVORE ENVENENADA. PROVA NULA. AGRAVO REGIMENTAL NÃO PROVIDO.
-  > 1. Como já sinalizado na decisão agravada, a entrada no lar foi justificada com base na alegação dos policiais de que foram até a residência do paciente cumprir mandado de prisão referente a investigação por suposta prática de crime de homicídio qualificado e que, como o acusado tentou empreender fuga ao perceber que seria cumprido mandado de prisão, ingressaram no imóvel e realizaram a busca, que resultou na apreensão de duas armas de fogo e uma porção de maconha.
-  > 2. É válido o ingresso dos policiais no domicílio do réu para dar cumprimento ao mandado de prisão expedido contra ele, pela suposta prática de crime de homicídio qualificado.
-  > 3. Todavia, a realização de tal diligência não autoriza a realização de ampla busca domiciliar, com a apreensão de materiais que não estão relacionados ao delito objeto do mandado cumprido. Precedentes.
-  > 4. A análise do mandado de prisão preventiva expedido em desfavor do agravado evidencia que, em tal documento, nada se falou sobre busca domiciliar. Houve, apenas, a ordem de captura do suspeito.
-  > 5. Ademais, o acusado foi abordado quando saía pelos fundos da residência, já no quintal, local em que estavam três policiais, o que permite concluir que não havia nenhum indício concreto do armazenamento dos materiais ilícitos, no interior de sua morada, a justificar a realização da busca domiciliar.
-  > 6. Agravo regimental não provido.
-  > (AgRg no HC n. 878.635/BA, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 3/11/2026, DJEN de 25/11/2026.)
-
-## 170. AgRg no HC nº 1096154 / SP (STJ)
-- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 25/11/2026.
+## 165. REsp nº 2263416 / SP (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 01/12/2026.
 - Crime / Tema: Roubo · Reconhecimento de pessoa
-- Resumo: Mesmo regular o rito do art. 226 do CPP, o reconhecimento fotográfico seguido do pessoal, sem outra prova, não sustenta condenação por roubo (fragilidade epistêmica); absolvição estendida ao corréu (art. 580 do CPP).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1096154.pdf
+- Resumo: Reconhecimento fotográfico em que só o suspeito tinha a tatuagem descrita pela vítima é inválido (art. 226 do CPP; Tema 1.258/STJ), e confissão informal relatada por policiais não prova a autoria; absolvição por roubo majorado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2263416.pdf
 - Ementa oficial:
-  > AGRAVO REGIMENTAL NO HABEAS CORPUS. ROUBO MAJORADO. AUTORIA DELITIVA. RECONHECIMENTO FOTOGRÁFICO SEGUIDO DO PESSOAL. AUSÊNCIA DE PROVAS COMPLEMENTARES. FRAGILIDADE DO DECRETO CONDENATÓRIO. ABSOLVIÇÃO COM EFEITOS EXTENSIVOS AO CORRÉU. ART. 580 DO CPP. AGRAVO REGIMENTAL NÃO PROVIDO.
-  > 1. Conforme decidido por esta Sexta Turma por ocasião do HC n. 712.781/RJ (Rel. Ministro Rogerio Schietti), mesmo se realizado em conformidade com o modelo legal (art. 226 do CPP), o reconhecimento pessoal não tem força probante absoluta, de sorte que não pode induzir, por si só, à certeza da autoria delitiva, em razão de sua fragilidade epistêmica, decorrente da falibilidade da memória humana.
-  > 2. No caso, os denunciados teriam abordado as vítimas, que adentravam um automóvel depois de realizarem saque de R$ 600,00 em agência bancária, ocasião na qual anunciaram o assalto e exibiram a arma de fogo. A. S. A. e R. S. S. foram mantidas em poder deles, no interior do veículo. Depois de subtraídos o carro e os demais bens, os agentes dirigiram-se a outro município, mas, antes, durante o trajeto, abandonaram os ofendidos às margens da rodovia.
-  > 3. Ainda que se admita a regularidade do reconhecimento fotográfico e do posterior reconhecimento pessoal, os únicos elementos de convicção da autoria delitiva mencionados na sentença e no acórdão são os depoimentos das vítimas, amparados pelos referidos atos de identificação. A acusação não se desincumbiu do ônus de produzir material probatório seguro que vinculasse os denunciados aos fatos, o que não fez, quadro que enseja a absolvição.
-  > 4. Apesar de haver sido observado o rito legal no reconhecimento, não foi apontado nenhum outro elemento concreto que pudesse corroborar tal prova, a qual, por si só, não é suficiente para um decreto condenatório, em razão de sua fragilidade epistêmica.
-  > 5. Nos termos do art. 580 do CPP, "no caso de concurso de agentes, a decisão do recurso interposto por um dos réus, se fundado em motivos que não sejam de caráter exclusivamente pessoal, aproveitará aos outros". Na hipótese em análise, verifica-se identidade fático-processual entre os corréus, pois foram condenados apenas com base em atos de reconhecimento, motivo pelo qual se impõe a extensão dos efeitos da presente decisão ao réu que não figura como paciente do habeas corpus.
-  > 6. Agravo regimental não provido.
-  > (AgRg no HC n. 1.096.154/SP, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 17/11/2026, DJEN de 25/11/2026.)
+  > DIREITO PENAL E PROCESSUAL PENAL. RECURSO ESPECIAL. ROUBO MAJORADO. ART. 157, § 2º, II, E § 2º-A, I, DO CP. RECONHECIMENTO FOTOGRÁFICO. ART. 226 DO CPP. NÃO OBSERVÂNCIA DAS FORMALIDADES LEGAIS. VÍTIMA QUE IDENTIFICOU O SUSPEITO EM PAINEL FOTOGRÁFICO NO QUAL APENAS ELE OSTENTAVA A CARACTERÍSTICA FÍSICA DESCRITA. TATUAGEM SOB OS OLHOS. PROCEDIMENTO DESPROVIDO DE CONFIABILIDADE. TEMA N. 1.258/ STJ. PRECEDENTES. CONFISSÃO INFORMAL. RELATO INDIRETO DE POLICIAIS. INADMISSIBILIDADE. AUSÊNCIA DE PROVAS AUTÔNOMAS E INDEPENDENTES DE AUTORIA. ABSOLVIÇÃO. ART. 386, VII, DO CPP.
+  > 1. A controvérsia restringe-se à validade do reconhecimento fotográfico realizado em desconformidade com o art. 226 do Código de Processo Penal, à possibilidade de valoração de alegada confissão informal reportada por policiais e à suficiência das provas remanescentes para sustentar a condenação pela prática do crime de roubo majorado.
+  > 2. Não incide o óbice da Súmula 7/STJ quando a controvérsia demanda apenas a revaloração jurídica de fatos expressamente reconhecidos pelas instâncias ordinárias.
+  > 3. A Terceira Seção desta Corte, ao julgar o Tema n. 1.258/STJ, reafirmou o entendimento firmado no HC n. 598.886/RS de que as formalidades previstas no art. 226 do Código de Processo Penal constituem garantia de confiabilidade do reconhecimento de pessoas, não podendo o ato produzido em desconformidade com o modelo legal servir, isoladamente ou de modo determinante, de fundamento para a condenação.
+  > 4. Hipótese em que a própria moldura fática delineada no acórdão recorrido evidencia que a vítima identificou o recorrente em conjunto fotográfico no qual apenas ele apresentava a característica física distintiva anteriormente descrita, consistente em tatuagem sob os olhos, circunstância apta a comprometer a higidez e a confiabilidade do reconhecimento.
+  > 5. Conforme assentado pela Sexta Turma no HC n. 742.112/SP, a existência de traço físico singular exige especial cautela na composição do alinhamento fotográfico, a fim de evitar direcionamentos indevidos e reduzir o risco de reconhecimentos equivocados.
+  > 6. A Terceira Seção, no julgamento do AREsp n. 2.123.334/MG, firmou orientação no sentido de que declarações autoincriminatórias extrajudiciais somente podem ser validamente valoradas quando formalmente documentadas e produzidas com observância das garantias constitucionais e processuais pertinentes, não se equiparando a confissão regularmente colhida o relato judicial de policiais acerca de suposta admissão informal da prática delitiva.
+  > 7. Afastados o reconhecimento fotográfico inválido e a alegada confissão informal, remanescem elementos insuficientes para a comprovação da autoria, uma vez que a vítima não realizou reconhecimento pessoal em juízo, os policiais não presenciaram os fatos e não houve prisão em flagrante, recuperação da res furtiva ou apreensão da arma supostamente empregada no crime.
+  > 8. Ausentes provas autônomas e judicializadas aptas a demonstrar a autoria delitiva para além de dúvida razoável, impõe-se a absolvição do recorrente, nos termos do art. 386, VII, do Código de Processo Penal.
+  > 9. Prejudicado o exame das teses subsidiárias relativas à dosimetria da pena e ao regime inicial de cumprimento da pena.
+  > 10. Recurso especial provido para absolver o recorrente da imputação prevista no art. 157, § 2º, II, e § 2º-A, I, do Código Penal, com fundamento no art. 386, VII, do Código de Processo Penal.
+  > (REsp n. 2.263.416/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 26/11/2026, DJEN de 1/12/2026.)
+
+## 166. REsp nº 2270553 / MG (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 01/12/2026.
+- Crime / Tema: Roubo · Reconhecimento de pessoa
+- Resumo: Ratificar em juízo reconhecimento fotográfico feito sem o art. 226 do CPP não cria prova autônoma (Tema 1.258/STJ); absolvição por roubo majorado tentado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2270553.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. RECURSO ESPECIAL. ROUBO MAJORADO TENTADO. RECONHECIMENTO FOTOGRÁFICO. ART. 226 DO CPP. TEMA REPETITIVO N. 1.258/STJ. NÃO OBSERVÂNCIA DAS FORMALIDADES LEGAIS. INVALIDADE DO RECONHECIMENTO INICIAL. CONFIRMAÇÃO EM JUÍZO PELA VÍTIMA. AUSÊNCIA DE AUTONOMIA PROBATÓRIA. CONTAMINAÇÃO DA MEMÓRIA DO RECONHECEDOR. TESE 3.3. DEPOIMENTOS POLICIAIS MERAMENTE CORROBORATIVOS DO ATO VICIADO. EXCEÇÃO DA TESE 3.6 NÃO CONFIGURADA. VÍTIMA QUE APENAS HAVIA VISTO O ACUSADO "DE VISTA". INEXISTÊNCIA DE PROVAS INDEPENDENTES DE AUTORIA. ABSOLVIÇÃO. ART. 386, VII, DO CPP.
+  > 1. A Terceira Seção do Superior Tribunal de Justiça, no julgamento do Tema Repetitivo n. 1.258, firmou orientação no sentido de que as formalidades previstas no art. 226 do Código de Processo Penal possuem observância obrigatória tanto na fase inquisitorial quanto em juízo, sendo inválido o reconhecimento realizado em desconformidade com o procedimento legal.
+  > 2. Hipótese em que o recorrente foi apontado como autor do delito por meio de reconhecimento fotográfico realizado na delegacia, mediante exibição de fotografias de suspeitos à vítima, sem observância das cautelas estabelecidas no art. 226 do Código de Processo Penal.
+  > 3. A mera ratificação, em juízo, da identificação anteriormente realizada em procedimento de reconhecimento inválido não constitui prova autônoma apta a sustentar a condenação, porquanto subsiste relação de dependência causal entre o ato originariamente viciado e a posterior afirmação de autoria, incidindo a Tese 3.3 do Tema n. 1.258/STJ.
+  > 4. Os depoimentos dos policiais militares que se limitam a relatar o reconhecimento realizado pela vítima e as providências adotadas no atendimento da ocorrência não configuram elemento probatório independente capaz de corroborar a autoria delitiva.
+  > 5. Inaplicável a exceção prevista na Tese 3.6 do Tema n. 1.258/STJ quando a vítima afirma apenas conhecer o acusado "de vista", sem demonstrar prévio e efetivo conhecimento pessoal apto a dispensar a realização do procedimento formal de reconhecimento.
+  > 6. Inexistindo apreensão de objetos relacionados ao crime, testemunhas independentes, registros audiovisuais ou quaisquer outras provas autônomas desvinculadas do reconhecimento fotográfico irregular, revela-se insuficiente o conjunto probatório para amparar o édito condenatório.
+  > 7. Reconhecida a invalidade do reconhecimento e ausentes elementos independentes de demonstração da autoria, impõe-se a absolvição do acusado, nos termos do art. 386, VII, do Código de Processo Penal.
+  > 8. Recurso especial provido para declarar inválido o reconhecimento fotográfico realizado em desacordo com o art. 226 do Código de Processo Penal e absolver o recorrente por insuficiência probatória.
+  > (REsp n. 2.270.553/MG, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 26/11/2026, DJEN de 1/12/2026.)
+
+## 167. RE nº 1.627.425 / SC (STF)
+- Decisão monocrática. Relator: Min. Alexandre de Moraes. Primeira Turma. Publicado em 01/12/2026.
+- Crime / Tema: Crimes ambientais · Crimes contra a Administração Pública · Corrupção passiva · Quebra de sigilo · Competência · Nulidade processual
+- Resumo: Súmula 279 e ofensa reflexa ao art. 125, § 1º, da CF barram o RE do MP contra acórdão que anulou interceptações autorizadas por juízo de 1º grau, havendo indícios concretos de envolvimento de deputado estadual (foro no TJ), e as provas derivadas (art. 157, § 1º, do CPP); mantida a absolvição.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1627425.pdf
+
+## 168. RHC nº 280.148 / PR (STF)
+- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 01/12/2026.
+- Crime / Tema: Execução penal
+- Resumo: Pelo próprio decreto de indulto (art. 9º, XV, c/c art. 12, § 2º, I), a representação pela Defensoria presume a incapacidade econômica e dispensa a reparação do dano; restabelecido o indulto de 1º grau.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-280148.pdf
+
+## 169. HC nº 280.575 / AL (STF)
+- Decisão monocrática. Relator: Min. Alexandre de Moraes. Primeira Turma. Publicado em 01/12/2026.
+- Crime / Tema: Furto · Princípio da insignificância
+- Resumo: Insignificância reconhecida, pelas particularidades do caso, no furto de alimentos e item de higiene em supermercado, com os bens integralmente recuperados; ação penal trancada.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-280575.pdf
+
+## 170. RE nº 1.634.271 / RS (STF)
+- Decisão monocrática. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 01/12/2026.
+- Crime / Tema: Confissão espontânea · Dosimetria
+- Resumo: RE do MP desprovido por Súmula 279 e ofensa reflexa, sem exame de mérito: mantido o acórdão do TJRS que, em juízo de retratação (Tema 1.194/STJ), reconheceu a confissão qualificada como atenuante (art. 65, III, d, do CP) e a compensou com a reincidência.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1634271.pdf

@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 72 de 116 (decisões 711 a 720)
+# Acervo de Jurisprudência — Cury Advogados — parte 72 de 120 (decisões 711 a 720)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1043 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1080 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,86 +8,95 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 711. HC nº 1139236 / RJ (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/10/2026.
-- Crime / Tema: Estupro de vulnerável · Crimes do ECA · Prova digital · Quebra da cadeia de custódia
-- Resumo: A confiabilidade da prova digital (capturas de tela de conta em nuvem) é questão distinta da licitude do acesso: cabe ao Estado demonstrar a integridade da prova, sem exigir da defesa prova de adulteração. Ordem concedida de ofício: novo julgamento da apelação.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1139236.pdf
+## 711. REsp nº 2266241 / SC (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 28/10/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
+- Resumo: Natureza e quantidade da droga se valoram em conjunto: é inidônea a fração de 1/2 no tráfico privilegiado fundada só na natureza da droga (art. 33, § 4º, da Lei 11.343/2006; Temas 1.154 e 1.241/STJ). REsp da defesa provido para nova dosimetria.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2266241.pdf
 
-## 712. AREsp nº 2352634 / BA (STJ)
-- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/10/2026.
-- Crime / Tema: Tráfico de drogas · Fundada suspeita · Justa causa
-- Resumo: “Atitude suspeita” e pouca droga, sem sinal de mercancia, não dão justa causa para a ação penal por tráfico. Restabelecida a absolvição sumária.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2352634.pdf
+## 712. ARE nº 1.628.735 / SP (STF)
+- Decisão monocrática. Relator: Min. Luiz Fux. Segunda Turma. Publicado em 28/10/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Direito ao silêncio
+- Resumo: Mantida a decisão do STJ segundo a qual o silêncio do acusado e o lucro, inerente ao tráfico, não afastam nem reduzem o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006). O STF negou provimento ao ARE do MP (ofensa reflexa e Súmula 279/STF), e ficou mantida a fração de 2/3.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1628735.pdf
 
-## 713. AgRg no AREsp nº 3352058 / SP (STJ)
-- Decisão colegiada. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 23/10/2026.
-- Crime / Tema: Adulteração de sinal identificador de veículo · Dosimetria
-- Resumo: Condenação anterior extinta há mais de 5 anos (art. 64, I, do CP) não gera reincidência. Agravo desprovido, mas ordem concedida de ofício para redimensionar a pena.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3352058.pdf
+## 713. RHC nº 277.683 / SC (STF)
+- Decisão monocrática. Relator: Min. André Mendonça. Segunda Turma. Publicado em 28/10/2026.
+- Crime / Tema: Furto · Dosimetria
+- Resumo: O furto privilegiado (art. 155, § 2º, do CP) é compatível com qualquer qualificadora, inclusive a subjetiva do abuso de confiança, em sentido contrário à Súmula 511/STJ. A escusa do art. 181, II, não alcança padrasto e enteado. RHC parcialmente provido para redimensionar a pena.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-277683.pdf
+
+## 714. AgRg no AREsp nº 3307719 / GO (STJ)
+- Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 27/10/2026.
+- Crime / Tema: Outros crimes · Quebra da cadeia de custódia · Prova digital
+- Resumo: Não se revê em recurso especial (Súmula 7) a conclusão do tribunal de origem de que a falta de registro das etapas, datas e horas da extração (arts. 158-A a 158-F do CPP) tornou imprestáveis os áudios de WhatsApp; absolvição mantida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3307719.pdf
 - Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. FALTA DE IMPUGNAÇÃO ESPECÍFICA DA DECISÃO DE INADMISSÃO. REINCIDÊNCIA. PERÍODO DEPURADOR. AGRAVO REGIMENTAL DESPROVIDO. HABEAS CORPUS CONCEDIDO DE OFÍCIO.
-  > I. Caso em exame
-  > 1. Agravo regimental contra decisão da Presidência do STJ que não conheceu do agravo em recurso especial por falta de impugnação específica de dois dos três fundamentos da decisão de inadmissão, a Súmula n. 284/STF e a ausência de comprovação do dissídio. O agravante foi condenado à pena de 5 (cinco) anos e 4 (quatro) meses de reclusão, em regime inicial fechado, por ter aposto fita isolante no último algarismo da placa do veículo que conduzia, transformando o número 5 em 8, para escapar do rodízio municipal.
-  > 2. O agravante sustenta que o agravo em recurso especial combateu em substância o óbice da Súmula n. 284/STF e que a insurgência sempre se limitou à alínea a. Subsidiariamente, pede a concessão de habeas corpus de ofício para afastar da reincidência condenação cuja punibilidade foi extinta em 2017, para afastar a valoração negativa da culpabilidade, por suposto bis in idem com a reincidência, e para fixar o regime semiaberto.
-  > II. Questão em discussão
-  > 3. Há duas questões em discussão: (i) saber se o agravo em recurso especial impugnou especificamente todos os fundamentos da decisão de inadmissão; e (ii) saber se há ilegalidade flagrante na dosimetria que autorize a concessão de habeas corpus de ofício.
-  > III. Razões de decidir
-  > 4. A decisão de inadmissão do recurso especial é incindível e deve ser impugnada em sua integralidade. O agravo em recurso especial enfrentou apenas a Súmula n. 7/STJ e reiterou a tese de atipicidade, sem rebater a deficiência de fundamentação nem a falta de comprovação do dissídio, embora o recurso especial tivesse sido interposto pelas alíneas a e c.
-  > 5. A renúncia à alínea c e a complementação da impugnação apenas no agravo regimental não suprem a deficiência, alcançada pela preclusão consumativa.
-  > 6. A condenação por furto qualificado tentado, cuja punibilidade foi extinta por indulto em 8/8/2017, não gera reincidência quanto ao crime praticado em 9/4/2025, porque decorrido o prazo de 5 (cinco) anos do art. 64, I, do CP.
-  > 7. Remanescem duas condenações aptas a gerar a reincidência, uma delas compensada com a confissão espontânea. A agravante incide, assim, na fração de 1/6, e não de 1/3, o que reduz a pena a 4 (quatro) anos e 8 (oito) meses de reclusão e 15 (quinze) dias-multa.
-  > 8. O cometimento do crime em gozo de livramento condicional justifica a valoração negativa da culpabilidade e não se confunde com a condenação anterior que fundamenta a reincidência, de modo que não há bis in idem.
-  > 9. O regime inicial fechado subsiste, porque a pena supera 4 (quatro) anos, o agravante é reincidente e há circunstâncias judiciais desfavoráveis.
-  > IV. Dispositivo
-  > 10. Agravo regimental desprovido. Habeas corpus concedido de ofício.
-  > (AgRg no AREsp n. 3.352.058/SP, relatora Ministra Nilsoni de Freitas (Desembargadora Convocada do TJDFT), Sexta Turma, julgado em 20/10/2026, DJEN de 23/10/2026.)
+  > AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. PROVA DIGITAL. CADEIA DE CUSTÓDIA. EMBARGOS DE DECLARAÇÃO. SÚMULA 7/STJ. ABSOLVIÇÃO POR INSUFICIÊNCIA DE PROVAS. AGRAVO REGIMENTAL NÃO PROVIDO.
+  > I. CASO EM EXAME
+  > 1. Agravo regimental interposto pelo Ministério Público estadual contra decisão monocrática que conheceu do agravo para não conhecer do recurso especial.
+  > II. QUESTÃO EM DISCUSSÃO
+  > 2. Há três questões em discussão: (i) saber se houve negativa de prestação jurisdicional, à luz do art. 619 do CPP, ante alegado não enfrentamento, nos embargos de declaração, das teses e dispositivos federais articulados; (ii) saber se a inobservância de etapas formais da cadeia de custódia da prova digital conduz à inadmissibilidade automática (CPP, art. 157) ou se deve ser apreciada na valoração probatória, com exigência de demonstração de prejuízo concreto (CPP, art. 563); e (iii) saber se a revisão, em recurso especial, das conclusões da instância ordinária sobre integridade/confiabilidade da prova digital e sobre a absolvição por insuficiência de provas esbarra no óbice da Súmula 7/STJ.
+  > III. RAZÕES DE DECIDIR
+  > 3. A instância ordinária enfrentou de modo suficiente e exauriente as questões suscitadas, reconhecendo que os embargos de declaração foram manejados para rediscutir o mérito, hipótese vedada pelo art. 619 do CPP. Inexistência de omissão, contradição, obscuridade ou ambiguidade.
+  > 4. O Tribunal de origem concluiu, a partir do exame do acervo probatório, pela imprestabilidade dos áudios extraídos de WhatsApp por quebra da cadeia de custódia (CPP, arts. 158-A a 158-F e diretrizes técnicas correlatas), ante a ausência de registros das etapas, datas, horas e conexões entre diálogos, comprometendo integridade e autenticidade da prova digital.
+  > 5. Não há violação aos arts. 157, 158-A e 563 do CPP, pois a inadmissibilidade da prova digital decorreu de exame técnico-probatório realizado pela instância ordinária; a tese de mero vício formal sem prejuízo não se sustenta sem revolvimento da prova coligida.
+  > 6. A absolvição foi mantida em razão de dúvida razoável acerca do direcionamento das ofensas e da materialidade/autoria, impondo a aplicação do princípio do in dubio pro reo, com fundamento no art. 386, VII, do CPP; a revisão dessa conclusão também demanda reexame probatório, inviável no especial.
+  > IV. DISPOSITIVO
+  > 7. Agravo regimental desprovido.
+  > (AgRg no AREsp n. 3.307.719/GO, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 20/10/2026, DJEN de 27/10/2026.)
 
-## 714. ARE nº 1.628.157 / SP (STF)
-- Decisão monocrática. Relatora: Min.ª Cármen Lúcia. Primeira Turma. Publicado em 23/10/2026.
-- Crime / Tema: Crimes contra a dignidade sexual · Competência
-- Resumo: Onde não há vara especializada em crimes contra crianças e adolescentes, compete ao juizado de violência doméstica julgá-los (art. 23, par. único, da Lei 13.431/2017). ARE do MP com seguimento negado: mantida a decisão de origem.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1628157.pdf
-
-## 715. Extn na Rcl nº 98.355 / SP (STF)
-- Decisão monocrática. Relator: Min. Dias Toffoli. Segunda Turma. Publicado em 23/10/2026.
-- Crime / Tema: Direito ao silêncio
-- Resumo: Quem é convocado à CPI como testemunha, mas está de fato na posição de investigado, pode não comparecer e não prestar compromisso. Sétima extensão concedida, com salvo-conduto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-98355.pdf
-
-## 716. HC nº 278.774 / AM (STF)
-- Decisão monocrática. Relator: Min. André Mendonça. Segunda Turma. Publicado em 23/10/2026.
-- Crime / Tema: Crimes de falso · ANPP
-- Resumo: Na Justiça Militar, o ANPP não pode ser recusado por vedação abstrata: o juiz examina só a legalidade e a voluntariedade do acordo. Ordem concedida para novo exame da homologação.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-278774.pdf
-
-## 717. Ext nº 1.995 / DF (STF)
-- Decisão colegiada. Relator: Min. Flávio Dino. Primeira Turma. Publicado em 23/10/2026.
-- Resumo: A extradição exige que o pedido descreva, para cada crime, a conduta do extraditando; imputação genérica não atende o art. 82, II, da Lei 13.445/2017. Extradição indeferida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-ext-1995.pdf
+## 715. AgRg no HC nº 1131663 / PE (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 27/10/2026.
+- Crime / Tema: Roubo · Reconhecimento de pessoa
+- Resumo: Reconhecimento pessoal e fotográfico feito sem o art. 226 do CPP invalida a prova de autoria e não é corrigido pelo reconhecimento em juízo; a pendência do Tema 1.380/STF não suspende o Tema 1.258/STJ; absolvição por roubo mantida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1131663.pdf
 - Ementa oficial:
-  > EXTRADIÇÃO INSTRUTÓRIA. DESCRIÇÃO ESPECÍFICA DA EXTRADIÇÃO INDEFERIDA. AUSÊNCIA DE IMPUTAÇÃO.
-  > 1. Pedido de extradição formulado pelo Governo da Rússia, com base no Tratado de Extradição entre a República Federativa do Brasil e a Federação da Rússia, promulgado pelo Decreto nº 6.056/2007.
-  > 2. A Procuradoria-Geral da República manifestou-se pelo indeferimento do pedido de extradição formulado pelo Governo da Rússia em desfavor do nacional russo Mikhail Verbitsky, dado o não preenchimento do requisito disposto no art. 82, II, da Lei 13.445/2017.
-  > 3. Os fatos imputados ao extraditando são marcados por abstração e generalidade, sem especificar a forma de participação ou colaboração na empreitada criminosa.
-  > 4. A jurisprudência do Supremo Tribunal Federal exige que a documentação instrutória do pedido precise, em relação a cada um dos crimes, a conduta do extraditando, sendo que a descrição precária ou insuficiente inviabiliza o acolhimento do pedido.
-  > 5. Extradição indeferida. Pedido de prisão preventiva julgado prejudicado.
-  > (STF, Ext n. 1.995/DF, relator Ministro Flávio Dino, Primeira Turma, julgado em 19/10/2026, DJe de 23/10/2026.)
+  > PROCESSO PENAL. AGRAVO REGIMENTAL NO HABEAS CORPUS. ROUBO. RECONHECIMENTO PESSOAL E FOTOGRÁFICO. ART. 226 DO CPP. TEMA 1.258/STJ. INOBSERVÂNCIA DAS CAUTELAS LEGAIS. INVALIDADE DA PROVA DE AUTORIA. AUSÊNCIA DE EVIDÊNCIAS INDEPENDENTES. PALAVRA DAS VÍTIMAS VINCULADA AO RECONHECIMENTO VICIADO. PENDÊNCIA DO TEMA 1.380/STF QUE NÃO SUSPENDE APLICABILIDADE DO TEMA 1.258/STJ. AGRAVO REGIMENTAL NÃO PROVIDO.
+  > 1. As regras do art. 226 do Código de Processo Penal são de observância obrigatória tanto na investigação quanto em juízo, conforme o Tema 1.258/STJ, sob pena de invalidade da prova destinada a demonstrar a autoria. O emprego da expressão “se possível”, constante do inciso II, não autoriza dispensar o procedimento, mas apenas admite ajustes por circunstâncias do caso, preservadas as cautelas que resguardam a fidedignidade do ato.
+  > 2. O reconhecimento inicialmente falho ou viciado contamina a memória do reconhecedor, impedindo que posterior apontamento em juízo “purifique” o vício originário. Inexistindo provas independentes e autônomas de autoria — desvinculadas da cadeia de contaminação do reconhecimento — não se pode sustentar a condenação.
+  > 3. A palavra das vítimas, embora relevante, revela-se insuficiente quando intrinsecamente ligada a reconhecimentos realizados em desconformidade com o art. 226 do CPP.
+  > 4. A pendência de julgamento do Tema 1.380/STF não suspende a força obrigatória do Tema 1.258/STJ no âmbito desta Corte, ausente determinação específica de suspensão nacional ou modulação aplicável ao caso.
+  > 5. Agravo regimental não provido.
+  > (AgRg no HC n. 1.131.663/PE, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 20/10/2026, DJEN de 27/10/2026.)
 
-## 718. Rcl nº 59.431 / DF (STF)
-- Decisão monocrática. Relator: Min. André Mendonça. Segunda Turma. Publicado em 23/10/2026.
-- Crime / Tema: Crimes contra a honra · Competência
-- Resumo: Cabe ao STF decidir se a manifestação do parlamentar tem relação com o mandato, para definir o foro. Reclamação procedente: competência do STF para a queixa-crime contra senador.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-59431.pdf
+## 716. HC nº 1139031 / SP (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 27/10/2026.
+- Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
+- Resumo: Entrada em domicílio sem mandado, com consentimento não documentado, sem as imagens das câmeras corporais que os policiais disseram existir e só com denúncia anônima, é ilícita; a grande quantidade de droga não convalida a busca. Absolvição restabelecida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1139031.pdf
 
-## 719. REsp nº 2286601 / SP (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 22/10/2026.
-- Crime / Tema: Dano · Execução penal
-- Resumo: Romper a tornozeleira para fugir não configura dano qualificado (art. 163, par. único, III, do CP) sem a intenção de causar prejuízo ao patrimônio (animus nocendi). REsp provido; réu absolvido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2286601.pdf
+## 717. HC nº 278.547 / SP (STF)
+- Decisão monocrática. Relator: Min. Alexandre de Moraes. Primeira Turma. Publicado em 27/10/2026.
+- Crime / Tema: Tráfico de drogas · Ato infracional (ECA) · Prisão e medidas cautelares · Cabimento do HC
+- Resumo: A internação provisória (art. 108, parágrafo único, do ECA) exige necessidade imperiosa e uma das hipóteses do art. 122; ato análogo ao tráfico, sem violência nem reiteração, não a autoriza. HC concedido, superada a Súmula 691/STF, para substituí-la por medida em meio aberto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-278547.pdf
 
-## 720. RHC nº 250052 / GO (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 21/10/2026.
-- Crime / Tema: Crimes de falso · Justa causa · Revisão criminal
-- Resumo: Retratação da vítima por escritura pública, sem eficácia probatória própria, não tem potencial lesivo para configurar falsidade ideológica (art. 299 do CP). RHC parcialmente provido: investigação trancada.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-250052.pdf
+## 718. HC nº 278.717 / MS (STF)
+- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 27/10/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
+- Resumo: A condição de “mula”, sem prova concreta de vínculo com organização criminosa, não justifica aplicar o redutor do tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006) no mínimo de 1/6. HC concedido para restabelecer a sentença, que aplicou 1/2.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-278717.pdf
+
+## 719. HC nº 277.559 / MG (STF)
+- Decisão monocrática. Relator: Min. André Mendonça. Segunda Turma. Publicado em 27/10/2026.
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: O juiz não pode impor a preventiva na sentença contra o pedido expresso do MP para o réu recorrer em liberdade (arts. 282, §§ 2º e 4º, e 311 do CPP); a reavaliação de ofício do art. 316 não alcança esse caso. Em reconsideração, ordem concedida de ofício para restabelecer o comparecimento mensal em juízo.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-277559.pdf
+
+## 720. REsp nº 2294353 / PR (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 27/10/2026.
+- Crime / Tema: Furto
+- Resumo: No furto privilegiado, o pequeno valor considera só a coisa furtada, sem somar o custo de reparar obstáculo danificado (art. 155, § 2º, do CP). Minorante reconhecida; REsp da defesa parcialmente provido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2294353.pdf
+- Ementa oficial:
+  > DIREITO PENAL. RECURSO ESPECIAL. FURTO QUALIFICADO. ROMPIMENTO DE OBSTÁCULO E ESCALADA. ART. 155, § 2º, DO CP. FURTO PRIVILEGIADO. PEQUENO VALOR DA COISA FURTADA. PARÂMETRO DE AFERIÇÃO. RES FURTIVA. IMPOSSIBILIDADE DE CONSIDERAÇÃO DOS PREJUÍZOS DECORRENTES DA EXECUÇÃO DO DELITO. INTERPRETAÇÃO EXTENSIVA IN MALAM PARTEM. PRIMARIEDADE RECONHECIDA. QUALIFICADORAS DE NATUREZA OBJETIVA. COMPATIBILIDADE. SÚMULA 511/STJ. INCIDÊNCIA DA MINORANTE. RETORNO DOS AUTOS À ORIGEM PARA DEFINIÇÃO DA FRAÇÃO DE REDUÇÃO E REDIMENSIONAMENTO DA PENA.
+  > 1. A controvérsia consiste em definir se, para a incidência da causa de diminuição prevista no art. 155, § 2º, do Código Penal, o requisito do pequeno valor deve ser aferido exclusivamente pelo valor da coisa furtada ou se podem ser considerados os prejuízos patrimoniais decorrentes da execução do delito.
+  > 2. A expressão legal “pequeno valor da coisa furtada” refere-se ao valor da res furtiva, inexistindo autorização normativa para a inclusão de danos produzidos durante a prática delitiva, ainda que relacionados ao rompimento de obstáculo ou a outros meios de execução do crime.
+  > 3. A utilização dos prejuízos decorrentes da reparação dos obstáculos danificados para afastar o furto privilegiado amplia indevidamente o alcance restritivo da norma penal, mediante interpretação desfavorável ao acusado, em desconformidade com o princípio da legalidade estrita.
+  > 4. A jurisprudência do Superior Tribunal de Justiça firmou-se no sentido de que o pequeno valor da coisa furtada, para os fins do art. 155, § 2º, do Código Penal, deve ser aferido, em regra, a partir do valor da res furtiva, usualmente em comparação com o salário mínimo vigente à época dos fatos.
+  > 5. Hipótese em que os bens subtraídos foram avaliados em R$ 320,00, quantia inferior ao salário mínimo vigente ao tempo do delito, estando igualmente presente a primariedade técnica do agente.
+  > 6. As qualificadoras do rompimento de obstáculo e da escalada possuem natureza objetiva, circunstância que não impede o reconhecimento do furto qualificado-privilegiado, nos termos da Súmula 511/STJ.
+  > 7. Reconhecida a incidência do privilégio, a definição da modalidade da benesse e da fração de redução prevista no art. 155, § 2º, do Código Penal deve ser realizada pelas instâncias ordinárias, à luz das peculiaridades do caso concreto e das circunstâncias relevantes para a individualização da pena.
+  > 8. Recurso especial parcialmente provido para reconhecer a incidência da causa de diminuição prevista no art. 155, § 2º, do Código Penal e determinar o retorno dos autos ao Tribunal de origem para aplicação da minorante e consequente redimensionamento da pena, mantidos os demais termos do acórdão recorrido.
+  > (REsp n. 2.294.353/PR, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 22/10/2026, DJEN de 27/10/2026.)

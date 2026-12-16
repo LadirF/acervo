@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 7 de 116 (decisões 61 a 70)
+# Acervo de Jurisprudência — Cury Advogados — parte 7 de 120 (decisões 61 a 70)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1043 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1080 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,133 +8,107 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 61. REsp nº 2306512 / MG (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 10/12/2026.
-- Crime / Tema: Tráfico de drogas · ANPP
-- Resumo: A confissão para o ANPP pode ser formalizada na assinatura do acordo (Tema 1.303/STJ), e o tribunal não pode negar a proposta por falta de confissão; presentes, em tese, os requisitos do art. 28-A do CPP, os autos vão ao MP para avaliar o ANPP, mesmo após a condenação.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2306512.pdf
+## 61. REsp nº 2295822 / RJ (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 14/12/2026.
+- Crime / Tema: Furto · Dosimetria
+- Resumo: A reincidência não específica (anterior por receptação) não impede, por si só, a substituição da pena (art. 44, § 3º, do CP): as instâncias precisam mostrar, com dados concretos, por que ela não é socialmente recomendável. REsp parcialmente provido para substituir a pena; de ofício, corrigido erro material na pena-base (furto simples tentado: 4 meses e 20 dias). Regime semiaberto mantido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2295822.pdf
 
-## 62. EDcl no RE no AREsp nº 3139541 / DF (STJ)
-- Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 10/12/2026.
-- Crime / Tema: Crimes contra a Administração Pública · ANPP
-- Resumo: Em processo sem trânsito em julgado, a falta de manifestação individualizada do MP sobre o ANPP é ilegalidade corrigível de ofício (art. 647-A do CPP), mesmo quando o tema chega como inovação em embargos. HC de ofício para o MPF se manifestar sobre o acordo.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3139541.pdf
+## 62. REsp nº 2299676 / TO (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 14/12/2026.
+- Crime / Tema: Furto · Dosimetria
+- Resumo: Réu primário e coisa de pequeno valor (R$ 650,00, abaixo do salário mínimo da época) bastam para o furto privilegiado (art. 155, § 2º, do CP). REsp provido: privilégio reconhecido, redução de 2/3 e pena de 4 meses de reclusão.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2299676.pdf
+
+## 63. AgR no RE nº 1.629.802 / SP (STF)
+- Decisão colegiada. Relator: Min. Luiz Fux. Segunda Turma. Publicado em 14/12/2026.
+- Crime / Tema: Roubo · Execução penal
+- Resumo: Para o indulto, a hediondez é aferida pela lei vigente na data do fato, e não pela do decreto (Segunda Turma, HC 267.297-AgR): roubo majorado de 2018, anterior à Lei 13.964/2019, não fica excluído. Agravo do MPF desprovido; indulto mantido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1629802.pdf
 - Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. EMBARGOS DE DECLARAÇÃO NO AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. ALEGAÇÃO DE OMISSÃO. MATÉRIAS DECIDIDAS COM BASE NA SÚMULA 7/STJ. INEXISTÊNCIA DE VÍCIOS. INOVAÇÃO RECURSAL QUANTO AO ANPP. ILEGALIDADE VERIFICADA DE OFÍCIO. EMBARGOS REJEITADOS. ORDEM DE HABEAS CORPUS CONCEDIDA DE OFÍCIO.
+  > AGRAVO INTERNO NO RECURSO EXTRAORDINÁRIO. EXECUÇÃO PENAL. CRIME DE ROUBO MAJORADO. ARTIGO 157, §2º, II e §2º-A, I, DO CÓDIGO PENAL. INDULTO CONCEDIDO NA ORIGEM COM BASE NO DECRETO PRESIDENCIAL Nº 11.846/2023. SUPERVENIÊNCIA DO CARÁTER HEDIONDO DO CRIME. IRRETROATIVIDADE DA LEI PENAL MAIS GRAVOSA. ACÓRDÃO RECORRIDO EM CONSONÂNCIA COM A JURISPRUDÊNCIA DO SUPREMO TRIBUNAL FEDERAL. AGRAVO INTERNO DESPROVIDO.
   > I. CASO EM EXAME
-  > 1. Embargos de declaração opostos contra acórdão da Quinta Turma que desproveu agravo regimental, mantendo decisão que negara provimento ao recurso especial. O embargante aponta omissão quanto à continuidade delitiva, às consequências do crime e ao cálculo da pena-base e pede, ainda, a análise do acordo de não persecução penal (ANPP) e, subsidiariamente, a concessão de habeas corpus de ofício.
+  > 1. Agravo interno interposto em face de decisão que negou provimento ao recurso extraordinário, assentando que, nos termos de orientação firmada por esta Segunda Turma no julgamento do HC 267.297-AgR, o caráter hediondo do crime deve ser aferido conforme legislação vigente na data do fato.
   > II. QUESTÃO EM DISCUSSÃO
-  > 2. As questões em discussão consistem em saber se o acórdão embargado incorreu em omissão, contradição ou obscuridade quanto à continuidade delitiva, às consequências do crime e ao cálculo da pena-base, e se é cabível, em embargos de declaração ou de ofício, determinar a manifestação do Ministério Público Federal sobre o acordo de não persecução penal.
+  > 2. A questão em discussão consiste em saber se a aferição do caráter hediondo do crime deve ser realizada com base na data da edição do decreto presidencial ou na legislação vigente na data do crime.
   > III. RAZÕES DE DECIDIR
-  > 3. O acórdão embargado apreciou de modo suficiente e congruente as matérias devolvidas no agravo regimental, assentando a preclusão da alegação de inépcia da denúncia, a impossibilidade de reexame fático-probatório (Súmula 7/STJ), a idoneidade da fundamentação relativa às consequências do crime e a legalidade do reconhecimento da continuidade delitiva por emendatio libelli.
-  > 4. As alegações de que o pagamento em dois cheques configuraria conduta única, de que as consequências do crime seriam inerentes ao tipo e de que o acréscimo de 1 ano e 6 meses destoaria do critério de 1/8 foram afastadas pela decisão agravada com base na Súmula 7/STJ, e a sentença anunciou patamar apenas aproximado a 1/8, de modo que não há omissão, contradição ou obscuridade (CPP, art. 619).
-  > 5. A matéria referente ao acordo de não persecução penal constitui inovação recursal, insuscetível de conhecimento nos embargos de declaração; todavia, verificada a ausência de manifestação ministerial individualizada em processo ainda pendente de trânsito em julgado, impõe-se a atuação jurisdicional de ofício, conforme o HC 185.913/DF, o Tema 1.098/STJ e o art. 647-A do CPP.
-  > 6. Considerada a pena mínima abstrata do art. 1º, I, do Decreto-Lei 201/1967, acrescida da fração mínima de 1/6 relativa à continuidade delitiva, o requisito objetivo do ANPP é atendido, devendo ser oportunizada manifestação motivada do Ministério Público Federal.
+  > 3. No julgamento do HC 267.297-AgR, a Segunda Turma deste Supremo Tribunal Federal sufragou entendimento no sentido de que “a vedação à comutação de pena, prevista em decreto presidencial, não pode alcançar delitos que não eram classificados como hediondos à época de sua prática, sob pena de retroatividade in malam partem”, definindo, ainda, que “a hediondez do crime, para fins de exclusão de benefícios executórios, deve ser aferida conforme a legislação vigente no momento do fato”.
+  > 4. A leitura dos fundamentos do acórdão recorrido revela que o Tribunal de origem, ao assentar que “a análise da hediondez do crime para fins de indulto ou comutação de pena deve considerar a data dos fatos (data da prática do crime), em respeito ao princípio da irretroatividade da lei penal mais gravosa”, mostra-se em consonância com a orientação recentemente firmada sobre a matéria..
   > IV. DISPOSITIVO
-  > 7. Embargos de declaração rejeitados. Ordem de habeas corpus concedida de ofício.
-  > (EDcl no RE no AREsp n. 3.139.541/DF, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 1/12/2026, DJEN de 10/12/2026.)
+  > 5. Agravo interno desprovido.
+  > (STF, AgR no RE n. 1.629.802/SP, relator Ministro Luiz Fux, Segunda Turma, julgado em 4/12/2026, DJe de 14/12/2026.)
 
-## 63. AgRg no AREsp nº 3278390 / SP (STJ)
-- Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 10/12/2026.
-- Crime / Tema: Execução penal
-- Resumo: A aprovação no ENEM PPL dá direito à remição por estudo (art. 126 da LEP; Resolução CNJ 391/2021), mesmo para quem já tinha concluído o ensino médio. Mantidos 100 dias remidos.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3278390.pdf
+## 64. APn nº 1080 / DF (STJ)
+- Decisão colegiada. Relator: Min. Antonio Carlos Ferreira. Corte Especial. Publicado em 11/12/2026.
+- Crime / Tema: Crimes contra a honra · Ação penal
+- Resumo: Na dúvida razoável sobre o fato ou a autoria, o réu é absolvido (art. 386, VII, do CPP): elementos do inquérito não confirmados em juízo e em confronto com perícia e vídeo não bastam para condenar. Réu absolvido de injúria majorada contra funcionária pública; rejeitado o pedido de homologação do perdão, que só cabe em ação penal privada.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-apn-1080.pdf
 - Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL. EXECUÇÃO PENAL. REMIÇÃO DA PENA POR ESTUDO POR CONTA PRÓPRIA. APROVAÇÃO NO ENEM PPL. ESCOLARIDADE PRÉVIA. POSSIBILIDADE. AGRAVO DESPROVIDO.
+  > DIREITO PENAL. AÇÃO PENAL ORIGINÁRIA. INJÚRIA MAJORADA CONTRA FUNCIONÁRIA PÚBLICA. PRELIMINAR. PEDIDO DE EXTINÇÃO DA PUNIBILIDADE POR PERDÃO DA REPRESENTANTE. JUÍZO DE MÉRITO. ABSOLVIÇÃO. QUESTÃO PRELIMINAR REJEITADA E AÇÃO PENAL IMPROCEDENTE, COM ABSOLVIÇÃO DO DENUNCIADO. PROVA JUDICIALIZADA INSUFICIENTE. DÚVIDA RAZOÁVEL QUANTO À EXISTÊNCIA DO FATO E À AUTORIA.
   > I. Caso em exame
-  > 1. O recurso. Agravo regimental interposto contra decisão que conheceu do agravo em recurso especial, deu provimento ao recurso especial e reconheceu em favor do recorrente 100 (cem) dias de remição pela aprovação no ENEM PPL 2023.
-  > 2. Fato relevante. Tribunal de origem manteve indeferimento do pedido de remição por aprovação no ENEM, por entender que a conclusão do ensino médio anterior à execução e a natureza seletiva do exame (sem certificação desde 2017) afastariam a necessidade de avanço formativo exigido pelo art. 126 da Lei de Execução Penal. Comprovada aprovação do recorrente em todas as cinco áreas de conhecimento do ENEM PPL 2023, inclusive redação.
-  > 3. As razões do agravante. Sustentação de: (i) inviabilidade de remição por aprovação no ENEM com ensino médio previamente concluído; (ii) afronta a dispositivos constitucionais (legalidade, isonomia, colegialidade, reserva de plenário e competência privativa da União); (iii) criação jurisprudencial indevida de hipótese de remição e risco de bis in idem; (iv) dissenso com suposta orientação do Supremo Tribunal Federal; (v) ausência de avanço educacional objetivo.
+  > 1. Ação penal originária proposta pelo Ministério Público Federal, com fundamento na CF, art. 105, I, “a”, imputando ao denunciado a prática, em tese, do crime de injúria (CP, art. 140) majorada por ocasião de serviço (CP, art. 141, II), contra funcionária pública. Representação ofertada pela ofendida como condição de procedibilidade (CP, art. 145, parágrafo único). Denúncia recebida pela Corte Especial. Instrução realizada com colheita de prova testemunhal, declarações da ofendida, perícia em imagens do circuito interno e interrogatório do denunciado.
+  > 2. Incidente superveniente. Após apresentação das alegações finais e lançamento do relatório, quando os autos encontravam-se conclusos com o Ministro Revisor, foi apresentada petição conjunta do denunciado e da representante requerendo homologação judicial de perdão e declaração de extinção da punibilidade (CP, art. 107, V), com manifestação favorável do órgão ministerial. Pedido rejeitado e prosseguimento para julgamento de mérito.
   > II. Questão em discussão
-  > 4. Há duas questões em discussão: (i) saber se o equívoco ou a ausência de indicação da alínea do permissivo constitucional impede o conhecimento do recurso especial, quando as razões recursais evidenciam violação a lei federal (art. 105, III, a, da CF); e (ii) saber se a aprovação no ENEM por pessoa privada de liberdade que já concluiu o ensino médio pode ensejar remição da pena por estudo por conta própria, nos termos do art. 126 da Lei de Execução Penal e da Resolução CNJ n. 391/2021, inclusive quanto à quantificação do tempo a remir.
+  > 3. Há duas questões em discussão: (i) saber se é juridicamente possível homologar perdão para extinguir a punibilidade em ação penal pública condicionada à representação, após o oferecimento da denúncia (art. 25 CPP), estando, no caso, finalizada a instrução processual penal; e (ii) saber se as provas judicializadas (periciais, audiovisuais e testemunhais) superam dúvida razoável quanto à existência do fato e à autoria do delito de injúria majorada, aptas a sustentar condenação.
   > III. Razões de decidir
-  > 5. O agravo regimental é conhecido, por tempestivo e com impugnação específica aos fundamentos da decisão agravada.
-  > 6. O equívoco na indicação da alínea do permissivo constitucional não obsta o conhecimento do recurso especial quando, das razões recursais, se infere inequivocamente a hipótese do art. 105, III, a, da Constituição, conforme inteligência do art. 1.029, II, do CPC e orientação da Corte Especial; incidência excepcional da Súmula 284 do STF.
-  > 7. O art. 126 da Lei de Execução Penal admite remição da pena por estudo e comporta interpretação extensiva e analógica in bonam partem, alinhada à finalidade ressocializadora, abrangendo estudo por conta própria objetivamente demonstrável.
-  > 8. A Resolução CNJ n. 391/2021 contempla a remição por estudo por conta própria mediante aprovação em exames nacionais, entre eles o ENEM, estabelecendo base objetiva para o cômputo das horas de estudo com remissão ao critério do art. 126, § 1º, I, da LEP.
-  > 9. A Terceira Seção firmou orientação de que a aprovação no ENEM evidencia estudo por conta própria e pode ensejar remição, ainda que o apenado já tenha concluído o ensino médio anteriormente, não havendo restrição legal que impeça o benefício; a conclusão pretérita de etapa repercute apenas no afastamento do acréscimo do § 5º do art. 126 da LEP.
-  > 10. No caso, comprovada a aprovação em todas as áreas do ENEM PPL 2023, impõe-se a manutenção da decisão agravada que, aplicando a Súmula 568 do STJ e os parâmetros legais e regulamentares, reconheceu 20 dias de remição por área aprovada, totalizando 100 dias de remição da pena.
+  > 4. É irretratável a representação após o oferecimento da denúncia (CPP, art. 25, CP, art. 102). O perdão do ofendido (CP, art. 107, V) é restrito às ações penais privadas, sendo inaplicável ao caso. A composição civil (Lei 9.099/1995, arts. 72 e 74) produz efeitos somente antes do oferecimento da denúncia em crimes de ação pública condicionada à representação. Incidência do princípio da indisponibilidade da ação penal pública (CPP, art. 42).
+  > 5. O acordo de não persecução penal (CPP, art. 28-A) é inaplicável na hipótese, por exigir confissão formal do denunciado, que o rejeitou expressamente, assim como a suspensão condicional do processo ofertada nos autos pelo órgão ministerial.
+  > 6. Os laudos periciais produzidos pela Polícia Federal foram inconclusivos quanto ao teor dos diálogos da representante e do réu, mas registraram que, durante toda a interlocução, não se verificou comportamento afrontoso, agressivo ou exaltado, e sim gestos que sugerem relação amistosa, com sorrisos e toques suaves no rosto, em interação de aproximadamente 29 segundos.
+  > 7. O cotejo entre as declarações prestadas pela representante na fase inquisitorial e em juízo, confrontadas com as imagens de segurança e demais elementos objetivos (como a prévia presença do chá sobre a sua mesa, a localização do seu chefe de gabinete e a dinâmica de entrada de outros conselheiros), evidenciou contradições relevantes e inconsistências fáticas (quanto à ordem dos eventos, ao afastamento de assessor, à suposta alteração de senhas e à razão de referência bíblica em sua fala), que debilitam sensivelmente a credibilidade da narrativa acusatória.
+  > 8. Os depoimentos das principais testemunhas de acusação (servidores de livre nomeação próximos ou subordinados à representante), quando analisados sob o crivo do contraditório e cotejados com as gravações, mostraram-se lacunosos e contraditórios entre si, divergindo quanto às palavras supostamente proferidas, ao momento e à forma como teriam sido ouvidas, à posição espacial e à distância em relação ao réu, bem como acerca do nível de audibilidade do diálogo, a ponto de a testemunha mais distante afirmar ter ouvido mais ofensas do que aquela situada a apenas um metro do réu.
+  > 9. Testemunhas que se localizavam mais próximas ao réu e à ofendida durante a interação, inclusive servidor efetivo chefe do gabinete do réu e estagiária posicionada ao lado dos interlocutores, relataram não ter ouvido expressão injuriosa alguma, apontando apenas breve diálogo com conteúdo não ofensivo e tratando a aproximação como ato de cordialidade cotidiana, o que reforça a ausência de prova segura quanto à alegada injúria.
+  > 10. À luz do CPP, arts. 155 e 156, a condenação demanda conjunto harmônico de provas judicializadas que supere dúvida razoável, incumbindo ao órgão acusador demonstrar a responsabilidade penal do réu por meio de prova robusta, coerente e harmônica, capaz de superar qualquer dúvida razoável (standard probatório de prova além de dúvida razoável – BARD, previsto no art. 66, item 3, do Estatuto de Roma), o que não se verificou, uma vez que persistiu dúvida relevante quanto à própria ocorrência das ofensas descritas e à sua autoria.
+  > 11. A função social e ética do processo penal é a busca da justiça, da pacificação social, não se admitindo seu uso como ferramenta de ataque pessoal, vingança ou especulação processual.
+  > 12. Na fase de julgamento de mérito, não subsiste a lógica do in dubio pro societate aplicável ao recebimento da denúncia, impondo-se a prevalência do princípio in dubio pro reo, de modo que, diante de prova frágil, contraditória e incapaz de afastar dúvida razoável acerca da materialidade e da autoria, a absolvição se torna medida de rigor, nos termos do CPP, art. 386, VII.
   > IV. Dispositivo e tese
-  > 11. Resultado do Julgamento: Agravo regimental desprovido, mantida a decisão que conheceu do agravo em recurso especial, deu provimento ao recurso especial e concedeu 100 dias de remição pela aprovação no ENEM PPL 2023.
+  > 13. Resultado do Julgamento: Pedido de homologação de perdão rejeitado. Ação penal julgada improcedente, com absolvição do denunciado com fundamento no CPP, art. 386, VII.
   > Tese de julgamento:
-  > 1. O equívoco na indicação da alínea do permissivo constitucional não impede o conhecimento do recurso especial quando as razões recursais demonstram inequivocamente a hipótese do art. 105, III, a, da Constituição.
-  > 2. A aprovação no ENEM por pessoa privada de liberdade evidencia estudo por conta própria e enseja remição da pena, nos termos do art. 126 da LEP e da Resolução CNJ n. 391/2021, ainda que já concluído o ensino médio, afastado apenas o acréscimo do § 5º.
-  > 3. A escolaridade prévia do apenado não constitui restrição não prevista em lei ao reconhecimento da remição por estudo.
-  > (AgRg no AREsp n. 3.278.390/SP, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 1/12/2026, DJEN de 10/12/2026.)
+  > 1. A representação na ação penal pública condicionada é irretratável após o oferecimento da denúncia (CPP, art. 25, CP, art. 102), sendo inaplicável o perdão do ofendido (CP, art. 107, V) ao rito público condicionado.
+  > 2. A composição civil dos danos dos Juizados Especiais (Lei 9.099/1995, arts. 72 e 74) somente acarreta renúncia ao direito de representação se realizada antes do oferecimento da denúncia, em consonância com o CPP, art. 25 e CP, art. 102.
+  > 3. O acordo de não persecução penal (CPP, art. 28-A) exige confissão formal e não se admite quando rejeitado pelo investigado/denunciado.
+  > 4. Elementos de informação colhidos na fase inquisitorial, não confirmados em juízo sob o crivo do contraditório e em confronto com prova técnica e audiovisual, não bastam para fundamentar decreto condenatório.
+  > 5. Na fase de julgamento do mérito da ação penal, prevalece o princípio in dubio pro reo, de modo que a dúvida razoável quanto à existência dos fatos, à autoria ou à culpabilidade impede a condenação e conduz à improcedência da pretensão punitiva estatal, impondo-se a absolvição do réu com base no art. 386, VII, CPP.
+  > (APn n. 1.080/DF, relator Ministro Antonio Carlos Ferreira, Corte Especial, julgado em 2/12/2026, DJEN de 11/12/2026.)
 
-## 64. AgRg no REsp nº 2272840 / RN (STJ)
-- Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 10/12/2026.
-- Crime / Tema: Execução penal
-- Resumo: A remição por aprovação no ENCCEJA (nível fundamental) cabe mesmo após remição anterior pela conclusão do ensino médio no ENCCEJA: são fatos geradores distintos, sem bis in idem, pela razão de decidir do Tema 1.357/STJ. Agravo do MP desprovido; mantidos 177 dias remidos.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2272840.pdf
+## 65. HC nº 1058493 / BA (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 11/12/2026.
+- Crime / Tema: Organização criminosa · Lavagem de dinheiro · RIF · Acesso da defesa às provas · Prisão e medidas cautelares
+- Resumo: A falta de juntada dos RIFs do Coaf e dos ofícios de requisição compromete o controle judicial (Tema 990/STF) e a Súmula Vinculante 14. De ofício, o juízo deve juntá-los em 15 dias e decidir sobre a licitude e a contaminação das provas. HC denegado quanto à preventiva e ao trancamento.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1058493.pdf
 - Ementa oficial:
-  > DIREITO PENAL. EXECUÇÃO PENAL. AGRAVO REGIMENTAL. REMIÇÃO DE PENA PELO ESTUDO. ENCCEJA. FATOS GERADORES DISTINTOS. BIS IN IDEM AFASTADO. INOVAÇÃO RECURSAL QUANTO AO ACRÉSCIMO DO ART. 126, § 5º, DA LEP. AGRAVO DESPROVIDO.
-  > I. Caso em exame
-  > 1. Agravo regimental interposto contra decisão monocrática que negou provimento a recurso especial e manteve acórdão que declarou remidos 177 dias de pena pela aprovação integral no ENCCEJA 2024 – nível fundamental.
-  > 2. O recorrido já havia obtido, durante a execução, remição pela conclusão do ensino médio via ENCCEJA 2019. Agravante sustenta ocorrência de bis in idem, ausência de evolução educacional e impossibilidade do acréscimo de 1/3 previsto no art. 126, § 5º, da LEP.
-  > II. Questão em discussão
-  > 3. Há três questões em discussão: (i) saber se é cabível remição de pena pela aprovação integral no ENCCEJA 2024 – nível fundamental, quando já houve remição anterior pela conclusão do ensino médio via ENCCEJA 2019 durante a execução, sem configuração de bis in idem e sem exigência de progressão linear da escolaridade; (ii) saber se a remição por estudo pode ser reconhecida com base em fatos geradores distintos no mesmo sistema de avaliação (ENCCEJA), ainda que o nível posterior seja diverso e inferior ao previamente certificado; e (iii) saber se é possível conhecer, em agravo regimental, insurgência autônoma contra o acréscimo de um terço do art. 126, § 5º, da LEP não deduzida nas razões do recurso especial.
-  > III. Razões de decidir
-  > 4. A Terceira Seção, no Tema 1.357, fixou teses que autorizam a remição por aprovação em exames oficiais (ENEM/ ENCCEJA) durante a execução, ainda que haja certificação prévia do mesmo nível, por representar esforço educacional autônomo e fato gerador distinto da mera certificação.
-  > 5. Não há bis in idem quando a nova remição decorre de aprovação em exame correspondente a nível diverso, pois os fatos geradores são distintos e não há reaproveitamento integral de atividade educacional já utilizada na mesma execução.
-  > 6. A remição não se destina apenas a recompensar a elevação formal da escolaridade; basta a comprovação de atividade educacional efetiva desenvolvida durante o cumprimento da pena, aferida por aprovação em exame oficial, não sendo exigida progressão linear nem ordem cronológica entre certificações (LEP, art. 126; Resolução CNJ n. 391/2021).
-  > 7. A organização administrativa de oferta dos exames pelo sistema prisional não pode prejudicar o sentenciado que comprovadamente estudou e obteve aprovação integral, em atenção à finalidade ressocializadora da remição.
-  > 8. A insurgência específica contra o acréscimo de um terço do art. 126, § 5º, da LEP não comporta conhecimento, por configurar inovação recursal apresentada apenas no agravo regimental, ausente tese subsidiária previamente deduzida nas razões do recurso especial.
-  > IV. Dispositivo e tese
-  > 9. Resultado do Julgamento: Negado provimento ao agravo regimental.
-  > (AgRg no REsp n. 2.272.840/RN, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 1/12/2026, DJEN de 10/12/2026.)
+  > HABEAS CORPUS. ORGANIZAÇÃO CRIMINOSA, LAVAGEM DE CAPITAIS E CRIME CONTRA A ORDEM ECONÔMICA. PRISÃO PREVENTIVA. REPRESENTAÇÃO POLICIAL COM PARECER MINISTERIAL CONTRÁRIO. INTELIGÊNCIA DO ART. 311 DO CPP. FUNDAMENTAÇÃO IDÔNEA. CRIME PERMANENTE. RELATÓRIOS DE INTELIGÊNCIA FINANCEIRA. TEMAS 990 E 1.404 DO STF. SUSPENSÃO NACIONAL. AUSÊNCIA DE JUNTADA DOS RELATÓRIOS E DOS OFÍCIOS DE REQUISIÇÃO. SÚMULA VINCULANTE 14.
+  > 1. A representação policial autoriza a decretação da preventiva (art. 311 do CPP), e o parecer ministerial contrário não vincula o juiz. O decreto apontou fatos individualizados e afastou as cautelares do art. 319 do CPP com base em fato concreto. Na imputação de organização criminosa, crime permanente, não há falar em ausência de contemporaneidade. Condições pessoais favoráveis não bastam, isoladamente, para a revogação.
+  > 2. O Tema 990 do STF cuida do compartilhamento espontâneo de RIFs pelo Coaf; o Tema 1.404, da obtenção mediante requisição direta, sem tese de mérito fixada. Os requisitos da liminar de 2026 não se aplicam retroativamente de forma automática, e a suspensão nacional não alcança a ação penal nem o controle da liberdade.
+  > 3. A ausência de juntada dos RIFs e dos ofícios de requisição compromete o controle jurisdicional posterior (Tema 990) e a Súmula Vinculante 14, configurando constrangimento ilegal que justifica a concessão da ordem de ofício em extensão limitada. O exame originário da licitude dos relatórios por este Tribunal configuraria supressão de instância, e a ação penal tem lastro autônomo em investigação anterior, não havendo base para o trancamento.
+  > 4. Writ denegado. Ordem concedida de ofício, nos termos do dispositivo.
+  > (HC n. 1.058.493/BA, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 1/12/2026, DJEN de 11/12/2026.)
 
-## 65. AREsp nº 3356659 / DF (STJ)
-- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 10/12/2026.
-- Crime / Tema: Crimes ambientais · Outros crimes · Busca e apreensão
-- Resumo: A apreensão só se mantém enquanto houver interesse no processo (art. 118 do CPP); comprovada a propriedade (art. 120) e sem vínculo concreto entre o bem e o ilícito apurado, nesta fase, o bem deve ser restituído, sem prejuízo de reavaliação futura. Retroescavadeira apreendida em inquérito ambiental devolvida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3356659.pdf
-- Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. RELEVÂNCIA NO CASO CONCRETO (ART. 255-AE, II, DO RISTJ). RESTITUIÇÃO DE BEM APREENDIDO EM INVESTIGAÇÃO DE CRIME AMBIENTAL. REQUISITOS DO ART. 120 DO CPP. AUSÊNCIA DE INTERESSE PROCESSUAL NA MANUTENÇÃO DA APREENSÃO. AGRAVO CONHECIDO. RECURSO ESPECIAL PROVIDO.
-  > I. Caso em exame
-  > 1. O recurso. Agravo em recurso especial contra decisão que inadmitiu recurso especial interposto contra acórdão que manteve a apreensão de retroescavadeira, indeferindo pedido de restituição, no âmbito de inquérito policial instaurado para apurar supostos crimes ambientais e parcelamento irregular do solo.
-  > 2. Fato relevante. Propriedade do bem incontroversa, com registro em nome do recorrente. Apreensão amparada em relato de servidores de fiscalização sobre uso do equipamento no local, sem constatação direta, por agentes de segurança, de conduta ilícita. Ausência, até então, de laudo técnico nos autos do inquérito. Parecer do MPF favorável ao provimento do recurso.
-  > 3. As decisões anteriores. Tribunal local negou a restituição, com fundamento nos arts. 118 e 120 do Código de Processo Penal e no art. 25 da Lei 9.605/1998, em razão de interesse processual na manutenção da apreensão e eventual perdimento ao término da instrução.
-  > II. Questão em discussão
-  > 4. Saber se é devida ou não a restituição do bem ao terceiro sem envolvimento na prática do crime.
-  > III. Razões de decidir
-  > 5. A propriedade do bem está comprovada e não há controvérsia quanto ao domínio, atendendo-se ao requisito do art. 120 do CPP quanto à inexistência de dúvida sobre o direito do reclamante.
-  > 6. Inexiste demonstração concreta de interesse processual na manutenção da apreensão: não houve constatação direta, pelos policiais civis, de conduta ilícita vinculada ao uso do equipamento, e os relatos administrativos não estabelecem vínculo suficientemente específico entre o proprietário do bem e a prática delitiva em apuração.
-  > 7. O art. 118 do CPP autoriza a manutenção da apreensão apenas enquanto houver interesse no processo; ausente necessidade probatória atual que justifique a constrição, a medida mostra-se desprovida de lastro idôneo.
-  > 8. Não há, no momento, hipótese legal de perdimento apta a afastar a restituição; a aplicação do art. 25, § 5º, da Lei 9.605/1998 pressupõe a verificação da infração e a utilização do bem como instrumento do ilícito, o que não se evidencia pelos elementos constantes dos autos nesta fase investigativa - até porque não foram apontados indícios de participação do recorrente na conduta.
-  > 9. A restituição não impede reavaliação futura da medida, caso sobrevenham elementos probatórios adicionais.
-  > IV. Dispositivo e tese
-  > 10. Resultado do Julgamento: Agravo conhecido para dar provimento ao recurso especial, em sintonia com o parecer do MPF, determinando-se a restituição do bem apreendido ao recorrente.
-  > Tese de julgamento:
-  > 1. A restituição de coisa apreendida deve ser deferida quando comprovada a propriedade e ausente demonstração concreta de interesse processual na sua manutenção, nos termos do art. 120 do CPP.
-  > (AREsp n. 3.356.659/DF, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 1/12/2026, DJEN de 10/12/2026.)
+## 66. HC nº 253.137 / SP (STF)
+- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 11/12/2026.
+- Crime / Tema: Crimes contra a Administração Pública · Peculato · Competência · Nulidade processual
+- Resumo: Cabe à Justiça Eleitoral a ação penal cuja narrativa liga contribuição de campanha às fraudes em licitações, ainda que a denúncia não impute crime eleitoral. Ordem concedida para anular os atos decisórios e remeter a ação à Justiça Eleitoral (art. 567 do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-253137.pdf
 
-## 66. RE nº 1.635.749 / RS (STF)
-- Decisão monocrática. Relatora: Min.ª Cármen Lúcia. Primeira Turma. Publicado em 10/12/2026.
-- Crime / Tema: Crimes militares · ANPP
-- Resumo: Segundo precedentes do STF, ainda sem decisão definitiva da Corte, o ANPP (art. 28-A do CPP) é aplicável ao processo penal militar, e a Súmula 18 do STM não o veda em abstrato. Acórdão do STM cassado; o juízo militar deve reapreciar a homologação do acordo quanto aos requisitos legais.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1635749.pdf
+## 67. Rcl nº 103.361 / SC (STF)
+- Decisão monocrática. Relator: Min. Dias Toffoli. Segunda Turma. Publicado em 11/12/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
+- Resumo: Ato infracional pretérito não revela dedicação a atividades criminosas e não justifica a fração mínima do tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006). Reclamação procedente para refazer a dosimetria com o redutor de 2/3.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-103361.pdf
 
-## 67. ARE nº 1.632.959 / SC (STF)
-- Decisão monocrática. Relator: Min. Alexandre de Moraes. Primeira Turma. Publicado em 10/12/2026.
-- Crime / Tema: Execução penal
-- Resumo: Segundo o STJ, o descumprimento do monitoramento eletrônico na prisão domiciliar (falta grave) gera só as consequências do art. 146-C, parágrafo único, da LEP, sem base legal para interromper a pena um dia por violação. O STF negou seguimento ao ARE do MP (sem repercussão geral demonstrada, ofensa reflexa, Súmula 279), sem julgar o mérito.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1632959.pdf
+## 68. AgR na Rcl nº 101.717 / RN (STF)
+- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 11/12/2026.
+- Crime / Tema: Crimes contra a administração da justiça · Dosimetria · Prescrição
+- Resumo: A pena mínima maior do falso testemunho (art. 342 do CP, Lei 12.850/2013) não retroage. Por HC de ofício, refeita a dosimetria, a pena de um dos réus cai para 1 ano e 2 meses e prescreve (art. 110 anterior à Lei 12.234/2010). Reclamação sem seguimento.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-101717.pdf
 
-## 68. ARE nº 1.633.050 / RS (STF)
-- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 10/12/2026.
-- Crime / Tema: Execução penal
-- Resumo: Segundo o STJ, se sobrevém condenação a pena restritiva de direitos incompatível com a privativa em execução, a solução é suspender a restritiva, sem convertê-la nem unificar as penas (art. 44, §§ 4º e 5º, do CP). O STF negou seguimento ao ARE do MP por ofensa reflexa, sem julgar o mérito.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1633050.pdf
+## 69. HC nº 280.709 / SP (STF)
+- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 11/12/2026.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Prisão e medidas cautelares
+- Resumo: A sentença condenatória deve decidir fundamentadamente sobre a manutenção da preventiva (art. 387, § 1º, do CPP); se não o faz, a custódia fica sem título fundamentado; ordem parcialmente concedida para o juiz reavaliar a prisão. Sem revogação imediata da prisão.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-280709.pdf
 
-## 69. ARE nº 1.635.880 / SC (STF)
-- Decisão monocrática. Relator: Min. Edson Fachin (Presidente). Publicado em 10/12/2026.
-- Crime / Tema: Execução penal
-- Resumo: Segundo o TJSC, que aplicou o Tema 1.357/STJ, as aprovações no ENEM e no ENCCEJA são fatos geradores autônomos de remição pelo estudo e somá-las não é bis in idem, salvo reutilização do mesmo fato gerador. O Presidente do STF negou seguimento ao ARE do MP (Súmula 279), sem julgar o mérito.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1635880.pdf
-
-## 70. HC nº 277.001 / BA (STF)
-- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 10/12/2026.
-- Crime / Tema: Crimes contra a honra · Cabimento do HC
-- Resumo: Matéria jornalística de interesse público que critica magistrado, ainda que de forma dura, sem imputar fato criminoso ou desonroso, é atípica (liberdade de imprensa; arts. 5º, IV, e 220 da CF); no caso, o texto usou expressões hipotéticas e se apoiou em documentos oficiais. HC concedido de ofício contra decisão monocrática do Presidente do STJ já transitada em julgado, com absolvição de difamação e injúria (art. 386, III, do CPP).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-277001.pdf
+## 70. Rcl nº 103.402 / SP (STF)
+- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 11/12/2026.
+- Crime / Tema: Roubo · Furto · Execução penal
+- Resumo: Reincidência, gravidade abstrata e longo saldo de pena, isoladamente, não bastam para exigir exame criminológico na progressão (SV 26), sobretudo com bom comportamento. Reclamação do MP improcedente.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-103402.pdf

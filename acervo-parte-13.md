@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 13 de 116 (decisões 121 a 130)
+# Acervo de Jurisprudência — Cury Advogados — parte 13 de 120 (decisões 121 a 130)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1043 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1080 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,112 +8,202 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 121. REsp nº 2288352 / MT (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 02/12/2026.
-- Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Inviolabilidade de domicílio
-- Resumo: Cumprir mandado de prisão civil não autoriza busca domiciliar por outros ilícitos, e admissão verbal sem consentimento comprovado não legitima a entrada; provas ilícitas e absolvição da posse de arma (art. 12 da Lei 10.826/2003).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2288352.pdf
-
-## 122. AREsp nº 3283787 / PE (STJ)
-- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 02/12/2026.
-- Crime / Tema: Roubo · Reconhecimento de pessoa
-- Resumo: Reconhecimento viciado só ratificado em juízo continua contaminado (art. 226 do CPP; Tema 1.258/STJ), e a posse do celular de uma das vítimas, por si só, não prova a participação no roubo; absolvição restabelecida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3283787.pdf
-
-## 123. AREsp nº 3315758 / SP (STJ)
-- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 02/12/2026.
-- Crime / Tema: Crimes de falso · Reconhecimento de pessoa
-- Resumo: Reconhecimento fotográfico sem as cautelas do art. 226 do CPP e desmentido em juízo, confissão do corréu no ANPP sem contraditório (art. 155 do CPP) e laudos inconclusivos não sustentam a condenação; agravo não conhecido, mas HC de ofício restabelece a absolvição por falsidade ideológica.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3315758.pdf
-
-## 124. REsp nº 2289524 / MG (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 02/12/2026.
-- Crime / Tema: Armas de fogo (Estatuto do Desarmamento)
-- Resumo: A falta de apreensão da arma não é desaparecimento dos vestígios do disparo: sem exame de corpo de delito e sem demonstrar a impossibilidade da perícia (art. 167 do CPP), a prova testemunhal não prova a materialidade do art. 15 da Lei 10.826/2003; absolvição, mantidas as condenações por furto e ameaça.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2289524.pdf
-
-## 125. RE nº 1.624.719 / SP (STF)
-- Decisão colegiada. Relator: Min. André Mendonça; redator do acórdão: Min. Luiz Fux. Segunda Turma. Publicado em 02/12/2026.
-- Crime / Tema: Roubo · Execução penal
-- Resumo: A hediondez do crime, para excluir benefício executório como a comutação, é aferida pela lei vigente na data do fato (art. 5º, XL, da CF); TJSP deve reexaminar o pedido de comutação.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1624719.pdf
+## 121. AREsp nº 3364452 / MG (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
+- Crime / Tema: Violência doméstica · Testemunho indireto
+- Resumo: Relato da vítima só na delegacia, reproduzido em juízo por policiais que não presenciaram os fatos (testemunho indireto), não sustenta condenação (art. 155 do CPP); restabelecida a absolvição por lesão corporal em violência doméstica.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3364452.pdf
 - Ementa oficial:
-  > RECURSO EXTRAORDINÁRIO. EXECUÇÃO PENAL. CRIME DE ROUBO MAJORADO. PLEITO DE COMUTAÇÃO DE PENA. DECRETO PRESIDENCIAL Nº 11.846/2023. SUPERVENIÊNCIA DO CARÁTER HEDIONDO DO CRIME. IRRETROATIVIDADE DA LEI PENAL MAIS GRAVOSA. RECURSO PROVIDO.
-  > I. CASO EM EXAME
-  > 1. Recurso extraordinário manejado, com arrimo na alínea a do permissivo constitucional, contra acórdão que deu provimento a agravo em execução penal interposto pelo Ministério Público do Estado de São Paulo, assentando que “a hediondez do crime, para efeito de análise da concessão de indulto ou comutação, deve ser aferida no momento da edição da norma que institui o benefício e não na data da prática do delito.”
-  > II. QUESTÃO EM DISCUSSÃO
-  > 2. A questão em discussão consiste em saber se a aferição do caráter hediondo do crime deve ser realizada com base na data da edição do decreto presidencial ou na legislação vigente na data do crime.
-  > III. RAZÕES DE DECIDIR
-  > 3. No julgamento do HC 267.297-AgR, a Segunda Turma deste Supremo Tribunal Federal sufragou entendimento no sentido de que “a vedação à comutação de pena, prevista em decreto presidencial, não pode alcançar delitos que não eram classificados como hediondos à época de sua prática, sob pena de retroatividade in malam partem”, definindo, ainda, que “a hediondez do crime, para fins de exclusão de benefícios executórios, deve ser aferida conforme a legislação vigente no momento do fato”.
-  > 4. In casu, o acórdão recorrido, quanto ao momento de aferição do caráter hediondo do crime, assentou que “a hediondez do crime, para efeito de análise da concessão de indulto ou comutação, deve ser aferida no momento da edição da norma que institui o benefício e não na data da prática do delito.”
-  > 5. A leitura dos fundamentos da decisão ora impugnada revela que o Tribunal de origem divergiu da orientação recentemente firmada sobre a matéria.
-  > IV. DISPOSITIVO
-  > 6. Recurso provido.
-  > (STF, RE n. 1.624.719/SP, relator Ministro André Mendonça, redator do acórdão Ministro Luiz Fux, Segunda Turma, julgado em 3/11/2026, DJe de 2/12/2026.)
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. LESÃO CORPORAL NO ÂMBITO DOMÉSTICO. SENTENÇA ABSOLUTÓRIA REFORMADA EM APELAÇÃO MINISTERIAL. VÍTIMA NÃO OUVIDA EM JUÍZO. AUTORIA AMPARADA NO RELATO DA OFENDIDA NA DELEGACIA. POLICIAIS QUE NÃO PRESENCIARAM A AGRESSÃO. DEPOIMENTOS LIMITADOS À REPRODUÇÃO DESSA NARRATIVA. REVALORAÇÃO JURÍDICA DE PREMISSAS FIXADAS NO ACÓRDÃO. VIOLAÇÃO DO ART. 155 DO CPP CONFIGURADA. TESTEMUNHOS DE "OUVIR DIZER" INSUFICIENTES ATÉ PARA A PRONÚNCIA. APLICAÇÃO DO TEMA N. 1.260/STJ. ABSOLVIÇÃO RESTABELECIDA. PROVIMENTO.
+  > I. Caso em exame
+  > 1. Agravo em recurso especial interposto pela defesa contra decisão que inadmitiu o recurso especial pela incidência da Súmula n. 7/STJ. O recurso especial impugna acórdão que deu provimento à apelação do Ministério Público para reformar a sentença absolutória, proferida com fundamento no art. 386, VII, do CPP, e condenar o réu como incurso no art. 129, § 9º, do CP, à pena de 3 (três) meses de detenção, em regime aberto, com suspensão condicional da pena pelo prazo de 2 (dois) anos.
+  > 2. Segundo a denúncia, o réu teria segurado a companheira pelo pescoço e desferido socos em seu rosto e em seu estômago, além de furar o pneu de sua bicicleta e empurrá-la ao chão.
+  > 3. A vítima não foi ouvida em juízo. O Tribunal de origem apoiou a autoria no relato que ela prestou na delegacia, reforçado pelos depoimentos judiciais de dois policiais militares que atenderam a ocorrência e reproduziram o que lhes foi narrado pela ofendida.
+  > II. Questão em discussão
+  > 4. A questão em discussão consiste em saber se a condenação pode apoiar-se no relato extrajudicial da vítima, não repetido em juízo, e no testemunho indireto dos policiais que apenas o reproduziram, à luz do art. 155 do CPP.
+  > III. Razões de decidir
+  > 5. A controvérsia dispensa o reexame de provas. Basta a revaloração jurídica das premissas fixadas no próprio acórdão recorrido, que registra a ausência de oitiva judicial da vítima e a natureza indireta dos depoimentos policiais.
+  > 6. O art. 155 do CPP veda a condenação fundada exclusivamente nos elementos informativos da investigação. Esses elementos somente se aproveitam quando repetidos em juízo ou corroborados por provas produzidas na instrução.
+  > 7. A Terceira Seção, no julgamento do Tema n. 1.260/STJ, firmou que o testemunho indireto, ainda que produzido em juízo, não basta isoladamente sequer para a pronúncia. Com maior razão, não sustenta a condenação.
+  > 8. No caso, os policiais limitaram-se a reproduzir a mesma narrativa colhida na fase policial, sem fonte própria de conhecimento sobre a autoria. O que perceberam diretamente, assim como a ficha de atendimento e o laudo indireto, comprova a lesão, mas não quem a causou. Em juízo, o réu negou a agressão.
+  > IV. Dispositivo
+  > 9. Agravo conhecido para dar provimento ao recurso especial e restabelecer a sentença absolutória.
+  > (AREsp n. 3.364.452/MG, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
 
-## 126. AgR no ARE nº 1.623.946 / MG (STF)
-- Decisão colegiada. Relator: Min. Luiz Fux. Segunda Turma. Publicado em 02/12/2026.
-- Crime / Tema: ANPP
-- Resumo: Mantido o acórdão que, após reclassificar a conduta na apelação, mandou os autos ao MP para avaliar o ANPP (art. 28-A do CPP); matéria infraconstitucional e art. 227, § 4º, da CF não prequestionado; agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1623946.pdf
+## 122. AREsp nº 3361575 / SP (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
+- Crime / Tema: Receptação · Nulidade processual
+- Resumo: Condenar por receptação, imputada só nos debates, réu denunciado por furto mediante fraude, sem o rito do art. 384 do CPP, viola a correlação; em recurso exclusivo da defesa, absolvição.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3361575.pdf
 - Ementa oficial:
-  > AGRAVO INTERNO NO RECURSO EXTRAORDINÁRIO COM AGRAVO. PENAL E PROCESSUAL PENAL. ALEGAÇÃO DE VIOLAÇÃO AO ARTIGO 227, §4º, DA CONSTITUIÇÃO FEDERAL. AUSÊNCIA DE PREQUESTIONAMENTO DA NORMA CONSTITUCIONAL TIDA POR VIOLADA. INCIDÊNCIA DA SÚMULA 282 DO SUPREMO TRIBUNAL FEDERAL. ANÁLISE DO ART. 28-A DO CPP, CÓDIGO PENAL E ESTATUTO DA CRIANÇA E DO ADOLESCENTE. MATÉRIA INFRACONSTITUCIONAL. APELAÇÃO. RECLASSIFICAÇÃO DA CONDUTA ACÓRDÃO RECORRIDO QUE DETERMINA REMESSA DOS AUTOS AO MINISTÉRIO PÚBLICO. ACORDO DE NÃO PERSECUÇÃO PENAL. NÃO IMPOSIÇÃO DO ACORDO PELO PODER JUDICIÁRIO. CONSONÂNCIA COM A JURISPRUDÊNCIA DO SUPREMO TRIBUNAL FEDERAL. AGRAVO INTERNO DESPROVIDO.
-  > I. CASO EM EXAME
-  > 1. Agravo interno interposto em face de decisão que negou provimento ao agravo em recurso extraordinário, assentando a ausência de prequestionamento do dispositivo constitucional tido por violado; a índole infraconstitucional da controvérsia pertinente à análise do art. 28-A, do Código de Processo Penal, e do Estatuto da Criança e do Adolescente; e a consonância do acórdão recorrido com a jurisprudência desta Corte na matéria referente ao oferecimento de acordo de não persecução penal - ANPP - pelo Ministério Público.
-  > II. QUESTÃO EM DISCUSSÃO
-  > 2. Há três questões em discussão: (i) saber se é admissível o recurso extraordinário em que o dispositivo constitucional apontado como violado não foi debatido pelas instâncias de origem; (ii), saber se as alegações relacionadas ao oferecimento de acordo de não persecução penal, fundadas no art. 28-A, do Código de Processo Penal, e no Estatuto da Criança e do Adolescente, revelam ofensa direta à Constituição Federal; e (iii), saber se o entendimento adotado pela Corte de origem, acerca da não imposição ao Ministério Público o oferecimento de acordo de não persecução penal, está de acordo com a jurisprudência desta Corte na matéria.
-  > III. RAZÕES DE DECIDIR
-  > 3. O art.227, §4º, da Constituição Federal, tido por violado, não foi debatido no acórdão recorrido. Além disso, os embargos de declaração opostos não sanaram tal omissão, faltando, ao caso, o necessário prequestionamento da matéria constitucional, o que inviabiliza a pretensão de exame do recurso extraordinário. Incide, portanto, o óbice da Súmula 282 do Supremo Tribunal Federal: “É inadmissível o recurso extraordinário, quando não ventilada, na decisão recorrida, a questão federal suscitada”.
-  > 4. Para divergir do entendimento adotado pela Corte de origem a respeito do cabimento, em tese, do acordo de não persecução penal, seria necessária a análise da legislação infraconstitucional aplicável à espécie (Código de Processo Penal, Código Penal e Lei nº 8.069/90), o que se mostra inviável em sede de recurso extraordinário.
-  > 5. O entendimento adotado pelo acórdão recorrido se mostra em consonância com a jurisprudência desta Corte quanto à matéria, no sentido de que no sentido de que “não cabe ao Poder Judiciário impor ao Ministério Público obrigação de ofertar acordo em âmbito penal” (HC 194.677, Rel. Min. Gilmar Mendes, Segunda Turma, DJe de 13/09/2021).
-  > IV. DISPOSITIVO
-  > 6. Agravo interno desprovido.
-  > (STF, AgR no ARE n. 1.623.946/MG, relator Ministro Luiz Fux, Segunda Turma, julgado em 30/11/2026, DJe de 2/12/2026.)
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. CONDENAÇÃO POR RECEPTAÇÃO. RÉU DENUNCIADO POR COAUTORIA EM FURTO MEDIANTE FRAUDE. TRANSFERÊNCIAS VIA PIX DE R$ 1,8 MIL PARA SUAS CONTAS. NOVA IMPUTAÇÃO FORMULADA ORALMENTE NOS DEBATES. COTEJO ENTRE A PEÇA ACUSATÓRIA E O TIPO PENAL. SÚMULA N. 7/STJ AFASTADA. RECEBIMENTO POSTERIOR DOS VALORES E CIÊNCIA DA PROCEDÊNCIA ILÍCITA NÃO DESCRITOS NA DENÚNCIA. MUTATIO LIBELLI SEM O RITO DO ART. 384 DO CPP. NULIDADE RECONHECIDA EM RECURSO EXCLUSIVO DA DEFESA. ABSOLVIÇÃO QUE SE IMPÕE, SOB PENA DE REFORMATIO IN PEJUS. PRECEDENTE DA QUINTA TURMA. PROVIMENTO.
+  > I. Caso em exame
+  > 1. Agravo em recurso especial interposto pela defesa contra decisão que inadmitiu o recurso especial com fundamento na Súmula n. 7/STJ. O réu foi denunciado por coautoria em furto mediante fraude, porque teria recebido em suas contas bancárias duas transferências via PIX, no total de R$ 1.800,00, feitas com o aparelho celular furtado da vítima. Nos debates, o Ministério Público aditou oralmente a denúncia para imputar-lhe o crime de receptação, e a sentença condenou-o à pena de 1 (um) ano de reclusão, em regime aberto, e 10 (dez) dias-multa, substituída a pena privativa de liberdade por prestação de serviços à comunidade. O Tribunal de origem manteve a condenação, por entender configurada a mera emendatio libelli.
+  > II. Questão em discussão
+  > 2. A questão em discussão consiste em saber se a condenação por receptação, em processo instaurado por denúncia de coautoria em furto e sem a observância do rito do art. 384 do CPP, ofende o princípio da correlação e, em caso positivo, qual a consequência em recurso exclusivo da defesa.
+  > III. Razões de decidir
+  > 3. A decisão de inadmissão limitou-se a invocar a Súmula n. 7/STJ, e o agravo demonstrou que a controvérsia é de direito. Saber se a denúncia descreve os fatos que configuram a receptação é questão que se resolve pelo cotejo entre a peça acusatória e o tipo penal, sem alteração de premissa fática fixada na origem. O recurso especial, por sua vez, indicou o dispositivo violado e expôs com clareza a controvérsia, o que afasta a Súmula n. 284/STF arguida pelo Ministério Público estadual.
+  > 4. O réu defende-se dos fatos descritos na denúncia, e não da capitulação jurídica. A nova definição jurídica que dependa de elemento ou circunstância da infração penal não contida na acusação exige o aditamento, a oitiva da defesa no prazo de 5 (cinco) dias, a possibilidade de arrolar testemunhas e o novo interrogatório do acusado (art. 384, caput e §§ 2º e 4º, do CPP).
+  > 5. A denúncia descreveu a participação do réu na própria subtração, em unidade de desígnios com o autor do furto. A sentença afastou essa participação e condenou-o por receber valores que sabia ser produto de crime alheio, fato e elemento subjetivo do tipo que a denúncia não continha e que se extraíram da prova da instrução. Configurou-se a mutatio libelli, e o aditamento oral nos debates, seguido de imediato da sentença, sem a oitiva da defesa no prazo legal nem a oportunidade de prova e de novo interrogatório, não supriu o rito do art. 384 do CPP.
+  > 6. Em recurso exclusivo da defesa, reconhecida a mutatio libelli sem a observância do art. 384 do CPP, cabe a absolvição do réu, e não a anulação da sentença com o retorno dos autos à origem para aditamento, providência que agravaria a sua situação e é vedada em segundo grau pela Súmula n. 453/STF.
+  > IV. Dispositivo
+  > 7. Agravo conhecido para dar provimento ao recurso especial.
+  > (AREsp n. 3.361.575/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
 
-## 127. RHC nº 280.590 / PE (STF)
-- Decisão monocrática. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 02/12/2026.
-- Crime / Tema: Crimes militares · Estelionato · Crimes de falso · ANPP
-- Resumo: O ANPP (art. 28-A do CPP) é aplicável na Justiça Militar da União, contra a Súmula 18 do STM; concedida em parte a ordem, em favor da investigada civil, para o MPM verificar os requisitos no caso concreto e se manifestar motivadamente sobre o acordo.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-280590.pdf
-
-## 128. RHC nº 280.525 / MS (STF)
-- Decisão monocrática. Relator: Min. Luiz Fux. Segunda Turma. Publicado em 02/12/2026.
-- Crime / Tema: Roubo · Execução penal
-- Resumo: Hediondez superveniente do roubo com arma de fogo não impede a comutação do Decreto 12.790/2025: a hediondez se afere pela lei da data do fato; RHC provido para nova análise do pedido pelo tribunal de origem.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-280525.pdf
-
-## 129. REsp nº 2263416 / SP (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 01/12/2026.
-- Crime / Tema: Roubo · Reconhecimento de pessoa
-- Resumo: Reconhecimento fotográfico em que só o suspeito tinha a tatuagem descrita pela vítima é inválido (art. 226 do CPP; Tema 1.258/STJ), e confissão informal relatada por policiais não prova a autoria; absolvição por roubo majorado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2263416.pdf
+## 123. AREsp nº 2684774 / SC (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
+- Crime / Tema: Crimes contra a ordem tributária
+- Resumo: Ser sócia administradora não prova autoria nem dolo no não recolhimento de ICMS declarado (art. 2º, II, da Lei 8.137/1990): vedada a responsabilidade penal objetiva; absolvição.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2684774.pdf
 - Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. RECURSO ESPECIAL. ROUBO MAJORADO. ART. 157, § 2º, II, E § 2º-A, I, DO CP. RECONHECIMENTO FOTOGRÁFICO. ART. 226 DO CPP. NÃO OBSERVÂNCIA DAS FORMALIDADES LEGAIS. VÍTIMA QUE IDENTIFICOU O SUSPEITO EM PAINEL FOTOGRÁFICO NO QUAL APENAS ELE OSTENTAVA A CARACTERÍSTICA FÍSICA DESCRITA. TATUAGEM SOB OS OLHOS. PROCEDIMENTO DESPROVIDO DE CONFIABILIDADE. TEMA N. 1.258/ STJ. PRECEDENTES. CONFISSÃO INFORMAL. RELATO INDIRETO DE POLICIAIS. INADMISSIBILIDADE. AUSÊNCIA DE PROVAS AUTÔNOMAS E INDEPENDENTES DE AUTORIA. ABSOLVIÇÃO. ART. 386, VII, DO CPP.
-  > 1. A controvérsia restringe-se à validade do reconhecimento fotográfico realizado em desconformidade com o art. 226 do Código de Processo Penal, à possibilidade de valoração de alegada confissão informal reportada por policiais e à suficiência das provas remanescentes para sustentar a condenação pela prática do crime de roubo majorado.
-  > 2. Não incide o óbice da Súmula 7/STJ quando a controvérsia demanda apenas a revaloração jurídica de fatos expressamente reconhecidos pelas instâncias ordinárias.
-  > 3. A Terceira Seção desta Corte, ao julgar o Tema n. 1.258/STJ, reafirmou o entendimento firmado no HC n. 598.886/RS de que as formalidades previstas no art. 226 do Código de Processo Penal constituem garantia de confiabilidade do reconhecimento de pessoas, não podendo o ato produzido em desconformidade com o modelo legal servir, isoladamente ou de modo determinante, de fundamento para a condenação.
-  > 4. Hipótese em que a própria moldura fática delineada no acórdão recorrido evidencia que a vítima identificou o recorrente em conjunto fotográfico no qual apenas ele apresentava a característica física distintiva anteriormente descrita, consistente em tatuagem sob os olhos, circunstância apta a comprometer a higidez e a confiabilidade do reconhecimento.
-  > 5. Conforme assentado pela Sexta Turma no HC n. 742.112/SP, a existência de traço físico singular exige especial cautela na composição do alinhamento fotográfico, a fim de evitar direcionamentos indevidos e reduzir o risco de reconhecimentos equivocados.
-  > 6. A Terceira Seção, no julgamento do AREsp n. 2.123.334/MG, firmou orientação no sentido de que declarações autoincriminatórias extrajudiciais somente podem ser validamente valoradas quando formalmente documentadas e produzidas com observância das garantias constitucionais e processuais pertinentes, não se equiparando a confissão regularmente colhida o relato judicial de policiais acerca de suposta admissão informal da prática delitiva.
-  > 7. Afastados o reconhecimento fotográfico inválido e a alegada confissão informal, remanescem elementos insuficientes para a comprovação da autoria, uma vez que a vítima não realizou reconhecimento pessoal em juízo, os policiais não presenciaram os fatos e não houve prisão em flagrante, recuperação da res furtiva ou apreensão da arma supostamente empregada no crime.
-  > 8. Ausentes provas autônomas e judicializadas aptas a demonstrar a autoria delitiva para além de dúvida razoável, impõe-se a absolvição do recorrente, nos termos do art. 386, VII, do Código de Processo Penal.
-  > 9. Prejudicado o exame das teses subsidiárias relativas à dosimetria da pena e ao regime inicial de cumprimento da pena.
-  > 10. Recurso especial provido para absolver o recorrente da imputação prevista no art. 157, § 2º, II, e § 2º-A, I, do Código Penal, com fundamento no art. 386, VII, do Código de Processo Penal.
-  > (REsp n. 2.263.416/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 26/11/2026, DJEN de 1/12/2026.)
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. CONDENAÇÃO POR APROPRIAÇÃO INDÉBITA TRIBUTÁRIA EM CONTINUIDADE DELITIVA. ICMS DECLARADO E NÃO RECOLHIDO EM 32 PERÍODOS. DÉBITO DE R$ 1,3 MILHÃO. AGRAVO CONHECIDO EM DECISÃO ANTERIOR. RECUSA DO ANPP MANTIDA PELO ÓRGÃO REVISOR DO MINISTÉRIO PÚBLICO. PEDIDO DE ABSOLVIÇÃO. REVALORAÇÃO JURÍDICA DE PREMISSAS INCONTROVERSAS. ÓBICE DA SÚMULA N. 7/STJ AFASTADO. AUTORIA FUNDADA NA CONDIÇÃO DE SÓCIA ADMINISTRADORA E EM PRESUNÇÕES. CIÊNCIA DO NÃO RECOLHIMENTO NÃO DEMONSTRADA. RESPONSABILIDADE PENAL OBJETIVA VEDADA. DOLO DE APROPRIAÇÃO NÃO EVIDENCIADO. ABSOLVIÇÃO QUE SE IMPÕE. DEMAIS TESES PREJUDICADAS. PROVIMENTO.
+  > I. Caso em exame
+  > 1. Agravo em recurso especial interposto pela ré contra decisão que inadmitiu o recurso especial. A ré foi condenada a 1 (um) ano, 1 (um) mês e 10 (dez) dias de detenção, substituída a pena por prestação de serviços à comunidade, por não ter recolhido o ICMS declarado e cobrado de consumidores finais em 32 períodos de apuração, entre novembro de 2016 e janeiro de 2020, na condição de sócia administradora de fábrica de móveis.
+  > 2. Em decisão anterior, o agravo foi conhecido e o recurso especial provido para viabilizar o exame do acordo de não persecução penal. Mantida a recusa do acordo pelo órgão revisor do Ministério Público, retomou-se o exame das demais teses do recurso especial.
+  > II. Questão em discussão
+  > 3. A questão em discussão consiste em saber se a condenação pode apoiar-se na condição de sócia administradora, na ciência das dificuldades financeiras da empresa e na presunção de que a ré conhecia o não recolhimento do tributo.
+  > III. Razões de decidir
+  > 4. A pretensão não exige reexame de provas. Pede-se a revaloração jurídica das premissas fixadas pelas instâncias ordinárias, o que afasta o óbice da Súmula n. 7/STJ.
+  > 5. A sentença registrou que as testemunhas confirmaram a versão de que a administração financeira da empresa cabia ao então marido da ré. Nos embargos de declaração, o Tribunal de origem reconheceu que o acórdão não continha prova testemunhal de que ela conhecesse o não pagamento do tributo.
+  > 6. A condição de sócio administrador é fato penalmente neutro. A autoria fundada nessa condição, no dever genérico de zelar pela empresa e na suposição de que os cônjuges conversariam sobre a contabilidade configura responsabilidade penal objetiva e inverte o ônus da prova, que é da acusação.
+  > 7. O crime do art. 2º, II, da Lei n. 8.137/1990 exige dolo de apropriação, conforme a tese firmada pelo Supremo Tribunal Federal no RHC n. 163.334/SC. Sem a ciência do não recolhimento, a reiteração dos períodos inadimplidos não demonstra o dolo da ré.
+  > 8. A absolvição prejudica as demais teses do recurso especial.
+  > IV. Dispositivo
+  > 9. Recurso especial provido para absolver a ré, com fundamento no art. 386, V, do CPP.
+  > (AREsp n. 2.684.774/SC, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
 
-## 130. REsp nº 2270553 / MG (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 01/12/2026.
-- Crime / Tema: Roubo · Reconhecimento de pessoa
-- Resumo: Ratificar em juízo reconhecimento fotográfico feito sem o art. 226 do CPP não cria prova autônoma (Tema 1.258/STJ); absolvição por roubo majorado tentado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2270553.pdf
+## 124. AgRg no AREsp nº 3050727 / SC (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
+- Crime / Tema: Crimes contra a ordem tributária
+- Resumo: Autoria de sonegação de ICMS (art. 1º da Lei 8.137/1990) não decorre só do contrato social e de presunções, com o ônus transferido à defesa: vedada a responsabilidade penal objetiva; absolvição.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3050727.pdf
 - Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. RECURSO ESPECIAL. ROUBO MAJORADO TENTADO. RECONHECIMENTO FOTOGRÁFICO. ART. 226 DO CPP. TEMA REPETITIVO N. 1.258/STJ. NÃO OBSERVÂNCIA DAS FORMALIDADES LEGAIS. INVALIDADE DO RECONHECIMENTO INICIAL. CONFIRMAÇÃO EM JUÍZO PELA VÍTIMA. AUSÊNCIA DE AUTONOMIA PROBATÓRIA. CONTAMINAÇÃO DA MEMÓRIA DO RECONHECEDOR. TESE 3.3. DEPOIMENTOS POLICIAIS MERAMENTE CORROBORATIVOS DO ATO VICIADO. EXCEÇÃO DA TESE 3.6 NÃO CONFIGURADA. VÍTIMA QUE APENAS HAVIA VISTO O ACUSADO "DE VISTA". INEXISTÊNCIA DE PROVAS INDEPENDENTES DE AUTORIA. ABSOLVIÇÃO. ART. 386, VII, DO CPP.
-  > 1. A Terceira Seção do Superior Tribunal de Justiça, no julgamento do Tema Repetitivo n. 1.258, firmou orientação no sentido de que as formalidades previstas no art. 226 do Código de Processo Penal possuem observância obrigatória tanto na fase inquisitorial quanto em juízo, sendo inválido o reconhecimento realizado em desconformidade com o procedimento legal.
-  > 2. Hipótese em que o recorrente foi apontado como autor do delito por meio de reconhecimento fotográfico realizado na delegacia, mediante exibição de fotografias de suspeitos à vítima, sem observância das cautelas estabelecidas no art. 226 do Código de Processo Penal.
-  > 3. A mera ratificação, em juízo, da identificação anteriormente realizada em procedimento de reconhecimento inválido não constitui prova autônoma apta a sustentar a condenação, porquanto subsiste relação de dependência causal entre o ato originariamente viciado e a posterior afirmação de autoria, incidindo a Tese 3.3 do Tema n. 1.258/STJ.
-  > 4. Os depoimentos dos policiais militares que se limitam a relatar o reconhecimento realizado pela vítima e as providências adotadas no atendimento da ocorrência não configuram elemento probatório independente capaz de corroborar a autoria delitiva.
-  > 5. Inaplicável a exceção prevista na Tese 3.6 do Tema n. 1.258/STJ quando a vítima afirma apenas conhecer o acusado "de vista", sem demonstrar prévio e efetivo conhecimento pessoal apto a dispensar a realização do procedimento formal de reconhecimento.
-  > 6. Inexistindo apreensão de objetos relacionados ao crime, testemunhas independentes, registros audiovisuais ou quaisquer outras provas autônomas desvinculadas do reconhecimento fotográfico irregular, revela-se insuficiente o conjunto probatório para amparar o édito condenatório.
-  > 7. Reconhecida a invalidade do reconhecimento e ausentes elementos independentes de demonstração da autoria, impõe-se a absolvição do acusado, nos termos do art. 386, VII, do Código de Processo Penal.
-  > 8. Recurso especial provido para declarar inválido o reconhecimento fotográfico realizado em desacordo com o art. 226 do Código de Processo Penal e absolver o recorrente por insuficiência probatória.
-  > (REsp n. 2.270.553/MG, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 26/11/2026, DJEN de 1/12/2026.)
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. CRIME CONTRA A ORDEM TRIBUTÁRIA. SONEGAÇÃO DE ICMS POR TREZE VEZES. VENDAS EM CARTÃO OMITIDAS NAS DECLARAÇÕES FISCAIS ENTRE 2008 E 2010. SÚMULA N. 7/STJ AFASTADA. REVALORAÇÃO JURÍDICA DE PREMISSAS INCONTROVERSAS. AUTORIA FUNDADA NA CONDIÇÃO DE SÓCIA ADMINISTRADORA E EM PRESUNÇÕES. RESPONSABILIDADE PENAL OBJETIVA VEDADA. ÔNUS PROBATÓRIO TRANSFERIDO À DEFESA. ABSOLVIÇÃO QUE SE IMPÕE. PEDIDO SUBSIDIÁRIO DE ACORDO DE NÃO PERSECUÇÃO PENAL PREJUDICADO. PROVIMENTO.
+  > I. Caso em exame
+  > 1. Agravo regimental interposto contra decisão monocrática que conheceu do agravo para não conhecer do recurso especial, pela incidência das Súmulas n. 7 e 83/STJ, e manteve a condenação da agravante à pena de 3 (três) anos e 4 (quatro) meses de reclusão, em regime aberto, substituída por duas restritivas de direitos, e ao pagamento de 16 (dezesseis) dias-multa, pelo crime do art. 1º, I, II e V, da Lei n. 8.137/1990, por treze vezes, na forma do art. 71 do Código Penal.
+  > 2. A condenação refere-se à omissão, nas declarações de informação do movimento econômico da filial de empresa têxtil, de vendas realizadas com cartões de crédito e débito em janeiro e fevereiro de 2008 e de setembro de 2009 a julho de 2010, com supressão de ICMS que, em 3/8/2016, correspondia a R$ 28.088,81. O Tribunal de origem fundou a autoria no contrato social e afirmou a responsabilidade criminal da agravante mesmo na hipótese de não ter ela participado efetivamente da sonegação.
+  > II. Questão em discussão
+  > 3. A questão em discussão consiste em saber se a autoria do crime de sonegação fiscal pode ser extraída somente da condição de sócia administradora da pessoa jurídica, com atribuição à defesa do ônus de demonstrar o desconhecimento das fraudes, e se o exame dessa questão esbarra na Súmula n. 7/STJ.
+  > III. Razões de decidir
+  > 4. A Súmula n. 7/STJ não impede a revaloração jurídica de fatos incontroversos expressamente delineados no acórdão recorrido. A defesa aceita as premissas fixadas na origem e sustenta apenas que delas não se extrai a autoria.
+  > 5. Ser sócio ou administrador de pessoa jurídica é fato penalmente neutro. A responsabilidade penal é subjetiva e exige a demonstração de conduta individualizada, ligada ao resultado e animada pelo dolo.
+  > 6. O acórdão recorrido fundou a autoria apenas no contrato social, admitiu a responsabilidade criminal da agravante ainda que não tivesse participado da sonegação e atribuiu à defesa o ônus de provar o desconhecimento das fraudes. Não apontou conduta concreta que a ligasse à omissão das vendas nas declarações fiscais. Configuram-se responsabilidade penal objetiva e inversão do ônus da prova da autoria, o que impõe a absolvição.
+  > 7. Absolvida a agravante, fica prejudicado o pedido subsidiário de remessa dos autos ao Ministério Público para manifestação sobre o acordo de não persecução penal.
+  > IV. Dispositivo
+  > 8. Agravo regimental provido para dar provimento ao recurso especial e absolver a agravante.
+  > (AgRg no AREsp n. 3.050.727/SC, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
+
+## 125. AREsp nº 3432325 / DF (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
+- Crime / Tema: Crimes contra a honra · Violência doméstica · Nulidade processual
+- Resumo: O incidente de insanidade mental (art. 149 do CPP) é prova pericial em favor da defesa e não pode ser imposto contra a sua oposição; em apelação exclusiva do réu, anular a sentença para apurar inimputabilidade, com risco de medida de segurança, é reformatio in pejus (art. 617 do CPP; Súmula 525/STF); acórdão cassado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3432325.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. CONDENAÇÃO POR INJÚRIA QUALIFICADA CONTRA PESSOA IDOSA EM CONTEXTO DE VIOLÊNCIA DOMÉSTICA. FILHO COM DIAGNÓSTICO DE ESQUIZOFRENIA QUE OFENDEU A GENITORA. APELAÇÃO EXCLUSIVA DO RÉU COM PEDIDO ABSOLUTÓRIO. SENTENÇA ANULADA PELO TRIBUNAL DE ORIGEM. PRELIMINAR SUSCITADA SOMENTE PELA PROCURADORIA DE JUSTIÇA. CONVERSÃO DO JULGAMENTO EM DILIGÊNCIA PARA EXAME DE INSANIDADE MENTAL. OPOSIÇÃO EXPRESSA DA DEFESA TÉCNICA. REVALORAÇÃO JURÍDICA DE PREMISSAS INCONTROVERSAS. VIOLAÇÃO DOS ARTS. 149 E 617 DO CPP CONFIGURADA. PERÍCIA INSTITUÍDA EM FAVOR DO ACUSADO. IMPOSIÇÃO COMPULSÓRIA INADMISSÍVEL. ANULAÇÃO QUE EXPÕE O RECORRENTE A MEDIDA DE SEGURANÇA. REFORMATIO IN PEJUS NOS TERMOS DA SÚMULA N. 525/STF. PROVIMENTO.
+  > I. Caso em exame
+  > 1. Agravo em recurso especial interposto pelo réu contra decisão que inadmitiu o recurso especial pela incidência das Súmulas n. 7 e 83/STJ. O recorrente foi condenado pela prática do crime de injúria qualificada contra a própria genitora, pessoa idosa, em contexto de violência doméstica, à pena de 1 (um) ano e 2 (dois) meses de reclusão, em regime aberto, substituída por duas restritivas de direitos, e absolvido das imputações de descumprimento de medida protetiva de urgência e de violação de domicílio.
+  > 2. Em apelação exclusiva da defesa, que pleiteava a absolvição por atipicidade e por insuficiência de provas, o Tribunal de origem acolheu preliminar suscitada pela Procuradoria de Justiça, anulou a sentença e converteu o julgamento em diligência para submeter o réu a exame médico-legal, diante de indícios de esquizofrenia paranoide. Os embargos de declaração da defesa, que se opôs expressamente ao exame, foram rejeitados ao fundamento de que a anuência defensiva é prescindível.
+  > II. Questão em discussão
+  > 3. A questão em discussão consiste em saber se o Tribunal de origem, no julgamento de apelação exclusiva da defesa, pode anular a sentença condenatória e determinar a instauração de incidente de insanidade mental não requerido e expressamente recusado pela defesa técnica.
+  > III. Razões de decidir
+  > 4. O agravo impugnou especificamente os óbices da decisão de inadmissão. A controvérsia é jurídica e parte das premissas fáticas fixadas no acórdão recorrido, o que afasta a Súmula n. 7/STJ. Os precedentes invocados para aplicar a Súmula n. 83/STJ não tratam da imposição do exame em recurso exclusivo da defesa.
+  > 5. Em recurso exclusivo do réu, o tribunal não pode agravar sua situação (art. 617 do CPP). A anulação da sentença, aceita pela acusação, para apurar a inimputabilidade expõe o recorrente a absolvição imprópria com imposição de medida de segurança, gravame vedado pela Súmula n. 525/STF e reconhecido pelo Supremo Tribunal Federal em caso análogo.
+  > 6. O incidente de insanidade mental é prova pericial constituída em favor da defesa e não pode ser determinado compulsoriamente quando a defesa a ele se opõe. A nulidade por cerceamento de defesa não se declara contra a vontade da parte a quem a garantia aproveita, à míngua de prejuízo (arts. 563 e 565 do CPP).
+  > IV. Dispositivo
+  > 7. Agravo conhecido para dar provimento ao recurso especial.
+  > (AREsp n. 3.432.325/DF, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
+
+## 126. AREsp nº 3404150 / SP (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
+- Crime / Tema: Execução penal
+- Resumo: Exame criminológico obrigatório para progressão (art. 112, § 1º, da LEP, Lei 14.843/2024) é novatio legis in pejus e não alcança crime anterior; gravidade do crime e extensão da pena não bastam para exigi-lo; exigência afastada, ressalvado novo exame por fato concreto da execução.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3404150.pdf
+- Ementa oficial:
+  > EXECUÇÃO PENAL. AGRAVO EM RECURSO ESPECIAL. CONDENAÇÃO POR HOMICÍDIO QUALIFICADO, OCULTAÇÃO DE CADÁVER E CORRUPÇÃO DE MENORES. FATOS DE 2016. APENADA PRIMÁRIA COM BOM COMPORTAMENTO E SEM FALTAS DISCIPLINARES. PROGRESSÃO AO REGIME ABERTO CONDICIONADA A EXAME CRIMINOLÓGICO. ÓBICES DAS SÚMULAS N. 7 E 518/STJ AFASTADOS. REVALORAÇÃO JURÍDICA DE PREMISSAS INCONTROVERSAS. OBRIGATORIEDADE DA PERÍCIA INTRODUZIDA PELA LEI N. 14.843/2024. NOVATIO LEGIS IN PEJUS QUE NÃO RETROAGE. GRAVIDADE DOS CRIMES E EXTENSÃO DA PENA. FUNDAMENTAÇÃO INIDÔNEA. AUSÊNCIA DE FATO CONCRETO DESFAVORÁVEL NA EXECUÇÃO. PROVIMENTO.
+  > I. Caso em exame
+  > 1. Agravo em recurso especial interposto pela defesa contra decisão que inadmitiu o recurso especial pelos óbices das Súmulas n. 7 e 518/STJ. A apenada cumpre a pena de 20 (vinte) anos de reclusão por homicídio qualificado, ocultação de cadáver e corrupção de menores, crimes praticados em 18/5/2016, e teve o pedido de progressão ao regime aberto condicionado à realização de exame criminológico.
+  > 2. O Tribunal de origem manteve a exigência por reputar de natureza processual e de aplicação imediata o art. 112, § 1º, da Lei de Execução Penal, com a redação dada pela Lei n. 14.843/2024, e por considerar a gravidade dos crimes e o término da pena previsto para 2034.
+  > II. Questão em discussão
+  > 3. A questão em discussão consiste em saber (i) se o agravo impugnou especificamente os fundamentos da decisão de inadmissão; (ii) se a obrigatoriedade do exame criminológico introduzida pela Lei n. 14.843/2024 alcança crime praticado antes de sua vigência; e (iii) se a gravidade dos crimes e a extensão da pena remanescente bastam para fundamentar a exigência da perícia.
+  > III. Razões de decidir
+  > 4. O agravo impugnou de forma específica os dois fundamentos da decisão de inadmissão. A controvérsia envolve a revaloração jurídica de premissas incontroversas fixadas pelas instâncias ordinárias, o que afasta a Súmula n. 7/STJ, e o recurso especial aponta violação dos arts. 2º do Código Penal e 112 da Lei de Execução Penal, servindo a referência à Súmula n. 439/STJ apenas de reforço argumentativo, o que afasta a Súmula n. 518/STJ.
+  > 5. A exigência obrigatória do exame criminológico introduzida pela Lei n. 14.843/2024 constitui novatio legis in pejus e não alcança os crimes praticados antes de sua vigência (art. 5º, XL, da Constituição Federal e art. 2º do Código Penal). Para esses crimes, a perícia depende de decisão motivada nas peculiaridades do caso, nos termos da Súmula n. 439/STJ e da Súmula Vinculante n. 26/STF.
+  > 6. A gravidade dos crimes já foi sopesada na condenação, e a extensão da pena é considerada no cálculo do requisito objetivo. As instâncias ordinárias não apontaram nenhum fato concreto do curso da execução que justificasse o exame, e os registros prisionais são todos favoráveis à apenada: bom comportamento atestado, nenhuma falta disciplinar, trabalho contínuo e retorno regular de todas as saídas temporárias.
+  > 7. O julgado da Primeira Turma do Supremo Tribunal Federal invocado pelo acórdão recorrido, proferido em reclamação e sem efeito vinculante, não altera a orientação da Quinta Turma, que continua a exigir motivação baseada em elementos concretos e atuais da execução penal.
+  > IV. Dispositivo
+  > 8. Agravo conhecido para dar provimento ao recurso especial.
+  > (AREsp n. 3.404.150/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
+
+## 127. AgRg no AREsp nº 3212529 / MG (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Nulidade processual
+- Resumo: Excepcionalmente, a falta de intimação, por falha do Judiciário, de testemunha presencial arrolada como imprescindível, com prejuízo concreto às teses defensivas, anula o júri mesmo sem protesto em plenário; agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3212529.pdf
+- Ementa oficial:
+  > PENAL E PROCESSO PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. TRIBUNAL DO JÚRI. HOMICÍDIO QUALIFICADO. NULIDADE DA SESSÃO DE JULGAMENTO. TESTEMUNHA PRESENCIAL ARROLADA PELA DEFESA COM CLÁUSULA DE IMPRESCINDIBILIDADE. AUSÊNCIA DE EXPEDIÇÃO DE MANDADO DE INTIMAÇÃO. FALHA IMPUTÁVEL AO PODER JUDICIÁRIO. CERCEAMENTO DE DEFESA. PREJUÍZO CONCRETO DEMONSTRADO. PLENITUDE DE DEFESA. RECONHECIMENTO DE OFÍCIO. POSSIBILIDADE EXCEPCIONAL. PRECLUSÃO AFASTADA. AGRAVO REGIMENTAL DESPROVIDO.
+  > 1. A ausência de intimação de testemunha arrolada para o julgamento pelo Tribunal do Júri configura, em regra, nulidade relativa, sujeita à arguição oportuna e à demonstração de prejuízo, nos termos dos arts. 563, 564, III, "h", 571 e 572 do Código de Processo Penal. Na hipótese, contudo, a defesa arrolou tempestivamente testemunha que presenciou os fatos, com cláusula de imprescindibilidade, cuja oitiva em plenário foi inviabilizada pela ausência de expedição do mandado de intimação por falha do próprio Poder Judiciário; e o prejuízo à plenitude de defesa foi concretamente reconhecido pelo Tribunal de origem, diante da relevância do depoimento para o esclarecimento da dinâmica dos fatos e sua relação direta com as teses defensivas.
+  > 2. A ausência de protesto durante a sessão plenária ou de alegação específica nas razões de apelação não impede, excepcionalmente, o reconhecimento de ofício de nulidade absoluta decorrente de violação à plenitude de defesa, quando demonstrado prejuízo relevante. A alegada continuidade da atuação do mesmo defensor e a adoção de providências quanto a outra testemunha ausente não afastam, por si sós, a gravidade da falha estatal nem o prejuízo reconhecido na origem.
+  > 3. A manutenção da nulidade reconhecida pela Corte de origem não implica afastamento generalizado das regras de preclusão ou presunção automática de prejuízo, mas reconhecimento de que, na hipótese concreta, a falha imputável ao aparelho judiciário, associada à relevância da prova testemunhal e ao prejuízo identificado pelo Tribunal estadual, justifica a preservação da nulidade em proteção ao contraditório, à plenitude de defesa e ao devido processo legal.
+  > 4. Agravo regimental a que se nega provimento.
+  > (AgRg no AREsp n. 3.212.529/MG, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
+
+## 128. AREsp nº 3301612 / GO (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
+- Crime / Tema: Homicídio qualificado · Prova digital · Tribunal do Júri
+- Resumo: Acesso policial, sem autorização judicial nem consentimento, aos dados de celular apreendido no flagrante é ilícito, conforme a jurisprudência do STJ (Súmula 83/STJ); REsp do MP não conhecido e mantida a anulação da pronúncia, com nova decisão só sobre provas autônomas.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3301612.pdf
+- Ementa oficial:
+  > DIREITO PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. PRONÚNCIA POR HOMICÍDIO QUALIFICADO, EXTORSÃO, OCULTAÇÃO DE CADÁVER, FURTO QUALIFICADO E TRÁFICO DE DROGAS. ANULAÇÃO PELA CORTE ESTADUAL. ACESSO A DADOS DE CELULARES APREENDIDOS NO FLAGRANTE SEM AUTORIZAÇÃO JUDICIAL. RECURSO DO MINISTÉRIO PÚBLICO. ALEGADA PRECLUSÃO DA NULIDADE. TESE NÃO EXAMINADA PELO ACÓRDÃO RECORRIDO. ART. 619 DO CPP NÃO INDICADO COMO VIOLADO. AUSÊNCIA DE PREQUESTIONAMENTO. ILICITUDE DA PROVA DIGITAL. ENTENDIMENTO ALINHADO À JURISPRUDÊNCIA DO STJ. INCIDÊNCIA DA SÚMULA N. 83/STJ. PRETENSO APROVEITAMENTO DOS ELEMENTOS POR FONTE INDEPENDENTE. NEXO CAUSAL E PREJUÍZO RESERVADOS AO MAGISTRADO DE ORIGEM NA RENOVAÇÃO DA DECISÃO. REEXAME DE PROVAS VEDADO PELA SÚMULA N. 7/STJ. NÃO CONHECIMENTO.
+  > I. Caso em exame
+  > 1. Agravo em recurso especial interposto pelo Ministério Público do Estado de Goiás contra decisão que inadmitiu, pela Súmula n. 7/STJ, recurso especial interposto contra acórdão que deu provimento ao recurso em sentido estrito da defesa para anular a decisão que pronunciou os agravados pela suposta prática de homicídio qualificado, extorsão, ocultação de cadáver e, quanto a alguns deles, furto qualificado e tráfico de drogas.
+  > 2. O Tribunal de origem reputou ilícito o acesso dos agentes policiais aos dados armazenados nos aparelhos celulares apreendidos na prisão em flagrante, sem autorização judicial prévia nem consentimento dos titulares, e assentou que a pronúncia fez referência expressa a fotografias e a comprovantes de transferências bancárias assim obtidos. Determinou o desentranhamento desse material e a prolação de nova decisão, reservando ao juízo de origem a aferição do nexo de causalidade e da eventual fonte independente.
+  > 3. O recorrente aponta violação dos arts. 157, §§ 1º e 2º, e 563 do CPP, sustentando a preclusão da nulidade, a ausência de prejuízo e o aproveitamento das provas por fonte independente ou descoberta inevitável, diante da posterior autorização judicial de quebra do sigilo e do acervo probatório autônomo.
+  > II. Questão em discussão
+  > 4. A questão em discussão consiste em saber se o recurso especial reúne condições de conhecimento quanto às teses de preclusão da nulidade, de licitude da prova digital e de aproveitamento dos elementos de convicção por fonte independente, sem prejuízo para a defesa.
+  > III. Razões de decidir
+  > 5. A tese de preclusão não foi examinada pelo acórdão recorrido, e o recurso especial não apontou violação do art. 619 do CPP, o que impede o prequestionamento ficto e atrai a Súmula n. 211/STJ.
+  > 6. A conclusão de que é ilícito o acesso, sem autorização judicial ou consentimento do titular, aos dados de aparelho celular apreendido por ocasião da prisão em flagrante alinha-se à jurisprudência do STJ, o que atrai a Súmula n. 83/STJ, aplicável também ao recurso especial fundado na alínea "a" do permissivo constitucional.
+  > 7. O acórdão recorrido não negou a possibilidade de fonte independente ou de descoberta inevitável: reservou ao juízo de origem a aferição do nexo de causalidade e determinou nova pronúncia apenas com base em provas idôneas e autônomas. Concluir que a menção da pronúncia ao material ilícito foi inócua, que tais elementos derivam de fonte autônoma ou que não houve prejuízo exigiria o reexame do conjunto probatório, vedado pela Súmula n. 7/STJ.
+  > IV. Dispositivo
+  > 8. Agravo conhecido para não conhecer do recurso especial.
+  > (AREsp n. 3.301.612/GO, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
+
+## 129. AREsp nº 3426568 / SP (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
+- Resumo: Peso da droga (4,1 kg de maconha), ocultação no veículo e atuação com o companheiro, nas premissas fixadas pelo acórdão, não afastam o tráfico privilegiado; natureza e quantidade só modulam a fração (Temas 1.154 e 1.241/STJ); parcial provimento: redutor de 1/6 e regime semiaberto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3426568.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. TRÁFICO DE DROGAS. RÉ PRIMÁRIA PASSAGEIRA DO VEÍCULO CONDUZIDO PELO COMPANHEIRO. 4,1KG DE MACONHA ESCONDIDOS EM CAIXA DE SOM NO PORTA-MALAS. MINORANTE DO TRÁFICO PRIVILEGIADO NEGADA PELO VOLUME E PELO ACONDICIONAMENTO. REVALORAÇÃO JURÍDICA DE PREMISSAS FIXADAS NA ORIGEM. PESO DA DROGA COMO DADO ISOLADO INAPTO A IMPEDIR O REDUTOR. OCULTAÇÃO DA CARGA E CONCURSO DE AGENTES INERENTES AO PRÓPRIO TRANSPORTE. BINÔMIO NATUREZA E QUANTIDADE RESERVADO À ESCOLHA DA FRAÇÃO. VALORAÇÃO NA TERCEIRA FASE IMPOSTA PELOS TEMAS N. 1.154 E 1.241/STJ. REDUÇÃO DE 1/6. REGIME FECHADO SEM CIRCUNSTÂNCIA AUTÔNOMA. SEMIABERTO PARA CONDENADA NÃO REINCIDENTE COM PENA-BASE NO MÍNIMO. PARCIAL PROVIMENTO.
+  > I. Caso em exame
+  > 1. Agravo em recurso especial interposto pela ré contra decisão que inadmitiu o recurso especial pelas Súmulas n. 283/STF e 7/STJ. A agravante, primária, foi condenada pela prática do crime previsto no art. 33, caput, da Lei n. 11.343/2006 à pena de 5 (cinco) anos de reclusão, em regime inicial fechado, e ao pagamento de 500 (quinhentos) dias-multa, por transportar com o companheiro cerca de 4.130 g de maconha, a maior parte escondida em caixa de som no porta-malas do veículo. O Tribunal de origem manteve a condenação e negou o redutor do tráfico privilegiado com base na quantidade da droga, na forma de acondicionamento e na atuação conjunta com o corréu.
+  > II. Questão em discussão
+  > 2. A questão em discussão consiste em saber se a quantidade de droga, sua ocultação no veículo e a atuação conjunta com o companheiro demonstram dedicação a atividades criminosas apta a afastar a minorante do art. 33, § 4º, da Lei n. 11.343/2006 e, superado esse ponto, quais são a fração de redução e o regime inicial cabíveis.
+  > III. Razões de decidir
+  > 3. O agravo impugnou de forma específica os dois fundamentos da decisão de inadmissão, e o recurso especial combateu a conclusão do acórdão sobre a dedicação a atividades criminosas, o que afasta a Súmula n. 283/STF. A controvérsia resolve-se sobre as premissas fixadas pelo Tribunal de origem, sem reexame de provas.
+  > 4. A Terceira Seção assentou que a quantidade e a natureza da droga, isoladamente, não afastam a minorante e podem servir à modulação da fração, orientação reafirmada nos Temas n. 1.154 e 1.241/STJ, segundo os quais o binômio deve ser valorado preferencialmente na terceira fase. A ocultação da droga no porta-malas e o concurso com o companheiro descrevem o próprio transporte e não revelam habitualidade criminosa. A ação penal em curso mencionada na sentença tampouco pode impedir o redutor, nos termos do Tema n. 1.139/STJ.
+  > 5. Reconhecida a minorante, a apreensão de mais de 4 kg de maconha, não valorada na primeira fase, justifica a fração de 1/6, o que conduz a pena a 4 (quatro) anos e 2 (dois) meses de reclusão e 416 (quatrocentos e dezesseis) dias-multa.
+  > 6. A condenada primária, com pena-base no mínimo legal, faz jus ao regime semiaberto (art. 33, § 2º, alínea "b", do CP), porque as circunstâncias invocadas para o regime fechado são as mesmas tidas por inidôneas para negar a minorante e a quantidade de droga já modulou a fração. A substituição da pena privativa de liberdade segue vedada pelo art. 44, I, do CP.
+  > IV. Dispositivo
+  > 7. Agravo conhecido para dar parcial provimento ao recurso especial.
+  > (AREsp n. 3.426.568/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
+
+## 130. AREsp nº 3417438 / SP (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria · Revisão criminal
+- Resumo: A mera condição de "mula" e a quantidade (cerca de 15 kg de maconha), isoladamente, não autorizam concluir integração a organização criminosa nem afastam o art. 33, § 4º, da Lei 11.343/2006, e a negativa do redutor nesse quadro autoriza a procedência parcial da revisão criminal; redutor de 1/6.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3417438.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. REVISÃO CRIMINAL. CONDENAÇÃO POR TRÁFICO INTERESTADUAL DE DROGAS. TRANSPORTE DE 15KG DE MACONHA EM ÔNIBUS MEDIANTE PAGA. RÉU PRIMÁRIO COM PENA-BASE NO MÍNIMO LEGAL. REDUTOR DO ART. 33, § 4º, DA LEI N. 11.343/2006 NEGADO PELA QUANTIDADE. PAPEL DE TRANSPORTADOR INVOCADO PELO ACÓRDÃO. REVALORAÇÃO JURÍDICA DE PREMISSAS INCONTROVERSAS. ÓBICE DA SÚMULA N. 7/STJ AFASTADO. DOSIMETRIA REVISÁVEL APENAS EM CONTRARIEDADE AO TEXTO EXPRESSO DA LEI. CONDIÇÃO DE MULA INSUFICIENTE PARA DEMONSTRAR INTEGRAÇÃO A ORGANIZAÇÃO CRIMINOSA. VOLUME DE ENTORPECENTE APTO SOMENTE A MODULAR A FRAÇÃO. APLICAÇÃO DO PATAMAR DE 1/6. PARCIAL PROVIMENTO.
+  > I. Caso em exame
+  > 1. Agravo em recurso especial interposto pelo réu contra decisão que inadmitiu o recurso especial pelas Súmulas n. 283/STF e 7/STJ. O recurso especial impugna acórdão que julgou improcedente revisão criminal ajuizada contra sentença, transitada em julgado sem recurso, que condenou o réu à pena de 5 (cinco) anos e 10 (dez) meses de reclusão, em regime inicial semiaberto, e 583 (quinhentos e oitenta e três) dias-multa, por transportar 14.980 g de maconha em ônibus, de Mato Grosso do Sul para São Paulo, mediante promessa de pagamento de R$ 1.500,00, e negou a minorante do art. 33, § 4º, da Lei n. 11.343/2006.
+  > II. Questão em discussão
+  > 2. A questão em discussão consiste em saber se a negativa do tráfico privilegiado, fundada na quantidade da droga e nas circunstâncias do transporte, contraria o texto expresso do art. 33, § 4º, da Lei n. 11.343/2006, de modo a autorizar a procedência da revisão criminal com base no art. 621, I, do Código de Processo Penal.
+  > III. Razões de decidir
+  > 3. O agravo impugnou especificamente os dois óbices da decisão de inadmissão, ao demonstrar que o recurso especial enfrentou os fundamentos do acórdão recorrido e ao indicar as premissas fáticas incontroversas cuja consequência jurídica se discute. O recurso especial, por sua vez, atacou ambos os fundamentos do acórdão, o que afasta a Súmula n. 283/STF, e pede apenas a revaloração jurídica dos fatos fixados na origem, o que afasta a Súmula n. 7/STJ.
+  > 4. A dosimetria da pena pode ser revista em revisão criminal quando houver contrariedade ao texto expresso da lei ou à evidência dos autos, e a ausência de apelação contra a sentença não impede o ajuizamento da ação revisional, que exige apenas o trânsito em julgado.
+  > 5. A minorante exige primariedade, bons antecedentes, não dedicação a atividades criminosas e não integração a organização criminosa. A quantidade de droga, sozinha, não a afasta, e a mera condição de "mula" tampouco autoriza, isoladamente, a conclusão de que o agente integra organização criminosa. A sentença negou o redutor somente pela quantidade de droga, referida, ademais, em volume superior ao apreendido, e o acórdão da revisão acrescentou circunstâncias que descrevem apenas a condição de transportador eventual, sem elemento concreto de vínculo estável e permanente com grupo criminoso.
+  > 6. Não valorada na primeira fase, a quantidade expressiva de maconha justifica a fração mínima de 1/6. Pena redimensionada para 4 (quatro) anos, 10 (dez) meses e 10 (dez) dias de reclusão, em regime inicial semiaberto, e 485 (quatrocentos e oitenta e cinco) dias-multa.
+  > IV. Dispositivo
+  > 7. Agravo conhecido para dar parcial provimento ao recurso especial.
+  > (AREsp n. 3.417.438/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)

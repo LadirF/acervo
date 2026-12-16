@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 5 de 116 (decisões 41 a 50)
+# Acervo de Jurisprudência — Cury Advogados — parte 5 de 120 (decisões 41 a 50)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1043 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1080 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,169 +8,96 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 41. REsp nº 2300423 / SC (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 11/12/2026.
-- Crime / Tema: Tráfico de drogas · Fundada suspeita · Inviolabilidade de domicílio
-- Resumo: Nervosismo, mudança de trajeto e histórico do abordado não são fundada suspeita para busca pessoal (art. 244 do CPP); a droga encontrada não legitima a busca, e o ingresso domiciliar dela derivado também é ilícito (art. 157, § 1º, do CPP). Réu absolvido de tráfico.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2300423.pdf
+## 41. AREsp nº 3268443 / PR (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 15/12/2026.
+- Crime / Tema: Estupro de vulnerável
+- Resumo: A condenação da mãe por estupro de vulnerável por omissão (arts. 217-A e 13, § 2º, a, do CP) exige prova da omissão dolosa e da possibilidade concreta de evitar o resultado; a posição de garante e a ciência do relacionamento não bastam. Ré absolvida por HC de ofício (art. 386, VII, do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3268443.pdf
 
-## 42. AgRg no AREsp nº 3374560 / SP (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 11/12/2026.
-- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
-- Resumo: Quantidade e natureza da droga já valoradas na pena-base não podem reduzir a fração do tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006), e a revaloração jurídica de fatos incontroversos não esbarra na Súmula 7. Réu primário e sem elementos concretos de dedicação criminosa: mantida a fração de 2/3.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3374560.pdf
+## 42. REsp nº 2219640 / SC (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/12/2026.
+- Crime / Tema: Crimes ambientais
+- Resumo: A reparação mínima do art. 387, IV, do CPP exige pedido expresso com indicação do valor na denúncia, salvo na violência doméstica contra a mulher (REsp 1.986.672/SC, Terceira Seção). Excluída a reparação por dano ambiental; condenação mantida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2219640.pdf
 - Ementa oficial:
-  > AGRAVO REGIMENTAL EM AGRAVO EM RECURSO ESPECIAL. TRÁFICO DE DROGAS. CAUSA ESPECIAL DE DIMINUIÇÃO DE PENA. ART. 33, § 4º, DA LEI N. 11.343/2006. REVALORAÇÃO JURÍDICA. SÚMULA 7/STJ. NÃO INCIDÊNCIA. PECULIARIDADES DO CASO CONCRETO. MANUTENÇÃO DA MINORANTE RECONHECIDA NA SENTENÇA. FRAÇÃO MÁXIMA. QUANTIDADE E NATUREZA DAS DROGAS JÁ VALORADAS NA PRIMEIRA FASE. DECISÃO MANTIDA.
-  > 1. A aferição da correta subsunção dos fatos incontroversos aos requisitos legais de incidência da causa especial de diminuição de pena prevista no art. 33, § 4º, da Lei n. 11.343/2006 constitui matéria de direito, insuscetível de obstrução pelo óbice da Súmula 7/STJ.
-  > 2. À luz das circunstâncias específicas delineadas pelas instâncias ordinárias, mostra-se cabível, na hipótese, a manutenção da causa especial de diminuição prevista no art. 33, § 4º, da Lei n. 11.343/2006.
-  > 3. As circunstâncias particulares da espécie não impedem, na hipótese, a incidência da causa especial de diminuição de pena prevista no art. 33, § 4º, da Lei n. 11.343/2006.
-  > 4. Verificada a incidência da minorante, mostra-se adequada sua aplicação na fração máxima quando os vetores relacionados à quantidade e à natureza das drogas já foram considerados na primeira fase da dosimetria da pena.
-  > 5. Agravo regimental improvido.
-  > (AgRg no AREsp n. 3.374.560/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 1/12/2026, DJEN de 11/12/2026.)
+  > RECURSO ESPECIAL. CRIME AMBIENTAL. ART. 387, IV, DO CPP. FIXAÇÃO DE VALOR MÍNIMO PARA REPARAÇÃO DOS DANOS AMBIENTAIS. PEDIDO EXPRESSO NA DENÚNCIA SEM INDICAÇÃO DO MONTANTE PRETENDIDO. IMPOSSIBILIDADE. ENTENDIMENTO DA TERCEIRA SEÇÃO NO RESP N. 1.986.672/SC. NECESSIDADE DE PRÉVIA INDICAÇÃO DO QUANTUM INDENIZATÓRIO PARA ASSEGURAR O CONTRADITÓRIO E A AMPLA DEFESA. VALOR ARBITRADO COM BASE EM LAUDO PERICIAL PRODUZIDO NO CURSO DA AÇÃO PENAL. IRREGULARIDADE. EXCLUSÃO DA REPARAÇÃO MÍNIMA QUE SE IMPÕE.
+  > 1. A fixação do valor mínimo para reparação dos danos prevista no art. 387, IV, do CPP exige, ressalvada a hipótese de violência doméstica e familiar contra a mulher, pedido expresso e indicação do montante pretendido na denúncia.
+  > 2. Não supre tal exigência a formulação de pedido genérico com remissão à futura produção de prova pericial para quantificação do dano.
+  > 3. Hipótese em que o próprio acórdão recorrido reconheceu a inexistência de valor determinado na denúncia, tendo a indenização sido arbitrada posteriormente com fundamento em laudo técnico.
+  > 4. Aplicação da orientação firmada pela Terceira Seção no REsp n. 1.986.672/SC.
+  > 5. Recurso especial provido para excluir da condenação a fixação do valor mínimo de reparação dos danos ambientais, mantidos os demais termos do acórdão recorrido.
+  > (REsp n. 2.219.640/SC, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 10/12/2026, DJEN de 15/12/2026.)
 
-## 43. AgRg no HC nº 1107347 / SP (STJ)
-- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 11/12/2026.
-- Crime / Tema: Homicídio qualificado · Ocultação de cadáver · Confissão espontânea · Dosimetria
-- Resumo: A confissão qualificada (o réu admite a agressão, mas alega legítima defesa) gera a atenuante do art. 65, III, d, do CP (Súmula 545/STJ) e se compensa integralmente com a agravante do meio cruel (art. 67 do CP). Mantida a ordem; pena redimensionada para 15 anos.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1107347.pdf
+## 43. REsp nº 2288255 / PR (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/12/2026.
+- Crime / Tema: Tráfico de drogas · Dosimetria · Revisão criminal
+- Resumo: Quantidade ínfima de droga (24 g de maconha em 114 invólucros) não autoriza elevar a pena-base (art. 42 da Lei 11.343/2006; Tema 1.262/STJ). Pena-base no mínimo; mantida a fração maior pela multirreincidência.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2288255.pdf
 - Ementa oficial:
-  > AGRAVO REGIMENTAL NO HABEAS CORPUS. HOMICÍDIO QUALIFICADO E OCULTAÇÃO DE CADÁVER. ADEQUAÇÃO DA VIA ELEITA. CONTROVÉRSIA ESTRITAMENTE JURÍDICA. AUSÊNCIA DE REEXAME PROBATÓRIO. DOSIMETRIA. ATENUANTE DA CONFISSÃO ESPONTÂNEA. CONFISSÃO QUALIFICADA. SÚMULA N. 545 DO STJ. RECONHECIMENTO DEVIDO. CONCURSO COM A AGRAVANTE DO MEIO CRUEL. CIRCUNSTÂNCIA SUBJETIVA PREPONDERANTE. COMPENSAÇÃO INTEGRAL. AGRAVO REGIMENTAL NÃO PROVIDO.
-  > 1. A ilegalidade apta a ensejar a impetração do habeas corpus deve revelar-se de forma patente e restringir-se a questões jurídicas cuja apreciação dispense exame aprofundado do conjunto probatório. Está no escopo do habeas corpus, portanto, verificar se os fundamentos jurídicos adotados pelas instâncias ordinárias são adequados e bastantes para sustentar a decisão impugnada, o que não configura reexame de provas, porquanto a discussão é eminentemente jurídica e não fático-probatória.
-  > 2. No caso, a moldura fática assentada na origem permaneceu íntegra: preservaram-se o juízo condenatório emanado do Conselho de Sentença, a pena-base do homicídio, fixada em 14 anos de reclusão, a fração de 1/6 adotada para a agravante e a pena do crime de ocultação de cadáver. Tomou-se o quadro fático tal como assentado na origem e examinou-se, apenas, a consequência jurídica que dele deflui, em operação de subsunção, e não de valoração de prova.
-  > 3. Quando a confissão for utilizada para a formação do convencimento do julgador, o réu fará jus à atenuante prevista no art. 65, III, "d", do Código Penal (Súmula n. 545 do STJ). A atenuante deve ser reconhecida ainda que a confissão tenha sido parcial ou qualificada, entendimento reafirmado no julgamento do REsp n. 1.972.098/SC, em que se fixou que o direito subjetivo à atenuação surge com a confissão, e não com a menção a ela na motivação da sentença.
-  > 4. No caso concreto, as instâncias ordinárias afastaram a atenuante porque o agravado, embora admitisse a agressão, sustentou haver atuado em legítima defesa, sem contribuir para a elucidação dos fatos. Tal fundamento não é válido para afastar o reconhecimento da confissão espontânea, admissível ainda que acompanhada de tese de excludente de ilicitude.
-  > 5. A confissão espontânea é circunstância de caráter subjetivo, atributo da personalidade do agente, ao passo que o meio cruel diz respeito ao modo de execução do crime, de índole objetiva. Nos termos do art. 67 do Código Penal, preponderam, no concurso, as circunstâncias subjetivas, o que autoriza a compensação integral entre a atenuante da confissão e a agravante do meio cruel, com a neutralização do acréscimo de 1/6 operado na segunda fase.
-  > 6. Agravo regimental não provido.
-  > (AgRg no HC n. 1.107.347/SP, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 1/12/2026, DJEN de 11/12/2026.)
+  > RECURSO ESPECIAL. REVISÃO CRIMINAL. TRÁFICO DE DROGAS. DOSIMETRIA DA PENA. ART. 42 DA LEI N. 11.343/2006. APREENSÃO DE 24 G DE MACONHA FRACIONADOS EM 114 INVÓLUCROS. QUANTIDADE ÍNFIMA DE ENTORPECENTE. TEMA 1.262/STJ. EXASPERAÇÃO DA PENA-BASE. FUNDAMENTAÇÃO INIDÔNEA. AFASTAMENTO DA VETORIAL. REINCIDÊNCIA. MULTIRREINCIDÊNCIA ESPECÍFICA. FRAÇÃO SUPERIOR A 1/6. FUNDAMENTAÇÃO CONCRETA. LEGALIDADE. REDIMENSIONAMENTO DAS PENAS PRIVATIVA DE LIBERDADE E PECUNIÁRIA DO RECORRENTE QUE SE IMPÕE.
+  > 1. Não há violação dos arts. 621, I, e 626 do CPP quando a Corte de origem admite e examina a revisão criminal, concluindo pela inexistência de ilegalidade apta a desconstituir a condenação.
+  > 2. A apreensão de apenas 24 g de maconha, ainda que fracionados em 114 invólucros, não autoriza a exasperação da pena-base, em observância à orientação firmada no Tema Repetitivo n. 1.262/STJ.
+  > 3. O fracionamento da droga constitui elemento revelador da mercancia, mas não basta, por si só, para justificar o recrudescimento da pena-base diante da ínfima quantidade apreendida.
+  > 4. É legítima a adoção de fração superior a 1/6 para a agravante da reincidência quando concretamente fundamentada na multirreincidência do agente.
+  > 5. Recurso especial parcialmente provido para afastar a valoração negativa das circunstâncias do crime e redimensionar a reprimenda.
+  > (REsp n. 2.288.255/PR, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 10/12/2026, DJEN de 15/12/2026.)
 
-## 44. AgRg no HC nº 1125203 / RS (STJ)
-- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 11/12/2026.
+## 44. AREsp nº 3341302 / SP (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 15/12/2026.
 - Crime / Tema: Execução penal
-- Resumo: Negar a progressão de regime só pela falta de confissão e de arrependimento é fundamento inidôneo: a lei não exige nenhum dos dois, e gravidade abstrata e longa pena a cumprir, sem maiores detalhes, também não justificam a negativa. Mantida a ordem.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1125203.pdf
-- Ementa oficial:
-  > AGRAVO REGIMENTAL NO HABEAS CORPUS. EXECUÇÃO PENAL. PROGRESSÃO DE REGIME. REQUISITO SUBJETIVO. AUSÊNCIA DE EXIGÊNCIA DE CONFISSÃO OU ARREPENDIMENTO. GRAVIDADE ABSTRATA E LONGA PENA A CUMPRIR. MOTIVAÇÃO INIDÔNEA. AGRAVO REGIMENTAL NÃO PROVIDO.
-  > 1. A gravidade em abstrato dos delitos pelos quais foi condenado o paciente, bem como a longa pena a cumprir, sem maiores detalhamentos, não justificam a negativa da benesse ou a produção de prova pericial.
-  > 2. É sabido que "a jurisprudência consolidada por esta Corte Superior de Justiça se orienta no sentido de que alguns aspectos negativos do parecer criminológico são suficientes para o indeferimento da progressão de regime" (AgRg no HC n. 853.000/SC, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 19/10/2023, DJe de 27/10/2023).
-  > 3. Não há exigência legal de confissão quanto à prática do delito pelo qual foi condenado ou arrependimento pelo recuperando, como elementos para a progressão.
-  > 4. É manifestamente inidônea a fundamentação apresentada pelas instâncias de origem para indeferir a progressão de regime ao apenado, com base, somente, na ausência de efetiva confissão quanto à prática dos crimes e demonstração de arrependimento.
-  > 5. Agravo regimental não provido.
-  > (AgRg no HC n. 1.125.203/RS, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 1/12/2026, DJEN de 11/12/2026.)
+- Resumo: Se a detração (art. 387, § 2º, do CPP) não foi feita na sentença, o juízo da execução pode aplicá-la e fixar regime mais brando: com a pena detraída abaixo de 8 anos, réu não reincidente e circunstâncias favoráveis, cabe o semiaberto. Recurso provido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3341302.pdf
 
-## 45. AgRg no HC nº 1051506 / MS (STJ)
-- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 11/12/2026.
-- Crime / Tema: Estupro de vulnerável · Execução penal
-- Resumo: Na absolvição imprópria, a gravidade do crime não basta para impor internação: sem dados clínicos concretos que a justifiquem, e com laudo que avalia a periculosidade como moderada, a internação é ilegal e fica mantido o tratamento ambulatorial (art. 97 do CP).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1051506.pdf
-- Ementa oficial:
-  > AGRAVO REGIMENTAL NO HABEAS CORPUS. ABSOLVIÇÃO IMPRÓPRIA. ESTUPRO DE VULNERÁVEL. SUBSTITUIÇÃO DA MEDIDA DE INTERNAÇÃO POR TRATAMENTO AMBULATORIAL. DECISÃO MANTIDA. AGRAVO REGIMENTAL NÃO PROVIDO.
-  > 1. No caso em apreço, trata-se de crime cuja sanção máxima prevista, abstratamente, é de 18 anos de reclusão (redação dada pela Lei n. 15.280/2025). Todavia, como o delito foi consumado em 29/10/2021, o quantum in abstrato da pena era de 8 a 15 anos de reclusão (Lei n. 12.015/2000). A conduta que deu ensejo ao cumprimento da medida de segurança de internação pelo acusado ocorreu há mais de 4 anos e a decisão de absolvição imprópria do ora paciente foi prolatada em consequência de a prova pericial haver constatado que o agente no momento da ação, era incapaz de entender o caráter criminoso dos fatos ou de determinar-se de acordo com esse entendimento, sendo, pois, inimputável, nos termos do art. 26 do Código Penal.
-  > 2. O tratamento apropriado para a patologia mental que acomete o paciente foi demonstrado a partir de elementos referentes à sua periculosidade, ou seja, que o ambulatorial não colocaria em risco a comunidade.
-  > 3. Não se trata de revolvimento do material fático-probatório dos autos, providência, inclusive, obstada na via estreita do habeas corpus. Mas as conclusões foram estabelecidas nas decisões originárias e nos documentos que acompanham o writ. Dessa maneira, há ilegalidade manifesta na aplicação de medida de segurança de internação, pois não existe indicação de dados clínicos concretos sobre a adequação dessa medida mais gravosa, a partir de elementos referentes à periculosidade do paciente, que foi avaliada como moderada e de fraca repercussão para crimes sexuais.
-  > 4. Agravo regimental não provido.
-  > (AgRg no HC n. 1.051.506/MS, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 1/12/2026, DJEN de 11/12/2026.)
+## 45. AREsp nº 3228603 / MG (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 15/12/2026.
+- Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
+- Resumo: Denúncia anônima sem diligências prévias, busca pessoal infrutífera e autorização verbal não comprovada não legitimam o ingresso em domicílio sem mandado; provas ilícitas e derivadas (art. 157 do CPP). Réu absolvido do tráfico.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3228603.pdf
 
-## 46. REsp nº 2307857 / GO (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 11/12/2026.
-- Crime / Tema: Homicídio qualificado · Dosimetria
-- Resumo: O tempo de prisão cautelar deve ser descontado para fixar o regime inicial (art. 387, § 2º, do CPP); descontado, o saldo ficou abaixo de 8 anos, e o réu é primário e sem circunstâncias negativas. Regime inicial semiaberto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2307857.pdf
-
-## 47. AREsp nº 2920057 / RS (STJ)
-- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 10/12/2026.
-- Crime / Tema: Crimes contra a ordem tributária
-- Resumo: Os crimes dos arts. 337-A, I, do CP e 1º, I, da Lei 8.137/1990 exigem dolo de fraudar o Fisco, que não se presume de administração comum, vínculos familiares e estrutura compartilhada, nem da posição societária (fato penalmente neutro); o contexto admitia explicação empresarial não criminosa. Restabelecida a absolvição.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2920057.pdf
+## 46. AgRg no HC nº 1130319 / SP (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/12/2026.
+- Crime / Tema: Apropriação indébita · Violência doméstica
+- Resumo: A escusa absolutória do art. 181, II, do CP só é afastada (art. 183, I) quando o próprio crime patrimonial é cometido com violência ou grave ameaça; o contexto de outro crime violento ou de violência doméstica não amplia a exceção (vedada a analogia in malam partem). Agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1130319.pdf
 - Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. CRIME CONTRA A ORDEM TRIBUTÁRIA E SONEGAÇÃO DE CONTRIBUIÇÃO PREVIDENCIÁRIA. ELEMENTO SUBJETIVO (DOLO). REVALORAÇÃO JURÍDICA DA MOLDURA FÁTICA. SÚMULA 7/STJ AFASTADA. RECURSO ESPECIAL PROVIDO PARA RESTABELECER A SENTENÇA ABSOLUTÓRIA.
-  > I. Caso em exame
-  > 1. O recurso. Agravo interposto contra decisão que inadmitiu recurso especial manejado em face de acórdão que deu provimento à apelação da acusação para condenar os recorrentes pelos delitos dos arts. 337-A, I, do Código Penal, e 1º, I, da Lei nº 8.137/1990, em continuidade delitiva (art. 71 do CP) e em concurso formal (art. 70 do CP).
-  > 2. Fato relevante. A sentença de primeiro grau absolveu os agravantes, com fundamento no art. 386, VI, do CPP combinado com o art. 21 do CP, por ausência de atuação conscientemente voltada à sonegação.
-  > 3. As decisões anteriores. O Tribunal de origem reformou a absolvição e impôs pena de reclusão em regime inicial semiaberto, além de multa. O Ministério Público Federal, no Superior Tribunal de Justiça, opinou pelo provimento do recurso.
-  > II. Questão em discussão
-  > 4. A questão em discussão consiste em saber se, a partir dos fatos incontroversos delimitados pelas instâncias ordinárias, é possível revalorar juridicamente a moldura fática, sem nova incursão probatória, para concluir pela ausência de prova do dolo exigido pelos tipos dos arts. 337-A, I, do Código Penal, e 1º, I, da Lei nº 8.137/1990, de modo a restabelecer a sentença absolutória.
-  > 5. A questão em discussão também consiste em saber se circunstâncias objetivas de organização empresarial (transferência de empregados, utilização de GFIPs, vínculos operacionais e opção por regime tributário diferenciado) bastam, por si sós, para demonstrar a consciência e vontade de fraudar o Fisco exigidas pelos tipos penais em exame.
-  > III. Razões de decidir
-  > 6. O agravo atende aos requisitos de admissibilidade e impugna adequadamente os fundamentos da decisão agravada, devendo ser conhecido.
-  > 7. A Súmula 7/STJ não incide quando se realiza revaloração jurídica de fatos incontroversos delineados pelas instâncias ordinárias, sem reexame do acervo probatório, especialmente para aferir a suficiência dos elementos reconhecidos no próprio acórdão condenatório quanto ao dolo.
-  > 8. Os delitos do art. 337-A, I, do Código Penal, e do art. 1º, I, da Lei nº 8.137/1990 não se aperfeiçoam com a mera inadimplência, exigindo conduta fraudulenta e demonstração de dolo (consciência e vontade de suprimir ou reduzir contribuições/tributos).
-  > 9. A conclusão condenatória do acórdão recorrido apoiou-se em circunstâncias objetivas (administração comum, vínculos familiares, utilização compartilhada de estrutura e exclusividade na prestação de serviços), convertendo-as em presunção de conhecimento da ilicitude.
-  > 10. A posição societária ou o exercício de administração constitui fato penalmente neutro e não autoriza responsabilização penal objetiva; cabe à acusação demonstrar condutas concretas e o conhecimento sobre a prática ilícita, o que não se evidenciou na moldura fática assentada.
-  > 11. O contexto reconhecido nas instâncias ordinárias admite explicação empresarial não criminosa (terceirização disseminada no setor, existência e funcionamento autônomo das pessoas jurídicas e assessoramento técnico), não bastando para afirmar o dolo em matéria penal.
-  > 12. Ausente a demonstração idônea do elemento subjetivo, impõe-se o restabelecimento da sentença absolutória, nos termos do art. 386, VI, do CPP.
-  > IV. Dispositivo
-  > 13. Resultado do Julgamento: Agravo conhecido; recurso especial provido, para restabelecer a sentença absolutória.
-  > (AREsp n. 2.920.057/RS, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 1/12/2026, DJEN de 10/12/2026.)
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL EM HABEAS CORPUS. CÁRCERE PRIVADO QUALIFICADO E APROPRIAÇÃO INDÉBITA MAJORADA. ESCUSA ABSOLUTÓRIA. ART. 181, II, DO CÓDIGO PENAL. HABEAS CORPUS SUBSTITUTIVO DE RECURSO PRÓPRIO. FLAGRANTE ILEGALIDADE. ART. 183, I E III, DO CÓDIGO PENAL. INTERPRETAÇÃO RESTRITIVA. VIOLÊNCIA OU GRAVE AMEAÇA NÃO EMPREGADA COMO MEIO DE EXECUÇÃO DO DELITO PATRIMONIAL. VIOLÊNCIA DOMÉSTICA. VÍTIMA MENOR DE 60 ANOS AO TEMPO DOS FATOS.
+  > 1. A utilização do habeas corpus como substitutivo de recurso próprio não impede a concessão da ordem quando constatada flagrante ilegalidade.
+  > 2. A exceção do art. 183, I, do Código Penal somente afasta a escusa absolutória, fora das hipóteses expressamente previstas, quando o próprio delito patrimonial é cometido mediante violência ou grave ameaça, não bastando sua prática no mesmo contexto de outro crime violento.
+  > 3. No caso, as instâncias ordinárias registraram que a apropriação indébita foi praticada paralelamente ao cárcere privado qualificado e em contexto de violência psicológica, sem assentar que a violência ou a grave ameaça tenha constituído meio de execução do delito patrimonial.
+  > 4. A proteção conferida à mulher em situação de violência doméstica e familiar não autoriza ampliar, em prejuízo do acusado, as hipóteses legais de afastamento da escusa absolutória.
+  > 5. Inaplicável o art. 183, III, do Código Penal, pois a vítima ainda não havia completado 60 anos ao tempo dos fatos.
+  > 6. Agravo regimental improvido.
+  > (AgRg no HC n. 1.130.319/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 10/12/2026, DJEN de 15/12/2026.)
 
-## 48. AREsp nº 3358335 / SP (STJ)
-- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 10/12/2026.
-- Crime / Tema: Roubo
-- Resumo: Estar no carro da vítima na manhã seguinte não basta para condenar por latrocínio; perícia genética requerida por todas as partes, deferida e não feita por omissão estatal configura perda da chance probatória, e o ônus da prova é da acusação (art. 156 do CPP). Réu absolvido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3358335.pdf
+## 47. AgRg no HC nº 1124847 / SP (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/12/2026.
+- Crime / Tema: Roubo · Extorsão · Execução penal
+- Resumo: Para crimes anteriores à Lei 14.843/2024, o exame criminológico exige fundamentação concreta (Súmula 439/STJ; SV 26); gravidade abstrata, pena longa, reincidência ou falta já reabilitada não bastam, e a exigência geral do novo art. 112, § 1º, da LEP não retroage. Agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1124847.pdf
 - Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. LATROCÍNIO. INSUFICIÊNCIA DE PROVAS. PERDA DA CHANCE PROBATÓRIA. ÔNUS DA PROVA DA ACUSAÇÃO. ABSOLVIÇÃO. RECURSO PROVIDO.
-  > I. Caso em exame
-  > 1. Agravo em recurso especial contra decisão que inadmitiu recurso especial defensivo interposto com fundamento na alínea “a” do art. 105, III, da Constituição da República, visando à reforma de acórdão que manteve condenação criminal por latrocínio.
-  > II. Questão em discussão
-  > 2. A questão em discussão consiste em saber se: (i) a presença do recorrente no veículo da vítima na manhã seguinte ao crime, sem elementos que o vinculem fisicamente ao local do delito, é suficiente para sustentar a condenação; e (ii) a falta de produção de prova pericial deferida na origem e essencial para a resolução da causa configura perda da chance probatória, inviabilizando a condenação.
-  > III. Razões de decidir
-  > 3. O agravo impugna adequadamente os fundamentos da decisão agravada e deve ser conhecido, permitindo o exame do recurso especial no rito da relevância para o caso concreto (RISTJ, art. 255-AE, II).
-  > 4. A vítima foi assassinada em sua casa na noite de 4/9/2023. A condenação apoiou-se, essencialmente, na localização do recorrente, na manhã seguinte ao delito, dormindo dentro do veículo da vítima (localizado em outro bairro), após consumo de drogas, sem produção de prova capaz de vinculá-lo à cena do crime; nenhuma testemunha ouvida em juízo elucidou a autoria.
-  > 5. A condenação penal não pode se sustentar em presunção de autoria derivada da mera presença do recorrente no veículo da vítima no dia seguinte ao crime, sem prova que o vincule à cena do delito e sem testemunhos elucidativos da autoria.
-  > 6. Todas as partes (Ministério Público, assistente de acusação e defesa) pediram perícia para análise de material genético encontrado na cena do crime, deferida pelo juízo. A Administração penitenciária não providenciou condução do recorrente ao IML, e o pedido da autoridade policial para expedir ordem judicial determinando a condução não foi apreciado; a acusação não insistiu no tema, que foi ignorado pelo juízo singular.
-  > 7. A prova pericial de confronto de perfis genéticos, deferida e reputada essencial por todas as partes, deixou de ser produzida por omissão estatal, caracterizando perda da chance probatória e fragilizando de modo decisivo o acervo, o que impede o decreto condenatório.
-  > 8. O ônus da prova incumbe à acusação (CPP, art. 156); não se admite a transferência desse encargo à defesa para suprir a incompletude probatória causada por omissões na investigação e na instrução.
-  > 9. Persistindo dúvida razoável quanto à autoria, impõe-se absolvição nos termos do art. 386, V, do CPP.
-  > IV. Dispositivo
-  > 10. Resultado do Julgamento: Agravo conhecido e recurso especial provido para absolver o recorrente, nos termos do art. 386, V, do CPP, com revogação da prisão preventiva.
-  > (AREsp n. 3.358.335/SP, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 1/12/2026, DJEN de 10/12/2026.)
+  > AGRAVO REGIMENTAL EM HABEAS CORPUS. EXECUÇÃO PENAL. PROGRESSÃO DE REGIME. IMPOSIÇÃO DO EXAME CRIMINOLÓGICO. CRIMES PRATICADOS ANTES DA LEI N. 14.843/2024. NECESSIDADE DE FUNDAMENTAÇÃO IDÔNEA. GRAVIDADE ABSTRATA DOS DELITOS, REINCIDÊNCIA OU LONGA PENA A CUMPRIR. FUNDAMENTAÇÃO INIDÔNEA. PRECEDENTES. FALTA MÉDIA REABILITADA. NOVATIO LEGIS IN PEJUS. IMPOSSIBILIDADE DE APLICAÇÃO RETROATIVA.
+  > 1. Para os crimes praticados antes da vigência da Lei n. 14.843/2024, permanece aplicável o entendimento consolidado na Súmula n. 439 do Superior Tribunal de Justiça - STJ, segundo a qual se admite o exame criminológico pelas peculiaridades do caso, desde que em decisão motivada, e na Súmula Vinculante n. 26 do Supremo Tribunal Federal - STF, que assegura ao Juízo da execução a faculdade de determinar, de modo fundamentado, a realização de exame criminológico. A exigência do exame baseada exclusivamente na gravidade abstrata do delito ou no tempo de pena remanescente não constitui fundamento idôneo; é indispensável a indicação de elementos concretos da execução penal (AgRg no HC n. 1.016.107/GO, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 12/8/2026, DJEN de 17/8/2026).
+  > 2. A gravidade abstrata do delito, a longa pena a cumprir e a reincidência não são fundamentos idôneos para exigir exame criminológico, ausentes elementos concretos e contemporâneos da execução.
+  > 3. Não justifica a imposição do exame a referência à prática de falta média já reabilitada ou de faltas graves antigas já reabilitadas.
+  > 4. Em relação ao § 1º do art. 112 da Lei de Execução Penal, com redação dada pela Lei n. 14.843/2024, a Sexta Turma desta Corte decidiu que a exigência de realização do exame criminológico para qualquer progressão de regime constitui novatio legis in pejus, pois incrementa requisito, tornando mais difícil alcançar regimes prisionais menos gravosos à liberdade. A retroatividade dessa norma se mostra inconstitucional, diante do art. 5º, XL, da Constituição Federal, e ilegal, nos termos do art. 2º do Código Penal.
+  > 5. No caso, o Tribunal não indicou elementos idôneos da execução para impor a realização do exame criminológico, mas a gravidade em abstrato do delito, o saldo de pena a cumprir e a prática de falta média reabilitada em 31/1/2024, fundamentos que não encontram aporte na jurisprudência.
+  > 6. Agravo regimental improvido.
+  > (AgRg no HC n. 1.124.847/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 10/12/2026, DJEN de 15/12/2026.)
 
-## 49. AgRg no AREsp nº 3103257 / RR (STJ)
-- Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 10/12/2026.
-- Crime / Tema: Homicídio qualificado · Pronúncia · Tribunal do Júri
-- Resumo: A pronúncia por homicídio com dolo eventual exige suporte probatório idôneo do elemento subjetivo (art. 413 do CPP); a mera impossibilidade de excluir a hipótese acusatória e o in dubio pro societate não bastam. Restabelecida a desclassificação para policiais acusados por morte em operação.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3103257.pdf
-- Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL EM RECURSO ESPECIAL. TRIBUNAL DO JÚRI. PRONÚNCIA. DOLO EVENTUAL. IN DUBIO PRO SOCIETATE. DESCLASSIFICAÇÃO. AGRAVO REGIMENTAL PROVIDO; RECURSO ESPECIAL PARCIALMENTE CONHECIDO E PROVIDO.
-  > I. Caso em exame
-  > 1. Agravo regimental interposto contra decisão monocrática que, ao conhecer de agravo em recurso especial, não conheceu do recurso especial, à luz da Súmula 7/STJ.
-  > 2. Agravantes, integrantes de corporação policial, denunciados por homicídio qualificado, na modalidade de dolo eventual, e delitos conexos, em razão de operação policial com abordagem em estabelecimento hoteleiro e disparos de arma de fogo que culminaram em morte. Sentença de primeiro grau, após a instrução, desclassificou a imputação de homicídio doloso para infração penal da competência do juízo singular, com fundamento no art. 419 do Código de Processo Penal.
-  > 3. Tribunal estadual deu provimento a recurso em sentido estrito do Ministério Público para pronunciar os acusados por homicídio qualificado e delitos conexos, destacando a impossibilidade de excluir a hipótese de dolo eventual e a prevalência do in dubio pro societate. Recurso especial inadmitido na origem por incidência da Súmula 7/STJ; agravo em recurso especial conhecido para não conhecer do especial; em sede regimental, Agravantes sustentam questão estritamente jurídica quanto aos requisitos da pronúncia previstos no art. 413 do CPP e requerem o restabelecimento da desclassificação ou a absolvição sumária.
-  > II. Questão em discussão
-  > 4. Há três questões em discussão: (i) saber se a decisão de pronúncia observou os requisitos do art. 413 do Código de Processo Penal, exigindo suporte probatório idôneo do elemento subjetivo do homicídio doloso (dolo eventual), ou se se apoiou indevidamente no in dubio pro societate para suprir lacunas probatórias; (ii) saber se, em recurso especial, é possível afastar a incidência da Súmula 7/STJ para requalificar juridicamente premissas fáticas fixadas pelas instâncias ordinárias, sem revolvimento do conjunto probatório; e (iii) saber se, ausente demonstração suficiente do dolo, é cabível o restabelecimento da desclassificação nos termos do art. 419 do CPP, bem como se há pressupostos para absolvição sumária em razão de excludentes alegadas.
-  > III. Razões de decidir
-  > 5. A Súmula 7/STJ veda o revolvimento probatório, mas não impede a requalificação jurídica de premissas fáticas expressamente estabelecidas no acórdão recorrido. É cabível, na via especial, o exame da correção da subsunção dos fatos aos requisitos legais da pronúncia.
-  > 6. A pronúncia demanda prova da materialidade e indícios suficientes de autoria ou participação (CPP, art. 413), com suporte probatório juridicamente idôneo da imputação dolosa. A mera plausibilidade da hipótese acusatória e a impossibilidade de excluí-la não bastam para a admissibilidade da acusação por homicídio doloso; o in dubio pro societate não supre o exame do elemento subjetivo.
-  > 7. O dolo eventual, nos termos do art. 18, I, do Código Penal, exige elementos que evidenciem a representação do resultado possível e a aceitação do risco de produzi-lo, não se confundindo com culpa consciente; irregularidades operacionais e gravidade do resultado não implicam, por si, adesão subjetiva ao resultado morte.
-  > 8. No caso, a sentença, motivadamente, concluiu pela insuficiência de suporte ao dolo eventual e desclassificou a imputação; o acórdão estadual reformou a decisão com fundamento central na impossibilidade de excluir a versão acusatória e na prevalência do in dubio pro societate, sem demonstrar, de modo juridicamente adequado, indícios suficientes de assunção consciente do risco de produzir o resultado morte.
-  > 9. À luz da orientação consolidada, apenas a existência de efetivo suporte probatório para a hipótese dolosa autoriza a remessa da controvérsia ao Tribunal do Júri; ausente tal suporte, impõe-se o restabelecimento da desclassificação para infração penal de competência do juízo singular (CPP, art. 419).
-  > 10. Inexistem, nesta via, premissas fáticas incontroversas aptas a amparar o reconhecimento de excludentes de ilicitude ou de culpabilidade; a absolvição sumária é inviável por demandar definição de circunstâncias fáticas controvertidas.
-  > IV. Dispositivo e tese
-  > 11. Agravo regimental provido para reconsiderar a decisão agravada; agravo em recurso especial conhecido; recurso especial parcialmente conhecido e provido, para restabelecer a sentença de primeiro grau que desclassificou a imputação de homicídio doloso para infração penal de competência do juízo singular, nos termos do art. 419 do Código de Processo Penal.
-  > Tese de julgamento:
-  > 1. Na pronúncia, o juízo e o Tribunal de origem devem motivar a conclusão sobre o elemento subjetivo do homicídio, remetendo a questão ao Tribunal do Júri apenas quando houver suporte probatório suficiente do dolo.
-  > 2. O princípio in dubio pro societate não autoriza pronúncia quanto ao elemento subjetivo nem supre lacunas probatórias relativas ao dolo eventual.
-  > 3. O Superior Tribunal de Justiça pode, em recurso especial, requalificar juridicamente premissas fáticas fixadas pelo acórdão recorrido para verificar a observância dos requisitos do art. 413 do CPP, sem revolvimento probatório.
-  > 4. Ausente demonstração suficiente do dolo, impõe-se a desclassificação para infração da competência do juízo singular, conforme o art. 419 do CPP.
-  > (AgRg no AREsp n. 3.103.257/RR, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 1/12/2026, DJEN de 10/12/2026.)
+## 48. HC nº 1151394 / RJ (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 15/12/2026.
+- Crime / Tema: Roubo · Reconhecimento de pessoa
+- Resumo: O reconhecimento feito só com os dois suspeitos (show-up) é vício que pode contaminar a memória da vítima (art. 226 do CPP; Tema 1.258/STJ); sem prova independente, impõe-se a absolvição, e condenar com vítima não ouvida em juízo viola o art. 155 do CPP. Sentença absolutória restabelecida, com extensão ao corréu.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1151394.pdf
 
-## 50. RHC nº 229330 / SP (STJ)
-- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 10/12/2026.
-- Crime / Tema: Lavagem de dinheiro · Justa causa
-- Resumo: A autonomia da lavagem (art. 2º, II, da Lei 9.613/1998) não dispensa indícios mínimos da infração antecedente; operação imobiliária atípica não sustenta investigação indefinida. Inquérito trancado, após cerca de sete anos e relatório policial sem linha investigativa, por falta de justa causa, e levantada a constrição mantida desde 2019.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-229330.pdf
-- Ementa oficial:
-  > RECURSO EM HABEAS CORPUS. LAVAGEM DE CAPITAIS. INQUÉRITO POLICIAL. TRANCAMENTO. MEDIDA EXCEPCIONAL. INFRAÇÃO PENAL ANTECEDENTE. AUTONOMIA RELATIVA DO DELITO DE LAVAGEM. NECESSIDADE DE SUPORTE INDICIÁRIO MÍNIMO QUANTO À PROVENIÊNCIA CRIMINOSA DOS VALORES. OPERAÇÃO IMOBILIÁRIA CONSIDERADA ATÍPICA. AUSÊNCIA DE INDICAÇÃO CONCRETA DA INFRAÇÃO ANTECEDENTE. INVESTIGAÇÃO PROLONGADA. RELATÓRIO FINAL DA AUTORIDADE POLICIAL PELA AUSÊNCIA DE ELEMENTOS SUFICIENTES À DEFINIÇÃO DE LINHA INVESTIGATIVA. DILIGÊNCIAS SUPERVENIENTES. INSUFICIÊNCIA DE SUSPEITAS GENÉRICAS. AUSÊNCIA DE JUSTA CAUSA. CONSTRANGIMENTO ILEGAL CONFIGURADO. CONSTRIÇÃO PATRIMONIAL MANTIDA DESDE 2019. TRANCAMENTO DO INQUÉRITO. LEVANTAMENTO DA MEDIDA ASSECURATÓRIA. RECURSO PROVIDO.
-  > 1. O trancamento de inquérito policial pela via do habeas corpus constitui medida excepcional, admissível quando a ausência de justa causa, a manifesta atipicidade da conduta ou outra causa impeditiva da persecução puder ser constatada de plano, sem necessidade de aprofundado exame do conjunto fático-probatório.
-  > 2. A autonomia do delito de lavagem de capitais, prevista no art. 2º, II, da Lei n. 9.613/1998, dispensa a prévia condenação pela infração penal antecedente, mas não afasta a necessidade de elementos indiciários mínimos quanto à proveniência criminosa dos bens, direitos ou valores objeto da suposta ocultação ou dissimulação.
-  > 3. A realização de operação financeira considerada atípica pode justificar a instauração de procedimento investigatório, mas não autoriza, por si só, sua manutenção indefinida quando as diligências realizadas não revelam suporte objetivo mínimo para a hipótese de origem criminosa dos recursos.
-  > 4. Na espécie, o inquérito foi instaurado para apurar suposta lavagem de capitais relacionada à aquisição, pela empresa Novimóvel Empreendimentos Ltda.
-  > - EPP, de imóvel pertencente à Mapfre Vida S.A., pelo valor de R$ 10.500.000,00, após comunicação realizada pela vendedora em razão do conhecimento de que os representantes da adquirente figuravam como investigados na denominada Operação Vagatomia.
-  > 5. O reconhecimento da nulidade das interceptações telefônicas produzidas na Operação Vagatomia não implica, automaticamente, a impossibilidade de investigação autônoma por lavagem de capitais. Entretanto, a independência da fonte de informação não dispensa a demonstração de justa causa para a continuidade da persecução.
-  > 6. Transcorridos aproximadamente sete anos desde os fatos que deram origem à apuração, sem oferecimento de denúncia pelo delito de lavagem de capitais, a própria autoridade policial apresentou relatório final indicando a inexistência de elementos suficientes para estabelecer linha investigativa acerca dos supostos crimes antecedentes.
-  > 7. As circunstâncias inicialmente consideradas suspeitas, relacionadas ao valor da operação imobiliária, ao porte da empresa adquirente e às condições do negócio, não se mostram suficientes, no contexto dos elementos documentados, para suprir a ausência de suporte indiciário mínimo quanto à origem criminosa dos recursos. A documentação bancária apresentada, ademais, enfraquece a premissa de que o pagamento teria ocorrido mediante entrega física de elevada quantia em espécie.
-  > 8. A determinação de diligências complementares não afasta, por si só, a ausência de justa causa quando a continuidade da investigação permanece fundada na expectativa abstrata de identificação de alguma infração penal antecedente, sem indicação de elementos objetivos que sustentem essa hipótese.
-  > 9. A investigação criminal não pode converter-se em instrumento de averiguação patrimonial indefinida, destinada a descobrir se determinada operação econômica, inicialmente considerada incomum, poderia estar relacionada a alguma infração penal ainda não identificada.
-  > 10. Reconhecida, nas particularidades do caso, a ausência de justa causa para o prosseguimento do inquérito policial, impõe-se seu trancamento, com o consequente levantamento da constrição patrimonial mantida desde 2019, sem prejuízo da instauração de nova investigação caso sobrevenham elementos concretos novos que justifiquem a apuração de fatos penalmente relevantes.
-  > 11. Recurso ordinário em habeas corpus provido para determinar o trancamento do Inquérito Policial n. 5001703-16.2020.4.03.6124 e o levantamento da constrição incidente sobre o valor de R$ 10.500.000,00, ressalvada a possibilidade de instauração de nova investigação fundada em elementos concretos novos.
-  > (RHC n. 229.330/SP, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 1/12/2026, DJEN de 10/12/2026.)
+## 49. HC nº 1114777 / MS (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/12/2026.
+- Crime / Tema: Tráfico de drogas · Porte de drogas para consumo pessoal
+- Resumo: Quantidade ínfima (3 g de maconha e 3,9 g de cocaína), sem atos de mercancia e com réu usuário, não sustenta o tráfico; exigir da defesa a prova do consumo inverte o ônus da prova. Desclassificação para o art. 28 da Lei 11.343/2006.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1114777.pdf
+
+## 50. HC nº 1142848 / AL (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 15/12/2026.
+- Crime / Tema: Tráfico de drogas · Ato infracional (ECA)
+- Resumo: Sem laudo definitivo, o auto de constatação feito por "peritos ad hoc" nomeados na delegacia, sem qualificação técnica comprovada (art. 159, § 1º, do CPP) e sem descrição de procedimento técnico, não prova a materialidade do tráfico, e outras provas não suprem o exame. Ordem concedida de ofício para absolver adolescentes do ato infracional análogo ao art. 33 da Lei 11.343/2006 (art. 386, II, do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1142848.pdf
