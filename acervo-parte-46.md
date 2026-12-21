@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 46 de 120 (decisões 451 a 460)
+# Acervo de Jurisprudência — Cury Advogados — parte 46 de 122 (decisões 451 a 460)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1079 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1102 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,62 +8,61 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 451. AgRg no HC nº 1137134 / SP (STJ)
-- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 23/11/2026.
+## 451. REsp nº 2299730 / MG (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Furto
+- Resumo: O art. 155, § 2º, do CP reconhece o furto privilegiado quando o réu é primário e o valor não supera o salário mínimo da época; redução de 2/3 aplicada.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2299730.pdf
+
+## 452. RHC nº 248833 / SP (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Organização criminosa · Lavagem de dinheiro · Prisão e medidas cautelares
+- Resumo: O art. 312 do CPP exige perigo atual demonstrado; neutralizado o aparato empresarial, a posição de comando e o prognóstico abstrato de recomposição não sustentam a preventiva, substituída por cautelares diversas (arts. 319 e 320 do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-248833.pdf
+
+## 453. RHC nº 253452 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
-- Resumo: Mesmo com reincidência específica, a apreensão de 0,92 g de crack em crime sem violência pode bastar para substituir a preventiva por cautelares (art. 282, § 6º, do CPP); ordem concedida em reconsideração.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1137134.pdf
+- Resumo: O art. 312 do CPP exige risco concreto; a gravidade abstrata do tráfico, menos de 4 g de crack e atos infracionais já extintos de réu primário não sustentam a preventiva, revogada com cautelares diversas.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-253452.pdf
 
-## 452. HC nº 1145442 / SP (STJ)
+## 454. HC nº 1144956 / PR (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Lavagem de dinheiro · Organização criminosa · Prisão e medidas cautelares
+- Resumo: A mãe de criança de até 12 anos, acusada sem violência ou grave ameaça, tem direito à prisão domiciliar (art. 318, V, do CPP) sem prova da imprescindibilidade dos cuidados maternos, que é presumida, salvo situação excepcionalíssima concretamente fundamentada; preventiva mantida como idônea, substituída por domiciliar com cautelares e monitoração.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144956.pdf
+
+## 455. HC nº 1136223 / DF (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Execução penal · Roubo · Corrupção de menores
+- Resumo: Quando a sentença fixou a pena de cada crime antes de aplicar o concurso formal (art. 70 do CP), a pena "correspondente ao crime impeditivo" (art. 7º, parágrafo único, do Decreto 12.790/2025) é a individual, e não a unificada; ordem para o juízo da execução refazer o cálculo da comutação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1136223.pdf
+
+## 456. HC nº 1114128 / ES (STJ)
 - Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: Os cuidados maternos na ala materno-infantil podem gerar remição (art. 126 da LEP; HC 920.980/SP, Terceira Seção); ordem parcial para o juízo da execução reexaminar o pedido, sem fixar o desconto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145442.pdf
+- Crime / Tema: Homicídio qualificado · Associação para o tráfico · Dosimetria
+- Resumo: Envolvimento com o tráfico, elemento do tipo, não pode negativar a conduta social na associação para o tráfico (art. 35 da Lei 11.343/2006); HC não conhecido, ordem de ofício para reduzir a pena desse crime, mantidas as vetoriais dos homicídios tentados.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1114128.pdf
 
-## 453. HC nº 1145354 / SP (STJ)
+## 457. HC nº 1145797 / SP (STJ)
 - Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: Os cuidados e a amamentação do filho na ala materno-infantil equivalem a trabalho para fins de remição (LEP, art. 126), conforme a Terceira Seção (HC 920.980/SP); ordem concedida para nova análise do pedido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145354.pdf
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Execução penal
+- Resumo: O recolhimento domiciliar noturno e nos dias de folga, imposto como cautelar, é detraído da pena (art. 42 do CP; Tema 1.155/STJ), mas não vale para fins de benefícios; ordem concedida em parte só para retificar o cálculo, em regime fechado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145797.pdf
 
-## 454. HC nº 1078333 / SP (STJ)
-- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Ato infracional (ECA) · Estupro de vulnerável
-- Resumo: A internação, mesmo fundada em grave ameaça (ECA, art. 122, I), deve ser proporcional e individualizada (art. 112, § 1º); participação sem a relação sexual, primariedade e tempo decorrido justificam meio aberto; ordem parcial, mantida a responsabilização.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1078333.pdf
-
-## 455. HC nº 1137061 / SP (STJ)
+## 458. AgRg no HC nº 1133425 / SC (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: A aprovação em apenas uma área do Encceja (ensino médio) gera remição de 20 dias, ainda que não atingida a nota mínima de redação (LEP, art. 126, § 1º, I); HC não conhecido, ordem concedida de ofício.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1137061.pdf
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
+- Resumo: Contatos com terceiros, ocultação, fracionamento e conhecimento policial prévio não formalizado, em monitoramento de um dia e com 2,08 g de crack, não provam dedicação criminosa (art. 33, § 4º, da Lei 11.343/2006), e condenação por fato posterior não é maus antecedentes (Súm. 444/STJ); HC não conhecido, ordem de ofício para aplicar o redutor de 2/3 (1 ano, 11 meses e 10 dias, regime aberto).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1133425.pdf
 
-## 456. HC nº 1087512 / MG (STJ)
+## 459. HC nº 1135042 / BA (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: A aprovação no Encceja e a frequência escolar no mesmo nível de ensino são fatos geradores distintos, e as remições se cumulam sem bis in idem (LEP, art. 126); ordem de ofício para reconhecer 177 dias pela conclusão do ensino fundamental, mantidos os 33 da frequência.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1087512.pdf
+- Resumo: Intimação feita em nome do advogado substabelecente, sem considerar o substabelecimento sem reservas aos patronos que apresentaram as razões da apelação, é nulidade com prejuízo à defesa; ordem concedida para anular o trânsito em julgado e o julgamento, com nova intimação da defesa constituída.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1135042.pdf
 
-## 457. HC nº 1108731 / SP (STJ)
+## 460. HC nº 1145862 / SC (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: O art. 126 da LEP permite cumular remição pela conclusão do ensino médio via ENCCEJA e pela frequência escolar no mesmo nível, por serem fatos geradores distintos; ordem de ofício restabeleceu ambas.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1108731.pdf
-
-## 458. AgRg no HC nº 1061541 / DF (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Peculato · Dosimetria · Continuidade delitiva
-- Resumo: Argumentos inerentes ao peculato não sustentam a negativação das circunstâncias e das consequências do crime (CP, art. 59), e seis crimes em continuidade comportam 1/2, não 2/3 (art. 71); culpabilidade e fração de 1/8 mantidas; pena reduzida a 4 anos, 10 meses e 15 dias, semiaberto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1061541.pdf
-
-## 459. HC nº 1146055 / PA (STJ)
-- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Roubo · Dosimetria
-- Resumo: O art. 65, I, do CP exige fundamentação para reduzir a pena em fração inferior a 1/6 pela menoridade relativa; ordem de ofício aplicou a fração e redimensionou a pena.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1146055.pdf
-
-## 460. HC nº 1143693 / SC (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: A remição pela frequência escolar e a remição pela aprovação no Encceja se cumulam, mesmo no mesmo nível de ensino, por terem fatos geradores distintos (LEP, art. 126); ordem de ofício para restabelecer 5 dias pelo CEJA, mantida a remição do Encceja.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1143693.pdf
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: No tráfico sem violência, a diversidade da droga e o local da abordagem, sem elemento concreto de risco atual e sem exame individualizado das cautelares do art. 319 do CPP, não sustentam a preventiva, sobretudo com réu primário de 18 anos; HC não conhecido, ordem de ofício para substituí-la por cautelares.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145862.pdf

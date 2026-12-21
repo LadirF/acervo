@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 5 de 120 (decisões 41 a 50)
+# Acervo de Jurisprudência — Cury Advogados — parte 5 de 122 (decisões 41 a 50)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1079 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1102 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,87 +8,62 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 41. AREsp nº 3268443 / PR (STJ)
-- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 15/12/2026.
-- Crime / Tema: Estupro de vulnerável
-- Resumo: A condenação da mãe por estupro de vulnerável por omissão (arts. 217-A e 13, § 2º, a, do CP) exige prova da omissão dolosa e da possibilidade concreta de evitar o resultado; a posição de garante e a ciência do relacionamento não bastam. Ré absolvida por HC de ofício (art. 386, VII, do CPP).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3268443.pdf
+## 41. AgRg no HC nº 1109463 / BA (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/12/2026.
+- Crime / Tema: Roubo · Crimes contra a dignidade sexual · Ameaça · Execução penal
+- Resumo: A reincidência é condição pessoal e alcança toda a execução, mas a fração do reincidente (art. 112 da LEP) só incide na condenação por crime da mesma categoria daquela em que a reincidência se configurou; nas demais vale a do primário, por analogia in bonam partem (Temas 1.084 e 1.354/STJ). Ordem de ofício para novo cálculo da progressão.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1109463.pdf
 
-## 42. REsp nº 2219640 / SC (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/12/2026.
-- Crime / Tema: Crimes ambientais
-- Resumo: A reparação mínima do art. 387, IV, do CPP exige pedido expresso com indicação do valor na denúncia, salvo na violência doméstica contra a mulher (REsp 1.986.672/SC, Terceira Seção). Excluída a reparação por dano ambiental; condenação mantida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2219640.pdf
-- Ementa oficial:
-  > RECURSO ESPECIAL. CRIME AMBIENTAL. ART. 387, IV, DO CPP. FIXAÇÃO DE VALOR MÍNIMO PARA REPARAÇÃO DOS DANOS AMBIENTAIS. PEDIDO EXPRESSO NA DENÚNCIA SEM INDICAÇÃO DO MONTANTE PRETENDIDO. IMPOSSIBILIDADE. ENTENDIMENTO DA TERCEIRA SEÇÃO NO RESP N. 1.986.672/SC. NECESSIDADE DE PRÉVIA INDICAÇÃO DO QUANTUM INDENIZATÓRIO PARA ASSEGURAR O CONTRADITÓRIO E A AMPLA DEFESA. VALOR ARBITRADO COM BASE EM LAUDO PERICIAL PRODUZIDO NO CURSO DA AÇÃO PENAL. IRREGULARIDADE. EXCLUSÃO DA REPARAÇÃO MÍNIMA QUE SE IMPÕE.
-  > 1. A fixação do valor mínimo para reparação dos danos prevista no art. 387, IV, do CPP exige, ressalvada a hipótese de violência doméstica e familiar contra a mulher, pedido expresso e indicação do montante pretendido na denúncia.
-  > 2. Não supre tal exigência a formulação de pedido genérico com remissão à futura produção de prova pericial para quantificação do dano.
-  > 3. Hipótese em que o próprio acórdão recorrido reconheceu a inexistência de valor determinado na denúncia, tendo a indenização sido arbitrada posteriormente com fundamento em laudo técnico.
-  > 4. Aplicação da orientação firmada pela Terceira Seção no REsp n. 1.986.672/SC.
-  > 5. Recurso especial provido para excluir da condenação a fixação do valor mínimo de reparação dos danos ambientais, mantidos os demais termos do acórdão recorrido.
-  > (REsp n. 2.219.640/SC, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 10/12/2026, DJEN de 15/12/2026.)
+## 42. HC nº 1096688 / RS (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 16/12/2026.
+- Crime / Tema: Receptação · Execução penal · Extinção da punibilidade
+- Resumo: Condenação por crime impeditivo na mesma execução não impede o indulto dos crimes não impeditivos, desde que cumpridos dois terços da pena do impeditivo (art. 7º, parágrafo único, do Decreto 12.338/2024); a soma das penas não "contamina" toda a execução. Ordem de ofício restabeleceu o indulto das condenações por receptação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1096688.pdf
 
-## 43. REsp nº 2288255 / PR (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/12/2026.
-- Crime / Tema: Tráfico de drogas · Dosimetria · Revisão criminal
-- Resumo: Quantidade ínfima de droga (24 g de maconha em 114 invólucros) não autoriza elevar a pena-base (art. 42 da Lei 11.343/2006; Tema 1.262/STJ). Pena-base no mínimo; mantida a fração maior pela multirreincidência.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2288255.pdf
-- Ementa oficial:
-  > RECURSO ESPECIAL. REVISÃO CRIMINAL. TRÁFICO DE DROGAS. DOSIMETRIA DA PENA. ART. 42 DA LEI N. 11.343/2006. APREENSÃO DE 24 G DE MACONHA FRACIONADOS EM 114 INVÓLUCROS. QUANTIDADE ÍNFIMA DE ENTORPECENTE. TEMA 1.262/STJ. EXASPERAÇÃO DA PENA-BASE. FUNDAMENTAÇÃO INIDÔNEA. AFASTAMENTO DA VETORIAL. REINCIDÊNCIA. MULTIRREINCIDÊNCIA ESPECÍFICA. FRAÇÃO SUPERIOR A 1/6. FUNDAMENTAÇÃO CONCRETA. LEGALIDADE. REDIMENSIONAMENTO DAS PENAS PRIVATIVA DE LIBERDADE E PECUNIÁRIA DO RECORRENTE QUE SE IMPÕE.
-  > 1. Não há violação dos arts. 621, I, e 626 do CPP quando a Corte de origem admite e examina a revisão criminal, concluindo pela inexistência de ilegalidade apta a desconstituir a condenação.
-  > 2. A apreensão de apenas 24 g de maconha, ainda que fracionados em 114 invólucros, não autoriza a exasperação da pena-base, em observância à orientação firmada no Tema Repetitivo n. 1.262/STJ.
-  > 3. O fracionamento da droga constitui elemento revelador da mercancia, mas não basta, por si só, para justificar o recrudescimento da pena-base diante da ínfima quantidade apreendida.
-  > 4. É legítima a adoção de fração superior a 1/6 para a agravante da reincidência quando concretamente fundamentada na multirreincidência do agente.
-  > 5. Recurso especial parcialmente provido para afastar a valoração negativa das circunstâncias do crime e redimensionar a reprimenda.
-  > (REsp n. 2.288.255/PR, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 10/12/2026, DJEN de 15/12/2026.)
+## 43. AgRg no HC nº 1121693 / MG (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 16/12/2026.
+- Crime / Tema: Homicídio no trânsito · Prescrição · Execução penal · Extinção da punibilidade
+- Resumo: Ainda que a entrega da CNH em juízo tenha interrompido a prescrição da pretensão executória (art. 117, V, do CP), o prazo volta a correr e se consuma em 4 anos se as penas restritivas de direitos não começam a ser cumpridas (arts. 109, V e parágrafo único, e 110 do CP). Ordem concedida para extinguir a punibilidade.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1121693.pdf
 
-## 44. AREsp nº 3341302 / SP (STJ)
-- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 15/12/2026.
-- Crime / Tema: Execução penal
-- Resumo: Se a detração (art. 387, § 2º, do CPP) não foi feita na sentença, o juízo da execução pode aplicá-la e fixar regime mais brando: com a pena detraída abaixo de 8 anos, réu não reincidente e circunstâncias favoráveis, cabe o semiaberto. Recurso provido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3341302.pdf
+## 44. HC nº 1113905 / SP (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 16/12/2026.
+- Crime / Tema: Execução penal · Prazos processuais
+- Resumo: O agravo em execução segue o rito do recurso em sentido estrito; interposto no prazo, a apresentação das razões depois dos dois dias do art. 588 do CPP é mera irregularidade e não impede o conhecimento. Ordem concedida para o Tribunal de origem prosseguir no exame do agravo.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1113905.pdf
 
-## 45. AREsp nº 3228603 / MG (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 15/12/2026.
-- Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
-- Resumo: Denúncia anônima sem diligências prévias, busca pessoal infrutífera e autorização verbal não comprovada não legitimam o ingresso em domicílio sem mandado; provas ilícitas e derivadas (art. 157 do CPP). Réu absolvido do tráfico.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3228603.pdf
+## 45. AgRg no HC nº 1126054 / SP (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/12/2026.
+- Crime / Tema: Receptação · Organização criminosa · Dosimetria
+- Resumo: A pena-base da receptação qualificada (art. 180, § 1º, do CP) não pode subir pelos verbos do tipo, pela atividade comercial que já a qualifica, por circunstância pessoal de corréu nem pelo vínculo com a organização criminosa já punido em concurso material (bis in idem). De ofício, pena-base no mínimo e pena total reduzida para 8 anos e 4 meses; mantido o regime fechado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1126054.pdf
 
-## 46. AgRg no HC nº 1124847 / SP (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/12/2026.
-- Crime / Tema: Roubo · Extorsão · Execução penal
-- Resumo: Para crimes anteriores à Lei 14.843/2024, o exame criminológico exige fundamentação concreta (Súmula 439/STJ; SV 26); gravidade abstrata, pena longa, reincidência ou falta já reabilitada não bastam, e a exigência geral do novo art. 112, § 1º, da LEP não retroage. Agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1124847.pdf
-- Ementa oficial:
-  > AGRAVO REGIMENTAL EM HABEAS CORPUS. EXECUÇÃO PENAL. PROGRESSÃO DE REGIME. IMPOSIÇÃO DO EXAME CRIMINOLÓGICO. CRIMES PRATICADOS ANTES DA LEI N. 14.843/2024. NECESSIDADE DE FUNDAMENTAÇÃO IDÔNEA. GRAVIDADE ABSTRATA DOS DELITOS, REINCIDÊNCIA OU LONGA PENA A CUMPRIR. FUNDAMENTAÇÃO INIDÔNEA. PRECEDENTES. FALTA MÉDIA REABILITADA. NOVATIO LEGIS IN PEJUS. IMPOSSIBILIDADE DE APLICAÇÃO RETROATIVA.
-  > 1. Para os crimes praticados antes da vigência da Lei n. 14.843/2024, permanece aplicável o entendimento consolidado na Súmula n. 439 do Superior Tribunal de Justiça - STJ, segundo a qual se admite o exame criminológico pelas peculiaridades do caso, desde que em decisão motivada, e na Súmula Vinculante n. 26 do Supremo Tribunal Federal - STF, que assegura ao Juízo da execução a faculdade de determinar, de modo fundamentado, a realização de exame criminológico. A exigência do exame baseada exclusivamente na gravidade abstrata do delito ou no tempo de pena remanescente não constitui fundamento idôneo; é indispensável a indicação de elementos concretos da execução penal (AgRg no HC n. 1.016.107/GO, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 12/8/2026, DJEN de 17/8/2026).
-  > 2. A gravidade abstrata do delito, a longa pena a cumprir e a reincidência não são fundamentos idôneos para exigir exame criminológico, ausentes elementos concretos e contemporâneos da execução.
-  > 3. Não justifica a imposição do exame a referência à prática de falta média já reabilitada ou de faltas graves antigas já reabilitadas.
-  > 4. Em relação ao § 1º do art. 112 da Lei de Execução Penal, com redação dada pela Lei n. 14.843/2024, a Sexta Turma desta Corte decidiu que a exigência de realização do exame criminológico para qualquer progressão de regime constitui novatio legis in pejus, pois incrementa requisito, tornando mais difícil alcançar regimes prisionais menos gravosos à liberdade. A retroatividade dessa norma se mostra inconstitucional, diante do art. 5º, XL, da Constituição Federal, e ilegal, nos termos do art. 2º do Código Penal.
-  > 5. No caso, o Tribunal não indicou elementos idôneos da execução para impor a realização do exame criminológico, mas a gravidade em abstrato do delito, o saldo de pena a cumprir e a prática de falta média reabilitada em 31/1/2024, fundamentos que não encontram aporte na jurisprudência.
-  > 6. Agravo regimental improvido.
-  > (AgRg no HC n. 1.124.847/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 10/12/2026, DJEN de 15/12/2026.)
+## 46. HC nº 1140295 / SP (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/12/2026.
+- Crime / Tema: Organização criminosa · Prisão e medidas cautelares
+- Resumo: Preventiva decretada contra vários acusados exige indicar o risco de cada um (arts. 312 e 315 do CPP); nem o tribunal, em HC da defesa, nem as informações do juízo podem completar a motivação do decreto, e as cautelares são o primeiro instrumento a considerar (art. 282, § 6º, do CPP). Ordem de ofício revogou a prisão.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1140295.pdf
 
-## 47. HC nº 1151394 / RJ (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 15/12/2026.
-- Crime / Tema: Roubo · Reconhecimento de pessoa
-- Resumo: O reconhecimento feito só com os dois suspeitos (show-up) é vício que pode contaminar a memória da vítima (art. 226 do CPP; Tema 1.258/STJ); sem prova independente, impõe-se a absolvição, e condenar com vítima não ouvida em juízo viola o art. 155 do CPP. Sentença absolutória restabelecida, com extensão ao corréu.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1151394.pdf
+## 47. RHC nº 251163 / RS (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/12/2026.
+- Crime / Tema: Organização criminosa · Prisão e medidas cautelares
+- Resumo: As hipóteses do art. 313, V, e os critérios do art. 312, § 3º, do CPP não dispensam demonstrar o risco individual do preso; não basta descrever a violência da facção, e o tribunal não pode acrescentar a reincidência ausente do decreto. Recurso provido em parte: preventiva substituída por cautelares, já cumpridas antes por mais de um ano sem notícia de descumprimento.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-251163.pdf
 
-## 48. HC nº 1114777 / MS (STJ)
-- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/12/2026.
-- Crime / Tema: Tráfico de drogas · Porte de drogas para consumo pessoal
-- Resumo: Quantidade ínfima (3 g de maconha e 3,9 g de cocaína), sem atos de mercancia e com réu usuário, não sustenta o tráfico; exigir da defesa a prova do consumo inverte o ônus da prova. Desclassificação para o art. 28 da Lei 11.343/2006.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1114777.pdf
+## 48. HC nº 1151724 / RJ (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 16/12/2026.
+- Crime / Tema: Roubo · Furto · Execução penal
+- Resumo: O trabalho externo (art. 37 da LEP) não pode ser negado apenas pela gravidade abstrata dos crimes, pela longa pena a cumprir e por faltas graves muito antigas (de 2006 e 2007). Ordem concedida em parte: trabalho externo restabelecido; prisão domiciliar a ser reapreciada pelo juízo da execução (Tema 423/STF).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1151724.pdf
 
-## 49. HC nº 1142848 / AL (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 15/12/2026.
-- Crime / Tema: Tráfico de drogas · Ato infracional (ECA)
-- Resumo: Sem laudo definitivo, o auto de constatação feito por "peritos ad hoc" nomeados na delegacia, sem qualificação técnica comprovada (art. 159, § 1º, do CPP) e sem descrição de procedimento técnico, não prova a materialidade do tráfico, e outras provas não suprem o exame. Ordem concedida de ofício para absolver adolescentes do ato infracional análogo ao art. 33 da Lei 11.343/2006 (art. 386, II, do CPP).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1142848.pdf
+## 49. HC nº 1152531 / RJ (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 16/12/2026.
+- Crime / Tema: Receptação · Prisão e medidas cautelares
+- Resumo: Reincidência e anotações criminais podem justificar a preventiva, mas não afastam, por si sós, a prisão domiciliar da mãe de criança menor de 12 anos (art. 318-A do CPP), que só se nega em situação excepcionalíssima e com motivação própria. Ordem parcial: preventiva mantida, a ser cumprida em prisão domiciliar.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1152531.pdf
 
-## 50. REsp nº 2217232 / SP (STJ)
-- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 15/12/2026.
-- Crime / Tema: Cannabis medicinal
-- Resumo: Laudo e receita médicos, autorização da Anvisa para importar canabidiol e curso de extração bastam para demonstrar a finalidade medicinal do cultivo de Cannabis; não se exigem os requisitos do Tema 106/STJ. Salvo-conduto restabelecido, vedadas a comercialização, a doação e a transferência a terceiros.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2217232.pdf
+## 50. HC nº 1151445 / SC (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 16/12/2026.
+- Crime / Tema: Roubo · Dosimetria · Revisão criminal
+- Resumo: Atos infracionais praticados na adolescência não servem para negativar antecedentes, personalidade ou conduta social na pena-base (art. 59 do CP), vício corrigível de ofício mesmo após o trânsito em julgado e a revisão criminal. Ordem de ofício fixou a pena-base no mínimo e o regime aberto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1151445.pdf

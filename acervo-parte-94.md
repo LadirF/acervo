@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 94 de 120 (decisões 931 a 940)
+# Acervo de Jurisprudência — Cury Advogados — parte 94 de 122 (decisões 931 a 940)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1079 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1102 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,117 +8,140 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 931. HC nº 276.144 / MS (STF)
-- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 02/09/2026.
-- Crime / Tema: Corrupção passiva · Dosimetria
-- Resumo: Desproporcionalidade na dosimetria: exasperação de quase 2/3 na pena-base baseada em única circunstância judicial negativa (culpabilidade) é excessiva; fração correta 1/6. Fixado regime aberto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-276144.pdf
-
-## 932. AgRg no HC nº 1089462 / MG (STJ)
-- Decisão colegiada. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 01/09/2026.
-- Crime / Tema: Crimes de trânsito · Excesso de prazo
-- Resumo: Inquérito parado há mais de três anos, sem complexidade nem justificativa, com o investigado solto, viola a duração razoável do processo; o prazo impróprio não legitima a demora. Mantido o trancamento do inquérito, que pode ser reaberto se surgirem novas provas.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1089462.pdf
+## 931. AgRg no AREsp nº 3203005 / MT (STJ)
+- Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 17/09/2026.
+- Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Fundada suspeita
+- Resumo: Busca veicular ilícita: vidros escuros, região associada ao tráfico e fiscalização de rotina não configuram fundada suspeita. Provas desentranhadas e absolvição (porte de munição).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3203005.pdf
+- Informativo 901: https://ladirf.github.io/acervo/pdfs/info-901-aresp-3203005.pdf
 - Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL. HABEAS CORPUS. EXCESSO DE PRAZO. TRANCAMENTO DE INQUÉRITO POLICIAL. ORDEM CONCEDIDA DE OFÍCIO. AGRAVO DESPROVIDO.
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. BUSCA VEICULAR SEM FUNDADAS SUSPEITAS. PROVAS ILÍCITAS. ABSOLVIÇÃO. AGRAVO REGIMENTAL DESPROVIDO.
   > I. Caso em exame
-  > 1. Agravo regimental interposto pelo Ministério Público Estadual contra decisão monocrática que não conheceu do habeas corpus, mas concedeu a ordem, de ofício, para determinar o trancamento de inquérito policial, sem prejuízo de reabertura com surgimento de novas provas.
-  > 2. Trata-se de um único investigado por suposta embriaguez ao volante ocorrida em abril de 2022. Inquérito policial em curso há mais de três anos, sem justificativa plausível para a mora e sem complexidade aparente, com investigado em liberdade. Alegação ministerial de diligências pendentes e de impropriedade do prazo para conclusão do inquérito quando o investigado não está preso.
-  > 3. O Tribunal de origem denegou a ordem no habeas corpus originário. A decisão agravada reconheceu constrangimento ilegal por excesso de prazo e determinou o trancamento do inquérito policial.
+  > 1. Agravo regimental interposto pelo Parquet federal contra decisão que, no agravo em recurso especial, conheceu do recurso especial da defesa e deu-lhe provimento para reconhecer a ilicitude das provas decorrentes de busca veicular, com a consequente absolvição do acusado da imputação da prática do delito previsto no art. 14, caput, da Lei n. 10.826/2003.
+  > 2. O acórdão recorrido do Tribunal local afastou a nulidade das provas obtidas em contexto de busca veicular, entendendo legitimadas pela combinação de: vidros demasiadamente escuros no veículo; circulação em região periférica associada ao tráfico de entorpecentes; e fiscalização de rotina, tendo havido apreensão de munições. O Agravante sustenta a existência de fundadas suspeitas e afirma que as munições estariam no bolso do réu.
+  > 3. A decisão agravada reformou o acórdão ao concluir inexistirem elementos objetivos, concretos e anteriores à diligência aptos a justificar a busca pessoal/veicular.
   > II. Questão em discussão
-  > 4. Há duas questões em discussão: (i) saber se o excesso de prazo na conclusão de inquérito policial, sem justificativa plausível e sem complexidade, caracteriza constrangimento ilegal apto a ensejar o trancamento, ainda que o investigado esteja solto; e (ii) saber se o agravo regimental trouxe argumentos suficientes para infirmar a decisão que concedeu a ordem de ofício.
+  > 4. A questão em discussão consiste em saber as alegações de infração de trânsito (vidros escuros), de localidade suspeita (região periférica comumente associada ao tráfico) e de fiscalização de rotina autorizariam a realização de busca pessoal/veicular sem mandado judicial, à luz dos arts. 240, § 2º, e 244 do CPP.
+  > 5. A questão em discussão consiste, ainda, em saber se a ilicitude da diligência acarreta o desentranhamento dos elementos de convicção e a absolvição, nos termos do art. 386, II, do CPP.
   > III. Razões de decidir
-  > 5. A demora superior a três anos, sem justificativa plausível e em feito sem complexidade, viola o direito fundamental à duração razoável do processo (CF/1988, art. 5º, LXXVIII) e configura constrangimento ilegal, autorizando o trancamento do inquérito policial.
-  > 6. O prazo para conclusão do inquérito é impróprio quando o investigado está solto, porém o excesso desarrazoado e injustificado não se legitima pela simples liberdade do investigado; diligências pendentes não afastam a necessidade de conclusão quando não demonstrada a complexidade ou a imprescindibilidade, sendo possível a concessão da ordem, de ofício, diante de flagrante coação ilegal (CPP, art. 654, § 2º).
-  > 7. O agravo regimental não apresentou argumentos capazes de infirmar a decisão agravada, impondo a manutenção do decisum pelos próprios fundamentos.
+  > 6. Busca pessoal, e por analogia busca veicular, sem mandado judicial exige fundada suspeita demonstrada por elementos objetivos, concretos e anteriores à diligência, referíveis à posse de arma proibida, objetos ou papéis que constituam corpo de delito; impressões subjetivas, diligência exploratória, circulação em local reputado como de tráfico ou circunstâncias administrativas desvinculadas da suspeita de prática delitiva não satisfazem o standard legal (CPP, arts. 240, § 2º, e 244).
+  > 7. A existência de película automotiva irregular justifica abordagem e fiscalização administrativa do veículo no exercício do poder de polícia de trânsito, mas não autoriza, por si só, a realização de busca pessoal/veicular de natureza probatória penal sem fundadas suspeitas.
+  > 8. Referência genérica ao tráfego em região periférica ou conhecida pela prática de tráfico de entorpecentes não configura fundada suspeita concreta, sob pena de legitimar abordagens invasivas com motivação exploratória incompatíveis com as garantias do art. 244 do CPP.
+  > 9. Ausentes, na moldura fática estabelecida, elementos objetivos anteriores à busca (v.g., tentativa de fuga, comportamento evasivo, denúncia específica, informação concreta sobre veículo/ocupantes, visualização de objeto ilícito, descarte de material suspeito, odor de entorpecente, nervosismo incomum associado a outros dados), não há amparo para as diligências policiais.
+  > 10. A irregularidade da diligência impõe o desentranhamento das provas obtidas e das delas derivadas, com a absolvição por ausência de provas lícitas suficientes, nos termos do art. 386, II, do CPP.
+  > 11. O Agravante não apresentou elementos capazes de infirmar os fundamentos da decisão agravada, razão pela qual se mantém a reforma do acórdão recorrido.
+  > IV. Dispositivo e tese
+  > 12. Resultado do Julgamento: Agravo regimental desprovido.
+  > Tese de julgamento:
+  > 1. A abordagem administrativa de trânsito não autoriza, por si só, busca pessoal ou veicular, que exige fundada suspeita objetiva, concreta e anterior, referível à posse de corpo de delito.
+  > 2. Circunstâncias genéricas como película escura nos vidros, circulação em região periférica e fiscalização de rotina não constituem justa causa para busca pessoal/veicular de natureza probatória.
+  > (AgRg no AREsp n. 3.203.005/MT, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 26/8/2026, DJEN de 17/9/2026.)
+
+## 932. REsp nº 2279989 / PR (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/09/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Testemunho indireto · Pronúncia
+- Resumo: A pronúncia não pode se apoiar só em elementos do inquérito e em testemunho indireto (art. 155 do CPP): sem prova judicial de autoria, impõe-se a impronúncia. Restabelecida a sentença de impronúncia (homicídio qualificado).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2279989.pdf
+
+## 933. HC nº 5027157-97.2026.4.04.0000 / PR (TRF4)
+- Decisão colegiada. Relator: Des. Fed. Ângelo Roberto Ilha da Silva. 7ª Turma. Publicado em 16/09/2026.
+- Crime / Tema: Quebra de sigilo · RIF · Acesso da defesa às provas
+- Resumo: Súmula Vinculante 14: a defesa tem direito de acessar o registro, no sistema SEI-C, do pedido que originou o RIF, para verificar se já havia investigação formal instaurada quando o relatório foi solicitado ao COAF. Isso não dá acesso aos sistemas da acusação nem antecipa juízo sobre a licitude do RIF.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-5027157.pdf
+- Ementa oficial:
+  > HABEAS CORPUS. INQUÉRITO POLICIAL. SÚMULA VINCULANTE Nº 14. RELATÓRIO DE INTELIGÊNCIA FINANCEIRA.
+  > 1. A Súmula Vinculante nº 14 assegura à defesa amplo acesso aos elementos de prova já documentados no procedimento investigatório e relacionados ao exercício do direito de defesa, não decorrendo dessa garantia, de forma imediata, o direito à utilização dos mesmos sistemas institucionais empregados pelos órgãos de persecução penal ou à reprodução do ambiente tecnológico por meio do qual os dados foram originalmente transmitidos.
+  > 2. No caso concreto, em que os elementos constantes dos autos não permitem identificar a data da solicitação que deu origem ao RIF nem aferir se, naquele momento, havia procedimento investigatório formalmente instaurado, mostra-se cabível assegurar à defesa o acesso ao registro da comunicação realizada por meio do Sistema Eletrônico de Intercâmbio – SEI-C. A providência não implica produção de nova prova nem importa antecipação de juízo acerca da validade ou licitude do relatório, destinando-se, nas circunstâncias específicas da hipótese, a viabilizar o controle da regularidade do compartilhamento.
+  > (TRF4, HC n. 5027157-97.2026.4.04.0000/PR, relator Desembargador Federal Ângelo Roberto Ilha da Silva, 7ª Turma, julgado em 15/9/2026, publicado em 16/9/2026.)
+
+## 934. ARE nº 1.610.959 / RS (STF)
+- Decisão colegiada. Relator: Min. André Mendonça. Segunda Turma. Publicado em 15/09/2026.
+- Crime / Tema: Tráfico de drogas · Fundada suspeita · Inviolabilidade de domicílio
+- Resumo: Contradições nos depoimentos dos policiais sobre a abordagem e a entrada na casa, sem campana nem investigação prévia, justificaram a absolvição pelo TJRS. A Segunda Turma negou provimento ao recurso do MP (Súmula 279/STF).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1610959.pdf
+- Ementa oficial:
+  > DIREITO CONSTITUCIONAL E PROCESSUAL PENAL. RECURSO EXTRAORDINÁRIO COM AGRAVO. ABORDAGEM POLICIAL. ACÓRDÃO RECORRIDO QUE APONTOU INCONGRUÊNCIAS NOS DEPOIMENTOS POLICIAIS. DÚVIDAS SOBRE AS RAZÕES DA DINÂMICA DA ABORDAGEM. AUSÊNCIA DE CAMPANA OU INVESTIGAÇÃO PRÉVIA. REVOLVIMENTO PROBATÓRIO. RECURSO NÃO PROVIDO.
+  > I. CASO EM EXAME
+  > 1. Trata-se de recurso extraordinário com agravo interposto pelo MPRS contra acórdão do TJRS que absolveu o recorrido da acusação dos delitos do art. 33, “caput”, da Lei 11.343/06 e do art. 14 da Lei 10.826/2003. No recurso, o MPRS alega, em suma, que o acórdão recorrido violou o art. 5º, incisos X e XI, da Constituição Federal. Aduz que a abordagem policial do acusado em via pública foi justificada, bem como a sequencial entrada em sua residência, a qual, ademais, teria sido autorizada, de forma que não haveria ilegalidade nas apreensões dos entorpecentes e da arma de fogo que culminaram com a condenação.
+  > II. QUESTÕES EM DISCUSSÃO
+  > 2. Verificar se estão presentes os óbices ao conhecimento e eventual provimento do recurso e se, de fato, o acórdão recorrido violou frontalmente os dispositivos constitucionais invocados.
+  > III. RAZÕES DE DECIDIR
+  > 3. O acórdão recorrido consignou expressamente uma série de contradições nos depoimentos dos policiais que participaram da ocorrência, colocando sérias dúvidas sobre a real dinâmica dos eventos e maculando o conjunto probatório acusatório.
+  > 4. O acórdão do TJRS apontou que um dos policiais disse que havia um mandado em desfavor do réu (documento que não aportou aos autos e que jamais foi mencionado durante a investigação); que tinha conhecimento acerca do acusado, porém não o conhecia pessoalmente; que não se recordava de ter havido ou não busca domiciliar. Outro policial, contudo, teria dito que abordaram o réu por conta de se tratar de indivíduo já conhecido, o qual se encontrava em cumprimento de prisão domiciliar; que solicitaram a entrada na residência para a esposa do acusado, a qual permitiu que a guarnição entrasse, mas que lá nada encontraram.
+  > 5. A verificação das discordâncias da parte em relação às conclusões do acórdão exigiria inegável revolvimento fático probatório, sabidamente vedado em sede de recurso extraordinário, conforme enunciado nº 279 da Súmula desta Corte. Nesse sentido, de fato, “não se revela cabível proceder, em sede recursal extraordinária, a indagações de caráter eminentemente probatório, especialmente quando se busca discutir elementos fáticos subjacentes à causa penal” (RE 128.1990, Rel. Ministro Celso de Mello, julg. 25/05/2020).
+  > IV. DISPOSITIVO
+  > 6. Recurso extraordinário ao qual se nega seguimento.
+  > (STF, ARE n. 1.610.959/RS, relator Ministro André Mendonça, Segunda Turma, julgado em 28/8/2026, DJe de 15/9/2026.)
+
+## 935. RE nº 1.608.434 / ES (STF)
+- Decisão colegiada (repercussão geral). Relator: Min. Dias Toffoli. Plenário. Publicado em 15/09/2026.
+- Crime / Tema: Quebra de sigilo · Precedente vinculante (tema repetitivo ou repercussão geral)
+- Resumo: Tema 1.474/STF (repercussão geral reconhecida, mérito pendente). Discute se ordem judicial pode quebrar o sigilo telemático (conteúdo de e-mail e nuvem) para subsidiar fiscalização tributária, fora da investigação criminal (art. 5º, XII, da CF).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1608434.pdf
+- Ementa oficial:
+  > Repercussão geral em recurso extraordinário. Direito constitucional e tributário. Fiscalização da Administração Tributária para cobrança de tributo. Quebra de sigilo telemático por ordem judicial. Obtenção de conteúdo armazenado em conta de e-mail ou nuvem vinculada. Presença de matéria constitucional e de repercussão geral.
+  > (STF, RE n. 1.608.434 RG/ES, relator Ministro Dias Toffoli, Tribunal Pleno, julgado em 24/8/2026, DJe de 15/9/2026.)
+
+## 936. RE nº 1.566.844 / MG (STF)
+- Decisão monocrática. Relatora: Min.ª Cármen Lúcia. Primeira Turma. Publicado em 14/09/2026.
+- Crime / Tema: Tráfico de drogas · Porte de drogas para consumo pessoal · Dosimetria
+- Resumo: Condenação anterior pelo art. 28 da Lei de Drogas não gera reincidência: depois do Tema 506/STF, essas sanções não têm repercussão criminal. RE da defesa provido para refazer a pena.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1566844.pdf
+
+## 937. AgRg no AREsp nº 3141827 / DF (STJ)
+- Decisão colegiada. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 14/09/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Imparcialidade do juiz
+- Resumo: Tribunal do Júri: o juiz presidente que conduz ativamente as oitivas, sugere provas ao MP, emite juízos de valor e interroga o réu de forma incisiva viola o sistema acusatório (art. 212 do CPP) e compromete a imparcialidade. Julgamento anulado, com novo júri.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3141827.pdf
+- Informativo 901: https://ladirf.github.io/acervo/pdfs/info-901-aresp-3141827.pdf
+- Ementa oficial:
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL. TRIBUNAL DO JÚRI. SISTEMA ACUSATÓRIO. ATUAÇÃO ATIVA DO JUIZ PRESIDENTE EM SESSÃO PLENÁRIA. PRODUÇÃO PROBATÓRIA. IMPARCIALIDADE COMPROMETIDA. NULIDADE. AGRAVO REGIMENTAL PROVIDO.
+  > I. Caso em exame
+  > 1. O recurso. Agravo regimental interposto pela Defesa contra decisão monocrática que conheceu do agravo em recurso especial para conhecer parcialmente do recurso especial e, nessa extensão, negar-lhe provimento.
+  > 2. Fato relevante. Alegada nulidade da Sessão Plenária do Tribunal do Júri por indevida interferência do Juiz Presidente na produção da prova, em violação ao sistema acusatório, com atuação ativa na condução das oitivas e no interrogatório do réu, manifestações subjetivas sobre fatos e pleitos defensivos, confrontação de testemunhas e sugestão de prova ao Ministério Público. Pedido de anulação do julgamento e submissão do Agravante a novo julgamento perante o Conselho de Sentença.
+  > 3. As decisões anteriores. Pronúncia e condenação pelo Conselho de Sentença; apelação parcialmente provida para reduzir a pena; recurso especial inadmitido na origem à luz da Súmula 7/STJ; agravo em recurso especial conhecido para conhecer parcialmente do especial e, nessa extensão, negar-lhe provimento.
+  > II. Questão em discussão
+  > 4. A questão em discussão consiste em saber se a atuação do Juiz Presidente em Sessão Plenária, desbordando dos limites do sistema acusatório — com protagonismo probatório, juízos de valor e condução incisiva do interrogatório do réu — compromete a imparcialidade e a paridade de armas, ensejando nulidade dos atos e do julgamento do júri.
+  > 5. Há três questões em discussão: (i) saber se o óbice da Súmula 7/STJ impede o exame da nulidade quando se realiza revaloração jurídica de elementos incontroversos; (ii) saber se é necessária demonstração específica de prejuízo para reconhecimento da nulidade, à luz do julgamento pelo Conselho de Sentença; e (iii) saber se a nulidade está preclusa ou se pode ser reconhecida quando demonstrado o prejuízo.
+  > III. Razões de decidir
+  > 6. A conclusão adotada decorre de revaloração jurídica de elementos constantes dos autos e incontroversos, não implicando reexame de prova, o que afasta a incidência da Súmula 7/STJ.
+  > 7. À luz do sistema acusatório (CPP, art. 3º) e do procedimento de inquirição (CPP, art. 212), a atuação do magistrado na instrução deve ser residual e complementar, preservando sua imparcialidade; no caso, a condução ativa das oitivas, a sugestão de provas ao Ministério Público, as manifestações subjetivas e o interrogatório incisivo do réu sob o escrutínio dos jurados desbordaram tais limites e comprometeram a imparcialidade e a paridade de armas.
+  > 8. A atuação ativa do Juiz Presidente na produção probatória em desconformidade com a legislação vigente viola o devido processo legal e acarreta a nulidade das provas produzidas em plenário e do julgamento perante o Conselho de Sentença.
+  > 9. No caso concreto, não é mensurável a influência da atuação judicial sobre a íntima convicção dos jurados; o prejuízo ressai da própria violação ao sistema acusatório.
+  > 10. Demonstrado o prejuízo, não incide preclusão sobre a nulidade verificada, sendo cabível a anulação do julgamento para preservar a soberania do júri e a imparcialidade do juízo natural.
+  > IV. Dispositivo e tese
+  > 11. Resultado do Julgamento: Agravo regimental provido para anular o julgamento e determinar a submissão do Agravante a novo julgamento perante o Conselho de Sentença.
+  > (AgRg no AREsp n. 3.141.827/DF, relator Ministro Messod Azulay Neto, Quinta Turma, julgado em 8/9/2026, DJEN de 14/9/2026.)
+
+## 938. AgRg no HC nº 1112658 / PR (STJ)
+- Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 11/09/2026.
+- Crime / Tema: Crimes contra a administração da justiça · Perseguição · Violência psicológica contra a mulher · Prisão e medidas cautelares · Excesso de prazo · Cabimento do HC
+- Resumo: Excesso de prazo na perícia do incidente de insanidade mental, por mora estatal (mais de 197 dias preso): superação da Súmula 691/STF e substituição da preventiva por (i) internação provisória, (ii) proibição de acesso à internet e (iii) de contato com as vítimas.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1112658.pdf
+- Ementa oficial:
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL EM HABEAS CORPUS. PRISÃO PREVENTIVA QUE PERDUROU POR MAIS 197 DIAS. INCIDENTE DE INSANIDADE MENTAL. EXCESSO DE PRAZO NA REALIZAÇÃO DA PERÍCIA. AUSÊNCIA DE JUSTIFICATIVA. MORA ESTATAL. CONSTRANGIMENTO ILEGAL. SUPERAÇÃO DA SÚMULA 691/STF. MEDIDAS CAUTELARES DIVERSAS DA PRISÃO. INTERNAÇÃO PROVISÓRIA E MEDIDAS ACESSORIAS. DEFERIMENTO LIMINAR. SUBMISSÃO AO COLEGIADO. AGRAVO REGIMENTAL PROVIDO.
+  > I. Caso em exame
+  > 1. Agravo regimental contra decisão monocrática que indeferiu liminar em habeas corpus, por incidência da Súmula 691/STF, em favor de Paciente submetido à prisão preventiva, decretada em 17/01/2026, e cumprida em 19/01/2026, sob fundamento de garantia da ordem pública, em ação penal por condutas praticadas por meio da internet, sem violência física. A Custódia prolongou-se por mais de 197 dias.
+  > II. Questão em discussão
+  > 2. A questão em discussão consiste em saber se o excesso de prazo na realização da perícia do incidente de insanidade mental, com suspensão da ação penal e sem contribuição da Defesa, configura constrangimento ilegal apto a autorizar a revogação ou substituição da prisão preventiva por medidas cautelares diversas.
+  > 3. Também se analisa a possibilidade de superação da Súmula 691/STF em habeas corpus contra indeferimento de liminar, diante de flagrante ilegalidade, teratologia ou ausência de fundamentação adequada, com consequente imposição de internação provisória e de outras medidas cautelares (proibição de acesso à internet e de contato com vítimas), mesmo antes da conclusão de exame pericial, com fundamento nos arts. 319, VII, 282 e 3º do Código de Processo Penal.
+  > III. Razões de decidir
+  > 4. A prisão preventiva, medida excepcional, exige prova da materialidade e indícios suficientes de autoria, além de perigo concreto na liberdade (CPP, art. 312). No caso, a prolongada suspensão processual e a ausência de qualquer perspectiva para a perícia do incidente de insanidade, por mora estatal, evidenciam excesso de prazo não atribuível à Defesa, configurando constrangimento ilegal e impondo a substituição da custódia por medidas cautelares menos gravosas.
+  > 5. É possível superar a Súmula 691/STF quando caracterizada flagrante ilegalidade ou ausência de fundamentação idônea na decisão que indeferiu a liminar, especialmente ante excesso de prazo decorrente de deficiência estrutural do aparato pericial estatal, em atenção à razoável duração do processo e à presunção de inocência.
+  > 6. O Código de Processo Penal autoriza a substituição da prisão preventiva por medidas cautelares diversas (CPP, art. 319), e o poder geral de cautela aplicável ao processo penal (CPP, art. 3º c/c art. 282) permite medidas atípicas adequadas e necessárias, devidamente motivadas. A internação provisória do acusado (CPP, art. 319, VII) pode ser imposta antes da conclusão do exame pericial, à vista de elementos concretos indicativos de transtorno mental, cumulando-se com outras cautelares aptas a evitar reiteração delitiva e resguardar as vítimas.
+  > 7. As cautelares fixadas, quais sejam, internação provisória em clínica habilitada, proibição de acesso à internet e de contato com as vítimas, mostram-se adequadas, necessárias e proporcionais ao caso, preservando a ordem pública e as finalidades da prisão preventiva sem os efeitos deletérios da custódia, razão pela qual se confirma a liminar concedida.
   > IV. Dispositivo
-  > 8. Agravo regimental desprovido.
-  > (AgRg no HC n. 1.089.462/MG, relator Ministro Messod Azulay Neto, Quinta Turma, julgado em 26/8/2026, DJEN de 1/9/2026.)
+  > 8. Resultado do Julgamento: Agravo regimental provido, com confirmação da decisão liminar para substituir a prisão preventiva por internação provisória e demais medidas cautelares diversas da prisão fixadas.
+  > (AgRg no HC n. 1.112.658/PR, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 8/9/2026, DJEN de 11/9/2026.)
 
-## 933. AgRg no AREsp nº 3204574 / SC (STJ)
-- Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 31/08/2026.
-- Crime / Tema: Estelionato · Furto
-- Resumo: Adulterar o medidor de energia para registrar consumo menor é estelionato (art. 171 do CP), e não furto qualificado pela fraude: há erro da concessionária em serviço regular, sem subtração. Agravo do MP desprovido, mantida a desclassificação.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3204574.pdf
-- Ementa oficial:
-  > DIREITO PENAL. AGRAVO REGIMENTAL. ADULTERAÇÃO DE MEDIDOR DE ENERGIA ELÉTRICA. DESCLASSIFICAÇÃO DO FURTO QUALIFICADO MEDIANTE FRAUDE PARA ESTELIONATO. INDUZIMENTO A ERRO DA CONCESSIONÁRIA. AGRAVO DESPROVIDO.
-  > I. Caso em exame
-  > 1. Agravo regimental interposto pelo órgão acusatório estadual contra decisão que deu provimento ao recurso especial para desclassificar a conduta de furto qualificado mediante fraude para estelionato, ao fundamento de que a adulteração do medidor de energia elétrica para registrar consumo inferior ao real amolda-se ao art. 171 do Código Penal.
-  > 2. Consta que o acusado, administrador de estabelecimento empresarial, determinou a terceiro a adulteração do medidor de energia elétrica por instalação de relé temporizador, impedindo o registro do consumo real e ocasionando prejuízo à concessionária.
-  > II. Questão em discussão
-  > 3. A questão em discussão consiste em saber se a adulteração clandestina do medidor, mascarando o consumo em prestação regular de serviço, configura furto qualificado mediante fraude (art. 155, § 4º, II, c/c § 3º, do Código Penal) ou estelionato (art. 171 do Código Penal).
-  > III. Razões de decidir
-  > 4. A distinção dogmática entre furto mediante fraude e estelionato impõe reconhecer que, em prestação de serviço lícito com contraprestação, a alteração da medição induz a concessionária em erro sobre a exata medida do objeto da cobrança, caracterizando estelionato (art. 171 do Código Penal).
-  > 5. Não se trata de “gato” com inversão da posse e neutralização da vigilância, mas de serviço regularmente fornecido, no qual a vantagem indevida é obtida por erro provocado na medição; ausente subtração típica do art. 155, § 4º, II, c/c § 3º, do Código Penal.
-  > 6. A compreensão firmada na decisão agravada alinha-se à orientação desta Corte quanto à tipicidade da adulteração de medidor de energia como estelionato, por induzimento a erro da fornecedora.
-  > IV. Dispositivo e tese
-  > 7. Resultado do Julgamento: Agravo regimental desprovido, mantida a desclassificação para estelionato.
-  > Tese de julgamento:
-  > 1. A adulteração do medidor de energia elétrica para registrar consumo inferior ao real configura estelionato, por induzir a concessionária em erro sobre a medida do objeto da cobrança.
-  > 2. Na prestação regular de serviço, a fraude na medição não se subsume ao furto qualificado mediante fraude, ausente subtração e inversão da posse do bem.
-  > 3. O agravo regimental deve apresentar elementos novos idôneos para modificar decisão monocrática, sob pena de manutenção do entendimento firmado.
-  > (AgRg no AREsp n. 3.204.574/SC, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 19/8/2026, DJEN de 31/8/2026.)
+## 939. HC nº 276.512 / PB (STF)
+- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 10/09/2026.
+- Crime / Tema: Estelionato · Dosimetria
+- Resumo: Culpabilidade e personalidade valoradas com juízo conjectural ('aparenta ser um mentiroso compulsivo') e com o próprio modo de execução não elevam a pena-base. Os documentos forjados como meio da fraude também não pesam nas circunstâncias, sob pena de bis in idem. Pena-base no mínimo, e o juízo de origem deve examinar a prescrição (bolsa da CAPES, art. 171, § 3º, do CP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-276512.pdf
 
-## 934. HC nº 1124321 / PR (STJ)
-- Decisão monocrática. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 31/08/2026.
-- Crime / Tema: Homicídio qualificado · Tribunal do Júri
-- Resumo: Tribunal do Júri: agravante só pode ser aplicada se alegada especificamente nos debates em plenário (art. 492, I, b, do CPP). Menções na denúncia, em depoimentos ou em laudos (ex.: idade da vítima) não suprem essa exigência. Ordem concedida de ofício para nova dosimetria.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1124321.pdf
-
-## 935. RHC nº 243213 / SP (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 28/08/2026.
-- Crime / Tema: Tráfico de drogas · Quebra de sigilo
-- Resumo: Cabe HC para controle de legalidade da quebra de sigilo telemático: acórdão do TJ adotou parecer do MP, sem enfrentar as teses defensivas, cassado para novo julgamento.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-243213.pdf
-
-## 936. EDcl no AREsp nº 3028845 / PR (STJ)
-- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 25/08/2026.
-- Crime / Tema: Acesso da defesa às provas
-- Resumo: Juntada tardia e incompleta das gravações ambientais sob custódia do Estado causa prejuízo concreto: a defesa perdeu oportunidades na resposta à acusação, na inquirição de testemunhas e na contraprova, e reabrir prazo só para complementar as alegações finais não recompõe essas fases. Mantida a nulidade a partir da resposta à acusação; embargos do MP rejeitados.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3028845.pdf
-- Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. EMBARGOS DE DECLARAÇÃO. DIREITO DE ACESSO A PROVA MANTIDA SOB CUSTÓDIA ESTATAL. JUNTADA TARDIA DE GRAVAÇÕES AMBIENTAIS. CONTRADITÓRIO SUBSTANCIAL. AUSÊNCIA DE VÍCIOS DO ART. 619 DO CPP. EMBARGOS REJEITADOS.
-  > I. Caso em exame
-  > 1. Embargos de declaração opostos pelo embargante contra acórdão que, em agravo em recurso especial, conheceu o agravo e deu parcial provimento ao recurso especial para declarar a nulidade dos atos praticados a partir da resposta à acusação, diante do acesso não integral e tardio pela defesa às gravações ambientais mantidas sob custódia estatal, com determinação de retorno dos autos à origem para assegurar acesso integral ao acervo e renovação dos atos instrutórios afetados.
-  > 2. Fato relevante. O embargante sustenta omissão do acórdão por ausência de demonstração concreta de prejuízo, afirma acesso integral antes da sentença com reabertura de prazo para complementação das alegações finais e aduz que as mídias não fundamentaram diretamente a condenação e convergiriam com a narrativa acusatória.
-  > II. Questão em discussão
-  > 3. A questão em discussão consiste em saber se: (i) houve omissão quanto à demonstração de prejuízo concreto exigido pelos arts. 563 e 566 do CPP; (ii) a reabertura do prazo para complementação das alegações finais neutraliza o prejuízo e convalida os atos praticados sem acesso integral e tempestivo às gravações; e (iii) a ausência de uso direto das mídias na sentença e a alegada convergência de seu conteúdo com a narrativa acusatória afastam o interesse defensivo e a nulidade reconhecida.
-  > III. Razões de decidir
-  > 4. Os embargos de declaração possuem fundamentação vinculada às hipóteses do art. 619 do CPP e não se prestam à rediscussão do mérito nem à obtenção de efeitos infringentes sem indicação de ambiguidade, obscuridade, contradição ou omissão.
-  > 5. O acórdão embargado enfrentou expressamente a necessidade de prejuízo concreto e o identificou na perda efetiva de oportunidades processuais já consumadas, decorrente do acesso não integral e tardio às gravações ambientais, com repercussões sobre a resposta à acusação, a orientação da inquirição de testemunhas, a formulação de requerimentos probatórios, a produção de contraprova, a avaliação de perícia e a definição da estratégia defensiva, em observância ao princípio do pas de nullité sans grief.
-  > 6. A reabertura de prazo para complementação das alegações finais não recompõe as oportunidades próprias das fases anteriores nem permite reproduzir atos instrutórios realizados sem conhecimento integral da fonte probatória, não sendo exigível da defesa a demonstração de cenários contrafactuais inviabilizados pelo acesso tardio.
-  > 7. O interesse defensivo alcança a integralidade da fonte probatória, independentemente de seleção acusatória ou de uso explícito na sentença, pois somente o acesso ao acervo completo possibilita o controle defensivo do contexto, continuidade e critérios de seleção das conversas.
-  > 8. A ausência de requerimentos defensivos de prorrogação de prazo, perícia ou renovação imediata de atos após a juntada tardia não convalida o vício, dado que a resposta à acusação e a instrução já estavam encerradas, e o prejuízo incidiu sobre a própria estruturação da atividade defensiva.
-  > 9. Os aclaratórios buscam rediscutir matéria decidida sem apontar vício integrativo, impondo-se sua rejeição.
-  > IV. Dispositivo e tese
-  > 10. Resultado do Julgamento: Embargos de declaração rejeitados.
-  > Tese de julgamento:
-  > 1. Os embargos de declaração somente são cabíveis para sanar ambiguidade, obscuridade, contradição ou omissão, não se prestando à rediscussão do mérito nem à obtenção de efeitos infringentes sem vício integrativo.
-  > 2. A demonstração de prejuízo concreto pode decorrer da perda de oportunidades processuais essenciais causada pelo acesso não integral e tardio à prova sob custódia estatal, afetando contraditório substancial e ampla defesa.
-  > 3. A reabertura de prazo para alegações finais não neutraliza prejuízos relativos a fases anteriores do processo nem recompõe oportunidades defensivas já esgotadas.
-  > 4. A ausência de uso direto das mídias na sentença e a alegada convergência de seu conteúdo com a narrativa acusatória não afastam o direito de acesso integral e o controle defensivo sobre a íntegra da fonte probatória.
-  > (EDcl no AREsp n. 3.028.845/PR, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 18/8/2026, DJEN de 25/8/2026.)
-
-## 937. HC nº 1123362 / RJ (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/08/2026.
-- Crime / Tema: Contravenções penais · Ameaça · Violência doméstica · Dosimetria
-- Resumo: O aumento pela agravante do art. 61, II, 'f', do CP sem motivação deve ficar na fração usual de 1/6. Penas reduzidas: ameaça para 1 mês e 5 dias e vias de fato de 25 para 17 dias de prisão simples.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1123362.pdf
-
-## 938. HC nº 1114613 / MG (STJ)
-- Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 24/08/2026.
-- Crime / Tema: Contravenções penais · Confissão espontânea
-- Resumo: Quem admite a conduta das vias de fato (art. 21, § 2º, da LCP) tem direito à atenuante da confissão, compensada com a reincidência, como o próprio TJ fez quanto à lesão corporal no mesmo julgado. Pena redimensionada.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1114613.pdf
-
-## 939. HC nº 1121206 / PI (STJ)
-- Decisão monocrática. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 21/08/2026.
-- Crime / Tema: Organização criminosa · Prisão e medidas cautelares
-- Resumo: Mãe solo de duas crianças (3 e 8 anos) tem direito à prisão domiciliar no lugar da preventiva: o crime (organização criminosa) não envolveu violência, grave ameaça nem os filhos, e não há situação excepcional que impeça o benefício (arts. 318, V, e 318-A do CPP; HC 143.641/STF). Domiciliar concedida de ofício.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1121206.pdf
-
-## 940. HC nº 275.317 / BA (STF)
-- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 20/08/2026.
-- Crime / Tema: Crimes contra a honra
-- Resumo: Matéria jornalística de interesse público que critica magistrados, ainda que dura, não é difamação: falta o animus diffamandi, e prevalece a liberdade de imprensa (ADPF 130). Mesmo com a condenação já transitada em julgado, o jornalista foi absolvido por atipicidade manifesta.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-275317.pdf
+## 940. HC nº 276.724 / RS (STF)
+- Decisão monocrática. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 10/09/2026.
+- Crime / Tema: Cabimento do HC
+- Resumo: A unirrecorribilidade não se aplica ao habeas corpus: a interposição de recurso especial contra o mesmo acórdão não impede o conhecimento do HC. Ordem concedida para o STJ julgar o mérito do HC.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-276724.pdf

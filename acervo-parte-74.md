@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 74 de 120 (decisões 731 a 740)
+# Acervo de Jurisprudência — Cury Advogados — parte 74 de 122 (decisões 731 a 740)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1079 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1102 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,106 +8,102 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 731. HC nº 1140133 / SP (STJ)
-- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 27/10/2026.
-- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
-- Resumo: Anulada a condenação e comprovada a materialidade só de parte das drogas, conjecturas sobre reiteração ou fuga não mantêm a preventiva de réu primário. Ordem concedida: preventiva revogada.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1140133.pdf
-
-## 732. HC nº 1139230 / TO (STJ)
-- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 27/10/2026.
-- Crime / Tema: Porte de drogas para consumo pessoal
-- Resumo: Pouca maconha, sem balança nem material de fracionamento, não presume tráfico, e confissão informal não confirmada em juízo não prova a mercancia. Ordem concedida: desclassificação para o art. 28 restabelecida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1139230.pdf
-
-## 733. RHC nº 247075 / RJ (STJ)
-- Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 27/10/2026.
-- Crime / Tema: Adulteração de sinal identificador de veículo · Justa causa
-- Resumo: A simples falta da placa, com regularização iniciada antes da abordagem, sem outro sinal adulterado, não indica dolo de suprimir o sinal identificador (art. 311 do CP). RHC provido: ação penal trancada.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-247075.pdf
-
-## 734. AgRg no HC nº 1120748 / CE (STJ)
-- Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 26/10/2026.
-- Crime / Tema: Organização criminosa · Prisão e medidas cautelares
-- Resumo: A preventiva exige fundamentação concreta e individualizada: estar em grupo de WhatsApp da facção e ter chave PIX ligada ao telefone não demonstram, isoladamente, atuação criminosa (art. 312, § 4º, do CPP). Preventiva revogada, sem prejuízo de nova decretação fundamentada.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1120748.pdf
+## 731. AgRg no REsp nº 2276538 / RS (STJ)
+- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 28/10/2026.
+- Crime / Tema: Roubo · Reconhecimento de pessoa
+- Resumo: Reconhecimento fotográfico feito só na polícia, sem as formalidades do art. 226 do CPP, não confirmado em juízo e sem prova independente, não sustenta condenação (Tema 1.258/STJ). Agravo do MP desprovido; absolvição por roubo mantida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2276538.pdf
 - Ementa oficial:
-  > PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NO HABEAS CORPUS. ORGANIZAÇÃO CRIMINOSA. PRISÃO PREVENTIVA. AUSÊNCIA DE INDIVIDUALIZAÇÃO DA CONDUTA. FUNDAMENTAÇÃO GENÉRICA. AUSÊNCIA DE DEMONSTRAÇÃO CONCRETA DO PERICULUM LIBERTATIS. REVOGAÇÃO DA PRISÃO PREVENTIVA. RECURSO PROVIDO.
-  > 1. A prisão preventiva exige fundamentação concreta e individualizada acerca do perigo decorrente do estado de liberdade do imputado, não bastando referências genéricas à gravidade dos delitos ou à estrutura da organização criminosa, conforme o art. 312 do Código de Processo Penal.
-  > 2. A decisão que decreta a prisão preventiva deve individualizar a conduta atribuída ao investigado, esclarecendo sua função na suposta organização criminosa e indicando elementos que demonstrem sua participação efetiva nas atividades ilícitas, não sendo suficiente a mera vinculação a grupo de WhatsApp no qual circulam informações e imagens alusivas à facção criminosa.
-  > 3. A identificação do agravante pelo nome “Rayne” no aplicativo de mensagens e a associação de sua chave PIX ao número de telefone supostamente utilizado por ele não demonstram, isoladamente, atuação criminosa concreta, participação ativa no grupo ou efetiva integração à estrutura da organização.
-  > 4. A ausência de indicação de antecedentes, de envolvimento pretérito com a facção ou de outros elementos concretos que evidenciem risco atual à ordem pública impede presumir a periculosidade do agravante com base exclusivamente nas circunstâncias descritas no decreto prisional.
-  > 5. O art. 312, § 4º, do Código de Processo Penal, introduzido pela Lei nº 15.272/2025, veda a decretação da prisão preventiva com fundamento na gravidade abstrata do delito e exige demonstração concreta da periculosidade do agente e do risco à ordem pública, à ordem econômica, à regularidade da instrução criminal ou à aplicação da lei penal, conforme o caso.
-  > 6. Agravo regimental provido para revogar a prisão preventiva, sem prejuízo de nova decretação ou da imposição de medidas cautelares diversas, desde que lastreadas em fundamentação concreta e individualizada.
-  > (AgRg no HC n. 1.120.748/CE, relator Ministro Og Fernandes, Sexta Turma, julgado em 22/10/2026, DJEN de 26/10/2026.)
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL EM RECURSO ESPECIAL. ROUBO MAJORADO. RECONHECIMENTO FOTOGRÁFICO. ART. 226 DO CPP. INSUFICIÊNCIA PROBATÓRIA. ÓBICE DA SÚMULA 7/STJ. AGRAVO REGIMENTAL IMPROVIDO.
+  > I. Caso em exame
+  > 1. O recurso. Agravo regimental interposto contra decisão monocrática que não conheceu de recurso especial por incidência da Súmula 7/STJ e afastou alegada negativa de prestação jurisdicional quanto ao art. 619 do CPP.
+  > 2. Fato relevante. Pretensão de reforma do acórdão estadual para condenar os recorridos por roubo majorado, sustentando a aplicação do Tema 1258/STJ e a possibilidade de condenação fundada em reconhecimento realizado na fase investigatória, em consonância com outras provas.
+  > 3. As decisões anteriores. Tribunal de origem manteve absolvição por insuficiência probatória, destacando a fragilidade do reconhecimento fotográfico não confirmado em juízo, a descrição genérica dos assaltantes, a brevidade da ação delitiva e a inexistência de elementos autônomos produzidos sob contraditório capazes de firmar a autoria, em observância aos arts. 226 e 155 do CPP e ao princípio in dubio pro reo.
+  > II. Questão em discussão
+  > 4. As questões em discussão cingem-se a saber: (i) se é possível, em recurso especial, infirmar a conclusão do Tribunal de origem quanto à insuficiência de provas de autoria para o crime de roubo majorado sem incidir no vedado revolvimento do conjunto fático-probatório (Súmula 7/STJ); e (ii)se o reconhecimento fotográfico realizado na fase policial, sem observância das formalidades do art. 226 do CPP, não confirmado em juízo e desacompanhado de provas independentes robustas, pode sustentar condenação à luz do Tema 1258/STJ.
+  > III. Razões de decidir
+  > 5. A conclusão do acórdão recorrido quanto à insuficiência probatória e à fragilidade do reconhecimento decorre da análise do acervo fático-probatório, cujo reexame é vedado em recurso especial, nos termos da Súmula 7/STJ.
+  > 6. O reconhecimento fotográfico realizado apenas na fase investigatória, não corroborado por reconhecimento pessoal em juízo e sem outros elementos autônomos e independentes produzidos sob o contraditório, não afasta a presunção de inocência e impõe a manutenção da absolvição, em atenção ao princípio in dubio pro reo.
+  > 7. A aplicação do Tema 1258/STJ pressupõe a existência de provas autônomas e independentes robustas a corroborar eventual reconhecimento feito na fase policial, circunstância não verificada no caso.
+  > IV. Dispositivo e tese
+  > 8. Resultado do Julgamento: Agravo regimental improvido.
+  > Tese de julgamento:
+  > 1. É inviável, em recurso especial, rediscutir a suficiência probatória para condenação ou afastar absolvição por insuficiência de provas, ante o óbice da Súmula 7/STJ.
+  > 2. O reconhecimento fotográfico realizado na fase policial, sem observância do art. 226 do CPP, não confirmado em juízo e desacompanhado de provas independentes robustas, não sustenta a condenação, impondo a manutenção da absolvição por in dubio pro reo.
+  > (AgRg no REsp n. 2.276.538/RS, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 22/10/2026, DJEN de 28/10/2026.)
 
-## 735. AgRg no HC nº 277.418 / RJ (STF)
-- Decisão colegiada. Relator: Min. Dias Toffoli. Segunda Turma. Publicado em 26/10/2026.
-- Crime / Tema: Tráfico de drogas · Armas de fogo (Estatuto do Desarmamento) · Prisão e medidas cautelares
-- Resumo: A prisão preventiva é incompatível com o regime semiaberto fixado na condenação, por ofender a proporcionalidade. A Segunda Turma, por maioria, negou provimento ao agravo do MPF e manteve a revogação da preventiva concedida de ofício.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-277418.pdf
-- Ementa oficial:
-  > Agravo regimental em habeas corpus interposto pelo Ministério Público Federal. Prisão preventiva. Regime semiaberto estabelecido no título penal condenatório. Concessão da ordem de ofício. Compatibilização da custódia cautelar com o regime imposto no decreto condenatório. Afronta ao princípio da proporcionalidade. Revogação da prisão preventiva. Decisão agravada em harmonia com entendimento consolidado pela Suprema Corte. Manutenção da decisão por seus próprios fundamentos. Agravo ao qual se nega provimento.
-  > 1. A decisão atacada não merece reforma, uma vez que seus fundamentos se harmonizam estritamente com o entendimento consolidado pela Suprema Corte.
-  > 2. O recurso mostra-se inviável, na medida em que contém apenas a reiteração dos argumentos anteriormente expostos, sem, no entanto, revelar quaisquer elementos capazes de afastar as razões expressas na decisão agravada, a qual deve ser mantida por seus próprios fundamentos.
-  > 3. Agravo ao qual se nega provimento.
-  > (STF, AgRg no HC n. 277.418/RJ, relator Ministro Dias Toffoli, Segunda Turma, julgado em 19/10/2026, DJe de 26/10/2026.)
+## 732. AREsp nº 3366575 / SP (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 28/10/2026.
+- Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Inviolabilidade de domicílio · Busca e apreensão
+- Resumo: Mandado de prisão não autoriza vasculhar a casa: a arma achada debaixo do colchão revela busca exploratória, e permitir a entrada para a prisão não é consentir com busca geral (art. 5º, XI, da CF; art. 157 do CPP). REsp da defesa provido; absolvição restabelecida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3366575.pdf
 
-## 736. REsp nº 2245806 / MG (STJ)
-- Decisão colegiada. Relator: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 26/10/2026.
+## 733. REsp nº 2266241 / SC (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 28/10/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
-- Resumo: Natureza e quantidade da droga, sem outros dados concretos, não justificam fração do privilégio abaixo de 2/3 (art. 33, § 4º, da Lei 11.343/2006). REsp da defesa provido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2245806.pdf
-- Ementa oficial:
-  > PENAL E PROCESSUAL PENAL. RECURSO ESPECIAL. TRÁFICO DE DROGAS. ART. 33, § 4º, DA LEI 11.343/2006. TRÁFICO PRIVILEGIADO. FIXAÇÃO DA FRAÇÃO REDUTORA EM 3/5. RÉU PRIMÁRIO, DE BONS ANTECEDENTES. PEQUENA QUANTIDADE DE COCAÍNA. FUNDAMENTAÇÃO INIDÔNEA PARA REDUÇÃO INFERIOR À MÁXIMA. NECESSIDADE DE APLICAÇÃO DA FRAÇÃO DE 2/3. PRECEDENTES DO STJ. RECURSO PROVIDO.
-  > 1. É pacífica a jurisprudência desta Corte no sentido de que a quantidade e a natureza da droga apreendida, por si sós, não constituem fundamentos suficientes para afastar a aplicação da fração máxima (2/3) da causa especial de diminuição de pena prevista no art. 33, § 4º, da Lei 11.343/2006, quando preenchidos os demais requisitos legais.
-  > 2. No caso concreto, embora a Corte local tenha reconhecido a incidência do redutor, fixou a fração em 3/5, com base exclusiva na natureza (cocaína) e na quantidade da droga apreendida (14,73g), sem demonstrar outros elementos concretos que evidenciem maior gravidade da conduta.
-  > 3. Preenchidos os requisitos subjetivos e objetivos exigidos pelo § 4º do art. 33 da Lei de Drogas — primariedade, bons antecedentes, inexistência de vínculo com organização criminosa ou dedicação a atividades criminosas — impõe-se a aplicação da fração máxima.
-  > 4. Recurso especial conhecido e provido para aplicar a fração de 2/3 e redimensionar a pena para 1 ano e 8 meses de reclusão, mantido o regime aberto e a substituição por penas restritivas de direitos.
-  > (REsp n. 2.245.806/MG, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 22/10/2026, DJEN de 26/10/2026.)
+- Resumo: Natureza e quantidade da droga se valoram em conjunto: é inidônea a fração de 1/2 no tráfico privilegiado fundada só na natureza da droga (art. 33, § 4º, da Lei 11.343/2006; Temas 1.154 e 1.241/STJ). REsp da defesa provido para nova dosimetria.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2266241.pdf
 
-## 737. AREsp nº 3137169 / RS (STJ)
-- Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 26/10/2026.
-- Crime / Tema: Crimes militares · ANPP
-- Resumo: O ANPP pode ser analisado no processo penal militar, mesmo após condenação confirmada em 2º grau. Recurso especial provido: autos ao MP para avaliar o acordo.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3137169.pdf
-- Ementa oficial:
-  > DIREITO PENAL. DIREITO PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. ACORDO DE NÃO PERSECUÇÃO PENAL – ANPP. JUSTIÇA MILITAR. INTERPRETAÇÃO SISTEMÁTICA. RETROATIVIDADE BENÉFICA. RETORNO DOS AUTOS À ORIGEM. AGRAVO CONHECIDO. RECURSO ESPECIAL PROVIDO.
-  > 1. A incidência do art. 28-A do Código de Processo Penal ao processo penal militar é possível mediante interpretação sistemática com o art. 3º do Código de Processo Penal Militar, sendo inadequada a vedação abstrata do instituto em razão da natureza militar da infração.
-  > 2. No caso, o Tribunal de origem afastou a análise do ANPP por suposta incompatibilidade com o estágio processual (condenação confirmada em apelação), fundamento que deve ser revisto ante a orientação consolidada.
-  > 3. A retroatividade benéfica do art. 28-A do CPP, norma de natureza híbrida, autoriza a avaliação do ANPP mesmo após a prolação de sentença e confirmação em segundo grau, cabendo ao Ministério Público analisar o preenchimento dos requisitos legais.
-  > 4. Esta Corte Superior reconhece a possibilidade de aplicação do ANPP em processo penal militar, inclusive diante de condenação já proferida, com retorno dos autos à origem para oportunizar a manifestação ministerial. Precedente.
-  > 5. Agravo conhecido. Recurso especial provido a fim de que o Tribunal de origem adote as providências necessárias para possibilitar a discussão do acordo de não persecução penal entre as partes da ação penal.
-  > (AREsp n. 3.137.169/RS, relator Ministro Og Fernandes, Sexta Turma, julgado em 20/10/2026, DJEN de 26/10/2026.)
+## 734. ARE nº 1.628.735 / SP (STF)
+- Decisão monocrática. Relator: Min. Luiz Fux. Segunda Turma. Publicado em 28/10/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Direito ao silêncio
+- Resumo: Mantida a decisão do STJ segundo a qual o silêncio do acusado e o lucro, inerente ao tráfico, não afastam nem reduzem o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006). O STF negou provimento ao ARE do MP (ofensa reflexa e Súmula 279/STF), e ficou mantida a fração de 2/3.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1628735.pdf
 
-## 738. AREsp nº 3371938 / RJ (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 26/10/2026.
-- Crime / Tema: Violência doméstica
-- Resumo: Negar assistente técnico para contraditar o laudo oficial é cerceamento de defesa. Recurso especial provido: processo anulado desde o indeferimento.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3371938.pdf
+## 735. RHC nº 277.683 / SC (STF)
+- Decisão monocrática. Relator: Min. André Mendonça. Segunda Turma. Publicado em 28/10/2026.
+- Crime / Tema: Furto · Dosimetria
+- Resumo: O furto privilegiado (art. 155, § 2º, do CP) é compatível com qualquer qualificadora, inclusive a subjetiva do abuso de confiança, em sentido contrário à Súmula 511/STJ. A escusa do art. 181, II, não alcança padrasto e enteado. RHC parcialmente provido para redimensionar a pena.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-277683.pdf
 
-## 739. AgRg no REsp nº 2265973 / AL (STJ)
-- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 26/10/2026.
-- Crime / Tema: Homicídio qualificado · Dosimetria
-- Resumo: “Dolo intenso” e “desprezo pela vítima” são fundamentos genéricos e não elevam a pena-base pela culpabilidade. Agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2265973.pdf
+## 736. AgRg no AREsp nº 3307719 / GO (STJ)
+- Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 27/10/2026.
+- Crime / Tema: Outros crimes · Quebra da cadeia de custódia · Prova digital
+- Resumo: Não se revê em recurso especial (Súmula 7) a conclusão do tribunal de origem de que a falta de registro das etapas, datas e horas da extração (arts. 158-A a 158-F do CPP) tornou imprestáveis os áudios de WhatsApp; absolvição mantida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3307719.pdf
 - Ementa oficial:
-  > PENAL E PROCESSO PENAL. AGRAVO REGIMENTAL NO RECURSO ESPECIAL. 1. DOSIMETRIA. CULPABILIDADE. FUNDAMENTAÇÃO GENÉRICA E INERENTE AO TIPO PENAL. EXCLUSÃO DA VETORIAL MANTIDA. INAPLICABILIDADE DA SÚMULA 7/STJ. 2. AGRAVO REGIMENTAL NÃO PROVIDO.
-  > 1. A negativação da culpabilidade na primeira fase da dosimetria exige motivação concreta, assentada em circunstâncias objetivas específicas do caso que demonstrem maior reprovabilidade da conduta, não bastando referências genéricas inerentes ao tipo penal do homicídio qualificado tentado. No caso, a decisão recorrida limitou-se a invocar expressões como "dolo intenso" e "desprezo pela integridade da vítima", sem indicar dados empíricos adicionais aptos a justificar a exasperação da pena-base.
-  > - O exame realizado restringiu-se ao controle de legalidade da motivação empregada pelas instâncias ordinárias, sem revolvimento do acervo fático-probatório, razão pela qual não incide o óbice da Súmula 7/STJ. - "A jurisprudência desta Corte é firme no sentido de que considerações genéricas e desvinculadas do contexto fático dos autos, assim como elementos inerentes ao próprio tipo penal, não servem para a exasperação da pena". (AgRg no HC n. 700.412/PB, relator Ministro Jesuíno Rissato – Desembargador Convocado do TJDFT, Quinta Turma, DJe de 21/3/2022).
-  > 2. Agravo regimental não provido.
-  > (AgRg no REsp n. 2.265.973/AL, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 22/10/2026, DJEN de 26/10/2026.)
+  > AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. PROVA DIGITAL. CADEIA DE CUSTÓDIA. EMBARGOS DE DECLARAÇÃO. SÚMULA 7/STJ. ABSOLVIÇÃO POR INSUFICIÊNCIA DE PROVAS. AGRAVO REGIMENTAL NÃO PROVIDO.
+  > I. CASO EM EXAME
+  > 1. Agravo regimental interposto pelo Ministério Público estadual contra decisão monocrática que conheceu do agravo para não conhecer do recurso especial.
+  > II. QUESTÃO EM DISCUSSÃO
+  > 2. Há três questões em discussão: (i) saber se houve negativa de prestação jurisdicional, à luz do art. 619 do CPP, ante alegado não enfrentamento, nos embargos de declaração, das teses e dispositivos federais articulados; (ii) saber se a inobservância de etapas formais da cadeia de custódia da prova digital conduz à inadmissibilidade automática (CPP, art. 157) ou se deve ser apreciada na valoração probatória, com exigência de demonstração de prejuízo concreto (CPP, art. 563); e (iii) saber se a revisão, em recurso especial, das conclusões da instância ordinária sobre integridade/confiabilidade da prova digital e sobre a absolvição por insuficiência de provas esbarra no óbice da Súmula 7/STJ.
+  > III. RAZÕES DE DECIDIR
+  > 3. A instância ordinária enfrentou de modo suficiente e exauriente as questões suscitadas, reconhecendo que os embargos de declaração foram manejados para rediscutir o mérito, hipótese vedada pelo art. 619 do CPP. Inexistência de omissão, contradição, obscuridade ou ambiguidade.
+  > 4. O Tribunal de origem concluiu, a partir do exame do acervo probatório, pela imprestabilidade dos áudios extraídos de WhatsApp por quebra da cadeia de custódia (CPP, arts. 158-A a 158-F e diretrizes técnicas correlatas), ante a ausência de registros das etapas, datas, horas e conexões entre diálogos, comprometendo integridade e autenticidade da prova digital.
+  > 5. Não há violação aos arts. 157, 158-A e 563 do CPP, pois a inadmissibilidade da prova digital decorreu de exame técnico-probatório realizado pela instância ordinária; a tese de mero vício formal sem prejuízo não se sustenta sem revolvimento da prova coligida.
+  > 6. A absolvição foi mantida em razão de dúvida razoável acerca do direcionamento das ofensas e da materialidade/autoria, impondo a aplicação do princípio do in dubio pro reo, com fundamento no art. 386, VII, do CPP; a revisão dessa conclusão também demanda reexame probatório, inviável no especial.
+  > IV. DISPOSITIVO
+  > 7. Agravo regimental desprovido.
+  > (AgRg no AREsp n. 3.307.719/GO, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 20/10/2026, DJEN de 27/10/2026.)
 
-## 740. AgRg no AREsp nº 3317291 / RN (STJ)
-- Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 26/10/2026.
-- Crime / Tema: Execução penal
-- Resumo: Exame criminológico favorável ampara a progressão de regime; o MP não pode rediscutir essa avaliação em recurso especial. Agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3317291.pdf
+## 737. AgRg no HC nº 1131663 / PE (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 27/10/2026.
+- Crime / Tema: Roubo · Reconhecimento de pessoa
+- Resumo: Reconhecimento pessoal e fotográfico feito sem o art. 226 do CPP invalida a prova de autoria e não é corrigido pelo reconhecimento em juízo; a pendência do Tema 1.380/STF não suspende o Tema 1.258/STJ; absolvição por roubo mantida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1131663.pdf
 - Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. EXECUÇÃO PENAL. PROGRESSÃO DE REGIME. REQUISITO SUBJETIVO. REEXAME DE FATOS E PROVAS. SÚMULA N. 7 DO STJ. AGRAVO REGIMENTAL IMPROVIDO.
-  > 1. Agravo regimental interposto pelo órgão ministerial estadual contra decisão monocrática que negou provimento ao agravo em recurso especial, com fundamento na Súmula n. 7 do STJ.
-  > 2. As instâncias de origem deferiram progressão de regime ao apenado com base em exame criminológico favorável, que concluiu por risco de reincidência baixo condicionado a suporte psicossocial e ocupacional, e afastou a classificação de alta periculosidade por se fundar em histórico criminal, sem elementos concretos e atuais.
-  > 3. A pretensão recursal não evidencia desacerto da decisão agravada, limitando-se à irresignação frente à orientação jurisprudencial consolidada.
-  > 4. A desconstituição do juízo de mérito sobre o requisito subjetivo para a progressão demanda revolvimento do contexto fático-probatório, hipótese vedada nos termos da Súmula n. 7 do STJ.
-  > 5. Agravo regimental improvido.
-  > (AgRg no AREsp n. 3.317.291/RN, relator Ministro Og Fernandes, Sexta Turma, julgado em 20/10/2026, DJEN de 26/10/2026.)
+  > PROCESSO PENAL. AGRAVO REGIMENTAL NO HABEAS CORPUS. ROUBO. RECONHECIMENTO PESSOAL E FOTOGRÁFICO. ART. 226 DO CPP. TEMA 1.258/STJ. INOBSERVÂNCIA DAS CAUTELAS LEGAIS. INVALIDADE DA PROVA DE AUTORIA. AUSÊNCIA DE EVIDÊNCIAS INDEPENDENTES. PALAVRA DAS VÍTIMAS VINCULADA AO RECONHECIMENTO VICIADO. PENDÊNCIA DO TEMA 1.380/STF QUE NÃO SUSPENDE APLICABILIDADE DO TEMA 1.258/STJ. AGRAVO REGIMENTAL NÃO PROVIDO.
+  > 1. As regras do art. 226 do Código de Processo Penal são de observância obrigatória tanto na investigação quanto em juízo, conforme o Tema 1.258/STJ, sob pena de invalidade da prova destinada a demonstrar a autoria. O emprego da expressão “se possível”, constante do inciso II, não autoriza dispensar o procedimento, mas apenas admite ajustes por circunstâncias do caso, preservadas as cautelas que resguardam a fidedignidade do ato.
+  > 2. O reconhecimento inicialmente falho ou viciado contamina a memória do reconhecedor, impedindo que posterior apontamento em juízo “purifique” o vício originário. Inexistindo provas independentes e autônomas de autoria — desvinculadas da cadeia de contaminação do reconhecimento — não se pode sustentar a condenação.
+  > 3. A palavra das vítimas, embora relevante, revela-se insuficiente quando intrinsecamente ligada a reconhecimentos realizados em desconformidade com o art. 226 do CPP.
+  > 4. A pendência de julgamento do Tema 1.380/STF não suspende a força obrigatória do Tema 1.258/STJ no âmbito desta Corte, ausente determinação específica de suspensão nacional ou modulação aplicável ao caso.
+  > 5. Agravo regimental não provido.
+  > (AgRg no HC n. 1.131.663/PE, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 20/10/2026, DJEN de 27/10/2026.)
+
+## 738. HC nº 1139031 / SP (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 27/10/2026.
+- Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
+- Resumo: Entrada em domicílio sem mandado, com consentimento não documentado, sem as imagens das câmeras corporais que os policiais disseram existir e só com denúncia anônima, é ilícita; a grande quantidade de droga não convalida a busca. Absolvição restabelecida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1139031.pdf
+
+## 739. HC nº 278.547 / SP (STF)
+- Decisão monocrática. Relator: Min. Alexandre de Moraes. Primeira Turma. Publicado em 27/10/2026.
+- Crime / Tema: Tráfico de drogas · Ato infracional (ECA) · Prisão e medidas cautelares · Cabimento do HC
+- Resumo: A internação provisória (art. 108, parágrafo único, do ECA) exige necessidade imperiosa e uma das hipóteses do art. 122; ato análogo ao tráfico, sem violência nem reiteração, não a autoriza. HC concedido, superada a Súmula 691/STF, para substituí-la por medida em meio aberto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-278547.pdf
+
+## 740. HC nº 278.717 / MS (STF)
+- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 27/10/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
+- Resumo: A condição de “mula”, sem prova concreta de vínculo com organização criminosa, não justifica aplicar o redutor do tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006) no mínimo de 1/6. HC concedido para restabelecer a sentença, que aplicou 1/2.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-278717.pdf

@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 30 de 120 (decisões 291 a 300)
+# Acervo de Jurisprudência — Cury Advogados — parte 30 de 122 (decisões 291 a 300)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1079 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1102 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,109 +8,91 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 291. EDcl no AgRg no HC nº 1095096 / SC (STJ)
-- Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Execução penal · Prisão e medidas cautelares
-- Resumo: A detração penal alcança o período de recolhimento domiciliar noturno e nos dias de folga cumprido como medida cautelar (CP, art. 42; Tema repetitivo 1.155/STJ, segundo o acórdão embargado); embargos do MP rejeitados, mantida a detração.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1095096.pdf
-- Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. EMBARGOS DE DECLARAÇÃO. OMISSÃO PARA PREQUESTIONAMENTO CONSTITUCIONAL. LIMITES DO ART. 619 DO CPP. MANIFESTAÇÃO EXPRESSA SOBRE NORMAS CONSTITUCIONAIS. INVIABILIDADE. EMBARGOS REJEITADOS.
-  > I. Caso em exame
-  > 1. Embargos de declaração opostos contra acórdão que negou provimento ao agravo regimental, mantendo decisão monocrática que concedeu habeas corpus para determinar ao Juízo das Execuções a realização da detração penal referente ao período em que o paciente esteve submetido a medida cautelar de recolhimento domiciliar noturno e nos dias de folga.
-  > II. Questão em discussão
-  > 2. Há duas questões em discussão: (i) saber se há omissão, contradição, obscuridade ou ambiguidade aptas à integração do julgado, nos termos do art. 619 do CPP; (ii) saber se é imprescindível a menção expressa e numérica aos dispositivos constitucionais indicados pelas partes para fins de prequestionamento, inclusive quanto aos princípios da separação dos poderes, igualdade, legalidade estrita e individualização da pena.
-  > III. Razões de decidir
-  > 3. Os embargos de declaração possuem fundamentação restrita às hipóteses de ambiguidade, obscuridade, contradição, omissão ou erro material no julgado (CPP, art. 619), não se prestando à rediscussão do mérito ou à reapreciação de matéria já decidida.
-  > 4. Inexistente omissão: o acórdão embargado enfrentou de modo claro e explícito as teses suscitadas, afastando as alegações de violação à legalidade, à isonomia e à individualização da pena, com motivação suficiente; é prescindível a menção pormenorizada e numérica de todos os dispositivos constitucionais quando a controvérsia foi integralmente solucionada.
-  > 5. Para fins de prequestionamento, não incumbe ao Superior Tribunal de Justiça manifestar-se expressamente sobre normas de cunho constitucional, sendo desnecessária a indicação literal dos dispositivos da Constituição Federal, conforme orientação consolidada da Terceira Seção.
-  > IV. Dispositivo Embargos de declaração rejeitados.
-  > (EDcl no AgRg no HC n. 1.095.096/SC, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 10/11/2026, DJEN de 24/11/2026.)
-
-## 292. EDcl no AgRg no HC nº 1126004 / RS (STJ)
-- Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Tráfico de drogas · Tráfico privilegiado
-- Resumo: A dedicação a atividades criminosas é aferida ao tempo do fato: condenação transitada em julgado por fato posterior não afasta o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006); mantido o redutor de 2/3 (2,2 g de crack e 18,4 g de cocaína); embargos do MPF rejeitados.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1126004.pdf
-- Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. EMBARGOS DE DECLARAÇÃO NO AGRAVO REGIMENTAL EM HABEAS CORPUS. OMISSÃO. VÍCIO NÃO CONFIGURADO. EMBARGOS REJEITADOS.
-  > I. CASO EM EXAME
-  > 1. Embargos de declaração opostos pelo Ministério Público Federal contra acórdão que, por unanimidade, negou provimento a agravo regimental interposto contra decisão que não conheceu do habeas corpus, mas concedeu a ordem, de ofício, para reconhecer a causa de diminuição de pena prevista no art. 33, § 4º, da Lei n. 11.343/2006.
-  > 2. Nesta insurgência, alega o embargante a ocorrência de omissão no julgamento colegiado quanto à tese de violação dos arts. 5º, caput e inciso XLIII, 144 e 196 da Constituição Federal.
-  > II. QUESTÃO EM DISCUSSÃO
-  > 3. A questão em discussão consiste em saber se há omissão no acórdão embargado apta a ensejar integração do julgado, nos termos do art. 619 do CPP.
-  > III. RAZÕES DE DECIDIR
-  > 4. Os embargos de declaração possuem fundamentação restrita às hipóteses do art. 619 do CPP e não se prestam à rediscussão do mérito ou à reapreciação de matéria já decidida.
-  > 5. Na hipótese, a tese ministerial parte da premissa de que haveria elementos concretos indicativos de dedicação a atividades criminosas. O acórdão embargado afastou expressamente essa premissa, de modo que a manifestação acerca dos dispositivos constitucionais não seria capaz de influenciar o resultado do julgamento.
-  > 6. O órgão julgador não está adstrito a responder a todas as teses suscitadas, bastando motivação idônea e suficiente para o deslinde da controvérsia.
-  > IV. DISPOSITIVO Embargos de declaração rejeitados.
-  > (EDcl no AgRg no HC n. 1.126.004/RS, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 10/11/2026, DJEN de 24/11/2026.)
-
-## 293. AgRg no HC nº 1112627 / SP (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
-- Resumo: A apreensão de drogas e munições em casa não impede, por si só, a prisão domiciliar da mãe de criança menor de 12 anos (art. 318, V, do CPP), quando o crime não teve violência e não há exceção concreta; preventiva mantida, cumprida em domiciliar, e agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1112627.pdf
-- Ementa oficial:
-  > AGRAVO REGIMENTAL EM HABEAS CORPUS CONCEDIDO PARCIALMENTE. TRÁFICO DE DROGAS E POSSE DE MUNIÇÕES. APREENSÃO DE UM TIJOLO DE COCAÍNA, 4 TIJOLOS DE CRACK, UM DE MACONHA E DUAS PORÇÕES DE HAXIXE (TOTAL DE 5.322,75 G). MUNIÇÕES (8 DE CALIBRE .32, 34 DE CALIBRE .38 E 15 DE CALIBRE .40). PRISÃO PREVENTIVA. SUBSTITUIÇÃO POR PRISÃO DOMICILIAR À MÃE DE CRIANÇA MENOR DE 12 ANOS. CABIMENTO.
-  > 1. Agravo regimental interposto pelo órgão ministerial contra decisão monocrática que, em habeas corpus, manteve a prisão preventiva por gravidade concreta e substituiu a custódia por prisão domiciliar com fundamento no art. 318, V, do Código de Processo Penal, em favor de paciente mãe de criança menor de 12 anos.
-  > 2. O crime imputado não envolveu violência ou grave ameaça, não foi praticado contra descendente, não há, por ora, indícios de comércio no local – apenas depósito –, e a paciente demonstrou colaboração, circunstâncias que afastam motivos concretos, de natureza excepcional, para negar a prisão domiciliar.
-  > 3. A apreensão de entorpecentes, apetrechos e munições no lar não impede, por si só, a concessão do benefício, devendo prevalecer a proteção integral e a primazia do melhor interesse da criança, nos termos do art. 318, V, do Código de Processo Penal.
-  > 4. Agravo regimental improvido.
-  > (AgRg no HC n. 1.112.627/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
-
-## 294. AgRg no HC nº 1059725 / RS (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
-- Resumo: A quantidade e a variedade de drogas, sem outro elemento concreto, não bastam para manter a preventiva de ré primária por crime sem violência (10,5 kg de maconha e 356 g de cocaína); por maioria, mantida a substituição por medidas alternativas e desprovido o agravo do MP.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1059725.pdf
-- Ementa oficial:
-  > PENAL. AGRAVO REGIMENTAL EM HABEAS CORPUS. TRÁFICO DE DROGAS E ASSOCIAÇÃO PARA O MESMO FIM. PRISÃO PREVENTIVA. FUNDAMENTAÇÃO. REFERÊNCIA APENAS À NATUREZA E QUANTIDADE DE DROGA APREENDIDA (10,50 KG DE MACONHA E 356 G DE COCAÍNA). CIRCUNSTÂNCIAS PESSOAIS E DO CRIME (PRIMARIEDADE E DELITO SEM VIOLÊNCIA) QUE DEMONSTRAM A ADEQUAÇÃO E PROPORCIONALIDADE DA IMPOSIÇÃO DE MEDIDAS ALTERNATIVAS. MANUTENÇÃO DA CONCESSÃO LIMINAR DA ORDEM QUE SE IMPÕE.
-  > 1. Deve ser mantida a decisão monocrática na qual se concede liminarmente a ordem quando evidenciado constrangimento ilegal manifesto à liberdade de locomoção.
-  > 2. Caso em que o Magistrado singular se limitou a considerar a quantidade de droga apreendida (10,5 kg de maconha e 356 g de cocaína) para justificar a imposição da prisão preventiva, sem trazer nenhum outro elemento concreto que justificasse a imposição da medida extrema.
-  > 3. Este Superior Tribunal tem entendido que determinadas quantidades de entorpecentes, embora não possam ser consideradas inexpressivas, não autorizam, isoladamente, a conclusão de que a prisão preventiva é a única medida cautelar adequada.
-  > 4. Evidenciada a primariedade da agravada, a inexistência de indícios de que integre organização criminosa ou se dedique a atividades delitivas, além de se tratar de crime cometido sem violência ou grave ameaça à pessoa, mostra-se suficiente a substituição da segregação cautelar por medidas alternativas. Precedente.
-  > 5. Agravo regimental improvido.
-  > (AgRg no HC n. 1.059.725/RS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
-
-## 295. AgRg no HC nº 1082452 / RS (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Tráfico de drogas · Fundada suspeita · Busca e apreensão · Justa causa
-- Resumo: A busca pessoal apoiada só na abordagem em local conhecido pelo tráfico, sem elementos objetivos individualizados, não configura fundada suspeita (art. 244 do CPP); prova ilícita, mantida a rejeição da denúncia por falta de justa causa, e desprovido o agravo do MP (por maioria).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1082452.pdf
-- Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL EM HABEAS CORPUS. TRÁFICO DE DROGAS. BUSCA PESSOAL SEM FUNDADA SUSPEITA. ABORDAGEM EM LOCAL CONHECIDO POR TRÁFICO. PARÂMETROS SUBJETIVOS. ILICITUDE DA PROVA. AUSÊNCIA DE JUSTA CAUSA. RESTABELECIMENTO DA DECISÃO DE PRIMEIRO GRAU QUE REJEITOU A DENÚNCIA.
-  > 1. A validade da busca pessoal está condicionada à existência de fundadas suspeitas, amparadas em situação fática que denote, diante das peculiaridades e dinâmica dos acontecimentos próprios da diligência policial, clareza e objetividade quanto à posse, por parte do investigado, de objeto que constitua corpo de delito.
-  > 2. No caso, a busca pessoal careceu de fundada suspeita concreta, pois se apoiou em parâmetros subjetivos de abordagem em local conhecido pela prática de tráfico, sem elementos objetivos individualizados, por exemplo, descrição de gestos, condutas ou circunstâncias objetivamente verificáveis.
-  > 3. Reconhecida a ilicitude da prova, impõe-se manter o restabelecimento da decisão de primeiro grau que rejeitou a denúncia por ausência de justa causa.
-  > 4. Agravo regimental improvido.
-  > (AgRg no HC n. 1.082.452/RS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
-
-## 296. REsp nº 2286098 / PA (STJ)
-- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Furto · Dosimetria
-- Resumo: REsp não conhecido por falta de prequestionamento, mas HC de ofício: o repouso noturno (art. 155, § 1º, do CP) não incide no furto qualificado (Tema 1.087/STJ), e premeditação, horário e consequências genéricas, sem motivação concreta, não elevam a pena-base (art. 59); pena reduzida de 4 para 2 anos.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2286098.pdf
-
-## 297. AREsp nº 3427391 / TO (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Estupro de vulnerável · Dosimetria · Violência psicológica contra a mulher
-- Resumo: Culpabilidade lastreada no ambiente doméstico duplica a agravante do art. 61, II, "f", do CP, e consequências genéricas não elevam a pena-base (art. 59); HC de ofício reduziu a pena de 30 anos, 6 meses e 20 dias para 27 anos, 8 meses e 20 dias (AREsp não conhecido; condenação e regime fechado mantidos).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3427391.pdf
-
-## 298. HC nº 1144299 / SP (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Furto · Princípio da insignificância · Cabimento do HC
-- Resumo: Em caráter excepcional, o furto de duas peças de alambrado, de valor não significativo e restituídas à vítima, é materialmente atípico (insignificância), ainda que a regra seja não aplicá-la com reiteração ou valor acima de 10% do salário mínimo; HC não conhecido, ordem concedida de ofício e paciente absolvido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144299.pdf
-
-## 299. AgRg no HC nº 1095772 / SE (STJ)
+## 291. AREsp nº 3219429 / SC (STJ)
 - Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Quebra de sigilo
-- Resumo: A quebra de sigilos bancário e fiscal exige fundamentação concreta sobre a pertinência e a necessidade em relação a cada pessoa atingida, e não pode ser suprida retrospectivamente por dado conhecido só na execução (função de tesoureira); nulidade só quanto à paciente, sem prejuízo de novo pedido fundamentado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1095772.pdf
+- Crime / Tema: Corrupção ativa
+- Resumo: Na corrupção ativa, o "ato de ofício" é elementar expressa do art. 333 do CP e deve estar na competência funcional do servidor visado; réu absolvido por atipicidade (decisão monocrática, com precedente da Sexta Turma em sentido contrário).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3219429.pdf
 
-## 300. HC nº 1144826 / PB (STJ)
-- Decisão monocrática. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Tráfico de drogas · Dosimetria
-- Resumo: Natureza da droga (cocaína) sem quantidade expressiva (25,10 g de maconha e 7,10 g de cocaína) não justifica negativar a culpabilidade nem elevar a pena-base (art. 42 da Lei 11.343/2006); pena reduzida de ofício para 8 anos e 9 meses, mantido o regime fechado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144826.pdf
+## 292. AREsp nº 3054753 / AL (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tribunal do Júri · Pronúncia
+- Resumo: O Tribunal deve enfrentar a alegação defensiva de que a pronúncia se baseou em suposições e testemunho indireto (art. 619 do CPP); anulado o acórdão dos embargos para novo julgamento.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3054753.pdf
+
+## 293. REsp nº 2292951 / TO (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Dano
+- Resumo: No dano simples a ação é privada (art. 167 do CP): o comparecimento da vítima à polícia não substitui a queixa nem legitima a denúncia do MP, e a falta de queixa em seis meses extingue a punibilidade (arts. 103 do CP e 38 do CPP); sentença anulada e decadência reconhecida de ofício.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2292951.pdf
+
+## 294. EDcl nos RHC nº 202138 / MS (STJ)
+- Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Quebra de sigilo · Acesso da defesa às provas
+- Resumo: Se a validade da prova depende de decisão judicial anterior cujo teor não foi franqueado à defesa, esta tem direito de acessá-la (SV 14); embargos acolhidos com efeitos infringentes para dar parcial provimento ao RHC e determinar a juntada, sem declarar a ilicitude da prova.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-202138.pdf
+- Ementa oficial:
+  > EMBARGOS DE DECLARAÇÃO NO RECURSO ORDINÁRIO EM HABEAS CORPUS. OPERAÇÃO LAMA ASFÁLTICA. ACESSO A DADOS FISCAIS E BANCÁRIOS. REDISCUSSÃO DO JULGADO QUANTO À ILICITUDE DA PROVA. INVIABILIDADE. DILIGÊNCIAS DA DEFESA PARA OBTER A DECISÃO JUDICIAL AUTORIZADORA. DIREITO DE ACESSO AOS ELEMENTOS DOCUMENTADOS. OMISSÃO RECONHECIDA. EMBARGOS PARCIALMENTE ACOLHIDOS, COM EFEITOS INFRINGENTES, PARA DAR PARCIAL PROVIMENTO AO RECURSO E CONCEDER PARCIALMENTE A ORDEM.
+  > 1. Os embargos de declaração destinam-se a sanar ambiguidade, obscuridade, contradição, omissão ou erro material, não constituindo meio adequado para rediscutir a causa.
+  > 2. Não há contradição ou omissão no acórdão que reconhece a ausência de decisão autorizadora em um dos processos examinados, mas afasta a conclusão de inexistência de ordem judicial em outros autos, diante da complexidade da cadeia processual e da ausência de prova pré-constituída suficiente.
+  > 3. A cronologia documental e os procedimentos relacionados foram considerados, não sendo possível o exame exauriente da controvérsia diante da existência de processos conexos, derivados, desmembrados, apensos, sigilosos e dotados de remissões cruzadas, o que demandaria dilação probatória, inviável na via estreita do habeas corpus.
+  > 4. As alegações relativas a erro de premissa fática, ao conteúdo da informação fiscal, às informações prestadas pela Receita Federal e à suposta inversão do ônus da prova não alteram a conclusão adotada, fundada na insuficiência do acervo documental para demonstrar, de plano, a ilicitude da prova.
+  > 5. A discussão das normas invocadas foi realizada de modo suficiente nas instâncias ordinárias e consideradas no julgamento do recurso ordinário, não cabendo ao órgão julgador examinar aspectos desnecessários para a conclusão final.
+  > 6. O pedido subsidiário formulado pela defesa não visa à produção de prova nova, mas à exibição de decisão judicial cuja existência é afirmada pelos próprios órgãos estatais e cujo teor não foi franqueado à defesa. Essa circunstância, relevante para a solução da controvérsia, não foi enfrentada de modo suficiente no acórdão embargado, devendo-se reconhecer a existência de omissão.
+  > 7. Se a validade do elemento informativo é sustentada pela existência de decisão judicial anterior, cujo teor não foi disponibilizado à defesa, o devido processo legal, o contraditório e o direito de acesso aos elementos já documentados (Súmula Vinculante n. 14) é cabível a exibição deste ato, providência que não implica pronunciamento, nesta via, sobre a ilicitude da prova, a ser reapreciada pelo Juízo de origem.
+  > 8. Ausentes os vícios do art. 619 do CPP quanto às demais alegações, são incabíveis os efeitos infringentes para o reconhecimento da ilicitude da prova, não se justificando o acolhimento dos embargos apenas para fins de prequestionamento.
+  > 9. Embargos de declaração parcialmente acolhidos, com efeitos infringentes, para dar parcial provimento ao recurso em habeas corpus e conceder a ordem em menor extensão, a fim de determinar a adoção, pelas instâncias de origem, das providências necessárias para promover para fazer juntar aos autos da ação penal originária a decisão que teria autorizado o acesso aos dados fiscais e bancários de Rodolfo Pinheiro Holsback e Jodascil da Silva Lopes.
+  > (EDcl nos RHC n. 202.138/MS, relator Ministro Og Fernandes, Sexta Turma, julgado em 10/11/2026, DJEN de 24/11/2026.)
+
+## 295. HC nº 1119724 / PR (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Homicídio qualificado · Ocultação de cadáver · Corrupção de menores · Prisão e medidas cautelares
+- Resumo: A prisão preventiva exige risco concreto e atual (art. 312 do CPP); gravidade abstrata e antecedentes remotos não bastam, e o tribunal não pode decretá-la, em recurso do MP, contra decisão de 1º grau que a negou sem apontar fatos novos; ordem concedida para restabelecer as cautelares diversas.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1119724.pdf
+- Ementa oficial:
+  > PENAL E PROCESSUAL PENAL. HABEAS CORPUS. HOMICÍDIO QUALIFICADO. OCULTAÇÃO DE CADÁVER. CORRUPÇÃO DE MENOR. PRISÃO PREVENTIVA DECRETADA PELO TRIBUNAL DE ORIGEM EM RECURSO EM SENTIDO ESTRITO. AUSÊNCIA DE FUNDAMENTAÇÃO CONCRETA. INEXISTÊNCIA DE ELEMENTOS ATUAIS A DEMONSTRAR O PERICULUM LIBERTATIS. GRAVIDADE ABSTRATA DOS DELITOS. FUNDAMENTO INSUFICIENTE. MEDIDAS CAUTELARES DIVERSAS. OBSERVÂNCIA INTEGRAL. AUSÊNCIA DE DESCUMPRIMENTO. ANTECEDENTES REMOTOS E SEM RELAÇÃO COM OS FATOS APURADOS. FALTA DE CONTEMPORANEIDADE. INEXISTÊNCIA DE FATOS NOVOS SUPERVENIENTES.
+  > 1. A prisão preventiva exige demonstração concreta e individualizada da presença dos requisitos previstos no art. 312 do Código de Processo Penal, não sendo suficiente a mera referência à gravidade dos delitos imputados ou à repercussão natural dos fatos investigados.
+  > 2. Hipótese em que o Tribunal de origem reformou decisão de primeiro grau que havia indeferido a custódia cautelar e imposto medidas cautelares diversas da prisão, sem apontar fatos novos ou circunstâncias supervenientes aptos a evidenciar a inadequação das medidas anteriormente estabelecidas.
+  > 3. Comparecimento espontâneo do investigado à autoridade policial, existência de residência fixa, vínculos familiares e laborais, inexistência de indícios de fuga, de interferência na instrução criminal ou de descumprimento das cautelares impostas.
+  > 4. Antecedentes criminais relativos a condenações antigas, com penas integralmente cumpridas, e ação penal em curso por delito sem vínculo com os fatos investigados, circunstâncias insuficientes, no caso concreto, para demonstrar risco atual de reiteração delitiva ou periculosidade acentuada.
+  > 5. Ausência de elementos contemporâneos reveladores de risco efetivo à ordem pública, à instrução criminal ou à aplicação da lei penal, enfraquecendo a premissa de urgência indispensável à decretação da medida extrema.
+  > 6. Custódia preventiva fundada, substancialmente, na gravidade do fato e em juízos abstratos de periculosidade, sem demonstração concreta do periculum libertatis, em desconformidade com a jurisprudência consolidada do Superior Tribunal de Justiça.
+  > 7. Ordem concedida nos termos do dispositivo.
+  > (HC n. 1.119.724/PR, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
+
+## 296. AgRg no HC nº 1097297 / SP (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Roubo · Reconhecimento de pessoa
+- Resumo: Reconhecimento feito sem as cautelas do art. 226 do CPP não nulifica por si, mas não sustenta sozinho a condenação; sem prova independente de autoria (a moto e a chave ligavam só o corréu), agravo provido para absolver o paciente (art. 386, VII), apesar do trânsito em julgado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1097297.pdf
+- Ementa oficial:
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL EM HABEAS CORPUS. ROUBO MAJORADO. CONDENAÇÃO TRANSITADA EM JULGADO. WRIT INDEFERIDO LIMINARMENTE. POSTERIOR JUNTADA DE DOCUMENTO FALTANTE. SUPERAÇÃO DA DEFICIÊNCIA DE INSTRUÇÃO. VIOLAÇÃO DO ART. 226 DO CPP. OCORRÊNCIA. AUSÊNCIA DE PROVA INDEPENDENTE DE AUTORIA. ELEMENTOS CORROBORADORES RELACIONADOS EXCLUSIVAMENTE AO CORRÉU. EXISTÊNCIA DE FLAGRANTE CONSTRANGIMENTO ILEGAL.
+  > 1. A juntada posterior da sentença condenatória permite o reexame dos fundamentos da decisão monocrática e a aferição da existência de flagrante ilegalidade, apta a justificar o conhecimento excepcional do habeas corpus, não obstante o trânsito em julgado da condenação.
+  > 2. O reconhecimento realizado sem observância das cautelas previstas no art. 226 do Código de Processo Penal não autoriza, por si só, a condenação, exigindo-se provas independentes de corroboração da autoria. Hipótese em que as vítimas afirmaram que o autor dos roubos utilizava máscara e boné ou capuz, com identificação por fotografias, amparada em características genéricas, como o olhar, a cor da pele e o porte físico.
+  > 3. Os elementos apontados pelas instâncias antecedentes como corroboradores da imputação limitam-se à localização da motocicleta utilizada nos delitos, posteriormente vinculada ao corréu, e à apreensão da respectiva chave em seu poder, circunstâncias que não constituem prova independente apta a identificar o agravante como o executor dos roubos.
+  > 4. Agravo regimental provido.
+  > (AgRg no HC n. 1.097.297/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
+
+## 297. HC nº 1133637 / RS (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Tráfico privilegiado
+- Resumo: A condenação por associação para o tráfico exige prova concreta de vínculo estável e permanente (art. 35 da Lei 11.343/2006); sem delimitação temporal nem reiteração além de 18 a 22/9/2023, absolvidos os quatro pacientes desse crime, com redutor de 2/3 a três deles; condenações por tráfico mantidas e Alexandre sem redutor.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1133637.pdf
+
+## 298. HC nº 1140701 / RJ (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Tráfico privilegiado · Dosimetria
+- Resumo: Sem vínculo estável e permanente não há associação para o tráfico (art. 35 da Lei 11.343/2006); absolvidos os pacientes desse crime, cai o único fundamento que negava o tráfico privilegiado (art. 33, § 4º), aplicado em 2/3, e a pena-base volta ao mínimo (art. 617 do CPP, Tema 1.214/STJ); busca veicular mantida como lícita.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1140701.pdf
+
+## 299. REsp nº 2283200 / AL (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Estupro de vulnerável · Dosimetria
+- Resumo: A fração da majorante pela gravidez exige fundamentação concreta que exceda as elementares e circunstâncias já valoradas (art. 234-A, III, do CP); reduzida ao mínimo legal.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2283200.pdf
+
+## 300. AgRg no REsp nº 2262216 / PE (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Inépcia da denúncia
+- Resumo: A denúncia por porte ou transporte de arma (art. 14 da Lei 10.826/2003, norma penal em branco) deve apontar a norma complementar violada (art. 41 do CPP), e a condição de CAC do réu não supre a omissão; inépcia reconhecida e processo anulado desde a denúncia, ressalvada nova denúncia.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2262216.pdf

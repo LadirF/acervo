@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 7 de 120 (decisões 61 a 70)
+# Acervo de Jurisprudência — Cury Advogados — parte 7 de 122 (decisões 61 a 70)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1079 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1102 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,124 +8,120 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 61. REsp nº 2299676 / TO (STJ)
-- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 14/12/2026.
-- Crime / Tema: Furto · Dosimetria
-- Resumo: Réu primário e coisa de pequeno valor (R$ 650,00, abaixo do salário mínimo da época) bastam para o furto privilegiado (art. 155, § 2º, do CP). REsp provido: privilégio reconhecido, redução de 2/3 e pena de 4 meses de reclusão.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2299676.pdf
-
-## 62. AgR no RE nº 1.629.802 / SP (STF)
-- Decisão colegiada. Relator: Min. Luiz Fux. Segunda Turma. Publicado em 14/12/2026.
-- Crime / Tema: Roubo · Execução penal
-- Resumo: Para o indulto, a hediondez é aferida pela lei vigente na data do fato, e não pela do decreto (Segunda Turma, HC 267.297-AgR): roubo majorado de 2018, anterior à Lei 13.964/2019, não fica excluído. Agravo do MPF desprovido; indulto mantido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1629802.pdf
-- Ementa oficial:
-  > AGRAVO INTERNO NO RECURSO EXTRAORDINÁRIO. EXECUÇÃO PENAL. CRIME DE ROUBO MAJORADO. ARTIGO 157, §2º, II e §2º-A, I, DO CÓDIGO PENAL. INDULTO CONCEDIDO NA ORIGEM COM BASE NO DECRETO PRESIDENCIAL Nº 11.846/2023. SUPERVENIÊNCIA DO CARÁTER HEDIONDO DO CRIME. IRRETROATIVIDADE DA LEI PENAL MAIS GRAVOSA. ACÓRDÃO RECORRIDO EM CONSONÂNCIA COM A JURISPRUDÊNCIA DO SUPREMO TRIBUNAL FEDERAL. AGRAVO INTERNO DESPROVIDO.
-  > I. CASO EM EXAME
-  > 1. Agravo interno interposto em face de decisão que negou provimento ao recurso extraordinário, assentando que, nos termos de orientação firmada por esta Segunda Turma no julgamento do HC 267.297-AgR, o caráter hediondo do crime deve ser aferido conforme legislação vigente na data do fato.
-  > II. QUESTÃO EM DISCUSSÃO
-  > 2. A questão em discussão consiste em saber se a aferição do caráter hediondo do crime deve ser realizada com base na data da edição do decreto presidencial ou na legislação vigente na data do crime.
-  > III. RAZÕES DE DECIDIR
-  > 3. No julgamento do HC 267.297-AgR, a Segunda Turma deste Supremo Tribunal Federal sufragou entendimento no sentido de que “a vedação à comutação de pena, prevista em decreto presidencial, não pode alcançar delitos que não eram classificados como hediondos à época de sua prática, sob pena de retroatividade in malam partem”, definindo, ainda, que “a hediondez do crime, para fins de exclusão de benefícios executórios, deve ser aferida conforme a legislação vigente no momento do fato”.
-  > 4. A leitura dos fundamentos do acórdão recorrido revela que o Tribunal de origem, ao assentar que “a análise da hediondez do crime para fins de indulto ou comutação de pena deve considerar a data dos fatos (data da prática do crime), em respeito ao princípio da irretroatividade da lei penal mais gravosa”, mostra-se em consonância com a orientação recentemente firmada sobre a matéria..
-  > IV. DISPOSITIVO
-  > 5. Agravo interno desprovido.
-  > (STF, AgR no RE n. 1.629.802/SP, relator Ministro Luiz Fux, Segunda Turma, julgado em 4/12/2026, DJe de 14/12/2026.)
-
-## 63. APn nº 1080 / DF (STJ)
-- Decisão colegiada. Relator: Min. Antonio Carlos Ferreira. Corte Especial. Publicado em 11/12/2026.
-- Crime / Tema: Crimes contra a honra · Ação penal
-- Resumo: Na dúvida razoável sobre o fato ou a autoria, o réu é absolvido (art. 386, VII, do CPP): elementos do inquérito não confirmados em juízo e em confronto com perícia e vídeo não bastam para condenar. Réu absolvido de injúria majorada contra funcionária pública; rejeitado o pedido de homologação do perdão, que só cabe em ação penal privada.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-apn-1080.pdf
-- Ementa oficial:
-  > DIREITO PENAL. AÇÃO PENAL ORIGINÁRIA. INJÚRIA MAJORADA CONTRA FUNCIONÁRIA PÚBLICA. PRELIMINAR. PEDIDO DE EXTINÇÃO DA PUNIBILIDADE POR PERDÃO DA REPRESENTANTE. JUÍZO DE MÉRITO. ABSOLVIÇÃO. QUESTÃO PRELIMINAR REJEITADA E AÇÃO PENAL IMPROCEDENTE, COM ABSOLVIÇÃO DO DENUNCIADO. PROVA JUDICIALIZADA INSUFICIENTE. DÚVIDA RAZOÁVEL QUANTO À EXISTÊNCIA DO FATO E À AUTORIA.
-  > I. Caso em exame
-  > 1. Ação penal originária proposta pelo Ministério Público Federal, com fundamento na CF, art. 105, I, “a”, imputando ao denunciado a prática, em tese, do crime de injúria (CP, art. 140) majorada por ocasião de serviço (CP, art. 141, II), contra funcionária pública. Representação ofertada pela ofendida como condição de procedibilidade (CP, art. 145, parágrafo único). Denúncia recebida pela Corte Especial. Instrução realizada com colheita de prova testemunhal, declarações da ofendida, perícia em imagens do circuito interno e interrogatório do denunciado.
-  > 2. Incidente superveniente. Após apresentação das alegações finais e lançamento do relatório, quando os autos encontravam-se conclusos com o Ministro Revisor, foi apresentada petição conjunta do denunciado e da representante requerendo homologação judicial de perdão e declaração de extinção da punibilidade (CP, art. 107, V), com manifestação favorável do órgão ministerial. Pedido rejeitado e prosseguimento para julgamento de mérito.
-  > II. Questão em discussão
-  > 3. Há duas questões em discussão: (i) saber se é juridicamente possível homologar perdão para extinguir a punibilidade em ação penal pública condicionada à representação, após o oferecimento da denúncia (art. 25 CPP), estando, no caso, finalizada a instrução processual penal; e (ii) saber se as provas judicializadas (periciais, audiovisuais e testemunhais) superam dúvida razoável quanto à existência do fato e à autoria do delito de injúria majorada, aptas a sustentar condenação.
-  > III. Razões de decidir
-  > 4. É irretratável a representação após o oferecimento da denúncia (CPP, art. 25, CP, art. 102). O perdão do ofendido (CP, art. 107, V) é restrito às ações penais privadas, sendo inaplicável ao caso. A composição civil (Lei 9.099/1995, arts. 72 e 74) produz efeitos somente antes do oferecimento da denúncia em crimes de ação pública condicionada à representação. Incidência do princípio da indisponibilidade da ação penal pública (CPP, art. 42).
-  > 5. O acordo de não persecução penal (CPP, art. 28-A) é inaplicável na hipótese, por exigir confissão formal do denunciado, que o rejeitou expressamente, assim como a suspensão condicional do processo ofertada nos autos pelo órgão ministerial.
-  > 6. Os laudos periciais produzidos pela Polícia Federal foram inconclusivos quanto ao teor dos diálogos da representante e do réu, mas registraram que, durante toda a interlocução, não se verificou comportamento afrontoso, agressivo ou exaltado, e sim gestos que sugerem relação amistosa, com sorrisos e toques suaves no rosto, em interação de aproximadamente 29 segundos.
-  > 7. O cotejo entre as declarações prestadas pela representante na fase inquisitorial e em juízo, confrontadas com as imagens de segurança e demais elementos objetivos (como a prévia presença do chá sobre a sua mesa, a localização do seu chefe de gabinete e a dinâmica de entrada de outros conselheiros), evidenciou contradições relevantes e inconsistências fáticas (quanto à ordem dos eventos, ao afastamento de assessor, à suposta alteração de senhas e à razão de referência bíblica em sua fala), que debilitam sensivelmente a credibilidade da narrativa acusatória.
-  > 8. Os depoimentos das principais testemunhas de acusação (servidores de livre nomeação próximos ou subordinados à representante), quando analisados sob o crivo do contraditório e cotejados com as gravações, mostraram-se lacunosos e contraditórios entre si, divergindo quanto às palavras supostamente proferidas, ao momento e à forma como teriam sido ouvidas, à posição espacial e à distância em relação ao réu, bem como acerca do nível de audibilidade do diálogo, a ponto de a testemunha mais distante afirmar ter ouvido mais ofensas do que aquela situada a apenas um metro do réu.
-  > 9. Testemunhas que se localizavam mais próximas ao réu e à ofendida durante a interação, inclusive servidor efetivo chefe do gabinete do réu e estagiária posicionada ao lado dos interlocutores, relataram não ter ouvido expressão injuriosa alguma, apontando apenas breve diálogo com conteúdo não ofensivo e tratando a aproximação como ato de cordialidade cotidiana, o que reforça a ausência de prova segura quanto à alegada injúria.
-  > 10. À luz do CPP, arts. 155 e 156, a condenação demanda conjunto harmônico de provas judicializadas que supere dúvida razoável, incumbindo ao órgão acusador demonstrar a responsabilidade penal do réu por meio de prova robusta, coerente e harmônica, capaz de superar qualquer dúvida razoável (standard probatório de prova além de dúvida razoável – BARD, previsto no art. 66, item 3, do Estatuto de Roma), o que não se verificou, uma vez que persistiu dúvida relevante quanto à própria ocorrência das ofensas descritas e à sua autoria.
-  > 11. A função social e ética do processo penal é a busca da justiça, da pacificação social, não se admitindo seu uso como ferramenta de ataque pessoal, vingança ou especulação processual.
-  > 12. Na fase de julgamento de mérito, não subsiste a lógica do in dubio pro societate aplicável ao recebimento da denúncia, impondo-se a prevalência do princípio in dubio pro reo, de modo que, diante de prova frágil, contraditória e incapaz de afastar dúvida razoável acerca da materialidade e da autoria, a absolvição se torna medida de rigor, nos termos do CPP, art. 386, VII.
-  > IV. Dispositivo e tese
-  > 13. Resultado do Julgamento: Pedido de homologação de perdão rejeitado. Ação penal julgada improcedente, com absolvição do denunciado com fundamento no CPP, art. 386, VII.
-  > Tese de julgamento:
-  > 1. A representação na ação penal pública condicionada é irretratável após o oferecimento da denúncia (CPP, art. 25, CP, art. 102), sendo inaplicável o perdão do ofendido (CP, art. 107, V) ao rito público condicionado.
-  > 2. A composição civil dos danos dos Juizados Especiais (Lei 9.099/1995, arts. 72 e 74) somente acarreta renúncia ao direito de representação se realizada antes do oferecimento da denúncia, em consonância com o CPP, art. 25 e CP, art. 102.
-  > 3. O acordo de não persecução penal (CPP, art. 28-A) exige confissão formal e não se admite quando rejeitado pelo investigado/denunciado.
-  > 4. Elementos de informação colhidos na fase inquisitorial, não confirmados em juízo sob o crivo do contraditório e em confronto com prova técnica e audiovisual, não bastam para fundamentar decreto condenatório.
-  > 5. Na fase de julgamento do mérito da ação penal, prevalece o princípio in dubio pro reo, de modo que a dúvida razoável quanto à existência dos fatos, à autoria ou à culpabilidade impede a condenação e conduz à improcedência da pretensão punitiva estatal, impondo-se a absolvição do réu com base no art. 386, VII, CPP.
-  > (APn n. 1.080/DF, relator Ministro Antonio Carlos Ferreira, Corte Especial, julgado em 2/12/2026, DJEN de 11/12/2026.)
-
-## 64. HC nº 1058493 / BA (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 11/12/2026.
-- Crime / Tema: Organização criminosa · Lavagem de dinheiro · RIF · Acesso da defesa às provas · Prisão e medidas cautelares
-- Resumo: A falta de juntada dos RIFs do Coaf e dos ofícios de requisição compromete o controle judicial (Tema 990/STF) e a Súmula Vinculante 14. De ofício, o juízo deve juntá-los em 15 dias e decidir sobre a licitude e a contaminação das provas. HC denegado quanto à preventiva e ao trancamento.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1058493.pdf
-- Ementa oficial:
-  > HABEAS CORPUS. ORGANIZAÇÃO CRIMINOSA, LAVAGEM DE CAPITAIS E CRIME CONTRA A ORDEM ECONÔMICA. PRISÃO PREVENTIVA. REPRESENTAÇÃO POLICIAL COM PARECER MINISTERIAL CONTRÁRIO. INTELIGÊNCIA DO ART. 311 DO CPP. FUNDAMENTAÇÃO IDÔNEA. CRIME PERMANENTE. RELATÓRIOS DE INTELIGÊNCIA FINANCEIRA. TEMAS 990 E 1.404 DO STF. SUSPENSÃO NACIONAL. AUSÊNCIA DE JUNTADA DOS RELATÓRIOS E DOS OFÍCIOS DE REQUISIÇÃO. SÚMULA VINCULANTE 14.
-  > 1. A representação policial autoriza a decretação da preventiva (art. 311 do CPP), e o parecer ministerial contrário não vincula o juiz. O decreto apontou fatos individualizados e afastou as cautelares do art. 319 do CPP com base em fato concreto. Na imputação de organização criminosa, crime permanente, não há falar em ausência de contemporaneidade. Condições pessoais favoráveis não bastam, isoladamente, para a revogação.
-  > 2. O Tema 990 do STF cuida do compartilhamento espontâneo de RIFs pelo Coaf; o Tema 1.404, da obtenção mediante requisição direta, sem tese de mérito fixada. Os requisitos da liminar de 2026 não se aplicam retroativamente de forma automática, e a suspensão nacional não alcança a ação penal nem o controle da liberdade.
-  > 3. A ausência de juntada dos RIFs e dos ofícios de requisição compromete o controle jurisdicional posterior (Tema 990) e a Súmula Vinculante 14, configurando constrangimento ilegal que justifica a concessão da ordem de ofício em extensão limitada. O exame originário da licitude dos relatórios por este Tribunal configuraria supressão de instância, e a ação penal tem lastro autônomo em investigação anterior, não havendo base para o trancamento.
-  > 4. Writ denegado. Ordem concedida de ofício, nos termos do dispositivo.
-  > (HC n. 1.058.493/BA, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 1/12/2026, DJEN de 11/12/2026.)
-
-## 65. HC nº 253.137 / SP (STF)
-- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 11/12/2026.
-- Crime / Tema: Crimes contra a Administração Pública · Peculato · Competência · Nulidade processual
-- Resumo: Cabe à Justiça Eleitoral a ação penal cuja narrativa liga contribuição de campanha às fraudes em licitações, ainda que a denúncia não impute crime eleitoral. Ordem concedida para anular os atos decisórios e remeter a ação à Justiça Eleitoral (art. 567 do CPP).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-253137.pdf
-
-## 66. Rcl nº 103.361 / SC (STF)
-- Decisão monocrática. Relator: Min. Dias Toffoli. Segunda Turma. Publicado em 11/12/2026.
+## 61. REsp nº 2282706 / PR (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/12/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
-- Resumo: Ato infracional pretérito não revela dedicação a atividades criminosas e não justifica a fração mínima do tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006). Reclamação procedente para refazer a dosimetria com o redutor de 2/3.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-103361.pdf
-
-## 67. AgR na Rcl nº 101.717 / RN (STF)
-- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 11/12/2026.
-- Crime / Tema: Crimes contra a administração da justiça · Dosimetria · Prescrição
-- Resumo: A pena mínima maior do falso testemunho (art. 342 do CP, Lei 12.850/2013) não retroage. Por HC de ofício, refeita a dosimetria, a pena de um dos réus cai para 1 ano e 2 meses e prescreve (art. 110 anterior à Lei 12.234/2010). Reclamação sem seguimento.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-101717.pdf
-
-## 68. HC nº 280.709 / SP (STF)
-- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 11/12/2026.
-- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Prisão e medidas cautelares
-- Resumo: A sentença condenatória deve decidir fundamentadamente sobre a manutenção da preventiva (art. 387, § 1º, do CPP); se não o faz, a custódia fica sem título fundamentado; ordem parcialmente concedida para o juiz reavaliar a prisão. Sem revogação imediata da prisão.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-280709.pdf
-
-## 69. Rcl nº 103.402 / SP (STF)
-- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 11/12/2026.
-- Crime / Tema: Roubo · Furto · Execução penal
-- Resumo: Reincidência, gravidade abstrata e longo saldo de pena, isoladamente, não bastam para exigir exame criminológico na progressão (SV 26), sobretudo com bom comportamento. Reclamação do MP improcedente.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-103402.pdf
-
-## 70. AgR na Rcl nº 97.886 / RN (STF)
-- Decisão colegiada. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 11/12/2026.
-- Crime / Tema: Execução penal
-- Resumo: A reclamação do MP não serve para cassar a progressão antecipada ao semiaberto deferida por superlotação carcerária (SV 56; Tema 423/STF), sem aderência estrita nem teratologia. Agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-97886.pdf
+- Resumo: Usar a quantidade da droga para elevar a pena-base e de novo para fixar o tráfico privilegiado no mínimo é bis in idem (art. 33, § 4º, da Lei 11.343/2006; Temas 1.154 e 1.241/STJ). Recurso provido para nova dosimetria.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2282706.pdf
 - Ementa oficial:
-  > DIREITO CONSTITUCIONAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NA RECLAMAÇÃO. PROGRESSÃO ANTECIPADA DE REGIME PRISIONAL. RECLAMAÇÃO PROPOSTA PARA GARANTIR A AUTORIDADE DA DECISÃO PROFERIDA SOB A SISTEMÁTICA DA REPERCUSSÃO GERAL. RE 641.320/RS. TEMA 423. AUSÊNCIA DE TERATOLOGIA DA DECISÃO RECLAMADA. SÚMULA VINCULANTE 56. APENADO QUE NÃO CUMPRE PENA EM REGIME PRISIONAL MAIS GRAVOSO DO QUE AQUELE QUE LHE FOI IMPOSTO. AUSÊNCIA DE ESTRITA ADERÊNCIA TEMÁTICA. AGRAVO REGIMENTAL A QUE SE NEGA PROVIMENTO.
-  > I. CASO EM EXAME
-  > 1. O juízo da execução penal determinou a progressão antecipada do apenado, do regime fechado para o regime semiaberto, diante da conjugação dos seguintes fatores: superlotação prisional na Região Oeste do Estado do Rio Grande do Norte, reconhecimento do estado de coisas inconstitucional na ADPF 347/DF, preenchimento do requisito subjetivo, proximidade do implemento do requisito objetivo (11/1/2026) e submissão do apenado ao uso de tornozeleira eletrônica.
-  > II. QUESTÃO EM DISCUSSÃO
-  > 2. A questão em discussão consiste em saber se a progressão antecipada do apenado viola a Súmula Vinculante 56 e o Tema 423 da Repercussão Geral.
-  > III. RAZÕES DE DECIDIR
-  > 3. No julgamento do RE 641.320/RS, recurso extraordinário que deu lastro à edição da Súmula Vinculante 56, os Ministros do Supremo Tribunal Federal assentaram que a falta de estabelecimento penal adequado não autoriza a manutenção do condenado em regime prisional mais gravoso.
-  > 4. Consignou-se, então, que, havendo déficit de vagas, caberia ao juízo da execução penal determinar as seguintes medidas alternativas: (i) a saída antecipada de sentenciado no regime com falta de vagas; (ii) a liberdade eletronicamente monitorada ao sentenciado que sai antecipadamente ou é posto em prisão domiciliar por falta de vagas; (iii) o cumprimento de penas restritivas de direito e/ou estudo ao sentenciado que progride ao regime aberto.
-  > 5. Ponderou-se, também, que tais medidas não pretendiam esgotar alternativas a ser adotadas pelos juízos da execução penal para equacionar o déficit de vagas nos regimes de cumprimento de pena, confiando às instâncias ordinárias margem para complementação e execução das medidas, destacando que o fundamental seria afastar o excesso de execução.
-  > 6. No caso dos autos, é impróprio ao Supremo Tribunal Federal, substituindo-se ao juízo de origem, cassar a decisão reclamada diante do que apontam os autos: superlotação carcerária e apenado que não cumpre pena em regime prisional mais gravoso do que aquele que lhe foi imposto por falta de estabelecimento penal adequado.
-  > 7. O beneficiário da decisão reclamada já cumpriu a quantidade de pena necessária para progressão ao regime semiaberto. Logo, não há estrita aderência temática entre a manifestação do autoridade reclamada e a Súmula Vinculante 56 e nem mesmo teratologia na subsunção do caso concreto aos fundamentos do RE 641.320/RS, de modo que é impróprio falar-se em equívoco na implementação da sistemática da repercussão geral.
-  > 8. A jurisprudência firme do Supremo Tribunal Federal exige, para o cabimento da reclamação, que fique demonstrada a aderência estrita entre o ato reclamado e o conteúdo do paradigma apontado como violado. Julgados no mesmo sentido.
-  > 9. De igual modo, apenas se admite a reclamação proposta com a específica finalidade de corrigir eventuais equívocos na aplicação pelos tribunais do instituto da repercussão geral em casos de manifesta teratologia. Julgados no mesmo sentido.
-  > IV. DISPOSITIVO
-  > 10. Agravo regimental a que se nega provimento.
-  > (STF, AgR na Rcl n. 97.886/RN, relator Ministro Cristiano Zanin, Primeira Turma, julgado em 4/12/2026, DJe de 11/12/2026.)
+  > RECURSO ESPECIAL. TRÁFICO INTERESTADUAL DE DROGAS. ART. 33, CAPUT, C/C O ART. 40, V, DA LEI N. 11.343/2006. TRÁFICO PRIVILEGIADO. ART. 33, § 4º. APREENSÃO DE 2,192 KG DE MACONHA. QUANTIDADE DO ENTORPECENTE UTILIZADA PARA EXASPERAR A PENA-BASE E, NOVAMENTE, PARA FIXAR A MINORANTE NO PATAMAR MÍNIMO. BIS IN IDEM. TEMAS 1.154 E 1.241/STJ. NECESSIDADE DE NOVA DOSIMETRIA.
+  > 1. Configura bis in idem a utilização da quantidade da droga apreendida para elevar a pena-base e, posteriormente, para fixar a causa especial de diminuição prevista no art. 33, § 4º, da Lei n. 11.343/2006 em seu patamar mínimo.
+  > 2. A natureza e a quantidade do entorpecente devem ser valoradas em apenas uma etapa da dosimetria da pena, nos termos da jurisprudência consolidada do STF e do STJ.
+  > 3. A controvérsia envolve mera revaloração jurídica dos fatos expressamente reconhecidos pelas instâncias ordinárias, dispensando revolvimento do conjunto probatório.
+  > 4. Recurso especial provido para determinar o retorno dos autos ao Tribunal de origem, a fim de que proceda à nova dosimetria da pena, utilizando a quantidade da droga apreendida em apenas uma das fases da individualização da reprimenda.
+  > (REsp n. 2.282.706/PR, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 10/12/2026, DJEN de 15/12/2026.)
+
+## 62. REsp nº 2268372 / SP (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/12/2026.
+- Crime / Tema: Execução penal · Prisão e medidas cautelares
+- Resumo: O recolhimento domiciliar noturno e nos dias de folga imposto como cautelar conta para a detração (art. 42 do CP; Tema 1.155/STJ), sem exigir equivalência com o regime da condenação. Recurso provido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2268372.pdf
+- Ementa oficial:
+  > RECURSO ESPECIAL. EXECUÇÃO PENAL. DETRAÇÃO PENAL. RECOLHIMENTO DOMICILIAR NOTURNO E NOS DIAS DE FOLGA IMPOSTO COMO MEDIDA CAUTELAR. TEMA REPETITIVO N. 1.155/STJ. COMPROMETIMENTO DO STATUS LIBERTATIS. DESNECESSIDADE DE HOMOGENEIDADE ENTRE A MEDIDA CAUTELAR E O REGIME PRISIONAL FIXADO NA CONDENAÇÃO. ACÓRDÃO RECORRIDO EM DESCONFORMIDADE COM A JURISPRUDÊNCIA DO STJ.
+  > 1. A Terceira Seção do Superior Tribunal de Justiça, no julgamento do Tema Repetitivo n. 1.155, firmou compreensão de que o período de recolhimento domiciliar noturno e nos dias de folga imposto como medida cautelar diversa da prisão deve ser computado para fins de detração penal, em observância aos princípios da proporcionalidade e do non bis in idem.
+  > 2. A restrição à liberdade de locomoção decorrente da submissão ao recolhimento domiciliar noturno e nos dias de folga caracteriza efetivo comprometimento do status libertatis, justificando o cômputo do período correspondente na pena privativa de liberdade.
+  > 3. A jurisprudência desta Corte consolidou-se no sentido de que a aplicação da detração não está condicionada à homogeneidade entre a natureza da medida cautelar cumprida e o regime prisional fixado na sentença condenatória.
+  > 4. Hipótese em que o Tribunal de origem afastou a detração do período de recolhimento domiciliar noturno e nos dias de folga por entender inexistente equivalência com a pena executada em regime semiaberto, em desacordo com a orientação firmada no Tema Repetitivo n. 1.155/STJ.
+  > 5. Recurso especial provido nos termos do dispositivo.
+  > (REsp n. 2.268.372/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 10/12/2026, DJEN de 15/12/2026.)
+
+## 63. AgRg no REsp nº 2286749 / MG (STJ)
+- Decisão colegiada. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 15/12/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Confissão espontânea · Dosimetria
+- Resumo: A confissão qualificada (com alegação de excludente) atrai a atenuante do art. 65, III, d, do CP, em menor proporção e sem preponderância (Tema 1.194/STJ); agravo regimental não serve para controle de constitucionalidade de tese repetitiva. Agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2286749.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL EM RECURSO ESPECIAL. ATENUANTE DA CONFISSÃO ESPONTÂNEA QUALIFICADA. TEMA REPETITIVO 1.194/STJ. AGRAVO REGIMENTAL DESPROVIDO.
+  > I. Caso em exame
+  > 1. Agravo regimental interposto contra decisão monocrática que deu provimento a recurso especial para reconhecer a atenuante da confissão espontânea, na forma qualificada, e readequar a pena do recorrente.
+  > 2. Condenação pelo Tribunal do Júri por homicídio qualificado consumado e tentado, com pena inicialmente fixada em 22 anos e 4 meses de reclusão, posteriormente redimensionada, em apelação, para 20 anos e 4 meses de reclusão mediante aplicação da fração máxima de 2/3 pela tentativa.
+  > 3. Reconhecimento da atenuante da confissão espontânea com fundamento no Tema Repetitivo 1.194/STJ e na Súmula 545 do STJ, inclusive nas hipóteses de confissão qualificada, com aplicação em menor proporção e sem preponderância.
+  > 4. Alegação de divergência do Tema 1.194/STJ em relação à orientação do Supremo Tribunal Federal sobre confissão qualificada; invocação dos princípios da individualização da pena e da proporcionalidade (CF/1988, art. 5º, XLVI e LIV); pedido de afastamento da atenuante quanto ao homicídio consumado e de restabelecimento da pena total, com prequestionamento constitucional.
+  > II. Questão em discussão
+  > 5. Há duas questões em discussão: (i) saber se a atenuante da confissão espontânea incide quando a confissão é qualificada, com invocação de excludente de ilicitude ou culpabilidade, e independentemente de sua utilização para formar o convencimento; e (ii) saber se o agravo regimental é via adequada para afastar, por controle de constitucionalidade, tese fixada em recurso repetitivo pelo Superior Tribunal de Justiça.
+  > III. Razões de decidir
+  > 6. A Terceira Seção, no julgamento do REsp 2.001.973/RS (Tema 1.194), firmou tese vinculante de que a confissão espontânea, prevista no art. 65, III, d, do Código Penal, é apta a abrandar a pena independentemente de ter sido utilizada na formação do convencimento, desde que não haja retratação ou, havendo, que a confissão tenha servido à apuração dos fatos.
+  > 7. A confissão qualificada, em que o agente admite os fatos e invoca excludente, está abrangida pela atenuante, a qual deve ser aplicada em menor proporção e sem preponderância no concurso com agravantes quando o fato confessado for tipificado com menor pena ou caracterizar excludentes.
+  > 8. A modulação da intensidade da atenuante na confissão qualificada concretiza a individualização da pena e respeita a proporcionalidade, ao permitir a valoração do efetivo grau de colaboração do acusado para a elucidação dos fatos.
+  > 9. O agravo regimental não se presta ao controle de constitucionalidade de tese fixada em recurso repetitivo; eventual contrariedade com precedentes do Supremo Tribunal Federal deve ser suscitada pelas vias próprias, notadamente por meio de recurso extraordinário.
+  > 10. Inexistem argumentos novos aptos a infirmar os fundamentos da decisão agravada, que permanece hígida.
+  > IV. Dispositivo
+  > 11. Resultado do Julgamento: Agravo regimental desprovido.
+  > (AgRg no REsp n. 2.286.749/MG, relator Ministro Messod Azulay Neto, Quinta Turma, julgado em 10/12/2026, DJEN de 15/12/2026.)
+
+## 64. AREsp nº 3268443 / PR (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 15/12/2026.
+- Crime / Tema: Estupro de vulnerável
+- Resumo: A condenação da mãe por estupro de vulnerável por omissão (arts. 217-A e 13, § 2º, a, do CP) exige prova da omissão dolosa e da possibilidade concreta de evitar o resultado; a posição de garante e a ciência do relacionamento não bastam. Ré absolvida por HC de ofício (art. 386, VII, do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3268443.pdf
+
+## 65. REsp nº 2219640 / SC (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/12/2026.
+- Crime / Tema: Crimes ambientais
+- Resumo: A reparação mínima do art. 387, IV, do CPP exige pedido expresso com indicação do valor na denúncia, salvo na violência doméstica contra a mulher (REsp 1.986.672/SC, Terceira Seção). Excluída a reparação por dano ambiental; condenação mantida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2219640.pdf
+- Ementa oficial:
+  > RECURSO ESPECIAL. CRIME AMBIENTAL. ART. 387, IV, DO CPP. FIXAÇÃO DE VALOR MÍNIMO PARA REPARAÇÃO DOS DANOS AMBIENTAIS. PEDIDO EXPRESSO NA DENÚNCIA SEM INDICAÇÃO DO MONTANTE PRETENDIDO. IMPOSSIBILIDADE. ENTENDIMENTO DA TERCEIRA SEÇÃO NO RESP N. 1.986.672/SC. NECESSIDADE DE PRÉVIA INDICAÇÃO DO QUANTUM INDENIZATÓRIO PARA ASSEGURAR O CONTRADITÓRIO E A AMPLA DEFESA. VALOR ARBITRADO COM BASE EM LAUDO PERICIAL PRODUZIDO NO CURSO DA AÇÃO PENAL. IRREGULARIDADE. EXCLUSÃO DA REPARAÇÃO MÍNIMA QUE SE IMPÕE.
+  > 1. A fixação do valor mínimo para reparação dos danos prevista no art. 387, IV, do CPP exige, ressalvada a hipótese de violência doméstica e familiar contra a mulher, pedido expresso e indicação do montante pretendido na denúncia.
+  > 2. Não supre tal exigência a formulação de pedido genérico com remissão à futura produção de prova pericial para quantificação do dano.
+  > 3. Hipótese em que o próprio acórdão recorrido reconheceu a inexistência de valor determinado na denúncia, tendo a indenização sido arbitrada posteriormente com fundamento em laudo técnico.
+  > 4. Aplicação da orientação firmada pela Terceira Seção no REsp n. 1.986.672/SC.
+  > 5. Recurso especial provido para excluir da condenação a fixação do valor mínimo de reparação dos danos ambientais, mantidos os demais termos do acórdão recorrido.
+  > (REsp n. 2.219.640/SC, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 10/12/2026, DJEN de 15/12/2026.)
+
+## 66. REsp nº 2288255 / PR (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/12/2026.
+- Crime / Tema: Tráfico de drogas · Dosimetria · Revisão criminal
+- Resumo: Quantidade ínfima de droga (24 g de maconha em 114 invólucros) não autoriza elevar a pena-base (art. 42 da Lei 11.343/2006; Tema 1.262/STJ). Pena-base no mínimo; mantida a fração maior pela multirreincidência.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2288255.pdf
+- Ementa oficial:
+  > RECURSO ESPECIAL. REVISÃO CRIMINAL. TRÁFICO DE DROGAS. DOSIMETRIA DA PENA. ART. 42 DA LEI N. 11.343/2006. APREENSÃO DE 24 G DE MACONHA FRACIONADOS EM 114 INVÓLUCROS. QUANTIDADE ÍNFIMA DE ENTORPECENTE. TEMA 1.262/STJ. EXASPERAÇÃO DA PENA-BASE. FUNDAMENTAÇÃO INIDÔNEA. AFASTAMENTO DA VETORIAL. REINCIDÊNCIA. MULTIRREINCIDÊNCIA ESPECÍFICA. FRAÇÃO SUPERIOR A 1/6. FUNDAMENTAÇÃO CONCRETA. LEGALIDADE. REDIMENSIONAMENTO DAS PENAS PRIVATIVA DE LIBERDADE E PECUNIÁRIA DO RECORRENTE QUE SE IMPÕE.
+  > 1. Não há violação dos arts. 621, I, e 626 do CPP quando a Corte de origem admite e examina a revisão criminal, concluindo pela inexistência de ilegalidade apta a desconstituir a condenação.
+  > 2. A apreensão de apenas 24 g de maconha, ainda que fracionados em 114 invólucros, não autoriza a exasperação da pena-base, em observância à orientação firmada no Tema Repetitivo n. 1.262/STJ.
+  > 3. O fracionamento da droga constitui elemento revelador da mercancia, mas não basta, por si só, para justificar o recrudescimento da pena-base diante da ínfima quantidade apreendida.
+  > 4. É legítima a adoção de fração superior a 1/6 para a agravante da reincidência quando concretamente fundamentada na multirreincidência do agente.
+  > 5. Recurso especial parcialmente provido para afastar a valoração negativa das circunstâncias do crime e redimensionar a reprimenda.
+  > (REsp n. 2.288.255/PR, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 10/12/2026, DJEN de 15/12/2026.)
+
+## 67. AREsp nº 3341302 / SP (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 15/12/2026.
+- Crime / Tema: Execução penal
+- Resumo: Se a detração (art. 387, § 2º, do CPP) não foi feita na sentença, o juízo da execução pode aplicá-la e fixar regime mais brando: com a pena detraída abaixo de 8 anos, réu não reincidente e circunstâncias favoráveis, cabe o semiaberto. Recurso provido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3341302.pdf
+
+## 68. AREsp nº 3228603 / MG (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 15/12/2026.
+- Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
+- Resumo: Denúncia anônima sem diligências prévias, busca pessoal infrutífera e autorização verbal não comprovada não legitimam o ingresso em domicílio sem mandado; provas ilícitas e derivadas (art. 157 do CPP). Réu absolvido do tráfico.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3228603.pdf
+
+## 69. AgRg no HC nº 1124847 / SP (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/12/2026.
+- Crime / Tema: Roubo · Extorsão · Execução penal
+- Resumo: Para crimes anteriores à Lei 14.843/2024, o exame criminológico exige fundamentação concreta (Súmula 439/STJ; SV 26); gravidade abstrata, pena longa, reincidência ou falta já reabilitada não bastam, e a exigência geral do novo art. 112, § 1º, da LEP não retroage. Agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1124847.pdf
+- Ementa oficial:
+  > AGRAVO REGIMENTAL EM HABEAS CORPUS. EXECUÇÃO PENAL. PROGRESSÃO DE REGIME. IMPOSIÇÃO DO EXAME CRIMINOLÓGICO. CRIMES PRATICADOS ANTES DA LEI N. 14.843/2024. NECESSIDADE DE FUNDAMENTAÇÃO IDÔNEA. GRAVIDADE ABSTRATA DOS DELITOS, REINCIDÊNCIA OU LONGA PENA A CUMPRIR. FUNDAMENTAÇÃO INIDÔNEA. PRECEDENTES. FALTA MÉDIA REABILITADA. NOVATIO LEGIS IN PEJUS. IMPOSSIBILIDADE DE APLICAÇÃO RETROATIVA.
+  > 1. Para os crimes praticados antes da vigência da Lei n. 14.843/2024, permanece aplicável o entendimento consolidado na Súmula n. 439 do Superior Tribunal de Justiça - STJ, segundo a qual se admite o exame criminológico pelas peculiaridades do caso, desde que em decisão motivada, e na Súmula Vinculante n. 26 do Supremo Tribunal Federal - STF, que assegura ao Juízo da execução a faculdade de determinar, de modo fundamentado, a realização de exame criminológico. A exigência do exame baseada exclusivamente na gravidade abstrata do delito ou no tempo de pena remanescente não constitui fundamento idôneo; é indispensável a indicação de elementos concretos da execução penal (AgRg no HC n. 1.016.107/GO, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 12/8/2026, DJEN de 17/8/2026).
+  > 2. A gravidade abstrata do delito, a longa pena a cumprir e a reincidência não são fundamentos idôneos para exigir exame criminológico, ausentes elementos concretos e contemporâneos da execução.
+  > 3. Não justifica a imposição do exame a referência à prática de falta média já reabilitada ou de faltas graves antigas já reabilitadas.
+  > 4. Em relação ao § 1º do art. 112 da Lei de Execução Penal, com redação dada pela Lei n. 14.843/2024, a Sexta Turma desta Corte decidiu que a exigência de realização do exame criminológico para qualquer progressão de regime constitui novatio legis in pejus, pois incrementa requisito, tornando mais difícil alcançar regimes prisionais menos gravosos à liberdade. A retroatividade dessa norma se mostra inconstitucional, diante do art. 5º, XL, da Constituição Federal, e ilegal, nos termos do art. 2º do Código Penal.
+  > 5. No caso, o Tribunal não indicou elementos idôneos da execução para impor a realização do exame criminológico, mas a gravidade em abstrato do delito, o saldo de pena a cumprir e a prática de falta média reabilitada em 31/1/2024, fundamentos que não encontram aporte na jurisprudência.
+  > 6. Agravo regimental improvido.
+  > (AgRg no HC n. 1.124.847/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 10/12/2026, DJEN de 15/12/2026.)
+
+## 70. HC nº 1151394 / RJ (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 15/12/2026.
+- Crime / Tema: Roubo · Reconhecimento de pessoa
+- Resumo: O reconhecimento feito só com os dois suspeitos (show-up) é vício que pode contaminar a memória da vítima (art. 226 do CPP; Tema 1.258/STJ); sem prova independente, impõe-se a absolvição, e condenar com vítima não ouvida em juízo viola o art. 155 do CPP. Sentença absolutória restabelecida, com extensão ao corréu.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1151394.pdf
