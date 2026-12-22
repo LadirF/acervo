@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 115 de 122 (decisões 1141 a 1150)
+# Acervo de Jurisprudência — Cury Advogados — parte 115 de 124 (decisões 1141 a 1150)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1102 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1117 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,109 +8,116 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 1141. Súmula nº 535 (STJ)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 10/06/2015. Publicado em 15/06/2015.
-- Crime / Tema: Execução penal
-- Resumo: Falta grave não interrompe o prazo para comutação de pena ou indulto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-535.pdf
+## 1141. ApCrim nº 1.0313.13.008010-1/002 (TJMG)
+- Decisão colegiada. Relator: Des. Nelson Missias de Morais. 2ª Câmara Criminal. Publicado em 17/10/2016.
+- Crime / Tema: Homicídio qualificado · Testemunho indireto · Tribunal do Júri
+- Resumo: Condenação do Júri sustentada só em boatos e ouvir dizer de uma única fonte de credibilidade duvidosa, com álibi não desconstituído, é manifestamente contrária à prova dos autos. Julgamento anulado, com novo Júri.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-apcrim-1-0313-13-008010.pdf
 - Ementa oficial:
-  > A prática de falta grave não interrompe o prazo para fim de comutação de pena ou indulto.
-  > (Súmula n. 535, Terceira Seção, julgado em 10/6/2015, DJe de 15/6/2015.)
+  > APELAÇÃO CRIMINAL. TRIBUNAL DO JÚRI. HOMICÍDIO QUALIFICADO. ANULAÇÃO DO JULGAMENTO. DECISÃO DO CONSELHO DE SENTENÇA MANIFESTAMENTE CONTRÁRIA À PROVA DOS AUTOS. PROVA TESTEMUNHAL CONSISTENTE EM BOATOS E DEPOIMENTOS DE "OUVIR DIZER". CASSAÇÃO DO VEREDICTO. NECESSIDADE. SUBMISSÃO DO ACUSADO A NOVO JULGAMENTO.
+  > 1. Conquanto os testemunhos "de ouvir dizer" não sejam proibidos como prova no processo criminal brasileiro, tais depoimentos devem ser avaliados com cautela pelo magistrado, tendo em vista a sabida facilidade de alteração da versão dos fatos quando estes são repassados de pessoa a pessoa. Não é desejável, para a elucidação dos fatos, que a testemunha apenas repita em juízo a vox publica, sem sequer apontar seus informantes.
+  > 2. O acervo probatório inteiramente constituído através da palavra de uma testemunha cujas palavras têm duvidosa credibilidade não é apto a sustentar minimamente a tese acusatória, sendo imperioso reconhecer o divórcio entre as provas dos autos e a decisão do Conselho de Sentença, o que autoriza a anulação do julgamento com a consequente submissão do acusado a novo Júri.
+  > (TJMG, Apelação Criminal n. 1.0313.13.008010-1/002, relator Desembargador Nelson Missias de Morais, 2ª Câmara Criminal, julgado em 6/10/2016, publicado em 17/10/2016.)
 
-## 1142. Súmula nº 536 (STJ)
+## 1142. Súmula nº 582 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 10/06/2015. Publicado em 15/06/2015.
-- Crime / Tema: Violência doméstica · Suspensão condicional do processo
-- Resumo: Sursis processual e transação penal não se aplicam aos delitos da Lei Maria da Penha.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-536.pdf
+- Súmula aprovada pela Terceira Seção em 14/09/2016. Publicado em 19/09/2016.
+- Crime / Tema: Roubo
+- Resumo: O roubo se consuma com a inversão da posse, ainda que breve e com recuperação imediata do bem.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-582.pdf
 - Ementa oficial:
-  > A suspensão condicional do processo e a transação penal não se aplicam na hipótese de delitos sujeitos ao rito da Lei Maria da Penha.
-  > (Súmula n. 536, Terceira Seção, julgado em 10/6/2015, DJe de 15/6/2015.)
+  > Consuma-se o crime de roubo com a inversão da posse do bem mediante emprego de violência ou grave ameaça, ainda que por breve tempo e em seguida à perseguição imediata ao agente e recuperação da coisa roubada, sendo prescindível a posse mansa e pacífica ou desvigiada.
+  > (Súmula n. 582, Terceira Seção, julgado em 14/9/2016, DJe de 19/9/2016.)
 
-## 1143. Súmula nº 526 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 13/05/2015. Publicado em 18/05/2015.
-- Crime / Tema: Execução penal
-- Resumo: Falta grave por crime doloso na execução dispensa o trânsito em julgado da condenação por esse crime.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-526.pdf
+## 1143. EDcl na ApCrim nº 1.0134.09.129196-0/002 (TJMG)
+- Decisão colegiada. Relator: Des. Doorgal Borges de Andrada. 4ª Câmara Criminal. Publicado em 23/08/2016.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Acesso da defesa às provas
+- Resumo: O acórdão foi omisso sobre os documentos juntados pela acusação nas contrarrazões sem vista à defesa. Embargos acolhidos para decretar a nulidade por cerceamento de defesa.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-edcl-1-0134-09-129196.pdf
 - Ementa oficial:
-  > O reconhecimento de falta grave decorrente do cometimento de fato definido como crime doloso no cumprimento da pena prescinde do trânsito em julgado de sentença penal condenatória no processo penal instaurado para apuração do fato.
-  > (Súmula n. 526, Terceira Seção, julgado em 13/5/2015, DJe de 18/5/2015.)
-
-## 1144. Súmula nº 527 (STJ)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 13/05/2015. Publicado em 18/05/2015.
-- Crime / Tema: Execução penal
-- Resumo: Medida de segurança não pode durar mais que o máximo da pena abstrata do delito.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-527.pdf
-- Ementa oficial:
-  > O tempo de duração da medida de segurança não deve ultrapassar o limite máximo da pena abstratamente cominada ao delito praticado.
-  > (Súmula n. 527, Terceira Seção, julgado em 13/5/2015, DJe de 18/5/2015.)
-
-## 1145. Súmula Vinculante nº 45 (STF)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula vinculante aprovada pelo Plenário em 08/04/2015. Publicado em 17/04/2015.
-- Crime / Tema: Tribunal do Júri · Competência
-- Resumo: A competência do Júri prevalece sobre foro por prerrogativa previsto só na Constituição estadual.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sv-45.pdf
-- Ementa oficial:
-  > A competência constitucional do Tribunal do Júri prevalece sobre o foro por prerrogativa de função estabelecido exclusivamente pela Constituição Estadual.
-  > (STF, Súmula Vinculante n. 45, Tribunal Pleno, aprovada em 8/4/2015, DJe de 17/4/2015.)
-
-## 1146. Súmula nº 520 (STJ)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 25/03/2015. Publicado em 06/04/2015.
-- Crime / Tema: Execução penal
-- Resumo: Saída temporária é ato jurisdicional; não pode ser delegada ao diretor do presídio.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-520.pdf
-- Ementa oficial:
-  > O benefício de saída temporária no âmbito da execução penal é ato jurisdicional insuscetível de delegação à autoridade administrativa do estabelecimento prisional.
-  > (Súmula n. 520, Terceira Seção, julgado em 25/3/2015, DJe de 6/4/2015.)
-
-## 1147. Súmula nº 522 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 25/03/2015. Publicado em 06/04/2015.
-- Crime / Tema: Crimes de falso
-- Resumo: Atribuir-se falsa identidade perante a polícia é crime, mesmo em alegada autodefesa.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-522.pdf
-- Ementa oficial:
-  > A conduta de atribuir-se falsa identidade perante autoridade policial é típica, ainda que em situação de alegada autodefesa.
-  > (Súmula n. 522, Terceira Seção, julgado em 25/3/2015, DJe de 6/4/2015.)
-
-## 1148. REsp nº 1388440 / ES (STJ)
-- Decisão colegiada. Relator: Min. Nefi Cordeiro. Sexta Turma. Publicado em 17/03/2015.
-- Crime / Tema: Crimes contra a saúde pública e as relações de consumo · Prescrição
-- Resumo: Mutatio libelli: se a denúncia imputa dolo, condenar por culpa exige aditamento do MP (art. 384 do CPP), mesmo com pena menor. Sentença anulada e prescrição reconhecida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-1388440.pdf
-- Ementa oficial:
-  > RECURSO ESPECIAL. CRIME CONTRA AS RELAÇÕES DE CONSUMO. EXPOR À VENDA MERCADORIAS IMPRÓPRIAS AO CONSUMO. VIOLAÇÃO AO ART. 619 DO CPP. NEGATIVA DE PRESTAÇÃO JURISDICIONAL. INEXISTÊNCIA. FUNDAMENTAÇÃO SUFICIENTE AO DESLINDE DA CONTROVÉRSIA. SENTENÇA. DESCLASSIFICAÇÃO DA CONDUTA DOLOSA PARA CULPOSA. INOBSERVÂNCIA DO ART. 384, CAPUT, DO CPP. MUTATIO LIBELLI. VIOLAÇÃO AO PRINCÍPIO DA CORRELAÇÃO ENTRE A ACUSAÇÃO E A SENTENÇA. ANULAÇÃO DA SENTENÇA. SUPERVENIÊNCIA DA PRESCRIÇÃO DA PRETENSÃO PUNITIVA. EXTINÇÃO DA PUNIBILIDADE.
-  > 1. Não importa negativa de prestação jurisdicional o acórdão que adota fundamentação contrária aos interesses da parte, mas suficiente ao deslinde da controvérsia.
-  > 2. O fato imputado aos réus na inicial acusatória, em especial a forma de cometimento do delito, da qual se infere o elemento subjetivo, deve guardar correspondência com aquele reconhecido na sentença, a teor do princípio da correlação entre a acusação e a sentença.
-  > 3. Encerrada a instrução criminal, concluindo-se que as condutas dos recorrentes subsumem-se à modalidade culposa do tipo penal e ausente a descrição de circunstância elementar, atinente ao elemento subjetivo do injusto na denúncia, imperativa a observância da regra inserta no art. 384, caput, do CPP, ainda que a nova modalidade de delito comine pena inferior, baixando-se os autos ao Ministério Público para aditar a inicial, sob pena violação ao princípio da ampla defesa e contraditório.
-  > 4. Transcorrido o prazo prescricional de 4 anos (art. 109, V, c/c 110, § 1º, do CP), desde o recebimento da denúncia até a presente data, considerando-se a inexistência de outro marco interruptivo em face da anulação da sentença condenatória, verifica-se a prescrição da pretensão punitiva do Estado.
-  > 5. Recurso parcialmente provido para anular a sentença condenatória e julgar extinta a punibilidade dos recorrentes.
-  > (REsp n. 1.388.440/ES, relator Ministro Nefi Cordeiro, Sexta Turma, julgado em 5/3/2015, DJe de 17/3/2015.)
-
-## 1149. ApCrim nº 1.0522.13.000319-0/001 (TJMG)
-- Decisão colegiada. Relator: Juiz convocado Amauri Pinto Ferreira; redator do acórdão: Des. Doorgal Andrada. 4ª Câmara Criminal. Publicado em 27/01/2015.
-- Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Acesso da defesa às provas
-- Resumo: Documentos juntados pela acusação nas contrarrazões, sem vista à defesa, causam nulidade absoluta por cerceamento de defesa. Processo anulado desde a remessa ao Tribunal, para a defesa se manifestar sobre eles. Decisão por maioria, vencido o relator.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-apcrim-1-0522-13-000319.pdf
-- Ementa oficial:
-  > APELAÇÃO CRIMINAL. DOCUMENTOS JUNTADOS EM CONTRARRAZÕES, SEM VISTA À DEFESA. VIOLAÇÃO AOS PRINCÍPIOS CONSTITUCIONAIS DO CONTRADITÓRIO E DA AMPLA DEFESA. NULIDADE ABSOLUTA. PRELIMINAR ACOLHIDA.
+  > EMBARGOS DECLARATÓRIOS. OMISSÃO NO ACÓRDÃO. CERCEAMENTO DE DEFESA. OCORRÊNCIA. DOCUMENTOS JUNTADOS EM CONTRARRAZÕES, SEM VISTA À DEFESA. VIOLAÇÃO AOS PRINCÍPIOS CONSTITUCIONAIS DO CONTRADITÓRIO E DA AMPLA DEFESA. NULIDADE DECRETADA. EMBARGOS ACOLHIDOS.
   > - A juntada de documentos pela acusação, nas contrarrazões, sem vista à defesa sobre tais documentos, ocasiona cerceamento de defesa, ensejando a nulidade absoluta do feito, por violação aos princípios constitucionais do contraditório e da ampla defesa.
-  > - Preliminar de nulidade acolhida.
-  > V.V.
-  > APELAÇÃO CRIMINAL - CRIME PREVISTO NO ART. 12 DA LEI Nº 10.826/03 - PRELIMINARES - NULIDADE DO PROCESSO - DESRESPEITO ÀS REGRAS DE CONEXÃO E VIOLAÇÃO AOS PRINCÍPIOS DO CONTRADITÓRIO E DA AMPLA DEFESA - INOCORRÊNCIA - ABSOLVIÇÃO - IMPOSSIBILIDADE - ESTADO DE NECESSIDADE E ERRO DE PROIBIÇÃO - CAUSAS EXCLUDENTES DE ILICITUDE E DE CULPABILIDADE NÃO CARACTERIZADAS - REDUÇÃO DO VALOR DA MULTA E DA PRESTAÇÃO PECUNIÁRIA - INVIABILIDADE - PRELIMINARES REJEITADAS E RECURSO DESPROVIDO - ERRO MATERIAL NA SENTENÇA - CORREÇÃO DE OFÍCIO. - Uma vez proferida sentença definitiva em um dos feitos, não há falar em conexão, pois, nesse caso, a unidade dos processos somente ocorrerá em sede de execução, nos termos do disposto no art. 82 do CPP. - Para que haja a configuração do estado de necessidade, é mister que haja uma situação de perigo atual, o que não ocorreu no caso em comento. - É pouco crível que uma pessoa de diligência normal desconheça a proibição de se portar arma de fogo sem a devida autorização legal, mormente após a grande repercussão gerada em torno da campanha pelo desarmamento. - A redução, nesta seara recursal, do valor da prestação pecuniária imposta ao apelante na sentença afigura-se francamente inoportuna, nada impedindo, contudo, que o acusado formule o pedido que entender conveniente perante o Juízo da Execução. - Constatado erro material na fixação da pena, deve-se proceder à sua correção de ofício.
-  > (TJMG, Apelação Criminal n. 1.0522.13.000319-0/001, relator Juiz de Direito Convocado Amauri Pinto Ferreira, relator para o acórdão Desembargador Doorgal Andrada, 4ª Câmara Criminal, julgado em 16/1/2014, publicado em 27/1/2015.)
+  > - Embargos acolhidos para decretar a nulidade.
+  > (TJMG, Embargos de Declaração Criminal n. 1.0134.09.129196-0/002, relator Desembargador Doorgal Borges de Andrada, 4ª Câmara Criminal, julgado em 17/8/2016, publicado em 23/8/2016.)
 
-## 1150. Súmula Vinculante nº 35 (STF)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula vinculante aprovada pelo Plenário em 16/10/2014. Publicado em 24/10/2014.
-- Crime / Tema: Suspensão condicional do processo
-- Resumo: Homologação da transação penal não faz coisa julgada; descumprida, o MP pode retomar a persecução.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sv-35.pdf
+## 1144. Súmula Vinculante nº 56 (STF)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula vinculante aprovada pelo Plenário em 29/06/2016. Publicado em 08/08/2016.
+- Crime / Tema: Execução penal
+- Resumo: Falta de vaga no regime adequado não autoriza manter o condenado em regime mais gravoso (parâmetros do RE 641.320/RS).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sv-56.pdf
 - Ementa oficial:
-  > A homologação da transação penal prevista no artigo 76 da Lei 9.099/1995 não faz coisa julgada material e, descumpridas suas cláusulas, retoma-se a situação anterior, possibilitando-se ao Ministério Público a continuidade da persecução penal mediante oferecimento de denúncia ou requisição de inquérito policial.
-  > (STF, Súmula Vinculante n. 35, Tribunal Pleno, aprovada em 16/10/2014, DJe de 24/10/2014.)
+  > A falta de estabelecimento penal adequado não autoriza a manutenção do condenado em regime prisional mais gravoso, devendo-se observar, nessa hipótese, os parâmetros fixados no RE 641.320/RS.
+  > (STF, Súmula Vinculante n. 56, Tribunal Pleno, aprovada em 29/6/2016, DJe de 8/8/2016.)
+
+## 1145. Súmula nº 574 (STJ)
+- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
+- Súmula aprovada pela Terceira Seção em 22/06/2016. Publicado em 27/06/2016.
+- Crime / Tema: Violação de direito autoral
+- Resumo: Na violação de direito autoral, basta perícia por amostragem dos aspectos externos do produto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-574.pdf
+- Ementa oficial:
+  > Para a configuração do delito de violação de direito autoral e a comprovação de sua materialidade, é suficiente a perícia realizada por amostragem do produto apreendido, nos aspectos externos do material, e é desnecessária a identificação dos titulares dos direitos autorais violados ou daqueles que os representem.
+  > (Súmula n. 574, Terceira Seção, julgado em 22/6/2016, DJe de 27/6/2016.)
+
+## 1146. Súmula nº 575 (STJ)
+- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
+- Súmula aprovada pela Terceira Seção em 22/06/2016. Publicado em 27/06/2016.
+- Crime / Tema: Crimes de trânsito
+- Resumo: Entregar a direção a pessoa não habilitada é crime (art. 310 do CTB), sem exigir perigo concreto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-575.pdf
+- Ementa oficial:
+  > Constitui crime a conduta de permitir, confiar ou entregar a direção de veículo automotor a pessoa que não seja habilitada, ou que se encontre em qualquer das situações previstas no art. 310 do CTB, independentemente da ocorrência de lesão ou de perigo de dano concreto na condução do veículo.
+  > (Súmula n. 575, Terceira Seção, julgado em 22/6/2016, DJe de 27/6/2016.)
+
+## 1147. RE nº 603.616 / RO (STF)
+- Decisão colegiada (repercussão geral). Relator: Min. Gilmar Mendes. Plenário. Publicado em 10/05/2016.
+- **Resultado desfavorável à defesa:** Recurso desprovido (vale pela tese)
+- Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio · Precedente vinculante (tema repetitivo ou repercussão geral)
+- Resumo: Tema 280/STF — A entrada forçada em domicílio sem mandado judicial só é lícita, mesmo à noite, quando amparada em fundadas razões, justificadas a posteriori, de que há flagrante delito dentro da casa, sob pena de responsabilidade do agente e de nulidade dos atos praticados. A flagrância constatada só depois do ingresso não o justifica. No caso, havia fundadas razões.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-603616.pdf
+- Ementa oficial:
+  > Recurso extraordinário representativo da controvérsia. Repercussão geral.
+  > 2. Inviolabilidade de domicílio – art. 5º, XI, da CF. Busca e apreensão domiciliar sem mandado judicial em caso de crime permanente. Possibilidade. A Constituição dispensa o mandado judicial para ingresso forçado em residência em caso de flagrante delito. No crime permanente, a situação de flagrância se protrai no tempo.
+  > 3. Período noturno. A cláusula que limita o ingresso ao período do dia é aplicável apenas aos casos em que a busca é determinada por ordem judicial. Nos demais casos – flagrante delito, desastre ou para prestar socorro – a Constituição não faz exigência quanto ao período do dia.
+  > 4. Controle judicial a posteriori. Necessidade de preservação da inviolabilidade domiciliar. Interpretação da Constituição. Proteção contra ingerências arbitrárias no domicílio. Muito embora o flagrante delito legitime o ingresso forçado em casa sem determinação judicial, a medida deve ser controlada judicialmente. A inexistência de controle judicial, ainda que posterior à execução da medida, esvaziaria o núcleo fundamental da garantia contra a inviolabilidade da casa (art. 5, XI, da CF) e deixaria de proteger contra ingerências arbitrárias no domicílio (Pacto de São José da Costa Rica, artigo 11, 2, e Pacto Internacional sobre Direitos Civis e Políticos, artigo 17, 1). O controle judicial a posteriori decorre tanto da interpretação da Constituição, quanto da aplicação da proteção consagrada em tratados internacionais sobre direitos humanos incorporados ao ordenamento jurídico. Normas internacionais de caráter judicial que se incorporam à cláusula do devido processo legal.
+  > 5. Justa causa. A entrada forçada em domicílio, sem uma justificativa prévia conforme o direito, é arbitrária. Não será a constatação de situação de flagrância, posterior ao ingresso, que justificará a medida. Os agentes estatais devem demonstrar que havia elementos mínimos a caracterizar fundadas razões (justa causa) para a medida.
+  > 6. Fixada a interpretação de que a entrada forçada em domicílio sem mandado judicial só é lícita, mesmo em período noturno, quando amparada em fundadas razões, devidamente justificadas a posteriori, que indiquem que dentro da casa ocorre situação de flagrante delito, sob pena de responsabilidade disciplinar, civil e penal do agente ou da autoridade e de nulidade dos atos praticados.
+  > 7. Caso concreto. Existência de fundadas razões para suspeitar de flagrante de tráfico de drogas. Negativa de provimento ao recurso.
+  > (STF, RE n. 603.616/RO, relator Ministro Gilmar Mendes, Tribunal Pleno, julgado em 5/11/2015, DJe de 10/5/2016.)
+
+## 1148. HC nº 341790 / PR (STJ)
+- Decisão colegiada. Relator: Min. Felix Fischer. Quinta Turma. Publicado em 04/05/2016.
+- **Resultado desfavorável à defesa:** HC não conhecido (vale pela tese)
+- Crime / Tema: Organização criminosa · Lavagem de dinheiro · Corrupção ativa · Colaboração premiada · Cabimento do HC · Acesso da defesa às provas
+- Resumo: Colaboração premiada é meio de obtenção de prova e não basta, sozinha, para condenar (art. 4º, § 16, da Lei 12.850/13). Negar à defesa a fase preliminar do acordo e os dados pessoais do colaborador (art. 5º) não gera nulidade sem prejuízo demonstrado (art. 563 do CPP). HC não conhecido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-341790.pdf
+- Ementa oficial:
+  > PROCESSUAL PENAL. HABEAS CORPUS SUBSTITUTIVO DE RECURSO PRÓPRIO. OPERAÇÃO "LAVA-JATO". NULIDADE. NEGATIVA DE ACESSO À INTEGRALIDADE DOS ELEMENTOS DE PROVAS COLHIDOS NA OPERAÇÃO. CERCEAMENTO DE DEFESA. INOCORRÊNCIA. PREJUÍZO NÃO DEMONSTRADO. HABEAS CORPUS NÃO CONHECIDO.
+  > I - A Primeira Turma do col. Pretório Excelso firmou orientação no sentido de não admitir a impetração de habeas corpus substitutivo ante a previsão legal de cabimento de recurso ordinário (v.g.: HC n. 109.956/PR, Rel. Min. Marco Aurélio, DJe de 11/9/2012; RHC n. 121.399/SP, Rel. Min. Dias Toffoli, DJe de 1º/8/2014 e RHC n. 117.268/SP, Rel. Min. Rosa Weber, DJe de 13/5/2014). As Turmas que integram a Terceira Seção desta Corte alinharam-se a esta dicção, e, desse modo, também passaram a repudiar a utilização desmedida do writ substitutivo em detrimento do recurso adequado (v.g.: HC n. 284.176/RJ, Quinta Turma, Rel. Min. Laurita Vaz, DJe de 2/9/2014; HC n. 297.931/MG, Quinta Turma, Rel. Min. Marco Aurélio Bellizze, DJe de 28/8/2014; HC n. 293.528/SP, Sexta Turma, Rel. Min. Nefi Cordeiro, DJe de 4/9/2014 e HC n. 253.802/MG, Sexta Turma, Rel. Min. Maria Thereza de Assis Moura, DJe de 4/6/2014).
+  > II - Portanto, não se admite mais, perfilhando esse entendimento, a utilização de habeas corpus substitutivo quando cabível o recurso próprio, situação que implica o não conhecimento da impetração. Contudo, no caso de se verificar configurada flagrante ilegalidade apta a gerar constrangimento ilegal, recomenda a jurisprudência a concessão da ordem de ofício.
+  > III - As teses referentes à nulidade do processo em razão da oitiva de um colaborador como testemunha durante a instrução, bem como acerca da ausência de manifestação do juiz de primeiro grau sobre a expedição de ofício ao Departamento de Recuperação de Ativos e Cooperação Jurídica Internacional (DRCI) dirigido às autoridades suíças não foram analisadas pelo Tribunal a quo, razão pela qual esta Corte fica impedida de manifestar-se sobre os pedidos, sob pena de supressão de instância.
+  > IV - De acordo com o artigo 5º da Lei nº 12.850/13, no bojo da colaboração premiada, é direito do colaborador ter a sua qualificação e dados pessoais preservados. No presente caso, a decisão do magistrado de vedar o acesso às informações referentes ao local de residência e às autorizações para deslocamentos do colaborador está assente com a legislação de regência, bem como não tem o condão de inviabilizar o direito defesa do ora paciente.
+  > V - É cediço que a colaboração premiada tem natureza jurídica de meio de obtenção de prova. Dessa forma, um acordo de colaboração não enseja, por si só, uma sentença condenatória, aquele precisa estar amparado por um conjunto probatório, conforme o art. 4º, § 16, da Lei nº 12.850/13. In casu, a eventual falta de acesso à fase preliminar de um acordo não tem o condão de anular o processo por cerceamento de defesa.
+  > VI - Consoante o princípio pas de nullité sans grief, evidenciado no art. 563 do CPP ("nenhum ato será declarado nulo, se da nulidade não resultar prejuízo para a acusação ou para a defesa"), não há que se falar em declaração de nulidade de ato processual se dele não resultou qualquer prejuízo concreto para a defesa do paciente. Habeas corpus não conhecido.
+  > (HC n. 341.790/PR, relator Ministro Felix Fischer, Quinta Turma, julgado em 26/4/2016, DJe de 4/5/2016.)
+
+## 1149. Súmula nº 562 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 24/02/2016. Publicado em 29/02/2016.
+- Crime / Tema: Execução penal
+- Resumo: Trabalho extramuros também dá remição no regime fechado ou semiaberto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-562.pdf
+- Ementa oficial:
+  > É possível a remição de parte do tempo de execução da pena quando o condenado, em regime fechado ou semiaberto, desempenha atividade laborativa, ainda que extramuros.
+  > (Súmula n. 562, Terceira Seção, julgado em 24/2/2016, DJe de 29/2/2016.)
+
+## 1150. Súmula nº 567 (STJ)
+- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
+- Súmula aprovada pela Terceira Seção em 24/02/2016. Publicado em 29/02/2016.
+- Crime / Tema: Furto
+- Resumo: Vigilância eletrônica ou segurança na loja, por si só, não torna o furto crime impossível.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-567.pdf
+- Ementa oficial:
+  > Sistema de vigilância realizado por monitoramento eletrônico ou por existência de segurança no interior de estabelecimento comercial, por si só, não torna impossível a configuração do crime de furto.
+  > (Súmula n. 567, Terceira Seção, julgado em 24/2/2016, DJe de 29/2/2016.)

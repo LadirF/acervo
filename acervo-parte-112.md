@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 112 de 122 (decisões 1111 a 1120)
+# Acervo de Jurisprudência — Cury Advogados — parte 112 de 124 (decisões 1111 a 1120)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1102 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1117 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,116 +8,126 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 1111. Súmula nº 606 (STJ)
+## 1111. Súmula nº 645 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 11/04/2018. Publicado em 17/04/2018.
-- Crime / Tema: Princípio da insignificância
-- Resumo: Não se aplica a insignificância à transmissão clandestina de internet via radiofrequência (art. 183 da Lei 9.472/1997).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-606.pdf
+- Súmula aprovada pela Terceira Seção em 10/02/2021. Publicado em 17/02/2021.
+- Crime / Tema: Crimes contra a Administração Pública
+- Resumo: Fraude à licitação é crime formal: dispensa prova de prejuízo ou de vantagem.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-645.pdf
 - Ementa oficial:
-  > Não se aplica o princípio da insignificância a casos de transmissão clandestina de sinal de internet via radiofrequência, que caracteriza o fato típico previsto no art. 183 da Lei n. 9.472/1997.
-  > (Súmula n. 606, Terceira Seção, julgado em 11/4/2018, DJe de 17/4/2018.)
+  > O crime de fraude à licitação é formal, e sua consumação prescinde da comprovação do prejuízo ou da obtenção de vantagem.
+  > (Súmula n. 645, Terceira Seção, julgado em 10/2/2021, DJe de 17/2/2021.)
 
-## 1112. Súmula nº 607 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 11/04/2018. Publicado em 17/04/2018.
-- Crime / Tema: Tráfico de drogas · Dosimetria
-- Resumo: Majorante do tráfico transnacional se configura com a prova da destinação internacional, sem transpor a fronteira.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-607.pdf
+## 1112. HC nº 611918 / SP (STJ)
+- Decisão colegiada. Relator: Min. Nefi Cordeiro. Sexta Turma. Publicado em 11/12/2020.
+- Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
+- Resumo: Denúncia anônima sem investigação prévia não legitima o ingresso. Ser abordado com droga em local conhecido como ponto de tráfico também não autoriza entrar na casa, porque não indica crime permanente lá dentro. Provas ilícitas e réu absolvido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-611918.pdf
 - Ementa oficial:
-  > A majorante do tráfico transnacional de drogas (art. 40, I, da Lei n. 11.343/2006) configura-se com a prova da destinação internacional das drogas, ainda que não consumada a transposição de fronteiras.
-  > (Súmula n. 607, Terceira Seção, julgado em 11/4/2018, DJe de 17/4/2018.)
+  > HABEAS CORPUS. TRÁFICO DE DROGAS. ILEGALIDADE. ILICITUDE DAS PROVAS. INVASÃO DE DOMICÍLIO. ATUAÇÃO COM BASE EM DENÚNCIA ANÔNIMA. IMPOSSIBILIDADE. AUSÊNCIA DE INVESTIGAÇÕES PRÉVIAS E DE FUNDADAS RAZÕES. ILEGALIDADE. OCORRÊNCIA. ORDEM CONCEDIDA.
+  > 1. Esta Corte Superior entende serem exigíveis fundamentos razoáveis da existência de crime permanente para justificarem o ingresso desautorizado na residência do agente. Desse modo, a mera denúncia anônima, desacompanhada de outros elementos preliminares indicativos de crime, não legitima o ingresso de policiais no domicílio, sem autorização judicial.
+  > 2. A abordagem em face do réu, em local conhecido como ponto de tráfico, sendo encontrado com ele drogas, não autoriza o ingresso na residência, por não demonstrar os fundamentos razoáveis da existência de crime permanente dentro do domicílio.
+  > 3. Habeas corpus concedido para reconhecer a ilicitude da apreensão da droga, pela violação de domicílio, e, consequentemente, absolver o paciente RAFAEL AUGUSTO NUNES.
+  > (HC n. 611.918/SP, relator Ministro Nefi Cordeiro, Sexta Turma, julgado em 7/12/2020, DJe de 11/12/2020.)
 
-## 1113. Inq nº 3.994 / DF (STF)
-- Decisão colegiada. Relator: Min. Edson Fachin; redator do acórdão: Min. Dias Toffoli. Segunda Turma. Publicado em 06/04/2018.
-- Crime / Tema: Corrupção passiva · Lavagem de dinheiro · Colaboração premiada · Justa causa
-- Resumo: Palavra do colaborador sem corroboração não basta nem para receber a denúncia (art. 4º, § 16, da Lei 12.850/13); anotação feita pelo próprio colaborador não serve de corroboração. Denúncia rejeitada por falta de justa causa (art. 395, III, do CPP).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-inq-3994.pdf
+## 1113. ApCrim nº 1.0702.16.075074-2/001 (TJMG)
+- Decisão colegiada. Relator: Des. Rubens Gabriel Soares. 6ª Câmara Criminal. Publicado em 30/11/2020.
+- Crime / Tema: Crimes contra a administração da justiça · Colaboração premiada
+- Resumo: Não se condena só com base em delação (art. 4º, § 16, III, da Lei 12.850/13); a corroboração exige elementos específicos sobre a conduta de cada réu, não genéricos. Réu absolvido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-apcrim-1-0702-16-075074.pdf
 - Ementa oficial:
-  > Inquérito. Corrupção passiva e lavagem de dinheiro (art. 317, § 1º, e art. 1º, § 4º, da Lei nº 9.613/98, c/c os arts. 29 e 69 do CP). Denúncia. Parlamentares federais. Suposto envolvimento em esquema de corrupção de agentes públicos relacionado à Diretoria de Abastecimento da Petrobras. Vantagens indevidas. Supostos recebimentos na forma de doações eleitorais oficiais, por intermédio de empresas de fachada e também em espécie. Imputações calcadas em depoimentos de réus colaboradores. Ausência de provas minimamente consistentes de corroboração. Fumus commissi delicti não demonstrado. Inexistência de justa causa para a ação penal. Denúncia rejeitada (art. 395, III, CPP) com relação aos parlamentares federais, com determinação de baixa dos autos ao primeiro grau quanto ao não detentor de prerrogativa de foro.
-  > 1. A justa causa para a ação penal consiste na exigência de suporte probatório mínimo a indicar a legitimidade da imputação e se traduz na existência, no inquérito policial ou nas peças de informação que instruem a denúncia, de elementos sérios e idôneos que demonstrem a materialidade do crime e de indícios razoáveis de autoria (Inq nº 3.719/DF, Segunda Turma, de minha relatoria, DJe de 29/10/14).
-  > 2. Na espécie, encontra-se ausente esse substrato probatório mínimo que autoriza a deflagração da ação penal.
-  > 3. Se os depoimentos do réu colaborador, sem outras provas minimamente consistentes de corroboração, não podem conduzir à condenação, também não podem autorizar a instauração da ação penal, por padecerem da presunção relativa de falta de fidedignidade.
-  > 4. A colaboração premiada, como meio de obtenção de prova, tem aptidão para autorizar a deflagração da investigação preliminar, visando adquirir coisas materiais, traços ou declarações dotadas de força probatória. Essa, em verdade, constitui sua verdadeira vocação probatória.
-  > 5. Todavia, os depoimentos do colaborador premiado, sem outras provas idôneas de corroboração, não se revestem de densidade suficiente para lastrear um juízo positivo de admissibilidade da acusação, o qual exige a presença do fumus commissi delicti.
-  > 6. O fumus commissi delicti, que se funda em um juízo de probabilidade de condenação, traduz-se, em nosso ordenamento, na prova da existência do crime e na presença de indícios suficientes de autoria.
-  > 7. Se “nenhuma sentença condenatória será proferida com fundamento apenas nas declarações de agente colaborador” (art. 4º, § 16, da Lei nº 12.850/13), é lícito concluir que essas declarações, por si sós, não autorizam a formulação de um juízo de probabilidade de condenação e, por via de consequência, não permitem um juízo positivo de admissibilidade da acusação.
-  > 8. Como não há prova do conhecimento da suposta origem ilícita dos valores, não subsiste a imputação de corrupção passiva e fenece, por arrastamento, a de lavagem de capitais.
-  > 9. Não obstante, em sua contabilidade paralela, os colaboradores premiados tenham feito anotações pessoais que supostamente traduziriam pagamentos indevidos aos parlamentares federais, uma anotação unilateralmente feita em manuscrito particular não tem o condão de corroborar, por si só, o depoimento do colaborador, ainda que para fins de recebimento da denúncia.
-  > 10. Se o depoimento do colaborador necessita ser corroborado por fontes diversas de prova, evidente que uma anotação particular dele próprio emanada não pode servir, por si só, de instrumento de validação.
-  > 11. Denúncia rejeitada quanto aos parlamentares federais, nos termos do art. 395, III, do Código de Processo Penal, com determinação de baixa dos autos ao primeiro grau para as providências que se reputarem pertinentes em relação ao denunciado sem prerrogativa de foro.
-  > (STF, Inq n. 3.994/DF, relator Ministro Edson Fachin, redator do acórdão Ministro Dias Toffoli, Segunda Turma, julgado em 18/12/2017, DJe de 6/4/2018.)
+  > APELAÇÕES CRIMINAIS - COAÇÃO NO CURSO DO PROCESSO E OBSTRUÇÃO DE JUSTIÇA - ABSOLVIÇÃO EM FACE DE AMBOS OS DELITOS - NECESSIDADE - AUTORIA NÃO DEMONSTRADA - PRINCÍPIO DO "IN DUBIO PRO REO" - CONDENAÇÃO FUNDADA APENAS EM COLABORAÇÕES PREMIADAS - DESCABIMENTO - AUSÊNCIA DE ELEMENTOS DE CORROBORAÇÃO ESPECÍFICOS - INTELIGÊNCIA DO ART. 4º, § 16, INC. III, DA LEI Nº 12.850/2013 - RECURSO MINISTERIAL - RECRUDESCIMENTO DA PENA E DO REGIME PRISIONAL - INVIABILIDADE - MATÉRIAS PREJUDICADAS - ABSOLVIÇÃO DO ACUSADO. APELAÇÃO DEFENSIVA PROVIDA E RECURSO MINISTERIAL DESPROVIDO.
+  > 01. Ausentes provas seguras de que o acusado, dolosamente, praticou ou concorreu finalisticamente para a prática dos elementos típicos dos arts. 344 do Código Penal e 2º, § 1º, da Lei nº 12.850/2013, necessária se afigura sua absolvição, mormente em face do princípio do "in dubio pro reo".
+  > 02. Nos termos do art. 4º, § 16, inc. III, da Lei nº 12.850/2013, mostra-se inadmissível a prolação de sentença condenatória fundada apenas nas declarações de colaboradores premiados.
+  > 03. Colaborações premiadas não consubstanciam provas, senão meros meios de obtenção de prova, devendo ser especificamente corroboradas por outros elementos que evidenciem, extreme de dúvidas, os fatos descritos na denúncia.
+  > 04. Não se prestam à corroboração de delações premiadas elementos genéricos, dissociados dos relatos contidos na denúncia ou incapazes de comprovar a específica realização dolosa das condutas imputadas a cada um dos acusados.
+  > 05. Tendo a apelação defensiva sido provida para absolver o acusado em face de todas as imputações delitivas, resta prejudicado o recurso ministerial exclusivamente dirigido ao recrudescimento das reprimendas e do regime prisional.
+  > (TJMG, Apelação Criminal n. 1.0702.16.075074-2/001, relator Desembargador Rubens Gabriel Soares, 6ª Câmara Criminal, julgado em 24/11/2020, publicado em 30/11/2020.)
 
-## 1114. Súmula nº 605 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 14/03/2018. Publicado em 19/03/2018.
-- Crime / Tema: Ato infracional (ECA)
-- Resumo: Maioridade superveniente não impede a apuração do ato infracional nem a medida socioeducativa em curso (até 21 anos).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-605.pdf
-- Ementa oficial:
-  > A superveniência da maioridade penal não interfere na apuração de ato infracional nem na aplicabilidade de medida socioeducativa em curso, inclusive na liberdade assistida, enquanto não atingida a idade de 21 anos.
-  > (Súmula n. 605, Terceira Seção, julgado em 14/3/2018, DJe de 19/3/2018.)
-
-## 1115. Súmula nº 604 (STJ)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 28/02/2018. Publicado em 05/03/2018.
-- Crime / Tema: Mandado de segurança criminal
-- Resumo: Mandado de segurança não serve para dar efeito suspensivo a recurso criminal do MP.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-604.pdf
-- Ementa oficial:
-  > O mandado de segurança não se presta para atribuir efeito suspensivo a recurso criminal interposto pelo Ministério Público.
-  > (Súmula n. 604, Terceira Seção, julgado em 28/2/2018, DJe de 5/3/2018.)
-
-## 1116. REsp nº 1674198 / MG (STJ)
-- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 12/12/2017.
+## 1114. RESE nº 1.0024.12.210216-3/001 (TJMG)
+- Decisão colegiada. Relator: Des. Nelson Missias de Morais. 2ª Câmara Criminal. Publicado em 28/08/2020.
 - Crime / Tema: Homicídio qualificado · Pronúncia · Testemunho indireto · Tribunal do Júri
-- Resumo: É inadmissível pronúncia fundada exclusivamente em boatos e testemunho indireto (por ouvir dizer). Recorrentes despronunciados, sem prejuízo de nova denúncia diante de provas novas.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-1674198.pdf
+- Resumo: Pronúncia sustentada só em boatos e testemunho indireto não se mantém: 1º recorrente impronunciado. Para os outros dois, pronúncia mantida com indícios do inquérito, sem ofensa ao art. 155 do CPP, decotado o motivo fútil.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rese-1-0024-12-210216.pdf
 - Ementa oficial:
-  > RECURSO ESPECIAL. HOMICÍDIO QUALIFICADO. PRONÚNCIA FUNDAMENTADA EXCLUSIVAMENTE EM BOATOS E TESTEMUNHA DE OUVIR DIZER. RECURSO ESPECIAL PARCIALMENTE CONHECIDO E, NESSA EXTENSÃO, PROVIDO.
-  > 1. A decisão de pronúncia é um mero juízo de admissibilidade da acusação, sem exigência, neste momento processual, de prova incontroversa da autoria do delito – bastam indícios suficientes de que o réu seja seu autor e a certeza quanto à materialidade do crime.
-  > 2. Muito embora a análise aprofundada dos elementos probatórios seja feita somente pelo Tribunal Popular, não se pode admitir, em um Estado Democrático de Direito, a pronúncia baseada, exclusivamente, em testemunho indireto (por ouvir dizer) como prova idônea, de per si, para submeter alguém a julgamento pelo Tribunal Popular.
-  > 3. A norma segundo a qual a testemunha deve depor pelo que sabe per proprium sensum et non per sensum alterius impede, em alguns sistemas – como o norte-americano –, o depoimento da testemunha indireta, por ouvir dizer (hearsay rule). No Brasil, ainda que não haja impedimento legal a esse tipo de depoimento, “não se pode tolerar que alguém vá a juízo repetir a vox publica. Testemunha que depusesse para dizer o que lhe constou, o que ouviu, sem apontar seus informantes, não deveria ser levada em conta” (Helio Tornaghi).
-  > 4. A primeira etapa do procedimento bifásico do Tribunal do Júri tem o objetivo de avaliar a suficiência ou não de razões (justa causa) para levar o acusado ao seu juízo natural. O juízo da acusação (iudicium accusationis) funciona como um filtro pelo qual somente passam as acusações fundadas, viáveis, plausíveis, idôneas a serem objeto de decisão pelo juízo da causa (iudicium causae). A instrução preliminar realizada na primeira fase do procedimento do Júri, leciona Mendes de Almeida, é indispensável para evitar imputações temerárias e levianas. Ao proteger o inocente, "dá à defesa a faculdade de dissipar as suspeitas, de combater os indícios, de explicar os atos e de destruir a prevenção no nascedouro; propicia-lhe meios de desvendar prontamente a mentira e de evitar a escandalosa publicidade do julgamento".
-  > 5. Recurso especial parcialmente conhecido e, nessa extensão, provido, para reformar o acórdão recorrido de modo a despronunciar os recorrentes nos autos do Processo n. 0702.08.432189-3, em trâmite no Juízo de Direito da Vara de Crimes contra a Pessoa da Comarca de Uberlândia, sem prejuízo do oferecimento de nova denúncia em eventual superveniência de provas.
-  > (REsp n. 1.674.198/MG, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 5/12/2017, DJe de 12/12/2017.)
+  > RECURSOS EM SENTIDO ESTRITO. HOMICÍDIO QUALIFICADO. AUSÊNCIA DE INDÍCIOS MÍNIMOS ACERCA DA AUTORIA CRIMINOSA IMPUTADA AO PRIMEIRO RECORRENTE. PRONÚNCIA SUSTENTADA EXCLUSIVAMENTE EM BOATOS E TESTEMUNHAS DE OUVIR DIZER. MERAS ILAÇÕES. IMPRONÚNCIA. SEGUNDO RECURSO. MATERIALIDADE COMPROVADA. ELEMENTOS INDICIÁRIOS COLHIDOS EM FASE DE INQUÉRITO SUFICIENTES À MANUTENÇÃO DA DECISÃO. MERA ADMISSIBILIDADE DA ACUSAÇÃO QUE NÃO ENCERRA JUÍZO DE CONDENAÇÃO. QUALIFICADORA DO MOTIVO FÚTIL. INCOMPROVAÇÃO DO MÓVEL DA AÇÃO. DECOTE. RECURSO QUE DIFICULTOU A DEFESA DO OFENDIDO. DINÂMICA DO EVENTO A SUGERIR SUA OCORRÊNCIA. PRIMEIRO RECURSO PROVIDO E SEGUNDO RECURSO PROVIDO EM PARTE.
+  > - Nos procedimentos do Tribunal do Júri, conquanto se reserve aos jurados a apreciação dos elementos probatórios, é inadmissível manter-se uma decisão de pronúncia sustentada, exclusivamente, em testemunho indireto, ou seja, aquele "por ouvir dizer".
+  > - Simples probabilidades ou conjecturas não se mostram suficientes para uma decisão de pronúncia, sendo exigidos que os indícios estejam lastreados em um mínimo e idôneo suporte probatório.
+  > - Se os elementos produzidos em sede de inquérito e as declarações derivadas dos depoimentos das vítimas e testemunhas sob o crivo do contraditório não se mostram minimamente razoáveis, uma vez que vagos e imprecisos, impõe-se o decreto de impronúncia.
+  > - Presentes elementos indiciários relativamente aos outros acusados, decorrentes de depoimentos de testemunhas, secundados por outros documentos constantes dos autos, tudo a sugerir a autoria da execução, cabível a manutenção da submissão a julgamento popular sem que tal proceder possa ser interpretado como ofensa ao art. 155 do CPP.
+  > - Na primeira fase dos processos de competência do Tribunal do Júri o decote de qualquer qualificadora apenas é possível quando manifestamente improcedente, descabida ou sem qualquer apoio nos elementos indiciários contidos nos autos. Assim, ausente prova quanto ao móvel da ação, de rigor o decote da qualificadora do motivo fútil.
+  > - Havendo indícios que sugerem a ação perpetrada tenha sido executada mediante recurso que dificultou a defesa da vítima, o julgamento do recorrente pelos juízes naturais da causa quanto a referidas circunstâncias é medida de rigor.
+  > - Primeiro recurso provido e segundo recurso provido em parte.
+  > (TJMG, Recurso em Sentido Estrito n. 1.0024.12.210216-3/001, relator Desembargador Nelson Missias de Morais, 2ª Câmara Criminal, julgado em 20/8/2020, publicado em 28/8/2020.)
 
-## 1117. Súmula nº 600 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 22/11/2017. Publicado em 27/11/2017.
-- Crime / Tema: Violência doméstica
-- Resumo: Violência doméstica da Lei Maria da Penha não exige coabitação entre autor e vítima.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-600.pdf
+## 1115. REsp nº 1871856 / SE (STJ)
+- Decisão colegiada. Relator: Min. Nefi Cordeiro. Sexta Turma. Publicado em 30/06/2020.
+- Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
+- Resumo: No tráfico, a flagrância permanente não basta, por si só, para a busca domiciliar sem mandado. Denúncia anônima sem outros elementos, sem investigação prévia, não é justa causa. Provas nulas, assim como as derivadas; réu absolvido (art. 386, II, do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-1871856.pdf
 - Ementa oficial:
-  > Para a configuração da violência doméstica e familiar prevista no artigo 5º da Lei n. 11.340/2006 (Lei Maria da Penha) não se exige a coabitação entre autor e vítima.
-  > (Súmula n. 600, Terceira Seção, julgado em 22/11/2017, DJe de 27/11/2017.)
+  > RECURSO ESPECIAL. TRÁFICO DE DROGAS. BUSCA DOMICILIAR DESPROVIDA DE MANDADO JUDICIAL. ESTADO DE FLAGRÂNCIA. INEXISTÊNCIA DE INDÍCIOS DA PRÁTICA DELITIVA. DENÚNCIA ANÔNIMA. AUSÊNCIA DE INVESTIGAÇÕES PRÉVIAS E DE FUNDADAS RAZÕES. ILEGALIDADE. NULIDADE DA PROVA OBTIDA E DAQUELAS DELA DERIVADAS. ABSOLVIÇÃO DO AGENTE. RECURSO PROVIDO.
+  > 1. Nos crimes permanentes, tal como o tráfico de drogas, o estado de flagrância protrai-se no tempo, o que, todavia, não é suficiente, por si só, para justificar busca domiciliar desprovida de mandado judicial, exigindo-se a demonstração de indícios mínimos de que, naquele momento, dentro da residência, ocorra situação de flagrante delito.
+  > 2. A denúncia anônima, desacompanhada de outros elementos indicativos da ocorrência de crime, não legitima o ingresso de policiais no domicílio indicado, inexistindo, nessas situações, justa causa para a medida.
+  > 3. A prova obtida com violação à norma constitucional é imprestável a legitimar os atos dela derivados.
+  > 4. Recurso especial provido para reconhecer a ilicitude das provas obtidas por meio de violação de domicílio e dela derivadas, por conseguinte, absolver o recorrente, com fulcro no art. 386, II, do CPP.
+  > (REsp n. 1.871.856/SE, relator Ministro Nefi Cordeiro, Sexta Turma, julgado em 23/6/2020, DJe de 30/6/2020.)
 
-## 1118. Súmula nº 593 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 25/10/2017. Publicado em 06/11/2017.
-- Crime / Tema: Estupro de vulnerável
-- Resumo: Estupro de vulnerável com menor de 14 anos independe de consentimento, experiência sexual ou relacionamento.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-593.pdf
+## 1116. AgRg no HC nº 157.627 / PR (STF)
+- Decisão colegiada. Relator: Min. Edson Fachin; redator do acórdão: Min. Ricardo Lewandowski. Segunda Turma. Publicado em 17/03/2020.
+- Crime / Tema: Corrupção passiva · Lavagem de dinheiro · Colaboração premiada
+- Resumo: Memoriais dos réus colaboradores, com carga acusatória, devem preceder os dos delatados; prazo comum ofende o contraditório e a ampla defesa. Julgamento anulado a partir do fim da instrução. Precedente que originou a tese do HC nº 166.373.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-157627.pdf
 - Ementa oficial:
-  > O crime de estupro de vulnerável se configura com a conjunção carnal ou prática de ato libidinoso com menor de 14 anos, sendo irrelevante eventual consentimento da vítima para a prática do ato, sua experiência sexual anterior ou existência de relacionamento amoroso com o agente.
-  > (Súmula n. 593, Terceira Seção, julgado em 25/10/2017, DJe de 6/11/2017.)
+  > AGRAVO REGIMENTAL EM HABEAS CORPUS. CONHECIMENTO. POSSIBILIDADE. APRESENTAÇÃO DE MEMORIAIS ESCRITOS POR RÉUS COLABORADORES E DELATADOS. PRAZO COMUM. INADMISSIBILIDADE. OFENSA ÀS REGRAS DO CONTRADITÓRIO E DA AMPLA DEFESA. NULIDADE. EXISTÊNCIA DE PREJUÍZO. EXEGESE IMEDIATA DOS DIREITOS FUNDAMENTAIS INDEPENDENTEMENTE DA NORMA INFRACONSTITUCIONAL. INTELIGÊNCIA DOS ARTS. 5º, LIV E LV, DA CONSTITUIÇÃO DA REPÚBLICA DE 1988, E 603, DO CPP. ORDEM CONCEDIDA.
+  > I – Possibilidade de impetração de habeas corpus nos casos em que, configurada flagrante ilegalidade do provimento jurisdicional, descortina-se premente o risco atual ou iminente à liberdade de locomoção, apta, pois, a gerar constrangimento ilegal. Precedentes desta Suprema Corte (HC 87.926/SP, Rel. Min. Cezar Peluso; HC 136.331, Rel. Min. Ricardo Lewandowski).
+  > II - Decisão de primeiro grau de jurisdição que indefere pedido para apresentação de memoriais escritos após o prazo dos réus colaboradores. Prejuízo demonstrado.
+  > III – Memoriais escritos de réus colaboradores, com nítida carga acusatória, deverão preceder aos dos réus delatados, sob pena de nulidade do julgamento. Exegese imediata dos preceitos fundamentais do contraditório e da ampla defesa (art. 5º, LV, da CF/88) que prescindem da previsão expressa de regras infraconstitucionais.
+  > IV – Agravo regimental provido, para conhecer e conceder a ordem.
+  > (STF, AgRg no HC n. 157.627/PR, relator Ministro Edson Fachin, redator do acórdão Ministro Ricardo Lewandowski, Segunda Turma, julgado em 27/8/2019, DJe de 17/3/2020.)
 
-## 1119. Súmula nº 587 (STJ)
+## 1117. Súmula nº 639 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 13/09/2017. Publicado em 18/09/2017.
-- Crime / Tema: Tráfico de drogas · Dosimetria
-- Resumo: Majorante do tráfico interestadual dispensa a efetiva transposição da divisa; basta a destinação comprovada.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-587.pdf
+- Súmula aprovada pela Terceira Seção em 27/11/2019. Publicado em 02/12/2019.
+- Crime / Tema: Execução penal
+- Resumo: Transferência ou permanência em presídio federal sem ouvir antes a defesa não fere o contraditório.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-639.pdf
 - Ementa oficial:
-  > Para a incidência da majorante prevista no art. 40, V, da Lei n. 11.343/2006, é desnecessária a efetiva transposição de fronteiras entre estados da Federação, sendo suficiente a demonstração inequívoca da intenção de realizar o tráfico interestadual.
-  > (Súmula n. 587, Terceira Seção, julgado em 13/9/2017, DJe de 18/9/2017.)
+  > Não fere o contraditório e o devido processo decisão que, sem ouvida prévia da defesa, determine transferência ou permanência de custodiado em estabelecimento penitenciário federal.
+  > (Súmula n. 639, Terceira Seção, julgado em 27/11/2019, DJe de 2/12/2019.)
 
-## 1120. Súmula nº 588 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 13/09/2017. Publicado em 18/09/2017.
-- Crime / Tema: Violência doméstica · Dosimetria
-- Resumo: Crime com violência ou grave ameaça contra a mulher no ambiente doméstico impede pena restritiva de direitos.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-588.pdf
+## 1118. AgRg no REsp nº 1838513 / RS (STJ)
+- Decisão colegiada. Relator: Min. Antonio Saldanha Palheiro. Sexta Turma. Publicado em 21/11/2019.
+- Crime / Tema: Homicídio qualificado · Pronúncia · Testemunho indireto · Tribunal do Júri
+- Resumo: Pronúncia não pode se basear exclusivamente em boatos e testemunho de ouvir dizer sem indicação da fonte. Agravo do MPF desprovido; despronúncia mantida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-1838513.pdf
 - Ementa oficial:
-  > A prática de crime ou contravenção penal contra a mulher com violência ou grave ameaça no ambiente doméstico impossibilita a substituição da pena privativa de liberdade por restritiva de direitos.
-  > (Súmula n. 588, Terceira Seção, julgado em 13/9/2017, DJe de 18/9/2017.)
+  > AGRAVO REGIMENTAL NO RECURSO ESPECIAL. HOMICÍDIO QUALIFICADO. PRONÚNCIA FUNDAMENTADA EXCLUSIVAMENTE EM BOATOS E EM TESTEMUNHA DE "OUVIR DIZER". AGRAVO DESPROVIDO.
+  > 1. "Muito embora a análise aprofundada dos elementos probatórios seja feita somente pelo Tribunal Popular, não se pode admitir, em um Estado Democrático de Direito, a pronúncia baseada, exclusivamente, em testemunho indireto (por ouvir dizer) como prova idônea, de per si, para submeter alguém a julgamento pelo Tribunal Popular." (REsp n. 1674198/MG, relator Ministro ROGERIO SCHIETTI CRUZ, SEXTA TURMA, julgado em 5/12/2017, DJe 12/12/2017, grifei).
+  > 2. Agravo regimental desprovido.
+  > (AgRg no REsp n. 1.838.513/RS, relator Ministro Antonio Saldanha Palheiro, Sexta Turma, julgado em 19/11/2019, DJe de 21/11/2019.)
+
+## 1119. ApCrim nº 1.0024.17.131538-5/001 (TJMG)
+- Decisão colegiada. Relator: Des. Pedro Vergara. 5ª Câmara Criminal. Publicado em 07/10/2019.
+- **Verificar antes de citar:** Esta decisão consta do acervo somente pela tese: policiais que apenas repetem o relato extrajudicial da vítima, não confirmado em juízo, não provam a grave ameaça do roubo. O acórdão é inconsistente quanto à extinção da punibilidade: o voto fala em cumprimento da pena e o dispositivo, em prescrição. Não a cite por esse ponto e confira o inteiro teor antes de usar.
+- Crime / Tema: Roubo · Furto · Testemunho indireto · Dosimetria
+- Resumo: Policiais que só repetem o relato da vítima na fase policial, não confirmado em juízo, não provam a grave ameaça: roubo desclassificado para furto. Pena reduzida; regime fechado mantido pela reincidência.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-apcrim-1-0024-17-131538.pdf
+- Ementa oficial:
+  > APELAÇÃO CRIMINAL - ROUBO - DESCLASSIFICAÇÃO PARA O DELITO DE FURTO - NECESSIDADE - GRAVE AMEAÇA E VIOLÊNCIA NÃO COMPROVAS EM JUÍZO - TESTEMUNHAS DE OUVIR DIZER - REDUÇÃO DA PENA - VIABILIDADE - REPRIMENDA FIXADA DE FORMA DESPROPORCIONAL - ALTERAÇÃO DO REGIME - INADMISSIBILIDADE - NECESSIDADE DE FIXAÇÃO DO REGIME FECHADO - APELANTE REINCIDENTE - ISENÇÃO DAS CUSTAS - PEDIDO PREJUDICADO - RECURSO PARCIALMENTE PROVIDO.
+  > 1. Necessária é a desclassificação da conduta para as sanções do artigo 155 do Código Penal eis que a grave ameaça ou a violência não foram comprovadas em juízo, havendo apenas testemunhas de ouvir dizer.
+  > 2. Reduz-se a pena corporal e de multa porquanto fixadas de forma desproporcional com as balizas judiciais do artigo 59 do Código Penal.
+  > 3. Mantém-se o regime fechado diante da pena e da reincidência do apelante.
+  > 4. Prejudicado se encontra o pedido de isenção das custas já que deferido pelo magistrado primevo.
+  > 05. Recurso parcialmente provido.
+  > (TJMG, Apelação Criminal n. 1.0024.17.131538-5/001, relator Desembargador Pedro Vergara, 5ª Câmara Criminal, julgado em 1/10/2019, publicado em 7/10/2019.)
+
+## 1120. Súmula nº 636 (STJ)
+- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
+- Súmula aprovada pela Terceira Seção em 26/06/2019. Publicado em 27/06/2019.
+- Crime / Tema: Dosimetria
+- Resumo: A folha de antecedentes basta para provar maus antecedentes e reincidência.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-636.pdf
+- Ementa oficial:
+  > A folha de antecedentes criminais é documento suficiente a comprovar os maus antecedentes e a reincidência.
+  > (Súmula n. 636, Terceira Seção, julgado em 26/6/2019, DJe de 27/6/2019.)

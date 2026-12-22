@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 120 de 122 (decisões 1191 a 1200)
+# Acervo de Jurisprudência — Cury Advogados — parte 120 de 124 (decisões 1191 a 1200)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1102 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1117 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,102 +8,105 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 1191. Súmula nº 171 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 23/10/1996. Publicado em 31/10/1996.
-- Crime / Tema: Dosimetria
-- Resumo: Lei especial com prisão e multa cumulativas: é vedado substituir a prisão por multa.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-171.pdf
-- Ementa oficial:
-  > Cominadas cumulativamente, em lei especial, penas privativa de liberdade e pecuniária, é defeso a substituição da prisão por multa.
-  > (Súmula n. 171, Terceira Seção, julgado em 23/10/1996, DJ de 31/10/1996.)
-
-## 1192. Súmula nº 164 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 14/08/1996. Publicado em 23/08/1996.
-- Crime / Tema: Crimes contra a Administração Pública
-- Resumo: Ex-prefeito continua sujeito a processo pelos crimes do art. 1º do DL 201/1967 após o fim do mandato.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-164.pdf
-- Ementa oficial:
-  > O prefeito municipal, após a extinção do mandato, continua sujeito a processo por crime previsto no art. 1. do Dec. Lei n. 201, de 27/02/67.
-  > (Súmula n. 164, Terceira Seção, julgado em 14/8/1996, DJ de 23/8/1996.)
-
-## 1193. Súmula nº 165 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 14/08/1996. Publicado em 23/08/1996.
-- Crime / Tema: Competência · Crimes contra a administração da justiça
-- Resumo: Falso testemunho em processo trabalhista é da Justiça Federal.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-165.pdf
-- Ementa oficial:
-  > Compete à Justiça Federal processar e julgar crime de falso testemunho cometido no processo trabalhista.
-  > (Súmula n. 165, Terceira Seção, julgado em 14/8/1996, DJ de 23/8/1996.)
-
-## 1194. Súmula nº 151 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 14/02/1996. Publicado em 26/02/1996.
-- Crime / Tema: Contrabando e descaminho · Competência
-- Resumo: Contrabando ou descaminho: competência pela prevenção do juízo federal do lugar da apreensão.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-151.pdf
-- Ementa oficial:
-  > A competência para o processo e julgamento por crime de contrabando ou descaminho define-se pela prevenção do juízo federal do lugar da apreensão dos bens.
-  > (Súmula n. 151, Terceira Seção, julgado em 14/2/1996, DJ de 26/2/1996.)
-
-## 1195. Súmula nº 147 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 07/12/1995. Publicado em 18/12/1995.
-- Crime / Tema: Competência
-- Resumo: Crime contra servidor público federal, ligado ao exercício da função, é da Justiça Federal.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-147.pdf
-- Ementa oficial:
-  > Compete à Justiça Federal processar e julgar os crimes praticados contra funcionário público federal, quando relacionados com o exercício da função.
-  > (Súmula n. 147, Terceira Seção, julgado em 7/12/1995, DJ de 18/12/1995.)
-
-## 1196. Súmula nº 140 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 18/05/1995. Publicado em 24/05/1995.
-- Crime / Tema: Competência
-- Resumo: Crime com indígena como autor ou vítima é da Justiça Comum Estadual.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-140.pdf
-- Ementa oficial:
-  > Compete à Justiça Comum Estadual processar e julgar crime em que o indígena figure como autor ou vítima.
-  > (Súmula n. 140, Terceira Seção, julgado em 18/5/1995, DJ de 24/5/1995.)
-
-## 1197. Súmula nº 122 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 01/12/1994. Publicado em 07/12/1994.
-- Crime / Tema: Competência
-- Resumo: Crimes conexos federal e estadual são julgados juntos pela Justiça Federal (não se aplica o art. 78, II, a, do CPP).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-122.pdf
-- Ementa oficial:
-  > Compete à Justiça Federal o processo e julgamento unificado dos crimes conexos de competência federal e estadual, não se aplicando a regra do art. 78, II, "a", do Código de Processo Penal.
-  > (Súmula n. 122, Terceira Seção, julgado em 1/12/1994, DJ de 7/12/1994.)
-
-## 1198. Súmula nº 107 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 16/06/1994. Publicado em 22/06/1994.
-- Crime / Tema: Estelionato · Competência
-- Resumo: Estelionato com guias previdenciárias falsificadas, sem lesão à autarquia federal, é da Justiça Estadual.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-107.pdf
-- Ementa oficial:
-  > Compete à Justiça Comum Estadual processar e julgar crime de estelionato praticado mediante falsificação das guias de recolhimento das contribuições previdenciárias, quando não ocorrente lesão a autarquia federal.
-  > (Súmula n. 107, Terceira Seção, julgado em 16/6/1994, DJ de 22/6/1994.)
-
-## 1199. Súmula nº 108 (STJ)
+## 1191. Súmula nº 338 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 16/06/1994. Publicado em 22/06/1994.
-- Crime / Tema: Ato infracional (ECA)
-- Resumo: Só o juiz pode aplicar medida socioeducativa ao adolescente infrator.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-108.pdf
+- Súmula aprovada pela Terceira Seção em 09/05/2007. Publicado em 16/05/2007.
+- Crime / Tema: Ato infracional (ECA) · Prescrição
+- Resumo: A prescrição penal se aplica às medidas socioeducativas.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-338.pdf
 - Ementa oficial:
-  > A aplicação de medidas socio-educativas ao adolescente, pela prática de ato infracional, é da competência exclusiva do juiz.
-  > (Súmula n. 108, Terceira Seção, julgado em 16/6/1994, DJ de 22/6/1994.)
+  > A prescrição penal é aplicável nas medidas sócio-educativas.
+  > (Súmula n. 338, Terceira Seção, julgado em 9/5/2007, DJ de 16/5/2007.)
 
-## 1200. Súmula nº 104 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 19/05/1994. Publicado em 26/05/1994.
-- Crime / Tema: Crimes de falso · Competência
-- Resumo: Falsificação e uso de documento falso de escola particular são da Justiça Estadual.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-104.pdf
+## 1192. Inq nº 1.674 / PA (STF)
+- Decisão colegiada. Relator: Min. Ilmar Galvão; redator do acórdão: Min. Sepúlveda Pertence. Plenário. Publicado em 01/08/2003.
+- Crime / Tema: Crimes contra a honra · Imunidade do advogado
+- Resumo: Pelo art. 7º, § 2º, do Estatuto da OAB, a imunidade profissional do advogado cobre injúria e difamação dirigidas ao juiz, desde que pertinentes à causa. Isso superou a jurisprudência do art. 142 do CP; a suspensão cautelar no STF só atingiu o desacato. A imunidade alcança a manifestação à imprensa do Advogado-Geral da União sobre despacho em causa contra a União. Queixa-crime extinta, por maioria.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-inq-1674.pdf
 - Ementa oficial:
-  > Compete à Justiça Estadual o processo e julgamento dos crimes de falsificação e uso de documento falso relativo a estabelecimento particular de ensino.
-  > (Súmula n. 104, Terceira Seção, julgado em 19/5/1994, DJ de 26/5/1994.)
+  > Crime contra a honra: imunidade profissional do advogado: compreensão da ofensa a Juiz, desde que tenha alguma pertinência à causa.
+  > 1. O artigo 7º, §2º, da L. 8.906/94(Estatuto da Advocacia e da OAB) superou a jurisprudência formada sob o art. 142, C. Penal, que excluía do âmbito da imunidade profissional do advogado a injúria ou a difamação do juiz da causa.
+  > 2. Sob a lei nova, a imunidade do advogado se estende à eventual ofensa irrogada ao juiz, desde que pertinente à causa que defende.
+  > 3. O STF só deferiu a suspensão cautelar, no referido art. 7º §2º, EAOAB, da extensão da imunidade à hipótese de desacato: nem um só voto entendeu plausível a argüição de inconstitucionalidade quanto à injúria ou à difamação.
+  > 4. A imunidade profissional cobre, assim, manifestação pela imprensa do Advogado Geral da União, que teria utilizado expressão depreciativa a despacho judicial em causa contra ela movida.
+  > (STF, Inq n. 1.674/PA, relator Ministro Ilmar Galvão, redator do acórdão Ministro Sepúlveda Pertence, Tribunal Pleno, julgado em 6/9/2001, DJ de 1/8/2003.)
+
+## 1193. Súmula nº 273 (STJ)
+- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
+- Súmula aprovada pela Terceira Seção em 11/09/2002. Publicado em 19/09/2002.
+- Crime / Tema: Nulidade processual
+- Resumo: Intimada a defesa da expedição da precatória, não é preciso intimá-la da data da audiência no juízo deprecado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-273.pdf
+- Ementa oficial:
+  > Intimada a defesa da expedição da carta precatória, torna-se desnecessária intimação da data da audiência no juízo deprecado.
+  > (Súmula n. 273, Terceira Seção, julgado em 11/9/2002, DJ de 19/9/2002.)
+
+## 1194. Súmula nº 265 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 22/05/2002. Publicado em 29/05/2002.
+- Crime / Tema: Ato infracional (ECA)
+- Resumo: Regressão de medida socioeducativa exige a oitiva prévia do adolescente.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-265.pdf
+- Ementa oficial:
+  > É necessária a oitiva do menor infrator antes de decretar-se a regressão da medida sócio-educativa.
+  > (Súmula n. 265, Terceira Seção, julgado em 22/5/2002, DJ de 29/5/2002.)
+
+## 1195. Súmula nº 269 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 22/05/2002. Publicado em 29/05/2002.
+- Crime / Tema: Dosimetria
+- Resumo: Reincidente com pena de até 4 anos e circunstâncias judiciais favoráveis pode começar no semiaberto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-269.pdf
+- Ementa oficial:
+  > É admissível a adoção do regime prisional semi-aberto aos reincidentes condenados a pena igual ou inferior a quatro anos se favoráveis as circunstâncias judiciais.
+  > (Súmula n. 269, Terceira Seção, julgado em 22/5/2002, DJ de 29/5/2002.)
+
+## 1196. Súmula nº 243 (STJ)
+- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
+- Súmula aprovada pela Corte Especial em 11/12/2000. Publicado em 05/02/2001.
+- Crime / Tema: Suspensão condicional do processo · Continuidade delitiva
+- Resumo: Sursis processual não cabe em concurso material, formal ou continuidade se a pena mínima, somada ou aumentada, passar de 1 ano.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-243.pdf
+- Ementa oficial:
+  > O benefício da suspensão do processo não é aplicável em relação às infrações penais cometidas em concurso material, concurso formal ou continuidade delitiva, quando a pena mínima cominada, seja pelo somatório, seja pela incidência da majorante, ultrapassar o limite de um (01) ano.
+  > (Súmula n. 243, Corte Especial, julgado em 11/12/2000, DJ de 5/2/2001.)
+
+## 1197. Súmula nº 241 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 23/08/2000. Publicado em 15/09/2000.
+- Crime / Tema: Dosimetria
+- Resumo: A reincidência não pode ser agravante e, ao mesmo tempo, circunstância judicial (bis in idem).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-241.pdf
+- Ementa oficial:
+  > A reincidência penal não pode ser considerada como circunstância agravante e, simultaneamente, como circunstância judicial.
+  > (Súmula n. 241, Terceira Seção, julgado em 23/8/2000, DJ de 15/9/2000.)
+
+## 1198. Súmula nº 234 (STJ)
+- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
+- Súmula aprovada pela Terceira Seção em 13/12/1999. Publicado em 07/02/2000.
+- Crime / Tema: Atuação do Ministério Público
+- Resumo: Membro do MP que participou da investigação não fica impedido nem suspeito para denunciar.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-234.pdf
+- Ementa oficial:
+  > A participação de membro do Ministério Público na fase investigatória criminal não acarreta o seu impedimento ou suspeição para o oferecimento da denúncia.
+  > (Súmula n. 234, Terceira Seção, julgado em 13/12/1999, DJ de 7/2/2000.)
+
+## 1199. Súmula nº 231 (STJ)
+- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
+- Súmula aprovada pela Terceira Seção em 22/09/1999. Publicado em 15/10/1999.
+- Crime / Tema: Dosimetria
+- Resumo: Atenuante não reduz a pena abaixo do mínimo legal.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-231.pdf
+- Ementa oficial:
+  > A incidência da circunstância atenuante não pode conduzir à redução da pena abaixo do mínimo legal.
+  > (Súmula n. 231, Terceira Seção, julgado em 22/9/1999, DJ de 15/10/1999.)
+
+## 1200. Súmula nº 220 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 12/05/1999. Publicado em 19/05/1999.
+- Crime / Tema: Prescrição
+- Resumo: A reincidência não influi no prazo da prescrição da pretensão punitiva.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-220.pdf
+- Ementa oficial:
+  > A reincidência não influi no prazo da prescrição da pretensão punitiva.
+  > (Súmula n. 220, Terceira Seção, julgado em 12/5/1999, DJ de 19/5/1999.)

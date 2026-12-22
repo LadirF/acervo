@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 104 de 122 (decisões 1031 a 1040)
+# Acervo de Jurisprudência — Cury Advogados — parte 104 de 124 (decisões 1031 a 1040)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1102 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1117 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,139 +8,134 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 1031. Rcl nº 80.133 / PR (STF)
-- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 05/06/2025.
-- Crime / Tema: Prova digital · Acesso da defesa às provas
-- Resumo: Súmula Vinculante 14: a defesa tem direito a todo o material extraído dos aparelhos periciados, sem filtragem prévia do perito, do MP ou do juiz; só a defesa decide o que lhe é útil. Acesso integral em 5 dias e audiências suspensas até a análise.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-80133.pdf
-
-## 1032. AREsp nº 2895381 / RJ (STJ)
-- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 28/05/2025.
-- Crime / Tema: Infanticídio · Pronúncia · Testemunho indireto
-- Resumo: A pronúncia por infanticídio não pode se apoiar só em elementos do inquérito nem em testemunho de 'ouvir dizer', sem prova mínima produzida em juízo. Ré despronunciada (art. 123 do CP).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2895381.pdf
+## 1031. Súmula Vinculante nº 63 (STF)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula vinculante aprovada pelo Plenário em 26/09/2025. Publicado em 01/10/2025.
+- Crime / Tema: Tráfico privilegiado · Execução penal
+- Resumo: Tráfico privilegiado não é hediondo; afastam-se os parâmetros mais rigorosos de progressão e livramento.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sv-63.pdf
 - Ementa oficial:
-  > DIREITO PENAL. AGRAVO EM RECURSO ESPECIAL. PRONÚNCIA. INFANTICÍDIO. DESPRONÚNCIA. RECURSO PROVIDO.
-  > I. Caso em exame
-  > 1. Agravo em recurso especial interposto contra decisão que inadmitiu recurso especial manejado contra acórdão do Tribunal de Justiça do Estado do Rio de Janeiro, que manteve a sentença de pronúncia da recorrente pelo crime de infanticídio, nos termos do artigo 123 do Código Penal.
-  > 2. A sentença de pronúncia foi mantida com base, essencialmente, em elementos de prova colhidos durante a fase investigativa.
-  > II. Questão em discussão
-  > 3. A questão em discussão consiste em saber se a pronúncia pode se fundamentar exclusivamente em elementos colhidos durante o inquérito policial.
-  > 4. A questão também envolve a análise da validade de testemunho indireto como prova idônea para fundamentar a pronúncia.
-  > III. Razões de decidir
-  > 5. A pronúncia não pode se fundamentar exclusivamente em elementos colhidos durante o inquérito policial, sem lastro probatório mínimo produzido em juízo, conforme orientação jurisprudencial do STJ.
-  > 6. Testemunho indireto (prova de "ouvir dizer") não é considerado prova suficiente para um juízo positivo na fase da pronúncia, em conformidade com o entendimento do STJ.
-  > 7. O contexto delineado no acórdão impugnado indica a ausência de lastro probatório mínimo em elementos judicializados, impondo-se a despronúncia da recorrente.
-  > IV. Dispositivo e tese
-  > 8. Recurso provido para despronunciar a recorrente do crime contra a vida a ela imputado (art. 123 do Código Penal).
-  > Tese de julgamento: "1. A pronúncia não pode se fundamentar exclusivamente em elementos colhidos durante o inquérito policial, sem lastro probatório mínimo produzido em juízo.
-  > 2. Testemunho indireto não é considerado prova suficiente para um juízo positivo na fase da pronúncia".
-  > (AREsp n. 2.895.381/RJ, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 20/5/2025, DJEN de 28/5/2025.)
+  > O tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006) não configura crime hediondo, afastando-se a aplicação dos parâmetros mais rigorosos de progressão de regime e de livramento condicional.
+  > (STF, Súmula Vinculante n. 63, Tribunal Pleno, aprovada em 26/9/2025, DJe de 1/10/2025.)
 
-## 1033. AgRg no AREsp nº 2243364 / MG (STJ)
-- Decisão colegiada. Relator: Min. Otávio de Almeida Toledo (Des. convocado do TJSP). Sexta Turma. Publicado em 15/04/2025.
-- Crime / Tema: Tráfico de drogas · Tráfico privilegiado
-- Resumo: Oferecer droga de graça a preso é tráfico (art. 33, caput), e não a figura do § 2º. Mas a quantidade ínfima e a falta de intuito de lucro justificam o tráfico privilegiado mesmo com maus antecedentes não específicos. Agravo desprovido; ordem concedida de ofício: 2 anos e 6 meses, regime aberto e penas restritivas de direitos.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2243364.pdf
+## 1032. REsp nº 2231330 / MG (STJ)
+- Decisão monocrática. Relator: Min. Antonio Saldanha Palheiro. Sexta Turma. Publicado em 29/09/2025.
+- Crime / Tema: Infanticídio · Pronúncia
+- Resumo: Desclassificação para infanticídio já na pronúncia mantida: asfixia durante ou logo após o parto, sob forte alteração psicofísica, com a prova convergindo para essa única versão.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2231330.pdf
+
+## 1033. AREsp nº 2605530 / RS (STJ)
+- Decisão monocrática. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 25/09/2025.
+- Crime / Tema: RIF
+- Resumo: A polícia não pode pedir RIF diretamente ao COAF sem autorização judicial: o Tema 990/STF cobre só o envio espontâneo pelo COAF, e a encomenda é pescaria probatória que viola a reserva de jurisdição. AREsp do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2605530.pdf
+
+## 1034. ARE nº 1.042.075 / RJ (STF)
+- Decisão colegiada (repercussão geral). Relator: Min. Dias Toffoli. Plenário. Publicado em 24/09/2025.
+- **Resultado desfavorável à defesa:** Recurso do MP provido (vale pela tese)
+- Crime / Tema: Roubo · Prova digital · Quebra de sigilo · Precedente vinculante (tema repetitivo ou repercussão geral)
+- Resumo: Tema 977/STF — A apreensão do celular não depende de ordem judicial, mas o acesso aos dados do aparelho apreendido em flagrante exige consentimento expresso e livre do titular ou prévia decisão judicial fundamentada (arts. 7º, III, e 10, § 2º, do Marco Civil da Internet). No encontro fortuito, o acesso só para identificar o autor ou o dono dispensa a ordem, com justificação posterior. A polícia pode preservar os dados (backup) antes da autorização, sem explorar o conteúdo (EDcl). Efeitos prospectivos. No caso, celular achado no local do roubo; recurso do MP provido e condenação restabelecida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1042075.pdf
+- Embargos de declaração: https://ladirf.github.io/acervo/pdfs/ed-are-1042075.pdf
 - Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL. TRÁFICO DE DROGAS. AUSÊNCIA DE IMPUGNAÇÃO DA DECISÃO DE INADMISSIBILIDADE. AGRAVO NÃO PROVIDO. TRÁFICO PRIVILEGIADO. ORDEM DE HABEAS CORPUS CONCEDIDA DE OFÍCIO.
-  > I. Caso em exame
-  > 1. Agravo regimental interposto contra decisão monocrática que não conheceu do agravo em recurso especial em virtude do óbice da Súmula n. 182/STJ. A parte agravante alega ter impugnado a Súmula n. 83/STJ.
-  > II. Questão em discussão
-  > 2. A discussão consiste em saber se a conduta de oferecer droga gratuitamente a pessoa reclusa em estabelecimento prisional pode ser desclassificada para o tipo penal do art. 33, § 2º, da Lei n. 11.343/2006 ou se deve ser enquadrada no caput do mesmo artigo.
-  > 3. Outro ponto diz respeito à possibilidade de concessão de habeas corpus de ofício para reconhecer a minorante do tráfico privilegiado, considerando a quantidade ínfima de droga e os maus antecedentes do acusado.
-  > III. Razões de decidir
-  > 4. A conduta de oferecer droga gratuitamente amolda-se ao caput do art. 33 da Lei n. 11.343/2006, não se enquadrando nos núcleos verbais do § 2º, que exigem induzir, instigar ou auxiliar ao uso indevido de droga.
-  > 5. A ínfima quantidade de droga apreendida e a ausência de intuito lucrativo justificam a aplicação da minorante do tráfico privilegiado, prevista no art. 33, § 4º, da Lei n. 11.343/2006, mesmo diante de maus antecedentes não específicos.
-  > 6. A pena foi redimensionada para 02 (dois) anos e 06 (seis) meses de reclusão, em regime inicial aberto, substituída por duas restritivas de direito, considerando a confissão do acusado e a interpretação sistemática dos arts. 33, § 3º, e 67 do Código Penal.
-  > IV. Dispositivo e tese
-  > 7. Agravo regimental não provido e ordem de habeas corpus concedida de ofício.
+  > Recurso extraordinário com agravo. Julgamento sob a sistemática da repercussão geral. Constitucional. Processual penal. Aparelho celular encontrado fortuitamente no local do crime. Acesso à agenda telefônica, aos registros de chamadas e às fotografias arquivadas no aparelho sem prévia autorização judicial. Condenação em primeira instância. Acórdão recorrido em que se reconheceu a ilicitude da prova. Violação do sigilo das comunicações (CF, art. 5º, inciso XII). Aplicação da teoria dos frutos da árvore envenenada. Absolvição do recorrido por insuficiência de provas. Alteração considerável do contexto fático e normativo. Transformação tecnológica. Superveniência do MCI, da LGPD e da EC nº 115, de 2022. Direito à proteção dos dados pessoais nos meios digitais. Autodeterminação informacional. Proteção jurídica especial e autônoma. Direitos fundamentais à vida privada e à intimidade. Superação do entendimento firmado no HC nº 91.867/PA. Necessidade de consentimento ou de prévia autorização judicial para acesso aos dados contidos no aparelho celular apreendido em prisão em flagrante. Contemporização desse entendimento nas situações de encontro fortuito do aparelho no local do crime. Identificação do autor do fato ou do proprietário do aparelho celular. Licitude da prova. Restabelecimento da condenação. Possibilidade de preservação cautelar dos dados. Recurso provido.
+  > I. CASO EM EXAME
+  > 1. No caso dos autos, o aparelho celular foi encontrado fortuitamente no local dos fatos e apreendido pela autoridade policial (CPP, art. 6º, inciso II). A identificação do autor do delito decorreu do exame da agenda telefônica, dos registros de chamadas e de fotografias constantes do aparelho celular pelos agentes policiais, sem consentimento de quem de direito ou prévia autorização judicial, o qual permitiu a coleta de evidências que nortearam a realização de diligências que culminaram na identificação e na prisão do autor do fato (flagrante impróprio) e em sua posterior condenação, em primeira instância, pelo crime de roubo.
+  > II. QUESTÃO EM DISCUSSÃO
+  > 2. A controvérsia constitucional posta nos autos consiste em saber se a autoridade policial pode acessar, sem prévia autorização judicial, os dados armazenados em aparelho celular encontrado fortuitamente no local do crime e apreendido nos termos do art. 6º, inciso II, do CPP.
+  > III. RAZÕES DE DECIDIR
+  > 3. Os smartphones já eram realidade no país em 2013. Tais aparelhos multifuncionais, além de servirem de instrumento para os serviços ordinários de telefonia móvel, permitem a produção, o armazenamento, a transmissão e a reprodução de arquivos dos mais diversos formatos (textos, imagens, áudios e vídeos) e – mais que isso – viabilizam o acesso amplo e irrestrito à internet e, por conseguinte, às redes sociais, aos provedores de e-mail, às plataformas bancárias e de e-commerce, a uma miríade de sites e blogs e aos inúmeros aplicativos de mensagens instantâneas, inclusive gratuitamente. Graças aos smartphones, “o mundo passou a caber na palma da mão”. Mas, à medida que isso acontecia, as informações pessoais também se concentraram nos aparelhos celulares. Hoje, as múltiplas funcionalidades dos aparelhos celulares geram dados e metadados que são registrados na memória física do aparelho, ou “em nuvem”, e podem ser facilmente acessados, rastreados e/ou recuperados.
+  > 4. Examinados em conjunto, dados e metadados revelam um espectro enorme de dados pessoais, o que torna possível uma investigação completa e – diga-se de passagem – muito eficiente acerca das preferências pessoais, das relações familiares e interpessoais, dos hábitos de vida, de trabalho e de consumo e, em última análise, da forma de pensar, de agir e de decidir de determinado indivíduo. Isso sem falar, obviamente, das facilidades que o acesso proporciona para a intrusão indevida e “para o futuro”, a partir da instalação de softwares “espiões”.
+  > 5. A possibilidade de se acessar, por meio de aparelhos celulares, bem mais que metadados relativos à comunicação telefônica desloca a discussão travada nos autos para a questão da inviolabilidade da intimidade, da vida privada, da honra e da imagem (CF/88, art. 5º, inciso X), do direito à proteção dos dados pessoais, inclusive nos meios digitais (CF/88, art. 5º, inciso LXXIX, introduzido pela Emenda Constitucional nº 115, de 2022), e do direito à autodeterminação informacional, os quais conferem proteção jurídica especial e diferenciada aos dados pessoais armazenados e justificam a superação do entendimento firmado no HC nº 91.867/PA para se construir uma solução mais condizente com a nova realidade.
+  > 6. Após revisitar os precedentes sobre a matéria, verifica-se que a jurisprudência do Supremo Tribunal Federal acabou encampando, ao menos em parte, o texto seminal do Professor Tércio Sampaio Ferraz Júnior, para quem, “[o] sigilo, no inciso XII do art. 5º, está referido à comunicação, no interesse da defesa da privacidade”. Isso não significa, contudo, que o texto constitucional asseguraria proteção jurídica apenas e tão somente à “comunicação de dados”, isto é, ao “fluxo comunicacional”, ou aos “dados em trânsito”. Como lembrou Ferraz Júnior, os “dados estáticos”, ou seja, os “dados armazenados” também são passíveis de proteção jurídica e, embora não se revistam sempre e incondicionalmente de caráter sigiloso, podem alcançar tal qualidade a depender das circunstâncias, encontrando guarida, por exemplo, no disposto no art. 5º, inciso X, do texto constitucional.
+  > 7. A Emenda Constitucional nº 115, de 2022, ao introduzir no art. 5º da Constituição o inciso LXXIX, segundo o qual “é assegurado, nos termos da lei, o direito à proteção dos dados pessoais, inclusive nos meios digitais” e, antes dela, as Leis nº 12.695/14 e nº 13.709/18, que instituíram no ordenamento jurídico brasileiro, respectivamente, o Marco Civil da Internet e a Lei Geral de Proteção de Dados, passaram a conferir proteção jurídica especial e autônoma aos dados pessoais. Assim, enquanto o primeiro diploma legal elevou ao patamar de direito dos usuários de internet a inviolabilidade e o sigilo de suas comunicações privadas armazenadas e o não fornecimento de seus dados pessoais, a segunda lei alçou a proteção jurídica dos dados pessoais a uma categoria autônoma com relação aos direitos à privacidade e à intimidade (CF, art. 5º, inciso X).
+  > 8. Não se pode olvidar, ainda, que o direito à privacidade, apesar de relativamente recente, passou – e ainda passa – por considerável ressignificação. É dizer, no contexto da sociedade atual, a possibilidade de o indivíduo proceder ao controle dos dados que dizem respeito à própria pessoa – porque eles consistem em manifestação de sua personalidade – é conditio sine qua non para a preservação de sua personalidade e para o desenvolvimento pleno de sua autonomia. Isso porque é o direito à privacidade que assegura a cada indivíduo um espaço próprio de experimentação, no qual é possível a cada qual expressar “sentimentos, reflexões, visões de mundo e experiências pessoais sem medo de estar sendo observado por órgãos estatais” (GRECO, Luís; GLEIZER, Orlandino. A infiltração online no processo penal – Notícia sobre a experiência alemã. Revista Brasileira de Direito Processual Penal. Porto Alegre, v. 5, n. 3, set./dez. 2019, p. 1495).
+  > IV. DISPOSITIVO E TESE
+  > 9. Recurso extraordinário com agravo ao qual se dá provimento para se reconhecer a licitude da prova e se restabelecer a sentença condenatória proferida em primeiro grau de jurisdição, fixando-se a seguinte tese de repercussão geral: “1. A mera apreensão de aparelho celular, nos termos do art. 6º do CPP ou em flagrante delito, não está sujeita à reserva de jurisdição. Contudo, o acesso aos dados nele contidos deve observar as seguintes condicionantes: 1.1 Nas hipóteses de encontro fortuito de aparelho celular, o acesso aos respectivos dados para o fim exclusivo de se esclarecer a autoria do fato supostamente criminoso, ou quem seja o proprietário do aparelho, não depende de consentimento ou de prévia decisão judicial, desde que justificada posteriormente a adoção da medida. 1.2 No caso de aparelho celular apreendido por ocasião de prisão em flagrante, o acesso aos respectivos dados está condicionado ao consentimento expresso e livre do titular dos dados ou de prévia decisão judicial (cf. art. 7º, inciso III, e art. 10, § 2º, da Lei nº 12.965/14) que justifique, com base em elementos concretos, a proporcionalidade da medida e delimite sua abrangência à luz dos direitos fundamentais à intimidade, à privacidade, à proteção dos dados pessoais e à autodeterminação informacional, inclusive nos meios digitais (art. 5º, incisos X e LXXIX, da CRFB/88). Nesses casos, a celeridade se impõe, devendo a autoridade policial atuar com a maior rapidez e eficiência possível e o Poder Judiciário conferir tramitação e apreciação prioritárias aos pedidos dessa natureza, inclusive em regime de plantão. 2. A autoridade policial poderá adotar as providências necessárias para a preservação dos dados e metadados contidos no aparelho celular apreendido antes da autorização judicial, justificando posteriormente a adoção da medida. 3. As teses acima enunciadas só produzirão efeitos prospectivos, ressalvados os pedidos eventualmente formulados pelas defesas até a data do encerramento do presente julgamento".
+  > (STF, ARE n. 1.042.075/RJ, relator Ministro Dias Toffoli, Tribunal Pleno, julgado em 25/6/2025, DJe de 24/9/2025.)
+
+## 1035. AgRg no HC nº 986940 / RS (STJ)
+- Decisão colegiada. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 22/09/2025.
+- Crime / Tema: Lavagem de dinheiro · Inépcia da denúncia
+- Resumo: É inepta a denúncia que só diz que o dono de revenda lavou dinheiro vendendo veículos, sem descrever o vínculo com a ocultação (arts. 41 e 395, I, do CPP). Agravo do MP desprovido; ação trancada quanto a ele.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-986940.pdf
+- Ementa oficial:
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL. TRANCAMENTO DE AÇÃO PENAL. INÉPCIA DA DENÚNCIA. REQUISITOS DO ART. 41 DO CPP. AGRAVO REGIMENTAL NÃO PROVIDO.
+  > I. CASO EM EXAME
+  > 1. Agravo regimental interposto pelo Ministério Público contra decisão que concedeu, de ofício, ordem de habeas corpus para determinar o trancamento da ação penal em relação ao agravado.
+  > 2. Fato relevante. A denúncia não narrou as circunstâncias fáticas que vinculassem o agravado, proprietário de uma revenda de veículos, à prática de lavagem de capitais, limitando-se a afirmar que ele teria realizado a lavagem de dinheiro por meio da venda de veículos, sem descrever o liame entre sua conduta e os atos de ocultação ou dissimulação de bens e valores.
+  > 3. As decisões anteriores. A decisão agravada considerou a denúncia inepta, por ausência de descrição suficiente da conduta do agravado, nos termos do art. 395, inciso I, do Código de Processo Penal, e determinou o trancamento da ação penal.
+  > II. QUESTÃO EM DISCUSSÃO
+  > 4. A questão em discussão consiste em saber se a denúncia atende aos requisitos do art. 41 do Código de Processo Penal, especialmente quanto à descrição suficiente da conduta do agravado, para viabilizar o contraditório e a ampla defesa.
+  > III. RAZÕES DE DECIDIR
+  > 5. A denúncia deve descrever de forma clara e completa a conduta do acusado, permitindo o exercício do contraditório e da ampla defesa. A ausência de descrição suficiente torna a denúncia inepta, nos termos do art. 395, inciso I, do Código de Processo Penal.
+  > 6. A mera venda de veículos, atividade lícita, não implica necessariamente a participação do vendedor como coautor do crime de lavagem de capitais. É imprescindível que a denúncia descreva o liame entre a conduta do acusado e os atos de ocultação ou dissimulação de bens e valores.
+  > IV. DISPOSITIVO E TESE
+  > 7. Resultado do Julgamento: Agravo regimental não provido.
   > Tese de julgamento:
-  > 1. A conduta de oferecer droga gratuitamente a pessoa reclusa amolda-se ao caput do art. 33 da Lei n. 11.343/2006.
-  > 2. A aplicação da minorante do tráfico privilegiado é excepcionalmente justificada pela ínfima quantidade de droga e ausência de intuito lucrativo, mesmo diante dos maus antecedentes não específicos.
-  > 3. A pena pode ser substituída por restritivas de direito, considerando a confissão e a interpretação sistemática dos dispositivos penais.
-  > (AgRg no AREsp n. 2.243.364/MG, relator Ministro Otávio de Almeida Toledo (Desembargador Convocado do TJSP), Sexta Turma, julgado em 8/4/2025, DJEN de 15/4/2025.)
+  > 1. A denúncia deve descrever de forma clara e completa a conduta do acusado para permitir o exercício do contraditório e da ampla defesa.
+  > 2. A inépcia da denúncia ocorre quando não há descrição suficiente da participação do acusado nos delitos imputados.
+  > 3. A mera venda de bens, por si só, não caracteriza a participação do vendedor como coautor do crime de lavagem de capitais, sendo necessário o detalhamento do liame entre sua conduta e os atos de ocultação ou dissimulação de bens e valores.
+  > (AgRg no HC n. 986.940/RS, relator Ministro Messod Azulay Neto, Quinta Turma, julgado em 16/9/2025, DJEN de 22/9/2025.)
 
-## 1034. AgRg no RHC nº 189376 / MT (STJ)
-- Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 05/03/2025.
-- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Lavagem de dinheiro · Quebra de sigilo · Prova digital · Competência
-- Resumo: A quebra de sigilo de dados de celular autorizada pela Justiça Estadual é nula quando, desde o início, era crível que os fatos fossem conexos a operação da Justiça Federal (a apreensão partiu de pedido da PF). Não se aplica a teoria do juízo aparente. Também não havia urgência, porque o celular já estava sob custódia judicial. A extração foi anulada e a prova desentranhada, podendo ser refeita por ordem do juízo competente. Agravo do MPF desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-189376.pdf
+## 1036. REsp nº 2001973 / RS (STJ)
+- Decisão colegiada. Relator: Min. Og Fernandes. Terceira Seção. Publicado em 16/09/2025.
+- Crime / Tema: Contrabando e descaminho · Confissão espontânea · Dosimetria · Precedente vinculante (tema repetitivo ou repercussão geral)
+- Resumo: Tema 1.194/STJ e revisão da Súmula 545/STJ: na redação de 2015, a confissão só atenuava a pena quando usada para formar o convencimento do julgador; na nova, de 2025, atenua (art. 65, III, d, do CP) independentemente disso, mesmo com outras provas, salvo retratação que não tenha servido à apuração dos fatos. Confissão parcial ou qualificada atenua em menor proporção e não prepondera sobre agravantes. Efeitos prejudiciais só para fatos posteriores ao acórdão. REsp da defesa parcialmente provido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2001973.pdf
 - Ementa oficial:
-  > AGRAVO REGIMENTAL NO RECURSO EM HABEAS CORPUS. TRÁFICO DE DROGAS. ASSOCIAÇÃO PARA O NARCOTRÁFICO. FALSIFICAÇÃO DO SINAL EMPREGADO NO CONTRASTE DE METAL PRECIOSO OU NA FISCALIZAÇÃO ALFANDEGÁRIA, OU PARA OUTROS FINS. LAVAGEM DE DINHEIRO. COMPETÊNCIA PARA AUTORIZAÇÃO DE QUEBRA DE SIGILO DE DADOS DE CELULAR. NÃO APLICAÇÃO DA TEORIA DO JUÍZO APARENTE. FATOS CONEXOS À OPERAÇAO QUE TRAMITA NA JUSTIÇA FEDERAL. NÃO DEMONSTRÇÃO DE URGÊNCIA QUE AUTORIZARIA A ATUAÇÃO DA JUSTIÇA ESTADUAL. AGRAVO DO MINISTÉRIO PÚBLICO FEDERAL – MPF DESPROVIDO.
-  > 1. De rigor o afastamento da aparente competência da Justiça Estadual para autorização da quebra de sigilo de dados, uma vez que a ação policial que culminou na apreensão do celular teve origem em pedido formulado pela Polícia Federal, que, em razão de decisões proferidas pela Justiça Federal de Cuiabá, no âmbito da operação Catrapo, vinha monitorando o corréu, o que denota ser crível, desde o início, que os fatos investigados eram conexos e estavam compreendidos na competência da Justiça Federal.
-  > 2. Não restando minimamente esclarecido como a competência poderia recair sobre a Justiça Estadual, deve ser afastada a possibilidade de aplicação da teoria do Juízo aparente.
-  > 3. Não demonstrada urgência que validaria a atuação imediata do Juízo Estadual, mormente em se considerando não haver risco efetivo e iminente de perecimento das provas, uma vez que o celular apreendido se encontrava sob custódia da Justiça, a extração de dados do celular apreendido por ele determinada deve ser declarada nula.
-  > 4. Agravo regimental desprovido.
-  > (AgRg no RHC n. 189.376/MT, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 26/2/2025, DJEN de 5/3/2025.)
-
-## 1035. REsp nº 2084662 / SP (STJ)
-- Decisão colegiada. Relatora: Min.ª Daniela Teixeira. Quinta Turma. Publicado em 28/02/2025.
-- Crime / Tema: Tráfico de drogas · Fundada suspeita
-- Resumo: Observar uma motocicleta vermelha, sem atitude suspeita concreta, não é fundada suspeita para a busca pessoal (art. 244 do CPP). De ofício, provas ilícitas e réu absolvido (art. 386, VII, do CPP).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2084662.pdf
-- Ementa oficial:
-  > DIREITO PENAL. RECURSO ESPECIAL. TRÁFICO DE DROGAS. APLICAÇÃO DA MINORANTE, REGIME ABERTO E SUBSTITUIÇÃO DAS PENAS. PARECER FAVORÁVEL DO MPF. BUSCA PESSOAL SEM FUNDADA SUSPEITA. PROVAS ILÍCITAS. RECURSO CONHECIDO. WRIT CONCEDIDO DE OFÍCIO.
+  > DIREITO PENAL. RECURSO ESPECIAL REPETITIVO. TEMA N. 1.194 DO STJ. CONFISSÃO ESPONTÂNEA. INFLUÊNCIA NA FORMAÇÃO DO CONVENCIMENTO DO JULGADOR. DESNECESSIDADE. RETRATAÇÃO. EFEITOS. CONFISSÃO PARCIAL E QUALIFICADA. PROPORCIONALIDADE. RECURSO PARCIALMENTE PROVIDO. TESES FIXADAS COM MODULAÇÃO DE EFEITOS.
   > I. CASO EM EXAME
-  > 1. Recurso especial interposto contra acórdão do Tribunal de Justiça de São Paulo que manteve a condenação do recorrente a 4 anos e 2 meses de reclusão, e 416 dias-multa, em regime inicial fechado, por tráfico de drogas, nos termos do art. 33, § 4º, da Lei n. 11.343/2006.
-  > 2. A defesa alega violação do art. 33 da Lei n. 11.343/2006, sustentando que o recorrente preenche os requisitos para aplicação da minorante no patamar máximo, com fixação da pena no regime aberto ou, subsidiariamente, no semiaberto, com substituição da pena privativa de liberdade por restritivas de direitos.
-  > 3. O Ministério Público Federal manifestou-se pelo provimento do recurso.
+  > 1. Recurso especial interposto contra acórdão do Tribunal Regional Federal da 4ª Região que rejeitou a aplicação da atenuante da confissão espontânea, prevista no art. 65, III, d, do Código Penal, sob o fundamento de que a confissão não foi utilizada na formação do convencimento do julgador, porque retratada.
+  > 2. O recorrente busca a redução da pena com base na aplicação da atenuante da confissão espontânea e a revisão do aumento de pena derivado dos maus antecedentes.
   > II. QUESTÃO EM DISCUSSÃO
-  > 4. De ofício, a questão em discussão consiste em saber se a busca pessoal realizada sem fundada suspeita, conforme exigido pelo art. 244 do CPP, torna ilícitas as provas obtidas e, consequentemente, se justifica a absolvição do recorrente.
+  > 3. Há duas questões em discussão: (i) saber se a confissão espontânea do réu não utilizada para a formação do convencimento do julgador ou para o desdobramento das investigações, bem como a confissão parcial ou qualificada, autoriza o reconhecimento da atenuante prevista no art. 65, III, d, do Código Penal, discussões objeto de recurso especial repetitivo; e (ii) saber se o aumento da pena em razão dos maus antecedentes foi aplicado de forma proporcional e razoável.
   > III. RAZÕES DE DECIDIR
-  > 5. A busca pessoal foi realizada sem a existência de fundada suspeita, uma vez que se baseou apenas na observação de uma motocicleta vermelha, sem qualquer atitude suspeita concreta do acusado, ora recorrente.
-  > 6. A jurisprudência do STJ estabelece que a ausência de fundada suspeita torna ilícitas as provas obtidas em decorrência da busca pessoal, não podendo estas servir de base para condenação. Precedentes.
-  > 7. A ilicitude das provas obtidas na busca pessoal justifica, de ofício, a absolvição do recorrente, nos termos do art. 386, VII, do CPP. IV. RECURSO CONHECIDO. DE OFÍCIO, CONCEDO O WRIT PARA ABSOLVER O RECORRENTE.
-  > (REsp n. 2.084.662/SP, relatora Ministra Daniela Teixeira, Quinta Turma, julgado em 18/2/2025, DJEN de 28/2/2025.)
+  > 4. A confissão espontânea, prevista no art. 65, III, d, do Código Penal, é apta a promover o abrandamento da pena independentemente de ter sido utilizada na formação do convencimento do julgador, desde que não tenha havido retratação ou, no caso de retratação, que a confissão tenha servido à apuração dos fatos.
+  > 5. A atenuação deve ser aplicada em menor proporção e não poderá ser considerada preponderante no concurso com agravantes quando o fato confessado for tipificado com menor pena ou caracterizar circunstância excludente da tipicidade, da ilicitude ou da culpabilidade.
+  > 6. O aumento da pena em razão dos maus antecedentes deve observar os princípios da proporcionalidade e não obedece a critérios estritamente matemáticos, sendo possível uma elevação mais acentuada quando o agente apresentar múltiplos registros criminais.
+  > 7. Fixação de teses para o Tema n. 1.194 do STJ, conforme arts. 927, III, e 1.036 do Código de Processo Civil, com modulação de efeitos definida com fundamento no § 3º do art. 927 do mesmo diploma legal.
+  > IV. DISPOSITIVO E TESE
+  > 8. Resultado do Julgamento: Recurso parcialmente provido para aplicar a atenuante da confissão espontânea e compensá-la com a agravante da reincidência, fixando a pena definitiva em 1 ano e 7 meses de reclusão. Teses fixadas para o Tema n. 1.194 com modulação de efeitos.
+  > Teses do Tema n. 1.194 do STJ:
+  > 1. A atenuante genérica da confissão espontânea, prevista no art. 65, III, d, do Código Penal, é apta a abrandar a pena independentemente de ter sido utilizada na formação do convencimento do julgador e mesmo que existam outros elementos suficientes de prova, desde que não tenha havido retratação, exceto, neste último caso, que a confissão tenha servido à apuração dos fatos.
+  > 2. A atenuação deve ser aplicada em menor proporção e não poderá ser considerada preponderante no concurso com agravantes quando o fato confessado for tipificado com menor pena ou caracterizar circunstância excludente da tipicidade, da ilicitude ou da culpabilidade.
+  > (REsp n. 2.001.973/RS, relator Ministro Og Fernandes, Terceira Seção, julgado em 10/9/2025, DJEN de 16/9/2025.)
 
-## 1036. HC nº 937177 / MG (STJ)
-- Decisão colegiada. Relator: Min. Otávio de Almeida Toledo (Des. convocado do TJSP). Sexta Turma. Publicado em 18/02/2025.
-- Crime / Tema: Organização criminosa · Prisão e medidas cautelares
-- Resumo: Preventiva restabelecida pelo tribunal em recurso em sentido estrito sem elementos contemporâneos de periculum libertatis é ilegal, sobretudo com o réu primário, afastado da função pública, cumpridor das cautelares e com a instrução encerrada. Ordem concedida para restabelecer as cautelares do art. 319 do CPP, com extensão aos corréus.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-937177.pdf
+## 1037. AgRg no REsp nº 2206947 / PR (STJ)
+- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 01/09/2025.
+- Crime / Tema: Infanticídio · Homicídio · Pronúncia
+- Resumo: Desclassificação para homicídio culposo mantida: o estado puerperal ficou provado, mas não o dolo (demora de cerca de 3 horas para levar o bebê ao hospital). Não existe infanticídio culposo (art. 18, parágrafo único, do CP), e o dolo deve ser examinado já na pronúncia. Rever isso esbarra na Súmula 7.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2206947.pdf
 - Ementa oficial:
-  > HABEAS CORPUS. PROCESSUAL PENAL. ORGANIZAÇÃO CRIMINOSA, CORRUPÇÃO PASSIVA, TRÁFICO E ASSOCIAÇÃO PARA O TRÁFICO DE DROGAS. PRISÃO PREVENTIVA RETOMADA PELO TRIBUNAL A QUO NO JULGAMENTO DE RECURSO EM SENTIDO ESTRITO. AUSÊNCIA DE ELEMENTOS CONTEMPORÂNEOS QUE DEMONSTREM O PERICULUM LIBERTATIS. RÉU PRIMÁRIO E PORTADOR DE BONS ANTECEDENTES. AFASTAMENTO DA FUNÇÃO PÚBLICA. INSTRUÇÃO CRIMINAL ENCERRADA. DESPROPORCIONALIDADE DA MEDIDA EXTREMA. POSSIBILIDADE DE APLICAÇÃO DE CAUTELARES DIVERSAS. LIMINAR CONFIRMADA. ORDEM DE HABEAS CORPUS CONCEDIDA PARA RESTABELECER A DECISÃO PROFERIDA PELO MAGISTRADO SINGULAR QUE BENEFICIOU O ACUSADO COM A LIBERDADE PROVISÓRIA. DEFERIDA A EXTENSÃO DE EFEITOS.
-  > 1. Conforme o entendimento do Superior Tribunal de Justiça, a segregação provisória há de ser medida necessária e adequada aos propósitos processuais a que serve, não podendo ser decretada ou mantida caso intervenções estatais menos invasivas à liberdade individual, consagradas no art. 319 do CPP, mostrem-se, por si sós, suficientes para acautelar o processo e/ou a sociedade (HC n. 693.012/ES, relatora Ministra Laurita Vaz, Sexta Turma, julgado em 3/5/2022, DJe de 6/5/2022).
-  > 2. No caso, a despeito da gravidade dos supostos fatos delituosos, o Tribunal estadual, ao cassar a decisão proferida pelo Juízo de primeiro grau e restabelecer a prisão preventiva, deixou de indicar de forma concreta elementos contemporâneos que demonstrassem o periculum libertatis do paciente, inexistindo fundamentação idônea acerca de como a manutenção da liberdade do acusado iria comprometer a ordem pública ou a aplicação da lei penal, bem como quanto à insuficiência das medidas cautelares diversas da prisão, notadamente diante do afastamento da função pública, como anteriormente determinado na ação penal.
-  > 3. Ademais, o paciente é primário, portador de bons antecedentes, sempre cumpriu as medidas cautelares alternativas que lhe foram impostas no período em que não permaneceu preso durante a tramitação do processo-crime e a instrução já foi encerrada, sendo plenamente cabível a imposição de restrições outras, capazes de alcançar o fim almejado com o encarceramento.
-  > 4. Incidente a orientação desta Corte no sentido de que, à vista das circunstâncias concretas do caso e em observância ao binômio proporcionalidade e adequação, é possível a aplicação das medidas cautelares alternativas quando se mostrarem suficientes para garantir a ordem pública (...) (AgRg no HC n. 623.414/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 1º/12/2020, DJe de 4/12/2020).
-  > 5. Ordem de habeas corpus concedida, com extensão dos efeitos aos corréus mencionados no voto, na forma do art. 580 do Código de Processo Penal.
-  > (HC n. 937.177/MG, relator Ministro Otávio de Almeida Toledo (Desembargador Convocado do TJSP), Sexta Turma, julgado em 11/2/2025, DJEN de 18/2/2025.)
-
-## 1037. AgRg no REsp nº 2119045 / PR (STJ)
-- Decisão colegiada. Relatora: Min.ª Daniela Teixeira. Quinta Turma. Publicado em 17/02/2025.
-- Crime / Tema: Corrupção ativa · Corrupção passiva · Nulidade processual
-- Resumo: Mesmo com a testemunha de acusação ouvida por carta precatória, o interrogatório deve ser o último ato da instrução (art. 400 do CPP; Tema 1.114/STJ); com nulidade arguida na audiência e prejuízo à autodefesa, anula-se o processo desde o ato; agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2119045.pdf
-- Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. CORRUPÇÃO ATIVA. RECURSO MINISTERIAL. INVERSÃO DA ORDEM DOS ATOS PROCESSUAIS. INTERROGATÓRIO REALIZADO ANTES DA OITIVA DE TESTEMUNHA DE ACUSAÇÃO. NULIDADE RECONHECIDA NA DECISÃO AGRAVADA. AUSÊNCIA DE PRECLUSÃO E PREJUÍZO DEMONSTRADO. AGRAVO REGIMENTAL DESPROVIDO. DECISÃO MANTIDA.
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL. PRETENDIDA PRONÚNCIA DA RÉ. AFERIÇÃO DO DOLO. SÚMULA 7/STJ. AGRAVO IMPROVIDO.
   > I. CASO EM EXAME
-  > 1. Agravo regimental interposto pelo Ministério Público do Estado do Paraná contra decisão monocrática que, ao conhecer parcialmente de recurso especial, deu-lhe parcial provimento para reconhecer a negativa de vigência ao art. 400 c.c. art. 222 do Código de Processo Penal, declarando a nulidade do processo desde a audiência que realizou os interrogatórios dos réus antes da oitiva de testemunha de acusação.
+  > 1. Agravo regimental interposto pelo Ministério Público contra decisão monocrática que conheceu em parte e, nesta extensão, negou provimento ao recurso especial, mantendo o acórdão do Tribunal de origem que desclassificou o crime de homicídio doloso para culposo.
   > II. QUESTÃO EM DISCUSSÃO
-  > 2. Há duas questões em discussão: (i) Verificar se o reconhecimento da nulidade por inversão da ordem dos atos processuais viola o princípio do pas de nullité sans grief e as disposições do Código de Processo Penal, especialmente o art. 563; (ii) Examinar se houve preclusão da matéria, considerando o momento em que foi arguida a nulidade pela defesa.
+  > 2. A questão em discussão consiste em saber se há omissão no aresto recorrido e se incide ao caso a Súmula 7/STJ.
   > III. RAZÕES DE DECIDIR
-  > 3. A inversão da ordem processual, com a realização do interrogatório dos réus antes da oitiva de testemunha de acusação, viola o art. 400 do CPP, que determina ser o interrogatório o último ato da instrução probatória.
-  > 4. Conforme o Tema Repetitivo 1114 do STJ, a nulidade decorrente da inversão da ordem processual exige a demonstração de prejuízo concreto para a parte e a ausência de preclusão, condições verificadas no caso em análise.
-  > 5. Não há preclusão, pois a nulidade foi arguida pela defesa na primeira oportunidade, ainda durante a audiência, quando o juízo decidiu pela realização dos interrogatórios antes da oitiva da testemunha de acusação.
-  > 6. O prejuízo aos réus resta caracterizado, uma vez que a inversão dos atos processuais privou os acusados do pleno exercício da autodefesa, impedindo que ajustassem seus interrogatórios às declarações de uma testemunha de acusação cuja fala foi relevante para a posterior condenação.
-  > IV. DISPOSITIVO
-  > 7. Agravo regimental desprovido.
-  > (AgRg no REsp n. 2.119.045/PR, relatora Ministra Daniela Teixeira, Quinta Turma, julgado em 12/2/2025, DJEN de 17/2/2025.)
+  > 3. O acórdão recorrido se manifestou de maneira fundamentada sobre todos os pontos relevantes para a solução da causa, inexistindo ofensa ao art. 619 do CPP.
+  > 4. O Tribunal de origem concluiu pela inexistência de dolo na conduta da ré, após análise aprofundada e detalhada das provas documental, pericial e testemunhal.
+  > 5. A revisão do entendimento do Tribunal de origem sobre o dolo esbarra na Súmula 7/STJ, que veda o reexame de provas em recurso especial.
+  > IV. DISPOSITIVO E TESE
+  > 6. Agravo improvido.
+  > Tese de julgamento: "1. É inviável o reexame de fatos e provas em recurso especial".
+  > (AgRg no REsp n. 2.206.947/PR, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 27/8/2025, DJEN de 1/9/2025.)
 
-## 1038. HC nº 978977 / PE (STJ)
-- Decisão monocrática. Relator: Min. Antonio Saldanha Palheiro. Sexta Turma. Publicado em 17/02/2025.
-- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Testemunho indireto · Pronúncia
-- Resumo: A condenação pelo Júri se apoiou só em depoimento do inquérito e em testemunhos indiretos de testemunhas sigilosas, sem ouvir as fontes originais. Isso viola o art. 593, III, "d", do CPP e não alcança nem o standard exigido para a pronúncia. Réu despronunciado de ofício e anulados os atos posteriores, sem prejuízo de nova denúncia.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-978977.pdf
+## 1038. REsp nº 2195682 / SP (STJ)
+- Decisão monocrática. Relator: Min. Otávio de Almeida Toledo (Des. convocado do TJSP). Sexta Turma. Publicado em 29/08/2025.
+- Crime / Tema: Lavagem de dinheiro · RIF
+- Resumo: RIFs enviados pelo COAF a pedido da polícia, sem autorização judicial, são nulos e devem sair dos autos com as provas deles derivadas; o juiz deve reavaliar o sequestro de bens à luz do que restar. REsp da defesa parcialmente provido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2195682.pdf
 
-## 1039. AgRg no AREsp nº 2697575 / RJ (STJ)
-- Decisão monocrática. Relatora: Min.ª Daniela Teixeira. Quinta Turma. Publicado em 13/02/2025.
-- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Reconhecimento de pessoa · Pronúncia
-- Resumo: O reconhecimento pessoal feito em desacordo com o art. 226 do CPP é nulo e, sem outro indício de autoria, não sustenta pronúncia nem condenação. As vítimas tinham visto antes fotos do suspeito enviadas por conhecidos e depois o reconheceram por foto na delegacia. Anulada a condenação pelo Júri e o réu despronunciado, de ofício.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2697575.pdf
+## 1039. RHC nº 221603 / RS (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 26/08/2025.
+- Crime / Tema: RIF
+- Resumo: O Tema 990/STF não autoriza a requisição direta de dados financeiros pela polícia sem ordem judicial. RIF pedido pela autoridade policial em verificação preliminar declarado ilícito e desentranhado, com as provas derivadas (TRF4).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-221603.pdf
 
-## 1040. HC nº 840695 / PB (STJ)
-- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 10/02/2025.
-- Crime / Tema: Estelionato · Continuidade delitiva · Dosimetria
-- Resumo: Pirâmide financeira: os 41 estelionatos, praticados do mesmo modo e em sequência, configuram crime continuado, e não concurso material. Em vez de somar as penas, aplica-se uma só pena aumentada. Continuidade reconhecida de ofício, com pena final de 3 anos e 4 meses em regime semiaberto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-840695.pdf
+## 1040. RHC nº 153706 / RS (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 25/07/2025.
+- Crime / Tema: Crimes contra o sistema financeiro e o mercado de capitais · Lavagem de dinheiro · Organização criminosa · Acesso da defesa às provas
+- Resumo: Relatório complementar da PF com novos elementos, juntado depois da resposta à acusação, exige restituir o prazo da resposta, com acesso integral aos elementos que o embasaram; reinquirir as testemunhas não basta.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-153706.pdf

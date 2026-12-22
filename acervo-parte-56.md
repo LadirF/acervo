@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 56 de 122 (decisões 551 a 560)
+# Acervo de Jurisprudência — Cury Advogados — parte 56 de 124 (decisões 551 a 560)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1102 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1117 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,109 +8,88 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 551. REsp nº 2289287 / SC (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
-- Resumo: Quantidade de droga não exacerbada (14,5 g de MDMA e 5,1 g de cocaína), ainda que de natureza altamente deletéria, não justifica limitar a minorante a 1/3; aplicada a fração de 2/3 (art. 33, § 4º, da Lei 11.343/2006).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2289287.pdf
+## 551. HC nº 1145208 / RS (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Cannabis medicinal
+- Resumo: O plantio de maconha para fins medicinais não preenche a tipicidade material da Lei 11.343/2006 e autoriza salvo-conduto para cultivo e importação de sementes, comprovada a necessidade médica; HC não conhecido, ordem concedida de ofício nos limites do laudo agronômico e da prescrição.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145208.pdf
 
-## 552. AREsp nº 3397208 / ES (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Tráfico de drogas · Dosimetria
-- Resumo: Natureza da droga e quantia apreendida, usadas para afastar o tráfico privilegiado, não podem exasperar também a pena-base como circunstâncias do crime; decotada a vetorial, pena reduzida para 5 anos e 1 mês, mantidos o regime fechado e a condenação.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3397208.pdf
-
-## 553. REsp nº 2289854 / SP (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria · Ato infracional (ECA)
-- Resumo: Registro de ato infracional análogo ao tráfico, sem contextualização temporal nem das circunstâncias, não evidencia dedicação a atividades criminosas; reconhecido o tráfico privilegiado em 2/3 (15,94 g de crack), com regime aberto e restritivas (SV 59); mantida a majorante do art. 40, III.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2289854.pdf
-
-## 554. AREsp nº 3428403 / SC (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Homicídio · Outros crimes · Dosimetria
-- Resumo: Concurso de crimes não motiva a culpabilidade negativa em outro delito, pois o réu já responde pelo concurso material; excluída a vetorial, a pena do incêndio cai para 4 anos (art. 59 do CP), mantida a dosimetria do homicídio.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3428403.pdf
-
-## 555. AREsp nº 3386451 / MG (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria · ANPP
-- Resumo: Quantidade de droga (360,21 g de cocaína e 10 buchas de maconha) não justifica o redutor do tráfico privilegiado no mínimo; aplicada a fração de 1/2 (art. 33, § 4º, da Lei 11.343/2006), com regime aberto e restritivas, e remetidos os autos ao MP para avaliar motivadamente o ANPP (art. 28-A do CPP).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3386451.pdf
-
-## 556. AgRg no RHC nº 202378 / RJ (STJ)
-- Decisão colegiada. Relator: Min. Joel Ilan Paciornik; redator do acórdão: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Corrupção ativa · Crimes contra a Administração Pública · Competência · Quebra de sigilo
-- Resumo: A teoria do juízo aparente exige dúvida objetiva sobre a competência no momento do ato; se o elemento da competência federal já constava dos anexos da denúncia, a ratificação não convalida (arts. 564, I, e 567 do CPP); anulados os atos decisórios e as provas derivadas, sem trancamento da ação.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-202378.pdf
-- Ementa oficial:
-  > PROCESSO PENAL. AGRAVO REGIMENTAL NO RECURSO EM HABEAS CORPUS. 1. CORRUPÇÃO ATIVA E FRUSTRAÇÃO DO CARÁTER COMPETITIVO DE LICITAÇÃO. VERBAS DO SUS REPASSADAS FUNDO A FUNDO. COMPETÊNCIA DA JUSTIÇA FEDERAL INCONTROVERSA. 2. TEORIA DO JUÍZO APARENTE. EXIGÊNCIA DE DÚVIDA OBJETIVA SOBRE A COMPETÊNCIA NO MOMENTO DO ATO. 3. ORIGEM FEDERAL DOS RECURSOS DEMONSTRADA EM DOCUMENTO ANEXADO À DENÚNCIA. RATIFICAÇÃO PELO JUÍZO FEDERAL. IMPOSSIBILIDADE QUANDO O ELEMENTO REVELADOR DA COMPETÊNCIA JÁ CONSTAVA DOS AUTOS. 4. NULIDADE DOS ATOS DECISÓRIOS DO JUÍZO ESTADUAL. ILICITUDE DAS PROVAS. PROSSEGUIMENTO DA AÇÃO PENAL NO JUÍZO FEDERAL. 5. AGRAVO REGIMENTAL PROVIDO.
-  > 1. A competência da Justiça Federal é incontroversa, pois o próprio Juízo Federal a reconheceu com base no art. 109, IV, da CF, por se tratar de recursos do SUS repassados ao Município na modalidade fundo a fundo. A controvérsia se restringe às consequências da incompetência sobre os atos praticados pelo Juízo estadual. Seu exame não demanda revolvimento fático-probatório, pois cuida-se de atribuir qualificação jurídica a fatos descritos nas próprias decisões das instâncias ordinárias.
-  > 2. A teoria do juízo aparente permite aproveitar atos praticados por juízo então tido por competente, quando a causa modificadora da competência somente se revela depois. O critério é temporal e objetivo: importa o que os autos revelavam no momento da decisão, e não o que o julgador efetivamente percebeu. A ratificação pelo juízo competente não cria retroativamente jurisdição inexistente e pressupõe dúvida objetiva no momento originário, sob pena de converter a teoria em cláusula geral de convalidação de incompetências absolutas.
-  > 3. No caso, quando a denúncia foi recebida e as medidas cautelares foram decretadas, já constava dos anexos da peça acusatória o extrato do Portal da Transparência que registrava transferências fundo a fundo de recursos federais do SUS à empresa contratada. Esse documento foi utilizado pelo próprio Ministério Público estadual e serviu de fundamento para o Juízo Federal afirmar sua competência. A ausência de remissão especial no corpo da denúncia e o erro escusável do magistrado, invocados pelas instâncias ordinárias, deslocam o critério para a percepção subjetiva do julgador, em descompasso com o princípio do juiz natural.
-  > 4. Afastada a teoria do juízo aparente, são nulos os atos decisórios do Juízo estadual, nos termos dos arts. 564, I, e 567 do CPP. Isso inclui o recebimento da denúncia e as medidas cautelares pessoais e patrimoniais, e são ilícitas as provas obtidas por meio das medidas invasivas e as delas derivadas (art. 157 do CPP e art. 5º, LVI, da CF). A nulidade não conduz ao trancamento da ação penal, cabendo ao Juízo Federal deliberar sobre a denúncia e eventuais cautelares com base em elementos autônomos.
-  > 5. Agravo regimental provido para dar provimento ao recurso em habeas corpus, a fim de cassar a decisão de ratificação e declarar a nulidade dos atos decisórios praticados pelo Juízo da 2ª Vara Criminal de Rio das Ostras/RJ, com o reconhecimento da ilicitude das provas deles decorrentes.
-  > (AgRg no RHC n. 202.378/RJ, relator Ministro Joel Ilan Paciornik, redator do acórdão Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 3/11/2026, DJEN de 18/11/2026.)
-
-## 557. HC nº 1057641 / RN (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Roubo · Execução penal
-- Resumo: A vedação do § 1º do art. 1º do Decreto 11.846/2023, que só menciona o indulto coletivo (inclusive para custodiado do sistema penitenciário federal), não alcança a comutação; ordem concedida para o juízo da execução reanalisar o pedido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1057641.pdf
-- Ementa oficial:
-  > DIREITO PENAL E EXECUÇÃO PENAL. HABEAS CORPUS. COMUTAÇÃO DE PENA. VEDAÇÃO DO § 1º, III, DO ART. 1º DECRETO N. 11.846/2023. INTERPRETAÇÃO RESTRITIVA. COMPETÊNCIA PRESIDENCIAL. ORDEM CONCEDIDA.
-  > I. Caso em exame
-  > 1. Habeas corpus impetrado em favor de condenado por crimes de roubo (art. 157, § 2º, do Código Penal), em execução de pena na Penitenciária Federal de Mossoró/RN, contra decisão do Tribunal Regional Federal da 5ª Região que negou provimento ao agravo em execução penal, mantendo a interpretação de que a vedação do art. 1º, § 1º, III, do Decreto n. 11.846/2023, dirigida ao indulto coletivo, também se aplica à comutação de pena.
-  > II. Questão em discussão
-  > 2. A questão em discussão consiste em saber se a vedação prevista no art. 1º, § 1º, III, do Decreto n. 11.846/2023, que restringe a concessão de indulto coletivo aos custodiados no Sistema Penitenciário Federal, estende-se também à comutação de pena, considerando os limites da competência presidencial estabelecida no art. 84, XII, da Constituição Federal.
-  > III. Razões de decidir
-  > 3. A comutação de pena é uma espécie de indulto parcial, operando como redução ou substituição da sanção penal por outra menos gravosa, e decorre da mesma prerrogativa constitucional prevista no art. 84, XII, da Constituição Federal.
-  > 4. O Decreto n. 11.846/2023 trata de forma distinta os institutos do indulto e da comutação, mencionando-os individualmente em diversos dispositivos, o que evidencia a intenção de excluir a comutação das vedações previstas no § 1º do art. 1º.
-  > 5. A interpretação restritiva dos decretos de indulto é necessária para evitar a invasão da competência exclusiva da Presidência da República, conforme jurisprudência do Superior Tribunal de Justiça.
-  > 6. A redação do § 1º do art. 1º do Decreto n. 11.846/2023, ao mencionar apenas o indulto coletivo, exclui a comutação de forma intencional, permitindo a concessão da comutação mesmo nas hipóteses elencadas.
-  > 7. A interpretação extensiva do § 1º do art. 1º do Decreto n. 11.846/2023 para incluir a comutação de pena configura afronta ao princípio da legalidade e à competência exclusiva da Presidência da República.
-  > IV. Dispositivo e tese
-  > 8. Ordem concedida.
-  > Tese de julgamento:
-  > 1. A comutação de pena é uma espécie de indulto parcial, operando como redução ou substituição da sanção penal por outra menos gravosa, e decorre da mesma prerrogativa constitucional prevista no art. 84, XII, da Constituição Federal.
-  > 2. A interpretação dos decretos de indulto deve ser restritiva, para evitar a invasão da competência exclusiva da Presidência da República.
-  > 3. A redação do § 1º do art. 1º do Decreto n. 11.846/2023, ao mencionar apenas o indulto coletivo, exclui a comutação de forma intencional.
-  > 4. A interpretação extensiva do § 1º do art. 1º do Decreto n. 11.846/2023 para incluir a comutação de pena configura afronta ao princípio da legalidade e à competência exclusiva da Presidência da República.
-  > (HC n. 1.057.641/RN, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
-
-## 558. RHC nº 235425 / RS (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
+## 552. HC nº 1144527 / SP (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 19/11/2026.
 - Crime / Tema: Execução penal
-- Resumo: Presumida a imprescindibilidade dos cuidados da mãe de menor de 12 anos (art. 117, III, da LEP), não cabe limitar a prisão domiciliar a prazo para reavaliações periódicas; afastado o prazo de 6 meses.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-235425.pdf
-- Ementa oficial:
-  > HABEAS CORPUS. EXECUÇÃO PENAL. PRISÃO DOMICILIAR. ART. 117, III, DA LEP. ALEGAÇÃO DE SER MÃE DE MENORES DE 12 ANOS. PRESUNÇÃO DA IMPRESCINDIBILIDADE DOS CUIDADOS. FIXAÇÃO DE PRAZO.
-  > 1. Nos termos da jurisprudência deste Tribunal Superior, possível a extensão do benefício da prisão domiciliar às mães de crianças menores de 12 anos, condenadas em regime semiaberto ou fechado, sem a demonstração da imprescindibilidade de seus cuidados aos infantes, eis que presumido, desde que obedecidos os seguintes requisitos: a) não ter cometido delito com violência ou grave ameaça; b) não ter sido o crime praticado contra seus filhos; c) ausência de situação excepcional a contraindicar a medida (precedente) – (AgRg no RHC n. 185.640/SC, Ministro Ribeiro Dantas, Quinta Turma, DJe 27/10/2023).
-  > 2. Considerando que a imprescindibilidade dos cuidados é presumida, não faz sentido condicionar a prisão domiciliar a termo, para que se façam reavaliações periódicas. A fiscalização das condições de cumprimento pelos órgãos da execução pode ocorrer independentemente da fixação de prazo.
-  > 3. Recurso ordinário provido para afastar o prazo de duração da prisão domiciliar.
-  > (RHC n. 235.425/RS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
+- Resumo: O art. 9º, XV, do Decreto 12.790/2025 dispensa a reparação do dano quando presumida a incapacidade econômica (art. 12, § 2º, I: assistência pela Defensoria Pública), sem exigir voluntariedade ou arrependimento; HC não conhecido, ordem de ofício para o Juízo da execução prosseguir na análise do indulto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144527.pdf
 
-## 559. HC nº 1077998 / MS (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Organização criminosa · Tráfico de drogas · Prisão e medidas cautelares
-- Resumo: Mesmo em organização criminosa estruturada (PCC), a preventiva de investigado possivelmente primário, sem violência ou grave ameaça e sem risco concreto, é desproporcional e cede a cautelares do art. 319 (art. 282, §§ 4º e 6º, do CPP); substituída por monitoramento eletrônico e proibição de contato.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1077998.pdf
-- Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. HABEAS CORPUS. ORGANIZAÇÃO CRIMINOSA. PRISÃO PREVENTIVA. AUSÊNCIA DE DEMONSTRAÇÃO CONCRETA DE PERICULUM LIBERTATIS. AGENTE PRIMÁRIO. CRIME SEM VIOLÊNCIA OU GRAVE AMEAÇA. PROPORCIONALIDADE E PROGRESSIVIDADE DAS CAUTELAS. SUFICIÊNCIA DE MEDIDAS ALTERNATIVAS. SUBSTITUIÇÃO POR MEDIDAS CAUTELARES (MONITORAMENTO ELETRÔNICO E PROIBIÇÃO DE CONTATO). PRECEDENTES.
-  > 1. É desproporcional a constrição corpórea quando ausente a demonstração de risco concreto à instrução processual ou à ordem pública decorrente da liberdade do acusado. Ainda mais quando se trata de agente primário e de delito praticado sem violência ou grave ameaça.
-  > 2. A prisão preventiva é excepcional e só se admite quando não for possível substituí-la por cautelar menos gravosa.
-  > 3. Ordem concedida nos termos do dispositivo.
-  > (HC n. 1.077.998/MS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
+## 553. HC nº 1117613 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Roubo · Receptação · Execução penal
+- Resumo: A Lei 14.843/2024 não retroage para exigir exame criminológico por fatos anteriores, e gravidade ou saldo de pena não bastam; ordem restabeleceu a progressão sem exame.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1117613.pdf
 
-## 560. HC nº 1134566 / SP (STJ)
+## 554. HC nº 1116802 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: A perda de dias remidos por falta grave exige fundamentação concreta (arts. 57 e 127 da LEP), e fração máxima de 1/3 com motivação genérica é ilegal; ordem de ofício cassou a perda para nova decisão, mantidas a falta grave, a regressão e a data-base.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1116802.pdf
+
+## 555. RHC nº 253240 / SP (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Cannabis medicinal
+- Resumo: Cabe salvo-conduto (HC preventivo) para cultivo doméstico de Cannabis e importação de sementes com fins medicinais, quando há laudo médico, autorização da ANVISA e laudo agronômico; recurso provido para conceder 133 plantas e 152 sementes por ano.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-253240.pdf
+
+## 556. REsp nº 2260696 / PA (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Homicídio qualificado · Ocultação de cadáver · Tribunal do Júri · Pronúncia · Testemunho indireto
-- Resumo: Pronúncia não pode se apoiar apenas em elementos inquisitoriais e testemunhos indiretos sem corroboração judicial (arts. 155 e 413, § 1º, do CPP); paciente despronunciado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1134566.pdf
+- Crime / Tema: Tráfico de drogas · Fundada suspeita · Busca e apreensão
+- Resumo: Dispersar-se de grupo e gerar impressão subjetiva dos policiais, sem dado objetivo anterior, não configura fundada suspeita para busca pessoal (art. 244 do CPP); sentença absolutória restabelecida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2260696.pdf
 - Ementa oficial:
-  > PENAL E PROCESSUAL PENAL. HABEAS CORPUS. HOMICÍDIO QUALIFICADO E OCULTAÇÃO DE CADÁVER. PRONÚNCIA. IMPOSSIBILIDADE DE FUNDAMENTAÇÃO EXCLUSIVA EM ELEMENTOS INFORMATIVOS DO INQUÉRITO E EM TESTEMUNHOS INDIRETOS (DE OUVIR DIZER). NECESSIDADE DE INDÍCIOS JUDICIALIZADOS DA AUTORIA DELITIVA. INADMISSIBILIDADE DE SUPERAÇÃO PELA MÁXIMA DO IN DUBIO PRO SOCIETATE.
-  > 1. A sentença de pronúncia baseou-se apenas em relatos indiretos das testemunhas, ambos de “ouvir dizer”, sem corroboração por provas produzidas sob contraditório judicial, o que não satisfaz o standard mínimo exigido para o juízo de admissibilidade da acusação (art. 413, § 1º, do Código de Processo Penal).
-  > 2. A jurisprudência do Superior Tribunal de Justiça veda a pronúncia exclusivamente fundada em elementos informativos colhidos na fase inquisitorial e em testemunhos indiretos, por configurar violação do art. 155 do Código de Processo Penal, exigindo lastro probatório judicializado mínimo de autoria.
-  > 3. O princípio do in dubio pro societate não supre a ausência de indícios produzidos em juízo e é incompatível com a presunção de inocência quando inexistem provas idôneas sob contraditório; na falta de provas judiciais independentes, impõe-se a despronúncia.
-  > 4. Ordem concedida para despronunciar o paciente e determinar a imediata expedição de alvará de soltura, salvo se por outro motivo estiver preso.
-  > (HC n. 1.134.566/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
+  > RECURSO ESPECIAL. PENAL. PROCESSUAL PENAL. TRÁFICO DE DROGAS. BUSCA PESSOAL. AUSÊNCIA DE FUNDADA SUSPEITA. PATRULHAMENTO DE ROTINA. DISPERSÃO DE GRUPO. IMPRESSÃO SUBJETIVA DOS AGENTES. AUSÊNCIA DE CÂMERAS CORPORAIS, DENÚNCIA ANÔNIMA PRÉVIA, CAMPANA OU OPERAÇÃO POLICIAL DIRIGIDA. ILICITUDE DAS PROVAS. TEORIA DOS FRUTOS DA ÁRVORE ENVENENADA. RESTABELECIMENTO DA SENTENÇA ABSOLUTÓRIA.
+  > 1. Trata-se de recurso especial interposto contra acórdão que, ao dar provimento à apelação do Ministério Público, reformou sentença absolutória e condenou a recorrente à pena de 4 anos e 2 meses de reclusão, em regime semiaberto, e 420 dias-multa, como incursa no art. 33, caput, c/c o § 4º, da Lei n. 11.343/2006.
+  > 2. A questão em discussão consiste em definir se a busca pessoal realizada durante patrulhamento ostensivo de rotina, motivada unicamente pela dispersão de grupo ao avistar a viatura policial, sem investigação prévia, denúncia anônima especificada, campana, operação policial dirigida, câmeras corporais ou qualquer outro elemento objetivo e verificável, preenche o requisito de fundada suspeita previsto no art. 244 do Código de Processo Penal.
+  > 3. O art. 244 do Código de Processo Penal condiciona a realização de busca pessoal sem mandado judicial à existência de fundada suspeita, baseada em elementos objetivos, concretos e verificáveis que indiquem, no momento da abordagem, que o indivíduo oculta consigo arma proibida, drogas ou objetos que constituam corpo de delito. Impressões subjetivas dos agentes, tirocínio policial e a percepção de conduta suspeita genérica não preenchem esse standard probatório.
+  > 4. No caso, a abordagem decorreu de patrulhamento ostensivo de rotina em que os policiais avistaram um grupo de pessoas reunidas em via pública e, ao se aproximarem, viram os integrantes se dispersar. Não havia denúncia anônima especificada sobre o local ou sobre a recorrente, nenhuma operação policial prévia direcionada ao endereço, nenhuma campana, nem qualquer informação de inteligência policial. A dispersão do grupo foi o único elemento utilizado para justificar a revista.
+  > 5. Não há registro nos autos de que os policiais utilizavam câmeras corporais durante a diligência, o que impede qualquer controle objetivo sobre as circunstâncias da abordagem. Igualmente, não se registrou qualquer comportamento evasivo individualizado da recorrente, tentativa de fuga, ato de arremessar ou ocultar objeto, nem nenhuma outra conduta concreta que, referida especificamente a ela, pudesse gerar suspeita fundada de que portava entorpecentes.
+  > 6. A circunstância de o companheiro da recorrente ser conhecido da polícia por suposto envolvimento criminoso não se projeta automaticamente sobre ela. A suspeita há de recair sobre a pessoa efetivamente abordada, com base em dados objetivos relativos à sua conduta no momento da diligência, e não sobre vínculos pessoais ou familiares com terceiros investigados. Admitir o contrário equivaleria a validar uma forma de responsabilidade por associação incompatível com as garantias do Estado Democrático de Direito.
+  > 7. O local da abordagem é uma via pública. O acórdão recorrido não registrou que o endereço fosse reconhecido, à época, como ponto de tráfico de entorpecentes de forma estável e notória. Ainda que assim fosse, a simples permanência em localidade associada ao tráfico também não configura, por si só, fundada suspeita apta a legitimar a revista pessoal de qualquer indivíduo presente no lugar.
+  > 8. A eventual coerência dos depoimentos dos policiais militares entre si não supre a ausência de justa causa para a busca pessoal. O standard probatório exigido pelo art. 244 do Código de Processo Penal deve ser aferido com base no que existia antes da diligência, e não retroativamente validado pelo encontro fortuito de substância ilícita. A descoberta do entorpecente não convalida a revista realizada sem fundada suspeita prévia.
+  > 9. Reconhecida a ilicitude da busca pessoal, todas as provas dela decorrentes são igualmente nulas, nos termos do art. 157, § 1º, do Código de Processo Penal, pela teoria dos frutos da árvore envenenada. Sem as provas obtidas por derivação do ato ilegal, a materialidade delitiva não se sustenta, impondo-se o restabelecimento da sentença absolutória.
+  > 10. Recurso especial provido.
+  > (REsp n. 2.260.696/PA, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
+
+## 557. REsp nº 2151118 / PR (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
+- Resumo: Denúncia anônima sem investigação prévia e anuência do morador não documentada não justificam busca domiciliar (art. 157 do CPP); provas ilícitas e absolvição.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2151118.pdf
+- Ementa oficial:
+  > PENAL E PROCESSUAL PENAL. RECURSO ESPECIAL. TRÁFICO DE DROGAS. BUSCA DOMICILIAR SUBSIDIADA EM DENÚNCIA ANÔNIMA. AUSÊNCIA DE PRÉVIA INVESTIGAÇÃO OU CAMPANA. NULIDADE. AUSÊNCIA DE REGISTRO DA ANUÊNCIA DO MORADOR. ABSOLVIÇÃO.
+  > 1. Hipótese em que a prova decorrente do ingresso policial no domicílio deve ser reputada ilícita, porque conforme consta na sentença e no acórdão, os policiais teriam se dirigido à residência do acusado, em razão de denúncia anônima, sem nenhuma notícia de prévia investigação ou campana que justificassem as fundadas razões para a medida.
+  > 2. Embora as instâncias ordinárias tenham asseverado que o acesso dos policiais ao domicílio do acusado foi franqueado, não há comprovação de que tal acesso tenha ocorrido nos moldes delimitados no julgamento do HC n. 598.051/SP.
+  > 3. Recurso especial provido.
+  > (REsp n. 2.151.118/PR, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
+
+## 558. AgRg no REsp nº 1860570 / MT (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Corrupção passiva · Lavagem de dinheiro
+- Resumo: Receber ou repassar vantagem por interposta pessoa, como exaurimento da corrupção, não configura lavagem sem atos autônomos de ocultação ou dissimulação (art. 1º da Lei 9.613/1998); absolvição restabelecida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-1860570.pdf
+- Ementa oficial:
+  > AGRAVO REGIMENTAL EM RECURSO ESPECIAL. CORRUPÇÃO PASSIVA. LAVAGEM DE CAPITAIS. TRANSFERÊNCIA DE VALORES POR INTERPOSTA PESSOA. MERO EXAURIMENTO DO DELITO ANTECEDENTE. AUSÊNCIA DE ATOS AUTÔNOMOS DE OCULTAÇÃO OU DISSIMULAÇÃO. PRECEDENTE DO SUPREMO TRIBUNAL FEDERAL (AP 644). ABSOLVIÇÃO RESTABELECIDA.
+  > 1. O simples recebimento ou repasse de vantagem indevida por intermédio de interposta pessoa, quando inserido na própria dinâmica do delito antecedente, não configura, por si só, o crime de lavagem de capitais.
+  > 2. A caracterização do delito previsto no art. 1º da Lei n. 9.613/1998 exige a demonstração de atos autônomos de ocultação, dissimulação ou reintegração de bens, direitos ou valores, distintos daqueles necessários à consumação ou ao exaurimento da infração penal antecedente.
+  > 3. Hipótese em que a moldura fática delineada pelas instâncias ordinárias evidencia que a utilização da parte agravante como interposta pessoa se destinou exclusivamente a viabilizar o recebimento da vantagem indevida pelo parlamentar, sem a prática de condutas autônomas aptas a caracterizar a lavagem de capitais.
+  > 4. Agravo regimental provido para restabelecer a absolvição da parte agravante quanto ao delito de lavagem de capitais.
+  > (AgRg no REsp n. 1.860.570/MT, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
+
+## 559. AREsp nº 3403456 / SC (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Roubo · Reconhecimento de pessoa
+- Resumo: Reconhecimentos sem observância do art. 226 do CPP, e depoimentos que apenas os reiteram, não são prova independente (Tema 1.258/STJ); sem outra base, absolvição (art. 386, VII, do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3403456.pdf
+
+## 560. AREsp nº 3101127 / DF (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Abuso de autoridade e tortura · Reconhecimento de pessoa
+- Resumo: A inobservância do art. 226 do CPP invalida o reconhecimento como prova da autoria (Tema 1.258/STJ); cassada a condenação do recorrente, para o Tribunal reexaminar se há prova independente.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3101127.pdf

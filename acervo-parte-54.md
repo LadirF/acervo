@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 54 de 122 (decisões 531 a 540)
+# Acervo de Jurisprudência — Cury Advogados — parte 54 de 124 (decisões 531 a 540)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1102 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1117 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,62 +8,62 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 531. HC nº 1145879 / DF (STJ)
+## 531. REsp nº 2304652 / RS (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
-- Crime / Tema: Cannabis medicinal
-- Resumo: O cultivo artesanal de Cannabis para fins medicinais não preenche a tipicidade material da Lei 11.343/2006 quando comprovada a necessidade médica; HC não conhecido, salvo-conduto concedido de ofício nos limites da prescrição médica.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145879.pdf
+- Crime / Tema: Execução penal · Competência
+- Resumo: A unicidade da execução penal e o art. 51 do CP levam a multa cumulada com pena privativa cumprida em presídio estadual ao juízo estadual da execução, mesmo em condenação da Justiça Federal; recurso especial provido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2304652.pdf
 
-## 532. HC nº 1114313 / SP (STJ)
+## 532. RHC nº 252685 / RN (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: Gravidade abstrata dos crimes, reincidência, longa pena e falta grave antiga (2018) não bastam para negar o livramento condicional, ainda que se considere todo o histórico prisional (Tema 1.161/STJ); ordem de ofício cassou o acórdão e mandou o juízo da execução conceder o livramento, salvo novos impedimentos.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1114313.pdf
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: A preventiva exige risco individualizado: a reiteração apontada era só do corréu, e 515,91 g de maconha e 19,44 g de cocaína, embora com indícios de mercancia, não são quantidade expressiva para prender réu primário; preventiva revogada, ressalvadas cautelares.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-252685.pdf
 
-## 533. HC nº 1114288 / SP (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
-- Crime / Tema: Furto · Execução penal
-- Resumo: O art. 12, § 2º, do Decreto 12.790/2025 presume hipossuficiência do assistido pela Defensoria e dispensa reparação do dano para o indulto; ordem determinou novo exame dos demais requisitos.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1114288.pdf
-
-## 534. HC nº 1115617 / PR (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: A portaria que regula a inserção do atestado de trabalho no sistema não pode impedir o exame da remição (art. 126 da LEP) quando a própria administração descumpre o art. 129; HC não conhecido, ordem de ofício para o juízo da execução verificar a autenticidade do atestado e examinar o pedido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1115617.pdf
-
-## 535. HC nº 1145587 / PR (STJ)
-- Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 19/11/2026.
-- Crime / Tema: Contrabando e descaminho · Prisão e medidas cautelares · Cabimento do HC
-- Resumo: Não se mantém preso quem só não pagou a fiança, havendo cautelares do art. 319 do CPP suficientes; superada a Súmula 691, ordem concedida para aguardar o processo em liberdade, sem pagamento prévio da fiança, que continua fixada.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145587.pdf
-
-## 536. HC nº 1145208 / RS (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
-- Crime / Tema: Cannabis medicinal
-- Resumo: O plantio de maconha para fins medicinais não preenche a tipicidade material da Lei 11.343/2006 e autoriza salvo-conduto para cultivo e importação de sementes, comprovada a necessidade médica; HC não conhecido, ordem concedida de ofício nos limites do laudo agronômico e da prescrição.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145208.pdf
-
-## 537. HC nº 1144527 / SP (STJ)
+## 533. HC nº 1128021 / PR (STJ)
 - Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 19/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: O art. 9º, XV, do Decreto 12.790/2025 dispensa a reparação do dano quando presumida a incapacidade econômica (art. 12, § 2º, I: assistência pela Defensoria Pública), sem exigir voluntariedade ou arrependimento; HC não conhecido, ordem de ofício para o Juízo da execução prosseguir na análise do indulto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144527.pdf
+- Crime / Tema: Homicídio qualificado · Lesão corporal grave · Tribunal do Júri · Dosimetria
+- Resumo: No Júri, a reincidência só incide se alegada nos debates (art. 492, I, b, do CPP); a menção do réu à condenação anterior no interrogatório não supre a omissão da acusação; agravante afastada e pena reduzida para 17 anos e 8 meses.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1128021.pdf
 
-## 538. HC nº 1117613 / SP (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
-- Crime / Tema: Roubo · Receptação · Execução penal
-- Resumo: A Lei 14.843/2024 não retroage para exigir exame criminológico por fatos anteriores, e gravidade ou saldo de pena não bastam; ordem restabeleceu a progressão sem exame.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1117613.pdf
-
-## 539. HC nº 1116802 / SP (STJ)
+## 534. HC nº 1117415 / SP (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
 - Crime / Tema: Execução penal
-- Resumo: A perda de dias remidos por falta grave exige fundamentação concreta (arts. 57 e 127 da LEP), e fração máxima de 1/3 com motivação genérica é ilegal; ordem de ofício cassou a perda para nova decisão, mantidas a falta grave, a regressão e a data-base.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1116802.pdf
+- Resumo: A falta grave exige prova concreta da autoria ou participação do apenado; o vínculo afetivo com a visitante que tenta introduzir droga não a presume (responsabilidade pessoal, art. 5º, XLV, da CF); restabelecida a absolvição na falta.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1117415.pdf
 
-## 540. RHC nº 253240 / SP (STJ)
+## 535. REsp nº 2286350 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Estupro de vulnerável
+- Resumo: Nega seguimento ao recurso do MP (Súmula 83/STJ): a absolvição por atipicidade material do art. 217-A do CP, por distinguishing do Tema 918/STJ em relacionamento consentido, com ciência da família e filho em comum, está de acordo com a jurisprudência do STJ para fatos anteriores à Lei 15.353/2026; absolvição mantida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2286350.pdf
+
+## 536. REsp nº 2205536 / RS (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Furto · Dosimetria
+- Resumo: O art. 617 do CPP impede agravar qualitativamente pena substitutiva em recurso exclusivo da defesa; restabelecida a prestação pecuniária da sentença.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2205536.pdf
+
+## 537. HC nº 1145721 / SP (STJ)
+- Decisão monocrática (liminar). Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: Preventiva fundada em cerca de 10 g de cocaína e antecedente de 2014 é desproporcional (art. 282 do CPP); substituída liminarmente por comparecimento periódico e proibição de ausentar-se da comarca (art. 319, I e IV).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145721.pdf
+
+## 538. RHC nº 251170 / CE (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Organização criminosa · Corrupção ativa · Excesso de prazo · Prisão e medidas cautelares
+- Resumo: Encerrada a instrução, a Súmula 52/STJ não legitima demora desarrazoada para sentenciar réu preso; mantida a preventiva (ação complexa, dezenas de réus), recurso negado, mas ordem de ofício para sentença em até 60 dias.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-251170.pdf
+
+## 539. RHC nº 250743 / MG (STJ)
+- Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Violência doméstica · Prisão e medidas cautelares
+- Resumo: Quadro grave de saúde mental (ideação suicida com planejamento) sem psiquiatra nem tratamento contínuo na unidade prisional justifica a prisão domiciliar humanitária (art. 318, II, do CPP), com monitoração e medidas protetivas à vítima; recurso provido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-250743.pdf
+
+## 540. RHC nº 250482 / PR (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 19/11/2026.
-- Crime / Tema: Cannabis medicinal
-- Resumo: Cabe salvo-conduto (HC preventivo) para cultivo doméstico de Cannabis e importação de sementes com fins medicinais, quando há laudo médico, autorização da ANVISA e laudo agronômico; recurso provido para conceder 133 plantas e 152 sementes por ano.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-253240.pdf
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: Mesmo presentes os requisitos da preventiva, cautelares do art. 319 do CPP podem ser suficientes e adequadas, por proporcionalidade, quando a droga apreendida é pouca (8 g de cocaína) e o réu é primário; recurso provido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-250482.pdf

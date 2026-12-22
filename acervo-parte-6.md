@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 6 de 122 (decisões 51 a 60)
+# Acervo de Jurisprudência — Cury Advogados — parte 6 de 124 (decisões 51 a 60)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1102 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1117 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,80 +8,62 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 51. HC nº 1061605 / MT (STJ)
-- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 16/12/2026.
-- Crime / Tema: Execução penal · Extinção da punibilidade
-- Resumo: O indulto do art. 9º, XV, do Decreto 12.338/2024 (crime patrimonial sem violência) é hipótese autônoma, sem os limites de pena dos incisos I a III, e dispensa reparação do dano e arrependimento quando documentada hipótese do art. 12, § 2º, cuja presunção é relativa. Ordem de ofício para novo exame do pedido; indulto ainda não concedido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1061605.pdf
+## 51. RHC nº 250999 / RS (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/12/2026.
+- Crime / Tema: Crimes contra a Administração Pública · Acesso da defesa às provas · Nulidade processual
+- Resumo: Se a defesa não sabe quais provas restaram após o extravio de mídias da investigação, não se declara preclusa a resposta à acusação (art. 396-A do CPP): ela precisa conhecer o acervo para definir provas e testemunhas. RHC provido em parte: prazo reaberto e atos atingidos renovados; recebimento da denúncia mantido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-250999.pdf
 
-## 52. HC nº 1142521 / RO (STJ)
+## 52. HC nº 1101131 / SP (STJ)
 - Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 16/12/2026.
-- Crime / Tema: Homicídio qualificado · Crimes de falso · Dosimetria
-- Resumo: Afastadas quatro das cinco circunstâncias judiciais em recurso só da defesa, a pena-base tem de cair na mesma proporção (Tema 1.214/STJ); o tribunal não pode mantê-la sob o argumento de que a fração usual de 1/6 para a vetorial restante daria pena maior. Ordem de ofício reduziu a pena do homicídio qualificado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1142521.pdf
+- Crime / Tema: Estelionato · Nulidade processual
+- Resumo: É nula a sentença que condena sem descrever o fato, individualizar a conduta de cada réu nem enfrentar a tese de ausência de dolo (arts. 93, IX, da CF, 315, § 2º, 381 e 564, V, do CPP); o acórdão da apelação não supre o vício. Sentença e acórdão anulados, com extensão aos corréus; nova sentença será proferida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1101131.pdf
 
-## 53. RHC nº 280.517 / PR (STF)
-- Decisão monocrática. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 15/12/2026.
+## 53. RCD no HC nº 1142135 / MS (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 16/12/2026.
+- Crime / Tema: Estupro de vulnerável · Nulidade processual · Cabimento do HC
+- Resumo: É nulo o julgamento virtual da apelação sem intimação pessoal da Defensoria (art. 370, § 4º, do CPP; art. 128, I, da LC 80/1994); procuração a advogado particular só para vista e estudo dos autos não a afasta da causa. Ordem concedida: julgamento e trânsito em julgado anulados, alvará de soltura e apelação a ser rejulgada.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1142135.pdf
+
+## 54. RHC nº 243169 / PB (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/12/2026.
+- Crime / Tema: Estelionato · Crimes de falso · Atuação do Ministério Público
+- Resumo: Falha cartorária ou contradição nas manifestações do MP não autorizam o juiz a recusar o arquivamento do inquérito e mandar cumprir diligências; havendo patente ilegalidade ou teratologia, cabe remeter o caso à revisão do próprio MP (art. 28 do CPP; ADIs 6.298, 6.299, 6.300 e 6.305/STF). RHC provido em parte: decisão cassada, sem trancamento por excesso de prazo.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-243169.pdf
+
+## 55. RHC nº 249488 / MG (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/12/2026.
+- Crime / Tema: Corrupção passiva · Crimes contra a Administração Pública · ANPP
+- Resumo: A remessa da recusa do ANPP ao órgão superior do MP (art. 28-A, § 14, do CPP) só pode ser negada quando for evidente a falta de requisito objetivo; motivação apresentada depois de recebida a denúncia não supre a recusa genérica. Recurso provido para a revisão ministerial, suspensas a ação penal e a eficácia da sentença condenatória.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-249488.pdf
+
+## 56. AgRg no HC nº 1109463 / BA (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/12/2026.
+- Crime / Tema: Roubo · Crimes contra a dignidade sexual · Ameaça · Execução penal
+- Resumo: A reincidência é condição pessoal e alcança toda a execução, mas a fração do reincidente (art. 112 da LEP) só incide na condenação por crime da mesma categoria daquela em que a reincidência se configurou; nas demais vale a do primário, por analogia in bonam partem (Temas 1.084 e 1.354/STJ). Ordem de ofício para novo cálculo da progressão.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1109463.pdf
+
+## 57. HC nº 1096688 / RS (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 16/12/2026.
 - Crime / Tema: Receptação · Execução penal · Extinção da punibilidade
-- Resumo: No indulto do art. 9º, XV, do Decreto 12.338/2024, a representação pela Defensoria Pública presume a incapacidade econômica (art. 12, § 2º, I), na linha do RHC 280.148/PR. Reformado o acórdão do STJ que exigia arrependimento ou vontade de reparar o dano; indulto restabelecido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-280517.pdf
+- Resumo: Condenação por crime impeditivo na mesma execução não impede o indulto dos crimes não impeditivos, desde que cumpridos dois terços da pena do impeditivo (art. 7º, parágrafo único, do Decreto 12.338/2024); a soma das penas não "contamina" toda a execução. Ordem de ofício restabeleceu o indulto das condenações por receptação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1096688.pdf
 
-## 54. ARE nº 1.635.150 / RS (STF)
-- Decisão monocrática. Relatora: Min.ª Cármen Lúcia. Primeira Turma. Publicado em 15/12/2026.
-- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia
-- Resumo: Rever a despronúncia por falta de indícios de autoria exigiria reexame de provas (Súmula 279/STF), e a ofensa à Constituição seria indireta. Recurso do MP com seguimento negado: mantida a despronúncia do TJRS, que considerou insuficientes dados de celular e elementos do inquérito não confirmados em juízo (art. 155 do CPP).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1635150.pdf
+## 58. AgRg no HC nº 1121693 / MG (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 16/12/2026.
+- Crime / Tema: Homicídio no trânsito · Prescrição · Execução penal · Extinção da punibilidade
+- Resumo: Ainda que a entrega da CNH em juízo tenha interrompido a prescrição da pretensão executória (art. 117, V, do CP), o prazo volta a correr e se consuma em 4 anos se as penas restritivas de direitos não começam a ser cumpridas (arts. 109, V e parágrafo único, e 110 do CP). Ordem concedida para extinguir a punibilidade.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1121693.pdf
 
-## 55. ARE nº 1.636.518 / GO (STF)
-- Decisão monocrática. Relator: Min. Flávio Dino. Primeira Turma. Publicado em 15/12/2026.
-- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia
-- Resumo: A orientação de que a pronúncia não pode se apoiar só em elementos do inquérito, sem respaldo em prova judicial (art. 155 do CPP), alinha-se à jurisprudência do STF (Tema 154); rever a impronúncia exigiria reexame de provas (Súmula 279/STF). Recurso do MP com seguimento negado, impronúncia mantida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1636518.pdf
+## 59. HC nº 1113905 / SP (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 16/12/2026.
+- Crime / Tema: Execução penal · Prazos processuais
+- Resumo: O agravo em execução segue o rito do recurso em sentido estrito; interposto no prazo, a apresentação das razões depois dos dois dias do art. 588 do CPP é mera irregularidade e não impede o conhecimento. Ordem concedida para o Tribunal de origem prosseguir no exame do agravo.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1113905.pdf
 
-## 56. HC nº 280.958 / CE (STF)
-- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 15/12/2026.
-- Crime / Tema: Tráfico de drogas · Porte de drogas para consumo pessoal
-- Resumo: A apreensão de 58 g de maconha em 6 porções, em local conhecido por tráfico e sem prova de venda, não conduz necessariamente à conclusão de mercancia. Conduta desclassificada para o art. 28 da Lei 11.343/2006 (Tema 506/STF).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-280958.pdf
-
-## 57. RHC nº 280.781 / SP (STF)
-- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 15/12/2026.
-- Crime / Tema: Tráfico de drogas · Receptação · Tráfico privilegiado · Cabimento do HC
-- Resumo: A quantidade e a natureza da droga, por si sós, não provam dedicação ao crime nem afastam o redutor do art. 33, § 4º, da Lei 11.343/2006; e o recurso especial pendente não impede o habeas corpus contra o mesmo acórdão. Recurso provido para aplicar o redutor; fração e regime ficam para o juízo de origem.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-280781.pdf
-
-## 58. HC nº 280.881 / SC (STF)
-- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 15/12/2026.
-- Crime / Tema: Furto · Dosimetria · Cabimento do HC
-- Resumo: Reincidência e maus antecedentes não justificam o regime fechado quando a pena não passa de 4 anos e o crime não teve violência ou grave ameaça (art. 33 do CP). Ordem de ofício para fixar o semiaberto em furto qualificado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-280881.pdf
-
-## 59. AgRg no HC nº 1114739 / MG (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/12/2026.
-- Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio · Justa causa
-- Resumo: Havendo controvérsia sobre o consentimento do morador, cabe ao Estado provar sua voluntariedade; denúncia anônima sem elementos objetivos prévios não autoriza o ingresso, e a apreensão posterior não o convalida (Tema 280/STF). Provas ilícitas e ação penal trancada.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1114739.pdf
-- Ementa oficial:
-  > AGRAVO REGIMENTAL EM HABEAS CORPUS. TRÁFICO DE DROGAS. BUSCA DOMICILIAR. DENÚNCIA ANÔNIMA. AUSÊNCIA DE ELEMENTOS OBJETIVOS PRÉVIOS A CORROBORAR A NOTÍCIA. CONSENTIMENTO CONTROVERTIDO. ÔNUS ESTATAL DE DEMONSTRAR A VOLUNTARIEDADE DA AUTORIZAÇÃO. MORADORA QUE AFIRMA ESTAR AUSENTE NO MOMENTO DO INGRESSO. RELATOS POLICIAIS. VALIDADE PROBATÓRIA QUE NÃO AFASTA O ÔNUS DO ESTADO. TEMA 280 DO STF. INEXIGÊNCIA DE DILIGÊNCIAS PRÉVIAS COMO REQUISITO AUTÔNOMO. AUSÊNCIA, NO CASO, DE FUNDADAS RAZÕES ANTERIORES AO INGRESSO. APREENSÃO POSTERIOR QUE NÃO CONVALIDA A MEDIDA. PROVAS ILÍCITAS. ESVAZIAMENTO DO SUPORTE PROBATÓRIO DA ACUSAÇÃO. TRANCAMENTO.
-  > 1. A utilização do habeas corpus em substituição ao recurso ordinário não impede o reconhecimento de constrangimento ilegal manifesto, aferível mediante prova pré-constituída.
-  > 2. A ausência de diligências prévias não foi erigida a requisito autônomo para o ingresso domiciliar. O que se verifica é a inexistência, antes da entrada no imóvel, de elementos objetivos independentes aptos a corroborar a denúncia anônima e a indicar situação de flagrante delito no interior da residência.
-  > 3. Embora a Constituição não imponha forma escrita ou registro audiovisual como condição absoluta de validade do consentimento, havendo controvérsia concreta sobre a própria existência da autorização, incumbe ao Estado demonstrar sua voluntariedade de modo idôneo.
-  > 4. Os depoimentos policiais constituem meio de prova válido, mas não dispensam a demonstração da regularidade do ingresso quando a moradora afirma que sequer estava presente no início da diligência. A incerteza acerca do consentimento não pode ser resolvida em desfavor da garantia constitucional da inviolabilidade domiciliar.
-  > 5. A apreensão de drogas e balança de precisão, por constituir resultado da busca, não fornece fundamento retrospectivo para legitimar o ingresso.
-  > 6. Excluídas as provas obtidas na diligência e aquelas delas derivadas, e inexistindo fonte probatória independente indicada nos autos, subsiste ausência de justa causa para a persecução penal.
-  > 7. Agravo regimental improvido.
-  > (AgRg no HC n. 1.114.739/MG, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 10/12/2026, DJEN de 15/12/2026.)
-
-## 60. HC nº 1112047 / RS (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/12/2026.
-- Crime / Tema: Tráfico de drogas · Fundada suspeita
-- Resumo: A fundada suspeita do art. 244 do CPP exige elementos concretos anteriores à busca. No caso, o acórdão que reformou a absolvição não superou o que a sentença extraiu das imagens da abordagem, e o local de traficância não supriu a suspeita. Busca pessoal ilícita; absolvição restabelecida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1112047.pdf
-- Ementa oficial:
-  > PENAL E PROCESSUAL PENAL. HABEAS CORPUS. TRÁFICO DE DROGAS. BUSCA PESSOAL. AUSÊNCIA DE FUNDADA SUSPEITA. ART. 244 DO CÓDIGO DE PROCESSO PENAL. SENTENÇA ABSOLUTÓRIA. ANÁLISE DAS IMAGENS DA ABORDAGEM. ACÓRDÃO QUE CONSIDEROU LEGÍTIMA A BUSCA A PARTIR DA ALTERAÇÃO DE DIREÇÃO E DA SIMULAÇÃO DE CONVERSA COM PESSOA EM SACADA. CIRCUNSTÂNCIAS NÃO CONFIRMADAS PELAS IMAGENS, CONFORME CONSIGNADO NA SENTENÇA. LOCAL DE INTENSA TRAFICÂNCIA. ELEMENTO QUE, NAS CIRCUNSTÂNCIAS DO CASO, NÃO SUPRE A AUSÊNCIA DE FUNDADA SUSPEITA INDIVIDUALIZADA. ILICITUDE DA BUSCA PESSOAL. PROVAS DELA DECORRENTES. RESTABELECIMENTO DA SENTENÇA ABSOLUTÓRIA.
-  > 1. A fundada suspeita exigida pelo art. 244 do Código de Processo Penal deve decorrer de elementos concretos existentes antes da realização da busca pessoal.
-  > 2. A sentença, após examinar os registros audiovisuais apresentados pela defesa, concluiu que o paciente não havia alterado sua direção ao avistar a guarnição, mas apenas parado na via, sendo imediatamente abordado pelos policiais que se aproximavam em sentido contrário. Também consignou que as imagens não confirmavam a alegada simulação de conversa com pessoa em uma sacada e que somente um dos policiais mencionara a existência de volume na região da cintura.
-  > 3. O acórdão, ao reformar a absolvição, considerou que a alteração da dinâmica de deslocamento do paciente e a simulação de conversa, somadas à circunstância de a abordagem ter ocorrido em local de intensa traficância, caracterizariam fundada suspeita. Todavia, não afastou as constatações extraídas das imagens pelo Juízo de primeiro grau, conferindo-lhes interpretação diversa.
-  > 4. Ausente fundada suspeita, são ilícitas a busca pessoal e as provas dela decorrentes, impondo-se o restabelecimento da sentença absolutória.
-  > 5. Ordem concedida.
-  > (HC n. 1.112.047/RS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 10/12/2026, DJEN de 15/12/2026.)
+## 60. AgRg no HC nº 1126054 / SP (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/12/2026.
+- Crime / Tema: Receptação · Organização criminosa · Dosimetria
+- Resumo: A pena-base da receptação qualificada (art. 180, § 1º, do CP) não pode subir pelos verbos do tipo, pela atividade comercial que já a qualifica, por circunstância pessoal de corréu nem pelo vínculo com a organização criminosa já punido em concurso material (bis in idem). De ofício, pena-base no mínimo e pena total reduzida para 8 anos e 4 meses; mantido o regime fechado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1126054.pdf

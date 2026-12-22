@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 119 de 122 (decisões 1181 a 1190)
+# Acervo de Jurisprudência — Cury Advogados — parte 119 de 124 (decisões 1181 a 1190)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1102 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1117 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,102 +8,102 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 1181. Súmula nº 243 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Corte Especial em 11/12/2000. Publicado em 05/02/2001.
-- Crime / Tema: Suspensão condicional do processo · Continuidade delitiva
-- Resumo: Sursis processual não cabe em concurso material, formal ou continuidade se a pena mínima, somada ou aumentada, passar de 1 ano.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-243.pdf
-- Ementa oficial:
-  > O benefício da suspensão do processo não é aplicável em relação às infrações penais cometidas em concurso material, concurso formal ou continuidade delitiva, quando a pena mínima cominada, seja pelo somatório, seja pela incidência da majorante, ultrapassar o limite de um (01) ano.
-  > (Súmula n. 243, Corte Especial, julgado em 11/12/2000, DJ de 5/2/2001.)
-
-## 1182. Súmula nº 241 (STJ)
+## 1181. Súmula nº 444 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 23/08/2000. Publicado em 15/09/2000.
+- Súmula aprovada pela Terceira Seção em 28/04/2010. Publicado em 13/05/2010.
 - Crime / Tema: Dosimetria
-- Resumo: A reincidência não pode ser agravante e, ao mesmo tempo, circunstância judicial (bis in idem).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-241.pdf
+- Resumo: Inquéritos e ações penais em curso não podem agravar a pena-base.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-444.pdf
 - Ementa oficial:
-  > A reincidência penal não pode ser considerada como circunstância agravante e, simultaneamente, como circunstância judicial.
-  > (Súmula n. 241, Terceira Seção, julgado em 23/8/2000, DJ de 15/9/2000.)
+  > É vedada a utilização de inquéritos policiais e ações penais em curso para agravar a pena-base.
+  > (Súmula n. 444, Terceira Seção, julgado em 28/4/2010, DJe de 13/5/2010.)
 
-## 1183. Súmula nº 234 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 13/12/1999. Publicado em 07/02/2000.
-- Crime / Tema: Atuação do Ministério Público
-- Resumo: Membro do MP que participou da investigação não fica impedido nem suspeito para denunciar.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-234.pdf
-- Ementa oficial:
-  > A participação de membro do Ministério Público na fase investigatória criminal não acarreta o seu impedimento ou suspeição para o oferecimento da denúncia.
-  > (Súmula n. 234, Terceira Seção, julgado em 13/12/1999, DJ de 7/2/2000.)
-
-## 1184. Súmula nº 231 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 22/09/1999. Publicado em 15/10/1999.
-- Crime / Tema: Dosimetria
-- Resumo: Atenuante não reduz a pena abaixo do mínimo legal.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-231.pdf
-- Ementa oficial:
-  > A incidência da circunstância atenuante não pode conduzir à redução da pena abaixo do mínimo legal.
-  > (Súmula n. 231, Terceira Seção, julgado em 22/9/1999, DJ de 15/10/1999.)
-
-## 1185. Súmula nº 220 (STJ)
+## 1182. Súmula Vinculante nº 26 (STF)
 - **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 12/05/1999. Publicado em 19/05/1999.
+- Súmula vinculante aprovada pelo Plenário em 16/12/2009. Publicado em 23/12/2009.
+- Crime / Tema: Execução penal
+- Resumo: Progressão em crime hediondo observa a inconstitucionalidade do art. 2º da Lei 8.072/1990; exame criminológico só fundamentado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sv-26.pdf
+- Ementa oficial:
+  > Para efeito de progressão de regime no cumprimento de pena por crime hediondo, ou equiparado, o juízo da execução observará a inconstitucionalidade do art. 2º da Lei 8.072, de 25 de julho de 1990, sem prejuízo de avaliar se o condenado preenche, ou não, os requisitos objetivos e subjetivos do benefício, podendo determinar, para tal fim, de modo fundamentado, a realização de exame criminológico.
+  > (STF, Súmula Vinculante n. 26, Tribunal Pleno, aprovada em 16/12/2009, DJe de 23/12/2009.)
+
+## 1183. Súmula nº 415 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 09/12/2009. Publicado em 16/12/2009.
 - Crime / Tema: Prescrição
-- Resumo: A reincidência não influi no prazo da prescrição da pretensão punitiva.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-220.pdf
+- Resumo: O período de suspensão do prazo prescricional é regulado pelo máximo da pena cominada.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-415.pdf
 - Ementa oficial:
-  > A reincidência não influi no prazo da prescrição da pretensão punitiva.
-  > (Súmula n. 220, Terceira Seção, julgado em 12/5/1999, DJ de 19/5/1999.)
+  > O período de suspensão do prazo prescricional é regulado pelo máximo da pena cominada.
+  > (Súmula n. 415, Terceira Seção, julgado em 9/12/2009, DJe de 16/12/2009.)
 
-## 1186. Súmula nº 208 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 27/05/1998. Publicado em 03/06/1998.
-- Crime / Tema: Crimes contra a Administração Pública · Competência
-- Resumo: Prefeito que desvia verba sujeita a prestação de contas a órgão federal responde na Justiça Federal.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-208.pdf
+## 1184. Súmula Vinculante nº 24 (STF)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula vinculante aprovada pelo Plenário em 02/12/2009. Publicado em 11/12/2009.
+- Crime / Tema: Crimes contra a ordem tributária · Justa causa
+- Resumo: Crime material contra a ordem tributária (art. 1º, I a IV, da Lei 8.137/1990) só se tipifica após o lançamento definitivo do tributo.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sv-24.pdf
 - Ementa oficial:
-  > Compete à Justiça Federal processar e julgar prefeito municipal por desvio de verba sujeita a prestação de contas perante órgão federal.
-  > (Súmula n. 208, Terceira Seção, julgado em 27/5/1998, DJ de 3/6/1998.)
+  > Não se tipifica crime material contra a ordem tributária, previsto no art. 1º, incisos I a IV, da Lei 8.137/1990, antes do lançamento definitivo do tributo.
+  > (STF, Súmula Vinculante n. 24, Tribunal Pleno, aprovada em 2/12/2009, DJe de 11/12/2009.)
 
-## 1187. Súmula nº 209 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 27/05/1998. Publicado em 03/06/1998.
-- Crime / Tema: Crimes contra a Administração Pública · Competência
-- Resumo: Prefeito que desvia verba já incorporada ao patrimônio municipal responde na Justiça Estadual.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-209.pdf
+## 1185. Súmula Vinculante nº 14 (STF)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula vinculante aprovada pelo Plenário em 02/02/2009. Publicado em 09/02/2009.
+- Crime / Tema: Acesso da defesa às provas
+- Resumo: A defesa tem direito de acesso amplo aos elementos de prova já documentados na investigação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sv-14.pdf
 - Ementa oficial:
-  > Compete à Justiça Estadual processar e julgar prefeito por desvio de verba transferida e incorporada ao patrimônio municipal.
-  > (Súmula n. 209, Terceira Seção, julgado em 27/5/1998, DJ de 3/6/1998.)
+  > É direito do defensor, no interesse do representado, ter acesso amplo aos elementos de prova que, já documentados em procedimento investigatório realizado por órgão com competência de polícia judiciária, digam respeito ao exercício do direito de defesa.
+  > (STF, Súmula Vinculante n. 14, Tribunal Pleno, aprovada em 2/2/2009, DJe de 9/2/2009.)
 
-## 1188. Súmula nº 200 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 22/10/1997. Publicado em 29/10/1997.
-- Crime / Tema: Crimes de falso · Competência
-- Resumo: Uso de passaporte falso: competente o juízo federal do lugar da consumação.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-200.pdf
+## 1186. Súmula Vinculante nº 11 (STF)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula vinculante aprovada pelo Plenário em 13/08/2008. Publicado em 22/08/2008.
+- Crime / Tema: Prisão e medidas cautelares · Nulidade processual
+- Resumo: Algemas só com resistência, receio de fuga ou perigo, justificados por escrito, sob pena de nulidade da prisão ou do ato.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sv-11.pdf
 - Ementa oficial:
-  > O juízo federal competente para processar e julgar acusado de crime de uso de passaporte falso é o do lugar onde o delito se consumou.
-  > (Súmula n. 200, Terceira Seção, julgado em 22/10/1997, DJ de 29/10/1997.)
+  > Só é lícito o uso de algemas em casos de resistência e de fundado receio de fuga ou de perigo à integridade física própria ou alheia, por parte do preso ou de terceiros, justificada a excepcionalidade por escrito, sob pena de responsabilidade disciplinar, civil e penal do agente ou da autoridade e de nulidade da prisão ou do ato processual a que se refere, sem prejuízo da responsabilidade civil do Estado.
+  > (STF, Súmula Vinculante n. 11, Tribunal Pleno, aprovada em 13/8/2008, DJe de 22/8/2008.)
 
-## 1189. Súmula nº 191 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 25/06/1997. Publicado em 01/08/1997.
-- Crime / Tema: Prescrição · Pronúncia · Tribunal do Júri
-- Resumo: A pronúncia interrompe a prescrição, mesmo que o Júri depois desclassifique o crime.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-191.pdf
+## 1187. Súmula nº 347 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 23/04/2008. Publicado em 29/04/2008.
+- Crime / Tema: Prisão e medidas cautelares
+- Resumo: O conhecimento da apelação do réu independe de sua prisão.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-347.pdf
 - Ementa oficial:
-  > A pronúncia é causa interruptiva da prescrição, ainda que o Tribunal do Júri venha a desclassificar o crime.
-  > (Súmula n. 191, Terceira Seção, julgado em 25/6/1997, DJ de 1/8/1997.)
+  > O conhecimento de recurso de apelação do réu independe de sua prisão.
+  > (Súmula n. 347, Terceira Seção, julgado em 23/4/2008, DJe de 29/4/2008.)
 
-## 1190. Súmula nº 192 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 25/06/1997. Publicado em 01/08/1997.
-- Crime / Tema: Execução penal · Competência
-- Resumo: Condenado pela Justiça Federal, Militar ou Eleitoral em presídio estadual: execução pelo juízo estadual.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-192.pdf
+## 1188. Súmula nº 341 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 27/06/2007. Publicado em 13/08/2007.
+- Crime / Tema: Execução penal
+- Resumo: Frequência a curso de ensino formal dá remição de pena no regime fechado ou semiaberto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-341.pdf
 - Ementa oficial:
-  > Compete ao juízo das execuções penais do Estado a execução das penas impostas a sentenciados pela Justiça Federal, Militar ou Eleitoral, quando recolhidos a estabelecimentos sujeitos a administração estadual.
-  > (Súmula n. 192, Terceira Seção, julgado em 25/6/1997, DJ de 1/8/1997.)
+  > A freqüência a curso de ensino formal é causa de remição de parte do tempo de execução de pena sob regime fechado ou semi-aberto.
+  > (Súmula n. 341, Terceira Seção, julgado em 27/6/2007, DJ de 13/8/2007.)
+
+## 1189. Súmula nº 342 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 27/06/2007. Publicado em 13/08/2007.
+- Crime / Tema: Ato infracional (ECA)
+- Resumo: No procedimento socioeducativo, é nula a desistência de outras provas diante da confissão do adolescente.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-342.pdf
+- Ementa oficial:
+  > No procedimento para aplicação de medida sócio-educativa, é nula a desistência de outras provas em face da confissão do adolescente.
+  > (Súmula n. 342, Terceira Seção, julgado em 27/6/2007, DJ de 13/8/2007.)
+
+## 1190. Súmula nº 337 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 09/05/2007. Publicado em 16/05/2007.
+- Crime / Tema: Suspensão condicional do processo
+- Resumo: Cabe sursis processual na desclassificação do crime e na procedência parcial da acusação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-337.pdf
+- Ementa oficial:
+  > É cabível a suspensão condicional do processo na desclassificação do crime e na procedência parcial da pretensão punitiva.
+  > (Súmula n. 337, Terceira Seção, julgado em 9/5/2007, DJ de 16/5/2007.)

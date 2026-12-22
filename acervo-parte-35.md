@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 35 de 122 (decisões 341 a 350)
+# Acervo de Jurisprudência — Cury Advogados — parte 35 de 124 (decisões 341 a 350)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1102 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1117 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,62 +8,62 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 341. HC nº 1128793 / RS (STJ)
+## 341. HC nº 1127760 / SP (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Homicídio qualificado · Dosimetria · Confissão espontânea
+- Resumo: Confissão parcial, acompanhada de versão defensiva, não afasta a atenuante do art. 65, III, "d", do CP (Tema 1.194/STJ), aplicada na fração de 1/12; ordem parcialmente concedida, mantidas a pena-base e as qualificadoras.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1127760.pdf
+
+## 342. HC nº 1140244 / RJ (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Associação para o tráfico · Tráfico de drogas · Prova digital
+- Resumo: O acesso policial aos dados do celular apreendido em flagrante, sem autorização judicial, torna ilícita a prova e os atos dela decorrentes; a ilicitude, porém, não trancou o processo nem afastou a preventiva, mantida por elementos independentes.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1140244.pdf
+
+## 343. HC nº 1123875 / SP (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Confissão espontânea · Dosimetria · Colaboração premiada
+- Resumo: Colaboração do réu essencial para localizar as drogas ocultas enseja a causa de diminuição do art. 41 da Lei 11.343/2006, cumulável com a atenuante da confissão (compensada proporcionalmente com a multirreincidência); pena reduzida para 5 anos, 5 meses e 10 dias.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1123875.pdf
+
+## 344. HC nº 1125545 / SP (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Lavagem de dinheiro · Organização criminosa · Acesso da defesa às provas · Prova digital
-- Resumo: A seleção do material pela polícia delimita o que sustenta a acusação, mas não o que a defesa pode conhecer: assegurado o acesso à integralidade do material apreendido e dos dados extraídos e analisados, inclusive mídias sem relatório, sob cautelas fixadas pelo juízo, com reabertura do prazo da resposta à acusação.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1128793.pdf
+- Crime / Tema: Crimes contra a dignidade sexual · Dosimetria · Confissão espontânea
+- Resumo: Menoridade relativa (a ressalva da Lei 15.160/2025 não retroage) e confissão usada na condenação são atenuantes obrigatórias, limitadas ao mínimo legal (Súmula 231/STJ); pena reduzida de ofício para 1 ano e 2 meses, mantida a condenação por importunação sexual.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1125545.pdf
 
-## 342. RHC nº 253346 / MG (STJ)
+## 345. HC nº 1129864 / SP (STJ)
 - Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Adulteração de sinal identificador de veículo · Prisão e medidas cautelares
-- Resumo: A preventiva exige fundamentação concreta e não se sustenta em gravidade abstrata nem em ação penal anterior encerrada por ANPP; recurso provido para responder solto, sem prejuízo de nova prisão com fundamento concreto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-253346.pdf
+- Crime / Tema: Violência doméstica · Perseguição · Prisão e medidas cautelares
+- Resumo: A preventiva mantida na sentença só para "viabilizar a execução da pena", após absolvição pelo crime que a motivou, é ilegal; o tribunal não pode supri-la com fundamentos inéditos em habeas corpus exclusivo da defesa, e o semiaberto é incompatível com a custódia plena; preventiva revogada e substituída por cautelares diversas.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1129864.pdf
 
-## 343. REsp nº 2264263 / SP (STJ)
-- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Organização criminosa · Lavagem de dinheiro · Dosimetria · Continuidade delitiva
-- Resumo: A continuidade delitiva (art. 71 do CP) não se cumula com a majorante do art. 1º, § 4º, da Lei 9.613/1998 quando ambas se apoiam nos mesmos fatos de lavagem, prevalecendo a majorante; penas a redimensionar, mantida a condenação.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2264263.pdf
+## 346. HC nº 1124956 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Roubo · Prisão e medidas cautelares
+- Resumo: Mantida a preventiva, a custódia deve ser compatibilizada com o regime semiaberto fixado na sentença, para não impor ao réu situação mais gravosa; ordem concedida de ofício só nesse ponto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1124956.pdf
 
-## 344. REsp nº 2304992 / SP (STJ)
-- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Adulteração de sinal identificador de veículo · Dosimetria
-- Resumo: Prisão em flagrante por fato posterior, em outro processo ainda sem desfecho, não é fundamento idôneo para negar a substituição da pena por restritivas de direitos (art. 44 do CP); recurso provido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2304992.pdf
-
-## 345. REsp nº 2296586 / PA (STJ)
+## 347. HC nº 1105657 / PA (STJ)
 - Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Furto
-- Resumo: O furto não se consuma quando o agente é detido ainda no interior do estabelecimento, antes de o bem sair da esfera de vigilância da vítima: falta a inversão da posse (arts. 14, II, e 155 do CP; distinguishing do Tema 934/STJ); tentativa reconhecida, pena de 8 meses.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2296586.pdf
-
-## 346. RHC nº 253096 / SC (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
-- Resumo: Ainda que fundada em reiteração delitiva (reincidência específica), a preventiva por tráfico pode ser substituída por cautelares do art. 319 do CPP quando a conduta é de baixa gravidade (16 g de maconha), sem violência ou grave ameaça e sem envolvimento atual com grupo criminoso; recurso parcialmente provido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-253096.pdf
-
-## 347. REsp nº 2297484 / RS (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Violência doméstica · Dosimetria
-- Resumo: Na lesão corporal qualificada do art. 129, § 13, do CP, a agravante do art. 61, II, "f", não incide, sob pena de bis in idem; o Tema 1.197/STJ (paradigma do § 9º) não se aplica por distinguishing; recurso do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2297484.pdf
-
-## 348. HC nº 1144176 / RS (STJ)
-- Decisão monocrática. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
-- Resumo: Apreensão de 79 g de maconha e uma muda não justifica a fração mínima do tráfico privilegiado, mas balança, máquina de cartão e dinheiro afastam os 2/3; fixada a fração de 1/2, mantidos o semiaberto e a vedação de restritivas.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144176.pdf
+- Resumo: Quantidade não expressiva de droga (99 porções de oxi, cerca de 24,5 g, e R$ 50,00) não justifica fração inferior a 2/3 no tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006); pena reduzida de ofício para 1 ano e 8 meses, em regime aberto e com substituição por restritivas.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1105657.pdf
 
-## 349. HC nº 1121085 / RS (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: Faltas e atrasos ao trabalho externo sempre justificados e ligados a doença afastam o dolo e não configuram falta grave, mesmo sem atestado médico oficial; restabelecida a decisão do juízo da execução que acolheu a justificativa.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1121085.pdf
-
-## 350. HC nº 1145845 / SP (STJ)
+## 348. RHC nº 240665 / BA (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
-- Resumo: A preventiva exige necessidade concreta (CPP, art. 312); posse de 379,93 g de maconha e fuga na abordagem, em réu primário com emprego lícito, não a justificam; substituída por cautelares.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145845.pdf
+- Crime / Tema: Violência doméstica · Excesso de prazo · Prisão e medidas cautelares
+- Resumo: Preso há quase um ano sem início da instrução, por demora atribuível ao aparato estatal (mais de 3 meses à espera de defensor), o acusado tem a preventiva relaxada por excesso de prazo (art. 129, § 13, do CP); recurso provido, facultadas medidas protetivas e cautelares do art. 319 do CPP.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-240665.pdf
+
+## 349. AgRg no HC nº 1130118 / SP (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
+- Resumo: Quantidade e variedade de drogas, sem prova direta de dedicação estável ao tráfico nem de vínculo com organização criminosa, não afastam o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006) de réu primário e de bons antecedentes; reduzida a pena a 1 ano, 11 meses e 10 dias, em regime semiaberto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1130118.pdf
+
+## 350. HC nº 1138964 / SP (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Dosimetria
+- Resumo: Reincidência específica como único fundamento só justifica aumento superior a 1/6 em casos excepcionais e com fundamentação concreta (Tema 1.172); reduzido o aumento de 1/3 para 1/6, a pena cai de 10 anos para 8 anos e 9 meses, mantido o regime fechado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1138964.pdf

@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 118 de 122 (decisões 1171 a 1180)
+# Acervo de Jurisprudência — Cury Advogados — parte 118 de 124 (decisões 1171 a 1180)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1102 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1117 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,105 +8,102 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 1171. Súmula Vinculante nº 11 (STF)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula vinculante aprovada pelo Plenário em 13/08/2008. Publicado em 22/08/2008.
-- Crime / Tema: Prisão e medidas cautelares · Nulidade processual
-- Resumo: Algemas só com resistência, receio de fuga ou perigo, justificados por escrito, sob pena de nulidade da prisão ou do ato.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sv-11.pdf
-- Ementa oficial:
-  > Só é lícito o uso de algemas em casos de resistência e de fundado receio de fuga ou de perigo à integridade física própria ou alheia, por parte do preso ou de terceiros, justificada a excepcionalidade por escrito, sob pena de responsabilidade disciplinar, civil e penal do agente ou da autoridade e de nulidade da prisão ou do ato processual a que se refere, sem prejuízo da responsabilidade civil do Estado.
-  > (STF, Súmula Vinculante n. 11, Tribunal Pleno, aprovada em 13/8/2008, DJe de 22/8/2008.)
-
-## 1172. Súmula nº 347 (STJ)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 23/04/2008. Publicado em 29/04/2008.
-- Crime / Tema: Prisão e medidas cautelares
-- Resumo: O conhecimento da apelação do réu independe de sua prisão.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-347.pdf
-- Ementa oficial:
-  > O conhecimento de recurso de apelação do réu independe de sua prisão.
-  > (Súmula n. 347, Terceira Seção, julgado em 23/4/2008, DJe de 29/4/2008.)
-
-## 1173. Súmula nº 341 (STJ)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 27/06/2007. Publicado em 13/08/2007.
-- Crime / Tema: Execução penal
-- Resumo: Frequência a curso de ensino formal dá remição de pena no regime fechado ou semiaberto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-341.pdf
-- Ementa oficial:
-  > A freqüência a curso de ensino formal é causa de remição de parte do tempo de execução de pena sob regime fechado ou semi-aberto.
-  > (Súmula n. 341, Terceira Seção, julgado em 27/6/2007, DJ de 13/8/2007.)
-
-## 1174. Súmula nº 342 (STJ)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 27/06/2007. Publicado em 13/08/2007.
-- Crime / Tema: Ato infracional (ECA)
-- Resumo: No procedimento socioeducativo, é nula a desistência de outras provas diante da confissão do adolescente.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-342.pdf
-- Ementa oficial:
-  > No procedimento para aplicação de medida sócio-educativa, é nula a desistência de outras provas em face da confissão do adolescente.
-  > (Súmula n. 342, Terceira Seção, julgado em 27/6/2007, DJ de 13/8/2007.)
-
-## 1175. Súmula nº 337 (STJ)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 09/05/2007. Publicado em 16/05/2007.
-- Crime / Tema: Suspensão condicional do processo
-- Resumo: Cabe sursis processual na desclassificação do crime e na procedência parcial da acusação.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-337.pdf
-- Ementa oficial:
-  > É cabível a suspensão condicional do processo na desclassificação do crime e na procedência parcial da pretensão punitiva.
-  > (Súmula n. 337, Terceira Seção, julgado em 9/5/2007, DJ de 16/5/2007.)
-
-## 1176. Súmula nº 338 (STJ)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 09/05/2007. Publicado em 16/05/2007.
-- Crime / Tema: Ato infracional (ECA) · Prescrição
-- Resumo: A prescrição penal se aplica às medidas socioeducativas.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-338.pdf
-- Ementa oficial:
-  > A prescrição penal é aplicável nas medidas sócio-educativas.
-  > (Súmula n. 338, Terceira Seção, julgado em 9/5/2007, DJ de 16/5/2007.)
-
-## 1177. Inq nº 1.674 / PA (STF)
-- Decisão colegiada. Relator: Min. Ilmar Galvão; redator do acórdão: Min. Sepúlveda Pertence. Plenário. Publicado em 01/08/2003.
-- Crime / Tema: Crimes contra a honra · Imunidade do advogado
-- Resumo: Pelo art. 7º, § 2º, do Estatuto da OAB, a imunidade profissional do advogado cobre injúria e difamação dirigidas ao juiz, desde que pertinentes à causa. Isso superou a jurisprudência do art. 142 do CP; a suspensão cautelar no STF só atingiu o desacato. A imunidade alcança a manifestação à imprensa do Advogado-Geral da União sobre despacho em causa contra a União. Queixa-crime extinta, por maioria.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-inq-1674.pdf
-- Ementa oficial:
-  > Crime contra a honra: imunidade profissional do advogado: compreensão da ofensa a Juiz, desde que tenha alguma pertinência à causa.
-  > 1. O artigo 7º, §2º, da L. 8.906/94(Estatuto da Advocacia e da OAB) superou a jurisprudência formada sob o art. 142, C. Penal, que excluía do âmbito da imunidade profissional do advogado a injúria ou a difamação do juiz da causa.
-  > 2. Sob a lei nova, a imunidade do advogado se estende à eventual ofensa irrogada ao juiz, desde que pertinente à causa que defende.
-  > 3. O STF só deferiu a suspensão cautelar, no referido art. 7º §2º, EAOAB, da extensão da imunidade à hipótese de desacato: nem um só voto entendeu plausível a argüição de inconstitucionalidade quanto à injúria ou à difamação.
-  > 4. A imunidade profissional cobre, assim, manifestação pela imprensa do Advogado Geral da União, que teria utilizado expressão depreciativa a despacho judicial em causa contra ela movida.
-  > (STF, Inq n. 1.674/PA, relator Ministro Ilmar Galvão, redator do acórdão Ministro Sepúlveda Pertence, Tribunal Pleno, julgado em 6/9/2001, DJ de 1/8/2003.)
-
-## 1178. Súmula nº 273 (STJ)
+## 1171. Súmula nº 502 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 11/09/2002. Publicado em 19/09/2002.
-- Crime / Tema: Nulidade processual
-- Resumo: Intimada a defesa da expedição da precatória, não é preciso intimá-la da data da audiência no juízo deprecado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-273.pdf
+- Súmula aprovada pela Terceira Seção em 23/10/2013. Publicado em 28/10/2013.
+- Crime / Tema: Violação de direito autoral
+- Resumo: Expor à venda CDs e DVDs piratas é crime do art. 184, § 2º, do CP.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-502.pdf
 - Ementa oficial:
-  > Intimada a defesa da expedição da carta precatória, torna-se desnecessária intimação da data da audiência no juízo deprecado.
-  > (Súmula n. 273, Terceira Seção, julgado em 11/9/2002, DJ de 19/9/2002.)
+  > Presentes a materialidade e a autoria, afigura-se típica, em relação ao crime previsto no art. 184, § 2º, do CP, a conduta de expor à venda CDs e DVDs piratas.
+  > (Súmula n. 502, Terceira Seção, julgado em 23/10/2013, DJe de 28/10/2013.)
 
-## 1179. Súmula nº 265 (STJ)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 22/05/2002. Publicado em 29/05/2002.
-- Crime / Tema: Ato infracional (ECA)
-- Resumo: Regressão de medida socioeducativa exige a oitiva prévia do adolescente.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-265.pdf
+## 1172. Súmula nº 491 (STJ)
+- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
+- Súmula aprovada pela Terceira Seção em 08/08/2012. Publicado em 13/08/2012.
+- Crime / Tema: Execução penal
+- Resumo: É inadmissível a progressão de regime per saltum.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-491.pdf
 - Ementa oficial:
-  > É necessária a oitiva do menor infrator antes de decretar-se a regressão da medida sócio-educativa.
-  > (Súmula n. 265, Terceira Seção, julgado em 22/5/2002, DJ de 29/5/2002.)
+  > É inadmissível a chamada progressão per saltum de regime prisional.
+  > (Súmula n. 491, Terceira Seção, julgado em 8/8/2012, DJe de 13/8/2012.)
 
-## 1180. Súmula nº 269 (STJ)
+## 1173. Súmula nº 492 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 22/05/2002. Publicado em 29/05/2002.
+- Súmula aprovada pela Terceira Seção em 08/08/2012. Publicado em 13/08/2012.
+- Crime / Tema: Ato infracional (ECA) · Tráfico de drogas
+- Resumo: Ato infracional análogo ao tráfico, por si só, não impõe internação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-492.pdf
+- Ementa oficial:
+  > O ato infracional análogo ao tráfico de drogas, por si só, não conduz obrigatoriamente à imposição de medida socioeducativa de internação do adolescente.
+  > (Súmula n. 492, Terceira Seção, julgado em 8/8/2012, DJe de 13/8/2012.)
+
+## 1174. Súmula nº 493 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 08/08/2012. Publicado em 13/08/2012.
+- Crime / Tema: Execução penal
+- Resumo: Pena substitutiva (art. 44 do CP) não pode ser condição especial do regime aberto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-493.pdf
+- Ementa oficial:
+  > É inadmissível a fixação de pena substitutiva (art. 44 do CP) como condição especial ao regime aberto.
+  > (Súmula n. 493, Terceira Seção, julgado em 8/8/2012, DJe de 13/8/2012.)
+
+## 1175. Súmula nº 471 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 23/02/2011. Publicado em 28/02/2011.
+- Crime / Tema: Execução penal
+- Resumo: Crime hediondo anterior à Lei 11.464/2007 segue o art. 112 da LEP (1/6) para progressão.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-471.pdf
+- Ementa oficial:
+  > Os condenados por crimes hediondos ou assemelhados cometidos antes da vigência da Lei n. 11.464/2007 sujeitam-se ao disposto no art. 112 da Lei n. 7.210/1984 (Lei de Execução Penal) para a progressão de regime prisional.
+  > (Súmula n. 471, Terceira Seção, julgado em 23/2/2011, DJe de 28/2/2011.)
+
+## 1176. Súmula nº 455 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 25/08/2010. Publicado em 08/09/2010.
+- Crime / Tema: Produção antecipada de provas
+- Resumo: Produção antecipada de provas do art. 366 do CPP exige fundamentação concreta; não basta o decurso do tempo.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-455.pdf
+- Ementa oficial:
+  > A decisão que determina a produção antecipada de provas com base no art. 366 do CPP deve ser concretamente fundamentada, não a justificando unicamente o mero decurso do tempo.
+  > (Súmula n. 455, Terceira Seção, julgado em 25/8/2010, DJe de 8/9/2010.)
+
+## 1177. Súmula nº 438 (STJ)
+- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
+- Súmula aprovada pela Terceira Seção em 28/04/2010. Publicado em 13/05/2010.
+- Crime / Tema: Prescrição
+- Resumo: É inadmissível a prescrição virtual, com base em pena hipotética.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-438.pdf
+- Ementa oficial:
+  > É inadmissível a extinção da punibilidade pela prescrição da pretensão punitiva com fundamento em pena hipotética, independentemente da existência ou sorte do processo penal.
+  > (Súmula n. 438, Terceira Seção, julgado em 28/4/2010, DJe de 13/5/2010.)
+
+## 1178. Súmula nº 440 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 28/04/2010. Publicado em 13/05/2010.
 - Crime / Tema: Dosimetria
-- Resumo: Reincidente com pena de até 4 anos e circunstâncias judiciais favoráveis pode começar no semiaberto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-269.pdf
+- Resumo: Pena-base no mínimo legal impede regime mais gravoso fundado só na gravidade abstrata do delito.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-440.pdf
 - Ementa oficial:
-  > É admissível a adoção do regime prisional semi-aberto aos reincidentes condenados a pena igual ou inferior a quatro anos se favoráveis as circunstâncias judiciais.
-  > (Súmula n. 269, Terceira Seção, julgado em 22/5/2002, DJ de 29/5/2002.)
+  > Fixada a pena-base no mínimo legal, é vedado o estabelecimento de regime prisional mais gravoso do que o cabível em razão da sanção imposta, com base apenas na gravidade abstrata do delito.
+  > (Súmula n. 440, Terceira Seção, julgado em 28/4/2010, DJe de 13/5/2010.)
+
+## 1179. Súmula nº 442 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 28/04/2010. Publicado em 13/05/2010.
+- Crime / Tema: Furto · Dosimetria
+- Resumo: No furto qualificado pelo concurso de agentes, não se aplica a majorante do roubo.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-442.pdf
+- Ementa oficial:
+  > É inadmissível aplicar, no furto qualificado, pelo concurso de agentes, a majorante do roubo.
+  > (Súmula n. 442, Terceira Seção, julgado em 28/4/2010, DJe de 13/5/2010.)
+
+## 1180. Súmula nº 443 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 28/04/2010. Publicado em 13/05/2010.
+- Crime / Tema: Roubo · Dosimetria
+- Resumo: Aumento no roubo circunstanciado exige fundamentação concreta; não basta contar as majorantes.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-443.pdf
+- Ementa oficial:
+  > O aumento na terceira fase de aplicação da pena no crime de roubo circunstanciado exige fundamentação concreta, não sendo suficiente para a sua exasperação a mera indicação do número de majorantes.
+  > (Súmula n. 443, Terceira Seção, julgado em 28/4/2010, DJe de 13/5/2010.)

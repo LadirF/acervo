@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 2 de 122 (decisões 11 a 20)
+# Acervo de Jurisprudência — Cury Advogados — parte 2 de 124 (decisões 11 a 20)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1102 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1117 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,82 +8,148 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 11. AgR no RHC nº 278.225 / RJ (STF)
-- Decisão colegiada. Relator: Min. Dias Toffoli. Segunda Turma. Publicado em 18/12/2026.
-- Crime / Tema: Organização criminosa · Extorsão · Crimes contra a Administração Pública · Dosimetria
-- Resumo: Com identidade de situação jurídica (art. 580 do CPP), estende-se ao réu a fração de aumento de 1/3 fixada ao corréu em apelação desmembrada na organização criminosa armada e com funcionário público (art. 2º, §§ 2º e 4º, II, da Lei 12.850/2013), fixando a pena desse crime em 4 anos. Agravo parcialmente provido, por maioria, só nesse ponto; rejeitadas as demais teses.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-278225.pdf
+## 11. AgRg no HC nº 1146219 / MS (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 22/12/2026.
+- Crime / Tema: Tráfico de drogas · Fundada suspeita · Revisão criminal
+- Resumo: A infração de trânsito consistente em conduzir motocicleta com o farol apagado autoriza a parada, mas não constitui fundada suspeita para busca pessoal probatória (arts. 244 e 157, § 1º, do CPP); reconhecida a contaminação das provas derivadas, o paciente foi absolvido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1146219.pdf
 - Ementa oficial:
-  > Agravo regimental em recurso ordinário em habeas corpus. Matéria criminal. Crimes de organização criminosa, extorsão mediante sequestro, extorsão majorada e concussão. Inviabilidade. Reexame de fatos e provas. Teses mantidas nos termos da jurisprudência consolidada da Suprema Corte. Concessão da ordem, de ofício, apenas quanto à fração de aumento do crime de organização criminosa (art. 2º, §§ 2º e 4º, inciso II, da Lei nº 12.850/13). Uso de arma de fogo. Condição de funcionário público. Extensão de fração de aumento concedida a corréu em apelação desmembrada. Artigo 580 do Código de Processo Penal. Agravo regimental parcialmente provido.
-  > 1. Com efeito, a irresignação da defesa quanto aos pedidos de absolvição, desclassificação, uso de arma e participação de menor importância não merece prosperar, porquanto o agravante não apresentou fundamentos aptos a modificar o entendimento anteriormente adotado.
-  > 2. Tendo em vista a existência de flagrante ilegalidade quanto à fração de aumento do crime de organização criminosa, é ocaso de concessão de ordem de ofício.
-  > 3. A questão deve ser analisada também sob a perspectiva do art. 580 do CPP. Como se sabe, a incidência do art. 580 do Código de Processo Penal pressupõe a identidade de situação jurídica entre o paciente e o agente beneficiado (RHC nº 115.995/PR-Extn, Primeira Turma, Rel. Min. Marco Aurélio, DJe de 5/11/13).
-  > 4. Deferido o pedido de extensão para se estenderem os efeitos da decisão proferida na Apelação nº 0514986-69.2015.8.19.0001quanto ao crime previsto no art. 2º, §§ 2º e 4º, inciso II, da Lei nº 12.850/13, elevando-se a reprimenda em 1/3 (um terço),atingindo a sanção corpórea o patamar de 4 (quatro) anos de reclusão e 13 (treze) dias-multa, que se torna definitiva, ante a ausência de outras causas modificadoras.
-  > 5. Provimento parcialdo agravo regimental, apenas para se conceder ordem, de ofíciopara se ajustar a dosimetria do crime previsto no art. 2º, §§ 2º e 4º, inciso II, da Lei nº 12.850/13.
-  > (STF, AgR no RHC n. 278.225/RJ, relator Ministro Dias Toffoli, Segunda Turma, julgado em 15/12/2026, DJe de 18/12/2026.)
-
-## 12. RE nº 1.637.581 / SP (STF)
-- Decisão monocrática. Relator: Min. Luiz Fux. Segunda Turma. Publicado em 18/12/2026.
-- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Ato infracional (ECA)
-- Resumo: RE do MP desprovido (Súmula 279/STF e ofensa reflexa), mantido o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006) aplicado pelo STJ, que não viu liame fático e temporal entre atos infracionais extintos cerca de cinco anos antes e o tráfico, nem dedicação criminosa só pela quantidade da droga: minorante de 1/6 (cerca de 2 kg de cocaína), regime semiaberto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1637581.pdf
-
-## 13. ARE nº 1.638.173 / MG (STF)
-- Decisão monocrática. Relator: Min. Edson Fachin (Presidente). Publicado em 18/12/2026.
-- Crime / Tema: Tráfico de drogas
-- Resumo: Sem apreensão de droga nem exame toxicológico, e sem prova de vínculo com a droga encontrada na casa de corréu, não se manteve a condenação por tráfico (art. 33 da Lei 11.343/2006) de sete dos nove réus, conforme o TJMG: ARE do MP com seguimento negado pela Presidência do STF (Súmula 279/STF e Tema 660), mantidas as absolvições.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1638173.pdf
-
-## 14. HC nº 281.196 / SC (STF)
-- Decisão monocrática. Relator: Min. Alexandre de Moraes. Primeira Turma. Publicado em 18/12/2026.
-- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
-- Resumo: Em tráfico de 4,51 g de cocaína, quantidade não excessiva, os elementos apontados pelo TJSC não bastam para afastar o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006), voltado à traficância eventual ou de menor gravidade. Ordem concedida: redutor de 2/3, pena de 1 ano e 8 meses, regime aberto e restritivas de direitos.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-281196.pdf
-
-## 15. HC nº 281.129 / SP (STF)
-- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 18/12/2026.
-- Crime / Tema: Roubo · Execução penal
-- Resumo: Para a comutação, a hediondez se afere pela lei da data do fato: o roubo com arma de fogo de 2015 e 2016, que só a Lei 13.964/2019 tornou hediondo, não pode ser excluído do Decreto 12.790/2025 (art. 5º, XL, da CF). Ordem concedida para restabelecer a comutação deferida pelo juízo da execução.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-281129.pdf
-
-## 16. REsp nº 2310642 / MG (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 17/12/2026.
-- Crime / Tema: Roubo · Dosimetria
-- Resumo: O simulacro que configura a grave ameaça do roubo, sem outra violência, não pode elevar a pena-base (bis in idem, art. 59 do CP); pena reduzida a 4 anos e 8 meses, mantido o semiaberto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2310642.pdf
-
-## 17. REsp nº 2255647 / DF (STJ)
-- Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 17/12/2026.
-- Crime / Tema: Perseguição · Violência doméstica · Dosimetria
-- Resumo: A incidência conjunta da agravante do art. 61, II, “f”, e da majorante do art. 147-A, § 1º, II, do CP configura bis in idem no caso, justificando o redimensionamento da pena.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2255647.pdf
-
-## 18. HC nº 1152360 / SP (STJ)
-- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 17/12/2026.
-- Crime / Tema: Organização criminosa · Associação para o tráfico · Dosimetria
-- Resumo: Em recurso exclusivo da defesa, o tribunal não pode elevar a fração de aumento aplicada na sentença, ainda que reduza a pena total; incide o art. 617 do CPP, com restabelecimento da fração original.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1152360.pdf
-
-## 19. AgR no HC nº 271.237 / SP (STF)
-- Decisão colegiada. Relator: Min. Luiz Fux; redator do acórdão: Min. André Mendonça. Segunda Turma. Publicado em 17/12/2026.
-- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Execução penal
-- Resumo: A vedação à progressão especial do art. 112, § 3º, V, da LEP alcança só quem integrou organização criminosa (Lei 12.850/2013) e não se estende, por analogia in malam partem, à associação para o tráfico. Agravo provido, por maioria, com ordem de ofício para afastar o óbice.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-271237.pdf
-- Ementa oficial:
-  > Direito penal e processual penal. Agravo regimental em habeas corpus. Execução penal. Progressão de regime. Art. 113, §3º, inc. V, da LEP. Condenação por associação par ao tráfico de drogas. Impossibilidade de equiparação à organização criminosa. Legalidade estrita. Vedação à analogia in malam partem. Provimento. Concessão da ordem, de ofício.
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL EM HABEAS CORPUS. CONDENAÇÃO DEFINITIVA POR TRÁFICO DE DROGAS. REVISÃO CRIMINAL IMPROCEDENTE. IMPETRAÇÃO SUBSTITUTIVA DE RECURSO ESPECIAL. MOTOCICLETA ABORDADA À NOITE COM FAROL APAGADO. BUSCA PESSOAL MOTIVADA APENAS POR INFRAÇÃO DE TRÂNSITO. AUSÊNCIA DE FUNDADA SUSPEITA OBJETIVA. ILICITUDE DA DILIGÊNCIA E DAS PROVAS DERIVADAS. INTELIGÊNCIA DOS ARTS. 244 E 157, § 1º, DO CPP. CONTRARIEDADE AO TEXTO EXPRESSO DA LEI NOS TERMOS DO ART. 621, I, DO CPP. ABSOLVIÇÃO. AGRAVO REGIMENTAL PROVIDO. HABEAS CORPUS NÃO CONHECIDO. ORDEM CONCEDIDA DE OFÍCIO.
   > I. Caso em exame
-  > 1. Agravo regimental interposto contra decisão que negou seguimento a habeas corpus impetrado em favor de apenada condenada pelos crimes de tráfico de drogas e associação para o tráfico, cujo pedido de progressão especial de regime, mediante cumprimento de 1/8 da pena, foi indeferido em razão da condenação pelo delito previsto no art. 35 da Lei nº 11.343/2006.
+  > 1. Agravo regimental contra decisão que não conheceu do habeas corpus substitutivo de recurso próprio, sob os fundamentos de supressão de instância quanto ao acesso a dados de aparelho celular e de ausência de ilegalidade flagrante nas buscas pessoal e domiciliar e na dosimetria. A defesa aponta equívoco de premissa quanto à supressão de instância e sustenta a ilicitude da busca pessoal motivada apenas por infração de trânsito, com contaminação das provas derivadas e absolvição ou, subsidiariamente, revisão da dosimetria.
+  > 2. Na origem, o paciente foi condenado definitivamente pelo crime previsto no art. 33, caput, da Lei n. 11.343/2006 à pena de 5 (cinco) anos e 10 (dez) meses de reclusão, em regime inicial semiaberto, e 583 (quinhentos e oitenta e três) dias-multa, após abordagem noturna de motocicleta conduzida com o farol apagado, seguida de busca pessoal (1 invólucro de maconha), leitura de mensagens no aparelho celular, busca domiciliar (2 porções de maconha) e vistoria no capacete do veículo (10 invólucros de maconha, 10 de crack, 19 de cocaína e 7 de LSD). Cassado o acórdão inicial que não conhecera da revisão criminal, o Tribunal estadual julgou improcedente o pedido revisional e acolheu embargos de declaração sem efeitos modificativos para examinar a busca pessoal e o acesso ao celular.
   > II. Questão em discussão
-  > 2. A questão em discussão consiste em definir se a condenação pelo crime de associação para o tráfico constitui impedimento à progressão especial de regime prevista no art. 112, § 3º, da Lei de Execução Penal, cujo inciso V exige que a apenada não tenha integrado organização criminosa.
+  > 3. A questão em discussão consiste em saber: (i) se subsiste o óbice da supressão de instância apontado na decisão agravada; (ii) se a condução noturna de motocicleta com o farol apagado configura fundada suspeita para a busca pessoal probatória e se a ilicitude é cognoscível em revisão criminal e em habeas corpus substitutivo; e (iii) se o vício originário contamina as provas subsequentes por derivação e impõe a absolvição do paciente.
   > III. Razões de decidir
-  > 3. O princípio da legalidade estrita impede a ampliação do alcance da restrição prevista no art. 112, § 3º, V, da LEP para abranger delitos não expressamente contemplados pelo legislador.
-  > 4. A vedação legal à progressão especial alcança a condenada que tenha integrado organização criminosa, nos termos do art. 2º da Lei nº 12.850/2013, não podendo ser estendida, mediante analogia in malam partem, aos crimes de associação criminosa ou de associação para o tráfico.
+  > 4. Em matéria penal, o agravo regimental defensivo interposto sem juntada de documento novo independe de intimação prévia para contrarrazões (art. 258 do RISTJ e art. 39 da Lei n. 8.038/1990).
+  > 5. Supera-se o equívoco de premissa da decisão agravada quanto à supressão de instância, pois o acórdão original que não conhecera da revisão criminal foi cassado no HC n. 1.126.633/MS, sobrevindo julgamento de mérito integrado por embargos de declaração com exame expresso da busca pessoal e do acesso ao aparelho celular.
+  > 6. Embora o habeas corpus impetrado contra acórdão de revisão criminal configure sucedâneo de recurso especial (AgRg no HC n. 667.027/SP, de minha relatoria, Quinta Turma, julgado em 1/6/2021, DJe de 8/6/2021), admite-se a concessão da ordem de ofício, nos termos do art. 654, § 2º, do Código de Processo Penal, quando evidenciada flagrante ilegalidade aferível de plano sobre a moldura fática incontroversa.
+  > 7. Nos termos dos arts. 240, § 2º, e 244 do Código de Processo Penal, a busca pessoal sem mandado judicial exige fundada suspeita amparada em elementos indiciários objetivos, concretos e anteriores à diligência, conforme consolidado pelo Supremo Tribunal Federal (HC n. 208.240/ SP, relator Ministro Edson Fachin, Tribunal Pleno, julgado em 11/4/2024, DJe de 28/6/2024). A condução noturna de motocicleta com o farol apagado, embora legitime a parada para fiscalização de trânsito, não autoriza revista corporal probatória, nem se convalida a diligência ilegal pelo achado posterior de entorpecentes (AgRg no HC n. 1.002.334/SP, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 10/9/2025, DJEN de 17/9/2025).
+  > 8. O reconhecimento da ilicitude da busca pessoal em revisão criminal sobre premissas fáticas estabilizadas nas instâncias ordinárias traduz valoração jurídica sem reexame de provas nem aplicação retroativa de mudança jurisprudencial, caracterizando contrariedade ao texto expresso da lei (art. 621, I, do Código de Processo Penal e art. 5º, LVI, da Constituição Federal).
+  > 9. A ilicitude originária da revista pessoal contamina por derivação todas as provas obtidas na cadeia causal imediata e ininterrupta — a apreensão no bolso, a leitura de mensagens no celular, a busca domiciliar e a vistoria no capacete —, nos termos do art. 157, § 1º, do Código de Processo Penal, à míngua de fonte independente ou descoberta inevitável (art. 157, § 2º, do mesmo diploma).
+  > 10. Expurgadas as provas ilícitas e derivadas, não remanesce lastro lícito para a materialidade do delito, impondo-se a absolvição com fundamento no art. 386, II, do Código de Processo Penal. Ficam prejudicados o exame autônomo do acesso ao aparelho celular e do ingresso domiciliar, bem como o pedido liminar, os pleitos subsidiários relativos à dosimetria e o pedido de gratuidade de justiça.
   > IV. Dispositivo
-  > 6. Agravo regimental ao qual se dá provimento para conceder a ordem de habeas corpus, de ofício, a fim de determinar ao Juízo da Execução que se abstenha de considerar a condenação pelo crime de associação para o tráfico como óbice à progressão especial de regime prevista no art. 112, § 3º, da Lei de Execução Penal.. ___________________________________
-  > (STF, AgR no HC n. 271.237/SP, relator Ministro Luiz Fux, redator do acórdão Ministro André Mendonça, Segunda Turma, julgado em 19/10/2026, DJe de 17/12/2026.)
+  > 11. Agravo regimental provido. Habeas corpus não conhecido. Ordem concedida de ofício para reconhecer a ilicitude das provas e absolver o paciente.
+  > (AgRg no HC n. 1.146.219/MS, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 15/12/2026, DJEN de 22/12/2026.)
 
-## 20. Rcl nº 103.543 / SP (STF)
-- Decisão monocrática. Relator: Min. Nunes Marques. Segunda Turma. Publicado em 17/12/2026.
+## 12. AgRg no HC nº 1147703 / ES (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 22/12/2026.
+- Crime / Tema: Homicídio qualificado · Prisão e medidas cautelares
+- Resumo: Restabelecer a prisão preventiva exige fatos novos ou contemporâneos e demonstração individualizada da insuficiência das cautelares (arts. 282, § 6º, 312, § 2º, e 315, § 1º, do CPP); mantida a substituição da prisão por cautelares diante da instrução encerrada e do cumprimento regular.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1147703.pdf
+- Ementa oficial:
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL EM HABEAS CORPUS. IMPUTAÇÃO DE HOMICÍDIO QUALIFICADO TENTADO. SUPOSTO MANDANTE E FINANCIADOR DE ATENTADO POR VINGANÇA. PRISÃO PREVENTIVA SUBSTITUÍDA POR CAUTELARES EM PRIMEIRO GRAU. DECISÃO AGRAVADA QUE CASSOU O RESTABELECIMENTO DA CUSTÓDIA. INSURGÊNCIA MINISTERIAL. AUSÊNCIA DE FATOS NOVOS OU CONTEMPORÂNEOS. INTELIGÊNCIA DO ART. 312, § 2º, DO CPP. INSUFICIÊNCIA DAS MEDIDAS NÃO DEMONSTRADA NOS TERMOS DO ART. 282, § 6º, DO CPP. INSTRUÇÃO ENCERRADA SEM DESCUMPRIMENTO. DESPROVIMENTO.
+  > I. Caso em exame
+  > 1. Agravo regimental interposto pelo Ministério Público Federal contra decisão monocrática que não conheceu do habeas corpus substitutivo de recurso especial, mas concedeu a ordem de ofício, por ausência de fatos novos e de demonstração concreta da insuficiência das medidas vigentes, para cassar acórdão estadual e restabelecer a substituição da prisão preventiva do paciente por medidas cautelares diversas, deferida em primeiro grau após quase onze meses de custódia. Imputa-se ao paciente a suposta condição de mandante e financiador de homicídio qualificado tentado (art. 121, § 2º, I e IV, c/c o art. 14, II, do Código Penal), por alegada promessa de paga de R$ 60.000,00 — com adiantamento de R$ 30.000,00 — e motivação vingativa, em emboscada com seis disparos contra a vítima sobrevivente.
+  > 2. O agravante impugna a concessão da ordem de ofício sustentando a presença de indícios de autoria intelectual, a gravidade concreta do modo de execução, a ineficácia das medidas do art. 319 do CPP para conter atuação à distância por terceiros e a contemporaneidade do risco à vítima.
+  > II. Questão em discussão
+  > 3. A questão em discussão consiste em saber se subsistem os fundamentos da decisão agravada que cassou o restabelecimento da prisão preventiva pelo Tribunal de origem, mantendo as medidas cautelares diversas fixadas pelo juízo de primeiro grau.
+  > III. Razões de decidir
+  > 4. Embora o art. 312, § 3º, I, do CPP, incluído pela Lei n. 15.272/2025, autorize considerar o modo de execução e a premeditação na aferição da periculosidade, o restabelecimento da prisão preventiva revogada pelo juízo natural exige fundamentação concreta baseada em fatos novos ou contemporâneos e demonstração individualizada da insuficiência das cautelares diversas (arts. 282, § 6º, 312, § 2º, e 315, § 1º, do CPP).
+  > 5. O acórdão estadual apoiou-se exclusivamente em elementos de maio de 2025 já conhecidos pelo juízo de primeiro grau ao substituir a prisão do paciente, tecnicamente primário e com vínculos no distrito da culpa. O Tribunal de origem não enfrentou a proibição vigente de contato com a vítima e seus familiares inclusive por intermédio de terceiros, não avaliou medidas mais rigorosas como a monitoração eletrônica, não indicou risco concreto de fuga nem apontou intercorrência nos cerca de três meses de liberdade sob cautelares até o julgamento do recurso em sentido estrito.
+  > 6. As informações prestadas pelo juízo de primeiro grau confirmam o encerramento regular da instrução probatória, com o feito na fase de alegações finais e sem notícia de descumprimento das obrigações impostas. Conforme a jurisprudência da Quinta Turma, o cumprimento regular das medidas cautelares diversas demonstra sua eficácia e afasta a necessidade da prisão preventiva (AgRg no RHC n. 206.641/SC, relatora Ministra Daniela Teixeira, julgado em 26/2/2025, DJEN de 5/3/2025).
+  > 7. Preserva-se a faculdade de o juízo processante impor novas medidas cautelares, inclusive monitoração eletrônica, ou decretar nova prisão preventiva em caso de descumprimento ou de fato superveniente concreto que a justifique (arts. 282, § 4º, 312, § 1º, e 316, caput, do CPP).
+  > IV. Dispositivo
+  > 8. Agravo regimental desprovido.
+  > (AgRg no HC n. 1.147.703/ES, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 15/12/2026, DJEN de 22/12/2026.)
+
+## 13. AgRg no HC nº 1140426 / BA (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 22/12/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri
+- Resumo: A cassação de absolvição do Júri por contrariedade à prova (art. 593, III, "d", do CPP) exige ausência total de suporte probatório; o tribunal togado não pode substituir os jurados na ponderação de versões apoiadas em provas judiciais, sem hierarquia tarifada entre perícia e testemunhos; restabelecida a absolvição.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1140426.pdf
+- Ementa oficial:
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL EM HABEAS CORPUS. IMPUTAÇÃO DE DOIS HOMICÍDIOS QUALIFICADOS. ABSOLVIÇÃO PELO JÚRI POR NEGATIVA DE AUTORIA. CASSAÇÃO NA ORIGEM PELO ART. 593, III, "D", DO CPP. DESCRÉDITO DE DEPOIMENTOS DEFENSIVOS FRENTE A LAUDO BALÍSTICO. ORDEM CONCEDIDA DE OFÍCIO NA DECISÃO AGRAVADA. RECURSO MINISTERIAL. INVOCAÇÃO DO TEMA N. 1.087/STF. ALCANCE RESTRITO AO QUESITO GENÉRICO DO ART. 483, III, DO CPP. ALEGADA PREVALÊNCIA DO EXAME PERICIAL. INEXISTÊNCIA DE HIERARQUIA TARIFADA DE PROVAS. ÁLIBI AMPARADO EM TRÊS TESTEMUNHOS JUDICIAIS. SOBERANIA DOS VEREDICTOS ASSEGURADA PELO ART. 5º, XXXVIII, DA CONSTITUIÇÃO FEDERAL. DESPROVIMENTO.
+  > I. Caso em exame
+  > 1. Agravo regimental interposto pelo Ministério Público Federal contra decisão monocrática que não conheceu do habeas corpus, mas concedeu a ordem de ofício para cassar acórdão estadual e restabelecer a sentença absolutória proferida pelo Tribunal do Júri da Comarca de Juazeiro/BA em 3/12/2024.
+  > 2. O paciente foi absolvido da imputação de dois homicídios qualificados mediante negativa de autoria no segundo quesito, decisão anulada pelo Tribunal de origem com fundamento no art. 593, III, "d", do CPP, ao contrapor a apreensão de espingarda calibre 12 registrada em nome do acusado e laudo positivo de microcomparação balística com três estojos do local do crime à credibilidade de três testemunhas defensivas que o situaram em uma barbearia no horário dos fatos. O agravante sustenta o cabimento da cassação do veredicto à luz do Tema n. 1.087/STF, por alegada ausência de racionalidade da negativa de autoria, e a insuficiência dos relatos de álibi — compatíveis com eventual saída momentânea do estabelecimento — para infirmar a prova pericial objetiva diante da ausência de explicação sobre o emprego da arma.
+  > II. Questão em discussão
+  > 3. A questão em discussão consiste em saber se, à luz do art. 593, III, "d", do CPP e do Tema n. 1.087/STF, o Tribunal de origem poderia anular a absolvição pelo Conselho de Sentença mediante ponderação da verossimilhança das testemunhas defensivas frente à prova pericial balística e à ausência de justificativa sobre o uso do armamento.
+  > III. Razões de decidir
+  > 4. A tese firmada no Tema n. 1.087/STF refere-se ao cabimento da apelação fundada no art. 593, III, "d", do CPP contra absolvição proferida no quesito genérico (art. 483, III, do CPP), o qual não foi sequer votado na espécie, porquanto os jurados negaram diretamente a autoria no segundo quesito.
+  > 5. A referida tese vinculante não alterou o entendimento consolidado no sentido de que a cassação de veredicto absolutório exige absoluta ausência de suporte probatório nos autos, sendo defeso ao juízo togado substituir o Conselho de Sentença na avaliação da credibilidade de versões contrapostas amparadas em provas produzidas sob o contraditório judicial, sob pena de violação da soberania dos veredictos (art. 5º, XXXVIII, "c", da Constituição Federal).
+  > 6. No sistema constitucional do Tribunal do Júri, inexiste hierarquia tarifada de provas que obrigue os jurados a acolher a versão acusatória amparada em exame pericial diante da negativa de autoria e de três depoimentos testemunhais judiciais que situaram o acusado em local diverso no horário dos delitos.
+  > 7. Suposições sobre eventual saída momentânea da barbearia ou a exigência de explicação sobre como terceiro teria acesso à espingarda — hipótese de empréstimo cogitada em tese pelo próprio acórdão estadual — constituem juízos de ponderação sobre a verossimilhança das versões em confronto, reservados exclusivamente ao Conselho de Sentença, impondo-se a manutenção da decisão agravada.
+  > IV. Dispositivo
+  > 8. Agravo regimental desprovido.
+  > (AgRg no HC n. 1.140.426/BA, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 15/12/2026, DJEN de 22/12/2026.)
+
+## 14. AgRg no HC nº 1102273 / RS (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 22/12/2026.
 - Crime / Tema: Execução penal
-- Resumo: Reclamação do MP-SP sem seguimento: o exame criminológico (SV 26) não pode se apoiar só na gravidade dos crimes, na pena longa a cumprir e em exame anterior para outro regime; mantido o HC do STJ que o afastou.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-103543.pdf
+- Resumo: A ausência de registro administrativo formal do trabalho não impede, por si só, a remição (art. 126 da LEP) quando o labor está demonstrado por outros meios de prova idôneos, como a testemunhal; restabelecida a remição reconhecida na execução.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1102273.pdf
+- Ementa oficial:
+  > PROCESSO PENAL. AGRAVO REGIMENTAL NO HABEAS CORPUS. EXECUÇÃO PENAL. REMIÇÃO DE PENA PELO TRABALHO. AUSÊNCIA DE REGISTRO ADMINISTRATIVO FORMAL. PROVA TESTEMUNHAL IDÔNEA. CONCESSÃO DE OFÍCIO DIANTE DE ILEGALIDADE MANIFESTA. SÚMULA 7/STJ INAPLICÁVEL AO MANDAMUS. SEPARAÇÃO DE PODERES NÃO VIOLADA. AGRAVO REGIMENTAL NÃO PROVIDO.
+  > 1. A decisão agravada não conheceu do habeas corpus substitutivo, mas concedeu a ordem de ofício para restabelecer a remição da pena reconhecida pelo Juízo da execução, diante de flagrante ilegalidade na cassação do benefício baseada exclusivamente na ausência de registro administrativo formal do labor.
+  > 2. A jurisprudência desta Corte admite a remição sem registro formal quando o efetivo exercício de atividade laboral está demonstrado por outros meios de prova idôneos. Julgados: AgRg no AREsp n. 2.681.654/RS, relator Ministro Og Fernandes, Sexta Turma, DJe de 27/11/2025; AgRg na Pet n. 13.604/DF, relator Ministro Og Fernandes, Corte Especial, DJe de 20/8/2024; AgRg no REsp n. 1.720.785/RO, relator Ministro Ribeiro Dantas, Quinta Turma, DJe de 11/5/2018.
+  > 3. O verbete da Súmula n. 7/STJ incide para obstar o reexame de provas em recurso especial, não para impedir que, em habeas corpus, se reconheça flagrante ilegalidade decorrente da aplicação de critério incompatível com a Lei de Execução Penal e com a jurisprudência deste Tribunal
+  > 4. A decisão agravada não violou a separação de Poderes, pois exerceu controle jurisdicional de legalidade para evitar que omissão administrativa inviabilizasse direito subjetivo do apenado à remição, sem substituir a atividade fiscalizatória da administração penitenciária.
+  > 5. Agravo regimental não provido.
+  > (AgRg no HC n. 1.102.273/RS, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 15/12/2026, DJEN de 22/12/2026.)
+
+## 15. RHC nº 255753 / SP (STJ)
+- Decisão monocrática. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 22/12/2026.
+- Crime / Tema: Cannabis medicinal
+- Resumo: A ordem judicial de cultivo medicinal de cannabis não fica sujeita a renovação anual por novo habeas corpus; sua eficácia depende da apresentação administrativa de laudo e receita atualizados, mantidos os demais termos.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-255753.pdf
+
+## 16. REsp nº 2279067 / SC (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 21/12/2026.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Fundada suspeita · Inviolabilidade de domicílio
+- Resumo: A abordagem baseada só no fato de o réu sair de residência supostamente associada ao tráfico não satisfaz a fundada suspeita do art. 244 do CPP, e o ingresso domiciliar sem mandado exige fundadas razões prévias e objetivas; ilícitas a busca e as provas derivadas (art. 157 do CPP), restabeleceu-se a sentença absolutória, com extensão aos corréus (art. 580 do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2279067.pdf
+- Ementa oficial:
+  > DIREITO PROCESSUAL PENAL. RECURSO ESPECIAL E AGRAVO EM RECURSO ESPECIAL. TRÁFICO DE DROGAS E ASSOCIAÇÃO PARA O MESMO FIM. APREENSÃO TOTAL DE 269,8 G DE MACONHA E 34 COMPRIMIDOS (SUBSTÂNCIA QUÍMICA MDA) COM MASSA LÍQUIDA DE 22,6 DG. NULIDADE. BUSCA PESSOAL E DOMICILIAR. INGRESSO SEM MANDADO OU AUTORIZAÇÃO DO MORADOR. FUNDADA SUSPEITA. AUSÊNCIA. SENTENÇA ABSOLUTÓRIA RESTABELECIDA.
+  > 1. A abordagem baseada exclusivamente no fato de o recorrente sair de residência supostamente associada ao tráfico, desacompanhada de elementos objetivos e concretos referidos à posse de corpo de delito, não satisfaz o standard de fundada suspeita do art. 244 do Código de Processo Penal, sobretudo diante da inexistência de apreensão de ilícitos na busca pessoal e de contradições nos relatos policiais sobre o odor.
+  > 2. O ingresso domiciliar sem mandado exige fundadas razões prévias e objetivas de flagrante delito, as quais não se verificaram no caso. A suposta visualização de objetos ocorreu apenas após a transposição do portão, sem autorização válida, e a inviolabilidade do domicílio não se afasta por informações vagas.
+  > 3. A descoberta posterior de objetos ilícitos não convalida a ausência de justa causa anterior à diligência.
+  > 4. Reconhecida a ilegalidade da busca pessoal e do ingresso domiciliar, aplica-se o art. 157 do Código de Processo Penal e a teoria dos frutos da árvore envenenada, impondo-se a nulidade das provas e das derivadas, com restabelecimento da sentença absolutória.
+  > 5. Ficam prejudicadas as demais teses recursais relativas à materialidade e autoria, ao tráfico privilegiado e à dosimetria da pena.
+  > 6. Presentes idênticas circunstâncias fáticas em relação aos corréus, os efeitos da decisão são estendidos, nos termos do art. 580 do Código de Processo Penal.
+  > 7. Recurso especial de Vilmar Matheus Farias de Jesus provido para absolvê-lo da imputação do art. 33, caput (manter em depósito, guardar), c/c o art. 40, caput, inciso III (imediações de local de trabalho coletivo) e art. 35, caput, todos da Lei n. 11.343/2006, com extensão dos efeitos aos corréus, nos termos do art. 580 do CPP. Prejudicado o agravo em recurso especial dos corréus Bruno da Rosa de Mattos Silva, Jeferson Vieira de Aquino e Maria Eduarda de Oliveira Kretzer em razão da extensão dos efeitos desta decisão.
+  > (REsp n. 2.279.067/SC, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 17/12/2026, DJEN de 21/12/2026.)
+
+## 17. REsp nº 2269708 / MG (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 21/12/2026.
+- Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Fundada suspeita
+- Resumo: A busca veicular do art. 244 do CPP exige fundada suspeita baseada em indícios objetivos contemporâneos; passagens policiais, sem conduta concreta que justifique a revista, não validam a diligência nem suas provas derivadas, e o recurso do MP foi improvido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2269708.pdf
+- Ementa oficial:
+  > RECURSO ESPECIAL. PENAL E PROCESSUAL PENAL. ART. 244 DO CÓDIGO DE PROCESSO PENAL. BUSCA VEICULAR. FUNDADA SUSPEITA. LICITUDE DA PROVA. INEXISTÊNCIA DE INDÍCIOS OBJETIVOS CONTEMPORÂNEOS. RESULTADO DA DILIGÊNCIA NÃO SUPRE A AUSÊNCIA DE JUSTA CAUSA.
+  > 1. O acórdão recorrido enfrentou diretamente os arts. 240, § 2º, e 244 do Código de Processo Penal, concluindo que a revista minuciosa do veículo foi deflagrada exclusivamente após a constatação de passagens policiais dos ocupantes, sem denúncia anônima qualificada, monitoramento prévio ou conduta concreta apta a elevar o grau de suspeição. Nessa moldura, não se configurou a fundada suspeita exigida pelo art. 244 do Código de Processo Penal.
+  > 2. A tese de licitude da diligência, calcada em mosaico de circunstâncias (abordagem noturna, registros criminais e deslocamento para reunião de torcida organizada), não infirmou a ratio decidendi, pois tais elementos foram delimitados como mero contexto da fiscalização administrativa, não como causa da busca penal, que se apoiou apenas em antecedentes.
+  > 3. O resultado da diligência não convalida sua origem. Reconhecida a ausência de justa causa, mantêm-se a nulidade das provas diretas e derivadas (art. 157 do Código de Processo Penal) e a absolvição pela falta de prova autônoma da materialidade (art. 386, II, do Código de Processo Penal).
+  > 4. Recurso especial improvido.
+  > (REsp n. 2.269.708/MG, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 15/12/2026, DJEN de 21/12/2026.)
+
+## 18. AgRg no HC nº 1057519 / SP (STJ)
+- Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 21/12/2026.
+- Crime / Tema: Roubo · Confissão espontânea · Dosimetria
+- Resumo: A confissão, ainda que parcial ou qualificada, atenua a pena quando o acusado admite fato integrante do tipo; sem multirreincidência e com fato anterior à publicação do acórdão do Tema 1.194/STJ, a atenuante compensa integralmente a reincidência; mantida a pena reduzida para 5 anos e 3 meses de reclusão, em regime fechado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1057519.pdf
+- Ementa oficial:
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL NO HABEAS CORPUS. ROUBO IMPRÓPRIO. WRIT SUBSTITUTIVO. CONCESSÃO DE ORDEM DE OFÍCIO. DOSIMETRIA DA PENA. CONFISSÃO PARCIAL. ATENUANTE E COMPENSAÇÃO COM REINCIDÊNCIA. MODULAÇÃO DO TEMA N. 1.194/STJ. AGRAVO REGIMENTAL NÃO PROVIDO.
+  > I. Caso em exame
+  > 1. Agravo regimental interposto pelo órgão ministerial contra a decisão que não conheceu do habeas corpus por ser substitutivo de recurso especial e, de ofício, concedeu a ordem para redimensionar a pena imposta ao paciente pela prática do crime previsto no art. 157, § 1º, do Código Penal.
+  > II. Questão em discussão
+  > 2. A questão em discussão consiste em saber se, embora inadmissível o habeas corpus substitutivo, é possível a concessão de ordem de ofício para redimensionar a pena do agravado, com a aplicação da atenuante da confissão e sua compensação integral com a agravante da reincidência.
+  > III. Razões de decidir
+  > 3. A Terceira Seção desta Corte firmou orientação pela inadmissibilidade do habeas corpus substitutivo de recurso próprio, ressalvada a concessão de ofício, com base no art. 654, § 2º, do CPP, quando presente flagrante ilegalidade cognoscível de plano, sem necessidade de revolvimento do acervo probatório.
+  > 4. A confissão espontânea, ainda que parcial ou qualificada, deve ser reconhecida como circunstância atenuante quando o acusado admite fato que integra o tipo penal, conforme a jurisprudência consolidada do STJ.
+  > 5. Ausente multirreincidência e tratando-se de fatos anteriores à publicação do acórdão do Tema Repetitivo 1.194/STJ, aplica-se o entendimento anteriormente consolidado, que admite a compensação integral da atenuante da confissão com a agravante da reincidência.
+  > IV. Dispositivo
+  > 6. Agravo regimental não provido.
+  > (AgRg no HC n. 1.057.519/SP, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 17/12/2026, DJEN de 21/12/2026.)
+
+## 19. HC nº 1152763 / SP (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 21/12/2026.
+- Crime / Tema: Tráfico de drogas · Porte de drogas para consumo pessoal · Testemunho indireto
+- Resumo: Confissão extrajudicial e relato inquisitorial de suposto comprador não sustentam, por si sós, condenação por tráfico (art. 155 do CPP); com 4,53 g de crack e R$ 29,00 e sem prova judicial da mercancia, desclassifica-se para o art. 28 da Lei 11.343/2006, em HC concedido de ofício.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1152763.pdf
+
+## 20. AREsp nº 3444261 / MS (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 21/12/2026.
+- Crime / Tema: Tráfico de drogas · Ato infracional (ECA)
+- Resumo: Representações em andamento não configuram a reiteração do art. 122, II, do ECA; a internação de adolescente primário por ato análogo a tráfico, sem violência ou grave ameaça, não pode se fundar na gravidade abstrata (Súmula 492/STJ); cassada a internação, outra medida deve ser fixada.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3444261.pdf
