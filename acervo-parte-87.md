@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 87 de 124 (decisões 861 a 870)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1117 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1118 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,7 +8,25 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 861. AgRg no AREsp nº 2373732 / RS (STJ)
+## 861. AgRg no HC nº 1109495 / SP (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 14/10/2026.
+- Crime / Tema: Colaboração premiada
+- Resumo: As informações que o advogado obteve pela relação de confiança com o cliente continuam protegidas pelo sigilo profissional, mesmo que ele também seja investigado. A colaboração premiada do advogado que delatou o antigo cliente é inválida quanto a este, preservadas as provas de fonte autônoma. O Tema 1.441/STF não muda a jurisprudência aplicável.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1109495.pdf
+- Ementa oficial:
+  > PROCESSO PENAL. AGRAVO REGIMENTAL NO HABEAS CORPUS. COLABORAÇÃO PREMIADA. ADVOGADO QUE DELATOU ANTIGO CLIENTE. SIGILO PROFISSIONAL. RELAÇÃO PROFISSIONAL PREEXISTENTE. PARTICIPAÇÃO DO ADVOGADO NOS ILÍCITOS. CIRCUNSTÂNCIA QUE NÃO AFASTA, POR SI SÓ, A PROTEÇÃO DAS INFORMAÇÕES OBTIDAS EM RAZÃO DO VÍNCULO PROFISSIONAL. DISTINÇÃO ENTRE CONFIANÇA PROFISSIONAL E MERA COMUNHÃO DE DESÍGNIOS CRIMINOSOS. MESMOS COLABORADORES DO RHC N. 194.064/SP. GABRIEL SILVEIRA D’AFONSECA CLARO. AUSÊNCIA DA CONDIÇÃO DE ADVOGADO. ATUAÇÃO NA ESTRUTURA PROFISSIONAL E ACESSO A INFORMAÇÕES PROTEGIDAS. DEVER DE CONFIDENCIALIDADE. COLABORAÇÃO PREMIADA COMO INSTRUMENTO DE AUTODEFESA. ISONOMIA E PARIDADE DE ARMAS. INEXISTÊNCIA DE VIOLAÇÃO. TEMA N. 1.441/STF. REPERCUSSÃO GERAL QUE NÃO AFASTA A JURISPRUDÊNCIA ATUALMENTE APLICÁVEL. PROVAS OBTIDAS POR FONTE AUTÔNOMA PRESERVADAS. FUNÇÃO INSTITUCIONAL DO MINISTÉRIO PÚBLICO. ART. 129, I, DA CONSTITUIÇÃO FEDERAL. AGRAVO REGIMENTAL NÃO PROVIDO.
+  > 1. A controvérsia diz respeito à validade, em relação ao agravado, das colaborações premiadas celebradas por Luiz Carlos D’Afonseca Claro e Gabriel Silveira D’Afonseca Claro e à licitude das provas delas derivadas, tendo a decisão agravada concedido a ordem de ofício para invalidar os acordos na parte referente ao paciente, sem alcançar os elementos comprovadamente obtidos por fonte autônoma.
+  > 2. A proteção do sigilo profissional não depende exclusivamente da identidade formal da pessoa que contratou os serviços jurídicos, devendo-se verificar se as informações reveladas foram obtidas em razão da relação profissional e da confiança dela decorrente. A circunstância de a atuação jurídica ter ocorrido no âmbito de pessoas jurídicas dirigidas pelo agravado não afasta, por si só, a proteção das informações abrangidas pelo vínculo profissional.
+  > 3. A circunstância de o advogado também ser investigado ou apontado como participante dos crimes não autoriza concluir, automaticamente, que todas as informações por ele conhecidas deixaram de decorrer da relação profissional. No AgRg no RHC n. 194.064/SP, envolvendo os mesmos colaboradores, a Quinta Turma afastou a alegação de que a condição de advogado seria alheia aos fatos investigados, reconhecendo a incidência do sigilo diante da relação de confiança anteriormente estabelecida.
+  > 4. A invalidação da colaboração não representa proteção a atos criminosos praticados. O que se impede é a utilização, contra o antigo cliente, de informações alcançadas pelo vínculo profissional.
+  > 5. A circunstância de Gabriel Silveira D’Afonseca Claro não ostentar a condição de advogado não conduz a solução diversa. Tendo ele obtido acesso às informações protegidas no âmbito da estrutura profissional em que atuava como assistente de Luiz Carlos Claro, estende-se a ele o dever de preservação da confidencialidade, cuja proteção se dirige ao titular das informações e à relação de confiança estabelecida, e não constitui privilégio pessoal do advogado.
+  > 6. A restrição à utilização, em colaboração premiada, de informações cobertas pelo sigilo profissional não viola a ampla defesa, a isonomia ou a paridade de armas do advogado investigado. O advogado permanece livre para exercer sua autodefesa e utilizar os meios defensivos legalmente disponíveis, não podendo, contudo, converter em instrumento de negociação informações protegidas pela relação profissional.
+  > 7. O reconhecimento da repercussão geral no Tema n. 1.441 do Supremo Tribunal Federal não afasta, por si só, a jurisprudência atualmente aplicável nem confere validade provisória a elementos probatórios reputados ilícitos. A decisão agravada, ademais, não determinou o trancamento da ação penal e preservou expressamente as provas comprovadamente obtidas por fonte autônoma.
+  > 8. A invalidação de fonte probatória obtida com violação de garantia constitucional não compromete a função institucional do Ministério Público prevista no art. 129, I, da Constituição Federal. A titularidade privativa da ação penal pública deve ser exercida com observância do devido processo legal e da inadmissibilidade das provas ilícitas.
+  > 9. Agravo regimental não provido.
+  > (AgRg no HC n. 1.109.495/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 6/10/2026, DJEN de 14/10/2026.)
+
+## 862. AgRg no AREsp nº 2373732 / RS (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 14/10/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri · Imparcialidade do juiz
 - Resumo: Depois dos debates, o juiz presidente não pode dizer aos jurados que as qualificadoras se aplicam 'ao caso' nem citar decisão anterior: o esclarecimento do art. 480, §§ 1º e 2º, do CPP se limita a questões de fato. A interferência compromete a imparcialidade do Conselho de Sentença, e o prejuízo ficou demonstrado (art. 563 do CPP). Júri anulado.
@@ -21,7 +39,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. Agravo regimental não provido.
   > (AgRg no AREsp n. 2.373.732/RS, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 6/10/2026, DJEN de 14/10/2026.)
 
-## 862. AREsp nº 3146788 / AP (STJ)
+## 863. AREsp nº 3146788 / AP (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 14/10/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · ANPP
 - Resumo: A recusa do MP em oferecer o ANPP precisa ser fundamentada. Recusada sem motivo, a defesa tem direito à remessa ao órgão revisor do MP (art. 28-A, § 14, do CPP), inclusive na fase recursal, com a execução da pena suspensa até lá. O caso era de tráfico privilegiado.
@@ -54,7 +72,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. Diante de recusa imotivada em termos concretos, o Poder Judiciário não pode impor diretamente a celebração do acordo de não persecução penal, devendo determinar a remessa dos autos ao órgão revisor do Ministério Público, na forma do art. 28-A, § 14, c/ c art. 28 do CPP, com sobrestamento da execução da pena até a decisão revisional.
   > (AREsp n. 3.146.788/AP, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 6/10/2026, DJEN de 14/10/2026.)
 
-## 863. AgRg no AREsp nº 3241389 / SC (STJ)
+## 864. AgRg no AREsp nº 3241389 / SC (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 14/10/2026.
 - Crime / Tema: Crimes contra a ordem tributária
 - Resumo: Ser sócio-administrador da empresa devedora não basta para condenar por sonegação: presumir a autoria pelo cargo é responsabilidade penal objetiva. Sem prova individualizada, o réu foi absolvido por HC de ofício, e a Súmula 7 não impede revalorar fatos incontroversos do acórdão.
@@ -77,7 +95,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 1. A condição de sócio-administrador é penalmente atípica e não autoriza, por si só, a presunção de autoria delitiva.
   > (AgRg no AREsp n. 3.241.389/SC, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 6/10/2026, DJEN de 14/10/2026.)
 
-## 864. AgRg no RHC nº 245514 / CE (STJ)
+## 865. AgRg no RHC nº 245514 / CE (STJ)
 - Decisão colegiada. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 14/10/2026.
 - Crime / Tema: Corrupção passiva · Justa causa
 - Resumo: A denúncia por corrupção passiva precisa de suporte probatório mínimo do núcleo 'solicitar'. Boletim de ocorrência, declaração da noticiante e um protocolo administrativo não bastam. Sem justa causa material (art. 395, III, do CPP), a ação penal foi trancada.
@@ -98,7 +116,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > IV. Dispositivo Resultado do Julgamento: Agravo regimental provido para determinar o trancamento da ação penal n. 0201305-07.2025.8.06.0296.
   > (AgRg no RHC n. 245.514/CE, relator Ministro Messod Azulay Neto, Quinta Turma, julgado em 8/10/2026, DJEN de 14/10/2026.)
 
-## 865. AgRg no AREsp nº 3274327 / SP (STJ)
+## 866. AgRg no AREsp nº 3274327 / SP (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 14/10/2026.
 - Crime / Tema: Homicídio qualificado · Dosimetria
 - Resumo: Condenação antiga, com pena extinta mais de 10 anos antes do novo fato, pode deixar de gerar maus antecedentes, pelo direito ao esquecimento, em juízo de proporcionalidade. Maus antecedentes afastados, e pena redimensionada.
@@ -115,7 +133,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 8. Agravo regimental parcialmente provido para afastar os maus antecedentes, redimensionando a pena final do acusado para 23 anos, 2 meses e 20 dias de reclusão.
   > (AgRg no AREsp n. 3.274.327/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 6/10/2026, DJEN de 14/10/2026.)
 
-## 866. AgRg no AgRg no HC nº 1066102 / MG (STJ)
+## 867. AgRg no AgRg no HC nº 1066102 / MG (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 14/10/2026.
 - Crime / Tema: Homicídio no trânsito · Tribunal do Júri · Pronúncia
 - Resumo: Embriaguez ao volante, mesmo com velocidade excessiva, não basta para indicar dolo eventual: são precisos elementos concretos de que o motorista aceitou o resultado morte. Desclassificação dos homicídios para culposos mantida, sem usurpar a competência do Júri.
@@ -137,7 +155,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 2. A desclassificação de homicídio doloso para crime culposo, quando ausentes circunstâncias concretas robustas de assentimento ao resultado morte, não usurpa a competência do Tribunal do Júri.
   > (AgRg no AgRg no HC n. 1.066.102/MG, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 6/10/2026, DJEN de 14/10/2026.)
 
-## 867. AgRg no AREsp nº 3062314 / ES (STJ)
+## 868. AgRg no AREsp nº 3062314 / ES (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 14/10/2026.
 - Crime / Tema: Furto · Princípio da insignificância
 - Resumo: O princípio da insignificância vale mesmo no furto qualificado pelo concurso de agentes: dois chocolates de R$ 55, restituídos, sem violência. Atipicidade material e absolvição (art. 386, III, do CPP).
@@ -166,7 +184,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 3. A subtração, sem violência ou grave ameaça, de bem de ínfimo valor, restituído à vítima, é materialmente atípica e autoriza a absolvição com base no art. 386, III, do Código de Processo Penal.
   > (AgRg no AREsp n. 3.062.314/ES, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 6/10/2026, DJEN de 14/10/2026.)
 
-## 868. AgRg no AREsp nº 3216337 / RN (STJ)
+## 869. AgRg no AREsp nº 3216337 / RN (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 14/10/2026.
 - Crime / Tema: Execução penal
 - Resumo: Se o Estado não tem tornozeleira e o apenado fica em recolhimento domiciliar noturno, esse período entra na detração (art. 42 do CP). A falha estatal não pode prejudicar o sentenciado; agravo do MP desprovido.
@@ -188,7 +206,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 9. Agravo regimental desprovido.
   > (AgRg no AREsp n. 3.216.337/RN, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 6/10/2026, DJEN de 14/10/2026.)
 
-## 869. AgRg no HC nº 1124320 / RJ (STJ)
+## 870. AgRg no HC nº 1124320 / RJ (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 14/10/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Prisão e medidas cautelares
 - Resumo: Preventiva e regime semiaberto são incompatíveis, em regra (entendimento do STF), salvo reiteração ou violência. Réu primário, condenado por tráfico privilegiado na fração máxima: prisão revogada, com cautelares do art. 319 do CPP; agravo do MPF desprovido.
@@ -200,9 +218,3 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 3. No caso concreto, embora apreendidos 440 g de cocaína distribuídos em 359 microtubos, a sentença reconheceu a primariedade do réu, a incidência da minorante do tráfico privilegiado na fração máxima e a ausência de vínculos com organização criminosa, não havendo violência ou grave ameaça, nem circunstâncias judiciais desfavoráveis, o que afasta a excepcionalidade exigida para a subsistência da prisão preventiva após a fixação do regime semiaberto.
   > 4. Agravo regimental não provido.
   > (AgRg no HC n. 1.124.320/RJ, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 6/10/2026, DJEN de 14/10/2026.)
-
-## 870. ARE nº 1.628.158 / CE (STF)
-- Decisão monocrática. Relator: Ministro Presidente. Presidência. Publicado em 13/10/2026.
-- Crime / Tema: Execução penal
-- Resumo: O trabalho externo não pode ser negado pela gravidade abstrata dos crimes, pelo saldo de pena ou por ser “prematuro”. ARE do MP com seguimento negado: mantida a reavaliação com base em elementos concretos.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1628158.pdf

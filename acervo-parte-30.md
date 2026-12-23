@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 30 de 124 (decisões 291 a 300)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1117 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1118 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,7 +8,22 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 291. AgRg no AREsp nº 3146414 / MG (STJ)
+## 291. AgRg no REsp nº 2263554 / PB (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Roubo · Reconhecimento de pessoa · Testemunho indireto
+- Resumo: Reconhecimento fotográfico feito sem observar o art. 226 do CPP não é convalidado pela ratificação em juízo (Tema 1.258/STJ), e elementos inquisitoriais não reproduzidos em juízo e testemunhos indiretos não sustentam a autoria; agravo do MPF desprovido, mantida a absolvição.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2263554.pdf
+- Ementa oficial:
+  > PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NO RECURSO ESPECIAL. ROUBO MAJORADO. RECONHECIMENTO FOTOGRÁFICO REALIZADO SEM OBSERVÂNCIA DO ART. 226 DO CPP. EXIBIÇÃO DE FOTOGRAFIAS DO SUSPEITO, OBTIDAS EM REDE SOCIAL, APÓS DENÚNCIAS ANÔNIMAS. TEMA REPETITIVO 1.258/STJ. RATIFICAÇÃO JUDICIAL QUE NÃO CONVALIDA O ATO VICIADO. INAPLICABILIDADE DA EXCEÇÃO DO ITEM 6 DA TESE. VÍTIMA QUE NÃO CONHECIA O ACUSADO. ELEMENTOS INDICIÁRIOS COLHIDOS EXCLUSIVAMENTE NO INQUÉRITO E NÃO REPRODUZIDOS EM JUÍZO. INSUFICIÊNCIA PROBATÓRIA. REVALORAÇÃO JURÍDICA DE PREMISSAS FÁTICAS DELINEADAS NO ACÓRDÃO. SÚMULA 7/STJ. NÃO INCIDÊNCIA. AGRAVO REGIMENTAL DESPROVIDO.
+  > 1. Segundo o Tema Repetitivo 1.258/STJ, as regras do art. 226 do CPP são de observância obrigatória. O reconhecimento inválido não pode lastrear a condenação. Por ser prova irrepetível, sua ratificação posterior, ainda que em juízo, não afasta a contaminação da memória do reconhecedor (itens 1 e 3). A autoria, contudo, pode ser afirmada a partir de provas independentes, sem relação de causa e efeito com o ato viciado (item 4).
+  > 2. Conforme o acórdão de origem, a vítima recebeu ligações anônimas apontando o acusado como autor. Em seguida, viu fotografias dele no Facebook e, no mesmo dia, foram-lhe exibidas na delegacia reproduções fotográficas do próprio investigado, obtidas na mesma rede social, sem alinhamento com pessoas semelhantes. O vício é incontroverso e reconhecido pelo próprio Tribunal local.
+  > 3. Não se trata, portanto, de identificação de pessoa já conhecida do depoente. A circunstância de o agente ter retirado o capuz durante o crime diz respeito à oportunidade de percepção. Isso não dispensa o procedimento legal: é justamente a hipótese de memória visual de pessoa desconhecida que o art. 226 do CPP disciplina.
+  > 4. Os elementos tidos como autônomos não sustentam a autoria. A posse de cédulas em casa de jogo e os relatos sobre suposta venda de joias foram colhidos apenas na fase inquisitorial. Em juízo, esses dados aparecem somente como "comentários" e informações de terceiros. Nenhum deles vincula objetivamente valores ou bens à res furtiva.
+  > 5. Afastado o reconhecimento viciado e sua ratificação contaminada, restam apenas elementos inquisitoriais não confirmados em juízo e testemunhos indiretos. Nesse quadro, a dúvida razoável sobre a autoria impõe a absolvição, nos termos do art. 386, VII, do CPP, nos moldes da sentença. A conclusão, no caso, decorre da revaloração jurídica de premissas fáticas expressamente delineadas no acórdão recorrido, sem reexame de provas. Não se verifica, no contexto, a incidência do óbice da Súmula 7/STJ.
+  > 6. Agravo regimental desprovido.
+  > (AgRg no REsp n. 2.263.554/PB, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
+
+## 292. AgRg no AREsp nº 3146414 / MG (STJ)
 - Decisão colegiada. Relator: Min. Carlos Pires Brandão; redator do acórdão: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Contrabando e descaminho · Confissão espontânea · Dosimetria
 - Resumo: Confissão parcial e extrajudicial usada pela sentença para formar o convencimento gera a atenuante do art. 65, III, d, do CP; recurso especial não conhecido (falta de prequestionamento), mas habeas corpus concedido de ofício, por maioria, para readequar a pena do contrabando.
@@ -23,7 +38,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 6. Agravo regimental improvido. Habeas corpus concedido, de ofício, para reconhecer a atenuante da confissão espontânea no delito de contrabando e determinar a readequação da pena, mantidos os demais parâmetros fixados pelas instâncias ordinárias.
   > (AgRg no AREsp n. 3.146.414/MG, relator Ministro Carlos Pires Brandão, redator do acórdão Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 29/10/2026, DJEN de 24/11/2026.)
 
-## 292. AgRg no AREsp nº 3368861 / SP (STJ)
+## 293. AgRg no AREsp nº 3368861 / SP (STJ)
 - Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
 - Resumo: Registros infracionais extintos e sem contemporaneidade com o crime não afastam o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006); ordem concedida de ofício e penas redimensionadas (2/3 para três réus; 1/3 para um deles, pela quantidade de droga), agravo desprovido.
@@ -43,7 +58,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > IV. Dispositivo Agravo regimental desprovido. Ordem concedida de ofício para aplicar a minorante do art. 33, § 4º, da Lei n. 11.343/2006 e redimensionar as penas.
   > (AgRg no AREsp n. 3.368.861/SP, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 10/11/2026, DJEN de 24/11/2026.)
 
-## 293. AgRg no AREsp nº 3302394 / MG (STJ)
+## 294. AgRg no AREsp nº 3302394 / MG (STJ)
 - Decisão colegiada. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado
 - Resumo: A quantidade de droga, ainda que expressiva, não afasta automaticamente o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006; Temas 1.154 e 1.241); mantida a minorante em 2/3 porque a origem concluiu, pela prova, que os réus eram "mulas" de atuação pontual, e rever isso esbarra na Súmula 7/STJ; agravo do MP desprovido.
@@ -65,7 +80,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 9. Agravo regimental desprovido.
   > (AgRg no AREsp n. 3.302.394/MG, relatora Ministra Nilsoni de Freitas (Desembargadora Convocada do TJDFT), Sexta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
 
-## 294. AgRg no AREsp nº 3336215 / CE (STJ)
+## 295. AgRg no AREsp nº 3336215 / CE (STJ)
 - Decisão colegiada. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Fundada suspeita · Busca e apreensão
 - Resumo: Nervosismo, "atitude suspeita" e volumes nas vestes, sem investigação prévia, não configuram fundada suspeita para a busca pessoal (arts. 240, § 2º, e 244 do CPP); a ilicitude contamina as provas derivadas; agravo do MP desprovido e absolvição mantida.
@@ -87,7 +102,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 9. Agravo regimental desprovido.
   > (AgRg no AREsp n. 3.336.215/CE, relatora Ministra Nilsoni de Freitas (Desembargadora Convocada do TJDFT), Sexta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
 
-## 295. AgRg no AREsp nº 3339147 / SP (STJ)
+## 296. AgRg no AREsp nº 3339147 / SP (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Roubo · Corrupção de menores
 - Resumo: Há concurso formal (art. 70 do CP), e não material, entre roubo e corrupção de menores quando o crime patrimonial é praticado com o adolescente em unidade de ação; a revaloração jurídica dos fatos fixados na origem não esbarra na Súmula 7/STJ; agravo do MP desprovido, mantido o provimento do recurso da defesa.
@@ -99,7 +114,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 3. Agravo regimental improvido.
   > (AgRg no AREsp n. 3.339.147/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
 
-## 296. EDcl no AgRg no AREsp nº 3226711 / GO (STJ)
+## 297. EDcl no AgRg no AREsp nº 3226711 / GO (STJ)
 - Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Homicídio · Tribunal do Júri · Pronúncia
 - Resumo: Despronúncia mantida: a pronúncia exige indícios mínimos de autoria em prova judicializada, não bastando elementos inquisitoriais ou testemunho indireto não confirmado em juízo (Tema 1.260/STJ); rever a conclusão esbarra na Súmula 7/STJ; embargos do MP rejeitados.
@@ -120,7 +135,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 8. Embargos de declaração rejeitados.
   > (EDcl no AgRg no AREsp n. 3.226.711/GO, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
 
-## 297. AgRg no AREsp nº 3204667 / CE (STJ)
+## 298. AgRg no AREsp nº 3204667 / CE (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Organização criminosa · Prisão e medidas cautelares
 - Resumo: Não cabe em recurso especial rever a conclusão da origem de que cautelares diversas bastam e faltam elementos individualizados de periculosidade para a preventiva (Súmula 7/STJ); agravo do MP desprovido, mantidas as cautelares do art. 319 do CPP.
@@ -134,7 +149,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Agravo regimental improvido.
   > (AgRg no AREsp n. 3.204.667/CE, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
 
-## 298. EDcl no AgRg no REsp nº 2240664 / RS (STJ)
+## 299. EDcl no AgRg no REsp nº 2240664 / RS (STJ)
 - Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri · Confissão espontânea · Dosimetria
 - Resumo: A confissão qualificada, em que o réu admite o fato mas nega o dolo, autoriza a atenuante da confissão espontânea (art. 65, III, d, do CP; Tema 1.194/STJ e Súmula 545/STJ revisada), bastando no júri que a tese seja debatida em plenário; embargos do MP rejeitados.
@@ -156,7 +171,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 9. Embargos de declaração rejeitados.
   > (EDcl no AgRg no REsp n. 2.240.664/RS, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
 
-## 299. AgRg no AREsp nº 3167152 / MG (STJ)
+## 300. AgRg no AREsp nº 3167152 / MG (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Dosimetria
 - Resumo: Por maioria, bar sem divertimento coletivo não integra o rol da majorante do art. 40, III, da Lei 11.343/2006 (interpretação restritiva); agravo do MP desprovido e majorante decotada, pena de 5 anos e 10 meses em regime fechado.
@@ -167,18 +182,3 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 2. Os argumentos do agravo regimental, apoiados em interpretação teleológica abrangente e na suposta natureza objetiva da causa de aumento, mostram-se incapazes de desconstituir o entendimento jurídico de que bar não se inclui nas categorias protegidas pela legislação.
   > 3. Agravo regimental improvido.
   > (AgRg no AREsp n. 3.167.152/MG, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
-
-## 300. REsp nº 2268392 / AM (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Crimes de falso
-- Resumo: Por maioria, é materialmente atípico usar certificado de ensino médio falso para curso de vigilante, pois a lei exige só a 4ª série do ensino fundamental e o documento não tem potencialidade lesiva à fé pública (arts. 304 e 297 do CP); recurso do MP desprovido e absolvição sumária mantida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2268392.pdf
-- Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. RECURSO ESPECIAL. USO DE DOCUMENTO FALSO. ART. 304, C/C O ART. 297 DO CP. APRESENTAÇÃO DE CERTIFICADO DE CONCLUSÃO DO ENSINO MÉDIO FALSO PARA MATRÍCULA EM CURSO DE FORMAÇÃO DE VIGILANTE. EXIGÊNCIA LEGAL DE ESCOLARIDADE LIMITADA AO ENSINO FUNDAMENTAL. LEI N. 7.102/1983. AUSÊNCIA DE POTENCIALIDADE LESIVA DO DOCUMENTO. INEXISTÊNCIA DE OFENSA AO BEM JURÍDICO TUTELADO. ATIPICIDADE MATERIAL DA CONDUTA. ABSOLVIÇÃO SUMÁRIA MANTIDA. ART. 397, III, DO CPP. ACÓRDÃO RECORRIDO EM CONSONÂNCIA COM A JURISPRUDÊNCIA DO SUPERIOR TRIBUNAL DE JUSTIÇA.
-  > 1. A configuração do crime de uso de documento falso exige, além da adequação típica formal, a demonstração de efetiva lesão ou potencialidade lesiva ao bem jurídico tutelado, consistente na fé pública.
-  > 2. A apresentação de documento ideologicamente inócuo, incapaz de influenciar a atuação da Administração Pública ou de produzir efeitos juridicamente relevantes, afasta a tipicidade material da conduta.
-  > 3. Hipótese em que o recorrido apresentou certificado de conclusão do Ensino Médio falso perante a Polícia Federal para fins de homologação de curso de formação de vigilante.
-  > 4. Nos termos do art. 16, III, da Lei n. 7.102/1983, o exercício da atividade de vigilante exige apenas a conclusão da 4ª série do Ensino Fundamental, sendo juridicamente irrelevante a comprovação de escolaridade em Nível Médio.
-  > 5. Inexistente aptidão concreta do documento para induzir em erro o órgão fiscalizador ou comprometer a fé pública, revela-se correta a absolvição sumária fundada no art. 397, III, do Código de Processo Penal.
-  > 6. Recurso especial improvido.
-  > (REsp n. 2.268.392/AM, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)

@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 11 de 124 (decisões 101 a 110)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1117 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1118 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,7 +8,25 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 101. APn nº 1080 / DF (STJ)
+## 101. AgR no RE nº 1.629.802 / SP (STF)
+- Decisão colegiada. Relator: Min. Luiz Fux. Segunda Turma. Publicado em 14/12/2026.
+- Crime / Tema: Roubo · Execução penal
+- Resumo: Para o indulto, a hediondez é aferida pela lei vigente na data do fato, e não pela do decreto (Segunda Turma, HC 267.297-AgR): roubo majorado de 2018, anterior à Lei 13.964/2019, não fica excluído. Agravo do MPF desprovido; indulto mantido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1629802.pdf
+- Ementa oficial:
+  > AGRAVO INTERNO NO RECURSO EXTRAORDINÁRIO. EXECUÇÃO PENAL. CRIME DE ROUBO MAJORADO. ARTIGO 157, §2º, II e §2º-A, I, DO CÓDIGO PENAL. INDULTO CONCEDIDO NA ORIGEM COM BASE NO DECRETO PRESIDENCIAL Nº 11.846/2023. SUPERVENIÊNCIA DO CARÁTER HEDIONDO DO CRIME. IRRETROATIVIDADE DA LEI PENAL MAIS GRAVOSA. ACÓRDÃO RECORRIDO EM CONSONÂNCIA COM A JURISPRUDÊNCIA DO SUPREMO TRIBUNAL FEDERAL. AGRAVO INTERNO DESPROVIDO.
+  > I. CASO EM EXAME
+  > 1. Agravo interno interposto em face de decisão que negou provimento ao recurso extraordinário, assentando que, nos termos de orientação firmada por esta Segunda Turma no julgamento do HC 267.297-AgR, o caráter hediondo do crime deve ser aferido conforme legislação vigente na data do fato.
+  > II. QUESTÃO EM DISCUSSÃO
+  > 2. A questão em discussão consiste em saber se a aferição do caráter hediondo do crime deve ser realizada com base na data da edição do decreto presidencial ou na legislação vigente na data do crime.
+  > III. RAZÕES DE DECIDIR
+  > 3. No julgamento do HC 267.297-AgR, a Segunda Turma deste Supremo Tribunal Federal sufragou entendimento no sentido de que “a vedação à comutação de pena, prevista em decreto presidencial, não pode alcançar delitos que não eram classificados como hediondos à época de sua prática, sob pena de retroatividade in malam partem”, definindo, ainda, que “a hediondez do crime, para fins de exclusão de benefícios executórios, deve ser aferida conforme a legislação vigente no momento do fato”.
+  > 4. A leitura dos fundamentos do acórdão recorrido revela que o Tribunal de origem, ao assentar que “a análise da hediondez do crime para fins de indulto ou comutação de pena deve considerar a data dos fatos (data da prática do crime), em respeito ao princípio da irretroatividade da lei penal mais gravosa”, mostra-se em consonância com a orientação recentemente firmada sobre a matéria..
+  > IV. DISPOSITIVO
+  > 5. Agravo interno desprovido.
+  > (STF, AgR no RE n. 1.629.802/SP, relator Ministro Luiz Fux, Segunda Turma, julgado em 4/12/2026, DJe de 14/12/2026.)
+
+## 102. APn nº 1080 / DF (STJ)
 - Decisão colegiada. Relator: Min. Antonio Carlos Ferreira. Corte Especial. Publicado em 11/12/2026.
 - Crime / Tema: Crimes contra a honra · Ação penal
 - Resumo: Na dúvida razoável sobre o fato ou a autoria, o réu é absolvido (art. 386, VII, do CPP): elementos do inquérito não confirmados em juízo e em confronto com perícia e vídeo não bastam para condenar. Réu absolvido de injúria majorada contra funcionária pública; rejeitado o pedido de homologação do perdão, que só cabe em ação penal privada.
@@ -40,7 +58,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Na fase de julgamento do mérito da ação penal, prevalece o princípio in dubio pro reo, de modo que a dúvida razoável quanto à existência dos fatos, à autoria ou à culpabilidade impede a condenação e conduz à improcedência da pretensão punitiva estatal, impondo-se a absolvição do réu com base no art. 386, VII, CPP.
   > (APn n. 1.080/DF, relator Ministro Antonio Carlos Ferreira, Corte Especial, julgado em 2/12/2026, DJEN de 11/12/2026.)
 
-## 102. HC nº 1058493 / BA (STJ)
+## 103. HC nº 1058493 / BA (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 11/12/2026.
 - Crime / Tema: Organização criminosa · Lavagem de dinheiro · RIF · Acesso da defesa às provas · Prisão e medidas cautelares
 - Resumo: A falta de juntada dos RIFs do Coaf e dos ofícios de requisição compromete o controle judicial (Tema 990/STF) e a Súmula Vinculante 14. De ofício, o juízo deve juntá-los em 15 dias e decidir sobre a licitude e a contaminação das provas. HC denegado quanto à preventiva e ao trancamento.
@@ -53,37 +71,37 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. Writ denegado. Ordem concedida de ofício, nos termos do dispositivo.
   > (HC n. 1.058.493/BA, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 1/12/2026, DJEN de 11/12/2026.)
 
-## 103. HC nº 253.137 / SP (STF)
+## 104. HC nº 253.137 / SP (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 11/12/2026.
 - Crime / Tema: Crimes contra a Administração Pública · Peculato · Competência · Nulidade processual
 - Resumo: Cabe à Justiça Eleitoral a ação penal cuja narrativa liga contribuição de campanha às fraudes em licitações, ainda que a denúncia não impute crime eleitoral. Ordem concedida para anular os atos decisórios e remeter a ação à Justiça Eleitoral (art. 567 do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-253137.pdf
 
-## 104. Rcl nº 103.361 / SC (STF)
+## 105. Rcl nº 103.361 / SC (STF)
 - Decisão monocrática. Relator: Min. Dias Toffoli. Segunda Turma. Publicado em 11/12/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
 - Resumo: Ato infracional pretérito não revela dedicação a atividades criminosas e não justifica a fração mínima do tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006). Reclamação procedente para refazer a dosimetria com o redutor de 2/3.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-103361.pdf
 
-## 105. AgR na Rcl nº 101.717 / RN (STF)
+## 106. AgR na Rcl nº 101.717 / RN (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 11/12/2026.
 - Crime / Tema: Crimes contra a administração da justiça · Dosimetria · Prescrição
 - Resumo: A pena mínima maior do falso testemunho (art. 342 do CP, Lei 12.850/2013) não retroage. Por HC de ofício, refeita a dosimetria, a pena de um dos réus cai para 1 ano e 2 meses e prescreve (art. 110 anterior à Lei 12.234/2010). Reclamação sem seguimento.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-101717.pdf
 
-## 106. HC nº 280.709 / SP (STF)
+## 107. HC nº 280.709 / SP (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 11/12/2026.
 - Crime / Tema: Tráfico de drogas · Associação para o tráfico · Prisão e medidas cautelares
 - Resumo: A sentença condenatória deve decidir fundamentadamente sobre a manutenção da preventiva (art. 387, § 1º, do CPP); se não o faz, a custódia fica sem título fundamentado; ordem parcialmente concedida para o juiz reavaliar a prisão. Sem revogação imediata da prisão.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-280709.pdf
 
-## 107. Rcl nº 103.402 / SP (STF)
+## 108. Rcl nº 103.402 / SP (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 11/12/2026.
 - Crime / Tema: Roubo · Furto · Execução penal
 - Resumo: Reincidência, gravidade abstrata e longo saldo de pena, isoladamente, não bastam para exigir exame criminológico na progressão (SV 26), sobretudo com bom comportamento. Reclamação do MP improcedente.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-103402.pdf
 
-## 108. AgR na Rcl nº 97.886 / RN (STF)
+## 109. AgR na Rcl nº 97.886 / RN (STF)
 - Decisão colegiada. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 11/12/2026.
 - Crime / Tema: Execução penal
 - Resumo: A reclamação do MP não serve para cassar a progressão antecipada ao semiaberto deferida por superlotação carcerária (SV 56; Tema 423/STF), sem aderência estrita nem teratologia. Agravo do MP desprovido.
@@ -106,7 +124,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 10. Agravo regimental a que se nega provimento.
   > (STF, AgR na Rcl n. 97.886/RN, relator Ministro Cristiano Zanin, Primeira Turma, julgado em 4/12/2026, DJe de 11/12/2026.)
 
-## 109. REsp nº 2269318 / RS (STJ)
+## 110. REsp nº 2269318 / RS (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 11/12/2026.
 - Crime / Tema: Roubo · Reconhecimento de pessoa
 - Resumo: A prévia visualização, pela vítima, de foto do suspeito em rede social não é prova autônoma: integra a mesma cadeia do reconhecimento feito sem as formalidades do art. 226 do CPP (Tema 1.258/STJ). Sem prova independente de autoria, réu absolvido de roubo majorado.
@@ -122,19 +140,3 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 7. Ausentes provas independentes aptas a corroborar a autoria delitiva após a desconsideração do reconhecimento inválido, impõe-se a aplicação da orientação firmada no Tema Repetitivo n. 1.258/STJ, com a absolvição do recorrente, nos termos do art. 386, VII, do Código de Processo Penal. Prejudicado o exame das demais teses recursais.
   > 8. Recurso especial provido para absolver o recorrente, nos termos da fundamentação.
   > (REsp n. 2.269.318/RS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 1/12/2026, DJEN de 11/12/2026.)
-
-## 110. HC nº 1139365 / MG (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 11/12/2026.
-- Crime / Tema: Homicídio qualificado · Pronúncia · Testemunho indireto · Tribunal do Júri
-- Resumo: Condenação e pronúncia não podem se apoiar só em elementos do inquérito e em testemunhos indiretos de policiais (art. 155 do CPP); a soberania dos veredictos não convalida prova sem contraditório. Paciente despronunciado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1139365.pdf
-- Ementa oficial:
-  > PENAL E PROCESSUAL PENAL. HABEAS CORPUS. HOMICÍDIO QUALIFICADO CONSUMADO E HOMICÍDIO QUALIFICADO TENTADO. TRIBUNAL DO JÚRI. AUTORIA DELITIVA. CONDENAÇÃO FUNDADA ESSENCIALMENTE EM ELEMENTOS INFORMATIVOS COLHIDOS NA FASE INQUISITORIAL. VÍTIMA SOBREVIVENTE E CORRÉU NÃO OUVIDOS EM JUÍZO. DEPOIMENTOS POLICIAIS INDIRETOS. HEARSAY TESTIMONY. AUSÊNCIA DE PROVA JUDICIALIZADA IDÔNEA. VIOLAÇÃO DO ART. 155 DO CPP. SOBERANIA DOS VEREDICTOS. INAPLICABILIDADE PARA CONVALIDAR PROVA PRODUZIDA À MARGEM DO CONTRADITÓRIO. INSUFICIÊNCIA PROBATÓRIA PARA A PRONÚNCIA. DESPRONÚNCIA. ART. 414 DO CPP.
-  > 1. A condenação criminal não pode estar fundada exclusivamente em elementos informativos produzidos na fase inquisitorial, nos termos do art. 155 do Código de Processo Penal.
-  > 2. Hipótese em que o próprio acórdão impugnado reconhece que a vítima sobrevivente e o corréu, únicas fontes diretas da imputação, não foram ouvidos em juízo, tendo a autoria sido afirmada a partir de depoimentos de policiais que apenas reproduziram declarações prestadas durante a investigação.
-  > 3. O testemunho indireto (hearsay testimony), desacompanhado de elementos probatórios independentes produzidos sob o crivo do contraditório, não constitui suporte idôneo para a condenação criminal nem para a submissão do acusado a julgamento pelo Tribunal do Júri.
-  > 4. A reprodução, por diversos agentes estatais, da mesma narrativa extrajudicial não configura corroboração independente apta a converter elemento informativo em prova judicializada.
-  > 5. A soberania dos veredictos não impede o controle jurisdicional acerca da legalidade e da suficiência mínima das provas submetidas ao Conselho de Sentença, não sendo possível preservar condenação fundada preponderantemente em prova não submetida ao contraditório.
-  > 6. Ausente lastro probatório minimamente idôneo acerca da autoria delitiva, revela-se inviável não apenas a manutenção da condenação, mas também a própria subsistência da decisão de pronúncia, impondo-se a despronúncia do acusado, nos termos do art. 414 do Código de Processo Penal.
-  > 7. Ordem concedida para despronunciar o paciente e revogar a prisão decorrente destes autos, sem prejuízo da aplicação do disposto no art. 414, parágrafo único, do CPP.
-  > (HC n. 1.139.365/MG, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 1/12/2026, DJEN de 11/12/2026.)

@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 58 de 124 (decisões 571 a 580)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1117 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1118 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,7 +8,13 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 571. AgRg no RHC nº 202378 / RJ (STJ)
+## 571. AREsp nº 3386451 / MG (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria · ANPP
+- Resumo: Quantidade de droga (360,21 g de cocaína e 10 buchas de maconha) não justifica o redutor do tráfico privilegiado no mínimo; aplicada a fração de 1/2 (art. 33, § 4º, da Lei 11.343/2006), com regime aberto e restritivas, e remetidos os autos ao MP para avaliar motivadamente o ANPP (art. 28-A do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3386451.pdf
+
+## 572. AgRg no RHC nº 202378 / RJ (STJ)
 - Decisão colegiada. Relator: Min. Joel Ilan Paciornik; redator do acórdão: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
 - Crime / Tema: Corrupção ativa · Crimes contra a Administração Pública · Competência · Quebra de sigilo
 - Resumo: A teoria do juízo aparente exige dúvida objetiva sobre a competência no momento do ato; se o elemento da competência federal já constava dos anexos da denúncia, a ratificação não convalida (arts. 564, I, e 567 do CPP); anulados os atos decisórios e as provas derivadas, sem trancamento da ação.
@@ -22,7 +28,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Agravo regimental provido para dar provimento ao recurso em habeas corpus, a fim de cassar a decisão de ratificação e declarar a nulidade dos atos decisórios praticados pelo Juízo da 2ª Vara Criminal de Rio das Ostras/RJ, com o reconhecimento da ilicitude das provas deles decorrentes.
   > (AgRg no RHC n. 202.378/RJ, relator Ministro Joel Ilan Paciornik, redator do acórdão Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 3/11/2026, DJEN de 18/11/2026.)
 
-## 572. HC nº 1057641 / RN (STJ)
+## 573. HC nº 1057641 / RN (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
 - Crime / Tema: Roubo · Execução penal
 - Resumo: A vedação do § 1º do art. 1º do Decreto 11.846/2023, que só menciona o indulto coletivo (inclusive para custodiado do sistema penitenciário federal), não alcança a comutação; ordem concedida para o juízo da execução reanalisar o pedido.
@@ -48,7 +54,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. A interpretação extensiva do § 1º do art. 1º do Decreto n. 11.846/2023 para incluir a comutação de pena configura afronta ao princípio da legalidade e à competência exclusiva da Presidência da República.
   > (HC n. 1.057.641/RN, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
 
-## 573. RHC nº 235425 / RS (STJ)
+## 574. RHC nº 235425 / RS (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
 - Crime / Tema: Execução penal
 - Resumo: Presumida a imprescindibilidade dos cuidados da mãe de menor de 12 anos (art. 117, III, da LEP), não cabe limitar a prisão domiciliar a prazo para reavaliações periódicas; afastado o prazo de 6 meses.
@@ -60,7 +66,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 3. Recurso ordinário provido para afastar o prazo de duração da prisão domiciliar.
   > (RHC n. 235.425/RS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
 
-## 574. HC nº 1077998 / MS (STJ)
+## 575. HC nº 1077998 / MS (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
 - Crime / Tema: Organização criminosa · Tráfico de drogas · Prisão e medidas cautelares
 - Resumo: Mesmo em organização criminosa estruturada (PCC), a preventiva de investigado possivelmente primário, sem violência ou grave ameaça e sem risco concreto, é desproporcional e cede a cautelares do art. 319 (art. 282, §§ 4º e 6º, do CPP); substituída por monitoramento eletrônico e proibição de contato.
@@ -72,7 +78,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 3. Ordem concedida nos termos do dispositivo.
   > (HC n. 1.077.998/MS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
 
-## 575. HC nº 1134566 / SP (STJ)
+## 576. HC nº 1134566 / SP (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
 - Crime / Tema: Homicídio qualificado · Ocultação de cadáver · Tribunal do Júri · Pronúncia · Testemunho indireto
 - Resumo: Pronúncia não pode se apoiar apenas em elementos inquisitoriais e testemunhos indiretos sem corroboração judicial (arts. 155 e 413, § 1º, do CPP); paciente despronunciado.
@@ -85,7 +91,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. Ordem concedida para despronunciar o paciente e determinar a imediata expedição de alvará de soltura, salvo se por outro motivo estiver preso.
   > (HC n. 1.134.566/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
 
-## 576. HC nº 1111226 / SP (STJ)
+## 577. HC nº 1111226 / SP (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
 - Crime / Tema: Execução penal
 - Resumo: A resenha de filme exibido em projeto chancelado pela unidade prisional vale para remição, por analogia à remição pela leitura (art. 126 da LEP; Res. CNJ 391/2021); restabelecida a remição de 4 dias.
@@ -99,7 +105,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Ordem concedida.
   > (HC n. 1.111.226/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 10/11/2026, DJEN de 18/11/2026.)
 
-## 577. HC nº 1116474 / PE (STJ)
+## 578. HC nº 1116474 / PE (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
 - Crime / Tema: Ameaça · Crimes contra a administração da justiça · Prisão e medidas cautelares · Excesso de prazo
 - Resumo: O monitoramento eletrônico não pode ser mantido indefinidamente; após 16 meses, sem descumprimento e sem início da instrução, o juízo de provisoriedade o afasta de paciente idosa e primária, mantidas as demais cautelares.
@@ -113,20 +119,14 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Ordem concedida nos termos do dispositivo.
   > (HC n. 1.116.474/PE, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 10/11/2026, DJEN de 18/11/2026.)
 
-## 578. AREsp nº 3281894 / SP (STJ)
+## 579. AREsp nº 3281894 / SP (STJ)
 - Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
 - Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Direito ao silêncio
 - Resumo: O silêncio do acusado no interrogatório policial não pode ser usado contra a credibilidade da versão defensiva (art. 186, parágrafo único, do CPP); agravo não conhecido, mas anulada de ofício a apelação apenas no capítulo da manutenção da condenação, para novo julgamento.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3281894.pdf
 
-## 579. HC nº 1107480 / PR (STJ)
+## 580. HC nº 1107480 / PR (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
 - Crime / Tema: Tráfico de drogas
 - Resumo: A materialidade do tráfico exige apreensão da droga e laudo toxicológico (ao menos preliminar), que interceptações, prova oral e confissão não suprem (arts. 158 e 386, II, do CPP); HC não conhecido, ordem de ofício e paciente absolvido do tráfico, com extensão pelo art. 580 do CPP.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1107480.pdf
-
-## 580. HC nº 1051594 / SP (STJ)
-- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Peculato · Prescrição · Continuidade delitiva · Dosimetria
-- Resumo: No crime continuado a prescrição é calculada pela pena de cada delito, sem o acréscimo do art. 71 do CP (art. 119 do CP; Súmula 497/STF); HC não conhecido, mas ordem de ofício para redimensionar a pena-base e reconhecer a prescrição retroativa do peculato e da fraude à licitação.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1051594.pdf

@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 66 de 124 (decisões 651 a 660)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1117 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1118 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,43 +8,49 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 651. HC nº 277.901 / SP (STF)
+## 651. Rcl nº 102.180 / SP (STF)
+- Decisão monocrática. Relator: Min. Dias Toffoli. Segunda Turma. Publicado em 16/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: Reclamação do MP sem seguimento: o STJ não afronta a SV 26 ao dispensar o exame criminológico exigido só por gravidade abstrata, pena longa e falta antiga já reabilitada. O relator segue a Segunda Turma, com ressalva pessoal. Mantida a progressão de regime.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-102180.pdf
+
+## 652. HC nº 277.901 / SP (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 16/11/2026.
 - Crime / Tema: Tráfico de drogas · Execução penal
 - Resumo: Em caso excepcional, a mãe condenada ao semiaberto, com quatro filhos menores de 12 anos (um bebê em amamentação, com acompanhamento médico) e sem outra pessoa apta a cuidar deles, pode cumprir a pena em domiciliar humanitária, por extensão das razões dos arts. 318 e 318-A do CPP. Ordem concedida de ofício, superado o óbice da decisão monocrática do STJ.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-277901.pdf
 
-## 652. HC nº 278.535 / RJ (STF)
+## 653. HC nº 278.535 / RJ (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 16/11/2026.
 - Crime / Tema: Crimes contra a ordem tributária · Dosimetria
 - Resumo: A reincidência não leva, por si, ao regime fechado (Súmula 719/STF): com a pena de 4 anos, 6 meses e 13 dias fixada pelo STJ, o regime mais grave exige motivação concreta; fixado o semiaberto. Rejeitada a reformatio in pejus: o STJ só deslocou circunstância já valorada, sem agravar a pena. Ordem parcialmente concedida.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-278535.pdf
 
-## 653. SL nº 1.967 / RS (STF)
+## 654. SL nº 1.967 / RS (STF)
 - Decisão monocrática. Relator: Ministro Presidente. Presidência. Publicado em 16/11/2026.
 - Crime / Tema: Homicídio qualificado · Prisão e medidas cautelares
 - Resumo: Suspensão de liminar é, em regra, incabível contra decisão em habeas corpus penal; só em caso excepcionalíssimo, e nunca como sucedâneo recursal do MP. Pedido sem seguimento; mantida a prisão domiciliar de réu pronunciado, cuja revisão exigiria reexame de fatos.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-sl-1967.pdf
 
-## 654. Rcl nº 100.846 / SP (STF)
+## 655. Rcl nº 100.846 / SP (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 16/11/2026.
 - Crime / Tema: Organização criminosa · Furto · Prisão e medidas cautelares
 - Resumo: Gestante presa preventivamente por crime sem violência ou grave ameaça: a regra é a prisão domiciliar (HC coletivo 143.641/STF), afastada só por situação excepcional fundamentada; gestação sem alto risco e pré-natal no presídio não bastam. Reclamação procedente.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-100846.pdf
 
-## 655. RHC nº 279.704 / SP (STF)
+## 656. RHC nº 279.704 / SP (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 16/11/2026.
 - Crime / Tema: Organização criminosa · Associação para o tráfico · Cabimento do HC
 - Resumo: HC de próprio punho do preso, levado à DPU pelo acordo de cooperação com o STJ, deve ter o mérito examinado pelo STJ, ainda que funcione como substitutivo de revisão criminal, para não esvaziar o acordo. RHC parcialmente provido; o STF não examinou o mérito e a condenação segue.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-279704.pdf
 
-## 656. HC nº 278.867 / SP (STF)
+## 657. HC nº 278.867 / SP (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 16/11/2026.
 - Crime / Tema: Receptação · Dosimetria
 - Resumo: Reincidência e maus antecedentes, sem explicar por que exigem regime mais rigoroso, não sustentam o fechado para pena de 1 ano, 4 meses e 24 dias (Súmula 719/STF). Restabelecida a sentença (regime aberto) por HC de ofício, superada a supressão de instância.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-278867.pdf
 
-## 657. AREsp nº 3214098 / MG (STJ)
+## 658. AREsp nº 3214098 / MG (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 13/11/2026.
 - Crime / Tema: Crimes de falso · Prescrição
 - Resumo: Prescrição retroativa pela pena concreta (2 anos) consumada entre a sentença e o acórdão condenatório, depois do trânsito para a acusação; a tese, deduzida na apelação e enfrentada na origem, está prequestionada. Punibilidade extinta.
@@ -65,7 +71,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 8. Agravo conhecido para dar provimento ao recurso especial. Punibilidade extinta pela prescrição retroativa.
   > (AREsp n. 3.214.098/MG, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 10/11/2026, DJEN de 13/11/2026.)
 
-## 658. AREsp nº 3355942 / RS (STJ)
+## 659. AREsp nº 3355942 / RS (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 13/11/2026.
 - Crime / Tema: Peculato · Execução penal · Competência
 - Resumo: A pena em regime semiaberto imposta pela Justiça Federal é executada pela Justiça Estadual, a quem cabe aferir vagas e aplicar a SV 56. Recurso provido.
@@ -87,7 +93,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 9. Agravo conhecido para dar provimento ao recurso especial.
   > (AREsp n. 3.355.942/RS, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 10/11/2026, DJEN de 13/11/2026.)
 
-## 659. AREsp nº 3425934 / SC (STJ)
+## 660. AREsp nº 3425934 / SC (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 13/11/2026.
 - Crime / Tema: Lesão corporal grave · Dosimetria
 - Resumo: Erro material na pena-base da lesão corporal grave (mínimo do art. 129, § 1º, do CP tomado como 2 anos, quando é 1) corrigido de ofício: pena de cada réu reduzida de 2 anos para 1 ano. Condenação mantida (Súmula 7/STJ).
@@ -107,23 +113,3 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > IV. Dispositivo
   > 8. Agravos conhecidos para conhecer em parte do recurso especial e, nessa extensão, negar-lhe provimento. Ordem concedida de ofício para redimensionar a pena de cada agravante para 1 (um) ano de reclusão.
   > (AREsp n. 3.425.934/SC, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 10/11/2026, DJEN de 13/11/2026.)
-
-## 660. AREsp nº 3255904 / RO (STJ)
-- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 13/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: O requisito do art. 7º, parágrafo único, do Decreto 12.338/2024 considera o tempo total de pena cumprida, sem exigir ordem cronológica das guias. Indulto restabelecido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3255904.pdf
-- Ementa oficial:
-  > EXECUÇÃO PENAL. AGRAVO EM RECURSO ESPECIAL. INDULTO DO DECRETO N. 12.338/2024. CONDENAÇÕES POR CRIMES COMUNS E POR DELITOS IMPEDITIVOS DE VIOLÊNCIA DOMÉSTICA SOMANDO 2 (DOIS) MESES E 24 (VINTE E QUATRO) DIAS. 7 (SETE) ANOS, 2 (DOIS) MESES E 23 (VINTE E TRÊS) DIAS RESGATADOS ATÉ 25/12/2024. SUPOSTA AUSÊNCIA DE IMPUGNAÇÃO DA SÚMULA N. 83/STJ. ÓBICE ENFRENTADO COM PRECEDENTE CONTEMPORÂNEO E DISTINÇÃO DA TESE. REVALORAÇÃO DE PREMISSAS INCONTROVERSAS. FRAÇÃO DE 2/3 DO ART. 7º, PARÁGRAFO ÚNICO, DO DECRETO N. 12.338/2024 TIDA POR NÃO ALCANÇADA COM BASE NA LINHA DO TEMPO DO SEEU. ORDEM CRONOLÓGICA DE EXECUÇÃO SEM PREVISÃO NO ATO DE CLEMÊNCIA. REQUISITO OBJETIVO AFERIDO PELO TOTAL DE PENA CUMPRIDA. PRESSUPOSTOS PARA O INDULTO ATENDIDOS. PROVIMENTO.
-  > I. Caso em exame
-  > 1. Agravo em recurso especial interposto pela defesa contra decisão que inadmitiu o recurso especial pela Súmula n. 83/STJ. O recurso especial impugna acórdão que, em agravo em execução do Ministério Público, cassou o indulto do art. 9º, VIII, do Decreto n. 12.338/2024. O apenado cumpre penas por crimes comuns e por delitos impeditivos de violência doméstica, estes somando 2 (dois) meses e 24 (vinte e quatro) dias. Até 25/12/2024, resgatou 7 (sete) anos, 2 (dois) meses e 23 (vinte e três) dias. O Tribunal de origem entendeu que, segundo a linha do tempo do SEEU, ele cumprira apenas 1 (um) dia da pena impeditiva.
-  > II. Questão em discussão
-  > 2. Há duas questões em discussão: (i) saber se o agravo impugnou especificamente a Súmula n. 83/STJ; e (ii) saber se a fração de 2/3 da pena do crime impeditivo, exigida pelo art. 7º, parágrafo único, do Decreto n. 12.338/2024, se afere pela ordem cronológica de execução das guias ou pelo tempo total de pena cumprida.
-  > III. Razões de decidir
-  > 3. O agravo enfrentou o único fundamento da decisão de inadmissão. Sustentou que o recurso especial não discute a exigência dos 2/3, mas o critério de sua aferição, e invocou precedente contemporâneo da Quinta Turma. A restrição ao acórdão de habeas corpus como paradigma diz respeito à divergência da alínea “c”, não manejada no caso.
-  > 4. A controvérsia é jurídica. As penas e o tempo cumprido são premissas incontroversas, fixadas pelo juízo da execução e admitidas pelo Ministério Público. Sua revaloração não esbarra na Súmula n. 7/STJ.
-  > 5. O decreto manda somar as penas e exige o cumprimento de 2/3 da pena do crime impeditivo. Não impõe, porém, ordem de execução das guias. O requisito afere-se pelo confronto do tempo total cumprido com a soma das frações de cada grupo de crimes. A ordem cronológica do art. 76 do CP não disciplina os critérios do decreto presidencial.
-  > 6. O acórdão condicionou o indulto à distribuição do tempo cumprido feita pela linha do tempo do SEEU. Criou, assim, requisito não previsto no decreto. Os 7 (sete) anos, 2 (dois) meses e 23 (vinte e três) dias cumpridos superam a fração de 2/3 da pena impeditiva, equivalente a 1 (um) mês e 26 (vinte e seis) dias. Os demais requisitos reconhecidos pelo juízo da execução não foram impugnados.
-  > IV. Dispositivo
-  > 7. Agravo conhecido para dar provimento ao recurso especial.
-  > (AREsp n. 3.255.904/RO, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 10/11/2026, DJEN de 13/11/2026.)

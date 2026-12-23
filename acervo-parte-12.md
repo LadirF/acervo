@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 12 de 124 (decisões 111 a 120)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1117 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1118 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,7 +8,23 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 111. AgRg no HC nº 1112045 / RS (STJ)
+## 111. HC nº 1139365 / MG (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 11/12/2026.
+- Crime / Tema: Homicídio qualificado · Pronúncia · Testemunho indireto · Tribunal do Júri
+- Resumo: Condenação e pronúncia não podem se apoiar só em elementos do inquérito e em testemunhos indiretos de policiais (art. 155 do CPP); a soberania dos veredictos não convalida prova sem contraditório. Paciente despronunciado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1139365.pdf
+- Ementa oficial:
+  > PENAL E PROCESSUAL PENAL. HABEAS CORPUS. HOMICÍDIO QUALIFICADO CONSUMADO E HOMICÍDIO QUALIFICADO TENTADO. TRIBUNAL DO JÚRI. AUTORIA DELITIVA. CONDENAÇÃO FUNDADA ESSENCIALMENTE EM ELEMENTOS INFORMATIVOS COLHIDOS NA FASE INQUISITORIAL. VÍTIMA SOBREVIVENTE E CORRÉU NÃO OUVIDOS EM JUÍZO. DEPOIMENTOS POLICIAIS INDIRETOS. HEARSAY TESTIMONY. AUSÊNCIA DE PROVA JUDICIALIZADA IDÔNEA. VIOLAÇÃO DO ART. 155 DO CPP. SOBERANIA DOS VEREDICTOS. INAPLICABILIDADE PARA CONVALIDAR PROVA PRODUZIDA À MARGEM DO CONTRADITÓRIO. INSUFICIÊNCIA PROBATÓRIA PARA A PRONÚNCIA. DESPRONÚNCIA. ART. 414 DO CPP.
+  > 1. A condenação criminal não pode estar fundada exclusivamente em elementos informativos produzidos na fase inquisitorial, nos termos do art. 155 do Código de Processo Penal.
+  > 2. Hipótese em que o próprio acórdão impugnado reconhece que a vítima sobrevivente e o corréu, únicas fontes diretas da imputação, não foram ouvidos em juízo, tendo a autoria sido afirmada a partir de depoimentos de policiais que apenas reproduziram declarações prestadas durante a investigação.
+  > 3. O testemunho indireto (hearsay testimony), desacompanhado de elementos probatórios independentes produzidos sob o crivo do contraditório, não constitui suporte idôneo para a condenação criminal nem para a submissão do acusado a julgamento pelo Tribunal do Júri.
+  > 4. A reprodução, por diversos agentes estatais, da mesma narrativa extrajudicial não configura corroboração independente apta a converter elemento informativo em prova judicializada.
+  > 5. A soberania dos veredictos não impede o controle jurisdicional acerca da legalidade e da suficiência mínima das provas submetidas ao Conselho de Sentença, não sendo possível preservar condenação fundada preponderantemente em prova não submetida ao contraditório.
+  > 6. Ausente lastro probatório minimamente idôneo acerca da autoria delitiva, revela-se inviável não apenas a manutenção da condenação, mas também a própria subsistência da decisão de pronúncia, impondo-se a despronúncia do acusado, nos termos do art. 414 do Código de Processo Penal.
+  > 7. Ordem concedida para despronunciar o paciente e revogar a prisão decorrente destes autos, sem prejuízo da aplicação do disposto no art. 414, parágrafo único, do CPP.
+  > (HC n. 1.139.365/MG, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 1/12/2026, DJEN de 11/12/2026.)
+
+## 112. AgRg no HC nº 1112045 / RS (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 11/12/2026.
 - Crime / Tema: Tráfico de drogas · Armas de fogo (Estatuto do Desarmamento) · Inviolabilidade de domicílio · Cabimento do HC
 - Resumo: Denúncias anônimas conhecidas havia meses, sem investigação prévia, e o corréu entrando em casa com a mão na cintura não são fundadas razões para ingresso domiciliar sem mandado; a apreensão posterior não convalida a diligência. Mantida a absolvição por tráfico e arma.
@@ -23,25 +39,25 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 6. Agravo regimental improvido.
   > (AgRg no HC n. 1.112.045/RS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 1/12/2026, DJEN de 11/12/2026.)
 
-## 112. AREsp nº 3434671 / SC (STJ)
+## 113. AREsp nº 3434671 / SC (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 11/12/2026.
 - Crime / Tema: Crimes contra a ordem tributária
 - Resumo: Em crime contra a ordem tributária, a condição de sócio-administrador é fato penalmente neutro e não supre a prova de conduta específica e do dolo; presumi-los é responsabilidade penal objetiva. Réu absolvido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3434671.pdf
 
-## 113. AREsp nº 3345937 / MA (STJ)
+## 114. AREsp nº 3345937 / MA (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 11/12/2026.
 - Crime / Tema: Homicídio qualificado · Pronúncia · Testemunho indireto · Tribunal do Júri
 - Resumo: A pronúncia não pode se fundar só em elementos do inquérito e testemunhos indiretos, nem em conjecturas sobre a retratação da vítima (arts. 155, 413 e 414 do CPP). Restabelecida a impronúncia por homicídio qualificado consumado e tentado.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3345937.pdf
 
-## 114. REsp nº 2300423 / SC (STJ)
+## 115. REsp nº 2300423 / SC (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 11/12/2026.
 - Crime / Tema: Tráfico de drogas · Fundada suspeita · Inviolabilidade de domicílio
 - Resumo: Nervosismo, mudança de trajeto e histórico do abordado não são fundada suspeita para busca pessoal (art. 244 do CPP); a droga encontrada não legitima a busca, e o ingresso domiciliar dela derivado também é ilícito (art. 157, § 1º, do CPP). Réu absolvido de tráfico.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2300423.pdf
 
-## 115. AgRg no AREsp nº 3374560 / SP (STJ)
+## 116. AgRg no AREsp nº 3374560 / SP (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 11/12/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
 - Resumo: Quantidade e natureza da droga já valoradas na pena-base não podem reduzir a fração do tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006), e a revaloração jurídica de fatos incontroversos não esbarra na Súmula 7. Réu primário e sem elementos concretos de dedicação criminosa: mantida a fração de 2/3.
@@ -55,7 +71,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Agravo regimental improvido.
   > (AgRg no AREsp n. 3.374.560/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 1/12/2026, DJEN de 11/12/2026.)
 
-## 116. AgRg no HC nº 1107347 / SP (STJ)
+## 117. AgRg no HC nº 1107347 / SP (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 11/12/2026.
 - Crime / Tema: Homicídio qualificado · Ocultação de cadáver · Confissão espontânea · Dosimetria
 - Resumo: A confissão qualificada (o réu admite a agressão, mas alega legítima defesa) gera a atenuante do art. 65, III, d, do CP (Súmula 545/STJ) e se compensa integralmente com a agravante do meio cruel (art. 67 do CP). Mantida a ordem; pena redimensionada para 15 anos.
@@ -70,7 +86,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 6. Agravo regimental não provido.
   > (AgRg no HC n. 1.107.347/SP, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 1/12/2026, DJEN de 11/12/2026.)
 
-## 117. AgRg no HC nº 1125203 / RS (STJ)
+## 118. AgRg no HC nº 1125203 / RS (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 11/12/2026.
 - Crime / Tema: Execução penal
 - Resumo: Negar a progressão de regime só pela falta de confissão e de arrependimento é fundamento inidôneo: a lei não exige nenhum dos dois, e gravidade abstrata e longa pena a cumprir, sem maiores detalhes, também não justificam a negativa. Mantida a ordem.
@@ -84,7 +100,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Agravo regimental não provido.
   > (AgRg no HC n. 1.125.203/RS, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 1/12/2026, DJEN de 11/12/2026.)
 
-## 118. AgRg no HC nº 1051506 / MS (STJ)
+## 119. AgRg no HC nº 1051506 / MS (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 11/12/2026.
 - Crime / Tema: Estupro de vulnerável · Execução penal
 - Resumo: Na absolvição imprópria, a gravidade do crime não basta para impor internação: sem dados clínicos concretos que a justifiquem, e com laudo que avalia a periculosidade como moderada, a internação é ilegal e fica mantido o tratamento ambulatorial (art. 97 do CP).
@@ -97,34 +113,8 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. Agravo regimental não provido.
   > (AgRg no HC n. 1.051.506/MS, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 1/12/2026, DJEN de 11/12/2026.)
 
-## 119. REsp nº 2307857 / GO (STJ)
+## 120. REsp nº 2307857 / GO (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 11/12/2026.
 - Crime / Tema: Homicídio qualificado · Dosimetria
 - Resumo: O tempo de prisão cautelar deve ser descontado para fixar o regime inicial (art. 387, § 2º, do CPP); descontado, o saldo ficou abaixo de 8 anos, e o réu é primário e sem circunstâncias negativas. Regime inicial semiaberto.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2307857.pdf
-
-## 120. AREsp nº 2920057 / RS (STJ)
-- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 10/12/2026.
-- Crime / Tema: Crimes contra a ordem tributária
-- Resumo: Os crimes dos arts. 337-A, I, do CP e 1º, I, da Lei 8.137/1990 exigem dolo de fraudar o Fisco, que não se presume de administração comum, vínculos familiares e estrutura compartilhada, nem da posição societária (fato penalmente neutro); o contexto admitia explicação empresarial não criminosa. Restabelecida a absolvição.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2920057.pdf
-- Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. CRIME CONTRA A ORDEM TRIBUTÁRIA E SONEGAÇÃO DE CONTRIBUIÇÃO PREVIDENCIÁRIA. ELEMENTO SUBJETIVO (DOLO). REVALORAÇÃO JURÍDICA DA MOLDURA FÁTICA. SÚMULA 7/STJ AFASTADA. RECURSO ESPECIAL PROVIDO PARA RESTABELECER A SENTENÇA ABSOLUTÓRIA.
-  > I. Caso em exame
-  > 1. O recurso. Agravo interposto contra decisão que inadmitiu recurso especial manejado em face de acórdão que deu provimento à apelação da acusação para condenar os recorrentes pelos delitos dos arts. 337-A, I, do Código Penal, e 1º, I, da Lei nº 8.137/1990, em continuidade delitiva (art. 71 do CP) e em concurso formal (art. 70 do CP).
-  > 2. Fato relevante. A sentença de primeiro grau absolveu os agravantes, com fundamento no art. 386, VI, do CPP combinado com o art. 21 do CP, por ausência de atuação conscientemente voltada à sonegação.
-  > 3. As decisões anteriores. O Tribunal de origem reformou a absolvição e impôs pena de reclusão em regime inicial semiaberto, além de multa. O Ministério Público Federal, no Superior Tribunal de Justiça, opinou pelo provimento do recurso.
-  > II. Questão em discussão
-  > 4. A questão em discussão consiste em saber se, a partir dos fatos incontroversos delimitados pelas instâncias ordinárias, é possível revalorar juridicamente a moldura fática, sem nova incursão probatória, para concluir pela ausência de prova do dolo exigido pelos tipos dos arts. 337-A, I, do Código Penal, e 1º, I, da Lei nº 8.137/1990, de modo a restabelecer a sentença absolutória.
-  > 5. A questão em discussão também consiste em saber se circunstâncias objetivas de organização empresarial (transferência de empregados, utilização de GFIPs, vínculos operacionais e opção por regime tributário diferenciado) bastam, por si sós, para demonstrar a consciência e vontade de fraudar o Fisco exigidas pelos tipos penais em exame.
-  > III. Razões de decidir
-  > 6. O agravo atende aos requisitos de admissibilidade e impugna adequadamente os fundamentos da decisão agravada, devendo ser conhecido.
-  > 7. A Súmula 7/STJ não incide quando se realiza revaloração jurídica de fatos incontroversos delineados pelas instâncias ordinárias, sem reexame do acervo probatório, especialmente para aferir a suficiência dos elementos reconhecidos no próprio acórdão condenatório quanto ao dolo.
-  > 8. Os delitos do art. 337-A, I, do Código Penal, e do art. 1º, I, da Lei nº 8.137/1990 não se aperfeiçoam com a mera inadimplência, exigindo conduta fraudulenta e demonstração de dolo (consciência e vontade de suprimir ou reduzir contribuições/tributos).
-  > 9. A conclusão condenatória do acórdão recorrido apoiou-se em circunstâncias objetivas (administração comum, vínculos familiares, utilização compartilhada de estrutura e exclusividade na prestação de serviços), convertendo-as em presunção de conhecimento da ilicitude.
-  > 10. A posição societária ou o exercício de administração constitui fato penalmente neutro e não autoriza responsabilização penal objetiva; cabe à acusação demonstrar condutas concretas e o conhecimento sobre a prática ilícita, o que não se evidenciou na moldura fática assentada.
-  > 11. O contexto reconhecido nas instâncias ordinárias admite explicação empresarial não criminosa (terceirização disseminada no setor, existência e funcionamento autônomo das pessoas jurídicas e assessoramento técnico), não bastando para afirmar o dolo em matéria penal.
-  > 12. Ausente a demonstração idônea do elemento subjetivo, impõe-se o restabelecimento da sentença absolutória, nos termos do art. 386, VI, do CPP.
-  > IV. Dispositivo
-  > 13. Resultado do Julgamento: Agravo conhecido; recurso especial provido, para restabelecer a sentença absolutória.
-  > (AREsp n. 2.920.057/RS, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 1/12/2026, DJEN de 10/12/2026.)

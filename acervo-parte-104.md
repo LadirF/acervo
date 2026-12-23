@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 104 de 124 (decisões 1031 a 1040)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1117 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1118 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,7 +8,13 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 1031. Súmula Vinculante nº 63 (STF)
+## 1031. AREsp nº 2968442 / ES (STJ)
+- Decisão monocrática. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 15/10/2025.
+- Crime / Tema: Infanticídio · Tribunal do Júri
+- Resumo: Anulação do Júri mantida, para novo julgamento com quesito de infanticídio. Fato ocorrido imediatamente após o parto faz presumir o estado puerperal, e cabe à acusação afastá-lo (perda de uma chance probatória, art. 156 do CPP). Relatório médico feito mais de 2 meses depois não retrata o puerpério imediato.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2968442.pdf
+
+## 1032. Súmula Vinculante nº 63 (STF)
 - **Posição: FAVORÁVEL à defesa.**
 - Súmula vinculante aprovada pelo Plenário em 26/09/2025. Publicado em 01/10/2025.
 - Crime / Tema: Tráfico privilegiado · Execução penal
@@ -18,19 +24,19 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > O tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006) não configura crime hediondo, afastando-se a aplicação dos parâmetros mais rigorosos de progressão de regime e de livramento condicional.
   > (STF, Súmula Vinculante n. 63, Tribunal Pleno, aprovada em 26/9/2025, DJe de 1/10/2025.)
 
-## 1032. REsp nº 2231330 / MG (STJ)
+## 1033. REsp nº 2231330 / MG (STJ)
 - Decisão monocrática. Relator: Min. Antonio Saldanha Palheiro. Sexta Turma. Publicado em 29/09/2025.
 - Crime / Tema: Infanticídio · Pronúncia
 - Resumo: Desclassificação para infanticídio já na pronúncia mantida: asfixia durante ou logo após o parto, sob forte alteração psicofísica, com a prova convergindo para essa única versão.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2231330.pdf
 
-## 1033. AREsp nº 2605530 / RS (STJ)
+## 1034. AREsp nº 2605530 / RS (STJ)
 - Decisão monocrática. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 25/09/2025.
 - Crime / Tema: RIF
 - Resumo: A polícia não pode pedir RIF diretamente ao COAF sem autorização judicial: o Tema 990/STF cobre só o envio espontâneo pelo COAF, e a encomenda é pescaria probatória que viola a reserva de jurisdição. AREsp do MP desprovido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2605530.pdf
 
-## 1034. ARE nº 1.042.075 / RJ (STF)
+## 1035. ARE nº 1.042.075 / RJ (STF)
 - Decisão colegiada (repercussão geral). Relator: Min. Dias Toffoli. Plenário. Publicado em 24/09/2025.
 - **Resultado desfavorável à defesa:** Recurso do MP provido (vale pela tese)
 - Crime / Tema: Roubo · Prova digital · Quebra de sigilo · Precedente vinculante (tema repetitivo ou repercussão geral)
@@ -54,7 +60,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 9. Recurso extraordinário com agravo ao qual se dá provimento para se reconhecer a licitude da prova e se restabelecer a sentença condenatória proferida em primeiro grau de jurisdição, fixando-se a seguinte tese de repercussão geral: “1. A mera apreensão de aparelho celular, nos termos do art. 6º do CPP ou em flagrante delito, não está sujeita à reserva de jurisdição. Contudo, o acesso aos dados nele contidos deve observar as seguintes condicionantes: 1.1 Nas hipóteses de encontro fortuito de aparelho celular, o acesso aos respectivos dados para o fim exclusivo de se esclarecer a autoria do fato supostamente criminoso, ou quem seja o proprietário do aparelho, não depende de consentimento ou de prévia decisão judicial, desde que justificada posteriormente a adoção da medida. 1.2 No caso de aparelho celular apreendido por ocasião de prisão em flagrante, o acesso aos respectivos dados está condicionado ao consentimento expresso e livre do titular dos dados ou de prévia decisão judicial (cf. art. 7º, inciso III, e art. 10, § 2º, da Lei nº 12.965/14) que justifique, com base em elementos concretos, a proporcionalidade da medida e delimite sua abrangência à luz dos direitos fundamentais à intimidade, à privacidade, à proteção dos dados pessoais e à autodeterminação informacional, inclusive nos meios digitais (art. 5º, incisos X e LXXIX, da CRFB/88). Nesses casos, a celeridade se impõe, devendo a autoridade policial atuar com a maior rapidez e eficiência possível e o Poder Judiciário conferir tramitação e apreciação prioritárias aos pedidos dessa natureza, inclusive em regime de plantão. 2. A autoridade policial poderá adotar as providências necessárias para a preservação dos dados e metadados contidos no aparelho celular apreendido antes da autorização judicial, justificando posteriormente a adoção da medida. 3. As teses acima enunciadas só produzirão efeitos prospectivos, ressalvados os pedidos eventualmente formulados pelas defesas até a data do encerramento do presente julgamento".
   > (STF, ARE n. 1.042.075/RJ, relator Ministro Dias Toffoli, Tribunal Pleno, julgado em 25/6/2025, DJe de 24/9/2025.)
 
-## 1035. AgRg no HC nº 986940 / RS (STJ)
+## 1036. AgRg no HC nº 986940 / RS (STJ)
 - Decisão colegiada. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 22/09/2025.
 - Crime / Tema: Lavagem de dinheiro · Inépcia da denúncia
 - Resumo: É inepta a denúncia que só diz que o dono de revenda lavou dinheiro vendendo veículos, sem descrever o vínculo com a ocultação (arts. 41 e 395, I, do CPP). Agravo do MP desprovido; ação trancada quanto a ele.
@@ -78,7 +84,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 3. A mera venda de bens, por si só, não caracteriza a participação do vendedor como coautor do crime de lavagem de capitais, sendo necessário o detalhamento do liame entre sua conduta e os atos de ocultação ou dissimulação de bens e valores.
   > (AgRg no HC n. 986.940/RS, relator Ministro Messod Azulay Neto, Quinta Turma, julgado em 16/9/2025, DJEN de 22/9/2025.)
 
-## 1036. REsp nº 2001973 / RS (STJ)
+## 1037. REsp nº 2001973 / RS (STJ)
 - Decisão colegiada. Relator: Min. Og Fernandes. Terceira Seção. Publicado em 16/09/2025.
 - Crime / Tema: Contrabando e descaminho · Confissão espontânea · Dosimetria · Precedente vinculante (tema repetitivo ou repercussão geral)
 - Resumo: Tema 1.194/STJ e revisão da Súmula 545/STJ: na redação de 2015, a confissão só atenuava a pena quando usada para formar o convencimento do julgador; na nova, de 2025, atenua (art. 65, III, d, do CP) independentemente disso, mesmo com outras provas, salvo retratação que não tenha servido à apuração dos fatos. Confissão parcial ou qualificada atenua em menor proporção e não prepondera sobre agravantes. Efeitos prejudiciais só para fatos posteriores ao acórdão. REsp da defesa parcialmente provido.
@@ -102,7 +108,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 2. A atenuação deve ser aplicada em menor proporção e não poderá ser considerada preponderante no concurso com agravantes quando o fato confessado for tipificado com menor pena ou caracterizar circunstância excludente da tipicidade, da ilicitude ou da culpabilidade.
   > (REsp n. 2.001.973/RS, relator Ministro Og Fernandes, Terceira Seção, julgado em 10/9/2025, DJEN de 16/9/2025.)
 
-## 1037. AgRg no REsp nº 2206947 / PR (STJ)
+## 1038. AgRg no REsp nº 2206947 / PR (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 01/09/2025.
 - Crime / Tema: Infanticídio · Homicídio · Pronúncia
 - Resumo: Desclassificação para homicídio culposo mantida: o estado puerperal ficou provado, mas não o dolo (demora de cerca de 3 horas para levar o bebê ao hospital). Não existe infanticídio culposo (art. 18, parágrafo único, do CP), e o dolo deve ser examinado já na pronúncia. Rever isso esbarra na Súmula 7.
@@ -122,20 +128,14 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > Tese de julgamento: "1. É inviável o reexame de fatos e provas em recurso especial".
   > (AgRg no REsp n. 2.206.947/PR, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 27/8/2025, DJEN de 1/9/2025.)
 
-## 1038. REsp nº 2195682 / SP (STJ)
+## 1039. REsp nº 2195682 / SP (STJ)
 - Decisão monocrática. Relator: Min. Otávio de Almeida Toledo (Des. convocado do TJSP). Sexta Turma. Publicado em 29/08/2025.
 - Crime / Tema: Lavagem de dinheiro · RIF
 - Resumo: RIFs enviados pelo COAF a pedido da polícia, sem autorização judicial, são nulos e devem sair dos autos com as provas deles derivadas; o juiz deve reavaliar o sequestro de bens à luz do que restar. REsp da defesa parcialmente provido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2195682.pdf
 
-## 1039. RHC nº 221603 / RS (STJ)
+## 1040. RHC nº 221603 / RS (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 26/08/2025.
 - Crime / Tema: RIF
 - Resumo: O Tema 990/STF não autoriza a requisição direta de dados financeiros pela polícia sem ordem judicial. RIF pedido pela autoridade policial em verificação preliminar declarado ilícito e desentranhado, com as provas derivadas (TRF4).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-221603.pdf
-
-## 1040. RHC nº 153706 / RS (STJ)
-- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 25/07/2025.
-- Crime / Tema: Crimes contra o sistema financeiro e o mercado de capitais · Lavagem de dinheiro · Organização criminosa · Acesso da defesa às provas
-- Resumo: Relatório complementar da PF com novos elementos, juntado depois da resposta à acusação, exige restituir o prazo da resposta, com acesso integral aos elementos que o embasaram; reinquirir as testemunhas não basta.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-153706.pdf

@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 114 de 124 (decisões 1131 a 1140)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1117 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1118 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,7 +8,17 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 1131. REsp nº 1674198 / MG (STJ)
+## 1131. Súmula nº 604 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 28/02/2018. Publicado em 05/03/2018.
+- Crime / Tema: Mandado de segurança criminal
+- Resumo: Mandado de segurança não serve para dar efeito suspensivo a recurso criminal do MP.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-604.pdf
+- Ementa oficial:
+  > O mandado de segurança não se presta para atribuir efeito suspensivo a recurso criminal interposto pelo Ministério Público.
+  > (Súmula n. 604, Terceira Seção, julgado em 28/2/2018, DJe de 5/3/2018.)
+
+## 1132. REsp nº 1674198 / MG (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 12/12/2017.
 - Crime / Tema: Homicídio qualificado · Pronúncia · Testemunho indireto · Tribunal do Júri
 - Resumo: É inadmissível pronúncia fundada exclusivamente em boatos e testemunho indireto (por ouvir dizer). Recorrentes despronunciados, sem prejuízo de nova denúncia diante de provas novas.
@@ -22,7 +32,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Recurso especial parcialmente conhecido e, nessa extensão, provido, para reformar o acórdão recorrido de modo a despronunciar os recorrentes nos autos do Processo n. 0702.08.432189-3, em trâmite no Juízo de Direito da Vara de Crimes contra a Pessoa da Comarca de Uberlândia, sem prejuízo do oferecimento de nova denúncia em eventual superveniência de provas.
   > (REsp n. 1.674.198/MG, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 5/12/2017, DJe de 12/12/2017.)
 
-## 1132. Súmula nº 600 (STJ)
+## 1133. Súmula nº 600 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
 - Súmula aprovada pela Terceira Seção em 22/11/2017. Publicado em 27/11/2017.
 - Crime / Tema: Violência doméstica
@@ -32,7 +42,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > Para a configuração da violência doméstica e familiar prevista no artigo 5º da Lei n. 11.340/2006 (Lei Maria da Penha) não se exige a coabitação entre autor e vítima.
   > (Súmula n. 600, Terceira Seção, julgado em 22/11/2017, DJe de 27/11/2017.)
 
-## 1133. Súmula nº 593 (STJ)
+## 1134. Súmula nº 593 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
 - Súmula aprovada pela Terceira Seção em 25/10/2017. Publicado em 06/11/2017.
 - Crime / Tema: Estupro de vulnerável
@@ -42,7 +52,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > O crime de estupro de vulnerável se configura com a conjunção carnal ou prática de ato libidinoso com menor de 14 anos, sendo irrelevante eventual consentimento da vítima para a prática do ato, sua experiência sexual anterior ou existência de relacionamento amoroso com o agente.
   > (Súmula n. 593, Terceira Seção, julgado em 25/10/2017, DJe de 6/11/2017.)
 
-## 1134. Súmula nº 587 (STJ)
+## 1135. Súmula nº 587 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
 - Súmula aprovada pela Terceira Seção em 13/09/2017. Publicado em 18/09/2017.
 - Crime / Tema: Tráfico de drogas · Dosimetria
@@ -52,7 +62,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > Para a incidência da majorante prevista no art. 40, V, da Lei n. 11.343/2006, é desnecessária a efetiva transposição de fronteiras entre estados da Federação, sendo suficiente a demonstração inequívoca da intenção de realizar o tráfico interestadual.
   > (Súmula n. 587, Terceira Seção, julgado em 13/9/2017, DJe de 18/9/2017.)
 
-## 1135. Súmula nº 588 (STJ)
+## 1136. Súmula nº 588 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
 - Súmula aprovada pela Terceira Seção em 13/09/2017. Publicado em 18/09/2017.
 - Crime / Tema: Violência doméstica · Dosimetria
@@ -62,7 +72,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > A prática de crime ou contravenção penal contra a mulher com violência ou grave ameaça no ambiente doméstico impossibilita a substituição da pena privativa de liberdade por restritiva de direitos.
   > (Súmula n. 588, Terceira Seção, julgado em 13/9/2017, DJe de 18/9/2017.)
 
-## 1136. Súmula nº 589 (STJ)
+## 1137. Súmula nº 589 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
 - Súmula aprovada pela Terceira Seção em 13/09/2017. Publicado em 18/09/2017.
 - Crime / Tema: Violência doméstica · Princípio da insignificância
@@ -72,7 +82,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > É inaplicável o princípio da insignificância nos crimes ou contravenções penais praticados contra a mulher no âmbito das relações domésticas.
   > (Súmula n. 589, Terceira Seção, julgado em 13/9/2017, DJe de 18/9/2017.)
 
-## 1137. AgRg no Inq nº 1093 / DF (STJ)
+## 1138. AgRg no Inq nº 1093 / DF (STJ)
 - Decisão colegiada. Relatora: Min.ª Nancy Andrighi. Corte Especial. Publicado em 13/09/2017.
 - **Resultado desfavorável à defesa:** Agravo desprovido (vale pela tese)
 - Crime / Tema: Lavagem de dinheiro · Corrupção passiva · Crimes de falso · Colaboração premiada
@@ -90,7 +100,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 8. Agravo regimental improvido.
   > (AgRg no Inq n. 1.093/DF, relatora Ministra Nancy Andrighi, Corte Especial, julgado em 6/9/2017, DJe de 13/9/2017.)
 
-## 1138. ApCrim nº 1.0079.15.056165-6/001 (TJMG)
+## 1139. ApCrim nº 1.0079.15.056165-6/001 (TJMG)
 - Decisão colegiada. Relator: Des. Pedro Vergara. 5ª Câmara Criminal. Publicado em 09/08/2017.
 - Crime / Tema: Roubo · Testemunho indireto · Reconhecimento de pessoa
 - Resumo: Reconhecimento fotográfico não confirmado em juízo e testemunhas que só repetem o que ouviram não bastam para condenar por roubo. Réu absolvido (in dubio pro reo).
@@ -101,7 +111,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 2. Recurso provido.
   > (TJMG, Apelação Criminal n. 1.0079.15.056165-6/001, relator Desembargador Pedro Vergara, 5ª Câmara Criminal, julgado em 1/8/2017, publicado em 9/8/2017.)
 
-## 1139. REsp nº 1574681 / RS (STJ)
+## 1140. REsp nº 1574681 / RS (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 30/05/2017.
 - Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
 - Resumo: Nem todo crime permanente autoriza o ingresso sem mandado: são necessárias fundadas razões extraídas do contexto anterior à entrada. O réu estava em suposto ponto de venda e correu para casa ao ver a polícia: isso é suspeita vaga, que permitiria abordagem na rua, mas não a entrada na casa. O consentimento do morador deve ser comprovado. Provas nulas (frutos da árvore envenenada); mantida a absolvição.
@@ -124,20 +134,3 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 14. Em que pese eventual boa-fé dos policiais militares, não havia elementos objetivos, seguros e racionais, que justificassem a invasão de domicílio. Assim, como decorrência da Doutrina dos Frutos da Árvore Envenenada (ou venenosa, visto que decorre da fruits of the poisonous tree doctrine, de origem norte-americana), consagrada no art. 5º, LVI, da nossa Constituição da República, é nula a prova derivada de conduta ilícita – no caso, a apreensão, após invasão desautorizada do domicílio do recorrido, de 18 pedras de crack –, pois evidente o nexo causal entre uma e outra conduta, ou seja, entre a invasão de domicílio (permeada de ilicitude) e a apreensão de drogas.
   > 15. Recurso especial não provido, para manter a absolvição do recorrido.
   > (REsp n. 1.574.681/RS, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 20/4/2017, DJe de 30/5/2017.)
-
-## 1140. APn nº 746 / MT (STJ)
-- Decisão colegiada. Relator: Min. Humberto Martins; redatora do acórdão: Min.ª Maria Thereza de Assis Moura. Corte Especial. Publicado em 15/02/2017.
-- Crime / Tema: Peculato · Colaboração premiada · Justa causa · Prescrição
-- Resumo: A delação é meio de obtenção de prova e só sustenta o recebimento da denúncia se corroborada. Denúncia de peculato rejeitada por falta de justa causa; fatos de 1999 prescritos.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-apn-746.pdf
-- Ementa oficial:
-  > PENAL E PROCESSUAL PENAL. RECEBIMENTO DE DENÚNCIA. CONSELHEIRO DE TRIBUNAL DE CONTAS. PECULATO. PRESCRIÇÃO. JUSTA CAUSA. INDÍCIOS DE AUTORIA E PROVA DE MATERIALIDADE. DENÚNCIA. EXIGÊNCIAS DO ART. 41 DO CPP. PEÇA REJEITADA.
-  > 1. A pretensão punitiva para o crime de peculato prescreve em 16 anos, razão pela qual, inexistindo causas interruptivas da prescrição, está extinta a punibilidade das condutas eventualmente praticadas em 1999.
-  > 2. A legalidade estrita é regra fundante do estado de direito e constitui o mais importante freio à atuação do poder público em matéria penal, motivo pelo qual, não havendo previsão legal com relação aos dirigentes de autarquias, é inaplicável ao caso a majorante do § 2º do art. 327.
-  > 3. O crime de peculato, na modalidade desvio, consuma-se quando à coisa é dada destinação ou emprego diverso daquele para o qual ela foi entregue ao agente, independentemente da concreta obtenção do proveito. Afirmando a denúncia que os valores foram desviados para pagar dívidas da campanha com empresa de fomento mercantil, o momento consumativo do crime teria ocorrido quando os valores que deveriam ter sido pagos às empresas supostamente prestadoras de serviço foram depositados nas contas da factoring.
-  > 4. Na hipótese dos autos, os indícios de materialidade estão consubstanciados pelo Laudo de Exame Contábil, indicando a existência de indícios de desvio de verbas, consubstanciada na "triangulação entre as empresas vencedoras das licitações, a CONFIANÇA FACTORING e os órgãos públicos para desvio das verbas"; pelos documentos fornecidos pelo Banco Central em cumprimento a decisão judicial, que demonstram o depósito de valores do órgão público nas contas da Confiança Factoring num montante que atinge a quantia de R$ 1.723.600,00, e pela análise da atuação das empresas vencedoras das licitações analisadas, que em sua maioria (correspondendo a 16 do total das 25 licitações) haviam sido constituídas poucos meses antes do certame e, após o recebimento dos valores, permaneceram em inatividade até o cancelamento de seu registro na Junta Comercial.
-  > 5. No entanto, os indícios de autoria em relação ao acusado são frágeis porque não há prova evidente de que tenha ele se beneficiado do desvio, existindo apenas uma testemunha que afirmou tê-lo visto conversando com a pessoa que veio prestar delação, o que, por si só, não pode alicerçar o recebimento da denúncia.
-  > 6. Por sinal, as informações prestadas pelo réu colaborador não constituem prova no sentido pleno, mas instrumento de obtenção de prova, podendo ser valoradas como indícios para o recebimento da denúncia quando sua narrativa for corroborada por outros elementos, o que não ocorre na hipótese dos autos.
-  > 7. De mais a mais, o recebimento da denúncia pressupõe que a ação penal tenha alguma viabilidade condenatória, a qual, à luz dos elementos frágeis da prova examinada, não parece existir no caso.
-  > 8. Denúncia rejeitada por ausência de justa causa.
-  > (APn n. 746/MT, relator Ministro Humberto Martins, relatora para acórdão Ministra Maria Thereza de Assis Moura, Corte Especial, julgado em 19/12/2016, DJe de 15/2/2017.)

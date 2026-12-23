@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 20 de 124 (decisões 191 a 200)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1117 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1118 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,49 +8,55 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 191. AgRg no REsp nº 2263927 / MG (STJ)
+## 191. HC nº 280.734 / MG (STF)
+- Decisão monocrática. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 03/12/2026.
+- Crime / Tema: Furto · Dosimetria
+- Resumo: Afastada a insignificância pela reiteração em crimes patrimoniais, a reincidência em furto simples de pequeno valor não justifica o regime fechado nem impede a substituição da pena; HC denegado, concedido de ofício para regime aberto e restritivas de direitos.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-280734.pdf
+
+## 192. AgRg no REsp nº 2263927 / MG (STJ)
 - Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 02/12/2026.
 - Crime / Tema: Execução penal
 - Resumo: A mera notícia de falta grave, sem reconhecimento regular, não impede nem suspende o indulto (arts. 6º e 8º do Decreto 12.338/2024): o juiz não pode ampliar as causas impeditivas. Em retratação, negado o REsp do MP; o juízo da execução examina os demais requisitos.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2263927.pdf
 
-## 192. HC nº 1135345 / AL (STJ)
+## 193. HC nº 1135345 / AL (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 02/12/2026.
 - Crime / Tema: Homicídio qualificado · Justa causa · Testemunho indireto
 - Resumo: Depoimentos que só repetem comentários de terceiros e a anotação policial de que o suspeito estaria foragido não bastaram para a justa causa da denúncia por homicídio (art. 395, III, do CPP); o in dubio pro societate não supre a falta de lastro. Restabelecida a rejeição da denúncia.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1135345.pdf
 
-## 193. REsp nº 2265943 / CE (STJ)
+## 194. REsp nº 2265943 / CE (STJ)
 - Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 02/12/2026.
 - Crime / Tema: Tráfico de drogas · Associação para o tráfico
 - Resumo: Sem apreensão de droga nem laudo toxicológico, interceptações não provam a materialidade do tráfico (art. 33 da Lei 11.343/2006); absolvição, com extensão aos corréus (art. 580 do CPP), mantida a associação.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2265943.pdf
 
-## 194. REsp nº 2288352 / MT (STJ)
+## 195. REsp nº 2288352 / MT (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 02/12/2026.
 - Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Inviolabilidade de domicílio
 - Resumo: Cumprir mandado de prisão civil não autoriza busca domiciliar por outros ilícitos, e admissão verbal sem consentimento comprovado não legitima a entrada; provas ilícitas e absolvição da posse de arma (art. 12 da Lei 10.826/2003).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2288352.pdf
 
-## 195. AREsp nº 3283787 / PE (STJ)
+## 196. AREsp nº 3283787 / PE (STJ)
 - Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 02/12/2026.
 - Crime / Tema: Roubo · Reconhecimento de pessoa
 - Resumo: Reconhecimento viciado só ratificado em juízo continua contaminado (art. 226 do CPP; Tema 1.258/STJ), e a posse do celular de uma das vítimas, por si só, não prova a participação no roubo; absolvição restabelecida.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3283787.pdf
 
-## 196. AREsp nº 3315758 / SP (STJ)
+## 197. AREsp nº 3315758 / SP (STJ)
 - Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 02/12/2026.
 - Crime / Tema: Crimes de falso · Reconhecimento de pessoa
 - Resumo: Reconhecimento fotográfico sem as cautelas do art. 226 do CPP e desmentido em juízo, confissão do corréu no ANPP sem contraditório (art. 155 do CPP) e laudos inconclusivos não sustentam a condenação; agravo não conhecido, mas HC de ofício restabelece a absolvição por falsidade ideológica.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3315758.pdf
 
-## 197. REsp nº 2289524 / MG (STJ)
+## 198. REsp nº 2289524 / MG (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 02/12/2026.
 - Crime / Tema: Armas de fogo (Estatuto do Desarmamento)
 - Resumo: A falta de apreensão da arma não é desaparecimento dos vestígios do disparo: sem exame de corpo de delito e sem demonstrar a impossibilidade da perícia (art. 167 do CPP), a prova testemunhal não prova a materialidade do art. 15 da Lei 10.826/2003; absolvição, mantidas as condenações por furto e ameaça.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2289524.pdf
 
-## 198. RE nº 1.624.719 / SP (STF)
+## 199. RE nº 1.624.719 / SP (STF)
 - Decisão colegiada. Relator: Min. André Mendonça; redator do acórdão: Min. Luiz Fux. Segunda Turma. Publicado em 02/12/2026.
 - Crime / Tema: Roubo · Execução penal
 - Resumo: A hediondez do crime, para excluir benefício executório como a comutação, é aferida pela lei vigente na data do fato (art. 5º, XL, da CF); TJSP deve reexaminar o pedido de comutação.
@@ -69,7 +75,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 6. Recurso provido.
   > (STF, RE n. 1.624.719/SP, relator Ministro André Mendonça, redator do acórdão Ministro Luiz Fux, Segunda Turma, julgado em 3/11/2026, DJe de 2/12/2026.)
 
-## 199. AgR no ARE nº 1.623.946 / MG (STF)
+## 200. AgR no ARE nº 1.623.946 / MG (STF)
 - Decisão colegiada. Relator: Min. Luiz Fux. Segunda Turma. Publicado em 02/12/2026.
 - Crime / Tema: ANPP
 - Resumo: Mantido o acórdão que, após reclassificar a conduta na apelação, mandou os autos ao MP para avaliar o ANPP (art. 28-A do CPP); matéria infraconstitucional e art. 227, § 4º, da CF não prequestionado; agravo do MP desprovido.
@@ -87,9 +93,3 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > IV. DISPOSITIVO
   > 6. Agravo interno desprovido.
   > (STF, AgR no ARE n. 1.623.946/MG, relator Ministro Luiz Fux, Segunda Turma, julgado em 30/11/2026, DJe de 2/12/2026.)
-
-## 200. RHC nº 280.590 / PE (STF)
-- Decisão monocrática. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 02/12/2026.
-- Crime / Tema: Crimes militares · Estelionato · Crimes de falso · ANPP
-- Resumo: O ANPP (art. 28-A do CPP) é aplicável na Justiça Militar da União, contra a Súmula 18 do STM; concedida em parte a ordem, em favor da investigada civil, para o MPM verificar os requisitos no caso concreto e se manifestar motivadamente sobre o acordo.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-280590.pdf

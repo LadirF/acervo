@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 32 de 124 (decisões 311 a 320)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1117 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1118 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,7 +8,23 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 311. AgRg no HC nº 1097297 / SP (STJ)
+## 311. HC nº 1119724 / PR (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Homicídio qualificado · Ocultação de cadáver · Corrupção de menores · Prisão e medidas cautelares
+- Resumo: A prisão preventiva exige risco concreto e atual (art. 312 do CPP); gravidade abstrata e antecedentes remotos não bastam, e o tribunal não pode decretá-la, em recurso do MP, contra decisão de 1º grau que a negou sem apontar fatos novos; ordem concedida para restabelecer as cautelares diversas.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1119724.pdf
+- Ementa oficial:
+  > PENAL E PROCESSUAL PENAL. HABEAS CORPUS. HOMICÍDIO QUALIFICADO. OCULTAÇÃO DE CADÁVER. CORRUPÇÃO DE MENOR. PRISÃO PREVENTIVA DECRETADA PELO TRIBUNAL DE ORIGEM EM RECURSO EM SENTIDO ESTRITO. AUSÊNCIA DE FUNDAMENTAÇÃO CONCRETA. INEXISTÊNCIA DE ELEMENTOS ATUAIS A DEMONSTRAR O PERICULUM LIBERTATIS. GRAVIDADE ABSTRATA DOS DELITOS. FUNDAMENTO INSUFICIENTE. MEDIDAS CAUTELARES DIVERSAS. OBSERVÂNCIA INTEGRAL. AUSÊNCIA DE DESCUMPRIMENTO. ANTECEDENTES REMOTOS E SEM RELAÇÃO COM OS FATOS APURADOS. FALTA DE CONTEMPORANEIDADE. INEXISTÊNCIA DE FATOS NOVOS SUPERVENIENTES.
+  > 1. A prisão preventiva exige demonstração concreta e individualizada da presença dos requisitos previstos no art. 312 do Código de Processo Penal, não sendo suficiente a mera referência à gravidade dos delitos imputados ou à repercussão natural dos fatos investigados.
+  > 2. Hipótese em que o Tribunal de origem reformou decisão de primeiro grau que havia indeferido a custódia cautelar e imposto medidas cautelares diversas da prisão, sem apontar fatos novos ou circunstâncias supervenientes aptos a evidenciar a inadequação das medidas anteriormente estabelecidas.
+  > 3. Comparecimento espontâneo do investigado à autoridade policial, existência de residência fixa, vínculos familiares e laborais, inexistência de indícios de fuga, de interferência na instrução criminal ou de descumprimento das cautelares impostas.
+  > 4. Antecedentes criminais relativos a condenações antigas, com penas integralmente cumpridas, e ação penal em curso por delito sem vínculo com os fatos investigados, circunstâncias insuficientes, no caso concreto, para demonstrar risco atual de reiteração delitiva ou periculosidade acentuada.
+  > 5. Ausência de elementos contemporâneos reveladores de risco efetivo à ordem pública, à instrução criminal ou à aplicação da lei penal, enfraquecendo a premissa de urgência indispensável à decretação da medida extrema.
+  > 6. Custódia preventiva fundada, substancialmente, na gravidade do fato e em juízos abstratos de periculosidade, sem demonstração concreta do periculum libertatis, em desconformidade com a jurisprudência consolidada do Superior Tribunal de Justiça.
+  > 7. Ordem concedida nos termos do dispositivo.
+  > (HC n. 1.119.724/PR, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
+
+## 312. AgRg no HC nº 1097297 / SP (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Roubo · Reconhecimento de pessoa
 - Resumo: Reconhecimento feito sem as cautelas do art. 226 do CPP não nulifica por si, mas não sustenta sozinho a condenação; sem prova independente de autoria (a moto e a chave ligavam só o corréu), agravo provido para absolver o paciente (art. 386, VII), apesar do trânsito em julgado.
@@ -21,31 +37,31 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. Agravo regimental provido.
   > (AgRg no HC n. 1.097.297/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
 
-## 312. HC nº 1133637 / RS (STJ)
+## 313. HC nº 1133637 / RS (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Associação para o tráfico · Tráfico privilegiado
 - Resumo: A condenação por associação para o tráfico exige prova concreta de vínculo estável e permanente (art. 35 da Lei 11.343/2006); sem delimitação temporal nem reiteração além de 18 a 22/9/2023, absolvidos os quatro pacientes desse crime, com redutor de 2/3 a três deles; condenações por tráfico mantidas e Alexandre sem redutor.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1133637.pdf
 
-## 313. HC nº 1140701 / RJ (STJ)
+## 314. HC nº 1140701 / RJ (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Associação para o tráfico · Tráfico privilegiado · Dosimetria
 - Resumo: Sem vínculo estável e permanente não há associação para o tráfico (art. 35 da Lei 11.343/2006); absolvidos os pacientes desse crime, cai o único fundamento que negava o tráfico privilegiado (art. 33, § 4º), aplicado em 2/3, e a pena-base volta ao mínimo (art. 617 do CPP, Tema 1.214/STJ); busca veicular mantida como lícita.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1140701.pdf
 
-## 314. REsp nº 2283200 / AL (STJ)
+## 315. REsp nº 2283200 / AL (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Estupro de vulnerável · Dosimetria
 - Resumo: A fração da majorante pela gravidez exige fundamentação concreta que exceda as elementares e circunstâncias já valoradas (art. 234-A, III, do CP); reduzida ao mínimo legal.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2283200.pdf
 
-## 315. AgRg no REsp nº 2262216 / PE (STJ)
+## 316. AgRg no REsp nº 2262216 / PE (STJ)
 - Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Inépcia da denúncia
 - Resumo: A denúncia por porte ou transporte de arma (art. 14 da Lei 10.826/2003, norma penal em branco) deve apontar a norma complementar violada (art. 41 do CPP), e a condição de CAC do réu não supre a omissão; inépcia reconhecida e processo anulado desde a denúncia, ressalvada nova denúncia.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2262216.pdf
 
-## 316. AgRg no HC nº 1088167 / AM (STJ)
+## 317. AgRg no HC nº 1088167 / AM (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Homicídio qualificado · Pronúncia · Testemunho indireto
 - Resumo: Pronúncia não pode se apoiar em testemunho indireto sem suporte suficiente para autoria (art. 413 do CPP); desprovido o agravo do MP e mantida a impronúncia.
@@ -65,7 +81,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 7. Resultado do Julgamento: Agravo regimental improvido.
   > (AgRg no HC n. 1.088.167/AM, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
 
-## 317. AgRg no RHC nº 232568 / BA (STJ)
+## 318. AgRg no RHC nº 232568 / BA (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Homicídio · Prisão e medidas cautelares · Excesso de prazo
 - Resumo: A suspensão cautelar da permissão para dirigir mantida por mais de oito anos, sem previsão de julgamento pelo júri, perde o caráter precário e instrumental e viola a duração razoável do processo (art. 5º, LXXVIII, da CF); agravo do MPF desprovido e medida revogada.
@@ -85,7 +101,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 7. Resultado do Julgamento: Agravo regimental improvido.
   > (AgRg no RHC n. 232.568/BA, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
 
-## 318. AgRg no HC nº 1067636 / AM (STJ)
+## 319. AgRg no HC nº 1067636 / AM (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas
 - Resumo: A intimação do advogado não supre a intimação pessoal do réu para a audiência em que será interrogado, e a revelia (art. 367 do CPP) exige não localização imputável ao acusado; no caso, com tentativa frustrada por não localização do número do imóvel e quase quatro anos entre as audiências, anulado o processo desde a segunda audiência e agravo do MP desprovido.
@@ -108,7 +124,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 10. Resultado do Julgamento: Agravo regimental improvido.
   > (AgRg no HC n. 1.067.636/AM, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
 
-## 319. AgRg no HC nº 1125638 / RS (STJ)
+## 320. AgRg no HC nº 1125638 / RS (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Execução penal
 - Resumo: O recolhimento domiciliar noturno e nos dias de folga cumprido como cautelar deve ser detraído da pena (art. 42 do CP; Tema 1.155/STJ), sem exigir homogeneidade com o regime fixado; agravo do MP desprovido e mantida a detração.
@@ -126,28 +142,3 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > IV. Dispositivo
   > 6. Resultado do Julgamento: Agravo regimental improvido.
   > (AgRg no HC n. 1.125.638/RS, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
-
-## 320. AgRg no HC nº 1077752 / SP (STJ)
-- Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Homicídio qualificado · Dosimetria · Confissão espontânea
-- Resumo: A confissão qualificada usada para condenar autoriza a atenuante do art. 65, III, "d", do CP (Súmula 545 e Tema 1.194/STJ), em fração menor que 1/6 (aqui 1/12); mantida a majorante da presença de descendente, agravo do MP desprovido por maioria e pena reduzida de 22 anos, 9 meses e 10 dias para 20 anos, 10 meses e 17 dias.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1077752.pdf
-- Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL EM HABEAS CORPUS. DOSIMETRIA DA PENA. CONFISSÃO ESPONTÂNEA QUALIFICADA. FEMINICÍDIO NA PRESENÇA DE DESCENDENTE. CAUSA DE AUMENTO MANTIDA. RECONHECIMENTO DA ATENUNATE DA CONFISSÃO. AGRAVO DESPROVIDO.
-  > I. CASO EM ExAME
-  > 1. O recurso. Agravo regimental interposto pela parte agravante contra decisão que não conheceu do habeas corpus, mas concedeu a ordem, parcialmente e de ofício, para reconhecer a atenuante da confissão espontânea qualificada e redimensionar a pena do paciente.
-  > 2. Fato relevante. A decisão agravada aplicou a atenuante do art. 65, III, d, do Código Penal com redução em 1/12, fixando a reprimenda em 20 anos, 10 meses e 17 dias de reclusão, mantendo a causa de aumento do art. 121, § 7º, III, do Código Penal e o regime inicial fechado.
-  > 3. As decisões anteriores. O Conselho de Sentença reconheceu a incidência da causa de aumento relativa à prática do crime na presença de descendente, conclusão mantida pelo Tribunal de origem. O Ministério Público Federal opinou pelo conhecimento e não provimento do agravo regimental, sustentando a adequação da decisão agravada à jurisprudência desta Corte Superior.
-  > II. QUESTÃO EM DISCUSSÃO
-  > 4. Há três questões em discussão: (i) saber se, não conhecido o habeas corpus por inadequação da via eleita, é juridicamente possível conceder a ordem de ofício diante de constrangimento ilegal manifesto na dosimetria; (ii) saber se a confissão espontânea qualificada, utilizada para formar o convencimento condenatório, autoriza a incidência da atenuante do art. 65, III, d e (iii) saber se subsiste a causa de aumento do art. 121, § 7º, III, do Código Penal quando o descendente percebe sensorialmente o contexto de agressões, à luz do reconhecimento pelo Conselho de Sentença e da inviabilidade de reexame probatório em habeas corpus. III. RAzõES DE DECIDIR
-  > 5. O habeas corpus não se presta como sucedâneo de recurso próprio; contudo, a Corte deve verificar eventual constrangimento ilegal flagrante e pode conceder a ordem de ofício para sanar ilegalidade evidente na dosimetria, sem revalorar provas.
-  > 6. A confissão espontânea qualificada, ainda que acompanhada de tese defensiva, autoriza a incidência da atenuante do art. 65, III, d, quando utilizada para fundamentar a condenação, conforme a Súmula 545/STJ e o Tema Repetitivo 1.194/STJ.
-  > 7. A causa de aumento do art. 121, § 7º, III, do Código Penal se mantém, porquanto a “presença” do descendente abrange a percepção sensorial do evento delituoso, entendimento acolhido pelas instâncias ordinárias e soberanamente reconhecido pelo Conselho de Sentença, sendo inviável sua revisão em habeas corpus.
-  > 8. Redimensiona-se a pena: pena-base fixada em 17 anos e 1 mês; na segunda fase, aplica-se a atenuante da confissão qualificada com redução de 1/12; na terceira fase, mantém-se o aumento de 1/3 do art. 121, § 7º, III, resultando na pena definitiva de 20 anos, 10 meses e 17 dias de reclusão, preservado o regime inicial fechado.
-  > IV. DISPOSITIVO E TESE
-  > 9. Resultado do Julgamento: Agravo regimental desprovido, mantida a concessão parcial da ordem de ofício para reconhecer a atenuante da confissão espontânea qualificada e o redimensionamento da pena.
-  > Tese de julgamento:
-  > 1. A confissão espontânea qualificada utilizada para fundamentar a condenação autoriza a aplicação da atenuante do art. 65, III, d, do Código Penal, com redução inferior ao patamar de 1/6, podendo ser fixada em 1/12.
-  > 2. É possível conceder, de ofício, ordem em habeas corpus não conhecido para sanar constrangimento ilegal manifesto na dosimetria, sem reexame do conjunto probatório.
-  > 3. A causa de aumento do art. 121, § 7º, III, do Código Penal incide quando o delito é praticado na presença de descendente entendida como percepção sensorial do evento, sendo suficiente o reconhecimento pelo Conselho de Sentença e pelas instâncias ordinárias.
-  > (AgRg no HC n. 1.077.752/SP, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)

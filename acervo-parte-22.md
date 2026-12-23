@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 22 de 124 (decisões 211 a 220)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1117 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1118 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,25 +8,31 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 211. ARE nº 1.632.973 / SP (STF)
+## 211. Rcl nº 102.637 / MG (STF)
+- Decisão monocrática. Relator: Min. Dias Toffoli. Segunda Turma. Publicado em 01/12/2026.
+- Crime / Tema: Execução penal
+- Resumo: Sem estabelecimento adequado ao semiaberto, o condenado não pode ser mantido em regime mais gravoso (Súmula Vinculante 56); reclamação procedente para determinar a imediata inclusão no semiaberto ou as medidas alternativas do RE 641.320/RS.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-102637.pdf
+
+## 212. ARE nº 1.632.973 / SP (STF)
 - Decisão monocrática. Relator: Min. Dias Toffoli. Segunda Turma. Publicado em 30/11/2026.
 - Crime / Tema: Crimes contra a Administração Pública · Organização criminosa · Competência · Nulidade processual
 - Resumo: A supervisão judicial da investigação de autoridade com foro é exigida desde a abertura do procedimento (art. 29, X, da CF); mantido o acórdão do STJ que anulou a investigação feita sem esse controle, mesmo com remessa posterior ao TJ; ARE do MP sem seguimento.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1632973.pdf
 
-## 212. RE nº 1.633.916 / SP (STF)
+## 213. RE nº 1.633.916 / SP (STF)
 - Decisão monocrática. Relator: Min. Dias Toffoli. Segunda Turma. Publicado em 30/11/2026.
 - Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Execução penal
 - Resumo: A hediondez, para excluir indulto ou comutação, é aferida pela lei da data do fato: tráfico internacional de arma (art. 18 da Lei 10.826/2003) cometido em 2014, antes de ser hediondo, não afasta o indulto do Decreto 12.338/2024; RE provido para nova análise do pedido pelo tribunal de origem.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1633916.pdf
 
-## 213. ARE nº 1.635.102 / RS (STF)
+## 214. ARE nº 1.635.102 / RS (STF)
 - Decisão monocrática. Relator: Min. Dias Toffoli. Segunda Turma. Publicado em 30/11/2026.
 - Crime / Tema: Execução penal
 - Resumo: Mantido o acórdão do TJRS: o monitoramento eletrônico como condição do livramento condicional (art. 132, § 2º, e, da LEP, Lei 14.843/2024) não alcança execução iniciada antes da lei; ARE do MP sem seguimento (falta de preliminar de repercussão geral e, de todo modo, sem divergência da jurisprudência do STF).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1635102.pdf
 
-## 214. AgRg no AREsp nº 3272273 / CE (STJ)
+## 215. AgRg no AREsp nº 3272273 / CE (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 30/11/2026.
 - Crime / Tema: Homicídio qualificado · Pronúncia · Testemunho indireto · Tribunal do Júri
 - Resumo: Não se admite a pronúncia fundada só em testemunha de ouvir dizer, sem indicar a fonte (admite-se se os informantes forem identificados, com contraditório efetivo); despronúncia mantida por maioria, com o recurso especial do MP barrado pela Súmula 7.
@@ -44,7 +50,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 9. Agravo regimental não provido.
   > (AgRg no AREsp n. 3.272.273/CE, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 10/11/2026, DJEN de 30/11/2026.)
 
-## 215. REsp nº 2271661 / RS (STJ)
+## 216. REsp nº 2271661 / RS (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 30/11/2026.
 - Crime / Tema: Violência doméstica · Dosimetria
 - Resumo: A agravante do art. 61, II, f, do CP só incide na lesão do art. 129, § 13, com fundamento autônomo; a mesma violência doméstica que qualifica a lesão gera bis in idem (distinguishing do Tema 1.197); recurso do MP desprovido.
@@ -59,7 +65,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 6. Recurso especial improvido.
   > (REsp n. 2.271.661/RS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 29/10/2026, DJEN de 30/11/2026.)
 
-## 216. AgRg no REsp nº 2288609 / RS (STJ)
+## 217. AgRg no REsp nº 2288609 / RS (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 30/11/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri
 - Resumo: Quesito que diverge da qualificadora admitida na pronúncia ofende a correlação, e essa nulidade absoluta supera, excepcionalmente, a preclusão do silêncio defensivo e permite atuação de ofício (art. 654, § 2º, do CPP); agravo do MP desprovido.
@@ -80,13 +86,13 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 7. Resultado do Julgamento: Agravo regimental improvido.
   > (AgRg no REsp n. 2.288.609/RS, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 26/11/2026, DJEN de 30/11/2026.)
 
-## 217. REsp nº 2279722 / PA (STJ)
+## 218. REsp nº 2279722 / PA (STJ)
 - Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 30/11/2026.
 - Crime / Tema: Roubo · Reconhecimento de pessoa
 - Resumo: Reconhecimento em desacordo com o art. 226 do CPP só ampara condenação se corroborado por prova autônoma (Tema 1.258/STJ); sem ela, HC de ofício restabelece a absolvição (art. 386, VII, do CPP), embora o REsp não tenha sido conhecido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2279722.pdf
 
-## 218. AgRg no HC nº 1114106 / SP (STJ)
+## 219. AgRg no HC nº 1114106 / SP (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 30/11/2026.
 - Crime / Tema: Tráfico de drogas · Associação para o tráfico · Tráfico privilegiado
 - Resumo: Associação para o tráfico exige estabilidade e permanência; sem elas, absolvição, com tráfico privilegiado, regime aberto e substituição da pena.
@@ -109,7 +115,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 10. Resultado do Julgamento: Agravo regimental improvido.
   > (AgRg no HC n. 1.114.106/SP, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 26/11/2026, DJEN de 30/11/2026.)
 
-## 219. AgRg no HC nº 1124794 / SC (STJ)
+## 220. AgRg no HC nº 1124794 / SC (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 30/11/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado
 - Resumo: Tráfico privilegiado: mesmo com mensagens de celular e depoimento policial indicando traficância por cerca de seis meses, a pequena quantidade (13,18 g de cocaína), a primariedade e a falta de prova de organização criminosa autorizam o redutor máximo de 2/3; regime aberto e restritivas.
@@ -130,16 +136,3 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > IV. Dispositivo
   > 9. Resultado do Julgamento: Agravo regimental provido, para aplicar a causa de diminuição do art. 33, § 4º, da Lei n. 11.343/2006 no patamar de 2/3, redimensionando a pena para 1 ano e 8 meses de reclusão e 166 dias-multa, fixando regime inicial aberto e substituição da pena privativa de liberdade por restritivas de direito.
   > (AgRg no HC n. 1.124.794/SC, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 26/11/2026, DJEN de 30/11/2026.)
-
-## 220. AgRg no HC nº 1105858 / SP (STJ)
-- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 30/11/2026.
-- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
-- Resumo: Tráfico privilegiado: não comprovar ocupação lícita, a apreensão de simulacro de arma e, isoladamente, a quantidade e a variedade das drogas não bastam para afastar o redutor; aplicado o máximo de 2/3, regime semiaberto; agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1105858.pdf
-- Ementa oficial:
-  > AGRAVO REGIMENTAL NO HABEAS CORPUS. TRÁFICO. INCIDÊNCIA DA MINORANTE. RECONHECIMENTO. AGRAVO REGIMENTAL NÃO PROVIDO.
-  > 1. Para a aplicação da minorante prevista no art. 33, § 4º, da Lei n. 11.343/2006, é exigido, além da primariedade e dos bons antecedentes do acusado, que este não integre organização criminosa nem se dedique a atividades delituosas. Isso porque a razão de ser dessa causa especial de diminuição de pena é justamente punir com menor rigor o pequeno traficante.
-  > 2. Na espécie, o simples fato de o acusado não haver comprovado o exercício de atividade lícita à época dos fatos não pode, evidentemente, levar à conclusão contrária, qual seja, a de que se dedica a atividades criminosas. Da mesma forma, a apreensão de um simulacro de arma de fogo, por si só, não é suficiente para eliminar a aplicação do redutor.
-  > 3. A quantidade e a diversidade de drogas apreendidas não pode ser sopesada para, isoladamente (ou seja, sem nenhum outro fundamento idôneo), levar à conclusão de que o réu se dedicaria a atividades criminosas. Precedente.
-  > 4. Agravo regimental não provido.
-  > (AgRg no HC n. 1.105.858/SP, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 26/11/2026, DJEN de 30/11/2026.)

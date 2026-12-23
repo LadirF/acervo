@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 28 de 124 (decisões 271 a 280)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1117 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1118 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,19 +8,28 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 271. AREsp nº 3300183 / MS (STJ)
+## 271. REsp nº 2249684 / MT (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Fundada suspeita · Busca e apreensão
+- Resumo: Nervosismo, mudança de direção ao avistar a viatura e local conhecido pelo tráfico não constituem fundada suspeita para a busca pessoal (arts. 157 e 244 do CPP); provas ilícitas e absolvição, por maioria, com extensão ao corréu.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2249684.pdf
+- Ementa oficial:
+  > RECURSO ESPECIAL. LEGISLAÇÃO EXTRAVAGANTE. TRÁFICO DE DROGAS. DISSÍDIO JURISPRUDENCIAL E VIOLAÇÃO DOS ARTS. 157, CAPUT E § 1º, E 244, AMBOS DO CPP. NULIDADE. PROVAS ILÍCITAS. TEORIA DOS FRUTOS DA ÁRVORE ENVENENADA. BUSCA PESSOAL. ABORDAGEM POLICIAL SEM A APRESENTAÇÃO DE FUNDADAS RAZÕES. VERIFICAÇÃO. OCORRÊNCIA. SUPORTE NA DEMONSTRAÇÃO DE NERVOSISMO DO RECORRENTE E NO FATO DE O LOCAL SER CONHECIDO PELO COMÉRCIO DE DROGAS. NULIDADE DAS PROVAS OBTIDAS. ABSOLVIÇÃO QUE SE IMPÕE. SENTENÇA RESTABELECIDA. Recurso especial provido nos termos do dispositivo.
+  > (REsp n. 2.249.684/MT, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
+
+## 272. AREsp nº 3300183 / MS (STJ)
 - Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
 - Resumo: Ingresso domiciliar sem mandado fundado em narrativa policial inverossímil é ilegal, com exclusão das provas derivadas (art. 157 do CPP); acusados absolvidos.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3300183.pdf
 
-## 272. REsp nº 2281324 / PA (STJ)
+## 273. REsp nº 2281324 / PA (STJ)
 - Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Associação para o tráfico
 - Resumo: Sem apreensão nem laudo da droga, interceptações e depoimentos não provam a materialidade do tráfico (art. 386, II, do CPP; HC 686.312/MS, Terceira Seção); absolvição do tráfico, mantida a condenação por associação.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2281324.pdf
 
-## 273. AgRg no AREsp nº 3212948 / GO (STJ)
+## 274. AgRg no AREsp nº 3212948 / GO (STJ)
 - Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Crimes contra a ordem tributária
 - Resumo: A absolvição por ausência de dolo no art. 1º, I, da Lei 8.137/1990 não é revista em recurso especial do MP (Súmula 7/STJ); agravo ministerial desprovido, mantida a absolvição.
@@ -44,7 +53,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 3. É cabível a aplicação da Súmula n. 568/STJ para negar provimento a recurso especial em consonância com entendimento jurisprudencial dominante.
   > (AgRg no AREsp n. 3.212.948/GO, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
 
-## 274. AgRg no REsp nº 2259092 / RS (STJ)
+## 275. AgRg no REsp nº 2259092 / RS (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Armas de fogo (Estatuto do Desarmamento) · Dosimetria
 - Resumo: Munições apreendidas com petrechos do tráfico, com nexo finalístico, são absorvidas pelo tráfico e atraem a majorante do art. 40, IV, da Lei 11.343/2006, e não crime autônomo (Tema 1.259/STJ); agravo do MP desprovido.
@@ -64,7 +73,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 7. Resultado do Julgamento: Agravo regimental conhecido e não provido.
   > (AgRg no REsp n. 2.259.092/RS, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
 
-## 275. AREsp nº 3396980 / SC (STJ)
+## 276. AREsp nº 3396980 / SC (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Corrupção passiva · Corrupção ativa · Crimes contra a Administração Pública · Prescrição
 - Resumo: Afastada em definitivo a majorante do art. 84, § 2º, da Lei 8.666/1993, a pena máxima do art. 90 (4 anos) regula a prescrição (8 anos, art. 109, IV, do CP): extinta de ofício a punibilidade de um réu quanto aos crimes licitatórios, mantidas as condenações por corrupção; os demais agravos, não conhecidos ou desprovidos.
@@ -87,7 +96,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 10. Agravo de ONEIDES não conhecido. Agravo de VITOR não conhecido, com ordem concedida de ofício para declarar extinta a punibilidade quanto aos crimes do art. 90 da Lei n. 8.666/1993. Agravos de ADELCIO e EGIDIO conhecidos para conhecer em parte dos recursos especiais e, nessa extensão, negar-lhes provimento.
   > (AREsp n. 3.396.980/SC, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
 
-## 276. AgRg no AREsp nº 3330605 / RS (STJ)
+## 277. AgRg no AREsp nº 3330605 / RS (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Furto · Princípio da insignificância
 - Resumo: A insignificância pode ser aplicada excepcionalmente ao furto tentado de bens de R$ 145,28 (abaixo de 10% do salário mínimo) por réu primário e sem maus antecedentes, sem prejuízo à vítima, embora a reiteração em regra a impeça (art. 155 do CP); agravo do MP desprovido, mantida a absolvição.
@@ -103,7 +112,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 7. Agravo regimental não provido.
   > (AgRg no AREsp n. 3.330.605/RS, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
 
-## 277. AREsp nº 3444165 / SP (STJ)
+## 278. AREsp nº 3444165 / SP (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Associação para o tráfico · Organização criminosa · Dosimetria
 - Resumo: Erro de cálculo na segunda fase da dosimetria (aumento declarado de 1/6 aplicado como 1/3) é ilegalidade flagrante, corrigível por habeas corpus de ofício (art. 654, § 2º, do CPP) mesmo com o agravo não conhecido; pena reduzida de 13 anos e 8 meses para 12 anos e 10 meses, mantidos a condenação e o regime fechado.
@@ -124,7 +133,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 8. Agravo em recurso especial não conhecido. Ordem concedida de ofício para corrigir erro de cálculo na segunda fase da dosimetria.
   > (AREsp n. 3.444.165/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
 
-## 278. AgRg no AREsp nº 3354163 / GO (STJ)
+## 279. AgRg no AREsp nº 3354163 / GO (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado
 - Resumo: Cerca de 850 g de maconha, balanças e caderno de anotações não afastam, por si, o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006; Temas 1.154 e 1.241/STJ) sem alto profissionalismo ou estrutura complexa, e guardar a droga para terceiro não basta; agravo do MP desprovido.
@@ -145,7 +154,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 8. Agravo regimental desprovido.
   > (AgRg no AREsp n. 3.354.163/GO, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
 
-## 279. AgRg no AREsp nº 3355752 / GO (STJ)
+## 280. AgRg no AREsp nº 3355752 / GO (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Homicídio qualificado · Crimes contra a administração da justiça · Tribunal do Júri · Pronúncia · Testemunho indireto
 - Resumo: A pronúncia não se sustenta em relatos indiretos, sem fonte originária identificável nem elemento material independente, nem em mero possível motivo (arts. 155 e 413 do CPP); agravo do MP desprovido, mantida a impronúncia da ré.
@@ -163,23 +172,3 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > IV. Dispositivo
   > 6. Resultado do Julgamento: Agravo regimental improvido.
   > (AgRg no AREsp n. 3.355.752/GO, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
-
-## 280. AgRg no AREsp nº 3325532 / MG (STJ)
-- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Estupro de vulnerável · Continuidade delitiva
-- Resumo: A pluralidade de vítimas não impede, por si só, a continuidade delitiva quando as circunstâncias objetivas e subjetivas a autorizam (art. 71 do CP); agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3325532.pdf
-- Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL. ESTUPRO DE VULNERÁVEL. CONTINUIDADE DELITIVA ENTRE VÍTIMAS DISTINTAS. AGRAVO REGIMENTAL IMPROVIDO.
-  > I. Caso em exame
-  > 1. O recurso. Agravo regimental interposto pela acusação contra decisão monocrática que, seguindo o parecer do MPF, deu provimento ao recurso especial defensivo para reconhecer a continuidade delitiva (art. 71 do Código Penal) entre crimes praticados contra vítimas distintas.
-  > 2. Fato relevante. O acórdão de origem consignou a prática de condutas similares, em condições semelhantes de tempo, modo de execução e lugar, contra três vítimas diferentes, reconheceu os requisitos objetivos da continuidade delitiva, mas afastou o art. 71 do Código Penal por inferir o descumprimento do requisito subjetivo apenas a partir da pluralidade de vítimas e da alegada habitualidade.
-  > II. Questão em discussão
-  > 3. Há duas questões em discussão: (i) saber se a pluralidade de vítimas impede o reconhecimento da continuidade delitiva, à luz do art. 71 do Código Penal, em delitos de estupro de vulnerável praticados em ambiente familiar; e (ii) saber se incide a Súmula 7/STJ para obstar a revaloração dos fatos incontroversos delineados no acórdão de origem na aplicação do art. 71 do Código Penal.
-  > III. Razões de decidir
-  > 4. A pluralidade de vítimas, por si só, não afasta o reconhecimento do crime continuado quando presentes os requisitos objetivos e subjetivos do art. 71 do Código Penal; para afastar a continuidade, é indispensável indicar fatos concretos que evidenciem a quebra da unidade de desígnios, o que não ocorreu.
-  > 5. O decurso do tempo entre as condutas, em crimes sexuais, não impede necessariamente o reconhecimento da continuidade delitiva quando demonstradas semelhantes condições de tempo, lugar e modo de execução, conforme orientação firmada no Tema repetitivo n. 1.202/STJ.
-  > 6. Não incide a Súmula 7/STJ, pois a conclusão resulta da revaloração jurídica de fatos incontroversos expressamente delineados nas instâncias ordinárias, sem reexame de prova, nos termos da jurisprudência da Corte.
-  > IV. Dispositivo
-  > 7. Resultado do Julgamento: Agravo regimental improvido, mantida a decisão monocrática que reconheceu a continuidade delitiva.
-  > (AgRg no AREsp n. 3.325.532/MG, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)

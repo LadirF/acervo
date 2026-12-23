@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 42 de 124 (decisões 411 a 420)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1117 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1118 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,7 +8,28 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 411. AgRg no AREsp nº 3043517 / GO (STJ)
+## 411. AgRg no AgRg no AREsp nº 3035331 / AL (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Testemunho indireto
+- Resumo: Depoimento de policial que só repete o que populares não ouvidos em juízo lhe disseram é testemunho indireto e não sustenta condenação (art. 155 do CPP), e a apreensão da arma no local indicado prova só a materialidade; agravo do MP desprovido, mantida a absolvição.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3035331.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. DISPARO DE ARMA DE FOGO. AUTORIA ATRIBUÍDA AO RÉU POR POPULARES NÃO OUVIDOS EM JUÍZO. ÚNICA TESTEMUNHA JUDICIAL SEM CONHECIMENTO DIRETO DOS FATOS. REVALORAÇÃO JURÍDICA DE PREMISSAS FIXADAS NO ACÓRDÃO. SÚMULA N. 7/STJ AFASTADA. TESTEMUNHO INDIRETO INSUFICIENTE PARA A CONDENAÇÃO. VIOLAÇÃO DO ART. 155 DO CPP. PRETENSA CORROBORAÇÃO PELA APREENSÃO DO ARTEFATO NO LOCAL INDICADO. ELEMENTO QUE CONFIRMA APENAS A MATERIALIDADE MAS NÃO A AUTORIA. DESPROVIMENTO.
+  > I. Caso em exame
+  > 1. Agravo regimental interposto pelo Ministério Público estadual contra decisão que, em juízo de reconsideração, conheceu do agravo e deu provimento ao recurso especial para absolver o réu da imputação do art. 15 da Lei n. 10.826/2003. O réu havia sido condenado à pena de 3 (três) anos de reclusão, em regime inicial aberto, substituída por duas restritivas de direitos. Segundo o acórdão recorrido, a única testemunha ouvida em juízo foi a policial que atendeu à ocorrência. Ela não presenciou o disparo e encontrou o réu já sem a arma. Soube por pessoas presentes no local onde estaria o artefato e quem teria efetuado o disparo.
+  > 2. O agravante sustenta que a apreensão da arma no ponto indicado pelas testemunhas corroboraria os depoimentos policiais e constituiria indício de autoria, nos termos do art. 239 do CPP. Afirma, ainda, que a versão exculpatória do réu permaneceu isolada.
+  > II. Questão em discussão
+  > 3. A questão em discussão consiste em saber se o depoimento judicial de policial que apenas reproduz o relato de populares não ouvidos em juízo, somado à apreensão da arma no local por eles indicado, basta à condenação diante do art. 155 do CPP.
+  > III. Razões de decidir
+  > 4. A suficiência, para a condenação, do quadro probatório descrito no próprio acórdão é questão de direito. Resolve-se pela revaloração jurídica de fatos incontroversos, sem incidência da Súmula n. 7/STJ.
+  > 5. O testemunho indireto não supre a exigência de prova produzida em contraditório judicial, porque priva a defesa do confronto com a fonte da informação. A Terceira Seção, no Tema n. 1.260/STJ, firmou que ele não basta, isoladamente, sequer para a pronúncia. Com maior razão, não sustenta a condenação.
+  > 6. A apreensão da arma no local indicado pelos populares confirma a materialidade, mas não revela quem efetuou o disparo. O vínculo entre o réu e o artefato depende do mesmo relato indireto, que a apreensão não corrobora de forma autônoma.
+  > 7. O réu foi revel e não foi interrogado em juízo. A ausência de versão defensiva não supre a inexistência de prova judicial da autoria, cujo ônus é da acusação.
+  > IV. Dispositivo
+  > 8. Agravo regimental desprovido.
+  > (AgRg no AgRg no AREsp n. 3.035.331/AL, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
+
+## 412. AgRg no AREsp nº 3043517 / GO (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Estupro de vulnerável · Prescrição
 - Resumo: Citação por edital ordenada de plano, sem diligências para localizar o réu, é nula, e a suspensão do prazo prescricional (art. 366 do CPP) nela apoiada perde a base legal, sem convalidação pelo comparecimento posterior; agravo do MP desprovido, mantida a prescrição.
@@ -30,7 +51,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 9. Agravo regimental desprovido.
   > (AgRg no AREsp n. 3.043.517/GO, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
 
-## 412. AREsp nº 2572087 / MS (STJ)
+## 413. AREsp nº 2572087 / MS (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Tráfico de drogas · Associação para o tráfico · Quebra de sigilo
 - Resumo: Decisões que autorizam e prorrogam interceptações apenas mencionando ofício policial, relatório de inteligência e parecer do MP, sem reproduzir, ratificar ou motivar, são nulas (art. 5º da Lei 9.296/1996), e a nulidade alcança corréus na mesma situação (art. 580 do CPP); agravos não conhecidos, ordem concedida de ofício e prova desentranhada, cabendo ao juízo verificar se subsiste base para a ação penal.
@@ -53,7 +74,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 10. Agravos em recurso especial não conhecidos. Ordem concedida de ofício em favor de PETERSON e JOSSEMAR.
   > (AREsp n. 2.572.087/MS, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
 
-## 413. AREsp nº 3189539 / MG (STJ)
+## 414. AREsp nº 3189539 / MG (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Estupro de vulnerável
 - Resumo: Reclusão imposta a crime punido com detenção (art. 243 do ECA) é erro material patente, corrigível de ofício mesmo com o agravo não conhecido; espécie da pena retificada, sem alterar a quantidade nem o regime fechado, e ordem estendida aos corréus (art. 580 do CPP).
@@ -75,7 +96,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 9. Agravo em recurso especial não conhecido. Ordem concedida de ofício.
   > (AREsp n. 3.189.539/MG, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
 
-## 414. AREsp nº 3183852 / PI (STJ)
+## 415. AREsp nº 3183852 / PI (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Estupro de vulnerável · Dosimetria
 - Resumo: Aplicar em apelação exclusiva da defesa agravante que a sentença não aplicara configura reformatio in pejus (art. 617 do CPP); ordem de ofício concedida e recurso do MP desprovido.
@@ -96,7 +117,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 8. Agravo de J. J. DA S. não conhecido. Ordem concedida de ofício para afastar a agravante do art. 61, II, "f", do Código Penal. Agravo do Ministério Público do Estado do Piauí conhecido para negar provimento ao recurso especial.
   > (AREsp n. 3.183.852/PI, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
 
-## 415. AgRg no REsp nº 2224718 / CE (STJ)
+## 416. AgRg no REsp nº 2224718 / CE (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Crimes contra a dignidade sexual · Revisão criminal · Dosimetria
 - Resumo: Afastada circunstância judicial negativa em revisão criminal, a pena-base deve ser reduzida proporcionalmente (Tema 1.214/STJ e art. 617 do CPP); agravo do MP desprovido.
@@ -110,32 +131,26 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Agravo regimental não provido.
   > (AgRg no REsp n. 2.224.718/CE, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
 
-## 416. REsp nº 2259547 / SC (STJ)
+## 417. REsp nº 2259547 / SC (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia
 - Resumo: Acórdão que mantém pronúncia e qualificadoras com premissas fáticas estranhas aos autos (coautor "Felipe", arma branca, laudo cadavérico) é nulo por falta de fundamentação (arts. 93, IX, da CF e 413, § 1º, do CPP); recurso provido para novo julgamento do RESE, sem anular a pronúncia.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2259547.pdf
 
-## 417. REsp nº 1883592 / SC (STJ)
+## 418. REsp nº 1883592 / SC (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Abuso de autoridade e tortura · Lesão corporal grave · Armas de fogo (Estatuto do Desarmamento) · Confissão espontânea · Prescrição · Dosimetria
 - Resumo: A confissão qualificada atenua a pena e, em fatos anteriores à modulação do Tema 1.194/STJ, compensa-se integralmente com o motivo fútil (art. 65, III, "d", do CP); declarada de ofício a prescrição de quatro delitos e reduzida a pena do disparo de arma para 3 anos, em regime aberto, mantidas a condenação e a perda do cargo.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-1883592.pdf
 
-## 418. REsp nº 2303996 / RS (STJ)
+## 419. REsp nº 2303996 / RS (STJ)
 - Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Extorsão · Dosimetria
 - Resumo: A reincidência, sem fundamentação concreta e excepcional, não autoriza agravamento acima de 1/6 (art. 61, I, do CP; Tema 1.172/STJ); pena da extorsão reduzida de 5 anos e 4 meses para 5 anos e 3 meses, mantida a condenação.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2303996.pdf
 
-## 419. AREsp nº 3423779 / RS (STJ)
+## 420. AREsp nº 3423779 / RS (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria · ANPP
 - Resumo: Quantidade não expressiva de droga não justifica o redutor do tráfico privilegiado no mínimo; aplicada a fração de 1/2 (art. 33, § 4º, da Lei 11.343/2006), com regime aberto e restritivas, e remetidos os autos ao MP para avaliar motivadamente o ANPP (art. 28-A do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3423779.pdf
-
-## 420. REsp nº 2294268 / PA (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria · ANPP
-- Resumo: Ação penal em curso não afasta o tráfico privilegiado (Tema 1.139/STJ); aplicada a fração de 2/3 (art. 33, § 4º, da Lei 11.343/2006) e remetidos os autos ao MP para avaliar ANPP, sem exigir confissão no inquérito (Tema 1.303/STJ); condenação mantida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2294268.pdf

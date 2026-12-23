@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 19 de 124 (decisões 181 a 190)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1117 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1118 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,31 +8,46 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 181. REsp nº 2225461 / MG (STJ)
+## 181. AgRg no AREsp nº 2403487 / SP (STJ)
+- Decisão colegiada. Relator: Min. Antonio Saldanha Palheiro; redator do acórdão: Min. Og Fernandes. Sexta Turma. Publicado em 04/12/2026.
+- Crime / Tema: Roubo · Nulidade processual
+- Resumo: Gravar e juntar aos autos a entrevista reservada entre réu e defensor (art. 185, § 5º, do CPP) viola o sigilo e a ampla defesa e gera nulidade insanável; processo anulado desde a audiência de instrução.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2403487.pdf
+- Ementa oficial:
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. ENTREVISTA PRÉVIA E RESERVADA ENTRE RÉU E DEFENSOR. ART. 185, § 5º, DO CPP. GRAVAÇÃO E JUNTADA AOS AUTOS. VIOLAÇÃO DE SIGILO. NULIDADE DA INSTRUÇÃO. SÚMULA N. 7 DO STJ INAPLICÁVEL. AGRAVO REGIMENTAL PROVIDO.
+  > 1. O art. 185, § 5º, do Código de Processo Penal assegura ao acusado o direito de entrevistar-se reservadamente com seu defensor como exigência da ampla defesa, impondo a rigorosa preservação do sigilo da comunicação.
+  > 2. Consta expressamente do acórdão recorrido que trecho da conversa reservada mantida entre o réu e sua defesa foi gravado e disponibilizado nos autos eletrônicos, fato incontroverso na instância de origem.
+  > 3. Afasta-se o óbice da Súmula n. 7 do STJ quando os fatos relevantes encontram-se fixados no julgado impugnado, limitando-se o debate à qualificação jurídica da conduta processual.
+  > 4. A violação do sigilo da entrevista reservada quebra a paridade de armas e compromete a higidez do processo, gerando risco inadmissível de contaminação probatória pelo acesso de terceiros a conteúdo reservado da defesa.
+  > 5. Reconhecida a nulidade insanável, impõe-se anular o processo a partir da audiência de instrução, com a determinação de desentranhamento da gravação indevida e a renovação dos atos subsequentes.
+  > 6. Agravo regimental provido para conhecer do agravo e dar provimento ao recurso especial.
+  > (AgRg no AREsp n. 2.403.487/SP, relator Ministro Antonio Saldanha Palheiro, redator do acórdão Ministro Og Fernandes, Sexta Turma, julgado em 4/8/2026, DJEN de 4/12/2026.)
+
+## 182. REsp nº 2225461 / MG (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 04/12/2026.
 - Crime / Tema: Tráfico de drogas · Associação para o tráfico · Tráfico privilegiado
 - Resumo: A guarda de droga por cerca de um mês na casa de adolescente, com a ciência dela, sem prova de vínculo estável e permanente, é mero concurso de agentes, não associação para o tráfico (art. 35 da Lei 11.343/2006); absolvição do art. 35 e tráfico privilegiado em 2/3, mantidos o tráfico e o regime semiaberto.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2225461.pdf
 
-## 182. ARE nº 1.636.155 / CE (STF)
+## 183. ARE nº 1.636.155 / CE (STF)
 - Decisão monocrática. Relator: Min. Flávio Dino. Primeira Turma. Publicado em 04/12/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri · Testemunho indireto
 - Resumo: Súmula 279 e ofensa reflexa à Constituição barram o ARE do MP contra acórdão que anulou o veredicto condenatório apoiado só em testemunhos por ouvir dizer e rumores da comunidade; mantido o novo júri.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1636155.pdf
 
-## 183. HC nº 1148307 / SP (STJ)
+## 184. HC nº 1148307 / SP (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 03/12/2026.
 - Crime / Tema: Execução penal
 - Resumo: A audiência de justificação é dispensável para homologar falta grave apurada em PAD, mas indispensável para regredir o regime (art. 118, § 2º, da LEP); a oitiva administrativa não a supre. Anulada a decisão, com outra a ser proferida após a audiência; nulidade do PAD afastada.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1148307.pdf
 
-## 184. HC nº 1148760 / RJ (STJ)
+## 185. HC nº 1148760 / RJ (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 03/12/2026.
 - Crime / Tema: Associação para o tráfico · Excesso de prazo · Prisão e medidas cautelares
 - Resumo: Réu preso há mais de 8 anos e 9 meses, mais da metade da pena, sem julgamento da apelação: a complexidade e o número de réus não bastam para justificar a demora, atribuída ao Estado. Excesso de prazo reconhecido; preventiva substituída por cautelares, com monitoração eletrônica.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1148760.pdf
 
-## 185. AgRg no RHC nº 239036 / SP (STJ)
+## 186. AgRg no RHC nº 239036 / SP (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 03/12/2026.
 - Crime / Tema: Lavagem de dinheiro · Quebra da cadeia de custódia · Prova digital · Acesso da defesa às provas
 - Resumo: Cabe ao Estado demonstrar a integridade da prova digital: havendo impugnação individualizada e mecanismos de verificação insuficientes, não se rejeita a quebra da cadeia de custódia por falta de prova de adulteração; acórdão cassado nesse capítulo para novo julgamento, com acesso da defesa ao material, sem trancamento nem revogação da prisão.
@@ -62,19 +77,19 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. A análise dos efeitos da exclusão de elementos digitais sobre provas derivadas deve observar, por analogia, o art. 157, §§ 1º e 2º, do CPP, e o art. 563 do CPP.
   > (AgRg no RHC n. 239.036/SP, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 17/11/2026, DJEN de 3/12/2026.)
 
-## 186. AREsp nº 3330020 / SP (STJ)
+## 187. AREsp nº 3330020 / SP (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 03/12/2026.
 - Crime / Tema: Roubo · Reconhecimento de pessoa · Revisão criminal
 - Resumo: Revisão criminal contra condenação apoiada em reconhecimento pessoal viciado (art. 226 do CPP) deve ser julgada de novo à luz do Tema 1.258/STJ, que não inovou e vale mesmo para condenação anterior transitada em julgado; acórdão da revisão anulado, sem absolvição.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3330020.pdf
 
-## 187. ARE nº 1.634.454 / GO (STF)
+## 188. ARE nº 1.634.454 / GO (STF)
 - Decisão monocrática. Relator: Min. Flávio Dino. Primeira Turma. Publicado em 03/12/2026.
 - Crime / Tema: Homicídio qualificado · Ocultação de cadáver · Crimes contra a administração da justiça · Pronúncia · Tribunal do Júri · Testemunho indireto
 - Resumo: Súmula 279 e ofensa reflexa impedem o ARE do MP contra acórdão que despronunciou o réu por insuficiência de indícios de autoria (testemunhos indiretos, perícia inconclusiva e confissão informal não confirmada); mantida a despronúncia.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1634454.pdf
 
-## 188. AgR no HC nº 277.414 / SP (STF)
+## 189. AgR no HC nº 277.414 / SP (STF)
 - Decisão colegiada. Relator: Min. Flávio Dino; redator do acórdão: Min. Cristiano Zanin. Primeira Turma. Publicado em 03/12/2026.
 - Crime / Tema: Estupro de vulnerável · Violência psicológica contra a mulher · Violência doméstica · Cabimento do HC
 - Resumo: A unirrecorribilidade recursal não se aplica ao HC impetrado junto com o REsp, e o REsp não é pressuposto do HC; por empate, concedida em parte a ordem para o STJ conhecer do HC 1.110.451/SP e, não havendo outro óbice, julgar o mérito.
@@ -92,14 +107,8 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Agravo regimental parcialmente provido.
   > (STF, AgR no HC n. 277.414/SP, relator Ministro Flávio Dino, redator do acórdão Ministro Cristiano Zanin, Primeira Turma, julgado em 19/10/2026, DJe de 3/12/2026.)
 
-## 189. HC nº 280.735 / MG (STF)
+## 190. HC nº 280.735 / MG (STF)
 - Decisão monocrática. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 03/12/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria · Ato infracional (ECA)
 - Resumo: Atos infracionais anteriores, como fundamento único, não afastam o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006); nova dosimetria com a minorante.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-280735.pdf
-
-## 190. HC nº 280.734 / MG (STF)
-- Decisão monocrática. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 03/12/2026.
-- Crime / Tema: Furto · Dosimetria
-- Resumo: Afastada a insignificância pela reiteração em crimes patrimoniais, a reincidência em furto simples de pequeno valor não justifica o regime fechado nem impede a substituição da pena; HC denegado, concedido de ofício para regime aberto e restritivas de direitos.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-280734.pdf

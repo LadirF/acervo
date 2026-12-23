@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 108 de 124 (decisões 1071 a 1080)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1117 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1118 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,7 +8,17 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 1071. AREsp nº 2236994 / SP (STJ)
+## 1071. Súmula nº 665 (STJ)
+- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
+- Súmula aprovada pela Primeira Seção em 13/12/2023. Publicado em 14/12/2023.
+- Crime / Tema: PAD (administrativo)
+- Resumo: Controle judicial do PAD restringe-se à regularidade do procedimento e à legalidade do ato; mérito administrativo só em flagrante ilegalidade, teratologia ou sanção manifestamente desproporcional.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-665.pdf
+- Ementa oficial:
+  > O controle jurisdicional do processo administrativo disciplinar restringe-se ao exame da regularidade do procedimento e da legalidade do ato, à luz dos princípios do contraditório, da ampla defesa e do devido processo legal, não sendo possível incursão no mérito administrativo, ressalvadas as hipóteses de flagrante ilegalidade, teratologia ou manifesta desproporcionalidade da sanção aplicada.
+  > (Súmula n. 665, Primeira Seção, julgado em 13/12/2023, DJe de 14/12/2023.)
+
+## 1072. AREsp nº 2236994 / SP (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 28/11/2023.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri
 - Resumo: A pronúncia exige autoria corroborada com alto grau de probabilidade (arts. 155, 413 e 414 do CPP); a palavra dos policiais, contrariada por cinco laudos periciais, não basta. Impronúncia restabelecida, com comunicação à Corregedoria da PM.
@@ -29,7 +39,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 12. Agravo conhecido e recurso especial provido, a fim de restabelecer a decisão de impronúncia, com determinação de comunicação dos fatos à Corregedoria da PM/SP.
   > (AREsp n. 2.236.994/SP, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 21/11/2023, DJe de 28/11/2023.)
 
-## 1072. Súmula nº 664 (STJ)
+## 1073. Súmula nº 664 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
 - Súmula aprovada pela Terceira Seção em 08/11/2023. Publicado em 13/11/2023.
 - Crime / Tema: Crimes de trânsito
@@ -39,7 +49,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > É inaplicável a consunção entre o delito de embriaguez ao volante e o de condução de veículo automotor sem habilitação.
   > (Súmula n. 664, Terceira Seção, julgado em 8/11/2023, DJe de 13/11/2023.)
 
-## 1073. Súmula Vinculante nº 59 (STF)
+## 1074. Súmula Vinculante nº 59 (STF)
 - **Posição: FAVORÁVEL à defesa.**
 - Súmula vinculante aprovada pelo Plenário em 19/10/2023. Publicado em 27/10/2023.
 - Crime / Tema: Tráfico privilegiado · Dosimetria
@@ -49,7 +59,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > É impositiva a fixação do regime aberto e a substituição da pena privativa de liberdade por restritiva de direitos quando reconhecida a figura do tráfico privilegiado (art. 33, § 4º, da Lei 11.343/06) e ausentes vetores negativos na primeira fase da dosimetria (art. 59 do CP), observados os requisitos do art. 33, § 2º, alínea c, e do art. 44, ambos do Código Penal.
   > (STF, Súmula Vinculante n. 59, Tribunal Pleno, aprovada em 19/10/2023, DJe de 27/10/2023.)
 
-## 1074. Súmula nº 660 (STJ)
+## 1075. Súmula nº 660 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
 - Súmula aprovada pela Terceira Seção em 13/09/2023. Publicado em 18/09/2023.
 - Crime / Tema: Execução penal
@@ -59,7 +69,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > A posse, pelo apenado, de aparelho celular ou de seus componentes essenciais constitui falta grave.
   > (Súmula n. 660, Terceira Seção, julgado em 13/9/2023, DJe de 18/9/2023.)
 
-## 1075. Súmula nº 661 (STJ)
+## 1076. Súmula nº 661 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
 - Súmula aprovada pela Terceira Seção em 13/09/2023. Publicado em 18/09/2023.
 - Crime / Tema: Execução penal
@@ -69,7 +79,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > A falta grave prescinde da perícia do celular apreendido ou de seus componentes essenciais.
   > (Súmula n. 661, Terceira Seção, julgado em 13/9/2023, DJe de 18/9/2023.)
 
-## 1076. Súmula nº 662 (STJ)
+## 1077. Súmula nº 662 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
 - Súmula aprovada pela Terceira Seção em 13/09/2023. Publicado em 18/09/2023.
 - Crime / Tema: Execução penal
@@ -79,7 +89,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > Para a prorrogação do prazo de permanência no sistema penitenciário federal, é prescindível a ocorrência de fato novo; basta constar, em decisão fundamentada, a persistência dos motivos que ensejaram a transferência inicial do preso.
   > (Súmula n. 662, Terceira Seção, julgado em 13/9/2023, DJe de 18/9/2023.)
 
-## 1077. Súmula nº 659 (STJ)
+## 1078. Súmula nº 659 (STJ)
 - **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
 - Súmula aprovada pela Terceira Seção em 13/09/2023. Publicado em 08/09/2023 (data como consta da fonte oficial do STJ, anterior ao julgamento; provável erro material).
 - Crime / Tema: Continuidade delitiva · Dosimetria
@@ -89,7 +99,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > A fração de aumento em razão da prática de crime continuado deve ser fixada de acordo com o número de delitos cometidos, aplicando-se 1/6 pela prática de duas infrações, 1/5 para três, 1/4 para quatro, 1/3 para cinco, 1/2 para seis e 2/3 para sete ou mais infrações.
   > (Súmula n. 659, Terceira Seção, julgado em 13/9/2023, DJe de 8/9/2023.)
 
-## 1078. REsp nº 2004051 / SC (STJ)
+## 1079. REsp nº 2004051 / SC (STJ)
 - Decisão colegiada. Relatora: Min.ª Laurita Vaz. Sexta Turma. Publicado em 22/08/2023.
 - Crime / Tema: Homicídio no trânsito · Tribunal do Júri
 - Resumo: Laudos periciais produzidos unilateralmente pelo MP e pela polícia, durante a instrução e sem controle judicial, são nulos e devem ser desentranhados, assim como o ofício do DNIT juntado após a pronúncia. A pronúncia foi mantida, porque não se baseou neles: embriaguez e direção perigosa indicam dolo eventual, que é compatível com a tentativa.
@@ -109,21 +119,8 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 11. Agravo conhecido para negar provimento ao recurso especial interposto contra o acórdão proferido nos Embargos Infringentes. Recurso especial dirigido contra o acórdão proferido no Recurso em Sentido Estrito parcialmente conhecido e, nessa extensão, provido em parte, a fim de anular os exames periciais realizados pela autoridade policial e pelo Ministério Público e que foram juntados após a pronúncia, determinando que sejam desentranhados dos autos. Habeas corpus concedido, de ofício, para anular a prova produzida por meio da requisição de diligências feita pelo Ministério Público do Estado de Santa Catarina ao Departamento Nacional de Infraestrutura e Transportes - DNIT, determinando o desentranhamento do Ofício n. 55223/2019, do referido Órgão.
   > (REsp n. 2.004.051/SC, relatora Ministra Laurita Vaz, Sexta Turma, julgado em 15/8/2023, DJe de 22/8/2023.)
 
-## 1079. HC nº 229.168 / SP (STF)
+## 1080. HC nº 229.168 / SP (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 04/08/2023.
 - Crime / Tema: Crimes contra a Administração Pública · Quebra da cadeia de custódia · Prova digital
 - Resumo: Gravação com indícios de edição, sem a íntegra do arquivo nem o equipamento usado, deve sair dos autos por cautela (arts. 157, § 1º, e 158-A do CPP), cabendo à origem verificar as provas contaminadas. Ordem parcial para o desentranhamento; a investigação segue.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-229168.pdf
-
-## 1080. RvCr nº 5620 / SP (STJ)
-- Decisão colegiada. Relatora: Min.ª Laurita Vaz. Terceira Seção. Publicado em 30/06/2023.
-- **Resultado desfavorável à defesa:** Revisão criminal não conhecida (vale pela tese)
-- Crime / Tema: Tráfico de drogas · Revisão criminal
-- Resumo: Mudança de entendimento jurisprudencial não autoriza revisão criminal (art. 621, I, do CPP), salvo hipóteses excepcionalíssimas de entendimento pacífico e relevante.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rvcr-5620.pdf
-- Ementa oficial:
-  > REVISÃO CRIMINAL. TRÁFICO DE DROGAS. PLEITO PELO RECONHECIMENTO DE REFORMATIO IN PEJUS INDIRETA. INSUBSISTENTE. MUDANÇA DE ENTENDIMENTO JURISPRUDENCIAL. IMPOSSIBILIDADE. REVISÃO CRIMINAL NÃO CONHECIDA.
-  > 1. Não subsiste o pleito pelo reconhecimento de reformatio in pejus indireta, porquanto a sucumbência do Parquet estadual quanto à matéria veiculada no recurso especial ocorreu quando do julgamento e provimento parcial da apelação defensiva.
-  > 2. A jurisprudência desta Corte Superior de Justiça firmou-se no sentido de que a mudança de entendimento jurisprudencial não autoriza o ajuizamento de revisão criminal, ressalvadas hipóteses excepcionalíssimas de entendimento pacífico e relevante, o que não se vislumbra na espécie.
-  > 3. Revisão criminal não conhecida.
-  > (RvCr n. 5.620/SP, relatora Ministra Laurita Vaz, Terceira Seção, julgado em 14/6/2023, DJe de 30/6/2023.)

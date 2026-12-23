@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 5 de 124 (decisões 41 a 50)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1117 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1118 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,7 +8,26 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 41. AgRg no REsp nº 2288339 / MG (STJ)
+## 41. AgRg no REsp nº 2250059 / AL (STJ)
+- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/12/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
+- Resumo: A pronúncia não pode se apoiar só em elementos do inquérito e em testemunhos indiretos, que não "judicializam" a investigação (art. 155 do CPP); o relato do corréu colhido apenas na fase policial e não reproduzido em juízo não basta. Agravo do MP desprovido, mantida a impronúncia.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2250059.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NO RECURSO ESPECIAL. HOMICÍDIO. TRIBUNAL DO JÚRI. DECISÃO DE PRONÚNCIA. INDÍCIOS SUFICIENTES DE AUTORIA. DECLARAÇÕES EXTRAJUDICIAIS DE CORRÉU. TESTEMUNHOS INDIRETOS. AUSÊNCIA DE CORROBORAÇÃO POR PROVA PRODUZIDA SOB O CONTRADITÓRIO JUDICIAL. IMPOSSIBILIDADE DE PRONÚNCIA FUNDAMENTADA EXCLUSIVAMENTE EM ELEMENTOS INFORMATIVOS DO INQUÉRITO POLICIAL. ART. 155 DO CPP. NECESSIDADE DE DEMONSTRAÇÃO INDIVIDUALIZADA DOS ELEMENTOS DO CRIME. RESTABELECIMENTO DA SENTENÇA DE IMPRONÚNCIA. AGRAVO REGIMENTAL IMPROVIDO.
+  > I. Caso em exame
+  > 1. Agravo regimental interposto pelo Ministério Público do Estado de Alagoas contra decisão monocrática que deu provimento ao recurso especial para restabelecer sentença de impronúncia de acusada por homicídio. O agravante sustenta que a decisão de pronúncia encontra respaldo no interrogatório judicial da acusada, em que teria confirmado declarações prestadas na fase inquisitorial e admitido haver atraído a vítima ao local de uma emboscada, bem como em depoimentos dos pais da vítima e em outros elementos probatórios. Defende a existência de indícios suficientes de participação no crime e requer a manutenção da pronúncia, com a submissão da acusada a julgamento pelo Tribunal do Júri.
+  > II. Questão em discussão
+  > 2. Há duas questões em discussão: (i) saber se a pronúncia pode se fundamentar exclusivamente em elementos informativos do inquérito e em testemunhos indiretos para demonstrar autoria/ participação, à luz do art. 155 do CPP; e (ii) saber se há, nos autos, prova produzida sob contraditório judicial apta a corroborar os elementos extrajudiciais invocados pela acusação.
+  > III. Razões de decidir
+  > 3. A pronúncia exige lastro probatório mínimo obtido sob contraditório judicial, sendo inviável sua fundamentação exclusiva em elementos oriundos do inquérito, ressalvadas as provas irrepetíveis, cautelares e antecipadas previstas na parte final do art. 155 do CPP.
+  > 4. Testemunhos indiretos, ainda que colhidos em juízo, não comprovam autoria ou participação e não “judicializam” dados da investigação; cada elemento do crime deve ser demonstrado por prova direta submetida ao contraditório.
+  > 5. No caso, inexiste prova judicial autônoma apta a corroborar os elementos inquisitoriais: a principal imputação decorre de relato do corréu colhido exclusivamente na fase inquisitorial, não reproduzido em juízo, o que torna inviável a pronúncia.
+  > IV. Dispositivo
+  > 6. Resultado do Julgamento: Agravo regimental improvido.
+  > (AgRg no REsp n. 2.250.059/AL, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 10/12/2026, DJEN de 16/12/2026.)
+
+## 42. AgRg no REsp nº 2288339 / MG (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/12/2026.
 - Crime / Tema: Furto
 - Resumo: Sem perícia conclusiva, a qualificadora da escalada (art. 155, § 4º, II, do CP) só se prova por outros meios em situações excepcionais, com provas robustas e inequívocas (arts. 158 e 167 do CPP). Testemunho de que o muro era fácil de pular e confissão frágil não bastaram. Agravo do MP desprovido, qualificadora afastada.
@@ -27,7 +46,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 6. Resultado do Julgamento: Agravo regimental improvido.
   > (AgRg no REsp n. 2.288.339/MG, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 10/12/2026, DJEN de 16/12/2026.)
 
-## 42. AgRg no HC nº 1092456 / PE (STJ)
+## 43. AgRg no HC nº 1092456 / PE (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/12/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia
 - Resumo: A pronúncia exige indícios de autoria com elevada probabilidade, em provas sob contraditório (art. 413 do CPP): moto saindo das imediações da casa do réu, diálogos de corréu sobre entrega de arma e armas apreendidas sem perícia que as ligue ao crime são presunções. Agravo do MP desprovido, mantida a impronúncia.
@@ -47,7 +66,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 7. Resultado do Julgamento: Agravo regimental improvido.
   > (AgRg no HC n. 1.092.456/PE, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 10/12/2026, DJEN de 16/12/2026.)
 
-## 43. AgRg no HC nº 1115921 / SC (STJ)
+## 44. AgRg no HC nº 1115921 / SC (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/12/2026.
 - Crime / Tema: Execução penal · Prisão e medidas cautelares
 - Resumo: O recolhimento domiciliar noturno e nos dias de folga (art. 319, V, do CPP) é detraído da pena sem exigir homogeneidade com o regime fixado (Tema 1.155/STJ), e a repercussão geral reconhecida no STF (Tema 1.454) não suspende essa tese. Agravo do MP desprovido.
@@ -67,7 +86,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 7. Agravo regimental improvido.
   > (AgRg no HC n. 1.115.921/SC, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 10/12/2026, DJEN de 16/12/2026.)
 
-## 44. AgRg no HC nº 1127163 / SP (STJ)
+## 45. AgRg no HC nº 1127163 / SP (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/12/2026.
 - Crime / Tema: Execução penal
 - Resumo: A exigência geral de exame criminológico da Lei 14.843/2024 (art. 112, § 1º, da LEP) não alcança crimes cometidos até 10/4/2024; para eles, só decisão fundada nas peculiaridades do caso (Súmula 439/STJ; SV 26). Agravo do MPF desprovido, mantida a progressão ao semiaberto.
@@ -92,38 +111,32 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 12. Agravo regimental improvido.
   > (AgRg no HC n. 1.127.163/SP, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 10/12/2026, DJEN de 16/12/2026.)
 
-## 45. REsp nº 2284150 / SP (STJ)
+## 46. REsp nº 2284150 / SP (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/12/2026.
 - Crime / Tema: Execução penal
 - Resumo: No indulto por crime patrimonial sem violência (art. 9º, XV, do Decreto 12.790/2025), a assistência pela Defensoria ou o dia-multa no mínimo presume a incapacidade econômica (art. 12, § 2º) e dispensa a reparação do dano. A presunção é relativa e cede, por exemplo, com advogado particular. Recurso provido, indulto restabelecido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2284150.pdf
 
-## 46. REsp nº 2307067 / DF (STJ)
+## 47. REsp nº 2307067 / DF (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/12/2026.
 - Crime / Tema: Roubo · Dosimetria
 - Resumo: Na pena-base, cada circunstância negativa tem como parâmetro 1/6 da pena mínima ou 1/8 do intervalo entre mínima e máxima, valendo o mais benéfico ao réu; fração diversa exige fundamentação concreta (art. 59 do CP; Tema 1.351/STJ). Adotado 1/6 pelos antecedentes: pena do roubo reduzida de 6 anos e 4 meses para 6 anos, 2 meses e 20 dias.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2307067.pdf
 
-## 47. REsp nº 2296854 / SP (STJ)
+## 48. REsp nº 2296854 / SP (STJ)
 - Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 16/12/2026.
 - Crime / Tema: Execução penal
 - Resumo: A aprovação no ENEM dá direito à remição (art. 126 da LEP) ainda que o preso já a tenha obtido pela conclusão do ensino médio na prisão: são fatos geradores autônomos, sem bis in idem. Recurso provido para o juízo da execução conceder a remição.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2296854.pdf
 
-## 48. AgRg no HC nº 1140002 / MG (STJ)
+## 49. AgRg no HC nº 1140002 / MG (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 16/12/2026.
 - Crime / Tema: Roubo · Testemunho indireto
 - Resumo: A delação informal de corréu a policiais, sem registro formal em repartição oficial, não vale como prova nem se convalida pelo depoimento judicial de quem a ouviu (art. 155 do CPP); aplica-se, com mais razão, o que o AREsp 2.123.334/MG fixou para a confissão. Sem prova autônoma, réu absolvido do roubo.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1140002.pdf
 
-## 49. HC nº 1140363 / SP (STJ)
+## 50. HC nº 1140363 / SP (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/12/2026.
 - Crime / Tema: Tráfico de drogas · Armas de fogo (Estatuto do Desarmamento) · Inviolabilidade de domicílio
 - Resumo: Denúncia anônima, revista pessoal negativa e mandado inexistente apontado por aplicativo não dão fundadas razões para entrar na casa; sem termo assinado, gravação ou oitiva da moradora, o consentimento não está provado (art. 5º, XI, da CF; Tema 280/STF). Provas ilícitas e réu absolvido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1140363.pdf
-
-## 50. HC nº 1074320 / SP (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/12/2026.
-- Crime / Tema: Furto · Roubo · Execução penal
-- Resumo: Na progressão, a fração do reincidente só incide se a reincidência for em crime da mesma natureza do que está em execução; sem correspondência, usa-se a do primário (art. 112 da LEP; Temas 1.084 e 1.354/STJ). Ordem de ofício para novo cálculo, com 16% no furto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1074320.pdf

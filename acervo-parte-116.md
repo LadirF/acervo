@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 116 de 124 (decisões 1151 a 1160)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1117 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1118 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,7 +8,17 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 1151. HC nº 127.483 / PR (STF)
+## 1151. Súmula nº 567 (STJ)
+- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
+- Súmula aprovada pela Terceira Seção em 24/02/2016. Publicado em 29/02/2016.
+- Crime / Tema: Furto
+- Resumo: Vigilância eletrônica ou segurança na loja, por si só, não torna o furto crime impossível.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-567.pdf
+- Ementa oficial:
+  > Sistema de vigilância realizado por monitoramento eletrônico ou por existência de segurança no interior de estabelecimento comercial, por si só, não torna impossível a configuração do crime de furto.
+  > (Súmula n. 567, Terceira Seção, julgado em 24/2/2016, DJe de 29/2/2016.)
+
+## 1152. HC nº 127.483 / PR (STF)
 - Decisão colegiada. Relator: Min. Dias Toffoli. Plenário. Publicado em 04/02/2016.
 - **Resultado desfavorável à defesa:** Ordem denegada (vale pela tese)
 - Crime / Tema: Organização criminosa · Colaboração premiada
@@ -30,7 +40,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 12. Habeas corpus do qual se conhece. Ordem denegada.
   > (STF, HC n. 127.483/PR, relator Ministro Dias Toffoli, Tribunal Pleno, julgado em 27/8/2015, DJe de 4/2/2016.)
 
-## 1152. Inq nº 4.130 QO / PR (STF)
+## 1153. Inq nº 4.130 QO / PR (STF)
 - Decisão colegiada. Relator: Min. Dias Toffoli. Plenário. Publicado em 03/02/2016.
 - Crime / Tema: Organização criminosa · Lavagem de dinheiro · Corrupção passiva · Colaboração premiada · Competência
 - Resumo: Colaboração premiada não fixa competência: crimes delatados sem conexão com a investigação principal são tratados como encontro fortuito de provas e seguem as regras comuns (arts. 70 e 78 do CPP). Feito remetido à Justiça Federal de SP, com atos preservados pelo juízo aparente.
@@ -59,7 +69,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 20. A questão de ordem se resolve no sentido do desmembramento do feito, a fim de que a investigação prossiga perante a Suprema Corte somente em relação à autoridade com prerrogativa de foro, com a consequente remessa de cópia dos autos à Seção Judiciária do Estado de São Paulo, independentemente da publicação do acórdão, para livre distribuição, preservada a validade dos atos praticados na origem, inclusive medidas cautelares, dentre as quais a prisão preventiva de um dos investigados, tendo em vista a aplicação da teoria do juízo aparente (HC nº 81.260/ES, Pleno, Relator o Ministro Sepúlveda Pertence, DJ de 19/4/02).
   > (STF, Inq n. 4.130 QO/PR, relator Ministro Dias Toffoli, Tribunal Pleno, julgado em 23/9/2015, DJe de 3/2/2016.)
 
-## 1153. Súmula nº 546 (STJ)
+## 1154. Súmula nº 546 (STJ)
 - **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
 - Súmula aprovada pela Terceira Seção em 14/10/2015. Publicado em 19/10/2015.
 - Crime / Tema: Crimes de falso · Competência
@@ -69,7 +79,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > A competência para processar e julgar o crime de uso de documento falso é firmada em razão da entidade ou órgão ao qual foi apresentado o documento público, não importando a qualificação do órgão expedidor.
   > (Súmula n. 546, Terceira Seção, julgado em 14/10/2015, DJe de 19/10/2015.)
 
-## 1154. Súmula nº 542 (STJ)
+## 1155. Súmula nº 542 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
 - Súmula aprovada pela Terceira Seção em 26/08/2015. Publicado em 31/08/2015.
 - Crime / Tema: Violência doméstica
@@ -79,7 +89,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > A ação penal relativa ao crime de lesão corporal resultante de violência doméstica contra a mulher é pública incondicionada.
   > (Súmula n. 542, Terceira Seção, julgado em 26/8/2015, DJe de 31/8/2015.)
 
-## 1155. Súmula nº 534 (STJ)
+## 1156. Súmula nº 534 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
 - Súmula aprovada pela Terceira Seção em 10/06/2015. Publicado em 15/06/2015.
 - Crime / Tema: Execução penal
@@ -89,7 +99,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > A prática de falta grave interrompe a contagem do prazo para a progressão de regime de cumprimento de pena, o qual se reinicia a partir do cometimento dessa infração.
   > (Súmula n. 534, Terceira Seção, julgado em 10/6/2015, DJe de 15/6/2015.)
 
-## 1156. Súmula nº 535 (STJ)
+## 1157. Súmula nº 535 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
 - Súmula aprovada pela Terceira Seção em 10/06/2015. Publicado em 15/06/2015.
 - Crime / Tema: Execução penal
@@ -99,7 +109,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > A prática de falta grave não interrompe o prazo para fim de comutação de pena ou indulto.
   > (Súmula n. 535, Terceira Seção, julgado em 10/6/2015, DJe de 15/6/2015.)
 
-## 1157. Súmula nº 536 (STJ)
+## 1158. Súmula nº 536 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
 - Súmula aprovada pela Terceira Seção em 10/06/2015. Publicado em 15/06/2015.
 - Crime / Tema: Violência doméstica · Suspensão condicional do processo
@@ -109,7 +119,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > A suspensão condicional do processo e a transação penal não se aplicam na hipótese de delitos sujeitos ao rito da Lei Maria da Penha.
   > (Súmula n. 536, Terceira Seção, julgado em 10/6/2015, DJe de 15/6/2015.)
 
-## 1158. Súmula nº 526 (STJ)
+## 1159. Súmula nº 526 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
 - Súmula aprovada pela Terceira Seção em 13/05/2015. Publicado em 18/05/2015.
 - Crime / Tema: Execução penal
@@ -119,7 +129,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > O reconhecimento de falta grave decorrente do cometimento de fato definido como crime doloso no cumprimento da pena prescinde do trânsito em julgado de sentença penal condenatória no processo penal instaurado para apuração do fato.
   > (Súmula n. 526, Terceira Seção, julgado em 13/5/2015, DJe de 18/5/2015.)
 
-## 1159. Súmula nº 527 (STJ)
+## 1160. Súmula nº 527 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
 - Súmula aprovada pela Terceira Seção em 13/05/2015. Publicado em 18/05/2015.
 - Crime / Tema: Execução penal
@@ -128,13 +138,3 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
 - Ementa oficial:
   > O tempo de duração da medida de segurança não deve ultrapassar o limite máximo da pena abstratamente cominada ao delito praticado.
   > (Súmula n. 527, Terceira Seção, julgado em 13/5/2015, DJe de 18/5/2015.)
-
-## 1160. Súmula Vinculante nº 45 (STF)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula vinculante aprovada pelo Plenário em 08/04/2015. Publicado em 17/04/2015.
-- Crime / Tema: Tribunal do Júri · Competência
-- Resumo: A competência do Júri prevalece sobre foro por prerrogativa previsto só na Constituição estadual.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sv-45.pdf
-- Ementa oficial:
-  > A competência constitucional do Tribunal do Júri prevalece sobre o foro por prerrogativa de função estabelecido exclusivamente pela Constituição Estadual.
-  > (STF, Súmula Vinculante n. 45, Tribunal Pleno, aprovada em 8/4/2015, DJe de 17/4/2015.)

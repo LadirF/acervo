@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 78 de 124 (decisões 771 a 780)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1117 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1118 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,13 +8,19 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 771. RHC nº 247075 / RJ (STJ)
+## 771. HC nº 1139230 / TO (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 27/10/2026.
+- Crime / Tema: Porte de drogas para consumo pessoal
+- Resumo: Pouca maconha, sem balança nem material de fracionamento, não presume tráfico, e confissão informal não confirmada em juízo não prova a mercancia. Ordem concedida: desclassificação para o art. 28 restabelecida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1139230.pdf
+
+## 772. RHC nº 247075 / RJ (STJ)
 - Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 27/10/2026.
 - Crime / Tema: Adulteração de sinal identificador de veículo · Justa causa
 - Resumo: A simples falta da placa, com regularização iniciada antes da abordagem, sem outro sinal adulterado, não indica dolo de suprimir o sinal identificador (art. 311 do CP). RHC provido: ação penal trancada.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-247075.pdf
 
-## 772. AgRg no HC nº 1120748 / CE (STJ)
+## 773. AgRg no HC nº 1120748 / CE (STJ)
 - Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 26/10/2026.
 - Crime / Tema: Organização criminosa · Prisão e medidas cautelares
 - Resumo: A preventiva exige fundamentação concreta e individualizada: estar em grupo de WhatsApp da facção e ter chave PIX ligada ao telefone não demonstram, isoladamente, atuação criminosa (art. 312, § 4º, do CPP). Preventiva revogada, sem prejuízo de nova decretação fundamentada.
@@ -29,7 +35,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 6. Agravo regimental provido para revogar a prisão preventiva, sem prejuízo de nova decretação ou da imposição de medidas cautelares diversas, desde que lastreadas em fundamentação concreta e individualizada.
   > (AgRg no HC n. 1.120.748/CE, relator Ministro Og Fernandes, Sexta Turma, julgado em 22/10/2026, DJEN de 26/10/2026.)
 
-## 773. AgRg no HC nº 277.418 / RJ (STF)
+## 774. AgRg no HC nº 277.418 / RJ (STF)
 - Decisão colegiada. Relator: Min. Dias Toffoli. Segunda Turma. Publicado em 26/10/2026.
 - Crime / Tema: Tráfico de drogas · Armas de fogo (Estatuto do Desarmamento) · Prisão e medidas cautelares
 - Resumo: A prisão preventiva é incompatível com o regime semiaberto fixado na condenação, por ofender a proporcionalidade. A Segunda Turma, por maioria, negou provimento ao agravo do MPF e manteve a revogação da preventiva concedida de ofício.
@@ -41,7 +47,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 3. Agravo ao qual se nega provimento.
   > (STF, AgRg no HC n. 277.418/RJ, relator Ministro Dias Toffoli, Segunda Turma, julgado em 19/10/2026, DJe de 26/10/2026.)
 
-## 774. REsp nº 2245806 / MG (STJ)
+## 775. REsp nº 2245806 / MG (STJ)
 - Decisão colegiada. Relator: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 26/10/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
 - Resumo: Natureza e quantidade da droga, sem outros dados concretos, não justificam fração do privilégio abaixo de 2/3 (art. 33, § 4º, da Lei 11.343/2006). REsp da defesa provido.
@@ -54,7 +60,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. Recurso especial conhecido e provido para aplicar a fração de 2/3 e redimensionar a pena para 1 ano e 8 meses de reclusão, mantido o regime aberto e a substituição por penas restritivas de direitos.
   > (REsp n. 2.245.806/MG, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 22/10/2026, DJEN de 26/10/2026.)
 
-## 775. AREsp nº 3137169 / RS (STJ)
+## 776. AREsp nº 3137169 / RS (STJ)
 - Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 26/10/2026.
 - Crime / Tema: Crimes militares · ANPP
 - Resumo: O ANPP pode ser analisado no processo penal militar, mesmo após condenação confirmada em 2º grau. Recurso especial provido: autos ao MP para avaliar o acordo.
@@ -68,13 +74,13 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Agravo conhecido. Recurso especial provido a fim de que o Tribunal de origem adote as providências necessárias para possibilitar a discussão do acordo de não persecução penal entre as partes da ação penal.
   > (AREsp n. 3.137.169/RS, relator Ministro Og Fernandes, Sexta Turma, julgado em 20/10/2026, DJEN de 26/10/2026.)
 
-## 776. AREsp nº 3371938 / RJ (STJ)
+## 777. AREsp nº 3371938 / RJ (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 26/10/2026.
 - Crime / Tema: Violência doméstica
 - Resumo: Negar assistente técnico para contraditar o laudo oficial é cerceamento de defesa. Recurso especial provido: processo anulado desde o indeferimento.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3371938.pdf
 
-## 777. AgRg no REsp nº 2265973 / AL (STJ)
+## 778. AgRg no REsp nº 2265973 / AL (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 26/10/2026.
 - Crime / Tema: Homicídio qualificado · Dosimetria
 - Resumo: “Dolo intenso” e “desprezo pela vítima” são fundamentos genéricos e não elevam a pena-base pela culpabilidade. Agravo do MP desprovido.
@@ -86,7 +92,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 2. Agravo regimental não provido.
   > (AgRg no REsp n. 2.265.973/AL, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 22/10/2026, DJEN de 26/10/2026.)
 
-## 778. AgRg no AREsp nº 3317291 / RN (STJ)
+## 779. AgRg no AREsp nº 3317291 / RN (STJ)
 - Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 26/10/2026.
 - Crime / Tema: Execução penal
 - Resumo: Exame criminológico favorável ampara a progressão de regime; o MP não pode rediscutir essa avaliação em recurso especial. Agravo do MP desprovido.
@@ -100,7 +106,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Agravo regimental improvido.
   > (AgRg no AREsp n. 3.317.291/RN, relator Ministro Og Fernandes, Sexta Turma, julgado em 20/10/2026, DJEN de 26/10/2026.)
 
-## 779. AgRg no AREsp nº 3279467 / PE (STJ)
+## 780. AgRg no AREsp nº 3279467 / PE (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 26/10/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri
 - Resumo: A absolvição pelos jurados que acolhe a negativa de autoria, com suporte probatório mínimo, deve ser preservada (soberania dos veredictos). Agravo do MP desprovido.
@@ -112,16 +118,3 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 3. Reconhece-se a inviabilidade de controle do mérito do veredito quando os jurados apenas escolhem uma das versões apresentadas em plenário, de modo que deve ser mantido o veredito absolutório.
   > 4. Agravo regimental não provido.
   > (AgRg no AREsp n. 3.279.467/PE, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 20/10/2026, DJEN de 26/10/2026.)
-
-## 780. AgRg no AREsp nº 2029364 / SP (STJ)
-- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 26/10/2026.
-- Crime / Tema: Homicídio qualificado
-- Resumo: A Lei de Anistia (Lei 6.683/1979, ADPF 153/STF) impede a persecução dos fatos que abrange, e não se tipifica retroativamente crime contra a humanidade sem lei anterior. Rejeição da denúncia mantida; agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2029364.pdf
-- Ementa oficial:
-  > AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. HOMICÍDIO QUALIFICADO. LEI DE ANISTIA. CONTROLE DE CONVENCIONALIDADE. JURISPRUDÊNCIA DA TERCEIRA SEÇÃO. RESSALVA DE POSIÇÃO PESSOAL DO RELATOR. AGRAVO REGIMENTAL NÃO PROVIDO.
-  > 1. A orientação firmada pela Terceira Seção desta Corte, ao julgar o REsp n. 1.798.903/RJ, reconhece a necessidade de harmonizar decisões da Corte Interamericana de Direitos Humanos com a ordem constitucional interna, a impossibilidade de tipificar conduta praticada no Brasil como crime contra a humanidade sem lei anterior que o defina, em consonância com a ADPF n. 153/DF.
-  > 2. No caso concreto, o Tribunal de origem manteve a rejeição da denúncia por reconhecer a incidência da Lei n. 6.683/1979, em linha com o decidido pelo Supremo Tribunal Federal na ADPF n. 153/DF, e com os precedentes desta Corte.
-  > 3. Ausentes fatos novos ou teses capazes de infirmar os fundamentos da decisão monocrática, que já registrou a ressalva de posicionamento pessoal do Relator, vencido em julgamento anterior da Terceira Seção sobre a matéria, impõe-se a manutenção do decisum agravado.
-  > 4. Agravo regimental não provido.
-  > (AgRg no AREsp n. 2.029.364/SP, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 20/10/2026, DJEN de 26/10/2026.)

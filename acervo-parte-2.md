@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 2 de 124 (decisões 11 a 20)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1117 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1118 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,7 +8,13 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 11. AgRg no HC nº 1146219 / MS (STJ)
+## 11. REsp nº 2284429 / SC (STJ)
+- Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 22/12/2026.
+- Crime / Tema: Lesão corporal grave · Tribunal do Júri · Nulidade processual
+- Resumo: Havendo tese defensiva mais ampla (absolvição) e requerimento tempestivo da defesa, o quesito da absolvição deve preceder o desclassificatório (art. 483, § 4º, do CPP); REsp provido para anular o júri e determinar novo julgamento.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2284429.pdf
+
+## 12. AgRg no HC nº 1146219 / MS (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 22/12/2026.
 - Crime / Tema: Tráfico de drogas · Fundada suspeita · Revisão criminal
 - Resumo: A infração de trânsito consistente em conduzir motocicleta com o farol apagado autoriza a parada, mas não constitui fundada suspeita para busca pessoal probatória (arts. 244 e 157, § 1º, do CPP); reconhecida a contaminação das provas derivadas, o paciente foi absolvido.
@@ -32,7 +38,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 11. Agravo regimental provido. Habeas corpus não conhecido. Ordem concedida de ofício para reconhecer a ilicitude das provas e absolver o paciente.
   > (AgRg no HC n. 1.146.219/MS, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 15/12/2026, DJEN de 22/12/2026.)
 
-## 12. AgRg no HC nº 1147703 / ES (STJ)
+## 13. AgRg no HC nº 1147703 / ES (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 22/12/2026.
 - Crime / Tema: Homicídio qualificado · Prisão e medidas cautelares
 - Resumo: Restabelecer a prisão preventiva exige fatos novos ou contemporâneos e demonstração individualizada da insuficiência das cautelares (arts. 282, § 6º, 312, § 2º, e 315, § 1º, do CPP); mantida a substituição da prisão por cautelares diante da instrução encerrada e do cumprimento regular.
@@ -53,7 +59,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 8. Agravo regimental desprovido.
   > (AgRg no HC n. 1.147.703/ES, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 15/12/2026, DJEN de 22/12/2026.)
 
-## 13. AgRg no HC nº 1140426 / BA (STJ)
+## 14. AgRg no HC nº 1140426 / BA (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 22/12/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri
 - Resumo: A cassação de absolvição do Júri por contrariedade à prova (art. 593, III, "d", do CPP) exige ausência total de suporte probatório; o tribunal togado não pode substituir os jurados na ponderação de versões apoiadas em provas judiciais, sem hierarquia tarifada entre perícia e testemunhos; restabelecida a absolvição.
@@ -74,7 +80,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 8. Agravo regimental desprovido.
   > (AgRg no HC n. 1.140.426/BA, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 15/12/2026, DJEN de 22/12/2026.)
 
-## 14. AgRg no HC nº 1102273 / RS (STJ)
+## 15. AgRg no HC nº 1102273 / RS (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 22/12/2026.
 - Crime / Tema: Execução penal
 - Resumo: A ausência de registro administrativo formal do trabalho não impede, por si só, a remição (art. 126 da LEP) quando o labor está demonstrado por outros meios de prova idôneos, como a testemunhal; restabelecida a remição reconhecida na execução.
@@ -88,13 +94,13 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Agravo regimental não provido.
   > (AgRg no HC n. 1.102.273/RS, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 15/12/2026, DJEN de 22/12/2026.)
 
-## 15. RHC nº 255753 / SP (STJ)
+## 16. RHC nº 255753 / SP (STJ)
 - Decisão monocrática. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 22/12/2026.
 - Crime / Tema: Cannabis medicinal
 - Resumo: A ordem judicial de cultivo medicinal de cannabis não fica sujeita a renovação anual por novo habeas corpus; sua eficácia depende da apresentação administrativa de laudo e receita atualizados, mantidos os demais termos.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-255753.pdf
 
-## 16. REsp nº 2279067 / SC (STJ)
+## 17. REsp nº 2279067 / SC (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 21/12/2026.
 - Crime / Tema: Tráfico de drogas · Associação para o tráfico · Fundada suspeita · Inviolabilidade de domicílio
 - Resumo: A abordagem baseada só no fato de o réu sair de residência supostamente associada ao tráfico não satisfaz a fundada suspeita do art. 244 do CPP, e o ingresso domiciliar sem mandado exige fundadas razões prévias e objetivas; ilícitas a busca e as provas derivadas (art. 157 do CPP), restabeleceu-se a sentença absolutória, com extensão aos corréus (art. 580 do CPP).
@@ -110,7 +116,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 7. Recurso especial de Vilmar Matheus Farias de Jesus provido para absolvê-lo da imputação do art. 33, caput (manter em depósito, guardar), c/c o art. 40, caput, inciso III (imediações de local de trabalho coletivo) e art. 35, caput, todos da Lei n. 11.343/2006, com extensão dos efeitos aos corréus, nos termos do art. 580 do CPP. Prejudicado o agravo em recurso especial dos corréus Bruno da Rosa de Mattos Silva, Jeferson Vieira de Aquino e Maria Eduarda de Oliveira Kretzer em razão da extensão dos efeitos desta decisão.
   > (REsp n. 2.279.067/SC, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 17/12/2026, DJEN de 21/12/2026.)
 
-## 17. REsp nº 2269708 / MG (STJ)
+## 18. REsp nº 2269708 / MG (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 21/12/2026.
 - Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Fundada suspeita
 - Resumo: A busca veicular do art. 244 do CPP exige fundada suspeita baseada em indícios objetivos contemporâneos; passagens policiais, sem conduta concreta que justifique a revista, não validam a diligência nem suas provas derivadas, e o recurso do MP foi improvido.
@@ -123,7 +129,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. Recurso especial improvido.
   > (REsp n. 2.269.708/MG, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 15/12/2026, DJEN de 21/12/2026.)
 
-## 18. AgRg no HC nº 1057519 / SP (STJ)
+## 19. AgRg no HC nº 1057519 / SP (STJ)
 - Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 21/12/2026.
 - Crime / Tema: Roubo · Confissão espontânea · Dosimetria
 - Resumo: A confissão, ainda que parcial ou qualificada, atenua a pena quando o acusado admite fato integrante do tipo; sem multirreincidência e com fato anterior à publicação do acórdão do Tema 1.194/STJ, a atenuante compensa integralmente a reincidência; mantida a pena reduzida para 5 anos e 3 meses de reclusão, em regime fechado.
@@ -142,14 +148,8 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 6. Agravo regimental não provido.
   > (AgRg no HC n. 1.057.519/SP, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 17/12/2026, DJEN de 21/12/2026.)
 
-## 19. HC nº 1152763 / SP (STJ)
+## 20. HC nº 1152763 / SP (STJ)
 - Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 21/12/2026.
 - Crime / Tema: Tráfico de drogas · Porte de drogas para consumo pessoal · Testemunho indireto
 - Resumo: Confissão extrajudicial e relato inquisitorial de suposto comprador não sustentam, por si sós, condenação por tráfico (art. 155 do CPP); com 4,53 g de crack e R$ 29,00 e sem prova judicial da mercancia, desclassifica-se para o art. 28 da Lei 11.343/2006, em HC concedido de ofício.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1152763.pdf
-
-## 20. AREsp nº 3444261 / MS (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 21/12/2026.
-- Crime / Tema: Tráfico de drogas · Ato infracional (ECA)
-- Resumo: Representações em andamento não configuram a reiteração do art. 122, II, do ECA; a internação de adolescente primário por ato análogo a tráfico, sem violência ou grave ameaça, não pode se fundar na gravidade abstrata (Súmula 492/STJ); cassada a internação, outra medida deve ser fixada.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3444261.pdf

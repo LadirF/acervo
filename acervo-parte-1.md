@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 1 de 124 (decisões 1 a 10)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1117 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1118 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,7 +8,13 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 1. AREsp nº 3421079 / MT (STJ)
+## 1. RCD no RHC nº 255416 / CE (STJ)
+- Decisão monocrática (liminar). Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 22/12/2026.
+- Crime / Tema: Organização criminosa · Lavagem de dinheiro · RIF · Prisão e medidas cautelares
+- Resumo: Sem o expediente de requisição do RIF ao Coaf, pedido reiteradamente e não apresentado pela polícia, não é possível controlar se havia investigação formal e motivo concreto, e o Estado não pode transferir ao investigado essa falta. Em reconsideração, liminar deferida para substituir a preventiva por monitoramento eletrônico.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-255416.pdf
+
+## 2. AREsp nº 3421079 / MT (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 22/12/2026.
 - Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Inviolabilidade de domicílio · Busca e apreensão
 - Resumo: Mandado de recaptura autoriza ingresso para capturar o procurado, mas não busca exploratória em móveis fechados (arts. 240, § 1º, e 157 do CPP); denúncia anônima sem diligência prévia não supre fundadas razões, impondo absolvição quando não resta prova lícita.
@@ -30,7 +36,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 9. Agravo conhecido para dar provimento ao recurso especial e declarar a ilicitude da busca domiciliar e das provas dela derivadas, absolvendo o recorrente.
   > (AREsp n. 3.421.079/MT, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 15/12/2026, DJEN de 22/12/2026.)
 
-## 2. AREsp nº 3436429 / SP (STJ)
+## 3. AREsp nº 3436429 / SP (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 22/12/2026.
 - Crime / Tema: Homicídio no trânsito · Crimes de trânsito · Tribunal do Júri · Pronúncia · Prescrição
 - Resumo: Excesso de velocidade isolado não demonstra dolo eventual (art. 419 do CPP); desclassificada a imputação para os crimes dos arts. 302 e 303 do CTB, reconheceu-se a prescrição da pretensão punitiva.
@@ -52,7 +58,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 9. Agravo conhecido para dar provimento ao recurso especial e desclassificar as condutas. Punibilidade extinta de ofício pela prescrição da pretensão punitiva.
   > (AREsp n. 3.436.429/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 15/12/2026, DJEN de 22/12/2026.)
 
-## 3. AgRg no AREsp nº 3271540 / PB (STJ)
+## 4. AgRg no AREsp nº 3271540 / PB (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 22/12/2026.
 - Crime / Tema: Tráfico de drogas · Associação para o tráfico
 - Resumo: A materialidade do tráfico (art. 33 da Lei 11.343/2006) exige apreensão e perícia da droga (art. 158 do CPP), que interceptações e depoimentos não suprem; sem entorpecente ligado aos fatos julgados, cabe a absolvição desse crime (art. 386, II), mantida a condenação por associação para o tráfico (art. 35), que dispensa apreensão.
@@ -76,7 +82,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 11. Agravos regimentais parcialmente providos para conhecer em parte dos recursos especiais e, nessa extensão, dar-lhes parcial provimento, absolvendo FERNANDO e MARGARETH do crime de tráfico de drogas e readequando suas penas, estendida de ofício a absolvição ao corréu RENATO.
   > (AgRg no AREsp n. 3.271.540/PB, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 15/12/2026, DJEN de 22/12/2026.)
 
-## 4. AgRg no REsp nº 2279895 / SP (STJ)
+## 5. AgRg no REsp nº 2279895 / SP (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 22/12/2026.
 - Crime / Tema: Organização criminosa · Execução penal
 - Resumo: O percentual de 50% do art. 112, VI, "b", da LEP exige condenação por exercer o comando da organização criminosa, requisito que nem a condenação concomitante por associação para o tráfico supre; sem liderança reconhecida, aplica-se ao primário o percentual de 40% do inciso V (fatos anteriores à Lei 15.358/2026).
@@ -99,7 +105,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 10. Agravo regimental provido. Recurso especial provido para determinar a retificação do cálculo de pena, aplicando-se o percentual de 40% previsto no art. 112, V, da Lei de Execução Penal para progressão de regime quanto ao crime de organização criminosa.
   > (AgRg no REsp n. 2.279.895/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 15/12/2026, DJEN de 22/12/2026.)
 
-## 5. AgRg no REsp nº 1969681 / PE (STJ)
+## 6. AgRg no REsp nº 1969681 / PE (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 22/12/2026.
 - Crime / Tema: Roubo · Reconhecimento de pessoa
 - Resumo: Declarações de corréus, ainda que fora do rito do art. 226 do CPP, não bastam por si sós para condenar quando prestadas em contexto investigativo já contaminado pelos reconhecimentos nulos e sem prova material autônoma; por maioria, mantida a absolvição e desprovido o agravo do MP.
@@ -113,7 +119,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Agravo regimental não provido.
   > (AgRg no REsp n. 1.969.681/PE, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 15/12/2026, DJEN de 22/12/2026.)
 
-## 6. AgRg no AREsp nº 3378312 / CE (STJ)
+## 7. AgRg no AREsp nº 3378312 / CE (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 22/12/2026.
 - Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Inviolabilidade de domicílio
 - Resumo: Sem mandado, o ingresso domiciliar só se legitima por fundadas razões de flagrante (art. 5º, XI, da CF; Tema 280/STF) ou por consentimento livre do morador, cujo ônus de prova é do Estado e que exige documentação escrita e registro audiovisual, não bastando depoimentos policiais se há controvérsia; ilícitas as provas e as derivadas, mantida a absolvição (agravo do MP desprovido).
@@ -134,7 +140,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 8. Resultado do Julgamento: Agravo regimental improvido.
   > (AgRg no AREsp n. 3.378.312/CE, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 15/12/2026, DJEN de 22/12/2026.)
 
-## 7. AgRg no AREsp nº 3209366 / MG (STJ)
+## 8. AgRg no AREsp nº 3209366 / MG (STJ)
 - Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 22/12/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
 - Resumo: A pronúncia exige indícios suficientes de autoria produzidos sob contraditório, nos termos dos arts. 155, 413 e 414 do CPP; testemunho indireto e invocação do in dubio pro societate não suprem a falta de suporte judicializado, mantida a despronúncia.
@@ -163,7 +169,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. O standard probatório da pronúncia demanda elevada probabilidade de autoria, sob pena de impronúncia (art. 414 do CPP).
   > (AgRg no AREsp n. 3.209.366/MG, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 15/12/2026, DJEN de 22/12/2026.)
 
-## 8. AgRg no REsp nº 2274114 / MG (STJ)
+## 9. AgRg no REsp nº 2274114 / MG (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 22/12/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
 - Resumo: Inquéritos, ações penais em curso e condenações por fatos posteriores não afastam o tráfico privilegiado (Tema 1.139/STJ); a quantidade da droga, que não afasta a minorante por si só, não pode ser valorada de novo na terceira fase se já exasperou a pena-base (bis in idem); mantida a fração de 2/3.
@@ -182,7 +188,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 6. Resultado do Julgamento: Agravo regimental não provido, mantida a decisão monocrática que reconheceu a incidência da minorante do art. 33, § 4º, da Lei n. 11.343/2006, na fração de 2/3, com redimensionamento da pena e do regime inicial.
   > (AgRg no REsp n. 2.274.114/MG, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 17/12/2026, DJEN de 22/12/2026.)
 
-## 9. AgRg no AREsp nº 3305108 / GO (STJ)
+## 10. AgRg no AREsp nº 3305108 / GO (STJ)
 - Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 22/12/2026.
 - Crime / Tema: Crimes contra a ordem tributária · Direito ao silêncio
 - Resumo: A condição de sócio-administrador não prova, por si, a participação consciente e voluntária no crime tributário; o art. 156 do CPP não transfere à defesa o ônus de provar o alheamento da gestão, e o silêncio não pode ser valorado contra a acusada; restabelecida a absolvição.
@@ -209,9 +215,3 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > IV. Dispositivo e tese
   > 15. Resultado do Julgamento: Agravo regimental desprovido Teses de julgamento:
   > (AgRg no AREsp n. 3.305.108/GO, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 15/12/2026, DJEN de 22/12/2026.)
-
-## 10. REsp nº 2284429 / SC (STJ)
-- Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 22/12/2026.
-- Crime / Tema: Lesão corporal grave · Tribunal do Júri · Nulidade processual
-- Resumo: Havendo tese defensiva mais ampla (absolvição) e requerimento tempestivo da defesa, o quesito da absolvição deve preceder o desclassificatório (art. 483, § 4º, do CPP); REsp provido para anular o júri e determinar novo julgamento.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2284429.pdf

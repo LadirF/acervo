@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 3 de 124 (decisões 21 a 30)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1117 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1118 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,7 +8,13 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 21. AgRg no HC nº 1105119 / CE (STJ)
+## 21. AREsp nº 3444261 / MS (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 21/12/2026.
+- Crime / Tema: Tráfico de drogas · Ato infracional (ECA)
+- Resumo: Representações em andamento não configuram a reiteração do art. 122, II, do ECA; a internação de adolescente primário por ato análogo a tráfico, sem violência ou grave ameaça, não pode se fundar na gravidade abstrata (Súmula 492/STJ); cassada a internação, outra medida deve ser fixada.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3444261.pdf
+
+## 22. AgRg no HC nº 1105119 / CE (STJ)
 - Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 18/12/2026.
 - Crime / Tema: Homicídio qualificado · Produção antecipada de provas · Nulidade processual
 - Resumo: A produção antecipada de prova durante a suspensão do art. 366 do CPP exige urgência concreta e fundamentação na decisão originária; o mero decurso do tempo, a presença de defensor nomeado e a possibilidade de repetição não convalidam a medida nem os depoimentos dela decorrentes; mantida a nulidade, com nova oitiva facultada sob contraditório.
@@ -36,25 +42,25 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. Depoimentos colhidos durante a suspensão processual por decisão inválida não podem ser utilizados, devendo a instrução prosseguir regularmente, com preservação de atos autônomos e possibilidade de nova oitiva sob contraditório.
   > (AgRg no HC n. 1.105.119/CE, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 10/12/2026, DJEN de 18/12/2026.)
 
-## 22. HC nº 1137847 / PI (STJ)
+## 23. HC nº 1137847 / PI (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/12/2026.
 - Crime / Tema: Roubo · Nulidade processual
 - Resumo: A inobservância do pedido expresso de intimação exclusiva do advogado constituído, com prejuízo concreto (julgamento da apelação do MP que reverteu a absolvição e trânsito em julgado sem recurso), anula os atos desde a inclusão em pauta; HC não conhecido, ordem de ofício, novo julgamento, vedada a reformatio in pejus indireta.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1137847.pdf
 
-## 23. HC nº 1145607 / SP (STJ)
+## 24. HC nº 1145607 / SP (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/12/2026.
 - Crime / Tema: Roubo · Dosimetria
 - Resumo: Arma de pressão de balins plásticos usada só como simulacro, sem projéteis apreendidos e sem emprego lesivo concreto, não é arma branca para a majorante do art. 157, § 2º, VII, do CP (analogia in malam partem); afastado o aumento, as penas são reduzidas e o semiaberto é fixado ao paciente primário.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145607.pdf
 
-## 24. HC nº 1125318 / SC (STJ)
+## 25. HC nº 1125318 / SC (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/12/2026.
 - Crime / Tema: Abuso de autoridade e tortura · Roubo · Dosimetria
 - Resumo: O sequestro que é meio de execução da tortura, sem autonomia finalística ou temporal excedente, é absorvido pela tortura majorada (art. 1º, § 4º, III, da Lei 9.455/1997), afastada a condenação autônoma do art. 148, § 2º, do CP; HC não conhecido, ordem de ofício, pena reduzida em 1 ano e 2 meses.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1125318.pdf
 
-## 25. AgR na Rcl nº 100.833 / RN (STF)
+## 26. AgR na Rcl nº 100.833 / RN (STF)
 - Decisão colegiada. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 18/12/2026.
 - Crime / Tema: Execução penal
 - Resumo: A progressão antecipada ao semiaberto por superlotação carcerária (ADPF 347), com requisito subjetivo cumprido e o objetivo já alcançado, não tem estrita aderência à SV 56 nem ao Tema 423/STF, nem teratologia que justifique reclamação: o juízo da execução pode adotar as medidas do RE 641.320. Agravo do MP desprovido, por unanimidade.
@@ -77,7 +83,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 10. Agravo regimental a que se nega provimento.
   > (STF, AgR na Rcl n. 100.833/RN, relator Ministro Cristiano Zanin, Primeira Turma, julgado em 15/12/2026, DJe de 18/12/2026.)
 
-## 26. AgR no RHC nº 278.225 / RJ (STF)
+## 27. AgR no RHC nº 278.225 / RJ (STF)
 - Decisão colegiada. Relator: Min. Dias Toffoli. Segunda Turma. Publicado em 18/12/2026.
 - Crime / Tema: Organização criminosa · Extorsão · Crimes contra a Administração Pública · Dosimetria
 - Resumo: Com identidade de situação jurídica (art. 580 do CPP), estende-se ao réu a fração de aumento de 1/3 fixada ao corréu em apelação desmembrada na organização criminosa armada e com funcionário público (art. 2º, §§ 2º e 4º, II, da Lei 12.850/2013), fixando a pena desse crime em 4 anos. Agravo parcialmente provido, por maioria, só nesse ponto; rejeitadas as demais teses.
@@ -91,26 +97,20 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Provimento parcialdo agravo regimental, apenas para se conceder ordem, de ofíciopara se ajustar a dosimetria do crime previsto no art. 2º, §§ 2º e 4º, inciso II, da Lei nº 12.850/13.
   > (STF, AgR no RHC n. 278.225/RJ, relator Ministro Dias Toffoli, Segunda Turma, julgado em 15/12/2026, DJe de 18/12/2026.)
 
-## 27. RE nº 1.637.581 / SP (STF)
+## 28. RE nº 1.637.581 / SP (STF)
 - Decisão monocrática. Relator: Min. Luiz Fux. Segunda Turma. Publicado em 18/12/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Ato infracional (ECA)
 - Resumo: RE do MP desprovido (Súmula 279/STF e ofensa reflexa), mantido o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006) aplicado pelo STJ, que não viu liame fático e temporal entre atos infracionais extintos cerca de cinco anos antes e o tráfico, nem dedicação criminosa só pela quantidade da droga: minorante de 1/6 (cerca de 2 kg de cocaína), regime semiaberto.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1637581.pdf
 
-## 28. ARE nº 1.638.173 / MG (STF)
+## 29. ARE nº 1.638.173 / MG (STF)
 - Decisão monocrática. Relator: Min. Edson Fachin (Presidente). Publicado em 18/12/2026.
 - Crime / Tema: Tráfico de drogas
 - Resumo: Sem apreensão de droga nem exame toxicológico, e sem prova de vínculo com a droga encontrada na casa de corréu, não se manteve a condenação por tráfico (art. 33 da Lei 11.343/2006) de sete dos nove réus, conforme o TJMG: ARE do MP com seguimento negado pela Presidência do STF (Súmula 279/STF e Tema 660), mantidas as absolvições.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1638173.pdf
 
-## 29. HC nº 281.196 / SC (STF)
+## 30. HC nº 281.196 / SC (STF)
 - Decisão monocrática. Relator: Min. Alexandre de Moraes. Primeira Turma. Publicado em 18/12/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
 - Resumo: Em tráfico de 4,51 g de cocaína, quantidade não excessiva, os elementos apontados pelo TJSC não bastam para afastar o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006), voltado à traficância eventual ou de menor gravidade. Ordem concedida: redutor de 2/3, pena de 1 ano e 8 meses, regime aberto e restritivas de direitos.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-281196.pdf
-
-## 30. HC nº 281.129 / SP (STF)
-- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 18/12/2026.
-- Crime / Tema: Roubo · Execução penal
-- Resumo: Para a comutação, a hediondez se afere pela lei da data do fato: o roubo com arma de fogo de 2015 e 2016, que só a Lei 13.964/2019 tornou hediondo, não pode ser excluído do Decreto 12.790/2025 (art. 5º, XL, da CF). Ordem concedida para restabelecer a comutação deferida pelo juízo da execução.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-281129.pdf

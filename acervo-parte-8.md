@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 8 de 124 (decisões 71 a 80)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1117 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1118 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,25 +8,31 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 71. HC nº 280.958 / CE (STF)
+## 71. ARE nº 1.636.518 / GO (STF)
+- Decisão monocrática. Relator: Min. Flávio Dino. Primeira Turma. Publicado em 15/12/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia
+- Resumo: A orientação de que a pronúncia não pode se apoiar só em elementos do inquérito, sem respaldo em prova judicial (art. 155 do CPP), alinha-se à jurisprudência do STF (Tema 154); rever a impronúncia exigiria reexame de provas (Súmula 279/STF). Recurso do MP com seguimento negado, impronúncia mantida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1636518.pdf
+
+## 72. HC nº 280.958 / CE (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 15/12/2026.
 - Crime / Tema: Tráfico de drogas · Porte de drogas para consumo pessoal
 - Resumo: A apreensão de 58 g de maconha em 6 porções, em local conhecido por tráfico e sem prova de venda, não conduz necessariamente à conclusão de mercancia. Conduta desclassificada para o art. 28 da Lei 11.343/2006 (Tema 506/STF).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-280958.pdf
 
-## 72. RHC nº 280.781 / SP (STF)
+## 73. RHC nº 280.781 / SP (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 15/12/2026.
 - Crime / Tema: Tráfico de drogas · Receptação · Tráfico privilegiado · Cabimento do HC
 - Resumo: A quantidade e a natureza da droga, por si sós, não provam dedicação ao crime nem afastam o redutor do art. 33, § 4º, da Lei 11.343/2006; e o recurso especial pendente não impede o habeas corpus contra o mesmo acórdão. Recurso provido para aplicar o redutor; fração e regime ficam para o juízo de origem.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-280781.pdf
 
-## 73. HC nº 280.881 / SC (STF)
+## 74. HC nº 280.881 / SC (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 15/12/2026.
 - Crime / Tema: Furto · Dosimetria · Cabimento do HC
 - Resumo: Reincidência e maus antecedentes não justificam o regime fechado quando a pena não passa de 4 anos e o crime não teve violência ou grave ameaça (art. 33 do CP). Ordem de ofício para fixar o semiaberto em furto qualificado.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-280881.pdf
 
-## 74. AgRg no HC nº 1114739 / MG (STJ)
+## 75. AgRg no HC nº 1114739 / MG (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/12/2026.
 - Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio · Justa causa
 - Resumo: Havendo controvérsia sobre o consentimento do morador, cabe ao Estado provar sua voluntariedade; denúncia anônima sem elementos objetivos prévios não autoriza o ingresso, e a apreensão posterior não o convalida (Tema 280/STF). Provas ilícitas e ação penal trancada.
@@ -42,7 +48,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 7. Agravo regimental improvido.
   > (AgRg no HC n. 1.114.739/MG, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 10/12/2026, DJEN de 15/12/2026.)
 
-## 75. HC nº 1112047 / RS (STJ)
+## 76. HC nº 1112047 / RS (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/12/2026.
 - Crime / Tema: Tráfico de drogas · Fundada suspeita
 - Resumo: A fundada suspeita do art. 244 do CPP exige elementos concretos anteriores à busca. No caso, o acórdão que reformou a absolvição não superou o que a sentença extraiu das imagens da abordagem, e o local de traficância não supriu a suspeita. Busca pessoal ilícita; absolvição restabelecida.
@@ -56,7 +62,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Ordem concedida.
   > (HC n. 1.112.047/RS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 10/12/2026, DJEN de 15/12/2026.)
 
-## 76. REsp nº 2282706 / PR (STJ)
+## 77. REsp nº 2282706 / PR (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/12/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
 - Resumo: Usar a quantidade da droga para elevar a pena-base e de novo para fixar o tráfico privilegiado no mínimo é bis in idem (art. 33, § 4º, da Lei 11.343/2006; Temas 1.154 e 1.241/STJ). Recurso provido para nova dosimetria.
@@ -69,7 +75,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. Recurso especial provido para determinar o retorno dos autos ao Tribunal de origem, a fim de que proceda à nova dosimetria da pena, utilizando a quantidade da droga apreendida em apenas uma das fases da individualização da reprimenda.
   > (REsp n. 2.282.706/PR, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 10/12/2026, DJEN de 15/12/2026.)
 
-## 77. REsp nº 2268372 / SP (STJ)
+## 78. REsp nº 2268372 / SP (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/12/2026.
 - Crime / Tema: Execução penal · Prisão e medidas cautelares
 - Resumo: O recolhimento domiciliar noturno e nos dias de folga imposto como cautelar conta para a detração (art. 42 do CP; Tema 1.155/STJ), sem exigir equivalência com o regime da condenação. Recurso provido.
@@ -83,7 +89,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Recurso especial provido nos termos do dispositivo.
   > (REsp n. 2.268.372/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 10/12/2026, DJEN de 15/12/2026.)
 
-## 78. AgRg no REsp nº 2286749 / MG (STJ)
+## 79. AgRg no REsp nº 2286749 / MG (STJ)
 - Decisão colegiada. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 15/12/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri · Confissão espontânea · Dosimetria
 - Resumo: A confissão qualificada (com alegação de excludente) atrai a atenuante do art. 65, III, d, do CP, em menor proporção e sem preponderância (Tema 1.194/STJ); agravo regimental não serve para controle de constitucionalidade de tese repetitiva. Agravo do MP desprovido.
@@ -107,22 +113,8 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 11. Resultado do Julgamento: Agravo regimental desprovido.
   > (AgRg no REsp n. 2.286.749/MG, relator Ministro Messod Azulay Neto, Quinta Turma, julgado em 10/12/2026, DJEN de 15/12/2026.)
 
-## 79. AREsp nº 3268443 / PR (STJ)
+## 80. AREsp nº 3268443 / PR (STJ)
 - Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 15/12/2026.
 - Crime / Tema: Estupro de vulnerável
 - Resumo: A condenação da mãe por estupro de vulnerável por omissão (arts. 217-A e 13, § 2º, a, do CP) exige prova da omissão dolosa e da possibilidade concreta de evitar o resultado; a posição de garante e a ciência do relacionamento não bastam. Ré absolvida por HC de ofício (art. 386, VII, do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3268443.pdf
-
-## 80. REsp nº 2219640 / SC (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/12/2026.
-- Crime / Tema: Crimes ambientais
-- Resumo: A reparação mínima do art. 387, IV, do CPP exige pedido expresso com indicação do valor na denúncia, salvo na violência doméstica contra a mulher (REsp 1.986.672/SC, Terceira Seção). Excluída a reparação por dano ambiental; condenação mantida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2219640.pdf
-- Ementa oficial:
-  > RECURSO ESPECIAL. CRIME AMBIENTAL. ART. 387, IV, DO CPP. FIXAÇÃO DE VALOR MÍNIMO PARA REPARAÇÃO DOS DANOS AMBIENTAIS. PEDIDO EXPRESSO NA DENÚNCIA SEM INDICAÇÃO DO MONTANTE PRETENDIDO. IMPOSSIBILIDADE. ENTENDIMENTO DA TERCEIRA SEÇÃO NO RESP N. 1.986.672/SC. NECESSIDADE DE PRÉVIA INDICAÇÃO DO QUANTUM INDENIZATÓRIO PARA ASSEGURAR O CONTRADITÓRIO E A AMPLA DEFESA. VALOR ARBITRADO COM BASE EM LAUDO PERICIAL PRODUZIDO NO CURSO DA AÇÃO PENAL. IRREGULARIDADE. EXCLUSÃO DA REPARAÇÃO MÍNIMA QUE SE IMPÕE.
-  > 1. A fixação do valor mínimo para reparação dos danos prevista no art. 387, IV, do CPP exige, ressalvada a hipótese de violência doméstica e familiar contra a mulher, pedido expresso e indicação do montante pretendido na denúncia.
-  > 2. Não supre tal exigência a formulação de pedido genérico com remissão à futura produção de prova pericial para quantificação do dano.
-  > 3. Hipótese em que o próprio acórdão recorrido reconheceu a inexistência de valor determinado na denúncia, tendo a indenização sido arbitrada posteriormente com fundamento em laudo técnico.
-  > 4. Aplicação da orientação firmada pela Terceira Seção no REsp n. 1.986.672/SC.
-  > 5. Recurso especial provido para excluir da condenação a fixação do valor mínimo de reparação dos danos ambientais, mantidos os demais termos do acórdão recorrido.
-  > (REsp n. 2.219.640/SC, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 10/12/2026, DJEN de 15/12/2026.)

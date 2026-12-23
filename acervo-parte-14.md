@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 14 de 124 (decisões 131 a 140)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1117 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1118 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,13 +8,19 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 131. AgRg no AREsp nº 2973333 / RS (STJ)
+## 131. AREsp nº 3403074 / PA (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 10/12/2026.
+- Crime / Tema: Reconhecimento de pessoa
+- Resumo: Reconhecimento fotográfico a partir de imagem de câmera, sem as formalidades do art. 226 do CPP, não sustenta condenação, e a confirmação em juízo não sana o vício. Era a única prova de autoria; réu absolvido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3403074.pdf
+
+## 132. AgRg no AREsp nº 2973333 / RS (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 10/12/2026.
 - Crime / Tema: Roubo · Reconhecimento de pessoa
 - Resumo: Reconhecimento feito na delegacia sem observar o art. 226 do CPP (réus exibidos sozinhos, após o policial dizer que já haviam sido reconhecidos por outras vítimas) é nulo e não serve nem como reforço (Tema 1.258/STJ). Sem outra prova válida, um réu é absolvido de roubo majorado; quanto ao outro, apanhado com a moto, a apelação do MP será julgada de novo sem os reconhecimentos.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2973333.pdf
 
-## 132. AgRg no AREsp nº 3174411 / CE (STJ)
+## 133. AgRg no AREsp nº 3174411 / CE (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 10/12/2026.
 - Crime / Tema: Tráfico de drogas · Ato infracional (ECA)
 - Resumo: Um único procedimento anterior em andamento, sem pronunciamento judicial, não configura reiteração para internação (art. 122, II, do ECA); indisciplina na internação provisória e falta de arrependimento não estão no rol do art. 122, e o ato análogo ao tráfico (10 g de maconha) não a impõe por si (Súmula 492/STJ). Mantida a liberdade assistida.
@@ -37,19 +43,19 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 10. Agravo regimental desprovido.
   > (AgRg no AREsp n. 3.174.411/CE, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 1/12/2026, DJEN de 10/12/2026.)
 
-## 133. REsp nº 2302303 / SP (STJ)
+## 134. REsp nº 2302303 / SP (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 10/12/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · ANPP
 - Resumo: Presumir a dedicação a atividades criminosas só porque a ré tentou entrar com droga em presídio (quantidade não exorbitante), fato já usado como majorante (art. 40, III, da Lei 11.343/2006), não afasta o tráfico privilegiado. Redutor de 2/3 aplicado e autos remetidos para análise de ANPP.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2302303.pdf
 
-## 134. REsp nº 2306512 / MG (STJ)
+## 135. REsp nº 2306512 / MG (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 10/12/2026.
 - Crime / Tema: Tráfico de drogas · ANPP
 - Resumo: A confissão para o ANPP pode ser formalizada na assinatura do acordo (Tema 1.303/STJ), e o tribunal não pode negar a proposta por falta de confissão; presentes, em tese, os requisitos do art. 28-A do CPP, os autos vão ao MP para avaliar o ANPP, mesmo após a condenação.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2306512.pdf
 
-## 135. EDcl no RE no AREsp nº 3139541 / DF (STJ)
+## 136. EDcl no RE no AREsp nº 3139541 / DF (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 10/12/2026.
 - Crime / Tema: Crimes contra a Administração Pública · ANPP
 - Resumo: Em processo sem trânsito em julgado, a falta de manifestação individualizada do MP sobre o ANPP é ilegalidade corrigível de ofício (art. 647-A do CPP), mesmo quando o tema chega como inovação em embargos. HC de ofício para o MPF se manifestar sobre o acordo.
@@ -69,7 +75,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 7. Embargos de declaração rejeitados. Ordem de habeas corpus concedida de ofício.
   > (EDcl no RE no AREsp n. 3.139.541/DF, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 1/12/2026, DJEN de 10/12/2026.)
 
-## 136. AgRg no AREsp nº 3278390 / SP (STJ)
+## 137. AgRg no AREsp nº 3278390 / SP (STJ)
 - Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 10/12/2026.
 - Crime / Tema: Execução penal
 - Resumo: A aprovação no ENEM PPL dá direito à remição por estudo (art. 126 da LEP; Resolução CNJ 391/2021), mesmo para quem já tinha concluído o ensino médio. Mantidos 100 dias remidos.
@@ -97,7 +103,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 3. A escolaridade prévia do apenado não constitui restrição não prevista em lei ao reconhecimento da remição por estudo.
   > (AgRg no AREsp n. 3.278.390/SP, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 1/12/2026, DJEN de 10/12/2026.)
 
-## 137. AgRg no REsp nº 2272840 / RN (STJ)
+## 138. AgRg no REsp nº 2272840 / RN (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 10/12/2026.
 - Crime / Tema: Execução penal
 - Resumo: A remição por aprovação no ENCCEJA (nível fundamental) cabe mesmo após remição anterior pela conclusão do ensino médio no ENCCEJA: são fatos geradores distintos, sem bis in idem, pela razão de decidir do Tema 1.357/STJ. Agravo do MP desprovido; mantidos 177 dias remidos.
@@ -119,7 +125,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 9. Resultado do Julgamento: Negado provimento ao agravo regimental.
   > (AgRg no REsp n. 2.272.840/RN, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 1/12/2026, DJEN de 10/12/2026.)
 
-## 138. AREsp nº 3356659 / DF (STJ)
+## 139. AREsp nº 3356659 / DF (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 10/12/2026.
 - Crime / Tema: Crimes ambientais · Outros crimes · Busca e apreensão
 - Resumo: A apreensão só se mantém enquanto houver interesse no processo (art. 118 do CPP); comprovada a propriedade (art. 120) e sem vínculo concreto entre o bem e o ilícito apurado, nesta fase, o bem deve ser restituído, sem prejuízo de reavaliação futura. Retroescavadeira apreendida em inquérito ambiental devolvida.
@@ -144,14 +150,8 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 1. A restituição de coisa apreendida deve ser deferida quando comprovada a propriedade e ausente demonstração concreta de interesse processual na sua manutenção, nos termos do art. 120 do CPP.
   > (AREsp n. 3.356.659/DF, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 1/12/2026, DJEN de 10/12/2026.)
 
-## 139. RE nº 1.635.749 / RS (STF)
+## 140. RE nº 1.635.749 / RS (STF)
 - Decisão monocrática. Relatora: Min.ª Cármen Lúcia. Primeira Turma. Publicado em 10/12/2026.
 - Crime / Tema: Crimes militares · ANPP
 - Resumo: Segundo precedentes do STF, ainda sem decisão definitiva da Corte, o ANPP (art. 28-A do CPP) é aplicável ao processo penal militar, e a Súmula 18 do STM não o veda em abstrato. Acórdão do STM cassado; o juízo militar deve reapreciar a homologação do acordo quanto aos requisitos legais.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1635749.pdf
-
-## 140. ARE nº 1.632.959 / SC (STF)
-- Decisão monocrática. Relator: Min. Alexandre de Moraes. Primeira Turma. Publicado em 10/12/2026.
-- Crime / Tema: Execução penal
-- Resumo: Segundo o STJ, o descumprimento do monitoramento eletrônico na prisão domiciliar (falta grave) gera só as consequências do art. 146-C, parágrafo único, da LEP, sem base legal para interromper a pena um dia por violação. O STF negou seguimento ao ARE do MP (sem repercussão geral demonstrada, ofensa reflexa, Súmula 279), sem julgar o mérito.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1632959.pdf

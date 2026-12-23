@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 84 de 124 (decisões 831 a 840)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1117 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1118 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,7 +8,28 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 831. AgRg no REsp nº 2052674 / MG (STJ)
+## 831. AgRg no RHC nº 238817 / MG (STJ)
+- Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 16/10/2026.
+- Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Inviolabilidade de domicílio · Prisão e medidas cautelares
+- Resumo: Notícia de disparos, fama de envolvimento em brigas, nervosismo e fuga na área externa não são fundadas razões para entrar na casa (Tema 280/STF). Consentimento e confissão informal apoiados só no relato policial não provam a legalidade da entrada: o ônus é do Estado. Provas ilícitas e preventiva revogada; agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-238817.pdf
+- Ementa oficial:
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL NO RECURSO ORDINÁRIO EM HABEAS CORPUS. POSSE IRREGULAR DE ARMA DE FOGO. INGRESSO DOMICILIAR SEM MANDADO. TEMA 280 DA REPERCUSSÃO GERAL. INFORMAÇÃO SOBRE DISPAROS EM PROPRIEDADE RURAL. REFERÊNCIA GENÉRICA A ENVOLVIMENTO EM BRIGAS E PORTE DE ARMAS. NERVOSISMO E TENTATIVA DE FUGA EM ÁREA EXTERNA. AUSÊNCIA DE ELEMENTOS OBJETIVOS INDICATIVOS DE FLAGRANTE NO INTERIOR DO IMÓVEL. CONFISSÃO INFORMAL E CONSENTIMENTO SUSTENTADOS EXCLUSIVAMENTE NO RELATO POLICIAL. AUSÊNCIA DE COMPROVAÇÃO INDEPENDENTE. ÔNUS PROBATÓRIO DO ESTADO. PRISÃO PREVENTIVA. FUNDAMENTO AUTÔNOMO RELATIVO AO ART. 313 DO CPP. AGRAVO REGIMENTAL DESPROVIDO.
+  > I. CASO EM EXAME
+  > 1. Agravo regimental interposto pelo Ministério Público do Estado de Minas Gerais contra decisão monocrática que deu provimento ao recurso ordinário em habeas corpus para reconhecer a ilicitude do ingresso policial no domicílio do agravado e das provas obtidas a partir da diligência, ressalvada a demonstração de fonte independente, e para revogar a prisão preventiva.
+  > 2. O agravante sustenta que a informação recebida acerca de disparos de arma de fogo, associada à referência de que os envolvidos seriam conhecidos por envolvimento em brigas e por portar armas de fogo, ao nervosismo e à tentativa de fuga do agravado, à alegada confissão informal e à natureza permanente do delito, configuraria fundadas razões para o ingresso no imóvel. Afirma, ainda, ser desnecessária forma específica para a comprovação do consentimento e invoca o RE n. 1.447.045 AgR. Requer o restabelecimento da prisão preventiva.
+  > II. QUESTÃO EM DISCUSSÃO
+  > 3. A controvérsia consiste em definir se as circunstâncias anteriores ao ingresso policial configuravam fundadas razões, nos termos do Tema 280 da repercussão geral, para indicar situação de flagrante delito no interior da residência e, inexistindo tais razões autônomas, se o consentimento e a alegada confissão informal foram comprovados de modo idôneo. Discute-se, ainda, a possibilidade de restabelecimento da prisão preventiva.
+  > III. RAZÕES DE DECIDIR
+  > 4. A notícia de disparos em propriedade rural e a referência genérica de que os envolvidos seriam conhecidos por envolvimento em brigas e por portar armas de fogo, somadas ao nervosismo, à tentativa de fuga e ao arremesso de objetos em área externa, não demonstram, objetivamente, a existência de situação de flagrante delito no interior da residência. A natureza permanente do crime imputado não dispensa a existência de fundadas razões anteriores ao ingresso.
+  > 5. A alegada autorização para entrada e a suposta confissão informal de que havia arma sob o colchão decorrem exclusivamente do relato dos agentes policiais. Ausente elemento independente apto a confirmar a voluntariedade do consentimento, o Estado não se desincumbe do ônus de demonstrar a legalidade da entrada.
+  > 6. A moldura fática distingue os objetos apreendidos na residência do agravado daqueles localizados no imóvel anexo atribuído ao irmão. A menção a apreensões posteriores não pode retroagir para constituir justa causa inexistente no momento da entrada na residência do agravado.
+  > 7. A decisão agravada assentou, ainda, como fundamento autônomo para revogar a prisão preventiva, a inexistência das hipóteses de admissibilidade previstas no art. 313 do Código de Processo Penal. A ausência de impugnação específica desse capítulo impede o restabelecimento da custódia, sem obstar o exame das questões probatórias efetivamente impugnadas no agravo.
+  > IV. DISPOSITIVO
+  > 8. Agravo regimental desprovido.
+  > (AgRg no RHC n. 238.817/MG, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 8/10/2026, DJEN de 16/10/2026.)
+
+## 832. AgRg no REsp nº 2052674 / MG (STJ)
 - Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 16/10/2026.
 - Crime / Tema: Crimes de falso
 - Resumo: Absolvição pelo art. 313-A do CP mantida: o TJ reconheceu a falta de dolo específico e a fragilidade da prova, e rever isso exige reexame de provas (Súmula 7). Perda da função pública não prequestionada; agravo do MP desprovido.
@@ -28,49 +49,49 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 7. Agravo regimental não provido.
   > (AgRg no REsp n. 2.052.674/MG, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 8/10/2026, DJEN de 16/10/2026.)
 
-## 832. AREsp nº 3317207 / SP (STJ)
+## 833. AREsp nº 3317207 / SP (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 16/10/2026.
 - Crime / Tema: Receptação · Fundada suspeita
 - Resumo: Abordagem do motorista só pelo nervosismo, sem elemento objetivo, é ilegal (art. 244 do CPP). A descoberta posterior do veículo adulterado não convalida a busca, e as provas derivadas são ilícitas. Réu absolvido da receptação (art. 386, II, do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3317207.pdf
 
-## 833. RHC nº 237625 / PA (STJ)
+## 834. RHC nº 237625 / PA (STJ)
 - Decisão monocrática. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 16/10/2026.
 - Crime / Tema: Crimes contra a Administração Pública · Inépcia da denúncia
 - Resumo: Denúncia inepta quanto aos crimes da Lei 8.176/1991 (ouro e combustível), por não descrever a conduta. E ordem de desocupação não é 'suspensão de direito': enquadrá-la no art. 359 do CP seria interpretação extensiva contra o réu. Ação penal trancada nesses pontos; segue quanto aos demais crimes.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-237625.pdf
 
-## 834. PExt no AREsp nº 2714514 / SP (STJ)
+## 835. PExt no AREsp nº 2714514 / SP (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 16/10/2026.
 - Crime / Tema: Quebra de sigilo
 - Resumo: A nulidade das interceptações reconhecida para corréus se estende a quem está na mesma situação (art. 580 do CPP), mesmo em processo desmembrado e com recurso extraordinário pendente contra o acórdão-paradigma. Provas desentranhadas; o juízo de origem verifica as fontes independentes (Operação Materello).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2714514.pdf
 
-## 835. HC nº 1133453 / SP (STJ)
+## 836. HC nº 1133453 / SP (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 16/10/2026.
 - Crime / Tema: Contrabando e descaminho · Prisão e medidas cautelares
 - Resumo: Tornozeleira e recolhimento domiciliar noturno mantidos por longo período, sem motivação concreta, são desproporcionais. Revogados, mantidas as demais cautelares de ônus reduzido (caso de contrabando).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1133453.pdf
 
-## 836. HC nº 1136779 / BA (STJ)
+## 837. HC nº 1136779 / BA (STJ)
 - Decisão monocrática (liminar). Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 16/10/2026.
 - Crime / Tema: Violência doméstica · Prisão e medidas cautelares · Cabimento do HC
 - Resumo: Quem recebe liberdade provisória com fiança e continua preso por não poder pagar, assistido pela Defensoria, não pode ficar preso por pobreza (art. 350 do CPP; HC coletivo 568.693/ES). Fiança dispensada, mantidas as protetivas e cautelares; Súmula 691 superada.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1136779.pdf
 
-## 837. HC nº 1128385 / PR (STJ)
+## 838. HC nº 1128385 / PR (STJ)
 - Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 16/10/2026.
 - Crime / Tema: Furto · Execução penal
 - Resumo: No indulto do Decreto 12.338/2024 (art. 9º, XV), a assistência pela Defensoria presume a incapacidade econômica (art. 12, § 2º) e dispensa a reparação do dano, sem exigir arrependimento posterior. Indulto restabelecido nas condenações por furto.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1128385.pdf
 
-## 838. HC nº 1114885 / BA (STJ)
+## 839. HC nº 1114885 / BA (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 16/10/2026.
 - Crime / Tema: Roubo · Reconhecimento de pessoa
 - Resumo: Reconhecimento feito sem as cautelas do art. 226 do CPP, só confirmado em juízo, sem flagrante, apreensão de bens ou outra prova independente, não sustenta a condenação (Tema 1.258/STJ). Réu absolvido de roubo e importunação sexual (art. 386, VII, do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1114885.pdf
 
-## 839. ApCrim nº 0204142-84.2025.8.06.0312 (TJCE)
+## 840. ApCrim nº 0204142-84.2025.8.06.0312 (TJCE)
 - Decisão colegiada. Relatora: Des.ª Lira Ramos de Oliveira. 1ª Câmara Criminal. Publicado em 16/10/2026.
 - Crime / Tema: Tráfico de drogas · Armas de fogo (Estatuto do Desarmamento) · Fundada suspeita · Inviolabilidade de domicílio
 - Resumo: Busca pessoal só porque o réu 'olhava para trás e parecia nervoso', sem elemento objetivo, é ilícita (art. 244 do CPP), assim como o ingresso na casa que dela decorreu. Local ermo e notícias genéricas de tráfico na região não suprem a falta de fundada suspeita. Sem outras provas, réu absolvido de tráfico e porte de munição (art. 386, VII, do CPP).
@@ -105,9 +126,3 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Recurso parcialmente conhecido e, na parte conhecida, provido.
   > Tese de julgamento: "1. A busca pessoal sem mandado judicial exige fundada suspeita objetiva e concreta, não sendo suficientes para sua legitimação meras percepções subjetivas, comportamentos ambíguos ou o simples o fato de se encontrar em local conhecido pelo intenso tráfico de drogas. 2. Quando a busca pessoal é realizada sem fundada suspeita, em violação ao art. 244 do CPP, as provas dela decorrentes são ilícitas e devem ser desentranhadas do processo, conforme art. 157 do CPP e art. 5º, LVI, da Constituição Federal. 3. O fato de terem sido encontradas drogas após a revista ilegal não convalida a ilegalidade prévia, sendo necessário que o elemento "fundada suspeita" seja aferido com base nas circunstâncias anteriores à diligência."
   > (TJCE, Apelação Criminal n. 0204142-84.2025.8.06.0312, relatora Desembargadora Lira Ramos de Oliveira, 1ª Câmara Criminal, julgado em 6/10/2026, publicado em 16/10/2026.)
-
-## 840. AREsp nº 3352144 / SP (STJ)
-- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/10/2026.
-- Crime / Tema: Porte de drogas para consumo pessoal
-- Resumo: Porte de 0,9 g de cocaína para consumo pessoal, sem ofensividade penalmente relevante, é materialmente atípico (art. 28 da Lei 11.343/2006). Agravo não conhecido, mas HC de ofício: restabelecida a rejeição da denúncia (art. 395, II, do CPP).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3352144.pdf

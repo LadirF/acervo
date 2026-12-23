@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 64 de 124 (decisões 631 a 640)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1117 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1118 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,7 +8,19 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 631. EDcl no AREsp nº 3109758 / GO (STJ)
+## 631. REsp nº 2188500 / SP (STJ)
+- Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 17/11/2026.
+- Crime / Tema: Adulteração de sinal identificador de veículo
+- Resumo: Mudar a cor do veículo (envelopamento) não é adulterar sinal identificador: a cor não está entre os sinais dos arts. 114 e 115 do CTB, e a conduta é atípica para o art. 311 do CP. Recurso provido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2188500.pdf
+- Ementa oficial:
+  > RECURSO ESPECIAL. ADULTERAÇÃO DE SINAL IDENTIFICADOR DE VEÍCULO AUTOMOTOR. ALTERAÇÃO DA COR DO VEÍCULO (ENVELOPAMENTO). ATIPICIDADE. RECURSO ESPECIAL PROVIDO.
+  > 1. Tem-se por atípica a conduta praticada pelo réu, consistente em alterar a cor do veículo, porquanto não prevista como elemento identificador no tipo do art. 311 do Código Penal.
+  > 2. Nos termos dos arts. 114 e 115, caput, da Lei n. 9.503/1997 (CTB), consideram-se sinais identificadores tão somente os caracteres gravados no chassi ou monobloco, reproduzidos em outras partes, incluindo-se o ano de fabricação, bem como as placas dianteira e traseira, não estando abrangida pela norma, portanto, a cor original da lataria do veículo para fins penais.
+  > 3. Recurso especial provido.
+  > (REsp n. 2.188.500/SP, relator Ministro Og Fernandes, Sexta Turma, julgado em 10/11/2026, DJEN de 17/11/2026.)
+
+## 632. EDcl no AREsp nº 3109758 / GO (STJ)
 - Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 17/11/2026.
 - Crime / Tema: Homicídio no trânsito
 - Resumo: Homicídio culposo no trânsito (art. 302 do CTB) exige previsibilidade: se a própria origem reconhece que a vítima, sem habilitação, tentou ultrapassar o caminhão pela direita perto de um cruzamento, e não aponta o que tornaria a manobra previsível ao réu, a dúvida sobre a culpa impõe absolvição. Requalificar os fatos não esbarra na Súmula 7. Embargos acolhidos com efeitos infringentes.
@@ -26,7 +38,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 9. Embargos de declaração acolhidos, com efeitos infringentes, para conhecer do agravo e dar provimento ao recurso especial.
   > (EDcl no AREsp n. 3.109.758/GO, relator Ministro Og Fernandes, Sexta Turma, julgado em 10/11/2026, DJEN de 17/11/2026.)
 
-## 632. AgRg no AREsp nº 3113806 / MG (STJ)
+## 633. AgRg no AREsp nº 3113806 / MG (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 17/11/2026.
 - Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
 - Resumo: A confissão informal do preso na viatura, sem outros elementos, não é fundada razão para entrar em domicílio sem mandado, e cabe ao Estado provar o consentimento da moradora, que, sem registro e negado em juízo, não vale (o mandado era para a casa do corréu). Provas ilícitas e absolvição do tráfico mantidas. Agravo do MP desprovido.
@@ -58,7 +70,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Reconhecida a ilicitude do ingresso domiciliar, as provas dele derivadas são ilícitas, nos termos do art. 157, § 1º, do CPP.
   > (AgRg no AREsp n. 3.113.806/MG, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 10/11/2026, DJEN de 17/11/2026.)
 
-## 633. AgRg no AREsp nº 3181415 / CE (STJ)
+## 634. AgRg no AREsp nº 3181415 / CE (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 17/11/2026.
 - Crime / Tema: Homicídio qualificado · Continuidade delitiva · Dosimetria
 - Resumo: A pluralidade de vítimas não afasta, por si, a continuidade delitiva (art. 71 do CP): no ataque único e coordenado, com mesmo local, modo de execução e unidade de desígnios, sem distinção concreta entre os eventos, o homicídio consumado e os tentados admitem crime continuado no lugar do concurso material. Revalorar fatos assentados não esbarra na Súmula 7. Agravo do MP desprovido.
@@ -87,7 +99,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. Na ausência de diferenciação concreta de tempo, lugar e execução entre os eventos, é juridicamente possível aplicar o art. 71 do Código Penal.
   > (AgRg no AREsp n. 3.181.415/CE, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 10/11/2026, DJEN de 17/11/2026.)
 
-## 634. AgRg no AREsp nº 3220337 / PA (STJ)
+## 635. AgRg no AREsp nº 3220337 / PA (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 17/11/2026.
 - Crime / Tema: Crimes de falso · Direito ao silêncio
 - Resumo: Documentos de procedimento administrativo (sindicância, comissão processante) não são prova cautelar nem irrepetível: sem confirmação em juízo, não sustentam condenação (art. 155 do CPP), e a confissão administrativa, com silêncio em juízo, não basta. Absolvição por inserção de dados falsos (art. 313-A do CP) mantida. Agravo do MPF desprovido.
@@ -108,7 +120,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 8. Agravo regimental não provido. Corrigido, de ofício, erro material da decisão agravada, sem alteração de seus fundamentos.
   > (AgRg no AREsp n. 3.220.337/PA, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 10/11/2026, DJEN de 17/11/2026.)
 
-## 635. AgRg no AREsp nº 3341185 / RN (STJ)
+## 636. AgRg no AREsp nº 3341185 / RN (STJ)
 - Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 17/11/2026.
 - Crime / Tema: Execução penal
 - Resumo: Falta grave antiga e isolada, sem novas intercorrências, não impede o livramento condicional, e a gravidade abstrata dos crimes e o longo saldo de pena não bastam para negá-lo; rever o requisito subjetivo é reexame de prova (Súmula 7/STJ). Agravo do MP desprovido.
@@ -121,7 +133,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. Agravo regimental improvido.
   > (AgRg no AREsp n. 3.341.185/RN, relator Ministro Og Fernandes, Sexta Turma, julgado em 10/11/2026, DJEN de 17/11/2026.)
 
-## 636. AREsp nº 2970824 / RO (STJ)
+## 637. AREsp nº 2970824 / RO (STJ)
 - Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 17/11/2026.
 - Crime / Tema: Homicídio qualificado
 - Resumo: Entender o caráter ilícito do fato não impede a inimputabilidade (art. 26 do CP) se a doença aboliu a capacidade de autodeterminação, e a falta de registros médicos da época não impede reconstruir o quadro por outras provas. Recurso especial não conhecido (Súmulas 7 e 211); por HC de ofício, inimputabilidade reconhecida e condenação afastada, com as providências do art. 151 do CPP.
@@ -138,7 +150,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Recurso especial não conhecido. Habeas corpus concedido de ofício para reconhecer a inimputabilidade do recorrente ao tempo do fato e afastar a condenação.
   > (AREsp n. 2.970.824/RO, relator Ministro Og Fernandes, Sexta Turma, julgado em 10/11/2026, DJEN de 17/11/2026.)
 
-## 637. AgRg no AREsp nº 3320587 / SP (STJ)
+## 638. AgRg no AREsp nº 3320587 / SP (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 17/11/2026.
 - Crime / Tema: Roubo · Dosimetria
 - Resumo: Cumular majorantes do roubo na terceira fase exige fundamentação concreta; sem ela, aplica-se só o maior aumento (2/3, arma de fogo), e a pena cai para 7 anos, 9 meses e 10 dias, mantido o regime inicial fechado. Agravo do MP desprovido.
@@ -151,7 +163,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. Agravo regimental improvido.
   > (AgRg no AREsp n. 3.320.587/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 17/11/2026.)
 
-## 638. AgRg no AREsp nº 3195253 / MT (STJ)
+## 639. AgRg no AREsp nº 3195253 / MT (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 17/11/2026.
 - Crime / Tema: Prescrição · Continuidade delitiva
 - Resumo: Prescrição retroativa reconhecida de ofício: o aumento da continuidade delitiva não entra no cálculo, feito pela pena de cada crime (Súmula 497/STF). Agravo da defesa não conhecido por falta de impugnação específica (Súmula 182/STJ); punibilidade do agravante extinta por HC de ofício.
@@ -165,7 +177,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Agravo regimental não conhecido. Habeas corpus concedido de ofício, nos termos do dispositivo.
   > (AgRg no AREsp n. 3.195.253/MT, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 17/11/2026.)
 
-## 639. AgRg no RHC nº 218925 / RS (STJ)
+## 640. AgRg no RHC nº 218925 / RS (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 17/11/2026.
 - Crime / Tema: Tráfico de drogas · Organização criminosa · Prova digital · Cabimento do HC
 - Resumo: Cabe habeas corpus para discutir a validade de prova digital (backups em nuvem Apple e Google) quando não há revolvimento de provas (art. 648, VI, do CPP). O RHC não cabe contra acórdão que não conhece do HC, mas o agravo foi parcialmente provido para o TRF4 examinar a validade das provas.
@@ -179,36 +191,3 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Equivocou-se a Corte regional ao concluir pela impossibilidade de utilização do habeas corpus para discutir a validade da prova digital obtida dos backups das nuvens Apple e Google, por inexistência de cadeia de custódia, porque a análise de tal questão não demanda revolvimento de matéria fático-probatória, sendo, portanto, admissível o uso do habeas corpus para discussão de desentranhamento de prova ilícita, nos termos do art. 648, VI, do CPP.
   > 6. Agravo regimental parcialmente provido, para, afastando o óbice do não conhecimento do habeas corpus impetrado na origem, determinar o retorno dos autos ao Tribunal Regional Federal da 4ª Região, a fim de que, prosseguindo no exame do HC n. 5008574-98.2025.4.04.0000/RS, examine a validade das provas questionadas pela defesa (provas digitais obtidas dos backups das nuvens Apple e Google), como entender de direito.
   > (AgRg no RHC n. 218.925/RS, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 12/11/2026, DJEN de 17/11/2026.)
-
-## 640. AgRg no HC nº 1123819 / SP (STJ)
-- Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 17/11/2026.
-- Crime / Tema: Homicídio · Prisão e medidas cautelares
-- Resumo: Preventiva exige perigo concreto e atual: premeditação e modo de execução (art. 312, § 3º, I, do CPP) não bastam sem fatos contemporâneos, e clamor público, credibilidade da Justiça, recebimento da denúncia e mera mudança de endereço não a justificam. Mantida a revogação da preventiva. Agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1123819.pdf
-- Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL NO HABEAS CORPUS. PRISÃO PREVENTIVA. EXCEPCIONALIDADE. AUSÊNCIA DE PERICULUM LIBERTATIS. GRAVIDADE ABSTRATA E PARÂMETROS LEGAIS SEM LASTRO CONCRETO. DECISÃO MONOCRÁTICA MANTIDA. AGRAVO REGIMENTAL DESPROVIDO.
-  > I. Caso em exame
-  > 1. O recurso. Agravo regimental interposto pelo órgão acusador contra decisão monocrática que concedeu a ordem, de ofício, para restabelecer a decisão do Juízo de origem que havia afastado a necessidade de prisão preventiva por ausência de demonstração concreta do periculum libertatis.
-  > 2. Fato relevante. A agravante sustenta a presença dos requisitos autorizadores da prisão preventiva, com fundamento na gravidade do delito de homicídio, narrando que a vítima foi alvejada por disparos de arma de fogo após ser surpreendida em via pública, e invoca elementos inerentes ao tipo penal.
-  > 3. As decisões anteriores. O Juízo singular registrou inexistência de risco atual à ordem pública, à instrução criminal ou à aplicação da lei penal, afastou a alegada possibilidade de fuga fundada exclusivamente na mudança de endereço e apontou inexistirem elementos indicativos de interferência na colheita da prova. O Tribunal de origem reformou a decisão de primeiro grau atribuindo especial relevo à suposta premeditação e ao modus operandi (planejamento prévio e participação ativa na busca pela vítima) para inferir periculosidade.
-  > II. Questão em discussão
-  > 4. Há duas questões em discussão: (i) saber se premeditação e modus operandi, referidos no acórdão recorrido, são suficientes, sem fatos contemporâneos concretos, para demonstrar periculum libertatis atual e justificar a prisão preventiva; e (ii) saber se a gravidade abstrata do crime, o clamor público, a credibilidade da Justiça, a duração razoável do processo, a necessidade de assegurar a aplicação da lei penal e o recebimento da denúncia podem, isoladamente, fundamentar a custódia cautelar.
-  > III. Razões de decidir
-  > 5. A prisão cautelar, de natureza excepcional, exige, além da prova da existência do crime e indícios suficientes de autoria, a demonstração concreta do perigo decorrente do estado de liberdade do imputado, nos termos do art. 312 do Código de Processo Penal.
-  > 6. A Lei n. 15.272/2025 incluiu, no art. 312, § 3º, I, do CPP, a premeditação e o modus operandi como parâmetros de aferição da periculosidade para fins de garantia da ordem pública; entretanto, o § 4º do mesmo artigo veda a prisão preventiva calcada em gravidade abstrata, impondo a demonstração concreta do risco decorrente da liberdade, o que não foi evidenciado no acórdão recorrido.
-  > 7. No caso, não foram apontados atos contemporâneos aptos a evidenciar risco atual à ordem pública, à instrução criminal ou à aplicação da lei penal, tais como intimidação de testemunhas, interferência na produção probatória, reiteração delitiva, descumprimento de medidas cautelares ou tentativa de evasão.
-  > 8. Fundamentos ligados à “credibilidade da Justiça”, ao “estado de intranquilidade” ou ao “clamor público” não constituem motivação idônea para decretação ou manutenção da preventiva quando desvinculados de dados concretos reveladores do periculum libertatis.
-  > 9. A necessidade de assegurar a aplicação da lei penal demanda circunstâncias concretas indicativas de intenção de fuga; a mera mudança de endereço, isoladamente, não revela propósito de ocultação ou risco de evasão, máxime quando expressamente afastado pelo Juízo singular e não infirmado por fatos adicionais.
-  > 10. A duração razoável do processo não constitui fundamento cautelar autônomo previsto no art. 312 do CPP, sendo indevida a utilização da prisão preventiva como instrumento para conferir celeridade à persecução penal.
-  > 11. O recebimento da denúncia pode integrar a análise do fumus commissi delicti, mas não autoriza, por si só, a prisão preventiva, conforme o art. 313, § 2º, do CPP.
-  > 12. Caracterizado o constrangimento ilegal, impõe-se manter a revogação da prisão preventiva, com ressalva da possibilidade de imposição de medidas cautelares diversas (art. 319 do CPP) e de nova decretação de custódia se sobrevierem fatos novos ou contemporâneos que demonstrem os requisitos do art. 312 do CPP.
-  > IV. Dispositivo e tese
-  > 13. Resultado do Julgamento: Agravo regimental desprovido.
-  > Tese de julgamento:
-  > 1. A prisão preventiva exige demonstração concreta e atual do periculum libertatis, vedada a fundamentação em gravidade abstrata do delito.
-  > 2. Premeditação e modus operandi podem ser considerados na análise cautelar (art. 312, § 3º, I, do CPP), mas não bastam, sem fatos contemporâneos, para justificar a custódia.
-  > 3. Clamor público, intranquilidade social e credibilidade da Justiça não autorizam a prisão preventiva quando desvinculados de elementos concretos.
-  > 4. A duração razoável do processo não constitui fundamento autônomo para prisão preventiva.
-  > 5. O recebimento da denúncia não justifica automaticamente a prisão preventiva, nos termos do art. 313, § 2º, do CPP.
-  > 6. A necessidade de assegurar a aplicação da lei penal demanda elementos concretos de risco de evasão, sendo insuficiente a mera mudança de endereço.
-  > (AgRg no HC n. 1.123.819/SP, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 12/11/2026, DJEN de 17/11/2026.)

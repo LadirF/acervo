@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 41 de 124 (decisões 401 a 410)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1117 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1118 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,37 +8,43 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 401. HC nº 1124294 / ES (STJ)
+## 401. HC nº 1115852 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: A restrição do art. 1º, § 3º, I, do Decreto 12.338/2024 exige liderança ou participação relevante em facção, provada por elementos objetivos; registro genérico de "envolvimento" e faltas graves anteriores ao período do art. 6º não bastam para negar a comutação; HC não conhecido, ordem concedida de ofício para novo exame pelo juízo da execução.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1115852.pdf
+
+## 402. HC nº 1124294 / ES (STJ)
 - Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Crimes contra a dignidade sexual · Lesão corporal grave · Execução penal
 - Resumo: A medida de segurança não pode ultrapassar a pena máxima abstrata do delito, ainda que persista periculosidade; ordem declarou extinta a medida, sem impedir continuidade do tratamento na rede pública de saúde.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1124294.pdf
 
-## 402. HC nº 1145031 / ES (STJ)
+## 403. HC nº 1145031 / ES (STJ)
 - Decisão monocrática (liminar). Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Cannabis medicinal
 - Resumo: O cultivo de Cannabis para fins medicinais pode ser protegido por salvo-conduto quando laudos médicos e laudo agronômico comprovam a necessidade; ordem concedida liminarmente para até 116 plantas e 232 sementes por ano, enquanto durar o tratamento, vedada a comercialização.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145031.pdf
 
-## 403. HC nº 1145604 / RS (STJ)
+## 404. HC nº 1145604 / RS (STJ)
 - Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Execução penal
 - Resumo: Na execução de penas unificadas de reclusão, vale a ordem cronológica das condenações e não a gravidade da pena, hedionda ou comum (art. 76 do CP é irrelevante); HC não conhecido, ordem concedida de ofício para o juízo da execução reexaminar indulto/comutação (Decreto 12.790/2025).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145604.pdf
 
-## 404. HC nº 1146100 / SP (STJ)
+## 405. HC nº 1146100 / SP (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Execução penal
 - Resumo: A Lei 14.843/2024 (exame criminológico obrigatório) não retroage a fatos anteriores, e reincidência, gravidade abstrata e saldo de pena não justificam o exame; ordem de ofício determinou nova análise da progressão, sem o exame.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1146100.pdf
 
-## 405. HC nº 1146629 / RJ (STJ)
+## 406. HC nº 1146629 / RJ (STJ)
 - Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Extorsão · Associação criminosa · Execução penal
 - Resumo: Gravidade abstrata e longa pena não bastam para cassar progressão ao aberto ou livramento condicional; ordem de ofício restabeleceu ambos os benefícios.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1146629.pdf
 
-## 406. AREsp nº 3047366 / MG (STJ)
+## 407. AREsp nº 3047366 / MG (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Tráfico de drogas · Associação para o tráfico · Receptação · Adulteração de sinal identificador de veículo · Dosimetria
 - Resumo: Em apelação exclusiva da defesa, o tribunal não pode elevar a multa do tráfico, ainda que reduza a reclusão (art. 617 do CPP); agravo não conhecido, ordem de ofício só para restabelecer 689 dias-multa, mantida a pena de 14 anos em regime fechado.
@@ -59,7 +65,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 8. Agravo em recurso especial não conhecido. Ordem concedida de ofício. Pedido de declaração de nulidade e de expedição de alvará de soltura indeferido.
   > (AREsp n. 3.047.366/MG, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
 
-## 407. AREsp nº 2598964 / RS (STJ)
+## 408. AREsp nº 2598964 / RS (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Dosimetria
 - Resumo: Anulada a sentença em recurso exclusivo da defesa e transitada em julgado para a acusação, o novo julgamento não pode dar peso maior ao mesmo fato em cada fase da dosimetria (art. 617 do CPP); pena-base reduzida, mantida a condenação.
@@ -82,35 +88,14 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 10. Agravo conhecido para dar parcial provimento ao recurso especial.
   > (AREsp n. 2.598.964/RS, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
 
-## 408. AREsp nº 3388565 / CE (STJ)
+## 409. AREsp nº 3388565 / CE (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Roubo · Reconhecimento de pessoa
 - Resumo: Reconhecimento realizado em desconformidade com o art. 226 do CPP, sem prova independente de autoria, não sustenta condenação; réu absolvido, com extensão ao corréu.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3388565.pdf
 
-## 409. AREsp nº 3228331 / MG (STJ)
+## 410. AREsp nº 3228331 / MG (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
 - Resumo: Condenação do júri apoiada só em testemunhos indiretos ("ouvir dizer") e em relatórios do inquérito, sem prova judicializada de autoria, não se sustenta; processo anulado desde a pronúncia e réu despronunciado (arts. 155 e 414 do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3228331.pdf
-
-## 410. AgRg no AgRg no AREsp nº 3035331 / AL (STJ)
-- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Testemunho indireto
-- Resumo: Depoimento de policial que só repete o que populares não ouvidos em juízo lhe disseram é testemunho indireto e não sustenta condenação (art. 155 do CPP), e a apreensão da arma no local indicado prova só a materialidade; agravo do MP desprovido, mantida a absolvição.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3035331.pdf
-- Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. DISPARO DE ARMA DE FOGO. AUTORIA ATRIBUÍDA AO RÉU POR POPULARES NÃO OUVIDOS EM JUÍZO. ÚNICA TESTEMUNHA JUDICIAL SEM CONHECIMENTO DIRETO DOS FATOS. REVALORAÇÃO JURÍDICA DE PREMISSAS FIXADAS NO ACÓRDÃO. SÚMULA N. 7/STJ AFASTADA. TESTEMUNHO INDIRETO INSUFICIENTE PARA A CONDENAÇÃO. VIOLAÇÃO DO ART. 155 DO CPP. PRETENSA CORROBORAÇÃO PELA APREENSÃO DO ARTEFATO NO LOCAL INDICADO. ELEMENTO QUE CONFIRMA APENAS A MATERIALIDADE MAS NÃO A AUTORIA. DESPROVIMENTO.
-  > I. Caso em exame
-  > 1. Agravo regimental interposto pelo Ministério Público estadual contra decisão que, em juízo de reconsideração, conheceu do agravo e deu provimento ao recurso especial para absolver o réu da imputação do art. 15 da Lei n. 10.826/2003. O réu havia sido condenado à pena de 3 (três) anos de reclusão, em regime inicial aberto, substituída por duas restritivas de direitos. Segundo o acórdão recorrido, a única testemunha ouvida em juízo foi a policial que atendeu à ocorrência. Ela não presenciou o disparo e encontrou o réu já sem a arma. Soube por pessoas presentes no local onde estaria o artefato e quem teria efetuado o disparo.
-  > 2. O agravante sustenta que a apreensão da arma no ponto indicado pelas testemunhas corroboraria os depoimentos policiais e constituiria indício de autoria, nos termos do art. 239 do CPP. Afirma, ainda, que a versão exculpatória do réu permaneceu isolada.
-  > II. Questão em discussão
-  > 3. A questão em discussão consiste em saber se o depoimento judicial de policial que apenas reproduz o relato de populares não ouvidos em juízo, somado à apreensão da arma no local por eles indicado, basta à condenação diante do art. 155 do CPP.
-  > III. Razões de decidir
-  > 4. A suficiência, para a condenação, do quadro probatório descrito no próprio acórdão é questão de direito. Resolve-se pela revaloração jurídica de fatos incontroversos, sem incidência da Súmula n. 7/STJ.
-  > 5. O testemunho indireto não supre a exigência de prova produzida em contraditório judicial, porque priva a defesa do confronto com a fonte da informação. A Terceira Seção, no Tema n. 1.260/STJ, firmou que ele não basta, isoladamente, sequer para a pronúncia. Com maior razão, não sustenta a condenação.
-  > 6. A apreensão da arma no local indicado pelos populares confirma a materialidade, mas não revela quem efetuou o disparo. O vínculo entre o réu e o artefato depende do mesmo relato indireto, que a apreensão não corrobora de forma autônoma.
-  > 7. O réu foi revel e não foi interrogado em juízo. A ausência de versão defensiva não supre a inexistência de prova judicial da autoria, cujo ônus é da acusação.
-  > IV. Dispositivo
-  > 8. Agravo regimental desprovido.
-  > (AgRg no AgRg no AREsp n. 3.035.331/AL, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)

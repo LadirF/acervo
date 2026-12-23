@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 4 de 124 (decisões 31 a 40)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1117 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1118 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,25 +8,31 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 31. REsp nº 2310642 / MG (STJ)
+## 31. HC nº 281.129 / SP (STF)
+- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 18/12/2026.
+- Crime / Tema: Roubo · Execução penal
+- Resumo: Para a comutação, a hediondez se afere pela lei da data do fato: o roubo com arma de fogo de 2015 e 2016, que só a Lei 13.964/2019 tornou hediondo, não pode ser excluído do Decreto 12.790/2025 (art. 5º, XL, da CF). Ordem concedida para restabelecer a comutação deferida pelo juízo da execução.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-281129.pdf
+
+## 32. REsp nº 2310642 / MG (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 17/12/2026.
 - Crime / Tema: Roubo · Dosimetria
 - Resumo: O simulacro que configura a grave ameaça do roubo, sem outra violência, não pode elevar a pena-base (bis in idem, art. 59 do CP); pena reduzida a 4 anos e 8 meses, mantido o semiaberto.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2310642.pdf
 
-## 32. REsp nº 2255647 / DF (STJ)
+## 33. REsp nº 2255647 / DF (STJ)
 - Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 17/12/2026.
 - Crime / Tema: Perseguição · Violência doméstica · Dosimetria
 - Resumo: A incidência conjunta da agravante do art. 61, II, “f”, e da majorante do art. 147-A, § 1º, II, do CP configura bis in idem no caso, justificando o redimensionamento da pena.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2255647.pdf
 
-## 33. HC nº 1152360 / SP (STJ)
+## 34. HC nº 1152360 / SP (STJ)
 - Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 17/12/2026.
 - Crime / Tema: Organização criminosa · Associação para o tráfico · Dosimetria
 - Resumo: Em recurso exclusivo da defesa, o tribunal não pode elevar a fração de aumento aplicada na sentença, ainda que reduza a pena total; incide o art. 617 do CPP, com restabelecimento da fração original.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1152360.pdf
 
-## 34. AgR no HC nº 271.237 / SP (STF)
+## 35. AgR no HC nº 271.237 / SP (STF)
 - Decisão colegiada. Relator: Min. Luiz Fux; redator do acórdão: Min. André Mendonça. Segunda Turma. Publicado em 17/12/2026.
 - Crime / Tema: Tráfico de drogas · Associação para o tráfico · Execução penal
 - Resumo: A vedação à progressão especial do art. 112, § 3º, V, da LEP alcança só quem integrou organização criminosa (Lei 12.850/2013) e não se estende, por analogia in malam partem, à associação para o tráfico. Agravo provido, por maioria, com ordem de ofício para afastar o óbice.
@@ -44,31 +50,31 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 6. Agravo regimental ao qual se dá provimento para conceder a ordem de habeas corpus, de ofício, a fim de determinar ao Juízo da Execução que se abstenha de considerar a condenação pelo crime de associação para o tráfico como óbice à progressão especial de regime prevista no art. 112, § 3º, da Lei de Execução Penal.. ___________________________________
   > (STF, AgR no HC n. 271.237/SP, relator Ministro Luiz Fux, redator do acórdão Ministro André Mendonça, Segunda Turma, julgado em 19/10/2026, DJe de 17/12/2026.)
 
-## 35. Rcl nº 103.543 / SP (STF)
+## 36. Rcl nº 103.543 / SP (STF)
 - Decisão monocrática. Relator: Min. Nunes Marques. Segunda Turma. Publicado em 17/12/2026.
 - Crime / Tema: Execução penal
 - Resumo: Reclamação do MP-SP sem seguimento: o exame criminológico (SV 26) não pode se apoiar só na gravidade dos crimes, na pena longa a cumprir e em exame anterior para outro regime; mantido o HC do STJ que o afastou.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-103543.pdf
 
-## 36. ARE nº 1.625.581 / RS (STF)
+## 37. ARE nº 1.625.581 / RS (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 16/12/2026.
 - Crime / Tema: Tráfico de drogas · Fundada suspeita
 - Resumo: ARE do MP com seguimento negado (Súmula 279/STF e ofensa reflexa), mantida a absolvição por tráfico fundada no acórdão do TJRS, que anulou a busca pessoal feita só pela reação do réu ao avistar a guarnição e a prova dela derivada, inclusive o conteúdo do celular.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1625581.pdf
 
-## 37. HC nº 280.967 / SP (STF)
+## 38. HC nº 280.967 / SP (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 16/12/2026.
 - Crime / Tema: Tráfico de drogas · Dosimetria
 - Resumo: A gravidade abstrata do tráfico e o art. 2º, § 1º, da Lei 8.072/1990, declarado inconstitucional, não justificam o regime fechado. Ordem concedida em parte para fixar o semiaberto, apesar da reincidência (pena de 5 anos e 10 meses, crime sem violência ou grave ameaça); negada a desclassificação para o art. 28 da Lei 11.343/2006.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-280967.pdf
 
-## 38. Extn no HC nº 279.819 / DF (STF)
+## 39. Extn no HC nº 279.819 / DF (STF)
 - Decisão monocrática. Relator: Min. Dias Toffoli. Segunda Turma. Publicado em 16/12/2026.
 - Crime / Tema: Lavagem de dinheiro · Prisão e medidas cautelares
 - Resumo: A suspensão cautelar do exercício de função pública (art. 319, VI, do CPP) exige risco concreto e atual ligado ao cargo; a mera imputação e a alusão genérica à "higidez institucional" não bastam. Extensão (art. 580 do CPP) deferida a conselheiro do TCE-MT em situação fático-processual semelhante à do paciente (fora do núcleo operacional e sem ato de ordenação de despesa ou pagamento); mantidas as demais restrições.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-279819.pdf
 
-## 39. ProRQF no AREsp nº 3180738 / PR (STJ)
+## 40. ProRQF no AREsp nº 3180738 / PR (STJ)
 - Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Terceira Seção. Publicado em 16/12/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
 - Resumo: Os requisitos do tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006) são aferidos na data da sentença: o trânsito em julgado posterior de condenação por fato anterior não afasta a minorante já reconhecida. Minorante restabelecida.
@@ -90,22 +96,3 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 1. Para fins de aplicação do art. 33, § 4º, da Lei n. 11.343/2006, os requisitos do tráfico privilegiado devem ser aferidos à luz da situação jurídico-penal do acusado na data da prolação da sentença.
   > 2. O trânsito em julgado posterior de condenação por fato anterior àquele objeto da ação penal em que se examina a minorante não é apto a afastar a causa de diminuição prevista no art. 33, § 4º, da Lei n. 11.343/2006.
   > (ProRQF no AREsp n. 3.180.738/PR, relator Ministro Joel Ilan Paciornik, Terceira Seção, julgado em 11/11/2026, DJEN de 16/12/2026.)
-
-## 40. AgRg no REsp nº 2250059 / AL (STJ)
-- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/12/2026.
-- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
-- Resumo: A pronúncia não pode se apoiar só em elementos do inquérito e em testemunhos indiretos, que não "judicializam" a investigação (art. 155 do CPP); o relato do corréu colhido apenas na fase policial e não reproduzido em juízo não basta. Agravo do MP desprovido, mantida a impronúncia.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2250059.pdf
-- Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NO RECURSO ESPECIAL. HOMICÍDIO. TRIBUNAL DO JÚRI. DECISÃO DE PRONÚNCIA. INDÍCIOS SUFICIENTES DE AUTORIA. DECLARAÇÕES EXTRAJUDICIAIS DE CORRÉU. TESTEMUNHOS INDIRETOS. AUSÊNCIA DE CORROBORAÇÃO POR PROVA PRODUZIDA SOB O CONTRADITÓRIO JUDICIAL. IMPOSSIBILIDADE DE PRONÚNCIA FUNDAMENTADA EXCLUSIVAMENTE EM ELEMENTOS INFORMATIVOS DO INQUÉRITO POLICIAL. ART. 155 DO CPP. NECESSIDADE DE DEMONSTRAÇÃO INDIVIDUALIZADA DOS ELEMENTOS DO CRIME. RESTABELECIMENTO DA SENTENÇA DE IMPRONÚNCIA. AGRAVO REGIMENTAL IMPROVIDO.
-  > I. Caso em exame
-  > 1. Agravo regimental interposto pelo Ministério Público do Estado de Alagoas contra decisão monocrática que deu provimento ao recurso especial para restabelecer sentença de impronúncia de acusada por homicídio. O agravante sustenta que a decisão de pronúncia encontra respaldo no interrogatório judicial da acusada, em que teria confirmado declarações prestadas na fase inquisitorial e admitido haver atraído a vítima ao local de uma emboscada, bem como em depoimentos dos pais da vítima e em outros elementos probatórios. Defende a existência de indícios suficientes de participação no crime e requer a manutenção da pronúncia, com a submissão da acusada a julgamento pelo Tribunal do Júri.
-  > II. Questão em discussão
-  > 2. Há duas questões em discussão: (i) saber se a pronúncia pode se fundamentar exclusivamente em elementos informativos do inquérito e em testemunhos indiretos para demonstrar autoria/ participação, à luz do art. 155 do CPP; e (ii) saber se há, nos autos, prova produzida sob contraditório judicial apta a corroborar os elementos extrajudiciais invocados pela acusação.
-  > III. Razões de decidir
-  > 3. A pronúncia exige lastro probatório mínimo obtido sob contraditório judicial, sendo inviável sua fundamentação exclusiva em elementos oriundos do inquérito, ressalvadas as provas irrepetíveis, cautelares e antecipadas previstas na parte final do art. 155 do CPP.
-  > 4. Testemunhos indiretos, ainda que colhidos em juízo, não comprovam autoria ou participação e não “judicializam” dados da investigação; cada elemento do crime deve ser demonstrado por prova direta submetida ao contraditório.
-  > 5. No caso, inexiste prova judicial autônoma apta a corroborar os elementos inquisitoriais: a principal imputação decorre de relato do corréu colhido exclusivamente na fase inquisitorial, não reproduzido em juízo, o que torna inviável a pronúncia.
-  > IV. Dispositivo
-  > 6. Resultado do Julgamento: Agravo regimental improvido.
-  > (AgRg no REsp n. 2.250.059/AL, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 10/12/2026, DJEN de 16/12/2026.)

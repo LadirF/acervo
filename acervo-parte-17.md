@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 17 de 124 (decisões 161 a 170)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1117 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1118 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,7 +8,29 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 161. AgRg no AREsp nº 3050727 / SC (STJ)
+## 161. AREsp nº 2684774 / SC (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
+- Crime / Tema: Crimes contra a ordem tributária
+- Resumo: Ser sócia administradora não prova autoria nem dolo no não recolhimento de ICMS declarado (art. 2º, II, da Lei 8.137/1990): vedada a responsabilidade penal objetiva; absolvição.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2684774.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. CONDENAÇÃO POR APROPRIAÇÃO INDÉBITA TRIBUTÁRIA EM CONTINUIDADE DELITIVA. ICMS DECLARADO E NÃO RECOLHIDO EM 32 PERÍODOS. DÉBITO DE R$ 1,3 MILHÃO. AGRAVO CONHECIDO EM DECISÃO ANTERIOR. RECUSA DO ANPP MANTIDA PELO ÓRGÃO REVISOR DO MINISTÉRIO PÚBLICO. PEDIDO DE ABSOLVIÇÃO. REVALORAÇÃO JURÍDICA DE PREMISSAS INCONTROVERSAS. ÓBICE DA SÚMULA N. 7/STJ AFASTADO. AUTORIA FUNDADA NA CONDIÇÃO DE SÓCIA ADMINISTRADORA E EM PRESUNÇÕES. CIÊNCIA DO NÃO RECOLHIMENTO NÃO DEMONSTRADA. RESPONSABILIDADE PENAL OBJETIVA VEDADA. DOLO DE APROPRIAÇÃO NÃO EVIDENCIADO. ABSOLVIÇÃO QUE SE IMPÕE. DEMAIS TESES PREJUDICADAS. PROVIMENTO.
+  > I. Caso em exame
+  > 1. Agravo em recurso especial interposto pela ré contra decisão que inadmitiu o recurso especial. A ré foi condenada a 1 (um) ano, 1 (um) mês e 10 (dez) dias de detenção, substituída a pena por prestação de serviços à comunidade, por não ter recolhido o ICMS declarado e cobrado de consumidores finais em 32 períodos de apuração, entre novembro de 2016 e janeiro de 2020, na condição de sócia administradora de fábrica de móveis.
+  > 2. Em decisão anterior, o agravo foi conhecido e o recurso especial provido para viabilizar o exame do acordo de não persecução penal. Mantida a recusa do acordo pelo órgão revisor do Ministério Público, retomou-se o exame das demais teses do recurso especial.
+  > II. Questão em discussão
+  > 3. A questão em discussão consiste em saber se a condenação pode apoiar-se na condição de sócia administradora, na ciência das dificuldades financeiras da empresa e na presunção de que a ré conhecia o não recolhimento do tributo.
+  > III. Razões de decidir
+  > 4. A pretensão não exige reexame de provas. Pede-se a revaloração jurídica das premissas fixadas pelas instâncias ordinárias, o que afasta o óbice da Súmula n. 7/STJ.
+  > 5. A sentença registrou que as testemunhas confirmaram a versão de que a administração financeira da empresa cabia ao então marido da ré. Nos embargos de declaração, o Tribunal de origem reconheceu que o acórdão não continha prova testemunhal de que ela conhecesse o não pagamento do tributo.
+  > 6. A condição de sócio administrador é fato penalmente neutro. A autoria fundada nessa condição, no dever genérico de zelar pela empresa e na suposição de que os cônjuges conversariam sobre a contabilidade configura responsabilidade penal objetiva e inverte o ônus da prova, que é da acusação.
+  > 7. O crime do art. 2º, II, da Lei n. 8.137/1990 exige dolo de apropriação, conforme a tese firmada pelo Supremo Tribunal Federal no RHC n. 163.334/SC. Sem a ciência do não recolhimento, a reiteração dos períodos inadimplidos não demonstra o dolo da ré.
+  > 8. A absolvição prejudica as demais teses do recurso especial.
+  > IV. Dispositivo
+  > 9. Recurso especial provido para absolver a ré, com fundamento no art. 386, V, do CPP.
+  > (AREsp n. 2.684.774/SC, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
+
+## 162. AgRg no AREsp nº 3050727 / SC (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
 - Crime / Tema: Crimes contra a ordem tributária
 - Resumo: Autoria de sonegação de ICMS (art. 1º da Lei 8.137/1990) não decorre só do contrato social e de presunções, com o ônus transferido à defesa: vedada a responsabilidade penal objetiva; absolvição.
@@ -29,7 +51,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 8. Agravo regimental provido para dar provimento ao recurso especial e absolver a agravante.
   > (AgRg no AREsp n. 3.050.727/SC, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
 
-## 162. AREsp nº 3432325 / DF (STJ)
+## 163. AREsp nº 3432325 / DF (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
 - Crime / Tema: Crimes contra a honra · Violência doméstica · Nulidade processual
 - Resumo: O incidente de insanidade mental (art. 149 do CPP) é prova pericial em favor da defesa e não pode ser imposto contra a sua oposição; em apelação exclusiva do réu, anular a sentença para apurar inimputabilidade, com risco de medida de segurança, é reformatio in pejus (art. 617 do CPP; Súmula 525/STF); acórdão cassado.
@@ -49,7 +71,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 7. Agravo conhecido para dar provimento ao recurso especial.
   > (AREsp n. 3.432.325/DF, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
 
-## 163. AREsp nº 3404150 / SP (STJ)
+## 164. AREsp nº 3404150 / SP (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
 - Crime / Tema: Execução penal
 - Resumo: Exame criminológico obrigatório para progressão (art. 112, § 1º, da LEP, Lei 14.843/2024) é novatio legis in pejus e não alcança crime anterior; gravidade do crime e extensão da pena não bastam para exigi-lo; exigência afastada, ressalvado novo exame por fato concreto da execução.
@@ -70,7 +92,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 8. Agravo conhecido para dar provimento ao recurso especial.
   > (AREsp n. 3.404.150/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
 
-## 164. AgRg no AREsp nº 3212529 / MG (STJ)
+## 165. AgRg no AREsp nº 3212529 / MG (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri · Nulidade processual
 - Resumo: Excepcionalmente, a falta de intimação, por falha do Judiciário, de testemunha presencial arrolada como imprescindível, com prejuízo concreto às teses defensivas, anula o júri mesmo sem protesto em plenário; agravo do MP desprovido.
@@ -83,7 +105,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. Agravo regimental a que se nega provimento.
   > (AgRg no AREsp n. 3.212.529/MG, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
 
-## 165. AREsp nº 3301612 / GO (STJ)
+## 166. AREsp nº 3301612 / GO (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
 - Crime / Tema: Homicídio qualificado · Prova digital · Tribunal do Júri
 - Resumo: Acesso policial, sem autorização judicial nem consentimento, aos dados de celular apreendido no flagrante é ilícito, conforme a jurisprudência do STJ (Súmula 83/STJ); REsp do MP não conhecido e mantida a anulação da pronúncia, com nova decisão só sobre provas autônomas.
@@ -104,7 +126,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 8. Agravo conhecido para não conhecer do recurso especial.
   > (AREsp n. 3.301.612/GO, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
 
-## 166. AREsp nº 3426568 / SP (STJ)
+## 167. AREsp nº 3426568 / SP (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
 - Resumo: Peso da droga (4,1 kg de maconha), ocultação no veículo e atuação com o companheiro, nas premissas fixadas pelo acórdão, não afastam o tráfico privilegiado; natureza e quantidade só modulam a fração (Temas 1.154 e 1.241/STJ); parcial provimento: redutor de 1/6 e regime semiaberto.
@@ -124,7 +146,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 7. Agravo conhecido para dar parcial provimento ao recurso especial.
   > (AREsp n. 3.426.568/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
 
-## 167. AREsp nº 3417438 / SP (STJ)
+## 168. AREsp nº 3417438 / SP (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria · Revisão criminal
 - Resumo: A mera condição de "mula" e a quantidade (cerca de 15 kg de maconha), isoladamente, não autorizam concluir integração a organização criminosa nem afastam o art. 33, § 4º, da Lei 11.343/2006, e a negativa do redutor nesse quadro autoriza a procedência parcial da revisão criminal; redutor de 1/6.
@@ -144,7 +166,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 7. Agravo conhecido para dar parcial provimento ao recurso especial.
   > (AREsp n. 3.417.438/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
 
-## 168. AREsp nº 3342253 / SP (STJ)
+## 169. AREsp nº 3342253 / SP (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado
 - Resumo: Quantidade apreendida (cerca de 495 g de cocaína e maconha), único fundamento do afastamento do redutor e sem dedicação criminosa reconhecida na origem, não afasta o tráfico privilegiado; natureza e quantidade só modulam a fração (Temas 1.154 e 1.241/STJ); agravo não conhecido, HC de ofício e retorno à origem para fixar fração, regime e substituição.
@@ -164,7 +186,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 7. Agravo em recurso especial não conhecido. Ordem concedida de ofício para reconhecer o tráfico privilegiado.
   > (AREsp n. 3.342.253/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
 
-## 169. AgRg no AREsp nº 3368071 / SP (STJ)
+## 170. AgRg no AREsp nº 3368071 / SP (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
 - Resumo: Ações penais em curso, inclusive por fatos posteriores, não afastam o tráfico privilegiado (Tema 1.139/STJ), e o fato posterior não prova dedicação ao crime ao tempo do delito; agravo regimental desprovido, mas HC de ofício restabelece o redutor de 2/3 (pena de 1 ano e 8 meses, semiaberto, sem substituição).
@@ -183,23 +205,3 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > IV. Dispositivo
   > 7. Agravo regimental desprovido. Ordem concedida de ofício para restabelecer a minorante do tráfico privilegiado e redimensionar a pena.
   > (AgRg no AREsp n. 3.368.071/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
-
-## 170. AREsp nº 3361660 / MT (STJ)
-- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
-- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Revisão criminal
-- Resumo: O Tema 1.139/STJ (ações em curso não afastam o tráfico privilegiado) é o entendimento pacífico e relevante que, excepcionalmente, autoriza a revisão criminal, e o trânsito em julgado não impede sua aplicação; agravo não conhecido, HC de ofício: redutor de 2/3, regime aberto e penas restritivas.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3361660.pdf
-- Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. CONDENAÇÃO DEFINITIVA POR TRÁFICO DE DROGAS. APREENSÃO DE 9 PORÇÕES DE PASTA-BASE DE COCAÍNA. IMPROCEDÊNCIA DA REVISÃO CRIMINAL. ÓBICE DA SÚMULA N. 7/STJ ATACADO DE FORMA GENÉRICA. RAZÕES APOIADAS EM MOLDURA FÁTICA DIVERSA DAQUELA FIXADA NA ORIGEM. MINORANTE DO TRÁFICO PRIVILEGIADO NEGADA APENAS POR AÇÕES PENAIS EM CURSO. ILEGALIDADE FLAGRANTE. TESE VINCULANTE DO TEMA N. 1.139/STJ. COISA JULGADA QUE NÃO IMPEDE SUA APLICAÇÃO. PEQUENA QUANTIDADE DE DROGA. FRAÇÃO DE 2/3. REGIME ABERTO E SUBSTITUIÇÃO POR RESTRITIVAS DE DIREITOS. NÃO CONHECIMENTO. ORDEM CONCEDIDA DE OFÍCIO.
-  > I. Caso em exame
-  > 1. Agravo em recurso especial interposto pelo réu contra decisão que inadmitiu o recurso especial pela incidência da Súmula n. 7/STJ. O recurso especial impugna acórdão que julgou improcedente revisão criminal ajuizada contra condenação definitiva por tráfico de drogas, à pena de 5 (cinco) anos de reclusão, em regime inicial semiaberto, e 500 (quinhentos) dias-multa, pela apreensão de 9 (nove) porções de pasta-base de cocaína, com massa líquida de 19,5951g, em que a minorante do art. 33, § 4º, da Lei n. 11.343/2006 foi negada porque o réu respondia a outras ações penais.
-  > II. Questão em discussão
-  > 2. Há duas questões em discussão: (i) saber se o agravo impugnou de forma específica o óbice da Súmula n. 7/STJ; e (ii) saber se há ilegalidade flagrante, apta à concessão da ordem de ofício, no afastamento do tráfico privilegiado com fundamento apenas em ações penais em curso, mantido na revisão criminal sob o argumento de que o Tema n. 1.139/STJ não alcançaria a condenação transitada em julgado.
-  > III. Razões de decidir
-  > 3. Não se conhece do agravo que deixa de impugnar, de forma específica, todos os fundamentos da decisão de inadmissão (art. 932, III, do CPC; art. 253, parágrafo único, I, do RISTJ; Súmula n. 182/STJ).
-  > 4. O agravo limitou-se a afirmar que se buscaria a revaloração jurídica de fatos incontroversos e partiu de moldura fática diversa daquela fixada na origem, ao atribuir o afastamento do redutor à apreensão de 500g de cocaína e de balança de precisão, quando a sentença o negou apenas em razão de ações penais em curso.
-  > 5. É vedada a utilização de inquéritos e de ações penais em curso para impedir a aplicação do art. 33, § 4º, da Lei n. 11.343/2006 (Tema n. 1.139/STJ). A tese repetitiva constitui o entendimento pacífico e relevante que, excepcionalmente, autoriza a revisão criminal fundada em mudança de jurisprudência, e o trânsito em julgado da condenação não impede sua aplicação.
-  > 6. Ao réu primário, sem antecedentes e com todas as circunstâncias judiciais favoráveis, flagrado com pequena quantidade de droga, aplica-se a fração máxima de 2/3, com fixação do regime inicial aberto e substituição da pena privativa de liberdade por restritivas de direitos (art. 33, § 2º, alínea "c", e art. 44 do CP; Súmula Vinculante n. 59/STF).
-  > IV. Dispositivo
-  > 7. Agravo em recurso especial não conhecido. Ordem concedida de ofício para redimensionar a pena para 1 (um) ano e 8 (oito) meses de reclusão, em regime inicial aberto, e 166 (cento e sessenta e seis) dias-multa, substituída por duas restritivas de direitos.
-  > (AREsp n. 3.361.660/MT, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)

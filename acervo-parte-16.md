@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 16 de 124 (decisões 151 a 160)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1117 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1118 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,31 +8,37 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 151. RHC nº 280.431 / SP (STF)
+## 151. HC nº 280.327 / SC (STF)
+- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 10/12/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado
+- Resumo: A prática anterior de ato infracional não basta para caracterizar dedicação a atividades criminosas e afastar o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006). Ordem parcialmente concedida para determinar a aplicação do redutor.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-280327.pdf
+
+## 152. RHC nº 280.431 / SP (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 10/12/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado
 - Resumo: A falta de ocupação lícita, a quantidade e variedade de droga (cerca de 1,15 kg de maconha e 91 g de cocaína) e o recebimento de valores pela guarda de droga de terceiro não bastam, por si sós, para provar dedicação a atividades criminosas (art. 33, § 4º, da Lei 11.343/2006). Ordem parcialmente concedida para determinar a aplicação do redutor.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-280431.pdf
 
-## 152. HC nº 280.618 / SP (STF)
+## 153. HC nº 280.618 / SP (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 10/12/2026.
 - Crime / Tema: Tráfico de drogas · Dosimetria
 - Resumo: Com pena de 4 anos, 10 meses e 10 dias, circunstâncias judiciais normais e crime sem violência ou grave ameaça, a quantidade de droga apreendida não justifica o regime inicial fechado (art. 33, § 2º, b, do CP; Súmula 719/STF). Ordem concedida de ofício para o regime semiaberto.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-280618.pdf
 
-## 153. HC nº 280.736 / PR (STF)
+## 154. HC nº 280.736 / PR (STF)
 - Decisão monocrática. Relatora: Min.ª Cármen Lúcia. Primeira Turma. Publicado em 10/12/2026.
 - Crime / Tema: Estupro de vulnerável · Cabimento do HC · Execução penal
 - Resumo: Segundo a compreensão hoje dominante no STF, a unirrecorribilidade não se aplica ao habeas corpus: o STJ não pode indeferir o HC só porque a defesa também interpôs agravo em execução. Ordem concedida de ofício, embora incabível a impetração contra decisão monocrática, para o STJ examinar o HC, que pede detração do recolhimento domiciliar noturno.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-280736.pdf
 
-## 154. RHC nº 254891 / RN (STJ)
+## 155. RHC nº 254891 / RN (STJ)
 - Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 09/12/2026.
 - Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
 - Resumo: Preventiva fundada na natureza, quantidade e variedade da droga, sem pesagem e só com a contagem de porções, apoia-se na gravidade abstrata e não afasta as cautelares do art. 319 do CPP. Prisão revogada, com cautelares a fixar.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-254891.pdf
 
-## 155. AgR no HC nº 274.619 / ES (STF)
+## 156. AgR no HC nº 274.619 / ES (STF)
 - Decisão colegiada. Relator: Min. André Mendonça. Segunda Turma. Publicado em 09/12/2026.
 - Crime / Tema: Homicídio · Tribunal do Júri · Pronúncia · Testemunho indireto
 - Resumo: Testemunhos indiretos sucessivos, vindos de fontes anônimas e sem corroboração independente, não bastam como indícios de autoria para a pronúncia (art. 413 do CPP). O temor genérico de represálias não reduz esse padrão. O STF manteve a despronúncia concedida em HC e negou provimento ao agravo do MPF.
@@ -61,7 +67,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 16. Agravo regimental desprovido. __________________________________
   > (STF, AgR no HC n. 274.619/ES, relator Ministro André Mendonça, Segunda Turma, julgado em 30/11/2026, DJe de 9/12/2026.)
 
-## 156. REsp nº 2288384 / PR (STJ)
+## 157. REsp nº 2288384 / PR (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 09/12/2026.
 - Crime / Tema: Porte de drogas para consumo pessoal · Fundada suspeita · Busca e apreensão
 - Resumo: Nervosismo e afastamento de pessoas que conversavam na rua ao avistar a viatura, sem outros indícios objetivos, não configuram fundada suspeita para busca pessoal e veicular (arts. 240, § 2º, e 244 do CPP); provas ilícitas e absolvição dos réus do art. 28 da Lei 11.343/2006.
@@ -75,7 +81,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Recurso especial provido para reconhecer a ilicitude da prova e absolver os recorrentes, nos termos do voto.
   > (REsp n. 2.288.384/PR, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 3/12/2026, DJEN de 9/12/2026.)
 
-## 157. AREsp nº 3365596 / AP (STJ)
+## 158. AREsp nº 3365596 / AP (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
 - Crime / Tema: Homicídio qualificado · Pronúncia · Testemunho indireto · Tribunal do Júri
 - Resumo: Pronúncia não se sustenta só em reconhecimento feito na delegacia por testemunha não ouvida em juízo, repetido por relatos indiretos (art. 155 do CPP; Tema 1.260/STJ); réus impronunciados.
@@ -97,7 +103,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 9. Agravo conhecido para dar provimento ao recurso especial e impronunciar os agravantes.
   > (AREsp n. 3.365.596/AP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
 
-## 158. AREsp nº 3364452 / MG (STJ)
+## 159. AREsp nº 3364452 / MG (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
 - Crime / Tema: Violência doméstica · Testemunho indireto
 - Resumo: Relato da vítima só na delegacia, reproduzido em juízo por policiais que não presenciaram os fatos (testemunho indireto), não sustenta condenação (art. 155 do CPP); restabelecida a absolvição por lesão corporal em violência doméstica.
@@ -119,7 +125,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 9. Agravo conhecido para dar provimento ao recurso especial e restabelecer a sentença absolutória.
   > (AREsp n. 3.364.452/MG, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
 
-## 159. AREsp nº 3361575 / SP (STJ)
+## 160. AREsp nº 3361575 / SP (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
 - Crime / Tema: Receptação · Nulidade processual
 - Resumo: Condenar por receptação, imputada só nos debates, réu denunciado por furto mediante fraude, sem o rito do art. 384 do CPP, viola a correlação; em recurso exclusivo da defesa, absolvição.
@@ -138,25 +144,3 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > IV. Dispositivo
   > 7. Agravo conhecido para dar provimento ao recurso especial.
   > (AREsp n. 3.361.575/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
-
-## 160. AREsp nº 2684774 / SC (STJ)
-- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
-- Crime / Tema: Crimes contra a ordem tributária
-- Resumo: Ser sócia administradora não prova autoria nem dolo no não recolhimento de ICMS declarado (art. 2º, II, da Lei 8.137/1990): vedada a responsabilidade penal objetiva; absolvição.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2684774.pdf
-- Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. CONDENAÇÃO POR APROPRIAÇÃO INDÉBITA TRIBUTÁRIA EM CONTINUIDADE DELITIVA. ICMS DECLARADO E NÃO RECOLHIDO EM 32 PERÍODOS. DÉBITO DE R$ 1,3 MILHÃO. AGRAVO CONHECIDO EM DECISÃO ANTERIOR. RECUSA DO ANPP MANTIDA PELO ÓRGÃO REVISOR DO MINISTÉRIO PÚBLICO. PEDIDO DE ABSOLVIÇÃO. REVALORAÇÃO JURÍDICA DE PREMISSAS INCONTROVERSAS. ÓBICE DA SÚMULA N. 7/STJ AFASTADO. AUTORIA FUNDADA NA CONDIÇÃO DE SÓCIA ADMINISTRADORA E EM PRESUNÇÕES. CIÊNCIA DO NÃO RECOLHIMENTO NÃO DEMONSTRADA. RESPONSABILIDADE PENAL OBJETIVA VEDADA. DOLO DE APROPRIAÇÃO NÃO EVIDENCIADO. ABSOLVIÇÃO QUE SE IMPÕE. DEMAIS TESES PREJUDICADAS. PROVIMENTO.
-  > I. Caso em exame
-  > 1. Agravo em recurso especial interposto pela ré contra decisão que inadmitiu o recurso especial. A ré foi condenada a 1 (um) ano, 1 (um) mês e 10 (dez) dias de detenção, substituída a pena por prestação de serviços à comunidade, por não ter recolhido o ICMS declarado e cobrado de consumidores finais em 32 períodos de apuração, entre novembro de 2016 e janeiro de 2020, na condição de sócia administradora de fábrica de móveis.
-  > 2. Em decisão anterior, o agravo foi conhecido e o recurso especial provido para viabilizar o exame do acordo de não persecução penal. Mantida a recusa do acordo pelo órgão revisor do Ministério Público, retomou-se o exame das demais teses do recurso especial.
-  > II. Questão em discussão
-  > 3. A questão em discussão consiste em saber se a condenação pode apoiar-se na condição de sócia administradora, na ciência das dificuldades financeiras da empresa e na presunção de que a ré conhecia o não recolhimento do tributo.
-  > III. Razões de decidir
-  > 4. A pretensão não exige reexame de provas. Pede-se a revaloração jurídica das premissas fixadas pelas instâncias ordinárias, o que afasta o óbice da Súmula n. 7/STJ.
-  > 5. A sentença registrou que as testemunhas confirmaram a versão de que a administração financeira da empresa cabia ao então marido da ré. Nos embargos de declaração, o Tribunal de origem reconheceu que o acórdão não continha prova testemunhal de que ela conhecesse o não pagamento do tributo.
-  > 6. A condição de sócio administrador é fato penalmente neutro. A autoria fundada nessa condição, no dever genérico de zelar pela empresa e na suposição de que os cônjuges conversariam sobre a contabilidade configura responsabilidade penal objetiva e inverte o ônus da prova, que é da acusação.
-  > 7. O crime do art. 2º, II, da Lei n. 8.137/1990 exige dolo de apropriação, conforme a tese firmada pelo Supremo Tribunal Federal no RHC n. 163.334/SC. Sem a ciência do não recolhimento, a reiteração dos períodos inadimplidos não demonstra o dolo da ré.
-  > 8. A absolvição prejudica as demais teses do recurso especial.
-  > IV. Dispositivo
-  > 9. Recurso especial provido para absolver a ré, com fundamento no art. 386, V, do CPP.
-  > (AREsp n. 2.684.774/SC, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
