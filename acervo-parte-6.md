@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 6 de 124 (decisões 51 a 60)
+# Acervo de Jurisprudência — Cury Advogados — parte 6 de 128 (decisões 51 a 60)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1118 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1163 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,62 +8,84 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 51. HC nº 1074320 / SP (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/12/2026.
-- Crime / Tema: Furto · Roubo · Execução penal
-- Resumo: Na progressão, a fração do reincidente só incide se a reincidência for em crime da mesma natureza do que está em execução; sem correspondência, usa-se a do primário (art. 112 da LEP; Temas 1.084 e 1.354/STJ). Ordem de ofício para novo cálculo, com 16% no furto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1074320.pdf
+## 51. AREsp nº 3367254 / MG (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 18/12/2026.
+- Crime / Tema: Furto · Dosimetria
+- Resumo: No furto qualificado, a mera referência ao período do dia não basta para elevar a pena-base (art. 59 do CP), o que o repouso noturno só autoriza com fundamentação concreta (ressalva do Tema 1.087/STJ); vetorial afastada e pena reduzida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3367254.pdf
 
-## 52. RHC nº 250999 / RS (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/12/2026.
-- Crime / Tema: Crimes contra a Administração Pública · Acesso da defesa às provas · Nulidade processual
-- Resumo: Se a defesa não sabe quais provas restaram após o extravio de mídias da investigação, não se declara preclusa a resposta à acusação (art. 396-A do CPP): ela precisa conhecer o acervo para definir provas e testemunhas. RHC provido em parte: prazo reaberto e atos atingidos renovados; recebimento da denúncia mantido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-250999.pdf
+## 52. RCD no HC nº 1150521 / RS (STJ)
+- Decisão monocrática (liminar). Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/12/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Dosimetria · Prescrição · Cabimento do HC
+- Resumo: O Tema 1.068/STF não impede suspender a execução imediata da pena do Júri quando há plausível ilegalidade manifesta na dosimetria capaz de levar à prescrição; liminar deferida para soltar o réu até o julgamento do HC.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1150521.pdf
 
-## 53. HC nº 1101131 / SP (STJ)
-- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 16/12/2026.
-- Crime / Tema: Estelionato · Nulidade processual
-- Resumo: É nula a sentença que condena sem descrever o fato, individualizar a conduta de cada réu nem enfrentar a tese de ausência de dolo (arts. 93, IX, da CF, 315, § 2º, 381 e 564, V, do CPP); o acórdão da apelação não supre o vício. Sentença e acórdão anulados, com extensão aos corréus; nova sentença será proferida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1101131.pdf
+## 53. EDcl no AREsp nº 2827274 / RO (STJ)
+- Decisão monocrática. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 18/12/2026.
+- Crime / Tema: Peculato · Crimes de falso · Prescrição
+- Resumo: Prazo consumado entre a sentença e o acórdão confirmatório é prescrição da pretensão punitiva superveniente (art. 110, § 1º, do CP), e não da executória; extinta de ofício a punibilidade da supressão de documento e da falsidade ideológica, mantido o peculato.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2827274.pdf
 
-## 54. RCD no HC nº 1142135 / MS (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 16/12/2026.
-- Crime / Tema: Estupro de vulnerável · Nulidade processual · Cabimento do HC
-- Resumo: É nulo o julgamento virtual da apelação sem intimação pessoal da Defensoria (art. 370, § 4º, do CPP; art. 128, I, da LC 80/1994); procuração a advogado particular só para vista e estudo dos autos não a afasta da causa. Ordem concedida: julgamento e trânsito em julgado anulados, alvará de soltura e apelação a ser rejulgada.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1142135.pdf
+## 54. AREsp nº 3308285 / RS (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 18/12/2026.
+- Crime / Tema: Contrabando e descaminho · Crimes contra a Administração Pública · Dosimetria
+- Resumo: Responder a ação penal pela Lei Maria da Penha, sem condenação nem fato concreto, não permite negativar a conduta social (art. 59 do CP; Súmula 444/STJ); pena reduzida, mantida a condenação por desobediência na fuga à ordem de parada.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3308285.pdf
 
-## 55. RHC nº 243169 / PB (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/12/2026.
-- Crime / Tema: Estelionato · Crimes de falso · Atuação do Ministério Público
-- Resumo: Falha cartorária ou contradição nas manifestações do MP não autorizam o juiz a recusar o arquivamento do inquérito e mandar cumprir diligências; havendo patente ilegalidade ou teratologia, cabe remeter o caso à revisão do próprio MP (art. 28 do CPP; ADIs 6.298, 6.299, 6.300 e 6.305/STF). RHC provido em parte: decisão cassada, sem trancamento por excesso de prazo.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-243169.pdf
+## 55. REsp nº 2310427 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/12/2026.
+- Crime / Tema: Tráfico de drogas · Execução penal
+- Resumo: O recolhimento domiciliar noturno e nos dias de folga gera detração (Tema 1.155/STJ) ainda que a pena privativa de liberdade tenha sido substituída por restritivas de direitos; autos ao juízo da execução para calcular e examinar o indulto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2310427.pdf
 
-## 56. RHC nº 249488 / MG (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/12/2026.
-- Crime / Tema: Corrupção passiva · Crimes contra a Administração Pública · ANPP
-- Resumo: A remessa da recusa do ANPP ao órgão superior do MP (art. 28-A, § 14, do CPP) só pode ser negada quando for evidente a falta de requisito objetivo; motivação apresentada depois de recebida a denúncia não supre a recusa genérica. Recurso provido para a revisão ministerial, suspensas a ação penal e a eficácia da sentença condenatória.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-249488.pdf
+## 56. AREsp nº 3385976 / SC (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/12/2026.
+- Crime / Tema: Crimes contra a ordem tributária · Prescrição
+- Resumo: Em fato posterior à Lei 12.382/2011, o parcelamento do débito tributário depois do recebimento da denúncia não suspende a prescrição (art. 83, § 2º, da Lei 9.430/1996); recurso do MP desprovido e prescrição retroativa mantida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3385976.pdf
 
-## 57. AgRg no HC nº 1109463 / BA (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/12/2026.
-- Crime / Tema: Roubo · Crimes contra a dignidade sexual · Ameaça · Execução penal
-- Resumo: A reincidência é condição pessoal e alcança toda a execução, mas a fração do reincidente (art. 112 da LEP) só incide na condenação por crime da mesma categoria daquela em que a reincidência se configurou; nas demais vale a do primário, por analogia in bonam partem (Temas 1.084 e 1.354/STJ). Ordem de ofício para novo cálculo da progressão.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1109463.pdf
+## 57. REsp nº 2272056 / AM (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/12/2026.
+- Crime / Tema: Crimes do ECA · Dosimetria · Continuidade delitiva
+- Resumo: Armazenar o material do art. 241-B do ECA em mais de um dispositivo, apreendidos no mesmo contexto, é crime único, sem concurso material; recurso do MPF desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2272056.pdf
 
-## 58. HC nº 1096688 / RS (STJ)
-- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 16/12/2026.
-- Crime / Tema: Receptação · Execução penal · Extinção da punibilidade
-- Resumo: Condenação por crime impeditivo na mesma execução não impede o indulto dos crimes não impeditivos, desde que cumpridos dois terços da pena do impeditivo (art. 7º, parágrafo único, do Decreto 12.338/2024); a soma das penas não "contamina" toda a execução. Ordem de ofício restabeleceu o indulto das condenações por receptação.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1096688.pdf
+## 58. AREsp nº 3377220 / MS (STJ)
+- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 18/12/2026.
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: Gravidade abstrata e quantidade de droga não afastam, por si sós, a prisão domiciliar da mãe de crianças menores de 12 anos (arts. 318, V, e 318-A do CPP); recurso do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3377220.pdf
 
-## 59. AgRg no HC nº 1121693 / MG (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 16/12/2026.
-- Crime / Tema: Homicídio no trânsito · Prescrição · Execução penal · Extinção da punibilidade
-- Resumo: Ainda que a entrega da CNH em juízo tenha interrompido a prescrição da pretensão executória (art. 117, V, do CP), o prazo volta a correr e se consuma em 4 anos se as penas restritivas de direitos não começam a ser cumpridas (arts. 109, V e parágrafo único, e 110 do CP). Ordem concedida para extinguir a punibilidade.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1121693.pdf
+## 59. HC nº 1152603 / SP (STJ)
+- Decisão monocrática (liminar). Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/12/2026.
+- Crime / Tema: Tráfico de drogas · Armas de fogo (Estatuto do Desarmamento) · Inviolabilidade de domicílio
+- Resumo: O cumprimento de mandado de prisão não autoriza, por si só, busca domiciliar para apurar outros delitos; liminar deferida para suspender a execução da condenação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1152603.pdf
 
-## 60. HC nº 1113905 / SP (STJ)
-- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 16/12/2026.
-- Crime / Tema: Execução penal · Prazos processuais
-- Resumo: O agravo em execução segue o rito do recurso em sentido estrito; interposto no prazo, a apresentação das razões depois dos dois dias do art. 588 do CPP é mera irregularidade e não impede o conhecimento. Ordem concedida para o Tribunal de origem prosseguir no exame do agravo.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1113905.pdf
+## 60. AgRg no HC nº 1105119 / CE (STJ)
+- Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 18/12/2026.
+- Crime / Tema: Homicídio qualificado · Produção antecipada de provas · Nulidade processual
+- Resumo: A produção antecipada de prova durante a suspensão do art. 366 do CPP exige urgência concreta e fundamentação na decisão originária; o mero decurso do tempo, a presença de defensor nomeado e a possibilidade de repetição não convalidam a medida nem os depoimentos dela decorrentes; mantida a nulidade, com nova oitiva facultada sob contraditório.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1105119.pdf
+- Ementa oficial:
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL NO HABEAS CORPUS. PRODUÇÃO ANTECIPADA DE PROVAS COM BASE NO ART. 366 DO CPP. NECESSIDADE DE FUNDAMENTAÇÃO CONCRETA. SÚMULA N. 455/STJ. NULIDADE DOS DEPOIMENTOS COLHIDOS DURANTE SUSPENSÃO PROCESSUAL. AGRAVO REGIMENTAL DESPROVIDO.
+  > I. Caso em exame
+  > 1. O recurso. Agravo regimental interposto contra decisão monocrática que, embora não tenha conhecido do habeas corpus, concedeu ordem de ofício para declarar a nulidade da decisão que determinou a produção antecipada de prova testemunhal durante a suspensão do processo de origem (art. 366 do CPP), com a consequente invalidação dos depoimentos então colhidos, determinando o retorno dos autos ao Juízo de origem para prosseguimento da instrução regular, facultada nova oitiva sob pleno contraditório.
+  > 2. Fato relevante. A decisão anulada limitou-se a determinar a oitiva de testemunhas e a nomear defensor para o ato, sem indicar risco concreto de perecimento da prova ou circunstância específica que justificasse a urgência; decisão posterior fundamentou-se apenas no mero “decurso do tempo” para justificar a antecipação probatória.
+  > 3. As decisões anteriores. O acórdão do Tribunal estadual havia afastado a alegação de nulidade, ressaltando a assistência por defensor nomeado, a possibilidade de renovação da prova e a ausência de prejuízo concreto à defesa; a decisão agravada reconheceu a invalidade da antecipação probatória por falta de motivação idônea.
+  > II. Questão em discussão
+  > 4. A questão em discussão consiste em saber se é válida a decisão que determinou a produção antecipada de provas com fundamento no art. 366 do Código de Processo Penal, sem demonstração concreta de urgência, e se a presença de defensor nomeado e a possibilidade de posterior repetição do ato afastam a nulidade, à luz da Súmula 455/STJ e do art. 563 do CPP.
+  > III. Razões de decidir
+  > 5. O art. 366 do CPP admite produção antecipada de provas apenas mediante motivação concreta sobre urgência e risco de perecimento; o mero decurso do tempo não basta enquanto justificativa idônea para a antecipação probatória, conforme orientação consolidada na Súmula 455/STJ e na Terceira Seção (EREsp 469.775/SP).
+  > 6. A decisão que deferiu a antecipação das oitivas de testemunhas é desprovida de fundamentação idônea, e a sua justificação em decisão posterior tampouco supre a ausência de motivação original exigida pelo art. 93, IX, da Constituição Federal.
+  > 7. A realização da oitiva na presença de defensor nomeado e a possibilidade futura de repetição não convalidam a antecipação probatória sem pressuposto legal e fundamentação idônea; o princípio pas de nullité sans grief (art. 563 do CPP) não convalida ato processual praticado durante a suspensão do processo sem a concreta demonstração de urgência da medida antecipatória.
+  > 8. Inaplicável o precedente suscitado pela instância de origem (REsp 1.959.984/PE), que admite aproveitamento de prova produzida em relação a corréu regularmente citado, pois não havia instrução em curso contra corréu; os depoimentos foram colhidos justamente durante a suspensão e incorporados ao acervo, inclusive referidos na decisão de pronúncia.
+  > 9. Reconhecida a invalidade, a nulidade atinge a decisão de antecipação, os depoimentos dela decorrentes e os atos decisórios que deles dependam, preservando-se atos processuais autônomos e facultando-se nova oitiva no curso regular da instrução, sob pleno contraditório.
+  > IV. Dispositivo e tese
+  > 10. Resultado do Julgamento: Agravo regimental desprovido.
+  > Tese de julgamento:
+  > 1. A produção antecipada de provas prevista no art. 366 do CPP exige fundamentação concreta de urgência, sendo insuficiente o mero decurso do tempo.
+  > 2. A motivação posterior não supre a ausência de fundamentação idônea na decisão originária que determinou a antecipação probatória.
+  > 3. A presença de defensor nomeado e a possibilidade de repetição futura do ato não convalidam a produção antecipada determinada sem demonstração de urgência; o princípio do art. 563 do CPP não afasta a nulidade do ato inválido.
+  > 4. Depoimentos colhidos durante a suspensão processual por decisão inválida não podem ser utilizados, devendo a instrução prosseguir regularmente, com preservação de atos autônomos e possibilidade de nova oitiva sob contraditório.
+  > (AgRg no HC n. 1.105.119/CE, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 10/12/2026, DJEN de 18/12/2026.)

@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 74 de 124 (decisões 731 a 740)
+# Acervo de Jurisprudência — Cury Advogados — parte 74 de 128 (decisões 731 a 740)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1118 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1163 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,135 +8,148 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 731. AREsp nº 3321210 / SP (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 03/11/2026.
-- Crime / Tema: Roubo · Reconhecimento de pessoa
-- Resumo: Reconhecimento feito só na delegacia, sem as regras do art. 226 do CPP e apenas reafirmado pela vítima em juízo, não prova a autoria sem outra prova independente (Tema 1.258/STJ). REsp da defesa provido para absolver, com extensão ao corréu (art. 580 do CPP).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3321210.pdf
-
-## 732. AREsp nº 3266856 / SP (STJ)
-- Decisão monocrática. Relator: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 03/11/2026.
-- Crime / Tema: Receptação · Fundada suspeita · Busca e apreensão
-- Resumo: Mudar de direção ou atravessar a rua ao avistar a polícia, sem outro dado objetivo, não é fundada suspeita para busca pessoal (art. 244 do CPP); a apreensão do celular e a consulta do IMEI são ilícitas por derivação. REsp da defesa provido; réu absolvido de receptação.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3266856.pdf
-
-## 733. AgRg no AREsp nº 3244311 / MG (STJ)
-- Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 03/11/2026.
-- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · ANPP
-- Resumo: Reconhecido o tráfico privilegiado, a redução entra no cálculo da pena mínima para o ANPP (art. 28-A do CPP), e a recusa do MP baseada só na gravidade abstrata do crime é inválida. Agravo do MP desprovido; autos voltam para o MP examinar o acordo de forma motivada.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3244311.pdf
+## 731. AgRg no REsp nº 2194927 / RS (STJ)
+- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 10/11/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
+- Resumo: A “lei do silêncio” não autoriza pronúncia só com depoimento policial retratado em juízo e relatos indiretos, sem outro elemento judicializado que corrobore (art. 155 do CPP). Despronúncia mantida; agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2194927.pdf
 - Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. ACORDO DE NÃO PERSECUÇÃO PENAL. TRÁFICO PRIVILEGIADO. RECUSA MINISTERIAL GENÉRICA. RETORNO DOS AUTOS PARA ANÁLISE DO ANPP. AGRAVO REGIMENTAL DESPROVIDO.
-  > I. Caso em exame
-  > 1. Agravo regimental interposto pelo órgão ministerial estadual contra decisão que deu provimento a recurso defensivo para determinar o retorno dos autos ao Ministério Público, a fim de que analise concretamente e justifique a (im)possibilidade de propositura de acordo de não persecução penal (ANPP) em favor do agravado.
-  > 2. Reconhecimento da causa especial de diminuição de pena do art. 33, § 4º, da Lei 11.343/2006 (tráfico privilegiado), com redução que autoriza, em tese, a aferição da pena mínima em abstrato inferior a 4 anos, nos termos do art. 28-A, § 1º, do CPP.
-  > 3. Recusa ministerial ao ANPP motivada de forma genérica e fundada em gravidade abstrata do delito. Decisão agravada mantida para oportunizar, na origem, a inauguração do procedimento de ANPP e a motivação concreta quanto à sua viabilidade, como requisito para manutenção dos efeitos da condenação.
-  > II. Questão em discussão
-  > 4. Há duas questões em discussão: (i) saber se, reconhecida a causa de diminuição do tráfico privilegiado, deve-se considerar as causas de redução para aferir a pena mínima em abstrato do art. 28-A do CPP e oportunizar ao Ministério Público a análise do ANPP; e (ii) saber se a recusa ministerial ao ANPP, fundada em gravidade abstrata e sem individualização de elementos concretos do caso, é suficiente para afastar a medida despenalizadora.
-  > III. Razões de decidir
-  > 5. O ANPP é faculdade do Ministério Público condicionada aos requisitos legais, mas a recusa deve ser motivada com dados concretos do caso. Fundamentação genérica, baseada na gravidade abstrata do tipo penal e em circunstâncias inerentes ao delito, não se mostra idônea para afastar a possibilidade de oferecimento do acordo.
-  > 6. O reconhecimento do tráfico privilegiado exige considerar, para fins do art. 28-A do CPP, as causas de diminuição aplicáveis, podendo resultar em pena mínima em abstrato inferior a 4 anos, o que autoriza a análise da viabilidade de ANPP.
-  > 7. A jurisprudência das Turmas do STJ reconhece a necessidade de retorno dos autos à origem para oportunizar a proposta de ANPP quando há desclassificação para o tráfico privilegiado, a fim de evitar o excesso de acusação (overcharging) em prejuízo da defesa.
-  > 8. No caso, ausentes elementos individualizados que demonstrem a insuficiência ou desnecessidade do ANPP, impõe-se manter a determinação de que o Ministério Público examine e motive, concretamente, a (im)possibilidade de propositura do acordo.
-  > IV. Dispositivo e tese
-  > 9. Resultado do Julgamento: Agravo regimental desprovido, mantida a determinação de retorno dos autos à origem para análise motivada da viabilidade de ANPP pelo Ministério Público.
-  > Tese de julgamento:
-  > 1. O reconhecimento do tráfico privilegiado impõe considerar as causas de diminuição para aferição da pena mínima em abstrato do art. 28-A do CPP, permitindo a análise da viabilidade de ANPP.
-  > 2. A recusa ministerial ao ANPP deve ser motivada com elementos concretos do caso; fundamentação genérica ou baseada em gravidade abstrata não é suficiente para afastar o oferecimento do acordo.
-  > 3. Havendo possível excesso de acusação decorrente da desclassificação para tráfico privilegiado, os autos devem retornar à origem para que o Ministério Público examine, de forma motivada, a proposta de ANPP.
-  > (AgRg no AREsp n. 3.244.311/MG, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 6/10/2026, DJEN de 3/11/2026.)
+  > AGRAVO REGIMENTAL NO RECURSO ESPECIAL. HOMICÍDIO QUALIFICADO. TRIBUNAL DO JÚRI. SUFICIÊNCIA PROBATÓRIA PARA PRONÚNCIA E CONDENAÇÃO. TESTEMUNHA PRESENCIAL QUE SE RETRATOU EM JUÍZO. DEPOIMENTO INDIRETO DE POLICIAL CIVIL. AUSÊNCIA DE ELEMENTOS CORROBORATIVOS AUTÔNOMOS. VIOLAÇÃO DO ART. 155 DO CPP. DESPRONÚNCIA. AGRAVO REGIMENTAL NÃO PROVIDO.
+  > 1. A jurisprudência do STF e desta Corte não desconhece o fenômeno da "lei do silêncio" que acomete testemunhas em crimes praticados em ambientes de criminalidade organizada. É natural que testemunhas, diante de ameaças concretas ou potenciais, recuem de seus depoimentos quando chamadas a depor em juízo.
+  > 2. Os precedentes citados pelo agravante apresentam uma característica essencial que os diferencia radicalmente do presente caso: em todos eles, havia outros elementos probatórios judicializados, independentes do depoimento retratado, que corroboravam a versão acusatória. Os precedentes do STF não autorizam a pronúncia com base exclusiva em depoimento policial retratado, apenas porque havia alegação de represálias. Autorizam a pronúncia quando, além da retratação compreensível, há outros elementos judicializados que corroborem a versão acusatória.
+  > 3. No caso concreto, não há nenhum elemento corroborativo autônomo. O quadro probatório se resume à seguinte estrutura: a) o depoimento policial da testemunha Manoela, retratado integralmente em juízo; b) o depoimento judicial do policial Celso, que narra o que Manoela lhe disse durante a fase investigativa; c) o depoimento do pai da vítima, Valdecir, que igualmente narra o que Manoela haveria dito na fase policial. Toda a cadeia probatória gravita em torno de uma única fonte de informação, a testemunha Manoela que, ouvida sob o crivo do contraditório, negou categoricamente o teor de seu depoimento policial. Não há imagens, perícias, interceptações, apreensões ou outro elemento material que corrobore, de forma independente, a autoria atribuída ao recorrente.
+  > 4. A autoria, que é o único elemento controvertido nos autos, só foi afirmada por Manoela no depoimento policial por ela retratado. O policial Celso não presenciou o crime; ele apenas narrou que Manoela, naquele momento, identificou os acusados. É precisamente nesse ponto que o seu depoimento se converte em prova indireta: para que sirva como indício de autoria, é imprescindível que se acredite no conteúdo da afirmação de Manoela, afirmação essa que ela própria revogou sob o contraditório.
+  > 5.A tentativa de manter a força probatória de um relato extrajudicial retratado por meio de testemunho indireto (de auditu) representa, na prática, burla ao comando do art. 155 do Código de Processo Penal, que veda a formação do convencimento judicial exclusivamente a partir de elementos informativos produzidos na fase investigativa. Embora a análise aprofundada das provas seja feita somente pelo Tribunal Popular, não se pode admitir a pronúncia do réu, dada a sua carga decisória, sem que haja sido atingido um standard probatório suficiente, que se situa entre o da simples preponderância de provas incriminatórias sobre as absolutórias (mera probabilidade ou hipótese acusatória mais provável que a defensiva) – típico do recebimento da denúncia – e o da certeza além de qualquer dúvida razoável (bard ou outro standard que se tenha por equivalente) – necessário somente para a condenação.
+  > 6. Exige-se para a pronúncia, portanto, elevada probabilidade de que o réu seja autor ou partícipe do delito a ele imputado (REsp n. 2.091.647/DF, Rel. Ministro Rogerio Schietti, 6ª T., DJe 3/10/2023). Esse standard não foi atingido. Os únicos elementos apontados para a autoria delitiva foram extraídos do inquérito policial e infirmados quando submetidos ao contraditório. Não havia como pronunciar o acusado com base nesse acervo, tampouco como mantê-lo submetido à jurisdição do Júri após a retratação integral da única testemunha que o vinculava ao crime. A despronúncia, portanto, não importa em impunidade definitiva: impede apenas que o acusado seja levado a julgamento sem o suporte probatório mínimo exigido pelo sistema processual penal constitucional.
+  > 7. Agravo regimental não provido.
+  > (AgRg no REsp n. 2.194.927/RS, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 3/11/2026, DJEN de 10/11/2026.)
 
-## 734. AgRg no AREsp nº 3270585 / BA (STJ)
-- Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 03/11/2026.
-- Crime / Tema: Roubo · Dosimetria
-- Resumo: No concurso formal próprio, o aumento vai de 1/6 a 1/2 conforme o número de crimes: com 6 ou mais, aplica-se 1/2, nunca 2/3 (art. 70 do CP). Agravo da defesa desprovido (Súmula 284/STF), mas HC de ofício reduz a pena dos três réus.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3270585.pdf
-- Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. SÚMULA N. 284/STF. AUSÊNCIA DE INDICAÇÃO CLARA DE DISPOSITIVO LEGAL VIOLADO. CONCURSO FORMAL DE CRIMES. APLICAR FRAÇÃO DE 1/2. AGRAVO REGIMENTAL NÃO PROVIDO. ORDEM DE HABEAS CORPUS CONCEDIDA DE OFÍCIO PARA REDUÇÃO DA PENA.
-  > I. Caso em exame
-  > 1. Agravo regimental contra decisão da Presidência que não conheceu o recurso especial, diante do óbice da Súmula 284/STF (ausência de indicação do dispositivo legal violado).
-  > 2. A defesa sustenta ter apontado expressamente o art. 70 do Código Penal e requer o conhecimento do recurso especial.
-  > 3. As instâncias ordinárias majoraram a pena em 2/3 pelo concurso formal de crimes, em roubo praticado mediante uma só ação com 10 vítimas.
-  > II. Questão em discussão
-  > 4. Há duas questões em discussão: (i) saber se a ausência de indicação clara e precisa dos dispositivos legais federais supostamente violados impede o conhecimento do recurso especial, com incidência da Súmula 284/STF; e (ii) saber se é possível, diante de flagrante ilegalidade na dosimetria pela aplicação de fração de 2/3 no concurso formal de crimes, conceder, de ofício, habeas corpus para aplicar a fração de 1/2 prevista no art. 70 do Código Penal.
-  > III. Razões de decidir
-  > 5. A ausência de indicação clara e precisa dos dispositivos legais federais violados nas razões do recurso especial caracteriza deficiência de fundamentação e atrai a incidência da Súmula 284/STF, o que impede o conhecimento do especial.
-  > 6. O art. 647-A do Código de Processo Penal autoriza a concessão de habeas corpus de ofício, quando verificada flagrante ilegalidade no curso do processo.
-  > 7. O art. 70 do Código Penal fixa a fração de aumento pelo concurso formal entre 1/6 e 1/2, devendo, em hipóteses de 6 ou mais infrações, aplicar-se a fração de 1/2; a majoração de 2/3 extrapola o limite legal.
-  > 8. Configurada a ilegalidade na fração do concurso formal, impõe-se a readequação da pena, com aplicação da fração de 1/2, mantendo-se, no mais, a condenação.
-  > IV. Dispositivo e tese
-  > 9. Resultado do Julgamento: Agravo regimental não provido; ordem de habeas corpus concedida de ofício para reduzir a pena mediante aplicação da fração de 1/2 no concurso formal de crimes.
-  > Tese de julgamento:
-  > 1. A ausência de indicação clara e precisa dos dispositivos legais federais supostamente violados impede o conhecimento do recurso especial, por incidência da Súmula 284/STF.
-  > 2. O órgão julgador pode conceder habeas corpus de ofício, nos termos do art. 647-A do CPP, quando verificada flagrante ilegalidade no curso do processo.
-  > 3. A fração de aumento pelo concurso formal de crimes deve observar os limites do art. 70 do CP, aplicando-se 1/2 quando praticadas 6 ou mais infrações, vedada a majoração acima desse patamar.
-  > (AgRg no AREsp n. 3.270.585/BA, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 6/10/2026, DJEN de 3/11/2026.)
-
-## 735. AgRg no AREsp nº 3248667 / PA (STJ)
-- Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 03/11/2026.
-- Crime / Tema: Crimes ambientais
-- Resumo: No crime do art. 50-A da Lei 9.605/1998, a natureza pública ou devoluta da área deve estar certificada antes do desmatamento; com a demarcação da terra indígena suspensa, a dúvida sobre a área e sobre o dolo leva à absolvição. Agravo do MPF desprovido (Súmula 7/STJ).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3248667.pdf
-- Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. CRIME AMBIENTAL. ART. 50-A DA LEI 9.605. TERRAS DE DOMÍNIO PÚBLICO OU DEVOLUTAS. DEMARCAÇÃO DE TERRA INDÍGENA. CERTIFICAÇÃO PRÉVIA. INSUFICIÊNCIA PROBATÓRIA. SÚMULA N. 7/STJ. AGRAVO REGIMENTAL DESPROVIDO.
-  > I. Caso em exame
-  > 1. Agravo regimental no agravo em recurso especial interposto pela acusação contra decisão que não conheceu do recurso especial, em face de acórdão absolutório quanto ao crime do Art. 50-A da Lei 9.605.
-  > 2. Instâncias ordinárias reconheceram inexistência de prova, em nível acima de dúvida razoável, de que o desmatamento ocorreu em “terras de domínio público ou devolutas” na data dos fatos, bem como incerteza quanto à natureza jurídica da área, afastando o dolo. Absolvição com fundamento no CPP, Art. 386, VII.
-  > 3. Decisão agravada manteve o acórdão absolutório e não conheceu do recurso especial por incidência da Súmula 7/STJ, ante a necessidade de revolvimento do conjunto fático-probatório.
-  > II. Questão em discussão
-  > 4. A questão em discussão consiste em saber se o conhecimento do recurso especial é obstado pela Súmula 7/STJ, por demandar reexame de fatos e provas para desconstituir a conclusão absolutória das instâncias ordinárias.
-  > III. Razões de decidir
-  > 5. Incide a Súmula 7/STJ, pois a reforma da conclusão do Tribunal de origem sobre insuficiência probatória e ausência de dolo exigiria novo exame do conjunto fático-probatório, providência inviável na via estreita do recurso especial.
-  > 6. A condenação penal exige prova robusta, segura e harmônica de autoria e materialidade, inclusive quanto ao elemento normativo do tipo; persistindo dúvida razoável sobre a natureza jurídica da área e o dolo, impõe-se a absolvição nos termos do CPP, Art. 386, VII.
-  > IV. Dispositivo e tese
-  > 7. Resultado do Julgamento: Agravo regimental desprovido, mantida a decisão que não conheceu do recurso especial.
-  > Tese de julgamento:
-  > 1. O reexame de fatos e provas para infirmar acórdão absolutório encontra óbice na Súmula 7/STJ em sede de recurso especial.
-  > 2. Persistindo dúvida razoável sobre a natureza jurídica da área e sobre o dolo, a absolvição deve ser mantida com fundamento no CPP, Art. 386, VII.
-  > (AgRg no AREsp n. 3.248.667/PA, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 6/10/2026, DJEN de 3/11/2026.)
-
-## 736. HC nº 279.008 / SP (STF)
-- Decisão monocrática. Relator: Min. Alexandre de Moraes. Primeira Turma. Publicado em 03/11/2026.
-- Crime / Tema: Tráfico de drogas · Porte de drogas para consumo pessoal
-- Resumo: Pequena quantidade de maconha (9,89 g), sem flagrante de venda nem petrechos de comércio, não sustenta a condenação por tráfico: aplica-se a presunção de uso do Tema 506/STF (RE 635.659). HC concedido após o trânsito em julgado para absolver (art. 386, III, do CPP).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-279008.pdf
-
-## 737. ARE nº 1.630.118 / GO (STF)
-- Decisão monocrática. Relator: Ministro Presidente. Presidência. Publicado em 03/11/2026.
-- Crime / Tema: Contravenções penais
-- Resumo: A perturbação do sossego (art. 42, III, da LCP) exige atingir uma multiplicidade de pessoas; o incômodo a uma só vítima não configura a contravenção. O STF negou seguimento ao ARE do MP (Súmula 279/STF e ofensa reflexa) e manteve a absolvição.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1630118.pdf
-
-## 738. RHC nº 278.721 / ES (STF)
-- Decisão monocrática. Relator: Min. André Mendonça. Segunda Turma. Publicado em 03/11/2026.
-- Crime / Tema: Tráfico de drogas · Ato infracional (ECA)
-- Resumo: No procedimento do ECA, o adolescente deve ser notificado pessoalmente para a audiência e ouvido como último ato da instrução (arts. 184 e 187 do ECA; art. 400 do CPP); a falta de oitiva é nulidade absoluta, que a defesa técnica não supre. RHC provido para anular a instrução e a sentença.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-278721.pdf
-
-## 739. AgRg no HC nº 1126685 / SP (STJ)
-- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 29/10/2026.
-- Crime / Tema: Execução penal
-- Resumo: Prévio recolhimento à prisão dispensado, em caso excepcional, para analisar a transferência da execução (art. 105 da LEP): o paciente reside com a família em outro estado. Agravo provido; ordem concedida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1126685.pdf
-
-## 740. AgRg no REsp nº 2265602 / MG (STJ)
-- Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 29/10/2026.
+## 732. AgRg no AgRg no AREsp nº 3019476 / RN (STJ)
+- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 10/11/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
-- Resumo: Condenação com punibilidade extinta há mais de 10 anos antes do novo crime não serve como maus antecedentes, ainda que o crime anterior seja grave (art. 59 do CP). Sem outros elementos, 68 g de crack e uma balança não justificam fração menor que 2/3 no tráfico privilegiado. Agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2265602.pdf
+- Resumo: Fama de traficante no meio policial e dados de celular declarados ilícitos não afastam o tráfico privilegiado; prova ilícita não serve nem na dosimetria. Minorante em 2/3 reconhecida no tráfico de insumo (art. 33, § 1º, I). Agravo provido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3019476.pdf
 - Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NO RECURSO ESPECIAL. TRÁFICO DE DROGAS. DOSIMETRIA. MAUS ANTECEDENTES. PARÂMETRO DECENAL JURISPRUDENCIAL. TRÁFICO PRIVILEGIADO. FRAÇÃO DA MINORANTE. AGRAVO REGIMENTAL DESPROVIDO.
-  > I. CASO EM EXAME
-  > 1. Agravo regimental interposto pelo Ministério Público do Estado de Minas Gerais contra decisão monocrática que conheceu e deu provimento ao recurso especial defensivo, com concessão de ordem de habeas corpus de ofício, para afastar a valoração negativa dos antecedentes, fixar a pena-base no mínimo legal, reconhecer a causa de diminuição do art. 33, § 4º, da Lei nº 11.343/2006 na fração de 2/3 e redimensionar a pena para 1 ano e 8 meses de reclusão, em regime aberto, com substituição por duas penas restritivas de direitos.
-  > 2. O agravante pretende a reforma da decisão para restabelecer o acórdão do Tribunal de origem que havia mantido a pena de 5 anos e 10 meses de reclusão, em regime semiaberto, e 583 dias-multa, com afastamento do tráfico privilegiado em razão dos maus antecedentes decorrentes de condenação anterior por roubo majorado cuja punibilidade foi extinta em 24/3/2009, tendo o novo delito ocorrido em 18/11/2023; subsidiariamente, requer a aplicação de fração inferior à máxima da minorante em razão da apreensão de 350 pedras de crack (68,4 g) e balança de precisão.
-  > II. QUESTÃO EM DISCUSSÃO
-  > 3. Há duas questões em discussão: (i) saber se, diante do lapso superior a dez anos entre a extinção da pena anterior e o novo delito, é juridicamente adequada a desconsideração dos maus antecedentes, à luz dos princípios da proporcionalidade, da razoabilidade, da vedação a penas de caráter perpétuo e do art. 59 do CP; e (ii) saber se, reconhecida a incidência do art. 33, § 4º, da Lei nº 11.343/2006, a fração máxima de 2/3 deve ser mantida ou modulada com base na natureza e quantidade da droga e na apreensão de balança de precisão, conforme o art. 42 da Lei nº 11.343/2006.
-  > III. RAZÕES DE DECIDIR
-  > 4. A uniformização jurisprudencial desta Corte admite, por critérios de proporcionalidade e isonomia, a neutralização dos maus antecedentes quando a extinção da punibilidade da condenação pretérita ocorreu há mais de dez anos em relação ao novo crime, vedando a perpetuidade dos efeitos penais negativos sem prazo legal e assegurando previsibilidade na dosimetria.
-  > 5. A gravidade abstrata do crime anterior não pode, por si só, prolongar indefinidamente a eficácia negativa dos antecedentes para além do parâmetro decenal, sob pena de esvaziar o limite temporal jurisprudencial e contrariar a vedação constitucional a penas de caráter perpétuo.
-  > 6. No caso, a extinção da punibilidade do roubo majorado ocorreu em 2009 e o novo crime foi praticado em 2023, com lapso superior a quatorze anos, razão pela qual é juridicamente adequada a desconsideração dos maus antecedentes e a fixação da pena-base no mínimo legal.
-  > 7. A incidência do art. 33, § 4º, da Lei nº 11.343/2006 é devida quando presentes a primariedade técnica, os bons antecedentes e a ausência de dedicação a atividades criminosas ou integração a organização criminosa, não havendo, na espécie, fundamento autônomo remanescente para afastar o benefício.
-  > 8. A modulação da fração da minorante não pode recriar, na terceira fase, agravamento já afastado na primeira fase sem base concreta adicional; a apreensão de 68,4 g de crack e de balança de precisão, dissociada de outros elementos, não justifica reduzir a fração ao mínimo e não supera o enquadramento típico, sendo adequada a aplicação da fração de 2/3 diante do perfil subjetivo do agente.
-  > IV. DISPOSITIVO
-  > 9. Agravo regimental não provido.
-  > (AgRg no REsp n. 2.265.602/MG, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 22/10/2026, DJEN de 29/10/2026.)
+  > AGRAVO REGIMENTAL NO AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. TRÁFICO DE INSUMO DESTINADO À PREPARAÇÃO DE DROGAS. REVISÃO CRIMINAL. CAUSA ESPECIAL DE DIMINUIÇÃO DE PENA. AFASTAMENTO COM BASE EM DADOS DE CELULAR DECLARADOS ILÍCITOS NA PRÓPRIA AÇÃO REVISIONAL E NA FAMA DE TRAFICANTE NO MEIO POLICIAL. FUNDAMENTAÇÃO INIDÔNEA. AGRAVO REGIMENTAL PROVIDO.
+  > 1. Para a aplicação da minorante prevista no § 4º do art. 33 da Lei de Drogas, é exigido, além da primariedade e dos bons antecedentes do acusado, que este não integre organização criminosa nem se dedique a atividades delituosas.
+  > 2. Se a existência de ações penais sem trânsito em julgado não pode justificar a negativa da minorante, com mais razão não é idôneo o afastamento do redutor com base na mera fama de traficante que o acusado teria no meio policial, desacompanhada de registro de incursões pretéritas apuradas ou de um mínimo de provas, sobretudo quando se trata de réu primário e de bons antecedentes.
+  > 3. A prova declarada ilícita é inadmissível no processo e deve ser desentranhada; não pode, por isso, servir de fundamento para nenhum juízo desfavorável ao acusado, inclusive na dosimetria da pena.
+  > 4. Não incide a Súmula n. 7 do STJ quando o exame da controvérsia prescinde do reexame de provas e basta a revaloração jurídica de fatos incontroversos, expressamente descritos no acórdão recorrido e nas demais decisões proferidas na própria ação.
+  > 5. Agravo regimental provido.
+  > (AgRg no AgRg no AREsp n. 3.019.476/RN, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 3/11/2026, DJEN de 10/11/2026.)
+
+## 733. HC nº 1113006 / PR (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 10/11/2026.
+- Crime / Tema: Execução penal · Excesso de prazo
+- Resumo: A demora irrazoável do Estado em realizar o exame criminológico obrigatório (Lei 14.843/2024) é constrangimento ilegal: o apenado não pode ficar em regime mais gravoso por falta de estrutura, situação muito similar à da SV 56. Ordem concedida para restaurar a progressão.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1113006.pdf
+- Ementa oficial:
+  > HABEAS CORPUS. EXECUÇÃO PENAL. PROGRESSÃO DE REGIME. EXAME CRIMINOLÓGICO. CRIME COMETIDO APÓS A VIGÊNCIA DA LEI N. 14.843/2024. PRECEDENTES. DEMORA IRRAZOÁVEL NA REALIZAÇÃO DO EXAME CRIMINOLÓGICO. EXCESSO DE PRAZO. PRINCÍPIO DA DURAÇÃO RAZOÁVEL DO PROCESSO. PRINCÍPIO DA INDIVIDUALIZAÇÃO DAS PENAS.
+  > 1. A norma que tornou obrigatória a realização de exame criminológico para fins de progressão de regime, art. 112, § 1º, da Lei de Execução Penal, com redação dada pela Lei n. 14.843/2024, possui caráter penal, não devendo retroagir para prejudicar os apenados. A regra se aplica ao caso concreto por ter o crime sido cometido depois da entrada em vigor da nova regra.
+  > 2. A retomada legal do exame criminológico como etapa obrigatória prévia à progressão de regime demanda estrutura adequada do sistema prisional. Sem melhoria nesse aparato, a consequência é que os apenados, mesmo com tempo para progredirem, suportarão regime prisional mais gravoso, circunstância essa muito parecida com aquela tratada na Súmula Vinculante 56/STF, que veda a manutenção dos apenados em regime mais gravoso por falta de vagas e determina medidas de desencarceramento.
+  > 3. No caso concreto, a progressão de regime foi concedida em 1º/12/2025, conforme assinatura digital da magistrada na decisão concessiva da progressão. Em 9/6/2026, o Tribunal local cassou a decisão concessiva e determinou a realização do exame criminológico. Em 14/8/2026 houve nomeação de psicóloga para realização da perícia. Ou seja, quase três meses após a determinação da realização do exame, o paciente ainda não teve apreciado o pedido de progressão de regime.
+  > 4. O apenado que permanece em regime fechado em razão da incapacidade do sistema em realizar a perícia suporta constrangimento ilegal por violação do princípio da individualização da pena e da duração razoável do processo.
+  > 5. Ordem concedida. Agravo regimental prejudicado.
+  > (HC n. 1.113.006/PR, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 3/11/2026, DJEN de 10/11/2026.)
+
+## 734. REsp nº 2265953 / PR (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 10/11/2026.
+- Crime / Tema: Ameaça · Violência doméstica
+- Resumo: Repetir na apelação as teses das alegações finais não viola a dialeticidade quando elas atacam os fundamentos da sentença. Autos voltam ao TJ para julgar o mérito.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2265953.pdf
+- Ementa oficial:
+  > RECURSO ESPECIAL. PENAL E PROCESSUAL PENAL. PRINCÍPIO DA DIALETICIDADE NA APELAÇÃO CRIMINAL. VIOLAÇÃO DOS ARTS. 593, I, E 600, CAPUT, AMBOS DO CPP. REPETIÇÃO DE TESES DAS ALEGAÇÕES FINAIS NAS RAZÕES RECURSAIS. APTIDÃO PARA IMPUGNAR OS FUNDAMENTOS DA SENTENÇA. CONHECIMENTO DO RECURSO. EFEITO DEVOLUTIVO EM PROFUNDIDADE. PRECEDENTES DO STJ.
+  > 1. A controvérsia cinge-se à suposta violação dos arts. 593, inciso I, e 600, caput, do Código de Processo Penal, diante do não conhecimento, pelo Tribunal de origem, das teses absolutórias por ausência de dialeticidade, em razão da repetição, nas razões de apelação, de argumentos já apresentados nas alegações finais.
+  > 2. A jurisprudência do Superior Tribunal de Justiça é firme no sentido de que a reprodução das teses dos memoriais finais nas razões de apelação não configura ofensa do princípio da dialeticidade quando apta a infirmar os fundamentos da sentença condenatória, sendo suficiente para o conhecimento do recurso, à luz do efeito devolutivo em profundidade.
+  > 3. No caso, as razões recursais enfrentaram os fundamentos da condenação, de modo que o óbice processual reconhecido pelo Tribunal de origem deve ser afastado, impondo-se o exame do mérito da apelação defensiva.
+  > 4. Recurso especial provido para determinar o retorno dos autos ao Tribunal de origem, a fim de que conheça da apelação e prossiga no julgamento do mérito.
+  > (REsp n. 2.265.953/PR, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 5/11/2026, DJEN de 10/11/2026.)
+
+## 735. REsp nº 2271088 / PR (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 10/11/2026.
+- Crime / Tema: Homicídio qualificado · Dosimetria
+- Resumo: O sofrimento de familiares e testemunhas, sem repercussão extraordinária, é inerente ao homicídio e não negativa as consequências do crime. Culpabilidade mantida (premeditação concreta, Tema 1.318/STJ, e múltiplos disparos). Recurso parcialmente provido; pena de 11 anos e 8 meses.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2271088.pdf
+- Ementa oficial:
+  > RECURSO ESPECIAL. DIREITO PENAL. HOMICÍDIO QUALIFICADO. DOSIMETRIA. PENA-BASE. CULPABILIDADE. PREMEDITAÇÃO. TEMA 1.318/STJ. FUNDAMENTAÇÃO CONCRETA. MÚLTIPLOS DISPAROS DE ARMA DE FOGO. MAIOR REPROVABILIDADE (MODUS OPERANDI). CONSEQUÊNCIAS DO CRIME. SOFRIMENTO DOS FAMILIARES E DAS TESTEMUNHAS. EFEITO INERENTE AO DELITO. AUSÊNCIA DE REPERCUSSÃO EXTRAORDINÁRIA. AFASTAMENTO DA VETORIAL. REDIMENSIONAMENTO DA PENA.
+  > 1. Nos termos do Tema 1.318/STJ, a premeditação autoriza a valoração negativa da culpabilidade quando não constitui elementar ou circunstância ínsita ao tipo penal, nem pressuposto para a incidência de agravante ou qualificadora, e está concretamente associada à maior reprovabilidade da conduta.
+  > 2. A forma pela qual a vítima foi chamada por terceira pessoa e alvejada nas proximidades de sua residência evidencia preparação prévia do crime e constitui fundamento idôneo para a negativação da culpabilidade, sem sobreposição com a qualificadora do recurso que dificultou a defesa da vítima.
+  > 3. O emprego de múltiplos disparos de arma de fogo, dois pelas costas e três pela frente, revela maior censurabilidade do modus operandi e também justifica a negativação da culpabilidade.
+  > 4. O sofrimento e o abalo emocional dos familiares e das testemunhas, desacompanhados da demonstração de repercussões concretas extraordinárias, constituem desdobramentos normalmente inerentes ao crime de homicídio e não autorizam a valoração negativa das consequências do delito.
+  > 5. Recurso especial parcialmente provido.
+  > (REsp n. 2.271.088/PR, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 5/11/2026, DJEN de 10/11/2026.)
+
+## 736. RHC nº 279.404 / SC (STF)
+- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 10/11/2026.
+- Crime / Tema: Furto · Dosimetria
+- Resumo: Regime inicial fechado é ilegítimo para pena de 3 anos, sem violência ou grave ameaça, em reincidente por furto qualificado: fixado o semiaberto de ofício. Insignificância afastada e condenação mantida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-279404.pdf
+
+## 737. HC nº 1142230 / AL (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/11/2026.
+- Crime / Tema: Homicídio no trânsito · Execução penal
+- Resumo: A guia de execução definitiva deve ser expedida sem esperar o cumprimento do mandado de prisão, para a defesa pedir os benefícios ao juízo da execução. Ordem concedida de ofício.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1142230.pdf
+
+## 738. RHC nº 277.484 / GO (STF)
+- Decisão monocrática. Relator: Min. André Mendonça. Segunda Turma. Publicado em 09/11/2026.
+- Crime / Tema: Roubo · Corrupção de menores
+- Resumo: Condenação baseada só em depoimento extrajudicial retratado em juízo não se sustenta. Absolvição do roubo majorado e da corrupção de menores (art. 386, VII, do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-277484.pdf
+
+## 739. AgRg no AREsp nº 3250597 / RJ (STJ)
+- Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 09/11/2026.
+- Crime / Tema: Prescrição
+- Resumo: Decisão da Corte IDH não afasta prescrição já consumada nem cria imprescritibilidade retroativa (art. 5º, XL, da CF); no caso, consumada em 2010, antes da denúncia e dos pronunciamentos internacionais. Agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3250597.pdf
+- Ementa oficial:
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. ATENTADO VIOLENTO AO PUDOR. REVOGADO ARTIGO 214 DO CÓDIGO PENAL. PRESCRIÇÃO PENAL. DECISÕES DA CORTE INTERAMERICANA DE DIREITOS HUMANOS. EFICÁCIA VINCULANTE E LIMITES. IRRETROATIVIDADE DA NORMA PENAL MAIS GRAVOSA. SÚMULA N. 83/STJ. AGRAVO REGIMENTAL DESPROVIDO.
+  > I. Caso em exame
+  > 1. O recurso. Agravo regimental em agravo em recurso especial interposto contra decisão monocrática que conheceu do agravo e não conheceu do recurso especial, mantendo acórdãos que declararam a extinção da punibilidade pela prescrição da pretensão punitiva (arts. 107, IV, e 109 do CP).
+  > 2. Fato relevante. O agravante invoca dispositivos infraconstitucionais e convencionais e sustenta a obrigatoriedade das decisões da Corte Interamericana de Direitos Humanos para afastar a prescrição “aos crimes cometidos no presente caso”, com autoridade de coisa julgada internacional e dever de cumprimento.
+  > 3. As decisões anteriores. A decisão agravada aplicou a Súmula n. 83/STJ e assentou a índole constitucional parcial da controvérsia, destacando a orientação firmada no REsp n. 1.798.903/RJ e no IDC n. 21/RJ. O acórdão recorrido fixou que os fatos ocorreram em 18/10/1994, que a prescrição se consumou em 19/10/2010, que a denúncia foi recebida em 19/6/2020 e que as decisões internacionais são posteriores (2017 e 2018).
+  > II. Questão em discussão
+  > 4. Há duas questões em discussão: (i) saber se dispositivos infraconstitucionais e convencionais permitem afastar a prescrição penal já consumada segundo o ordenamento jurídico brasileiro, com fundamento em decisão da Corte Interamericana de Direitos Humanos; e (ii) saber se incide a Súmula n. 83/STJ e se compete, em recurso especial, redefinir a prevalência de pronunciamento internacional sobre garantias constitucionais em matéria penal.
+  > III. Razões de decidir
+  > 5. O agravo regimental é tempestivo e conhecido, porém as razões não afastam os fundamentos da decisão agravada.
+  > 6. Em recurso especial, não cabe dirimir controvérsia que pressupõe restringir garantias constitucionais penais, ampliar hipóteses de imprescritibilidade ou definir a prevalência de decisão internacional sobre direitos fundamentais do art. 5º da Constituição Federal.
+  > 7. O art. 3º do CPP não autoriza analogia in malam partem para instituir imprescritibilidade ou afastar causa extintiva da punibilidade; a prescrição é matéria de direito penal material e se submete aos princípios da legalidade e da irretroatividade da norma penal mais gravosa.
+  > 8. O art. 502 do CPC não confere à sentença internacional natureza de lei penal nem aptidão para modificar retroativamente o regime prescricional da responsabilidade criminal individual.
+  > 9. O Decreto Legislativo n. 89/1998 e o Decreto n. 4.463/2002 não instituem hipóteses de imprescritibilidade, prazos prescricionais, nem causas de suspensão ou interrupção; o reconhecimento da competência contenciosa obrigatória da Corte Interamericana não atribui competência legislativa penal ao tribunal internacional.
+  > 10. Os arts. 62.1, 67 e 68.1 da Convenção Americana sobre Direitos Humanos disciplinam competência, definitividade e cumprimento das sentenças, mas não estabelecem imprescritibilidade penal nem autorizam o restabelecimento de pretensão punitiva extinta.
+  > 11. Os arts. 26 e 27 da Convenção de Viena sobre o Direito dos Tratados não constituem fonte autônoma de direito penal material apta a criar consequências penais desfavoráveis sem previsão normativa interna.
+  > 12. Os precedentes invocados, relativos à eficácia vinculante das decisões da Corte Interamericana e ao cumprimento de resoluções internacionais na execução penal, não enfrentam o afastamento retroativo da prescrição; incide a Súmula n. 83/STJ.
+  > 13. A Terceira Seção, no REsp n. 1.798.903/RJ e no IDC n. 21/RJ, firmou que a imprescritibilidade penal depende de fundamento normativo interno e não pode resultar de decisão internacional que produza agravamento retroativo do regime penal aplicável.
+  > 14. A aplicação direta de pronunciamentos internacionais posteriores (2017 e 2018) para afastar prescrição consumada em 19/10/2010, relativamente a fatos de 18/10/1994, equivaleria a admitir lex gravior retroativa, vedada pelo art. 5º, XL, da Constituição Federal e pelo art. 9º da Convenção Americana sobre Direitos Humanos.
+  > 15. A própria Corte Interamericana reconheceu limitação de competência ratione temporis quanto aos fatos anteriores ao reconhecimento da competência contenciosa pelo Estado brasileiro (10/12/1998) e consignou que investigações e processo penal devem observar a legislação interna, o que não autoriza a modificação retroativa do regime penal material.
+  > 16. A supralegalidade dos tratados de direitos humanos (RE n. 466.343/SP) não confere prevalência sobre garantias constitucionais penais nem atribui às decisões internacionais natureza de fonte autônoma de incriminação ou imprescritibilidade.
+  > 17. O Supremo Tribunal Federal, na Ext n. 1.362/DF, assentou que a qualificação de delitos como crimes contra a humanidade não afasta, por si só, a prescrição segundo o direito brasileiro; a prescritibilidade ou imprescritibilidade depende de previsão interna, ressalvadas as hipóteses do art. 5º, XLII e XLIV, da Constituição Federal.
+  > 18. O cumprimento das obrigações internacionais deve ser compatibilizado com a soberania nacional (CF, art. 1º, I) e com a supremacia da ordem constitucional interna; eventual responsabilidade internacional não autoriza, por si, o restabelecimento de pretensão punitiva extinta.
+  > IV. Dispositivo e tese
+  > 19. Resultado do Julgamento: Agravo regimental desprovido.
+  > Tese de julgamento:
+  > 1. O cumprimento das obrigações internacionais deve ser compatibilizado com a soberania nacional (CF, art. 1º, I) e com a supremacia da ordem constitucional interna; eventual responsabilidade internacional não autoriza, por si, o restabelecimento de pretensão punitiva extinta.
+  > 2. A imprescritibilidade penal exige fundamento normativo interno compatível com os princípios da legalidade, da reserva legal e da irretroatividade da norma penal mais gravosa.
+  > 3. A qualificação de delitos como crimes contra a humanidade não afasta, por si só, a prescrição segundo o direito brasileiro; a prescritibilidade ou imprescritibilidade depende de previsão interna, ressalvadas as hipóteses do art. 5º, XLII e XLIV, da Constituição Federal.
+  > (AgRg no AREsp n. 3.250.597/RJ, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 3/11/2026, DJEN de 9/11/2026.)
+
+## 740. AgRg no REsp nº 2282565 / MG (STJ)
+- Decisão colegiada. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 09/11/2026.
+- Crime / Tema: Tráfico de drogas · Dosimetria
+- Resumo: Em recurso exclusivo da defesa, a multa não pode subir, mesmo com redução da pena corporal (art. 617 do CPP). Agravo provido só nesse ponto; pena-base mantida (Súmula 7/STJ).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2282565.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NO RECURSO ESPECIAL. TRÁFICO DE DROGAS. 242 MICROTUBOS DE COCAÍNA (343 G). PENA-BASE. SÚMULA N. 7/STJ. PENA DE MULTA ELEVADA EM RECURSO EXCLUSIVO DA DEFESA. REFORMATIO IN PEJUS. AGRAVO REGIMENTAL PARCIALMENTE PROVIDO.
+  > I. Caso em exame
+  > 1. Agravo regimental contra decisão monocrática que deu parcial provimento ao recurso especial da defesa para absolver o agravante do crime de dano qualificado e restabelecer a majorante do art. 40, IV, da Lei n. 11.343/2006, com a absorção do porte ilegal de arma de fogo, e que não conheceu, pela Súmula n. 7/STJ, do pedido de redução da pena-base do tráfico, exasperada em razão da apreensão de 242 microtubos de cocaína, com cerca de 343 g.
+  > 2. A decisão agravada reduziu as penas privativas de liberdade, mas elevou a pena de multa de 801 para 905 dias-multa. O agravante sustenta reformatio in pejus quanto à multa e afirma que a revisão da pena-base exige apenas a revaloração jurídica de fato incontroverso.
+  > II. Questão em discussão
+  > 3. Há duas questões em discussão: (i) saber se, em recurso exclusivo da defesa, a pena de multa pode ser elevada em decorrência do restabelecimento da majorante do art. 40, IV, da Lei n. 11.343/2006; e (ii) saber se a pretensão de reduzir a pena-base do tráfico, exasperada com fundamento no art. 42 da mesma lei, esbarra na Súmula n. 7/STJ.
+  > III. Razões de decidir
+  > 4. O art. 617 do CPP veda o agravamento da pena em recurso exclusivo da defesa. A pena de multa é espécie autônoma de sanção (art. 32, III, do CP) e item próprio do dispositivo, que não pode ser elevado ainda que reduzidas as penas privativas de liberdade. A multa do tráfico fica limitada a 780 dias-multa, preservado-se o total de 801 dias-multa fixados na origem.
+  > 5. O Tribunal de origem aplicou o critério do art. 42 da Lei n. 11.343/2006 a dado concreto. A discussão sobre o peso atribuído à quantidade e à natureza da droga exige novo sopesamento da prova, diversamente da correção de critério jurídico aplicado sobre moldura fática já fixada.
+  > 6. As frações de 1/6 sobre a pena mínima e de 1/8 sobre o intervalo da pena cominada não vinculam o julgador na primeira fase da dosimetria, e o acréscimo de 1 ano e 6) meses, apoiado em circunstância preponderante, não revela desproporção manifesta.
+  > 7. No capítulo da pena-base, o recurso especial não indicou acórdão paradigma nem realizou cotejo analítico, de modo que não há divergência jurisprudencial a examinar.
+  > IV. Dispositivo
+  > 8. Agravo regimental parcialmente provido.
+  > (AgRg no REsp n. 2.282.565/MG, relatora Ministra Nilsoni de Freitas (Desembargadora Convocada do TJDFT), Sexta Turma, julgado em 5/11/2026, DJEN de 9/11/2026.)

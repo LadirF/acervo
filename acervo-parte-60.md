@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 60 de 124 (decisões 591 a 600)
+# Acervo de Jurisprudência — Cury Advogados — parte 60 de 128 (decisões 591 a 600)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1118 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1163 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,62 +8,62 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 591. HC nº 1116671 / SP (STJ)
-- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Homicídio qualificado · Prisão e medidas cautelares
-- Resumo: O art. 312, § 2º, do CPP exige fatos novos e contemporâneos para a preventiva; cautelares cumpridas por seis anos sem intercorrências afastaram a necessidade da prisão.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1116671.pdf
+## 591. HC nº 1145338 / RJ (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Homicídio qualificado · Tráfico de drogas · Execução penal
+- Resumo: A negativa de progressão apoiada em evasão remota (2011) exige motivação individualizada que enfrente a evolução posterior (comportamento excepcional, trabalho), embora o histórico integral possa ser considerado e o requisito objetivo não gere direito automático; ordem de ofício cassou o acórdão e mandou o juízo reapreciar, sem conceder a progressão.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145338.pdf
 
-## 592. HC nº 1143980 / SP (STJ)
-- Decisão monocrática. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Prisão e medidas cautelares
-- Resumo: Primariedade e quantidade não expressiva de droga (cerca de 20 g) tornam proporcionais e suficientes as cautelas do art. 319 do CPP, em lugar da preventiva por tráfico; ordem concedida em parte.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1143980.pdf
+## 592. HC nº 1145879 / DF (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Cannabis medicinal
+- Resumo: O cultivo artesanal de Cannabis para fins medicinais não preenche a tipicidade material da Lei 11.343/2006 quando comprovada a necessidade médica; HC não conhecido, salvo-conduto concedido de ofício nos limites da prescrição médica.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145879.pdf
 
-## 593. HC nº 1142779 / SE (STJ)
-- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
-- Resumo: A preventiva não se sustenta na mera presunção de dedicação ao tráfico (art. 312 do CPP), e 90 g de cocaína não bastam, por si, para prender agente primária; ordem concedida para responder em liberdade, sem prejuízo de nova custódia fundamentada.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1142779.pdf
+## 593. HC nº 1114313 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: Gravidade abstrata dos crimes, reincidência, longa pena e falta grave antiga (2018) não bastam para negar o livramento condicional, ainda que se considere todo o histórico prisional (Tema 1.161/STJ); ordem de ofício cassou o acórdão e mandou o juízo da execução conceder o livramento, salvo novos impedimentos.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1114313.pdf
 
-## 594. HC nº 1107325 / PE (STJ)
-- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Dosimetria
-- Resumo: Anulado o júri por iniciativa exclusiva da defesa, a pena do novo julgamento não pode superar a da sentença anulada (vedação à reformatio in pejus indireta), ainda que o novo Conselho de Sentença afaste o privilégio; pena reduzida de 12 anos e 6 meses para 12 anos.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1107325.pdf
+## 594. HC nº 1114288 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Furto · Execução penal
+- Resumo: O art. 12, § 2º, do Decreto 12.790/2025 presume hipossuficiência do assistido pela Defensoria e dispensa reparação do dano para o indulto; ordem determinou novo exame dos demais requisitos.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1114288.pdf
 
-## 595. HC nº 1144067 / SC (STJ)
-- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Tráfico de drogas
-- Resumo: A omissão do tribunal sobre tese defensiva relevante, deduzida na apelação e reiterada nos embargos, é flagrante ilegalidade; anulado o julgamento dos embargos para novo exame, sem afastar a condenação e rejeitada a quebra da cadeia de custódia.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144067.pdf
+## 595. HC nº 1115617 / PR (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: A portaria que regula a inserção do atestado de trabalho no sistema não pode impedir o exame da remição (art. 126 da LEP) quando a própria administração descumpre o art. 129; HC não conhecido, ordem de ofício para o juízo da execução verificar a autenticidade do atestado e examinar o pedido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1115617.pdf
 
-## 596. HC nº 1144287 / SC (STJ)
-- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
-- Resumo: Natureza e quantidade da droga devem ser vistas em conjunto ao modular a minorante do art. 33, § 4º, e 8,1 g de cocaína é montante inerente ao tipo; fração elevada a 2/3 de ofício, mantida a condenação por tráfico.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144287.pdf
+## 596. HC nº 1145587 / PR (STJ)
+- Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Contrabando e descaminho · Prisão e medidas cautelares · Cabimento do HC
+- Resumo: Não se mantém preso quem só não pagou a fiança, havendo cautelares do art. 319 do CPP suficientes; superada a Súmula 691, ordem concedida para aguardar o processo em liberdade, sem pagamento prévio da fiança, que continua fixada.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145587.pdf
 
-## 597. HC nº 1134947 / CE (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
-- Resumo: A pronúncia não se sustenta só em elementos do inquérito e em testemunho indireto, mesmo ratificado em juízo (CPP, arts. 155 e 413; Tema 1.260/STJ); paciente impronunciado de ofício.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1134947.pdf
+## 597. HC nº 1145208 / RS (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Cannabis medicinal
+- Resumo: O plantio de maconha para fins medicinais não preenche a tipicidade material da Lei 11.343/2006 e autoriza salvo-conduto para cultivo e importação de sementes, comprovada a necessidade médica; HC não conhecido, ordem concedida de ofício nos limites do laudo agronômico e da prescrição.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145208.pdf
 
-## 598. HC nº 1130211 / SP (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Organização criminosa · Crimes contra a saúde pública e as relações de consumo · Prisão e medidas cautelares · Excesso de prazo
-- Resumo: A demora estatal em citar o réu preso (CPP, art. 360), sem relação com a complexidade da causa, configura excesso de prazo (CF, art. 5º, LXXVIII); preventiva relaxada e substituída por cautelares.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1130211.pdf
+## 598. HC nº 1144527 / SP (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: O art. 9º, XV, do Decreto 12.790/2025 dispensa a reparação do dano quando presumida a incapacidade econômica (art. 12, § 2º, I: assistência pela Defensoria Pública), sem exigir voluntariedade ou arrependimento; HC não conhecido, ordem de ofício para o Juízo da execução prosseguir na análise do indulto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144527.pdf
 
-## 599. RHC nº 231846 / SP (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Corrupção passiva
-- Resumo: A sustentação oral é assegurada por lei federal (Lei 8.906/1994, art. 7º, § 2º-B, VI) no agravo contra decisão monocrática que não conhece de habeas corpus, e o regimento local não a afasta; anulado o julgamento do agravo para novo, com intimação da defesa.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-231846.pdf
+## 599. HC nº 1117613 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Roubo · Receptação · Execução penal
+- Resumo: A Lei 14.843/2024 não retroage para exigir exame criminológico por fatos anteriores, e gravidade ou saldo de pena não bastam; ordem restabeleceu a progressão sem exame.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1117613.pdf
 
-## 600. HC nº 1145096 / SP (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Furto · Prisão e medidas cautelares
-- Resumo: A preventiva não se sustenta em escalada (qualificadora do furto), antecedentes remotos, fuga imediata ao flagrante e situação de rua e dependência química (arts. 312, § 4º, e 282, § 6º, do CPP); revogada de ofício, com cautelares diversas.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145096.pdf
+## 600. HC nº 1116802 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: A perda de dias remidos por falta grave exige fundamentação concreta (arts. 57 e 127 da LEP), e fração máxima de 1/3 com motivação genérica é ilegal; ordem de ofício cassou a perda para nova decisão, mantidas a falta grave, a regressão e a data-base.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1116802.pdf

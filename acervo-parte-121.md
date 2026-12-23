@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 121 de 124 (decisões 1201 a 1210)
+# Acervo de Jurisprudência — Cury Advogados — parte 121 de 128 (decisões 1201 a 1210)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1118 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1163 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,102 +8,109 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 1201. Súmula nº 220 (STJ)
+## 1201. Súmula nº 534 (STJ)
+- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
+- Súmula aprovada pela Terceira Seção em 10/06/2015. Publicado em 15/06/2015.
+- Crime / Tema: Execução penal
+- Resumo: Falta grave interrompe o prazo para progressão de regime, que recomeça da infração.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-534.pdf
+- Ementa oficial:
+  > A prática de falta grave interrompe a contagem do prazo para a progressão de regime de cumprimento de pena, o qual se reinicia a partir do cometimento dessa infração.
+  > (Súmula n. 534, Terceira Seção, julgado em 10/6/2015, DJe de 15/6/2015.)
+
+## 1202. Súmula nº 535 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 12/05/1999. Publicado em 19/05/1999.
-- Crime / Tema: Prescrição
-- Resumo: A reincidência não influi no prazo da prescrição da pretensão punitiva.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-220.pdf
+- Súmula aprovada pela Terceira Seção em 10/06/2015. Publicado em 15/06/2015.
+- Crime / Tema: Execução penal
+- Resumo: Falta grave não interrompe o prazo para comutação de pena ou indulto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-535.pdf
 - Ementa oficial:
-  > A reincidência não influi no prazo da prescrição da pretensão punitiva.
-  > (Súmula n. 220, Terceira Seção, julgado em 12/5/1999, DJ de 19/5/1999.)
+  > A prática de falta grave não interrompe o prazo para fim de comutação de pena ou indulto.
+  > (Súmula n. 535, Terceira Seção, julgado em 10/6/2015, DJe de 15/6/2015.)
 
-## 1202. Súmula nº 208 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 27/05/1998. Publicado em 03/06/1998.
-- Crime / Tema: Crimes contra a Administração Pública · Competência
-- Resumo: Prefeito que desvia verba sujeita a prestação de contas a órgão federal responde na Justiça Federal.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-208.pdf
-- Ementa oficial:
-  > Compete à Justiça Federal processar e julgar prefeito municipal por desvio de verba sujeita a prestação de contas perante órgão federal.
-  > (Súmula n. 208, Terceira Seção, julgado em 27/5/1998, DJ de 3/6/1998.)
-
-## 1203. Súmula nº 209 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 27/05/1998. Publicado em 03/06/1998.
-- Crime / Tema: Crimes contra a Administração Pública · Competência
-- Resumo: Prefeito que desvia verba já incorporada ao patrimônio municipal responde na Justiça Estadual.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-209.pdf
-- Ementa oficial:
-  > Compete à Justiça Estadual processar e julgar prefeito por desvio de verba transferida e incorporada ao patrimônio municipal.
-  > (Súmula n. 209, Terceira Seção, julgado em 27/5/1998, DJ de 3/6/1998.)
-
-## 1204. Súmula nº 200 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 22/10/1997. Publicado em 29/10/1997.
-- Crime / Tema: Crimes de falso · Competência
-- Resumo: Uso de passaporte falso: competente o juízo federal do lugar da consumação.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-200.pdf
-- Ementa oficial:
-  > O juízo federal competente para processar e julgar acusado de crime de uso de passaporte falso é o do lugar onde o delito se consumou.
-  > (Súmula n. 200, Terceira Seção, julgado em 22/10/1997, DJ de 29/10/1997.)
-
-## 1205. Súmula nº 191 (STJ)
+## 1203. Súmula nº 536 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 25/06/1997. Publicado em 01/08/1997.
-- Crime / Tema: Prescrição · Pronúncia · Tribunal do Júri
-- Resumo: A pronúncia interrompe a prescrição, mesmo que o Júri depois desclassifique o crime.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-191.pdf
+- Súmula aprovada pela Terceira Seção em 10/06/2015. Publicado em 15/06/2015.
+- Crime / Tema: Violência doméstica · Suspensão condicional do processo
+- Resumo: Sursis processual e transação penal não se aplicam aos delitos da Lei Maria da Penha.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-536.pdf
 - Ementa oficial:
-  > A pronúncia é causa interruptiva da prescrição, ainda que o Tribunal do Júri venha a desclassificar o crime.
-  > (Súmula n. 191, Terceira Seção, julgado em 25/6/1997, DJ de 1/8/1997.)
+  > A suspensão condicional do processo e a transação penal não se aplicam na hipótese de delitos sujeitos ao rito da Lei Maria da Penha.
+  > (Súmula n. 536, Terceira Seção, julgado em 10/6/2015, DJe de 15/6/2015.)
 
-## 1206. Súmula nº 192 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 25/06/1997. Publicado em 01/08/1997.
-- Crime / Tema: Execução penal · Competência
-- Resumo: Condenado pela Justiça Federal, Militar ou Eleitoral em presídio estadual: execução pelo juízo estadual.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-192.pdf
-- Ementa oficial:
-  > Compete ao juízo das execuções penais do Estado a execução das penas impostas a sentenciados pela Justiça Federal, Militar ou Eleitoral, quando recolhidos a estabelecimentos sujeitos a administração estadual.
-  > (Súmula n. 192, Terceira Seção, julgado em 25/6/1997, DJ de 1/8/1997.)
-
-## 1207. Súmula nº 171 (STJ)
+## 1204. Súmula nº 526 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 23/10/1996. Publicado em 31/10/1996.
-- Crime / Tema: Dosimetria
-- Resumo: Lei especial com prisão e multa cumulativas: é vedado substituir a prisão por multa.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-171.pdf
+- Súmula aprovada pela Terceira Seção em 13/05/2015. Publicado em 18/05/2015.
+- Crime / Tema: Execução penal
+- Resumo: Falta grave por crime doloso na execução dispensa o trânsito em julgado da condenação por esse crime.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-526.pdf
 - Ementa oficial:
-  > Cominadas cumulativamente, em lei especial, penas privativa de liberdade e pecuniária, é defeso a substituição da prisão por multa.
-  > (Súmula n. 171, Terceira Seção, julgado em 23/10/1996, DJ de 31/10/1996.)
+  > O reconhecimento de falta grave decorrente do cometimento de fato definido como crime doloso no cumprimento da pena prescinde do trânsito em julgado de sentença penal condenatória no processo penal instaurado para apuração do fato.
+  > (Súmula n. 526, Terceira Seção, julgado em 13/5/2015, DJe de 18/5/2015.)
 
-## 1208. Súmula nº 164 (STJ)
+## 1205. Súmula nº 527 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 13/05/2015. Publicado em 18/05/2015.
+- Crime / Tema: Execução penal
+- Resumo: Medida de segurança não pode durar mais que o máximo da pena abstrata do delito.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-527.pdf
+- Ementa oficial:
+  > O tempo de duração da medida de segurança não deve ultrapassar o limite máximo da pena abstratamente cominada ao delito praticado.
+  > (Súmula n. 527, Terceira Seção, julgado em 13/5/2015, DJe de 18/5/2015.)
+
+## 1206. Súmula Vinculante nº 45 (STF)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula vinculante aprovada pelo Plenário em 08/04/2015. Publicado em 17/04/2015.
+- Crime / Tema: Tribunal do Júri · Competência
+- Resumo: A competência do Júri prevalece sobre foro por prerrogativa previsto só na Constituição estadual.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sv-45.pdf
+- Ementa oficial:
+  > A competência constitucional do Tribunal do Júri prevalece sobre o foro por prerrogativa de função estabelecido exclusivamente pela Constituição Estadual.
+  > (STF, Súmula Vinculante n. 45, Tribunal Pleno, aprovada em 8/4/2015, DJe de 17/4/2015.)
+
+## 1207. Súmula nº 520 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 25/03/2015. Publicado em 06/04/2015.
+- Crime / Tema: Execução penal
+- Resumo: Saída temporária é ato jurisdicional; não pode ser delegada ao diretor do presídio.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-520.pdf
+- Ementa oficial:
+  > O benefício de saída temporária no âmbito da execução penal é ato jurisdicional insuscetível de delegação à autoridade administrativa do estabelecimento prisional.
+  > (Súmula n. 520, Terceira Seção, julgado em 25/3/2015, DJe de 6/4/2015.)
+
+## 1208. Súmula nº 522 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 14/08/1996. Publicado em 23/08/1996.
-- Crime / Tema: Crimes contra a Administração Pública
-- Resumo: Ex-prefeito continua sujeito a processo pelos crimes do art. 1º do DL 201/1967 após o fim do mandato.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-164.pdf
+- Súmula aprovada pela Terceira Seção em 25/03/2015. Publicado em 06/04/2015.
+- Crime / Tema: Crimes de falso
+- Resumo: Atribuir-se falsa identidade perante a polícia é crime, mesmo em alegada autodefesa.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-522.pdf
 - Ementa oficial:
-  > O prefeito municipal, após a extinção do mandato, continua sujeito a processo por crime previsto no art. 1. do Dec. Lei n. 201, de 27/02/67.
-  > (Súmula n. 164, Terceira Seção, julgado em 14/8/1996, DJ de 23/8/1996.)
+  > A conduta de atribuir-se falsa identidade perante autoridade policial é típica, ainda que em situação de alegada autodefesa.
+  > (Súmula n. 522, Terceira Seção, julgado em 25/3/2015, DJe de 6/4/2015.)
 
-## 1209. Súmula nº 165 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 14/08/1996. Publicado em 23/08/1996.
-- Crime / Tema: Competência · Crimes contra a administração da justiça
-- Resumo: Falso testemunho em processo trabalhista é da Justiça Federal.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-165.pdf
+## 1209. REsp nº 1388440 / ES (STJ)
+- Decisão colegiada. Relator: Min. Nefi Cordeiro. Sexta Turma. Publicado em 17/03/2015.
+- Crime / Tema: Crimes contra a saúde pública e as relações de consumo · Prescrição
+- Resumo: Mutatio libelli: se a denúncia imputa dolo, condenar por culpa exige aditamento do MP (art. 384 do CPP), mesmo com pena menor. Sentença anulada e prescrição reconhecida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-1388440.pdf
 - Ementa oficial:
-  > Compete à Justiça Federal processar e julgar crime de falso testemunho cometido no processo trabalhista.
-  > (Súmula n. 165, Terceira Seção, julgado em 14/8/1996, DJ de 23/8/1996.)
+  > RECURSO ESPECIAL. CRIME CONTRA AS RELAÇÕES DE CONSUMO. EXPOR À VENDA MERCADORIAS IMPRÓPRIAS AO CONSUMO. VIOLAÇÃO AO ART. 619 DO CPP. NEGATIVA DE PRESTAÇÃO JURISDICIONAL. INEXISTÊNCIA. FUNDAMENTAÇÃO SUFICIENTE AO DESLINDE DA CONTROVÉRSIA. SENTENÇA. DESCLASSIFICAÇÃO DA CONDUTA DOLOSA PARA CULPOSA. INOBSERVÂNCIA DO ART. 384, CAPUT, DO CPP. MUTATIO LIBELLI. VIOLAÇÃO AO PRINCÍPIO DA CORRELAÇÃO ENTRE A ACUSAÇÃO E A SENTENÇA. ANULAÇÃO DA SENTENÇA. SUPERVENIÊNCIA DA PRESCRIÇÃO DA PRETENSÃO PUNITIVA. EXTINÇÃO DA PUNIBILIDADE.
+  > 1. Não importa negativa de prestação jurisdicional o acórdão que adota fundamentação contrária aos interesses da parte, mas suficiente ao deslinde da controvérsia.
+  > 2. O fato imputado aos réus na inicial acusatória, em especial a forma de cometimento do delito, da qual se infere o elemento subjetivo, deve guardar correspondência com aquele reconhecido na sentença, a teor do princípio da correlação entre a acusação e a sentença.
+  > 3. Encerrada a instrução criminal, concluindo-se que as condutas dos recorrentes subsumem-se à modalidade culposa do tipo penal e ausente a descrição de circunstância elementar, atinente ao elemento subjetivo do injusto na denúncia, imperativa a observância da regra inserta no art. 384, caput, do CPP, ainda que a nova modalidade de delito comine pena inferior, baixando-se os autos ao Ministério Público para aditar a inicial, sob pena violação ao princípio da ampla defesa e contraditório.
+  > 4. Transcorrido o prazo prescricional de 4 anos (art. 109, V, c/c 110, § 1º, do CP), desde o recebimento da denúncia até a presente data, considerando-se a inexistência de outro marco interruptivo em face da anulação da sentença condenatória, verifica-se a prescrição da pretensão punitiva do Estado.
+  > 5. Recurso parcialmente provido para anular a sentença condenatória e julgar extinta a punibilidade dos recorrentes.
+  > (REsp n. 1.388.440/ES, relator Ministro Nefi Cordeiro, Sexta Turma, julgado em 5/3/2015, DJe de 17/3/2015.)
 
-## 1210. Súmula nº 151 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 14/02/1996. Publicado em 26/02/1996.
-- Crime / Tema: Contrabando e descaminho · Competência
-- Resumo: Contrabando ou descaminho: competência pela prevenção do juízo federal do lugar da apreensão.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-151.pdf
+## 1210. ApCrim nº 1.0522.13.000319-0/001 (TJMG)
+- Decisão colegiada. Relator: Juiz convocado Amauri Pinto Ferreira; redator do acórdão: Des. Doorgal Andrada. 4ª Câmara Criminal. Publicado em 27/01/2015.
+- Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Acesso da defesa às provas
+- Resumo: Documentos juntados pela acusação nas contrarrazões, sem vista à defesa, causam nulidade absoluta por cerceamento de defesa. Processo anulado desde a remessa ao Tribunal, para a defesa se manifestar sobre eles. Decisão por maioria, vencido o relator.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-apcrim-1-0522-13-000319.pdf
 - Ementa oficial:
-  > A competência para o processo e julgamento por crime de contrabando ou descaminho define-se pela prevenção do juízo federal do lugar da apreensão dos bens.
-  > (Súmula n. 151, Terceira Seção, julgado em 14/2/1996, DJ de 26/2/1996.)
+  > APELAÇÃO CRIMINAL. DOCUMENTOS JUNTADOS EM CONTRARRAZÕES, SEM VISTA À DEFESA. VIOLAÇÃO AOS PRINCÍPIOS CONSTITUCIONAIS DO CONTRADITÓRIO E DA AMPLA DEFESA. NULIDADE ABSOLUTA. PRELIMINAR ACOLHIDA.
+  > - A juntada de documentos pela acusação, nas contrarrazões, sem vista à defesa sobre tais documentos, ocasiona cerceamento de defesa, ensejando a nulidade absoluta do feito, por violação aos princípios constitucionais do contraditório e da ampla defesa.
+  > - Preliminar de nulidade acolhida.
+  > V.V.
+  > APELAÇÃO CRIMINAL - CRIME PREVISTO NO ART. 12 DA LEI Nº 10.826/03 - PRELIMINARES - NULIDADE DO PROCESSO - DESRESPEITO ÀS REGRAS DE CONEXÃO E VIOLAÇÃO AOS PRINCÍPIOS DO CONTRADITÓRIO E DA AMPLA DEFESA - INOCORRÊNCIA - ABSOLVIÇÃO - IMPOSSIBILIDADE - ESTADO DE NECESSIDADE E ERRO DE PROIBIÇÃO - CAUSAS EXCLUDENTES DE ILICITUDE E DE CULPABILIDADE NÃO CARACTERIZADAS - REDUÇÃO DO VALOR DA MULTA E DA PRESTAÇÃO PECUNIÁRIA - INVIABILIDADE - PRELIMINARES REJEITADAS E RECURSO DESPROVIDO - ERRO MATERIAL NA SENTENÇA - CORREÇÃO DE OFÍCIO. - Uma vez proferida sentença definitiva em um dos feitos, não há falar em conexão, pois, nesse caso, a unidade dos processos somente ocorrerá em sede de execução, nos termos do disposto no art. 82 do CPP. - Para que haja a configuração do estado de necessidade, é mister que haja uma situação de perigo atual, o que não ocorreu no caso em comento. - É pouco crível que uma pessoa de diligência normal desconheça a proibição de se portar arma de fogo sem a devida autorização legal, mormente após a grande repercussão gerada em torno da campanha pelo desarmamento. - A redução, nesta seara recursal, do valor da prestação pecuniária imposta ao apelante na sentença afigura-se francamente inoportuna, nada impedindo, contudo, que o acusado formule o pedido que entender conveniente perante o Juízo da Execução. - Constatado erro material na fixação da pena, deve-se proceder à sua correção de ofício.
+  > (TJMG, Apelação Criminal n. 1.0522.13.000319-0/001, relator Juiz de Direito Convocado Amauri Pinto Ferreira, relator para o acórdão Desembargador Doorgal Andrada, 4ª Câmara Criminal, julgado em 16/1/2014, publicado em 27/1/2015.)

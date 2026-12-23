@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 5 de 124 (decisões 41 a 50)
+# Acervo de Jurisprudência — Cury Advogados — parte 5 de 128 (decisões 41 a 50)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1118 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1163 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,135 +8,92 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 41. AgRg no REsp nº 2250059 / AL (STJ)
-- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/12/2026.
-- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
-- Resumo: A pronúncia não pode se apoiar só em elementos do inquérito e em testemunhos indiretos, que não "judicializam" a investigação (art. 155 do CPP); o relato do corréu colhido apenas na fase policial e não reproduzido em juízo não basta. Agravo do MP desprovido, mantida a impronúncia.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2250059.pdf
+## 41. REsp nº 2310704 / GO (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 21/12/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Dosimetria
+- Resumo: No Júri, a pena-base não pode subir por fato que corresponde a qualificadora não descrita na denúncia, não admitida na pronúncia nem submetida aos jurados (art. 59 do CP); recurso do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2310704.pdf
+
+## 42. AREsp nº 3431699 / TO (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 21/12/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
+- Resumo: Encomendar a droga e usar terceiro para recebê-la não mostra, sem outro dado concreto, dedicação ao crime; e natureza e variedade já valoradas na pena-base não reduzem a fração do tráfico privilegiado (Temas 1.154 e 1.241/STJ); minorante em 2/3 e pena de 1 ano e 10 meses, mantido o semiaberto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3431699.pdf
+
+## 43. HC nº 1154075 / SP (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 21/12/2026.
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: O tribunal não pode acrescentar, no julgamento do HC, fundamentos que o juiz não usou na preventiva; réu aparentemente primário, crime sem violência e pouca droga autorizam trocar a prisão por cautelares.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1154075.pdf
+
+## 44. REsp nº 2279067 / SC (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 21/12/2026.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Fundada suspeita · Inviolabilidade de domicílio
+- Resumo: A abordagem baseada só no fato de o réu sair de residência supostamente associada ao tráfico não satisfaz a fundada suspeita do art. 244 do CPP, e o ingresso domiciliar sem mandado exige fundadas razões prévias e objetivas; ilícitas a busca e as provas derivadas (art. 157 do CPP), restabeleceu-se a sentença absolutória, com extensão aos corréus (art. 580 do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2279067.pdf
 - Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NO RECURSO ESPECIAL. HOMICÍDIO. TRIBUNAL DO JÚRI. DECISÃO DE PRONÚNCIA. INDÍCIOS SUFICIENTES DE AUTORIA. DECLARAÇÕES EXTRAJUDICIAIS DE CORRÉU. TESTEMUNHOS INDIRETOS. AUSÊNCIA DE CORROBORAÇÃO POR PROVA PRODUZIDA SOB O CONTRADITÓRIO JUDICIAL. IMPOSSIBILIDADE DE PRONÚNCIA FUNDAMENTADA EXCLUSIVAMENTE EM ELEMENTOS INFORMATIVOS DO INQUÉRITO POLICIAL. ART. 155 DO CPP. NECESSIDADE DE DEMONSTRAÇÃO INDIVIDUALIZADA DOS ELEMENTOS DO CRIME. RESTABELECIMENTO DA SENTENÇA DE IMPRONÚNCIA. AGRAVO REGIMENTAL IMPROVIDO.
-  > I. Caso em exame
-  > 1. Agravo regimental interposto pelo Ministério Público do Estado de Alagoas contra decisão monocrática que deu provimento ao recurso especial para restabelecer sentença de impronúncia de acusada por homicídio. O agravante sustenta que a decisão de pronúncia encontra respaldo no interrogatório judicial da acusada, em que teria confirmado declarações prestadas na fase inquisitorial e admitido haver atraído a vítima ao local de uma emboscada, bem como em depoimentos dos pais da vítima e em outros elementos probatórios. Defende a existência de indícios suficientes de participação no crime e requer a manutenção da pronúncia, com a submissão da acusada a julgamento pelo Tribunal do Júri.
-  > II. Questão em discussão
-  > 2. Há duas questões em discussão: (i) saber se a pronúncia pode se fundamentar exclusivamente em elementos informativos do inquérito e em testemunhos indiretos para demonstrar autoria/ participação, à luz do art. 155 do CPP; e (ii) saber se há, nos autos, prova produzida sob contraditório judicial apta a corroborar os elementos extrajudiciais invocados pela acusação.
-  > III. Razões de decidir
-  > 3. A pronúncia exige lastro probatório mínimo obtido sob contraditório judicial, sendo inviável sua fundamentação exclusiva em elementos oriundos do inquérito, ressalvadas as provas irrepetíveis, cautelares e antecipadas previstas na parte final do art. 155 do CPP.
-  > 4. Testemunhos indiretos, ainda que colhidos em juízo, não comprovam autoria ou participação e não “judicializam” dados da investigação; cada elemento do crime deve ser demonstrado por prova direta submetida ao contraditório.
-  > 5. No caso, inexiste prova judicial autônoma apta a corroborar os elementos inquisitoriais: a principal imputação decorre de relato do corréu colhido exclusivamente na fase inquisitorial, não reproduzido em juízo, o que torna inviável a pronúncia.
-  > IV. Dispositivo
-  > 6. Resultado do Julgamento: Agravo regimental improvido.
-  > (AgRg no REsp n. 2.250.059/AL, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 10/12/2026, DJEN de 16/12/2026.)
+  > DIREITO PROCESSUAL PENAL. RECURSO ESPECIAL E AGRAVO EM RECURSO ESPECIAL. TRÁFICO DE DROGAS E ASSOCIAÇÃO PARA O MESMO FIM. APREENSÃO TOTAL DE 269,8 G DE MACONHA E 34 COMPRIMIDOS (SUBSTÂNCIA QUÍMICA MDA) COM MASSA LÍQUIDA DE 22,6 DG. NULIDADE. BUSCA PESSOAL E DOMICILIAR. INGRESSO SEM MANDADO OU AUTORIZAÇÃO DO MORADOR. FUNDADA SUSPEITA. AUSÊNCIA. SENTENÇA ABSOLUTÓRIA RESTABELECIDA.
+  > 1. A abordagem baseada exclusivamente no fato de o recorrente sair de residência supostamente associada ao tráfico, desacompanhada de elementos objetivos e concretos referidos à posse de corpo de delito, não satisfaz o standard de fundada suspeita do art. 244 do Código de Processo Penal, sobretudo diante da inexistência de apreensão de ilícitos na busca pessoal e de contradições nos relatos policiais sobre o odor.
+  > 2. O ingresso domiciliar sem mandado exige fundadas razões prévias e objetivas de flagrante delito, as quais não se verificaram no caso. A suposta visualização de objetos ocorreu apenas após a transposição do portão, sem autorização válida, e a inviolabilidade do domicílio não se afasta por informações vagas.
+  > 3. A descoberta posterior de objetos ilícitos não convalida a ausência de justa causa anterior à diligência.
+  > 4. Reconhecida a ilegalidade da busca pessoal e do ingresso domiciliar, aplica-se o art. 157 do Código de Processo Penal e a teoria dos frutos da árvore envenenada, impondo-se a nulidade das provas e das derivadas, com restabelecimento da sentença absolutória.
+  > 5. Ficam prejudicadas as demais teses recursais relativas à materialidade e autoria, ao tráfico privilegiado e à dosimetria da pena.
+  > 6. Presentes idênticas circunstâncias fáticas em relação aos corréus, os efeitos da decisão são estendidos, nos termos do art. 580 do Código de Processo Penal.
+  > 7. Recurso especial de Vilmar Matheus Farias de Jesus provido para absolvê-lo da imputação do art. 33, caput (manter em depósito, guardar), c/c o art. 40, caput, inciso III (imediações de local de trabalho coletivo) e art. 35, caput, todos da Lei n. 11.343/2006, com extensão dos efeitos aos corréus, nos termos do art. 580 do CPP. Prejudicado o agravo em recurso especial dos corréus Bruno da Rosa de Mattos Silva, Jeferson Vieira de Aquino e Maria Eduarda de Oliveira Kretzer em razão da extensão dos efeitos desta decisão.
+  > (REsp n. 2.279.067/SC, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 17/12/2026, DJEN de 21/12/2026.)
 
-## 42. AgRg no REsp nº 2288339 / MG (STJ)
-- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/12/2026.
-- Crime / Tema: Furto
-- Resumo: Sem perícia conclusiva, a qualificadora da escalada (art. 155, § 4º, II, do CP) só se prova por outros meios em situações excepcionais, com provas robustas e inequívocas (arts. 158 e 167 do CPP). Testemunho de que o muro era fácil de pular e confissão frágil não bastaram. Agravo do MP desprovido, qualificadora afastada.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2288339.pdf
+## 45. REsp nº 2269708 / MG (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 21/12/2026.
+- Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Fundada suspeita
+- Resumo: A busca veicular do art. 244 do CPP exige fundada suspeita baseada em indícios objetivos contemporâneos; passagens policiais, sem conduta concreta que justifique a revista, não validam a diligência nem suas provas derivadas, e o recurso do MP foi improvido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2269708.pdf
 - Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL NO RECURSO ESPECIAL. FURTO QUALIFICADO PELA ESCALADA. LAUDO PERICIAL INCONCLUSIVO. INEXISTÊNCIA DE OUTRAS PROVAS ROBUSTAS. AGRAVO REGIMENTAL IMPROVIDO.
-  > I. Caso em exame
-  > 1. Agravo regimental interposto contra decisão que negou provimento ao recurso especial interposto pelo Parquet, mantendo o acórdão recorrido que afastou a qualificadora da escalada no crime de furto.
-  > II. Questão em discussão
-  > 2. A questão em discussão consiste em saber se a qualificadora da escalada, prevista no art. 155, § 4º, II, do Código Penal, pode ser mantida sem exame pericial conclusivo quando existirem outros meios de prova.
-  > III. Razões de decidir
-  > 3. O exame de corpo de delito direto é indispensável nas infrações que deixam vestígios, podendo ser suprido por prova testemunhal ou outros meios apenas quando o delito não deixar vestígios, estes tiverem desaparecido ou as circunstâncias do crime não permitirem a confecção do laudo (CPP, arts. 158 e 167).
-  > 4. A Terceira Seção desta Corte Superior tem admitido, em situações excepcionais, a comprovação das qualificadoras do art. 155, § 4º, I e II, do CP, por meios probatórios idôneos e robustos distintos do exame pericial direto, quando aptos a evidenciar de forma inequívoca o rompimento de obstáculo ou a escalada (v.g., imagens de câmeras de segurança e depoimentos convergentes).
-  > 5. No caso, a qualificadora foi afastada pelo Tribunal de Justiça, por entender que os autos não contariam com conjunto probatório robusto para sua incidência, a saber: depoimento do funcionário da Prefeitura, que afirmou ter visto o réu pulando o muro, mas que "Há pouca dificuldade para pular para dentro do pátio" (e-STJ, fl. 395); e com a frágil confissão do réu, que alegou ter entrado por uma cerca lateral mais baixa.
-  > IV. Dispositivo
-  > 6. Resultado do Julgamento: Agravo regimental improvido.
-  > (AgRg no REsp n. 2.288.339/MG, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 10/12/2026, DJEN de 16/12/2026.)
+  > RECURSO ESPECIAL. PENAL E PROCESSUAL PENAL. ART. 244 DO CÓDIGO DE PROCESSO PENAL. BUSCA VEICULAR. FUNDADA SUSPEITA. LICITUDE DA PROVA. INEXISTÊNCIA DE INDÍCIOS OBJETIVOS CONTEMPORÂNEOS. RESULTADO DA DILIGÊNCIA NÃO SUPRE A AUSÊNCIA DE JUSTA CAUSA.
+  > 1. O acórdão recorrido enfrentou diretamente os arts. 240, § 2º, e 244 do Código de Processo Penal, concluindo que a revista minuciosa do veículo foi deflagrada exclusivamente após a constatação de passagens policiais dos ocupantes, sem denúncia anônima qualificada, monitoramento prévio ou conduta concreta apta a elevar o grau de suspeição. Nessa moldura, não se configurou a fundada suspeita exigida pelo art. 244 do Código de Processo Penal.
+  > 2. A tese de licitude da diligência, calcada em mosaico de circunstâncias (abordagem noturna, registros criminais e deslocamento para reunião de torcida organizada), não infirmou a ratio decidendi, pois tais elementos foram delimitados como mero contexto da fiscalização administrativa, não como causa da busca penal, que se apoiou apenas em antecedentes.
+  > 3. O resultado da diligência não convalida sua origem. Reconhecida a ausência de justa causa, mantêm-se a nulidade das provas diretas e derivadas (art. 157 do Código de Processo Penal) e a absolvição pela falta de prova autônoma da materialidade (art. 386, II, do Código de Processo Penal).
+  > 4. Recurso especial improvido.
+  > (REsp n. 2.269.708/MG, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 15/12/2026, DJEN de 21/12/2026.)
 
-## 43. AgRg no HC nº 1092456 / PE (STJ)
-- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/12/2026.
-- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia
-- Resumo: A pronúncia exige indícios de autoria com elevada probabilidade, em provas sob contraditório (art. 413 do CPP): moto saindo das imediações da casa do réu, diálogos de corréu sobre entrega de arma e armas apreendidas sem perícia que as ligue ao crime são presunções. Agravo do MP desprovido, mantida a impronúncia.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1092456.pdf
+## 46. AgRg no HC nº 1057519 / SP (STJ)
+- Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 21/12/2026.
+- Crime / Tema: Roubo · Confissão espontânea · Dosimetria
+- Resumo: A confissão, ainda que parcial ou qualificada, atenua a pena quando o acusado admite fato integrante do tipo; sem multirreincidência e com fato anterior à publicação do acórdão do Tema 1.194/STJ, a atenuante compensa integralmente a reincidência; mantida a pena reduzida para 5 anos e 3 meses de reclusão, em regime fechado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1057519.pdf
 - Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL NO HABEAS CORPUS. TRIBUNAL DO JÚRI. DECISÃO DE PRONÚNCIA. STANDARD PROBATÓRIO. INDÍCIOS INSUFICIENTES DE AUTORIA. IMPRONÚNCIA MANTIDA. AGRAVO REGIMENTAL IMPROVIDO.
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL NO HABEAS CORPUS. ROUBO IMPRÓPRIO. WRIT SUBSTITUTIVO. CONCESSÃO DE ORDEM DE OFÍCIO. DOSIMETRIA DA PENA. CONFISSÃO PARCIAL. ATENUANTE E COMPENSAÇÃO COM REINCIDÊNCIA. MODULAÇÃO DO TEMA N. 1.194/STJ. AGRAVO REGIMENTAL NÃO PROVIDO.
   > I. Caso em exame
-  > 1. O agravo regimental foi interposto pelo Ministério Público estadual contra decisão monocrática que não conheceu do habeas corpus, mas concedeu a ordem de ofício para impronunciar o acusado em ação penal por crime doloso contra a vida.
-  > 2. A pronúncia teve como suporte: análise de imagens de câmeras de segurança para rastrear a motocicleta utilizada no crime e sua partida das imediações da residência do acusado; apreensão de armas de fogo em mandado de busca domiciliar; Relatório de Análise de Aparelho Telefônico com diálogos atribuídos a corréu recolhido que mencionariam entrega de arma; reconhecimento, em juízo, do autor material por testemunha. O acusado negou a autoria e não há prova técnica que vincule as armas apreendidas ao fato.
+  > 1. Agravo regimental interposto pelo órgão ministerial contra a decisão que não conheceu do habeas corpus por ser substitutivo de recurso especial e, de ofício, concedeu a ordem para redimensionar a pena imposta ao paciente pela prática do crime previsto no art. 157, § 1º, do Código Penal.
   > II. Questão em discussão
-  > 3. A questão em discussão consiste em saber se os elementos indiciários apontados (imagens de câmeras de segurança, Relatório de Análise de Aparelho Telefônico, apreensão de armas e reconhecimento em juízo) atingem o standard probatório exigido pelo art. 413 do CPP para a decisão de pronúncia, evidenciando, com elevada probabilidade, indícios suficientes de autoria ou participação do acusado.
+  > 2. A questão em discussão consiste em saber se, embora inadmissível o habeas corpus substitutivo, é possível a concessão de ordem de ofício para redimensionar a pena do agravado, com a aplicação da atenuante da confissão e sua compensação integral com a agravante da reincidência.
   > III. Razões de decidir
-  > 4. A decisão de pronúncia demanda certeza da materialidade e a existência de indícios suficientes de autoria ou participação, com elevado grau de probabilidade, assentados em provas produzidas sob o crivo do contraditório.
-  > 5. Os elementos referidos pelo agravante — partida de motocicleta das imediações da residência do acusado, diálogos atribuídos a corréu que mencionariam entrega de arma, apreensão de armas e reconhecimento do autor material — não demonstram, com elevada probabilidade, o conhecimento e a efetiva participação do acusado na suposta empreitada homicida, revelando presunções não corroboradas por provas claras e convincentes.
-  > 6. A inexistência de prova técnica que relacione as armas apreendidas ao crime e a negativa de autoria do acusado fragiliza decisivamente a narrativa acusatória e não autoriza a submissão do acusado a julgamento popular.
+  > 3. A Terceira Seção desta Corte firmou orientação pela inadmissibilidade do habeas corpus substitutivo de recurso próprio, ressalvada a concessão de ofício, com base no art. 654, § 2º, do CPP, quando presente flagrante ilegalidade cognoscível de plano, sem necessidade de revolvimento do acervo probatório.
+  > 4. A confissão espontânea, ainda que parcial ou qualificada, deve ser reconhecida como circunstância atenuante quando o acusado admite fato que integra o tipo penal, conforme a jurisprudência consolidada do STJ.
+  > 5. Ausente multirreincidência e tratando-se de fatos anteriores à publicação do acórdão do Tema Repetitivo 1.194/STJ, aplica-se o entendimento anteriormente consolidado, que admite a compensação integral da atenuante da confissão com a agravante da reincidência.
   > IV. Dispositivo
-  > 7. Resultado do Julgamento: Agravo regimental improvido.
-  > (AgRg no HC n. 1.092.456/PE, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 10/12/2026, DJEN de 16/12/2026.)
+  > 6. Agravo regimental não provido.
+  > (AgRg no HC n. 1.057.519/SP, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 17/12/2026, DJEN de 21/12/2026.)
 
-## 44. AgRg no HC nº 1115921 / SC (STJ)
-- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/12/2026.
-- Crime / Tema: Execução penal · Prisão e medidas cautelares
-- Resumo: O recolhimento domiciliar noturno e nos dias de folga (art. 319, V, do CPP) é detraído da pena sem exigir homogeneidade com o regime fixado (Tema 1.155/STJ), e a repercussão geral reconhecida no STF (Tema 1.454) não suspende essa tese. Agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1115921.pdf
-- Ementa oficial:
-  > EXECUÇÃO PENAL. AGRAVO REGIMENTAL NO HABEAS CORPUS. DETRAÇÃO. PERÍODO DE SUBMISSÃO À MEDIDA CAUTELAR DE RECOLHIMENTO DOMICILIAR NOTURNO E NOS DIAS DE FOLGA. TEMA REPETITIVO N. 1.155. INEXIGÊNCIA DE HOMOGENEIDADE COM O REGIME PRISIONAL. REPERCUSSÃO GERAL RECONHECIDA PELO STF. AUSÊNCIA DE SUSPENSÃO. AGRAVO IMPROVIDO.
-  > I. Caso em exame
-  > 1. Trata-se de agravo regimental interposto pelo Ministério Público contra decisão monocrática que não conheceu do habeas corpus, mas concedeu a ordem, de ofício, para determinar ao Juízo da execução que reconheça a detração dos períodos em que o paciente esteve submetido à medida cautelar prevista no art. 319, V, do CPP.
-  > II. Questão em discussão
-  > 2. As duas questões em discussão consistem em saber: (i) se o período de submissão à medida cautelar de recolhimento domiciliar noturno e nos dias de folga (art. 319, V, do CPP) deve ser detraído da pena privativa de liberdade, independentemente de homogeneidade com o regime prisional fixado; e (ii) se o reconhecimento de repercussão geral da matéria pelo STF suspende a aplicação do Tema repetitivo n. 1.155.
-  > III. Razões de decidir
-  > 3. A Terceira Seção desta Corte, no Tema repetitivo n. 1.155, ampliou o alcance do instituto para permitir o cômputo, na pena privativa de liberdade, do tempo de submissão à medida cautelar diversa da prisão consubstanciada no "recolhimento domiciliar no período noturno e nos dias de folga" (art. 319, V, do CPP), com ou sem monitoramento eletrônico, por se tratar de medida a qual, ainda que de forma parcial ou momentânea, "atinge diretamente a liberdade de locomoção do investigado". Naquele julgamento, assentou-se também que, no cálculo do benefício, as horas de recolhimento domiciliar obrigatório devem ser somadas e convertidas em dias, desprezada a fração remanescente – correspondente a período inferior a 24 horas –, conforme demonstram as teses firmadas pela Terceira Seção.
-  > 4. A Quinta e a Sexta Turmas do STJ, ao aplicarem o Tema repetitivo n. 1.155, têm ressaltado a impossibilidade de condicionar a detração à homogeneidade entre a medida cautelar de recolhimento domiciliar obrigatório e o regime prisional fixado na sentença ou, ainda, à submissão prévia do sentenciado a regime aberto ou a livramento condicional.
-  > 5. O fato de a Suprema Corte ter reconhecido a existência de repercussão geral dessa questão (Tema n. 1.454) – ainda sem julgamento – não suspende a aplicação da tese firmada pelo STJ no Tema repetitivo n. 1.155.
-  > 6. No caso concreto, as instâncias ordinárias negaram ao paciente a detração dos períodos em que, durante a liberdade provisória, esteve submetido à medida cautelar de recolhimento domiciliar no período noturno e nos dias de folga (art. 319, V, do CPP), em contrariedade ao entendimento firmado por esta Corte Superior.
-  > IV. Dispositivo
-  > 7. Agravo regimental improvido.
-  > (AgRg no HC n. 1.115.921/SC, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 10/12/2026, DJEN de 16/12/2026.)
+## 47. HC nº 1152763 / SP (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 21/12/2026.
+- Crime / Tema: Tráfico de drogas · Porte de drogas para consumo pessoal · Testemunho indireto
+- Resumo: Confissão extrajudicial e relato inquisitorial de suposto comprador não sustentam, por si sós, condenação por tráfico (art. 155 do CPP); com 4,53 g de crack e R$ 29,00 e sem prova judicial da mercancia, desclassifica-se para o art. 28 da Lei 11.343/2006, em HC concedido de ofício.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1152763.pdf
 
-## 45. AgRg no HC nº 1127163 / SP (STJ)
-- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/12/2026.
-- Crime / Tema: Execução penal
-- Resumo: A exigência geral de exame criminológico da Lei 14.843/2024 (art. 112, § 1º, da LEP) não alcança crimes cometidos até 10/4/2024; para eles, só decisão fundada nas peculiaridades do caso (Súmula 439/STJ; SV 26). Agravo do MPF desprovido, mantida a progressão ao semiaberto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1127163.pdf
-- Ementa oficial:
-  > EXECUÇÃO PENAL. AGRAVO REGIMENTAL NO HABEAS CORPUS. PROGRESSÃO DE REGIME. EXIGÊNCIA DE EXAME CRIMINOLÓGICO. RECURSO IMPROVIDO.
-  > I. Caso em exame
-  > 1. Trata-se de agravo regimental interposto pelo Ministério Público contra decisão monocrática que não conheceu do habeas corpus e, não obstante, concedeu a ordem, de ofício, para restabelecer a decisão do Juízo da execução, que havia deferido ao paciente a progressão para o regime semiaberto sem a realização de exame criminológico.
-  > II. Questão em discussão
-  > 2. As duas questões em discussão consistem em saber: (i) se a exigência de exame criminológico, na execução de pena por crime praticado antes da vigência da Lei n. 14.843/2024, pode fundar-se na aplicação imediata da lei nova; e (ii) se o julgamento monocrático do habeas corpus sem prévia vista ao Ministério Público acarreta nulidade.
-  > III. Razões de decidir
-  > 3. A exigibilidade de exame criminológico para a aferição do requisito subjetivo para a progressão de regime sujeita-se a dois regimes jurídicos distintos: (a) um aplicável à execução de pena pela prática de delito cometido até 10/4/2024; e (b) outro aplicável à execução de pena relacionada a crime cometido a partir de 11/4/2024, quando entrou em vigor a Lei n. 14.843/2024. Isso porque a Lei n. 14.843/2024 – a qual promoveu alterações nas redações do art. 112, § 1º, e do art. 114, II, da LEP para tornar obrigatório o exame criminológico na análise da progressão de regime – configura novatio legis in pejus de natureza material que, por respeito à garantia prevista no art. 5º, XL, da CR, não alcança os crimes praticados antes de sua vigência. Daí a subsistência do regime anterior para esses fatos, ainda que a execução prossiga sob a lei nova.
-  > 4. No (a) regime anterior, a exigência do exame criminológico é excepcional: cabe ao Juízo da execução determiná-la apenas quando as peculiaridades do caso a justifiquem, em decisão fundamentada. O ônus de motivar recai, portanto, sobre a exigência. É o que se extrai da Súmula n. 439 do STJ e, ainda, da Súmula Vinculante n. 26 do STF. No (b) regime posterior, a exigência do exame criminológico é a regra: a lei nova determina que os resultados do exame sejam considerados na análise da progressão de regime, independentemente de justificativa relacionada às peculiaridades do caso.
-  > 5. Na espécie, o paciente cumpre pena por delito praticado em dezembro de 2023, ou seja, antes da entrada em vigor da Lei n. 14.843/2024 e, portanto, somente poderá ser submetido a exame criminológico se as peculiaridades do caso o justificarem, em decisão judicial fundamentada, já que a lei nova não alcança os crimes anteriores à sua vigência.
-  > 6. A respeito dessa justificativa, esta Corte Superior tem, em inúmeros julgados, diferenciado os fundamentos inidôneos dos idôneos para justificar a imposição do exame criminológico em execuções de penas por delitos anteriores à Lei n. 14.843/2024.
-  > 7. Por um lado, entre os fundamentos considerados inidôneos para justificar a imposição do exame criminológico, tem-se: a aplicação imediata da Lei n. 14.843/2024 à execução de crime anterior à sua vigência, a gravidade abstrata do delito praticado pelo apenado, a longa pena a cumprir ou, ainda, a existência de faltas disciplinares cometidas em período longínquo e já reabilitadas.
-  > 8. Por outro lado, entre os fundamentos considerados idôneos para justificar a imposição do exame criminológico, encontram-se o comportamento desabonador do apenado durante a execução – notadamente, ante a existência de faltas disciplinares recentes, alcançadas ou não pela reabilitação –, o risco acentuado de reincidência – diante, por exemplo, de prática sucessiva ou reiterada de crimes ou da existência de ações penais em andamento – ou a existência de indícios de envolvimento com organização criminosa. Além disso, a gravidade concreta do delito, quando as circunstâncias da prática revelem elementos relevantes sobre a personalidade do agente, também tem sido considerada fundamento idôneo para justificar a cautela consubstanciada na imposição do exame criminológico.
-  > 9. No caso concreto, o Tribunal de origem impôs o exame criminológico com base exclusivamente na aplicação imediata da redação dada pela Lei n. 14.843/2024 ao art. 112, § 1º, da LEP, fundamento inidôneo para exigir a realização do exame.
-  > 10. Embora seja necessária, em regra, a abertura de prazo para manifestação do Parquet antes do julgamento do writ, as disposições estabelecidas nos arts. 64, III, e 202 do Regimento Interno desta Corte e no art. 1º do Decreto-lei n. 552/1969 não afastam do relator o poder de decidir monocraticamente o habeas corpus se o acórdão impugnado for contrário à jurisprudência dominante desta Corte Superior ou do Supremo Tribunal Federal (art. 34, XVIII, "b", do RISTJ e Súmula n. 568 do STJ).
-  > 11. Para conferir maior celeridade aos habeas corpus e garantir a efetividade das decisões judiciais que versam sobre o direito de locomoção, bem como por se tratar de medida necessária para assegurar a viabilidade dos trabalhos da Terceira Seção, a jurisprudência desta Corte admite o julgamento monocrático do writ impetrado contra decisão manifestamente contrária ao entendimento do STJ e do STF, não havendo falar em nulidade, pois a concessão de vista ao Parquet Federal, ainda que posterior, atinge o seu propósito, diante da interposição do agravo regimental, que submete a matéria ao Colegiado.
-  > IV. Dispositivo
-  > 12. Agravo regimental improvido.
-  > (AgRg no HC n. 1.127.163/SP, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 10/12/2026, DJEN de 16/12/2026.)
+## 48. AREsp nº 3444261 / MS (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 21/12/2026.
+- Crime / Tema: Tráfico de drogas · Ato infracional (ECA)
+- Resumo: Representações em andamento não configuram a reiteração do art. 122, II, do ECA; a internação de adolescente primário por ato análogo a tráfico, sem violência ou grave ameaça, não pode se fundar na gravidade abstrata (Súmula 492/STJ); cassada a internação, outra medida deve ser fixada.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3444261.pdf
 
-## 46. REsp nº 2284150 / SP (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/12/2026.
-- Crime / Tema: Execução penal
-- Resumo: No indulto por crime patrimonial sem violência (art. 9º, XV, do Decreto 12.790/2025), a assistência pela Defensoria ou o dia-multa no mínimo presume a incapacidade econômica (art. 12, § 2º) e dispensa a reparação do dano. A presunção é relativa e cede, por exemplo, com advogado particular. Recurso provido, indulto restabelecido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2284150.pdf
+## 49. AREsp nº 3382085 / MS (STJ)
+- Decisão monocrática. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 18/12/2026.
+- Crime / Tema: Violência doméstica · Dosimetria
+- Resumo: A agravante do art. 61, II, "f", do CP não se soma à lesão corporal do art. 129, § 13, sem fundamento autônomo: a referência genérica ao contexto doméstico é bis in idem; recurso do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3382085.pdf
 
-## 47. REsp nº 2307067 / DF (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/12/2026.
-- Crime / Tema: Roubo · Dosimetria
-- Resumo: Na pena-base, cada circunstância negativa tem como parâmetro 1/6 da pena mínima ou 1/8 do intervalo entre mínima e máxima, valendo o mais benéfico ao réu; fração diversa exige fundamentação concreta (art. 59 do CP; Tema 1.351/STJ). Adotado 1/6 pelos antecedentes: pena do roubo reduzida de 6 anos e 4 meses para 6 anos, 2 meses e 20 dias.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2307067.pdf
-
-## 48. REsp nº 2296854 / SP (STJ)
-- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 16/12/2026.
-- Crime / Tema: Execução penal
-- Resumo: A aprovação no ENEM dá direito à remição (art. 126 da LEP) ainda que o preso já a tenha obtido pela conclusão do ensino médio na prisão: são fatos geradores autônomos, sem bis in idem. Recurso provido para o juízo da execução conceder a remição.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2296854.pdf
-
-## 49. AgRg no HC nº 1140002 / MG (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 16/12/2026.
-- Crime / Tema: Roubo · Testemunho indireto
-- Resumo: A delação informal de corréu a policiais, sem registro formal em repartição oficial, não vale como prova nem se convalida pelo depoimento judicial de quem a ouviu (art. 155 do CPP); aplica-se, com mais razão, o que o AREsp 2.123.334/MG fixou para a confissão. Sem prova autônoma, réu absolvido do roubo.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1140002.pdf
-
-## 50. HC nº 1140363 / SP (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/12/2026.
-- Crime / Tema: Tráfico de drogas · Armas de fogo (Estatuto do Desarmamento) · Inviolabilidade de domicílio
-- Resumo: Denúncia anônima, revista pessoal negativa e mandado inexistente apontado por aplicativo não dão fundadas razões para entrar na casa; sem termo assinado, gravação ou oitiva da moradora, o consentimento não está provado (art. 5º, XI, da CF; Tema 280/STF). Provas ilícitas e réu absolvido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1140363.pdf
+## 50. RHC nº 250381 / BA (STJ)
+- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 18/12/2026.
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: Tentar levar droga a presídio não é, por si só, situação excepcionalíssima que afaste a prisão domiciliar da mãe de menores de 12 anos (art. 318-A do CPP), nem a existência de filha adulta que ajuda nos cuidados; recurso provido em parte, com monitoramento eletrônico.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-250381.pdf

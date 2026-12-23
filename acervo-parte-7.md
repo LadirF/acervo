@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 7 de 124 (decisões 61 a 70)
+# Acervo de Jurisprudência — Cury Advogados — parte 7 de 128 (decisões 61 a 70)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1118 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1163 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,62 +8,87 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 61. AgRg no HC nº 1126054 / SP (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/12/2026.
-- Crime / Tema: Receptação · Organização criminosa · Dosimetria
-- Resumo: A pena-base da receptação qualificada (art. 180, § 1º, do CP) não pode subir pelos verbos do tipo, pela atividade comercial que já a qualifica, por circunstância pessoal de corréu nem pelo vínculo com a organização criminosa já punido em concurso material (bis in idem). De ofício, pena-base no mínimo e pena total reduzida para 8 anos e 4 meses; mantido o regime fechado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1126054.pdf
+## 61. HC nº 1137847 / PI (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/12/2026.
+- Crime / Tema: Roubo · Nulidade processual
+- Resumo: A inobservância do pedido expresso de intimação exclusiva do advogado constituído, com prejuízo concreto (julgamento da apelação do MP que reverteu a absolvição e trânsito em julgado sem recurso), anula os atos desde a inclusão em pauta; HC não conhecido, ordem de ofício, novo julgamento, vedada a reformatio in pejus indireta.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1137847.pdf
 
-## 62. HC nº 1140295 / SP (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/12/2026.
-- Crime / Tema: Organização criminosa · Prisão e medidas cautelares
-- Resumo: Preventiva decretada contra vários acusados exige indicar o risco de cada um (arts. 312 e 315 do CPP); nem o tribunal, em HC da defesa, nem as informações do juízo podem completar a motivação do decreto, e as cautelares são o primeiro instrumento a considerar (art. 282, § 6º, do CPP). Ordem de ofício revogou a prisão.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1140295.pdf
+## 62. HC nº 1145607 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/12/2026.
+- Crime / Tema: Roubo · Dosimetria
+- Resumo: Arma de pressão de balins plásticos usada só como simulacro, sem projéteis apreendidos e sem emprego lesivo concreto, não é arma branca para a majorante do art. 157, § 2º, VII, do CP (analogia in malam partem); afastado o aumento, as penas são reduzidas e o semiaberto é fixado ao paciente primário.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145607.pdf
 
-## 63. RHC nº 251163 / RS (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/12/2026.
-- Crime / Tema: Organização criminosa · Prisão e medidas cautelares
-- Resumo: As hipóteses do art. 313, V, e os critérios do art. 312, § 3º, do CPP não dispensam demonstrar o risco individual do preso; não basta descrever a violência da facção, e o tribunal não pode acrescentar a reincidência ausente do decreto. Recurso provido em parte: preventiva substituída por cautelares, já cumpridas antes por mais de um ano sem notícia de descumprimento.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-251163.pdf
+## 63. HC nº 1125318 / SC (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/12/2026.
+- Crime / Tema: Abuso de autoridade e tortura · Roubo · Dosimetria
+- Resumo: O sequestro que é meio de execução da tortura, sem autonomia finalística ou temporal excedente, é absorvido pela tortura majorada (art. 1º, § 4º, III, da Lei 9.455/1997), afastada a condenação autônoma do art. 148, § 2º, do CP; HC não conhecido, ordem de ofício, pena reduzida em 1 ano e 2 meses.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1125318.pdf
 
-## 64. HC nº 1151724 / RJ (STJ)
-- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 16/12/2026.
-- Crime / Tema: Roubo · Furto · Execução penal
-- Resumo: O trabalho externo (art. 37 da LEP) não pode ser negado apenas pela gravidade abstrata dos crimes, pela longa pena a cumprir e por faltas graves muito antigas (de 2006 e 2007). Ordem concedida em parte: trabalho externo restabelecido; prisão domiciliar a ser reapreciada pelo juízo da execução (Tema 423/STF).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1151724.pdf
+## 64. AgR na Rcl nº 100.833 / RN (STF)
+- Decisão colegiada. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 18/12/2026.
+- Crime / Tema: Execução penal
+- Resumo: A progressão antecipada ao semiaberto por superlotação carcerária (ADPF 347), com requisito subjetivo cumprido e o objetivo já alcançado, não tem estrita aderência à SV 56 nem ao Tema 423/STF, nem teratologia que justifique reclamação: o juízo da execução pode adotar as medidas do RE 641.320. Agravo do MP desprovido, por unanimidade.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-100833.pdf
+- Ementa oficial:
+  > Direito constitucional e processual penal. Agravo regimental na reclamação. Progressão antecipada de regime prisional. Reclamação proposta para garantir a autoridade da decisão proferida sob a sistemática da repercussão geral. RE 641.320/RS. Tema 423. Ausência de teratologia da decisão reclamada. Súmula vinculante 56. Apenado que não cumpre pena em regime prisional mais gravoso do que aquele que lhe foi imposto. Ausência de estrita aderência temática. Agravo regimental a que se nega provimento.
+  > I. Caso em exame
+  > 1. O juízo da execução penal determinou a progressão antecipada do apenado, do regime fechado para o regime semiaberto, diante da conjugação dos seguintes fatores: superlotação prisional na Região Oeste do Estado do Rio Grande do Norte, reconhecimento do estado de coisas inconstitucional na ADPF 347/DF, preenchimento do requisito subjetivo, proximidade do implemento do requisito objetivo (16/1/2026) e submissão do apenado ao uso de tornozeleira eletrônica.
+  > II. Questão em discussão
+  > 2. A questão em discussão consiste em saber se a progressão antecipada do apenado viola a Súmula Vinculante 56 e o Tema 423 da Repercussão Geral.
+  > III. Razões de decidir
+  > 3. No julgamento do RE 641.320/RS, recurso extraordinário que deu lastro à edição da Súmula Vinculante 56, os Ministros do Supremo Tribunal Federal assentaram que a falta de estabelecimento penal adequado não autoriza a manutenção do condenado em regime prisional mais gravoso.
+  > 4. Consignou-se, então, que, havendo déficit de vagas, caberia ao juízo da execução penal determinar as seguintes medidas alternativas: (i) a saída antecipada de sentenciado no regime com falta de vagas; (ii) a liberdade eletronicamente monitorada ao sentenciado que sai antecipadamente ou é posto em prisão domiciliar por falta de vagas; (iii) o cumprimento de penas restritivas de direito e/ou estudo ao sentenciado que progride ao regime aberto.
+  > 5. Ponderou-se, também, que tais medidas não pretendiam esgotar alternativas a ser adotadas pelos juízos da execução penal para equacionar o déficit de vagas nos regimes de cumprimento de pena, confiando às instâncias ordinárias margem para complementação e execução das medidas, destacando que o fundamental seria afastar o excesso de execução.
+  > 6. No caso dos autos, é impróprio ao Supremo Tribunal Federal, substituindo-se ao juízo de origem, cassar a decisão reclamada diante do que apontam os autos: superlotação carcerária e apenado que não cumpre pena em regime prisional mais gravoso do que aquele que lhe foi imposto por falta de estabelecimento penal adequado.
+  > 7. O beneficiário da decisão reclamada já cumpriu a quantidade de pena necessária para progressão ao regime semiaberto. Logo, não há estrita aderência temática entre a manifestação do autoridade reclamada e a Súmula Vinculante 56 e nem mesmo teratologia na subsunção do caso concreto aos fundamentos do RE 641.320/RS, de modo que é impróprio falar-se em equívoco na implementação da sistemática da repercussão geral.
+  > 8. A jurisprudência firme do Supremo Tribunal Federal exige, para o cabimento da reclamação, que fique demonstrada a aderência estrita entre o ato reclamado e o conteúdo do paradigma apontado como violado. Julgados no mesmo sentido.
+  > 9. De igual modo, apenas se admite a reclamação proposta com a específica finalidade de corrigir eventuais equívocos na aplicação pelos tribunais do instituto da repercussão geral em casos de manifesta teratologia. Julgados no mesmo sentido.
+  > IV. Dispositivo
+  > 10. Agravo regimental a que se nega provimento.
+  > (STF, AgR na Rcl n. 100.833/RN, relator Ministro Cristiano Zanin, Primeira Turma, julgado em 15/12/2026, DJe de 18/12/2026.)
 
-## 65. HC nº 1152531 / RJ (STJ)
-- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 16/12/2026.
-- Crime / Tema: Receptação · Prisão e medidas cautelares
-- Resumo: Reincidência e anotações criminais podem justificar a preventiva, mas não afastam, por si sós, a prisão domiciliar da mãe de criança menor de 12 anos (art. 318-A do CPP), que só se nega em situação excepcionalíssima e com motivação própria. Ordem parcial: preventiva mantida, a ser cumprida em prisão domiciliar.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1152531.pdf
+## 65. AgR no RHC nº 278.225 / RJ (STF)
+- Decisão colegiada. Relator: Min. Dias Toffoli. Segunda Turma. Publicado em 18/12/2026.
+- Crime / Tema: Organização criminosa · Extorsão · Crimes contra a Administração Pública · Dosimetria
+- Resumo: Com identidade de situação jurídica (art. 580 do CPP), estende-se ao réu a fração de aumento de 1/3 fixada ao corréu em apelação desmembrada na organização criminosa armada e com funcionário público (art. 2º, §§ 2º e 4º, II, da Lei 12.850/2013), fixando a pena desse crime em 4 anos. Agravo parcialmente provido, por maioria, só nesse ponto; rejeitadas as demais teses.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-278225.pdf
+- Ementa oficial:
+  > Agravo regimental em recurso ordinário em habeas corpus. Matéria criminal. Crimes de organização criminosa, extorsão mediante sequestro, extorsão majorada e concussão. Inviabilidade. Reexame de fatos e provas. Teses mantidas nos termos da jurisprudência consolidada da Suprema Corte. Concessão da ordem, de ofício, apenas quanto à fração de aumento do crime de organização criminosa (art. 2º, §§ 2º e 4º, inciso II, da Lei nº 12.850/13). Uso de arma de fogo. Condição de funcionário público. Extensão de fração de aumento concedida a corréu em apelação desmembrada. Artigo 580 do Código de Processo Penal. Agravo regimental parcialmente provido.
+  > 1. Com efeito, a irresignação da defesa quanto aos pedidos de absolvição, desclassificação, uso de arma e participação de menor importância não merece prosperar, porquanto o agravante não apresentou fundamentos aptos a modificar o entendimento anteriormente adotado.
+  > 2. Tendo em vista a existência de flagrante ilegalidade quanto à fração de aumento do crime de organização criminosa, é ocaso de concessão de ordem de ofício.
+  > 3. A questão deve ser analisada também sob a perspectiva do art. 580 do CPP. Como se sabe, a incidência do art. 580 do Código de Processo Penal pressupõe a identidade de situação jurídica entre o paciente e o agente beneficiado (RHC nº 115.995/PR-Extn, Primeira Turma, Rel. Min. Marco Aurélio, DJe de 5/11/13).
+  > 4. Deferido o pedido de extensão para se estenderem os efeitos da decisão proferida na Apelação nº 0514986-69.2015.8.19.0001quanto ao crime previsto no art. 2º, §§ 2º e 4º, inciso II, da Lei nº 12.850/13, elevando-se a reprimenda em 1/3 (um terço),atingindo a sanção corpórea o patamar de 4 (quatro) anos de reclusão e 13 (treze) dias-multa, que se torna definitiva, ante a ausência de outras causas modificadoras.
+  > 5. Provimento parcialdo agravo regimental, apenas para se conceder ordem, de ofíciopara se ajustar a dosimetria do crime previsto no art. 2º, §§ 2º e 4º, inciso II, da Lei nº 12.850/13.
+  > (STF, AgR no RHC n. 278.225/RJ, relator Ministro Dias Toffoli, Segunda Turma, julgado em 15/12/2026, DJe de 18/12/2026.)
 
-## 66. HC nº 1151445 / SC (STJ)
-- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 16/12/2026.
-- Crime / Tema: Roubo · Dosimetria · Revisão criminal
-- Resumo: Atos infracionais praticados na adolescência não servem para negativar antecedentes, personalidade ou conduta social na pena-base (art. 59 do CP), vício corrigível de ofício mesmo após o trânsito em julgado e a revisão criminal. Ordem de ofício fixou a pena-base no mínimo e o regime aberto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1151445.pdf
+## 66. RE nº 1.637.581 / SP (STF)
+- Decisão monocrática. Relator: Min. Luiz Fux. Segunda Turma. Publicado em 18/12/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Ato infracional (ECA)
+- Resumo: RE do MP desprovido (Súmula 279/STF e ofensa reflexa), mantido o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006) aplicado pelo STJ, que não viu liame fático e temporal entre atos infracionais extintos cerca de cinco anos antes e o tráfico, nem dedicação criminosa só pela quantidade da droga: minorante de 1/6 (cerca de 2 kg de cocaína), regime semiaberto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1637581.pdf
 
-## 67. HC nº 1061605 / MT (STJ)
-- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 16/12/2026.
-- Crime / Tema: Execução penal · Extinção da punibilidade
-- Resumo: O indulto do art. 9º, XV, do Decreto 12.338/2024 (crime patrimonial sem violência) é hipótese autônoma, sem os limites de pena dos incisos I a III, e dispensa reparação do dano e arrependimento quando documentada hipótese do art. 12, § 2º, cuja presunção é relativa. Ordem de ofício para novo exame do pedido; indulto ainda não concedido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1061605.pdf
+## 67. ARE nº 1.638.173 / MG (STF)
+- Decisão monocrática. Relator: Min. Edson Fachin (Presidente). Publicado em 18/12/2026.
+- Crime / Tema: Tráfico de drogas
+- Resumo: Sem apreensão de droga nem exame toxicológico, e sem prova de vínculo com a droga encontrada na casa de corréu, não se manteve a condenação por tráfico (art. 33 da Lei 11.343/2006) de sete dos nove réus, conforme o TJMG: ARE do MP com seguimento negado pela Presidência do STF (Súmula 279/STF e Tema 660), mantidas as absolvições.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1638173.pdf
 
-## 68. HC nº 1142521 / RO (STJ)
-- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 16/12/2026.
-- Crime / Tema: Homicídio qualificado · Crimes de falso · Dosimetria
-- Resumo: Afastadas quatro das cinco circunstâncias judiciais em recurso só da defesa, a pena-base tem de cair na mesma proporção (Tema 1.214/STJ); o tribunal não pode mantê-la sob o argumento de que a fração usual de 1/6 para a vetorial restante daria pena maior. Ordem de ofício reduziu a pena do homicídio qualificado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1142521.pdf
+## 68. HC nº 281.196 / SC (STF)
+- Decisão monocrática. Relator: Min. Alexandre de Moraes. Primeira Turma. Publicado em 18/12/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
+- Resumo: Em tráfico de 4,51 g de cocaína, quantidade não excessiva, os elementos apontados pelo TJSC não bastam para afastar o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006), voltado à traficância eventual ou de menor gravidade. Ordem concedida: redutor de 2/3, pena de 1 ano e 8 meses, regime aberto e restritivas de direitos.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-281196.pdf
 
-## 69. RHC nº 280.517 / PR (STF)
-- Decisão monocrática. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 15/12/2026.
-- Crime / Tema: Receptação · Execução penal · Extinção da punibilidade
-- Resumo: No indulto do art. 9º, XV, do Decreto 12.338/2024, a representação pela Defensoria Pública presume a incapacidade econômica (art. 12, § 2º, I), na linha do RHC 280.148/PR. Reformado o acórdão do STJ que exigia arrependimento ou vontade de reparar o dano; indulto restabelecido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-280517.pdf
+## 69. HC nº 281.129 / SP (STF)
+- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 18/12/2026.
+- Crime / Tema: Roubo · Execução penal
+- Resumo: Para a comutação, a hediondez se afere pela lei da data do fato: o roubo com arma de fogo de 2015 e 2016, que só a Lei 13.964/2019 tornou hediondo, não pode ser excluído do Decreto 12.790/2025 (art. 5º, XL, da CF). Ordem concedida para restabelecer a comutação deferida pelo juízo da execução.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-281129.pdf
 
-## 70. ARE nº 1.635.150 / RS (STF)
-- Decisão monocrática. Relatora: Min.ª Cármen Lúcia. Primeira Turma. Publicado em 15/12/2026.
-- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia
-- Resumo: Rever a despronúncia por falta de indícios de autoria exigiria reexame de provas (Súmula 279/STF), e a ofensa à Constituição seria indireta. Recurso do MP com seguimento negado: mantida a despronúncia do TJRS, que considerou insuficientes dados de celular e elementos do inquérito não confirmados em juízo (art. 155 do CPP).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1635150.pdf
+## 70. RHC nº 251430 / RJ (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 17/12/2026.
+- Crime / Tema: Lavagem de dinheiro · Prisão e medidas cautelares
+- Resumo: Em decreto coletivo, o risco que justifica a preventiva deve ser aferido em relação a cada acusado, e não deduzido da dimensão do grupo (arts. 312, § 2º, e 315 do CPP); sem dado atual, prisão substituída por cautelares.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-251430.pdf

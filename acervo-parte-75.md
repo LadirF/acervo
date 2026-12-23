@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 75 de 124 (decisões 741 a 750)
+# Acervo de Jurisprudência — Cury Advogados — parte 75 de 128 (decisões 741 a 750)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1118 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1163 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,138 +8,138 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 741. AgRg no REsp nº 2243946 / MG (STJ)
-- Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 29/10/2026.
-- Crime / Tema: Tráfico de drogas · Execução penal
-- Resumo: O apenado assistido pela Defensoria tem presunção relativa de hipossuficiência; cabe ao MP provar que ele pode pagar a multa (art. 51 do CP; Tema 931/STJ), e a ADI 7.032/STF não muda isso. Agravo do MP desprovido; mantida a extinção da punibilidade sem o pagamento da multa.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2243946.pdf
+## 741. AgRg nos EDcl no REsp nº 2220379 / SP (STJ)
+- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 09/11/2026.
+- Crime / Tema: Crimes de trânsito
+- Resumo: Tese julgada prejudicada na origem não é inovação recursal: os autos voltam ao TJ para examinar dosimetria e regime, que o STJ não aprecia direto, para não suprimir instância. Agravo parcialmente provido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2220379.pdf
 - Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NO RECURSO ESPECIAL. EXECUÇÃO PENAL. PENA DE MULTA. EXTINÇÃO DA PUNIBILIDADE. HIPOSSUFICIÊNCIA. ASSISTÊNCIA PELA DEFENSORIA PÚBLICA. PRESUNÇÃO RELATIVA. ÔNUS DO MINISTÉRIO PÚBLICO. AUSÊNCIA DE PROVA DA CAPACIDADE ECONÔMICA. AGRAVO REGIMENTAL DESPROVIDO.
-  > I. CASO EM EXAME
-  > 1. Agravo regimental interposto contra decisão monocrática que conheceu do recurso especial e negou-lhe provimento. O acórdão recorrido manteve a extinção da punibilidade após o cumprimento da pena privativa de liberdade, apesar do inadimplemento da multa, diante da hipossuficiência do apenado, assistido pela Defensoria Pública. O agravante requer a reforma da decisão para determinar novo exame da situação econômica do sentenciado, nos termos do art. 51 do Código Penal.
-  > II. QUESTÃO EM DISCUSSÃO
-  > 2. A questão em discussão consiste em saber se a hipossuficiência reconhecida pelas instâncias ordinárias, considerada a assistência pela Defensoria Pública, pode ser afastada sem demonstração concreta, pelo Ministério Público, da capacidade econômica do apenado.
-  > III. RAZÕES DE DECIDIR
-  > 3. A Terceira Seção, ao revisitar o Tema 931/STJ, estabeleceu que o inadimplemento da pena de multa, após o cumprimento da pena privativa de liberdade ou restritiva de direitos, não impede a extinção da punibilidade diante da alegada hipossuficiência, salvo decisão suficientemente motivada que indique concretamente a possibilidade de pagamento.
-  > 4. A orientação mais recente da Sexta Turma reconhece que a hipossuficiência do condenado assistido pela Defensoria Pública constitui presunção relativa, passível de ser afastada mediante prova concreta de sua capacidade econômica.
-  > 5. Incumbe ao Ministério Público apresentar elementos capazes de demonstrar que o apenado possui condições de pagar a sanção pecuniária. Ausente prova nesse sentido, deve ser mantida a extinção da punibilidade.
-  > 6. O julgamento da ADI 7.032/DF não afasta essa conclusão, pois a exigência de demonstração da impossibilidade de pagamento é compatível com o reconhecimento de presunção relativa de hipossuficiência, suscetível de prova em contrário.
-  > 7. Não tendo o Ministério Público produzido, nas instâncias ordinárias, elementos concretos capazes de demonstrar a capacidade econômica do sentenciado, não cabe determinar o retorno dos autos para nova instrução destinada a suprir a ausência dessa prova.
-  > IV. DISPOSITIVO
-  > 8. Agravo regimental desprovido.
-  > (AgRg no REsp n. 2.243.946/MG, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 22/10/2026, DJEN de 29/10/2026.)
+  > AGRAVO REGIMENTAL NO RECURSO ESPECIAL. LESÃO CORPORAL CULPOSA NA DIREÇÃO DE VEÍCULO AUTOMOTOR. DESCLASSIFICAÇÃO ACOLHIDA NO RECURSO ESPECIAL. SENTENÇA RESTABELECIDA. APELAÇÃO DEFENSIVA JULGADA PREJUDICADA NA ORIGEM. CAPÍTULOS RELATIVOS À DOSIMETRIA, AO REGIME INICIAL, À SUBSTITUIÇÃO DA PENA E À SUSPENSÃO DO DIREITO DE DIRIGIR. MATÉRIA DEVOLVIDA E NÃO APRECIADA. AUSÊNCIA DE INOVAÇÃO RECURSAL. RETORNO DOS AUTOS AO TRIBUNAL DE ORIGEM. EXAME DIRETO PELO SUPERIOR TRIBUNAL. SUPRESSÃO DE INSTÂNCIA. AGRAVO REGIMENTAL PARCIALMENTE PROVIDO.
+  > 1. Inovação recursal e prejudicialidade não se confundem. Há inovação quando a parte deduz, no agravo regimental, tese que jamais submeteu às instâncias ordinárias nem ao recurso especial. Há prejudicialidade quando a tese foi regularmente deduzida e devolvida ao Tribunal de origem, mas deixou de ser apreciada por decisão do próprio órgão julgador, que a declarou prejudicada em razão do desfecho dado a recurso da parte contrária.
+  > 2. No caso, a defesa impugnou, em apelação própria, a dosimetria da pena, o regime inicial, a substituição da pena privativa de liberdade e a pena de suspensão do direito de dirigir. Ao dar provimento ao apelo ministerial para pronunciar o réu, o Tribunal de origem julgou expressamente prejudicado o recurso defensivo, de modo que aqueles capítulos nunca chegaram a ser julgados.
+  > 3. O provimento do recurso especial, que restabeleceu a sentença desclassificatória, removeu o fundamento que sustentava a prejudicialidade reconhecida na origem e fez ressurgir o interesse no julgamento dos capítulos da apelação defensiva. Definir o efeito próprio do julgado não amplia o objeto do recurso especial: apenas assegura que a matéria oportunamente devolvida ao Tribunal de origem receba pronunciamento.
+  > 4. A determinação de devolução dos autos ao Juízo de primeiro grau, nesse contexto, deixaria sem julgamento capítulos regularmente impugnados em apelação, com prejuízo ao duplo grau de jurisdição. Impõe-se, em vez disso, o retorno dos autos ao Tribunal de origem.
+  > 5. O exame direto da dosimetria e do regime por esta Corte Superior, contudo, não é possível: a matéria não foi apreciada pelo Tribunal de origem nem foi objeto do recurso especial e conhecer dela diretamente configuraria indevida supressão de instância.
+  > 6. Agravo regimental parcialmente provido.
+  > (AgRg nos EDcl no REsp n. 2.220.379/SP, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 5/11/2026, DJEN de 9/11/2026.)
 
-## 742. AgRg no REsp nº 2210727 / SC (STJ)
-- Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 29/10/2026.
-- Crime / Tema: Furto · Dosimetria
-- Resumo: Afastada a majorante do repouso noturno no furto qualificado (Tema 1.087/STJ), levá-lo para a pena-base é faculdade do juiz e exige fundamentação concreta; não é automático (art. 59 do CP). Agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2210727.pdf
+## 742. AgRg no AREsp nº 3282191 / DF (STJ)
+- Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 09/11/2026.
+- Crime / Tema: Justa causa
+- Resumo: Examinar materialidade e indícios de autoria, sem antecipar culpa, cabe no HC, e sem justa causa pode-se trancar a investigação (art. 648, I, do CPP). Mantido o trancamento pelo TRF1; agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3282191.pdf
 - Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NO RECURSO ESPECIAL. FURTO QUALIFICADO. DOSIMETRIA. REPOUSO NOTURNO AFASTADO COMO CAUSA DE AUMENTO. MIGRAÇÃO PARA A PRIMEIRA FASE. POSSIBILIDADE. AUSÊNCIA DE OBRIGATORIEDADE. NECESSIDADE DE VALORAÇÃO CONCRETA. AGRAVO REGIMENTAL NÃO PROVIDO.
-  > I. CASO EM EXAME
-  > 1. Agravo regimental interposto pelo Ministério Público estadual contra decisão monocrática que conheceu do recurso especial e negou-lhe provimento.
-  > 2. A pretensão recursal busca determinar a migração da causa de aumento do repouso noturno, afastada pelo Tribunal de origem, para a primeira fase da dosimetria, com a negativação das circunstâncias do crime, sem piora material ou qualitativa da situação do condenado.
-  > II. QUESTÃO EM DISCUSSÃO
-  > 3. A questão em discussão consiste em definir se, afastada a causa de aumento prevista no art. 155, § 1º, do Código Penal, o órgão julgador está obrigado a considerar o repouso noturno como circunstância judicial desfavorável na primeira fase da dosimetria, ainda que a migração possa, em tese, ser realizada sem reformatio in pejus.
-  > III. RAZÕES DE DECIDIR
-  > 4. A exclusão da causa de aumento do repouso noturno no furto qualificado não impõe, automaticamente, sua consideração como circunstância judicial desfavorável na primeira fase da dosimetria, por se tratar de faculdade sujeita à apreciação fundamentada do julgador.
-  > 5. O julgamento do Tema nº 1.087/STJ ressalvou a possibilidade de consideração do repouso noturno na primeira fase da dosimetria, diante das circunstâncias concretas do caso, sem estabelecer obrigatoriedade de migração sempre que afastada a causa de aumento.
-  > 6. A valoração negativa das circunstâncias do crime exige juízo concreto acerca da maior reprovabilidade da conduta, não decorrendo automaticamente do simples fato de o delito ter sido praticado durante o repouso noturno.
-  > 7. A circunstância de o Ministério Público não ter formulado, nas contrarrazões à apelação defensiva, pedido de migração não torna, por si só, inviável a providência, mas reforça que a pretensão foi deduzida apenas posteriormente, sem que, no julgamento da apelação, tivesse sido realizada valoração concreta do repouso noturno como circunstância judicial desfavorável.
-  > 8. O Tema nº 1.214/STJ, ao admitir determinadas readequações dos fundamentos da dosimetria sem reformatio in pejus, não estabelece dever de migrar o repouso noturno para a primeira fase nem dispensa a correspondente valoração concreta das circunstâncias do crime.
-  > IV. DISPOSITIVO
-  > 9. Agravo regimental não provido.
-  > (AgRg no REsp n. 2.210.727/SC, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 22/10/2026, DJEN de 29/10/2026.)
-
-## 743. HC nº 279.042 / ES (STF)
-- Decisão monocrática. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 29/10/2026.
-- Crime / Tema: Roubo · Confissão espontânea · Dosimetria · Revisão criminal
-- Resumo: Reconhecida a confissão espontânea (art. 65, III, d, do CP), reduzir menos de 1/6 exige fundamentação concreta na sentença, mesmo que a confissão seja qualificada; a motivação dada depois pelas instâncias revisoras não supre a falta. HC concedido para o juízo da execução aplicar 1/6.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-279042.pdf
-
-## 744. REsp nº 2234241 / SC (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 28/10/2026.
-- Crime / Tema: Crimes contra a ordem tributária
-- Resumo: Deixar de recolher ICMS declarado só é crime se houver contumácia e dolo de apropriação, demonstrados por elementos concretos (art. 2º, II, da Lei 8.137/1990; RHC 163.334/STF). HC de ofício absolve por atipicidade (art. 386, III, do CPP).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2234241.pdf
-
-## 745. AgRg no REsp nº 2288472 / SP (STJ)
-- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 28/10/2026.
-- Crime / Tema: Estupro de vulnerável · Dosimetria
-- Resumo: Réu primário com pena-base no mínimo não pode receber regime mais severo que o indicado pela pena sem fundamento concreto além da gravidade do próprio crime (art. 33, §§ 2º e 3º, do CP). Agravo do MP desprovido; mantido o regime semiaberto para pena de 8 anos.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2288472.pdf
-- Ementa oficial:
-  > DIREITO PENAL. AGRAVO REGIMENTAL NO RECURSO ESPECIAL. REGIME PRISIONAL INICIAL. FUNDAMENTAÇÃO CONCRETA PARA AGRAVAMENTO. AUSÊNCIA. AGRAVO REGIMENTAL IMPROVIDO.
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. HABEAS CORPUS. TRANCAMENTO DO PROCEDIMENTO INVESTIGATÓRIO POR AUSÊNCIA DE JUSTA CAUSA. LIMITES DA COGNIÇÃO NO HABEAS CORPUS. DECISÃO MANTIDA. AGRAVO REGIMENTAL DESPROVIDO.
   > I. Caso em exame
-  > 1. O recurso. Agravo regimental interposto pelo Ministério Público contra decisão monocrática que deu provimento ao recurso especial para fixar o regime inicial semiaberto.
+  > 1. Agravo regimental interposto pelo Ministério Público Federal contra decisão monocrática que conheceu do agravo para não conhecer do recurso especial.
+  > 2. Acórdão do Tribunal de origem concedeu habeas corpus para trancar o procedimento investigatório, por ausência de justa causa, ante a inexistência de suporte probatório idôneo e de indícios suficientes de autoria e materialidade.
+  > 3. O agravante sustenta extrapolação dos limites da cognição sumária própria do habeas corpus, requerendo reconsideração da decisão agravada ou submissão do agravo regimental a julgamento colegiado para reforma do decisum.
   > II. Questão em discussão
-  > 2. A questão em discussão consiste em saber se, ausentes circunstâncias judiciais desfavoráveis e fixada a pena-base no mínimo legal, é legítima a imposição de regime inicial mais gravoso do que o indicado pelo critério temporal do art. 33, § 2º, do Código Penal sem fundamentação idônea baseada em elementos concretos dos autos.
+  > 4. Há duas questões em discussão: (i) saber se o acórdão do Tribunal de origem, ao examinar os elementos constantes dos autos para concluir pela ausência de justa causa, excedeu os limites da cognição do habeas corpus; e (ii) saber se a constatação da ausência de indícios suficientes de autoria e materialidade autoriza o trancamento do procedimento investigatório ou da ação penal.
   > III. Razões de decidir
-  > 3. A imposição de regime prisional mais severo que o correspondente à pena aplicada exige fundamentação idônea, com indicação de circunstâncias judiciais desfavoráveis ou gravidade concreta do delito, não bastando a gravidade abstrata do tipo penal (CP, art. 33, §§ 2º e 3º).
-  > 4. No caso, réu primário, pena-base no mínimo legal e inexistência de vetores judiciais negativos impedem o agravamento do regime inicial, que deve observar o critério temporal do art. 33, § 2º, alínea “b”, do Código Penal.
+  > 5. A instância ordinária não extrapolou os limites da cognição do habeas corpus, limitando-se ao exame estritamente necessário da materialidade delitiva e da existência de indícios suficientes de autoria, sem antecipar juízo de valor sobre a culpabilidade.
+  > 6. Verificada a ausência de indícios suficientes de autoria e materialidade, configura-se falta de justa causa para a persecução penal, legitimando o trancamento do procedimento investigatório ou da ação penal (CPP, art. 648, I).
   > IV. Dispositivo e tese
-  > 5. Resultado do Julgamento: Agravo regimental improvido, mantida a decisão que fixou o regime inicial semiaberto.
+  > 7. Resultado do Julgamento: Agravo regimental desprovido.
   > Tese de julgamento:
-  > 1. A imposição de regime inicial mais gravoso do que o indicado pelo art. 33, § 2º, do Código Penal exige fundamentação concreta baseada em circunstâncias judiciais desfavoráveis.
-  > (AgRg no REsp n. 2.288.472/SP, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 22/10/2026, DJEN de 28/10/2026.)
+  > 1. O exame da materialidade delitiva e de indícios de autoria, sem antecipação de juízo de culpabilidade, insere-se nos limites da cognição do habeas corpus.
+  > 2. A ausência de indícios suficientes de autoria e materialidade caracteriza falta de justa causa e autoriza o trancamento do procedimento investigatório ou da ação penal, nos termos do CPP, art. 648, I.
+  > (AgRg no AREsp n. 3.282.191/DF, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 3/11/2026, DJEN de 9/11/2026.)
 
-## 746. AgRg no AREsp nº 3196600 / AP (STJ)
-- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 28/10/2026.
-- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
-- Resumo: A pronúncia não pode se apoiar só em confissões extrajudiciais e testemunhos indiretos (arts. 155 e 413 do CPP); sem fonte identificada nem prova de que era impossível produzir a prova em juízo, não se aplica a exceção do Tema 1.260/STJ. Agravo do MP desprovido; despronúncia mantida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3196600.pdf
+## 743. AREsp nº 3378457 / SC (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/11/2026.
+- Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Execução penal
+- Resumo: Semiaberto fixado só pelo tempo de pena (4 anos e 2 meses): descontada a prisão cautelar, a pena fica abaixo de 4 anos e cabe o regime aberto, mesmo com circunstância negativa na pena-base (art. 387, § 2º, do CPP). Recurso provido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3378457.pdf
+
+## 744. REsp nº 2292117 / RS (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 09/11/2026.
+- Crime / Tema: Estelionato
+- Resumo: Embargos de declaração que não enfrentam teses defensivas relevantes (art. 619 do CPP) levam à cassação do acórdão dos embargos e a novo julgamento; a condenação segue por ora. Recurso provido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2292117.pdf
+
+## 745. AgRg no AREsp nº 3271753 / SC (STJ)
+- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 06/11/2026.
+- Crime / Tema: Tráfico de drogas
+- Resumo: Cabe apelação adesiva da defesa, por analogia ao art. 997, § 2º, do CPC (art. 3º do CPP), e da recusa em recebê-la cabe RESE (art. 581, XV, do CPP). Agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3271753.pdf
 - Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL. TRIBUNAL DO JÚRI. PRONÚNCIA. ELEMENTOS DO INQUÉRITO E TESTEMUNHO INDIRETO. ARTS. 155 E 413 DO CPP. DESPRONÚNCIA. AGRAVO IMPROVIDO.
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL. RECURSO ADESIVO EM PROCESSO PENAL. APLICAÇÃO ANALÓGICA DO CPC. APELAÇÃO ADESIVA DEFENSIVA. CABIMENTO DE RECURSO EM SENTIDO ESTRITO. AGRAVO REGIMENTAL IMPROVIDO.
   > I. Caso em exame
-  > 1. Agravo regimental contra decisão monocrática que não conheceu do agravo em recurso especial, mas concedeu ordem de ofício para despronunciar o réu Matheus.
+  > 1. Agravo regimental interposto contra decisão monocrática que conheceu de agravo para dar provimento a recurso especial, reconhecendo o cabimento da apelação adesiva defensiva e determinando ao Tribunal de origem o regular juízo de admissibilidade, afastado o óbice da ausência de previsão legal.
+  > 2. Fato relevante. Ré condenada pelo art. 33, caput, da Lei n. 11.343/2006, com redimensionamento da reprimenda em apelação. O Tribunal de origem obstou o processamento da apelação adesiva defensiva por inexistência de previsão legal e não admitiu a via eleita para impugnação do não recebimento.
   > II. Questão em discussão
-  > 2. Saber se a pronúncia pode se fundamentar exclusivamente em elementos do inquérito e testemunhos indiretos.
+  > 3. Há duas questões em discussão: (i) saber se há previsão legal para a interposição de recurso adesivo no processo penal, por aplicação analógica do art. 997, § 2º, do Código de Processo Civil, nos termos do art. 3º do Código de Processo Penal, em favor da defesa; e (ii) saber se a decisão de primeiro grau que recusa o recebimento de apelação adesiva defensiva desafia recurso em sentido estrito, com fundamento no art. 581, inciso XV, do Código de Processo Penal.
   > III. Razões de decidir
-  > 3. A pronúncia exige indícios suficientes de autoria e materialidade (art. 413 do CPP), amparados em prova direta produzida em juízo, ressalvadas as provas irrepetíveis, cautelares e antecipadas (art. 155 do CPP). Elementos do inquérito e testemunhos indiretos não são aptos, por si, a comprovar qualquer elemento do crime na etapa da pronúncia.
-  > 4. O depoimento indireto, inclusive o do policial que relata o que ouviu no inquérito, não "judicializa" informações extrajudiciais; os dados probatórios obtidos na investigação devem aportar diretamente ao processo, sob contraditório, sendo inviável substituí-los por relatos indiretos.
-  > 5. No caso concreto, inexistem provas diretas e individualizadas quanto à autoria imputada ao réu (condução do veículo), havendo apenas confissões extrajudiciais e testemunhos indiretos; inaplicável a exceção do Tema 1.260, por ausência de identificação da fonte e de demonstração de impossibilidade de produção da prova.
+  > 4. A jurisprudência consolidada admite, em favor da defesa, a interposição de recurso adesivo no âmbito penal, por aplicação analógica do regime do art. 997, § 2º, do Código de Processo Civil, autorizada pelo art. 3º do Código de Processo Penal, por constituir mera forma de interposição de recursos já existentes e compatível com os princípios do processo penal.
+  > 5. Ao obstar o processamento da apelação adesiva por alegada inexistência no processo penal, o Tribunal de origem divergiu da orientação desta Corte Superior.
+  > 6. Reconhecida a viabilidade jurídica da apelação adesiva defensiva, a recusa de seu recebimento equipara-se à denegação da apelação e desafia recurso em sentido estrito, na forma do art. 581, inciso XV, do Código de Processo Penal.
   > IV. Dispositivo
-  > 6. Resultado do Julgamento: Agravo regimental improvido, mantida a despronúncia.
-  > (AgRg no AREsp n. 3.196.600/AP, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 20/10/2026, DJEN de 28/10/2026.)
+  > 7. Resultado do Julgamento: Agravo regimental improvido.
+  > (AgRg no AREsp n. 3.271.753/SC, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 3/11/2026, DJEN de 6/11/2026.)
 
-## 747. AgRg no REsp nº 2276538 / RS (STJ)
-- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 28/10/2026.
-- Crime / Tema: Roubo · Reconhecimento de pessoa
-- Resumo: Reconhecimento fotográfico feito só na polícia, sem as formalidades do art. 226 do CPP, não confirmado em juízo e sem prova independente, não sustenta condenação (Tema 1.258/STJ). Agravo do MP desprovido; absolvição por roubo mantida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2276538.pdf
+## 746. AgRg no AgRg no AREsp nº 3105882 / AP (STJ)
+- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 06/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: Restituídos os bens e sem perda patrimonial da vítima, não há dano a reparar para o indulto do art. 2º, XV, do Decreto 11.846/2023, ainda que a recuperação tenha sido pela polícia. Agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3105882.pdf
 - Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL EM RECURSO ESPECIAL. ROUBO MAJORADO. RECONHECIMENTO FOTOGRÁFICO. ART. 226 DO CPP. INSUFICIÊNCIA PROBATÓRIA. ÓBICE DA SÚMULA 7/STJ. AGRAVO REGIMENTAL IMPROVIDO.
+  > EXECUÇÃO PENAL. AGRAVO REGIMENTAL NO AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. INDULTO. ART. 2º, XV, DO DECRETO N. 11.846/2023. INOCORRÊNCIA DE DANO A SER REPARADO. AGRAVO REGIMENTAL IMPROVIDO..
   > I. Caso em exame
-  > 1. O recurso. Agravo regimental interposto contra decisão monocrática que não conheceu de recurso especial por incidência da Súmula 7/STJ e afastou alegada negativa de prestação jurisdicional quanto ao art. 619 do CPP.
-  > 2. Fato relevante. Pretensão de reforma do acórdão estadual para condenar os recorridos por roubo majorado, sustentando a aplicação do Tema 1258/STJ e a possibilidade de condenação fundada em reconhecimento realizado na fase investigatória, em consonância com outras provas.
-  > 3. As decisões anteriores. Tribunal de origem manteve absolvição por insuficiência probatória, destacando a fragilidade do reconhecimento fotográfico não confirmado em juízo, a descrição genérica dos assaltantes, a brevidade da ação delitiva e a inexistência de elementos autônomos produzidos sob contraditório capazes de firmar a autoria, em observância aos arts. 226 e 155 do CPP e ao princípio in dubio pro reo.
+  > 1. Trata-se de agravo regimental interposto pelo Ministério Público contra decisão monocrática que reconsiderou a decisão agravada para conhecer do agravo em recurso especial e negar provimento ao recurso especial no qual se pleiteia a cassação de indulto natalino fundamentado no art. 2º, XV, do Decreto n. 11.846/2023.
   > II. Questão em discussão
-  > 4. As questões em discussão cingem-se a saber: (i) se é possível, em recurso especial, infirmar a conclusão do Tribunal de origem quanto à insuficiência de provas de autoria para o crime de roubo majorado sem incidir no vedado revolvimento do conjunto fático-probatório (Súmula 7/STJ); e (ii)se o reconhecimento fotográfico realizado na fase policial, sem observância das formalidades do art. 226 do CPP, não confirmado em juízo e desacompanhado de provas independentes robustas, pode sustentar condenação à luz do Tema 1258/STJ.
+  > 2. A questão em discussão consiste em saber se a restituição dos bens subtraídos à vítima por diligência policial, sem prejuízo material, configura a hipótese de inocorrência de dano ressalvada pelo art. 2º, XV, do Decreto n. 11.846/2023, de modo a dispensar a reparação do dano para a concessão do indulto.
   > III. Razões de decidir
-  > 5. A conclusão do acórdão recorrido quanto à insuficiência probatória e à fragilidade do reconhecimento decorre da análise do acervo fático-probatório, cujo reexame é vedado em recurso especial, nos termos da Súmula 7/STJ.
-  > 6. O reconhecimento fotográfico realizado apenas na fase investigatória, não corroborado por reconhecimento pessoal em juízo e sem outros elementos autônomos e independentes produzidos sob o contraditório, não afasta a presunção de inocência e impõe a manutenção da absolvição, em atenção ao princípio in dubio pro reo.
-  > 7. A aplicação do Tema 1258/STJ pressupõe a existência de provas autônomas e independentes robustas a corroborar eventual reconhecimento feito na fase policial, circunstância não verificada no caso.
-  > IV. Dispositivo e tese
-  > 8. Resultado do Julgamento: Agravo regimental improvido.
-  > Tese de julgamento:
-  > 1. É inviável, em recurso especial, rediscutir a suficiência probatória para condenação ou afastar absolvição por insuficiência de provas, ante o óbice da Súmula 7/STJ.
-  > 2. O reconhecimento fotográfico realizado na fase policial, sem observância do art. 226 do CPP, não confirmado em juízo e desacompanhado de provas independentes robustas, não sustenta a condenação, impondo a manutenção da absolvição por in dubio pro reo.
-  > (AgRg no REsp n. 2.276.538/RS, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 22/10/2026, DJEN de 28/10/2026.)
+  > 3. O art. 2º, XV, do Decreto n. 11.846/2023 exige, para a concessão de indulto a condenado por crime contra o patrimônio cometido sem grave ameaça ou violência a pessoa, a reparação do dano até 25/12/2023. Trata-se de requisito objetivo, dispensado apenas nas hipóteses de inocorrência de dano ou de incapacidade econômica do condenado de repará-lo.
+  > 4. A reparação do dano pressupõe a existência de prejuízo a ser recomposto. Restituídos os bens subtraídos e ausente perda patrimonial da vítima, não há dano a reparar, situação abrangida pela ressalva da inocorrência de dano.
+  > 5. O decreto não especifica a causa da ausência de prejuízo nem exige que a restituição decorra de ato espontâneo do condenado. Exigi-la implicaria acrescentar restrição não prevista no ato presidencial, em indevida invasão da competência privativa do Presidente da República.
+  > IV. Dispositivo
+  > 6. Agravo regimental improvido.
+  > (AgRg no AgRg no AREsp n. 3.105.882/AP, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 3/11/2026, DJEN de 6/11/2026.)
 
-## 748. AREsp nº 3366575 / SP (STJ)
-- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 28/10/2026.
-- Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Inviolabilidade de domicílio · Busca e apreensão
-- Resumo: Mandado de prisão não autoriza vasculhar a casa: a arma achada debaixo do colchão revela busca exploratória, e permitir a entrada para a prisão não é consentir com busca geral (art. 5º, XI, da CF; art. 157 do CPP). REsp da defesa provido; absolvição restabelecida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3366575.pdf
+## 747. AgRg no AREsp nº 3211511 / PE (STJ)
+- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 06/11/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
+- Resumo: A pronúncia não se apoia só em inquérito e testemunho indireto, nem em temor presumido da testemunha sem dado concreto (arts. 155 e 413 do CPP). Agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3211511.pdf
+- Ementa oficial:
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL. TRIBUNAL DO JÚRI. PRONÚNCIA. ELEMENTOS DO INQUÉRITO. ART. 155 DO CPP. INDÍCIOS DE AUTORIA (ART. 413 DO CPP). AGRAVO IMPROVIDO.
+  > I. Caso em exame
+  > 1. Agravo regimental interposto contra decisão monocrática que deu provimento a recurso especial defensivo e despronunciou o réu.
+  > II. Questão em discussão
+  > 2. Há duas questões em discussão: (i) saber se a pronúncia pode se fundamentar exclusivamente em elementos do inquérito e testemunho indireto, à luz do art. 155 do CPP; (ii) saber se a presunção de temor da testemunha, desacompanhada de dados concretos, supre a ausência de confirmação judicial do relato e autoriza a pronúncia, nos termos do art. 413 do CPP.
+  > III. Razões de decidir
+  > 3. Elementos oriundos do inquérito e testemunhos indiretos, ressalvadas as provas irrepetíveis, cautelares e antecipadas, não são aptos, por si sós, para embasar a pronúncia, sob pena de violação aos arts. 155 e 413 do CPP.
+  > 4. No caso concreto, o único indício de autoria é o depoimento extrajudicial de uma testemunha, não confirmado em juízo. Não se produziu nenhum outro dado probatório sequer sobre a autoria.
+  > 5. Inexistem dados concretos que sustentem a presunção de que a retratação em juízo decorreu de temor da testemunha.
+  > IV. Dispositivo
+  > 6. Resultado do Julgamento: Agravo regimental improvido.
+  > (AgRg no AREsp n. 3.211.511/PE, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 3/11/2026, DJEN de 6/11/2026.)
 
-## 749. REsp nº 2266241 / SC (STJ)
-- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 28/10/2026.
-- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
-- Resumo: Natureza e quantidade da droga se valoram em conjunto: é inidônea a fração de 1/2 no tráfico privilegiado fundada só na natureza da droga (art. 33, § 4º, da Lei 11.343/2006; Temas 1.154 e 1.241/STJ). REsp da defesa provido para nova dosimetria.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2266241.pdf
+## 748. AgRg no AREsp nº 3137829 / RN (STJ)
+- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 06/11/2026.
+- Crime / Tema: Furto · Execução penal
+- Resumo: Violação do monitoramento não homologada como falta grave é falta média e não impede a progressão; o exame criminológico da Lei 14.843/2024 não alcança crime anterior à sua vigência (art. 112, § 1º, da LEP). Agravo do MP não provido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3137829.pdf
+- Ementa oficial:
+  > AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. EXECUÇÃO PENAL. PROGRESSÃO DE REGIME. REQUISITO SUBJETIVO. VIOLAÇÕES DO MONITORAMENTO ELETRÔNICO NÃO HOMOLOGADAS COMO FALTA GRAVE. FALTA MÉDIA. AUSÊNCIA DE ÓBICE À PROGRESSÃO. EXAME CRIMINOLÓGICO. LEI N. 14.843/2024. NATUREZA MATERIAL. IRRETROATIVIDADE DA LEI PENAL MAIS GRAVOSA. AGRAVO REGIMENTAL NÃO PROVIDO.
+  > 1. A progressão de regime pressupõe o preenchimento cumulativo do requisito objetivo, consistente no cumprimento de determinado percentual da pena, e do requisito subjetivo, consubstanciado na “boa conduta carcerária, comprovada pelo diretor do estabelecimento”, nos termos do art. 112, § 1º, da Lei de Execução Penal. Somente a falta grave, por força da lei, interrompe o curso do requisito objetivo e evidencia, por si só, a ausência do requisito subjetivo, ao passo que a falta média sujeita o apenado exclusivamente às sanções previstas no art. 49, parágrafo único, da Lei de Execução Penal, entre as quais não figura a obstrução à progressão.
+  > 2. A violação do monitoramento eletrônico pode, em tese, configurar falta grave e obstar a progressão de regime, mas somente quando assim for formalmente homologada pelo juízo da execução penal. Ausente a homologação, as violações ostentam, no máximo, a natureza de faltas médias, com as consequências que a lei expressamente lhes reserva, entre as quais não figura o impedimento à progressão.
+  > 3.A jurisprudência consolidada desta Corte Superior reconhece que a Lei n. 14.843/2024, ao alterar o § 1º do art. 112 da Lei de Execução Penal, tem natureza material, na medida em que estabelece nova exigência para a obtenção do direito à progressão de regime. O exame criminológico não se limita a aspectos meramente probatórios, mas constitui requisito substancial que condiciona o próprio exercício do direito ao benefício executório.
+  > 4. Firmada a natureza material da norma, impõe-se a aplicação do princípio constitucional da irretroatividade da lei penal prejudicial, consagrado no art. 5º, XL, da Constituição Federal. Por constituir novatio legis in pejus, a Lei n. 14.843/2024 não pode retroagir para alcançar crimes praticados antes de sua vigência, sob pena de violação da garantia fundamental da irretroatividade da lei penal mais severa.
+  > 5. No caso concreto, as treze violações do monitoramento eletrônico praticadas pelo agravado foram qualificadas pelas instâncias de origem como faltas médias, sem homologação de falta grave no curso da execução, circunstância não impugnada pelo recurso especial. O crime pelo qual o agravado cumpre pena, furto qualificado pelo repouso noturno, previsto no art. 155, § 1º, do Código Penal, foi praticado em 20/1/2024, data anterior à publicação da Lei n. 14.843/2024, ocorrida em 11/4/2024.
+  > 6. Diante da ausência de falta grave homologada, a conclusão dos órgãos julgadores de origem de que o apenado preenchia o requisito subjetivo para a progressão de regime não configura violação do art. 112, § 1º, da Lei de Execução Penal. A incidência da nova exigência do exame criminológico à progressão de regime do agravado importaria, portanto, em retroatividade de lei penal mais severa, o que a Constituição Federal veda.
+  > 7. Agravo regimental não provido.
+  > (AgRg no AREsp n. 3.137.829/RN, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 20/10/2026, DJEN de 6/11/2026.)
 
-## 750. ARE nº 1.628.735 / SP (STF)
-- Decisão monocrática. Relator: Min. Luiz Fux. Segunda Turma. Publicado em 28/10/2026.
-- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Direito ao silêncio
-- Resumo: Mantida a decisão do STJ segundo a qual o silêncio do acusado e o lucro, inerente ao tráfico, não afastam nem reduzem o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006). O STF negou provimento ao ARE do MP (ofensa reflexa e Súmula 279/STF), e ficou mantida a fração de 2/3.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1628735.pdf
+## 749. AREsp nº 3342895 / SP (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 06/11/2026.
+- Crime / Tema: Roubo · Reconhecimento de pessoa
+- Resumo: Retirado o reconhecimento fotográfico fora do art. 226 do CPP, sem prova autônoma de autoria, não resta base para a condenação (Tema 1.258/STJ). Réu absolvido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3342895.pdf
+
+## 750. AgRg no AREsp nº 3269997 / GO (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 06/11/2026.
+- Crime / Tema: Estupro de vulnerável · Prescrição
+- Resumo: Citação por edital sem esgotar as diligências (mandado dirigido a outra comarca, não ao endereço dos autos) é inválida; cai a suspensão do art. 366 do CPP e a prescrição corre desde o recebimento da denúncia. Punibilidade extinta.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3269997.pdf

@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 31 de 124 (decisões 301 a 310)
+# Acervo de Jurisprudência — Cury Advogados — parte 31 de 128 (decisões 301 a 310)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1118 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1163 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,83 +8,107 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 301. REsp nº 2268392 / AM (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Crimes de falso
-- Resumo: Por maioria, é materialmente atípico usar certificado de ensino médio falso para curso de vigilante, pois a lei exige só a 4ª série do ensino fundamental e o documento não tem potencialidade lesiva à fé pública (arts. 304 e 297 do CP); recurso do MP desprovido e absolvição sumária mantida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2268392.pdf
-- Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. RECURSO ESPECIAL. USO DE DOCUMENTO FALSO. ART. 304, C/C O ART. 297 DO CP. APRESENTAÇÃO DE CERTIFICADO DE CONCLUSÃO DO ENSINO MÉDIO FALSO PARA MATRÍCULA EM CURSO DE FORMAÇÃO DE VIGILANTE. EXIGÊNCIA LEGAL DE ESCOLARIDADE LIMITADA AO ENSINO FUNDAMENTAL. LEI N. 7.102/1983. AUSÊNCIA DE POTENCIALIDADE LESIVA DO DOCUMENTO. INEXISTÊNCIA DE OFENSA AO BEM JURÍDICO TUTELADO. ATIPICIDADE MATERIAL DA CONDUTA. ABSOLVIÇÃO SUMÁRIA MANTIDA. ART. 397, III, DO CPP. ACÓRDÃO RECORRIDO EM CONSONÂNCIA COM A JURISPRUDÊNCIA DO SUPERIOR TRIBUNAL DE JUSTIÇA.
-  > 1. A configuração do crime de uso de documento falso exige, além da adequação típica formal, a demonstração de efetiva lesão ou potencialidade lesiva ao bem jurídico tutelado, consistente na fé pública.
-  > 2. A apresentação de documento ideologicamente inócuo, incapaz de influenciar a atuação da Administração Pública ou de produzir efeitos juridicamente relevantes, afasta a tipicidade material da conduta.
-  > 3. Hipótese em que o recorrido apresentou certificado de conclusão do Ensino Médio falso perante a Polícia Federal para fins de homologação de curso de formação de vigilante.
-  > 4. Nos termos do art. 16, III, da Lei n. 7.102/1983, o exercício da atividade de vigilante exige apenas a conclusão da 4ª série do Ensino Fundamental, sendo juridicamente irrelevante a comprovação de escolaridade em Nível Médio.
-  > 5. Inexistente aptidão concreta do documento para induzir em erro o órgão fiscalizador ou comprometer a fé pública, revela-se correta a absolvição sumária fundada no art. 397, III, do Código de Processo Penal.
-  > 6. Recurso especial improvido.
-  > (REsp n. 2.268.392/AM, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
+## 301. RHC nº 279.418 / PR (STF)
+- Decisão monocrática. Relator: Min. Nunes Marques. Segunda Turma. Publicado em 25/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: O Decreto 11.846/2023 admite nova comutação a quem já foi beneficiado por decreto anterior (arts. 3º e 4º lidos em conjunto); cassados os acórdãos do STJ e do TJPR e restabelecida a decisão da VEP.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-279418.pdf
 
-## 302. AREsp nº 3298908 / RJ (STJ)
-- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Roubo · Reconhecimento de pessoa · Revisão criminal
-- Resumo: Reconhecimentos fotográficos feitos sem observar o art. 226 do CPP não sustentam condenação sem prova independente de autoria (art. 155 do CPP; Tema 1.258/STJ); agravo não conhecido, mas HC concedido de ofício para anular o julgamento da revisão criminal e determinar novo julgamento.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3298908.pdf
+## 302. HC nº 1122445 / MG (STJ)
+- Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Crimes contra a dignidade sexual · Estupro de vulnerável · Continuidade delitiva · Dosimetria
+- Resumo: A pluralidade de vítimas, por si só, não afasta a continuidade delitiva (art. 71 do CP) nos crimes sexuais, se presentes os demais requisitos; conduta social não se negativa por fato sem condenação (Súmula 444/STJ). De ofício, pena reduzida de 83 para 27 anos, 2 meses e 20 dias.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1122445.pdf
 
-## 303. AgRg no REsp nº 2295135 / PA (STJ)
+## 303. AgRg no HC nº 1099302 / SC (STJ)
 - Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Roubo · Reconhecimento de pessoa
-- Resumo: Reconhecimento pessoal feito sem as formalidades do art. 226 do CPP e apenas ratificado em juízo, sem prova independente de autoria, não sustenta condenação por roubo majorado; reconsiderada a decisão agravada e absolvido o réu (art. 386, VII, do CPP).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2295135.pdf
+- Crime / Tema: Crimes contra a ordem tributária · Dosimetria
+- Resumo: Em tributo estadual, a majorante do grave dano à coletividade (art. 12, I, da Lei 8.137/1990) exige critério vigente da Fazenda local ou elemento concreto além do valor sonegado; majorante afastada em reconsideração, com pena de 3 anos e 4 meses, regime aberto e substituição por restritivas.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1099302.pdf
 
-## 304. AREsp nº 3221014 / BA (STJ)
-- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Homicídio qualificado · Dosimetria
-- Resumo: A aplicação da causa de diminuição da tentativa (art. 14, II, do CP) exige fundamentação concreta da fração; anulada parcialmente a dosimetria e determinado novo cálculo pelo Tribunal de origem.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3221014.pdf
+## 304. RE nº 1.585.479 / SP (STF)
+- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
+- Resumo: Ingresso em domicílio sem fundadas razões e sem prova, pelo Estado, do consentimento: STF nega seguimento ao RE do MP e mantém a anulação das provas decretada pelo STJ (Tema 280); o processo volta à 1ª instância.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1585479.pdf
 
-## 305. AREsp nº 3401804 / SP (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Dosimetria
-- Resumo: Pena-base não pode ser elevada pela natureza da droga quando a quantidade é ínfima (6,21 g de cocaína; art. 42 da Lei 11.343/2006; Tema 1.262/STJ); ordem de ofício afasta a vetorial, corrige a multa e fixa o regime semiaberto, mantida a condenação por associação.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3401804.pdf
+## 305. RHC nº 279.762 / SP (STF)
+- Decisão monocrática. Relator: Min. Alexandre de Moraes. Primeira Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Porte de drogas para consumo pessoal
+- Resumo: Apreensão de 2,04 g de maconha, sem petrechos de tráfico e com perícia do celular sem mensagens de mercancia, torna a conduta atípica à luz do Tema 506/STF: absolvição por tráfico (art. 386, III, do CPP), reformando o acórdão do STJ que não conhecera por reexame de prova.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-279762.pdf
 
-## 306. AREsp nº 3369383 / RS (STJ)
-- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
+## 306. HC nº 279.312 / SC (STF)
+- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 24/11/2026.
+- Crime / Tema: Roubo
+- Resumo: Delação de corréu, sem elementos autônomos de corroboração, não pode fundamentar sozinha a condenação por roubo majorado; ordem concedida e paciente absolvido (art. 386, VII, do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-279312.pdf
+
+## 307. HC nº 279.922 / SP (STF)
+- Decisão monocrática. Relator: Min. Alexandre de Moraes. Primeira Turma. Publicado em 24/11/2026.
+- Crime / Tema: Furto · Prisão e medidas cautelares
+- Resumo: Preventiva em furto qualificado sem violência, de bem de pequeno valor (R$ 336,00) e restituído, é desproporcional: revogada, com autorização para cautelares do art. 319 do CPP.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-279922.pdf
+
+## 308. AREsp nº 3401819 / SP (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Execução penal
+- Resumo: A mãe de criança de até 12 anos tem direito à prisão domiciliar mesmo em execução definitiva e regime fechado, com os cuidados maternos presumidos (arts. 117, III, da LEP e 318, V, do CPP), salvo situação excepcionalíssima; 50 kg de pasta-base, já valorados na dosimetria, não bastaram para afastá-la; recurso provido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3401819.pdf
+- Ementa oficial:
+  > EXECUÇÃO PENAL. AGRAVO EM RECURSO ESPECIAL. CONDENAÇÃO POR TRÁFICO DE DROGAS. REGIME FECHADO. 50KG DE PASTA-BASE DE COCAÍNA ENCONTRADOS EM VEÍCULO NA VIA PÚBLICA. SENTENCIADA MÃE DE CRIANÇA DE 1 ANO. PEDIDO DE PRISÃO DOMICILIAR INDEFERIDO POR AUSÊNCIA DE PROVA DE DESAMPARO DOS FILHOS. QUESTÃO JURÍDICA SOBRE FATOS INCONTROVERSOS. SÚMULA N. 7/STJ AFASTADA. ART. 117, III, DA LEP E ART. 318, V, DO CPP. INTERPRETAÇÃO EXTENSIVA À EXECUÇÃO DEFINITIVA DA PENA. IMPRESCINDIBILIDADE DOS CUIDADOS MATERNOS PRESUMIDA. QUANTIDADE DE DROGA JÁ VALORADA NA DOSIMETRIA E NO REGIME INICIAL. SITUAÇÃO EXCEPCIONALÍSSIMA NÃO CONFIGURADA. JULGAMENTO DA CAUSA PELO STJ. PRIORIDADE ABSOLUTA DA CRIANÇA. PRISÃO DOMICILIAR CONCEDIDA. PROVIMENTO.
+  > I. Caso em exame
+  > 1. Agravo em recurso especial interposto pela sentenciada contra decisão que inadmitiu o recurso especial pela Súmula n. 7/STJ. A agravante cumpre pena de 5 (cinco) anos de reclusão, em regime fechado, por tráfico de drogas que envolveu 50 kg de cocaína em forma de pasta-base. É mãe de criança de 1 ano de idade. O Tribunal de origem manteve o indeferimento da prisão domiciliar. Considerou taxativo o art. 117 da LEP e inaplicável o art. 318 do CPP à execução definitiva. Reputou não comprovada a imprescindibilidade da presença materna e invocou, como reforço, a gravidade concreta do delito.
+  > II. Questão em discussão
+  > 2. Há três questões em discussão: (i) saber se a pretensão recursal exige reexame de provas; (ii) saber se a mãe de criança menor de 12 anos que cumpre pena em regime fechado deve comprovar a imprescindibilidade dos cuidados maternos para obter a prisão domiciliar; e (iii) saber se a gravidade concreta do delito, revelada pela quantidade de droga, configura situação excepcionalíssima apta a afastar o benefício.
+  > III. Razões de decidir
+  > 3. O agravo impugnou o único fundamento da decisão de inadmissão. Demonstrou que o recurso especial versa sobre a interpretação dos arts. 117, III, da LEP e 318, V, do CPP. Não incide a Súmula n. 182/STJ.
+  > 4. Os fatos relevantes são incontroversos: a maternidade de criança de 1 ano e a ausência de violência ou grave ameaça no crime. Definir o critério jurídico aplicável a esses fatos é revaloração, e não reexame de provas.
+  > 5. A Terceira Seção do STJ dá interpretação extensiva ao HC n. 143.641/ SP do STF e ao art. 318-A do CPP. Admite a prisão domiciliar na execução provisória ou definitiva da pena, ainda que em regime fechado. A Quinta Turma reafirma que a imprescindibilidade dos cuidados maternos é presumida e independe do regime.
+  > 6. O acórdão recorrido exigiu prova do desamparo das crianças e da inexistência de outro responsável. Afastou a medida também por se tratar de execução definitiva em regime fechado. Contrariou, assim, os arts. 117, III, da LEP e 318, V, do CPP.
+  > 7. A gravidade do delito foi invocada apenas como reforço da premissa equivocada. Os fatos estão delineados na sentença e no acórdão, e a sua qualificação jurídica permite a esta Corte Superior julgar desde logo a causa, aplicando o direito à espécie, solução que a prioridade absoluta da criança de 1 ano recomenda.
+  > 8. A quantidade de droga, 50 kg de pasta-base de cocaína, já foi valorada para negar a minorante do tráfico privilegiado e fixar o regime fechado e, isoladamente, não configura situação excepcionalíssima. A pena-base foi fixada no mínimo legal, a sentenciada respondeu ao processo em liberdade, a droga foi encontrada em veículo na via pública, e não na residência, e não houve condenação por associação para o tráfico ou integração a organização criminosa.
+  > IV. Dispositivo
+  > 9. Agravo conhecido para dar provimento ao recurso especial e conceder à agravante a prisão domiciliar.
+  > (AREsp n. 3.401.819/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
+
+## 309. AREsp nº 3336024 / SP (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Dosimetria
+- Resumo: Natureza e quantidade de pouco mais de 67 g de drogas (10,4 g de cocaína e crack) não justificam elevar a pena-base sem reprovabilidade acima da inerente ao tipo (art. 42 da Lei 11.343/2006); pena-base ao mínimo, mantido o regime fechado pela reincidência.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3336024.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. TRÁFICO DE DROGAS. APREENSÃO DE 96 PORÇÕES DE MACONHA E DE COCAÍNA EM PÓ E EM PEDRA. MASSA LÍQUIDA TOTAL DE 67G. PENA-BASE ELEVADA EM 1/6 PELA NATUREZA E PELA QUANTIDADE DOS ENTORPECENTES. REVALORAÇÃO JURÍDICA DE PREMISSAS INCONTROVERSAS. ÓBICE DA SÚMULA N. 7/STJ AFASTADO. VOLUME NÃO EXPRESSIVO. EXASPERAÇÃO DESPROPORCIONAL. RETORNO AO MÍNIMO LEGAL. REGIME FECHADO MANTIDO PELA REINCIDÊNCIA. PROVIMENTO.
+  > I. Caso em exame
+  > 1. Agravo em recurso especial interposto pelo réu contra decisão que inadmitiu o recurso especial pela Súmula n. 7/STJ. O recurso especial impugna acórdão que manteve a condenação por tráfico de drogas à pena de 5 (cinco) anos e 10 (dez) meses de reclusão, em regime inicial fechado, e 583 (quinhentos e oitenta e três) dias-multa. A pena-base foi elevada em 1/6 pela natureza e pela quantidade das drogas apreendidas: 30 pinos de cocaína, 19 pedras de crack e 47 porções de maconha, com massa líquida total de pouco mais de 67 g.
+  > II. Questão em discussão
+  > 2. A questão em discussão consiste em saber (i) se o agravo impugnou especificamente a Súmula n. 7/STJ e se o óbice alcança a tese do recurso especial; e (ii) se a natureza e a quantidade das drogas apreendidas justificam a exasperação da pena-base.
+  > III. Razões de decidir
+  > 3. O agravo impugnou especificamente a Súmula n. 7/STJ. Indicou a premissa fática incontroversa da tese, a quantidade de droga apreendida, e demonstrou que a controvérsia se restringe à sua valoração jurídica na dosimetria.
+  > 4. A pretensão não exige reexame de provas. Busca a revaloração jurídica da natureza e da quantidade das drogas, dados fixados no acórdão recorrido e não controvertidos.
+  > 5. A natureza e a quantidade da droga (art. 42 da Lei n. 11.343/2006) somente justificam a elevação da pena-base quando revelam reprovabilidade superior à inerente ao tipo. No Tema n. 1.262/STJ, a Terceira Seção reputou desproporcional a majoração quando a quantidade é ínfima, independentemente da natureza da droga. A Quinta Turma também afasta a exasperação quando o volume apreendido não é expressivo.
+  > 6. No caso, a apreensão de pouco mais de 67 g de entorpecentes, dos quais apenas 10,4 g de cocaína e de crack, não constitui volume expressivo. O acórdão não apontou circunstância concreta que elevasse a reprovabilidade da conduta. A pena-base retorna ao mínimo legal, e a pena definitiva fica em 5 (cinco) anos de reclusão e 500 (quinhentos) dias-multa.
+  > 7. O regime inicial fechado é mantido, porque o réu é reincidente e a pena supera 4 (quatro) anos (art. 33, § 2º, "b", do Código Penal).
+  > IV. Dispositivo
+  > 8. Agravo conhecido para dar provimento ao recurso especial.
+  > (AREsp n. 3.336.024/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
+
+## 310. AREsp nº 3315972 / MG (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
-- Resumo: Quantidade e variedade de droga, já valoradas na pena-base, e o concurso de agentes com adolescente, sem dado de habitualidade ou organização, não afastam o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006); agravo não conhecido, com ordem de ofício e redutor de 2/3.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3369383.pdf
-
-## 307. AREsp nº 3219429 / SC (STJ)
-- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Corrupção ativa
-- Resumo: Na corrupção ativa, o "ato de ofício" é elementar expressa do art. 333 do CP e deve estar na competência funcional do servidor visado; réu absolvido por atipicidade (decisão monocrática, com precedente da Sexta Turma em sentido contrário).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3219429.pdf
-
-## 308. AREsp nº 3054753 / AL (STJ)
-- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Tribunal do Júri · Pronúncia
-- Resumo: O Tribunal deve enfrentar a alegação defensiva de que a pronúncia se baseou em suposições e testemunho indireto (art. 619 do CPP); anulado o acórdão dos embargos para novo julgamento.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3054753.pdf
-
-## 309. REsp nº 2292951 / TO (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Dano
-- Resumo: No dano simples a ação é privada (art. 167 do CP): o comparecimento da vítima à polícia não substitui a queixa nem legitima a denúncia do MP, e a falta de queixa em seis meses extingue a punibilidade (arts. 103 do CP e 38 do CPP); sentença anulada e decadência reconhecida de ofício.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2292951.pdf
-
-## 310. EDcl nos RHC nº 202138 / MS (STJ)
-- Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Quebra de sigilo · Acesso da defesa às provas
-- Resumo: Se a validade da prova depende de decisão judicial anterior cujo teor não foi franqueado à defesa, esta tem direito de acessá-la (SV 14); embargos acolhidos com efeitos infringentes para dar parcial provimento ao RHC e determinar a juntada, sem declarar a ilicitude da prova.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-202138.pdf
+- Resumo: Quantidade não expressiva (82,65 g de maconha e 0,25 g de cocaína), ainda que não ínfima, não extrapola o tipo e não autoriza elevar a pena-base pelo art. 42 da Lei 11.343/2006; pena-base ao mínimo, mantidos o regime aberto e a substituição.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3315972.pdf
 - Ementa oficial:
-  > EMBARGOS DE DECLARAÇÃO NO RECURSO ORDINÁRIO EM HABEAS CORPUS. OPERAÇÃO LAMA ASFÁLTICA. ACESSO A DADOS FISCAIS E BANCÁRIOS. REDISCUSSÃO DO JULGADO QUANTO À ILICITUDE DA PROVA. INVIABILIDADE. DILIGÊNCIAS DA DEFESA PARA OBTER A DECISÃO JUDICIAL AUTORIZADORA. DIREITO DE ACESSO AOS ELEMENTOS DOCUMENTADOS. OMISSÃO RECONHECIDA. EMBARGOS PARCIALMENTE ACOLHIDOS, COM EFEITOS INFRINGENTES, PARA DAR PARCIAL PROVIMENTO AO RECURSO E CONCEDER PARCIALMENTE A ORDEM.
-  > 1. Os embargos de declaração destinam-se a sanar ambiguidade, obscuridade, contradição, omissão ou erro material, não constituindo meio adequado para rediscutir a causa.
-  > 2. Não há contradição ou omissão no acórdão que reconhece a ausência de decisão autorizadora em um dos processos examinados, mas afasta a conclusão de inexistência de ordem judicial em outros autos, diante da complexidade da cadeia processual e da ausência de prova pré-constituída suficiente.
-  > 3. A cronologia documental e os procedimentos relacionados foram considerados, não sendo possível o exame exauriente da controvérsia diante da existência de processos conexos, derivados, desmembrados, apensos, sigilosos e dotados de remissões cruzadas, o que demandaria dilação probatória, inviável na via estreita do habeas corpus.
-  > 4. As alegações relativas a erro de premissa fática, ao conteúdo da informação fiscal, às informações prestadas pela Receita Federal e à suposta inversão do ônus da prova não alteram a conclusão adotada, fundada na insuficiência do acervo documental para demonstrar, de plano, a ilicitude da prova.
-  > 5. A discussão das normas invocadas foi realizada de modo suficiente nas instâncias ordinárias e consideradas no julgamento do recurso ordinário, não cabendo ao órgão julgador examinar aspectos desnecessários para a conclusão final.
-  > 6. O pedido subsidiário formulado pela defesa não visa à produção de prova nova, mas à exibição de decisão judicial cuja existência é afirmada pelos próprios órgãos estatais e cujo teor não foi franqueado à defesa. Essa circunstância, relevante para a solução da controvérsia, não foi enfrentada de modo suficiente no acórdão embargado, devendo-se reconhecer a existência de omissão.
-  > 7. Se a validade do elemento informativo é sustentada pela existência de decisão judicial anterior, cujo teor não foi disponibilizado à defesa, o devido processo legal, o contraditório e o direito de acesso aos elementos já documentados (Súmula Vinculante n. 14) é cabível a exibição deste ato, providência que não implica pronunciamento, nesta via, sobre a ilicitude da prova, a ser reapreciada pelo Juízo de origem.
-  > 8. Ausentes os vícios do art. 619 do CPP quanto às demais alegações, são incabíveis os efeitos infringentes para o reconhecimento da ilicitude da prova, não se justificando o acolhimento dos embargos apenas para fins de prequestionamento.
-  > 9. Embargos de declaração parcialmente acolhidos, com efeitos infringentes, para dar parcial provimento ao recurso em habeas corpus e conceder a ordem em menor extensão, a fim de determinar a adoção, pelas instâncias de origem, das providências necessárias para promover para fazer juntar aos autos da ação penal originária a decisão que teria autorizado o acesso aos dados fiscais e bancários de Rodolfo Pinheiro Holsback e Jodascil da Silva Lopes.
-  > (EDcl nos RHC n. 202.138/MS, relator Ministro Og Fernandes, Sexta Turma, julgado em 10/11/2026, DJEN de 24/11/2026.)
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. CONDENAÇÃO POR TRÁFICO PRIVILEGIADO. APREENSÃO DE 82G DE MACONHA E 0,25G DE COCAÍNA. PENA-BASE ELEVADA COM APOIO NO ART. 42 DA LEI N. 11.343/2006. VOLUME NÃO EXPRESSIVO DE ENTORPECENTES. EXASPERAÇÃO DESPROPORCIONAL. REVALORAÇÃO JURÍDICA DE PREMISSAS INCONTROVERSAS. REPRIMENDA INICIAL RECONDUZIDA AO MÍNIMO LEGAL. PROVIMENTO.
+  > I. Caso em exame
+  > 1. Agravo em recurso especial interposto pelo réu contra decisão que inadmitiu o recurso especial pela incidência da Súmula n. 83/STJ. O agravante foi condenado por tráfico privilegiado à pena de 1 (um) ano, 11 (onze) meses e 10 (dez) dias de reclusão, em regime aberto, substituída por restritivas de direitos, e 195 (cento e noventa e cinco) dias-multa. A pena-base foi elevada em razão da apreensão de 82,65g de maconha e 0,25g de cocaína. O Tribunal de origem manteve a exasperação, por maioria, e rejeitou os embargos infringentes.
+  > II. Questão em discussão
+  > 2. A questão em discussão consiste em saber se a apreensão de 82,65g de maconha e 0,25g de cocaína autoriza a exasperação da pena-base com fundamento no art. 42 da Lei n. 11.343/2006.
+  > III. Razões de decidir
+  > 3. A natureza e a quantidade da droga estão fixadas pelas instâncias ordinárias. Sua repercussão na pena-base é matéria de revaloração jurídica de fatos incontroversos, que não esbarra na Súmula n. 7/STJ.
+  > 4. No Tema n. 1.262/STJ, a Terceira Seção fixou que a majoração da pena-base é desproporcional quando a droga apreendida for de ínfima quantidade, independentemente de sua natureza. A tese não autoriza o aumento sempre que a quantidade não seja ínfima. A jurisprudência da Quinta Turma exige quantidade expressiva, que extrapole o tipo penal.
+  > 5. A quantidade apreendida não é expressiva. A porção de 0,25g de cocaína não confere gravidade concreta à conduta. O acórdão recorrido diverge da orientação desta Corte Superior, o que afasta a Súmula n. 83/STJ.
+  > 6. Pena-base fixada no mínimo legal. Mantida a redução de 2/3 pelo tráfico privilegiado, a pena fica redimensionada para 1 (um) ano e 8 (oito) meses de reclusão e 166 (cento e sessenta e seis) dias-multa. Mantidos o regime aberto e a substituição da pena.
+  > IV. Dispositivo
+  > 7. Agravo conhecido para dar provimento ao recurso especial.
+  > (AREsp n. 3.315.972/MG, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)

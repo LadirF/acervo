@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 63 de 124 (decisões 621 a 630)
+# Acervo de Jurisprudência — Cury Advogados — parte 63 de 128 (decisões 621 a 630)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1118 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1163 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,84 +8,93 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 621. HC nº 1145430 / DF (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Cannabis medicinal
-- Resumo: O plantio de Cannabis para fins medicinais não preenche a tipicidade material da Lei 11.343/2006, e cabe salvo-conduto desde que comprovada a necessidade médica; ordem concedida (HC substitutivo de REsp) para cultivo e importação de sementes nos limites do laudo agronômico e da prescrição, cassando a decisão do TRF1.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145430.pdf
-
-## 622. RHC nº 252596 / SC (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Roubo · Prisão e medidas cautelares
-- Resumo: A prisão preventiva não pode subsistir sem fundamentação excepcional quando a sentença fixa regime semiaberto; recurso provido para revogar a custódia até o trânsito em julgado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-252596.pdf
-
-## 623. RHC nº 252967 / MG (STJ)
-- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Adulteração de sinal identificador de veículo · Prisão e medidas cautelares
-- Resumo: Mesmo com decreto fundamentado no risco de reiteração, a preventiva é desproporcional quando o crime não envolve violência ou grave ameaça nem gravidade concreta exacerbada (art. 282, § 6º, do CPP); recurso provido para substituir a prisão por cautelares do art. 319 do CPP.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-252967.pdf
-
-## 624. HC nº 1128916 / PR (STJ)
-- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: Só há reincidência (art. 63 do CP) se o novo crime for posterior ao trânsito em julgado da condenação anterior; o Tema 1.208/STJ não dispensa esse pressuposto; ordem afastou a fração de reincidente no livramento condicional, sem prejuízo dos demais requisitos.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1128916.pdf
-
-## 625. HC nº 1144173 / SP (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Tráfico de drogas · Execução penal
-- Resumo: A Lei 14.843/2024 (exame criminológico obrigatório) não retroage para crime anterior, e o exame exige elemento concreto da execução, não gravidade abstrata; ordem de ofício determinou nova análise da progressão, sem exame.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144173.pdf
-
-## 626. HC nº 1144460 / SP (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Furto · Execução penal
-- Resumo: O art. 9º, XV, do Decreto 12.338/2024 dispensa a reparação do dano quando incide a presunção de incapacidade econômica do art. 12, § 2º (como a assistência pela Defensoria Pública); ordem de ofício restabeleceu o indulto em furto qualificado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144460.pdf
-
-## 627. HC nº 1144393 / SP (STJ)
-- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: Exame criminológico não pode ser exigido com base na gravidade abstrata do crime nem apenas porque a progressão é ao regime aberto; ordem de ofício restabeleceu a progressão ao aberto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144393.pdf
-
-## 628. HC nº 1141069 / SP (STJ)
-- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Estupro de vulnerável · Competência
-- Resumo: Na comarca sem vara especializada em crimes contra criança e adolescente, o art. 23, parágrafo único, da Lei 13.431/2017 atribui a violência contra criança ao juízo de violência doméstica, qualquer que seja o sexo da vítima; ordem declarou competente esse juízo em ação por estupro de vulnerável.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1141069.pdf
-
-## 629. RHC nº 279.422 / PE (STF)
-- Decisão monocrática. Relator: Min. André Mendonça. Segunda Turma. Publicado em 17/11/2026.
-- Crime / Tema: Tráfico de drogas · Furto · Porte de drogas para consumo pessoal · Princípio da insignificância
-- Resumo: Condenar por tráfico só pela posse de 26 g de maconha, sem elementos concretos de venda, contraria a presunção de uso pessoal até 40 g (Tema 506/STF); a divisão em 12 papelotes, isolada, pouco diz. De ofício, conduta desclassificada e réu absolvido do furto de arroz e feijão, por insignificância.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-279422.pdf
-
-## 630. AgRg no AREsp nº 3244476 / SP (STJ)
-- Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 17/11/2026.
-- Crime / Tema: Roubo · Furto · Dosimetria · Confissão espontânea
-- Resumo: A sentença que concede indulto é declaratória: a extinção da punibilidade retroage à data do decreto, que marca o início do período depurador da reincidência (art. 64, I, do CP). Passados 5 anos até o novo fato, caem a reincidência e a negativação das circunstâncias baseada na condenação anterior. Agravo parcialmente provido para refazer a pena; mantidas a condenação e as demais teses (Súmula 7).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3244476.pdf
+## 621. HC nº 1134566 / SP (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Homicídio qualificado · Ocultação de cadáver · Tribunal do Júri · Pronúncia · Testemunho indireto
+- Resumo: Pronúncia não pode se apoiar apenas em elementos inquisitoriais e testemunhos indiretos sem corroboração judicial (arts. 155 e 413, § 1º, do CPP); paciente despronunciado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1134566.pdf
 - Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL EM AGRAVO EM RECURSO ESPECIAL. DOSIMETRIA DA PENA. ATENUANTE DA CONFISSÃO ESPONTÂNEA. REINCIDÊNCIA. INDULTO. PERÍODO DEPURADOR. AGRAVO REGIMENTAL PARCIALMENTE PROVIDO.
-  > I. Caso em exame
-  > 1. O recurso. Agravo regimental contra decisão monocrática que conheceu do agravo em recurso especial para, conhecendo parcialmente do recurso especial, dar-lhe provimento a fim de reconhecer a incidência da atenuante da confissão espontânea (art. 65, III, “d”, do CP) e determinar sua compensação com agravante, com redimensionamento da pena na segunda fase da dosimetria.
-  > 2. Fato relevante. A agravante sustenta revaloração jurídica de fatos incontroversos e postula: (i) desclassificação do roubo para furto por participação de menor importância (art. 29, § 2º, do CP); (ii) crime continuado (art. 70 do CP); (iii) afastamento da reincidência em razão do período depurador (art. 64, I, do CP); (iv) furto privilegiado (art. 155, § 2º, do CP); e (v) abrandamento do regime, além da tempestividade e do conhecimento integral do recurso especial.
-  > 3. As decisões anteriores. Em contraminuta, o Ministério Público estadual pugna pela manutenção da decisão agravada, com incidência de óbices sumulares e adoção, para a análise da reincidência, do marco da extinção da pena em 04/06/2018 por indulto. A decisão monocrática reconheceu a atenuante da confissão com compensação e o correspondente redimensionamento da pena.
-  > II. Questão em discussão
-  > 4. A questão em discussão consiste em saber se incide a atenuante da confissão espontânea prestada na fase policial, com compensação com agravante, independentemente de sua utilização no convencimento judicial.
-  > 5. Há duas questões em discussão: (i) saber se a agravante da reincidência deve ser afastada por ultrapassado o período depurador quinquenal do art. 64, I, do CP, considerando a natureza declaratória do indulto e a retroação de seus efeitos à data da publicação do decreto; e (ii) saber se as teses de desclassificação do roubo para furto por participação de menor importância, crime continuado, furto privilegiado e abrandamento do regime demandam revolvimento do acervo fático-probatório, atraindo a incidência das Súmulas n. 7/STJ e n. 582/STJ quanto à consumação do roubo.
-  > III. Razões de decidir
-  > 6. O agravo regimental, tempestivo, é conhecido.
-  > 7. A atenuante da confissão espontânea incide nos termos do Tema n. 1.194 do STJ, ainda que não utilizada para o convencimento judicial e mesmo diante de retratação, quando útil à apuração dos fatos, cabendo compensação com agravante, com ajuste proporcional; mantida a determinação de compensação e redimensionamento na segunda fase da dosimetria.
-  > 8. A sentença concessiva de indulto possui natureza declaratória, razão pela qual a extinção da punibilidade retroage à data de publicação do decreto. Transcorrido lapso superior a 5 anos entre 24/12/2017 e 06/05/2023, afasta-se a agravante da reincidência e não subsistem, na data dos fatos, os efeitos da condenação anterior para valorar negativamente as circunstâncias do crime.
-  > 9. As teses de desclassificação do roubo para furto por participação de menor importância, crime continuado, furto privilegiado e abrandamento do regime demandam reexame do acervo fático-probatório, providência vedada em recurso especial (Súmula n. 7/STJ), mantendo-se as conclusões sobre a consumação dos delitos, conforme a Súmula n. 582/STJ.
-  > IV. Dispositivo e tese
-  > 10. Resultado do Julgamento: Agravo regimental parcialmente provido, apenas para afastar a agravante da reincidência por ultrapassado o período depurador quinquenal e determinar o retorno dos autos ao Tribunal de origem para o redimensionamento das penas na segunda fase da dosimetria, mantidos os demais óbices sumulares e conclusões do acórdão estadual.
-  > Tese de julgamento:
-  > 1. A atenuante da confissão espontânea incide mesmo quando não utilizada para o convencimento judicial e pode ser compensada com agravante, observado ajuste proporcional (Tema n. 1.194/STJ).
-  > 2. A sentença concessiva de indulto tem natureza declaratória, e a extinção da punibilidade retroage à data da publicação do decreto, servindo esse marco para o período depurador do art. 64, I, do CP.
-  > 3. Ultrapassado o período depurador de 5 anos, afasta-se a agravante da reincidência e não subsiste valoração negativa das circunstâncias do crime fundada em condenação anterior.
-  > 4. Em recurso especial, é vedado o reexame do acervo fático-probatório (Súmula n. 7/STJ), mantendo-se a orientação da Súmula n. 582/STJ quanto à consumação do crime de roubo.
-  > (AgRg no AREsp n. 3.244.476/SP, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 10/11/2026, DJEN de 17/11/2026.)
+  > PENAL E PROCESSUAL PENAL. HABEAS CORPUS. HOMICÍDIO QUALIFICADO E OCULTAÇÃO DE CADÁVER. PRONÚNCIA. IMPOSSIBILIDADE DE FUNDAMENTAÇÃO EXCLUSIVA EM ELEMENTOS INFORMATIVOS DO INQUÉRITO E EM TESTEMUNHOS INDIRETOS (DE OUVIR DIZER). NECESSIDADE DE INDÍCIOS JUDICIALIZADOS DA AUTORIA DELITIVA. INADMISSIBILIDADE DE SUPERAÇÃO PELA MÁXIMA DO IN DUBIO PRO SOCIETATE.
+  > 1. A sentença de pronúncia baseou-se apenas em relatos indiretos das testemunhas, ambos de “ouvir dizer”, sem corroboração por provas produzidas sob contraditório judicial, o que não satisfaz o standard mínimo exigido para o juízo de admissibilidade da acusação (art. 413, § 1º, do Código de Processo Penal).
+  > 2. A jurisprudência do Superior Tribunal de Justiça veda a pronúncia exclusivamente fundada em elementos informativos colhidos na fase inquisitorial e em testemunhos indiretos, por configurar violação do art. 155 do Código de Processo Penal, exigindo lastro probatório judicializado mínimo de autoria.
+  > 3. O princípio do in dubio pro societate não supre a ausência de indícios produzidos em juízo e é incompatível com a presunção de inocência quando inexistem provas idôneas sob contraditório; na falta de provas judiciais independentes, impõe-se a despronúncia.
+  > 4. Ordem concedida para despronunciar o paciente e determinar a imediata expedição de alvará de soltura, salvo se por outro motivo estiver preso.
+  > (HC n. 1.134.566/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
+
+## 622. HC nº 1111226 / SP (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: A resenha de filme exibido em projeto chancelado pela unidade prisional vale para remição, por analogia à remição pela leitura (art. 126 da LEP; Res. CNJ 391/2021); restabelecida a remição de 4 dias.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1111226.pdf
+- Ementa oficial:
+  > HABEAS CORPUS. EXECUÇÃO PENAL. REMIÇÃO DA PENA. PRÁTICAS SOCIAIS EDUCATIVAS NÃO ESCOLARES. RESENHA DE FILME. INTERPRETAÇÃO EXTENSIVA EM BENEFÍCIO DO APENADO. PROJETO A ARTE ENSINA A VIDA. VALIDAÇÃO PELA COMISSÃO TÉCNICA. FINALIDADE RESSOCIALIZADORA COMPROVADA. DISTINÇÃO ENTRE MERO ENTRETENIMENTO E ATIVIDADE PEDAGÓGICA.
+  > 1. O art. 126 da Lei de Execução Penal determina que o condenado que cumpre a pena em regime fechado ou semiaberto poderá remir, por trabalho ou por estudo, parte do tempo de execução da pena.
+  > 2. A normatização do Conselho Nacional de Justiça admite a remição por atividades escolares, práticas sociais educativas não escolares e leitura, exigindo comprovação da natureza pedagógica, integração a projeto político-pedagógico e validação por comissão competente.
+  > 3. É admissível interpretação extensiva e analogia in bonam partem para alcançar atividades ressocializadoras de cunho educativo, desde que haja demonstração objetiva de estruturação e acompanhamento da prática.
+  > 4. Considerando a interpretação ampliativa dada ao art. 126 da Lei de Execução Penal e a finalidade ressocializadora da atividade, a resenha de filmes exibidos em projetos chancelados pela unidade prisional deve ser válida para fins de remição, à semelhança da remição pela leitura.
+  > 5. Ordem concedida.
+  > (HC n. 1.111.226/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 10/11/2026, DJEN de 18/11/2026.)
+
+## 623. HC nº 1116474 / PE (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Ameaça · Crimes contra a administração da justiça · Prisão e medidas cautelares · Excesso de prazo
+- Resumo: O monitoramento eletrônico não pode ser mantido indefinidamente; após 16 meses, sem descumprimento e sem início da instrução, o juízo de provisoriedade o afasta de paciente idosa e primária, mantidas as demais cautelares.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1116474.pdf
+- Ementa oficial:
+  > PROCESSUAL PENAL. HABEAS CORPUS. AMEAÇA E COAÇÃO NO CURSO DO PROCESSO. PRISÃO PREVENTIVA SUBSTITUÍDA POR CAUTELAR DE MONITORAMENTO ELETRÔNICO, DENTRE OUTRAS. DECURSO DE 16 MESES DESDE A SUBSTITUIÇÃO DA PRISÃO POR MONITORAMENTO ELETRÔNICO. AUSÊNCIA DE DESCUMPRIMENTO DAS MEDIDAS CAUTELARES IMPOSTAS. PACIENTE IDOSA. EXCESSO DE PRAZO. EXISTÊNCIA.
+  > 1. Habeas corpus impetrado contra a manutenção da medida cautelar de monitoramento eletrônico, imposta à paciente em substituição à prisão preventiva, decorrente do prolongamento do uso da tornozeleira eletrônica, sem notícias de descumprimentos das medidas cautelares.
+  > 2. Hipótese em que a paciente é idosa, primária, permanece submetida ao uso de tornozeleira eletrônica há 16 meses, sem que a instrução processual tenha sido iniciada.
+  > 3. O decurso de tempo da substituição da prisão por medidas cautelares restritivas da liberdade, em especial o monitoramento eletrônico, sem notícia de descumprimento, diante do atual cenário, tem se mostrado determinante para a configuração do constrangimento ilegal, pois a medida está sendo mantida indefinidamente.
+  > 4. Assim como a segregação cautelar, a manutenção das cautelares alternativas não pode ocorrer de forma indefinida, de modo a transmudar-se em sanção penal sem sentença condenatória, razão pela qual o momento se mostra adequado para realizar o afastamento do monitoramento eletrônico, pois, não só em se tratando de prisão preventiva, mas de qualquer medida cautelar, deve ser observado o princípio da provisoriedade. Precedentes.
+  > 5. Ordem concedida nos termos do dispositivo.
+  > (HC n. 1.116.474/PE, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 10/11/2026, DJEN de 18/11/2026.)
+
+## 624. AREsp nº 3281894 / SP (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Direito ao silêncio
+- Resumo: O silêncio do acusado no interrogatório policial não pode ser usado contra a credibilidade da versão defensiva (art. 186, parágrafo único, do CPP); agravo não conhecido, mas anulada de ofício a apelação apenas no capítulo da manutenção da condenação, para novo julgamento.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3281894.pdf
+
+## 625. HC nº 1107480 / PR (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Tráfico de drogas
+- Resumo: A materialidade do tráfico exige apreensão da droga e laudo toxicológico (ao menos preliminar), que interceptações, prova oral e confissão não suprem (arts. 158 e 386, II, do CPP); HC não conhecido, ordem de ofício e paciente absolvido do tráfico, com extensão pelo art. 580 do CPP.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1107480.pdf
+
+## 626. HC nº 1051594 / SP (STJ)
+- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Peculato · Prescrição · Continuidade delitiva · Dosimetria
+- Resumo: No crime continuado a prescrição é calculada pela pena de cada delito, sem o acréscimo do art. 71 do CP (art. 119 do CP; Súmula 497/STF); HC não conhecido, mas ordem de ofício para redimensionar a pena-base e reconhecer a prescrição retroativa do peculato e da fraude à licitação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1051594.pdf
+
+## 627. HC nº 1113447 / MG (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
+- Resumo: O ingresso domiciliar apoiado só em denúncia anônima exige consentimento do morador demonstrado pelo Estado; com versões conflitantes sobre a autorização e sem registro, as provas são ilícitas (art. 157, § 1º, do CPP); HC não conhecido, ordem de ofício e absolvição.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1113447.pdf
+
+## 628. REsp nº 2284431 / SC (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Receptação · Dosimetria
+- Resumo: O prazo depurador de cinco anos não vale para maus antecedentes (Tema 150/STF), mas condenações com penas extintas há mais de dez anos antes do novo crime podem ser afastadas por desproporção (art. 59 do CP); afastadas duas das quatro, pena-base reduzida de 1/3 para 1/5.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2284431.pdf
+
+## 629. RHC nº 246301 / MG (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Violência doméstica · Excesso de prazo · Justa causa
+- Resumo: A demora excepcional e injustificada de investigação de baixa complexidade (7 anos e 7 meses até a denúncia) afasta a justa causa (art. 395, III, do CPP), e o recebimento da denúncia não a sana; RHC provido e ação penal trancada.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-246301.pdf
+
+## 630. AgRg no HC nº 1109242 / CE (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Homicídio qualificado · Organização criminosa · Tribunal do Júri · Pronúncia · Testemunho indireto
+- Resumo: A pronúncia não pode se apoiar só em elementos do inquérito e testemunhos indiretos (arts. 155 e 414 do CPP); sem prova judicializada mínima, impronúncia concedida de ofício e agravos do MP desprovidos, por maioria.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1109242.pdf
+- Ementa oficial:
+  > PROCESSO PENAL. AGRAVOS REGIMENTAIS EM HABEAS CORPUS. TRIBUNAL DO JÚRI. HOMICÍDIO QUALIFICADO E ORGANIZAÇÃO CRIMINOSA ARMADA. PRONÚNCIA FUNDADA EXCLUSIVAMENTE EM ELEMENTOS INQUISITORIAIS E EM TESTEMUNHOS INDIRETOS (OUVIR DIZER). PROVA JUDICIALIZADA INSUFICIENTE. ARTIGOS 155 E 414 DO CPP. INEXISTÊNCIA DE REVOLVIMENTO FÁTICO-PROBATÓRIO. TEMA N. 1392/STF. AUSENTE SUPORTE MÍNIMO PRODUZIDO SOB CONTRADITÓRIO. COMPETÊNCIA DO CONSELHO DE SENTENÇA NÃO USURPADA. DECISÃO AGRAVADA MANTIDA. AGRAVOS REGIMENTAIS NÃO PROVIDOS.
+  > 1. A decisão de pronúncia deve estar fundamentada em prova produzida sob contraditório, sendo vedada a sustentação exclusiva em elementos do inquérito policial e em testemunhos indiretos, por ouvir dizer (art. 155 do CPP).
+  > 2. No caso, o acórdão estadual assentou a “real fragilidade” dos elementos judicializados e registrou que a testemunha presencial afastou a participação do agravado, de modo que inexiste suporte mínimo apto a legitimar a pronúncia, impondo-se a impronúncia (art. 414 do CPP).
+  > 3. A conclusão pela ilegalidade não demanda revolvimento fático-probatório, mas revaloração jurídica das premissas fixadas pelo Tribunal de origem; o apontado reconhecimento fotográfico não afasta a inconsistência da prova judicializada reconhecida no acórdão.
+  > 4. O Tema n. 1392/STF condiciona a preservação da competência do Júri à existência de suporte probatório mínimo produzido sob contraditório; ausente esse patamar, não há usurpação do Conselho de Sentença.
+  > 5. Agravos regimentais não providos.
+  > (AgRg no HC n. 1.109.242/CE, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 10/11/2026, DJEN de 18/11/2026.)

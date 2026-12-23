@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 52 de 124 (decisões 511 a 520)
+# Acervo de Jurisprudência — Cury Advogados — parte 52 de 128 (decisões 511 a 520)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1118 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1163 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,62 +8,61 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 511. HC nº 1144384 / RS (STJ)
-- Decisão monocrática (liminar). Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: A falta de vaga em estabelecimento adequado ao regime aberto não autoriza mantê-lo em regime mais gravoso (SV 56), e a ausência de mérito não muda isso; liminar parcial restabeleceu a prisão domiciliar monitorada até nova deliberação do juízo, que pode impor condições de proteção à vítima e decidir a regressão.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144384.pdf
-
-## 512. HC nº 1140480 / SP (STJ)
-- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: Cumprido o requisito objetivo, é ilegal exigir maior vivência no regime semiaberto para progredir ao aberto, e a reincidência já foi considerada nos percentuais do art. 112 da LEP; ordem parcial determinou que o juízo reavalie a progressão.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1140480.pdf
-
-## 513. HC nº 1145595 / SP (STJ)
-- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: A Lei 14.843/2024 não retroage e exame criminológico exige elementos concretos da execução; ordem restabeleceu a progressão ao semiaberto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145595.pdf
-
-## 514. HC nº 1145495 / SP (STJ)
-- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: Não se pode exigir passagem ou permanência em regime intermediário para o livramento condicional (art. 83 do CP); ordem concedida em parte para o Juízo da execução reavaliar o pedido, sem conceder o benefício.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145495.pdf
-
-## 515. HC nº 1145379 / SP (STJ)
-- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: O período de recolhimento domiciliar noturno deve ser detraído da pena, com conversão das horas em dias, mesmo sem monitoramento eletrônico (Tema 1.155/STJ); ordem concedida liminarmente para retificar os cálculos.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145379.pdf
-
-## 516. HC nº 1143173 / SP (STJ)
-- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Armas de fogo (Estatuto do Desarmamento) · Execução penal
-- Resumo: A jurisprudência do STJ admite, excepcionalmente, expedir a guia de execução definitiva antes do recolhimento ao cárcere quando a exigência for ônus excessivo ao sentenciado; ordem liminar determinou a guia para condenada que alega ser mãe de criança em amamentação, sem decidir a prisão domiciliar.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1143173.pdf
-
-## 517. HC nº 1145692 / SP (STJ)
-- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Receptação · Execução penal
-- Resumo: O art. 9º, XV, do Decreto 12.790/2025 dispensa a reparação do dano quando presumida a incapacidade econômica (art. 12, § 2º), sem exigir arrependimento, voluntariedade ou prova adicional; HC não conhecido, ordem de ofício restabeleceu o indulto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145692.pdf
-
-## 518. AgRg no HC nº 1026386 / MG (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: A prática de novo crime durante o período de prova do livramento condicional não configura falta grave nem gera seus consectários (regramento próprio: arts. 86 a 88 do CP e 145 da LEP); em retratação, HC não conhecido e ordem de ofício afastou a falta grave.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1026386.pdf
-
-## 519. HC nº 1132395 / MG (STJ)
-- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Associação para o tráfico · Execução penal
-- Resumo: O art. 112, §§ 3º e 4º, da LEP não impede progressão especial por associação para o tráfico, unificação de penas ou regime fechado quando ausentes os impedimentos legais; ordem determinou nova análise.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1132395.pdf
-
-## 520. HC nº 1126090 / SP (STJ)
+## 511. AgRg no HC nº 1134651 / SP (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Execução penal
-- Resumo: A Lei 14.843/2024, que tornou obrigatório o exame criminológico, não retroage a quem já cumpria pena por fatos anteriores, e faltas graves muito antigas, reincidência e gravidade abstrata não justificam o exame; HC não conhecido, ordem de ofício restabeleceu a progressão ao regime aberto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1126090.pdf
+- Resumo: O art. 118, § 2º, da LEP exige oitiva judicial prévia para a regressão definitiva, e a oitiva administrativa não basta; anulada a homologação da falta grave e restabelecido o semiaberto, ressalvada a regressão cautelar fundamentada.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1134651.pdf
+
+## 512. REsp nº 2299730 / MG (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Furto
+- Resumo: O art. 155, § 2º, do CP reconhece o furto privilegiado quando o réu é primário e o valor não supera o salário mínimo da época; redução de 2/3 aplicada.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2299730.pdf
+
+## 513. RHC nº 248833 / SP (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Organização criminosa · Lavagem de dinheiro · Prisão e medidas cautelares
+- Resumo: O art. 312 do CPP exige perigo atual demonstrado; neutralizado o aparato empresarial, a posição de comando e o prognóstico abstrato de recomposição não sustentam a preventiva, substituída por cautelares diversas (arts. 319 e 320 do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-248833.pdf
+
+## 514. RHC nº 253452 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: O art. 312 do CPP exige risco concreto; a gravidade abstrata do tráfico, menos de 4 g de crack e atos infracionais já extintos de réu primário não sustentam a preventiva, revogada com cautelares diversas.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-253452.pdf
+
+## 515. HC nº 1144956 / PR (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Lavagem de dinheiro · Organização criminosa · Prisão e medidas cautelares
+- Resumo: A mãe de criança de até 12 anos, acusada sem violência ou grave ameaça, tem direito à prisão domiciliar (art. 318, V, do CPP) sem prova da imprescindibilidade dos cuidados maternos, que é presumida, salvo situação excepcionalíssima concretamente fundamentada; preventiva mantida como idônea, substituída por domiciliar com cautelares e monitoração.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144956.pdf
+
+## 516. HC nº 1136223 / DF (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Execução penal · Roubo · Corrupção de menores
+- Resumo: Quando a sentença fixou a pena de cada crime antes de aplicar o concurso formal (art. 70 do CP), a pena "correspondente ao crime impeditivo" (art. 7º, parágrafo único, do Decreto 12.790/2025) é a individual, e não a unificada; ordem para o juízo da execução refazer o cálculo da comutação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1136223.pdf
+
+## 517. HC nº 1114128 / ES (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Homicídio qualificado · Associação para o tráfico · Dosimetria
+- Resumo: Envolvimento com o tráfico, elemento do tipo, não pode negativar a conduta social na associação para o tráfico (art. 35 da Lei 11.343/2006); HC não conhecido, ordem de ofício para reduzir a pena desse crime, mantidas as vetoriais dos homicídios tentados.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1114128.pdf
+
+## 518. HC nº 1145797 / SP (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Execução penal
+- Resumo: O recolhimento domiciliar noturno e nos dias de folga, imposto como cautelar, é detraído da pena (art. 42 do CP; Tema 1.155/STJ), mas não vale para fins de benefícios; ordem concedida em parte só para retificar o cálculo, em regime fechado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145797.pdf
+
+## 519. AgRg no HC nº 1133425 / SC (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
+- Resumo: Contatos com terceiros, ocultação, fracionamento e conhecimento policial prévio não formalizado, em monitoramento de um dia e com 2,08 g de crack, não provam dedicação criminosa (art. 33, § 4º, da Lei 11.343/2006), e condenação por fato posterior não é maus antecedentes (Súm. 444/STJ); HC não conhecido, ordem de ofício para aplicar o redutor de 2/3 (1 ano, 11 meses e 10 dias, regime aberto).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1133425.pdf
+
+## 520. HC nº 1135042 / BA (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
+- Resumo: Intimação feita em nome do advogado substabelecente, sem considerar o substabelecimento sem reservas aos patronos que apresentaram as razões da apelação, é nulidade com prejuízo à defesa; ordem concedida para anular o trânsito em julgado e o julgamento, com nova intimação da defesa constituída.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1135042.pdf

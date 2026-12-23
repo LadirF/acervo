@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 36 de 124 (decisões 351 a 360)
+# Acervo de Jurisprudência — Cury Advogados — parte 36 de 128 (decisões 351 a 360)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1118 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1163 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,62 +8,91 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 351. HC nº 1138964 / SP (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Tráfico de drogas · Dosimetria
-- Resumo: Reincidência específica como único fundamento só justifica aumento superior a 1/6 em casos excepcionais e com fundamentação concreta (Tema 1.172); reduzido o aumento de 1/3 para 1/6, a pena cai de 10 anos para 8 anos e 9 meses, mantido o regime fechado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1138964.pdf
-
-## 352. HC nº 1123916 / CE (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Homicídio qualificado · Associação criminosa · Tribunal do Júri · Pronúncia · Testemunho indireto
-- Resumo: Pronúncia fundada só em elementos do inquérito (confissão extrajudicial retratada) e em testemunho indireto de policial não atinge o standard probatório (arts. 413 e 414 do CPP; Tema 1.260/STJ); impronúncia concedida de ofício, com extensão ao corréu.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1123916.pdf
-
-## 353. HC nº 1146211 / MS (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Organização criminosa · Peculato · Continuidade delitiva · Dosimetria
-- Resumo: O aumento da continuidade delitiva acompanha o número de infrações (de 1/6 para 2 até 2/3 para 7 ou mais); reduzida a fração aplicada ao peculato de cinco crimes (1/2), a pena total cai de 13 anos, 4 meses e 26 dias para 10 anos, 8 meses e 11 dias de reclusão.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1146211.pdf
-
-## 354. HC nº 1110292 / PE (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Crimes contra a dignidade sexual · Dosimetria
-- Resumo: O mesmo dado concreto não pode negativar mais de uma circunstância judicial, nem circunstância judicial e causa de aumento, sob pena de bis in idem; afastadas as vetoriais de dois crimes, a pena cai de 24 anos e 9 meses para 23 anos e 3 meses de reclusão, mantido o regime fechado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1110292.pdf
-
-## 355. HC nº 1111302 / SP (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Estelionato · Apropriação indébita · Lavagem de dinheiro · Prescrição · Continuidade delitiva · Dosimetria
-- Resumo: A majorante da lavagem (art. 1º, § 4º, da Lei 9.613/1998) não se cumula com a continuidade delitiva quando ambas valoram a mesma reiteração (bis in idem), e a hipótese de ativo virtual não retroage a fatos anteriores à Lei 14.478/2022; afastada a majorante, penas reduzidas e extinta a punibilidade de sete estelionatos por prescrição.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1111302.pdf
-
-## 356. HC nº 1119854 / PR (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Roubo · Dosimetria
-- Resumo: Lei posterior mais gravosa não retroage: a majorante do emprego de arma de fogo do art. 157, § 2º-A, I (2/3, Lei 13.654/2018) não se aplica a roubo de 2017; mantida a arma de fogo pelo § 2º, I, antigo, com aumento único de 1/2 (art. 68, parágrafo único, do CP), a pena cai de 13 anos e 9 meses para 9 anos de reclusão.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1119854.pdf
-
-## 357. HC nº 1128793 / RS (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Lavagem de dinheiro · Organização criminosa · Acesso da defesa às provas · Prova digital
-- Resumo: A seleção do material pela polícia delimita o que sustenta a acusação, mas não o que a defesa pode conhecer: assegurado o acesso à integralidade do material apreendido e dos dados extraídos e analisados, inclusive mídias sem relatório, sob cautelas fixadas pelo juízo, com reabertura do prazo da resposta à acusação.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1128793.pdf
-
-## 358. RHC nº 253346 / MG (STJ)
-- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Adulteração de sinal identificador de veículo · Prisão e medidas cautelares
-- Resumo: A preventiva exige fundamentação concreta e não se sustenta em gravidade abstrata nem em ação penal anterior encerrada por ANPP; recurso provido para responder solto, sem prejuízo de nova prisão com fundamento concreto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-253346.pdf
-
-## 359. REsp nº 2264263 / SP (STJ)
+## 351. AREsp nº 3369383 / RS (STJ)
 - Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Organização criminosa · Lavagem de dinheiro · Dosimetria · Continuidade delitiva
-- Resumo: A continuidade delitiva (art. 71 do CP) não se cumula com a majorante do art. 1º, § 4º, da Lei 9.613/1998 quando ambas se apoiam nos mesmos fatos de lavagem, prevalecendo a majorante; penas a redimensionar, mantida a condenação.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2264263.pdf
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
+- Resumo: Quantidade e variedade de droga, já valoradas na pena-base, e o concurso de agentes com adolescente, sem dado de habitualidade ou organização, não afastam o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006); agravo não conhecido, com ordem de ofício e redutor de 2/3.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3369383.pdf
 
-## 360. REsp nº 2304992 / SP (STJ)
-- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Adulteração de sinal identificador de veículo · Dosimetria
-- Resumo: Prisão em flagrante por fato posterior, em outro processo ainda sem desfecho, não é fundamento idôneo para negar a substituição da pena por restritivas de direitos (art. 44 do CP); recurso provido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2304992.pdf
+## 352. AREsp nº 3219429 / SC (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Corrupção ativa
+- Resumo: Na corrupção ativa, o "ato de ofício" é elementar expressa do art. 333 do CP e deve estar na competência funcional do servidor visado; réu absolvido por atipicidade (decisão monocrática, com precedente da Sexta Turma em sentido contrário).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3219429.pdf
+
+## 353. AREsp nº 3054753 / AL (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tribunal do Júri · Pronúncia
+- Resumo: O Tribunal deve enfrentar a alegação defensiva de que a pronúncia se baseou em suposições e testemunho indireto (art. 619 do CPP); anulado o acórdão dos embargos para novo julgamento.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3054753.pdf
+
+## 354. REsp nº 2292951 / TO (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Dano
+- Resumo: No dano simples a ação é privada (art. 167 do CP): o comparecimento da vítima à polícia não substitui a queixa nem legitima a denúncia do MP, e a falta de queixa em seis meses extingue a punibilidade (arts. 103 do CP e 38 do CPP); sentença anulada e decadência reconhecida de ofício.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2292951.pdf
+
+## 355. EDcl nos RHC nº 202138 / MS (STJ)
+- Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Quebra de sigilo · Acesso da defesa às provas
+- Resumo: Se a validade da prova depende de decisão judicial anterior cujo teor não foi franqueado à defesa, esta tem direito de acessá-la (SV 14); embargos acolhidos com efeitos infringentes para dar parcial provimento ao RHC e determinar a juntada, sem declarar a ilicitude da prova.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-202138.pdf
+- Ementa oficial:
+  > EMBARGOS DE DECLARAÇÃO NO RECURSO ORDINÁRIO EM HABEAS CORPUS. OPERAÇÃO LAMA ASFÁLTICA. ACESSO A DADOS FISCAIS E BANCÁRIOS. REDISCUSSÃO DO JULGADO QUANTO À ILICITUDE DA PROVA. INVIABILIDADE. DILIGÊNCIAS DA DEFESA PARA OBTER A DECISÃO JUDICIAL AUTORIZADORA. DIREITO DE ACESSO AOS ELEMENTOS DOCUMENTADOS. OMISSÃO RECONHECIDA. EMBARGOS PARCIALMENTE ACOLHIDOS, COM EFEITOS INFRINGENTES, PARA DAR PARCIAL PROVIMENTO AO RECURSO E CONCEDER PARCIALMENTE A ORDEM.
+  > 1. Os embargos de declaração destinam-se a sanar ambiguidade, obscuridade, contradição, omissão ou erro material, não constituindo meio adequado para rediscutir a causa.
+  > 2. Não há contradição ou omissão no acórdão que reconhece a ausência de decisão autorizadora em um dos processos examinados, mas afasta a conclusão de inexistência de ordem judicial em outros autos, diante da complexidade da cadeia processual e da ausência de prova pré-constituída suficiente.
+  > 3. A cronologia documental e os procedimentos relacionados foram considerados, não sendo possível o exame exauriente da controvérsia diante da existência de processos conexos, derivados, desmembrados, apensos, sigilosos e dotados de remissões cruzadas, o que demandaria dilação probatória, inviável na via estreita do habeas corpus.
+  > 4. As alegações relativas a erro de premissa fática, ao conteúdo da informação fiscal, às informações prestadas pela Receita Federal e à suposta inversão do ônus da prova não alteram a conclusão adotada, fundada na insuficiência do acervo documental para demonstrar, de plano, a ilicitude da prova.
+  > 5. A discussão das normas invocadas foi realizada de modo suficiente nas instâncias ordinárias e consideradas no julgamento do recurso ordinário, não cabendo ao órgão julgador examinar aspectos desnecessários para a conclusão final.
+  > 6. O pedido subsidiário formulado pela defesa não visa à produção de prova nova, mas à exibição de decisão judicial cuja existência é afirmada pelos próprios órgãos estatais e cujo teor não foi franqueado à defesa. Essa circunstância, relevante para a solução da controvérsia, não foi enfrentada de modo suficiente no acórdão embargado, devendo-se reconhecer a existência de omissão.
+  > 7. Se a validade do elemento informativo é sustentada pela existência de decisão judicial anterior, cujo teor não foi disponibilizado à defesa, o devido processo legal, o contraditório e o direito de acesso aos elementos já documentados (Súmula Vinculante n. 14) é cabível a exibição deste ato, providência que não implica pronunciamento, nesta via, sobre a ilicitude da prova, a ser reapreciada pelo Juízo de origem.
+  > 8. Ausentes os vícios do art. 619 do CPP quanto às demais alegações, são incabíveis os efeitos infringentes para o reconhecimento da ilicitude da prova, não se justificando o acolhimento dos embargos apenas para fins de prequestionamento.
+  > 9. Embargos de declaração parcialmente acolhidos, com efeitos infringentes, para dar parcial provimento ao recurso em habeas corpus e conceder a ordem em menor extensão, a fim de determinar a adoção, pelas instâncias de origem, das providências necessárias para promover para fazer juntar aos autos da ação penal originária a decisão que teria autorizado o acesso aos dados fiscais e bancários de Rodolfo Pinheiro Holsback e Jodascil da Silva Lopes.
+  > (EDcl nos RHC n. 202.138/MS, relator Ministro Og Fernandes, Sexta Turma, julgado em 10/11/2026, DJEN de 24/11/2026.)
+
+## 356. HC nº 1119724 / PR (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Homicídio qualificado · Ocultação de cadáver · Corrupção de menores · Prisão e medidas cautelares
+- Resumo: A prisão preventiva exige risco concreto e atual (art. 312 do CPP); gravidade abstrata e antecedentes remotos não bastam, e o tribunal não pode decretá-la, em recurso do MP, contra decisão de 1º grau que a negou sem apontar fatos novos; ordem concedida para restabelecer as cautelares diversas.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1119724.pdf
+- Ementa oficial:
+  > PENAL E PROCESSUAL PENAL. HABEAS CORPUS. HOMICÍDIO QUALIFICADO. OCULTAÇÃO DE CADÁVER. CORRUPÇÃO DE MENOR. PRISÃO PREVENTIVA DECRETADA PELO TRIBUNAL DE ORIGEM EM RECURSO EM SENTIDO ESTRITO. AUSÊNCIA DE FUNDAMENTAÇÃO CONCRETA. INEXISTÊNCIA DE ELEMENTOS ATUAIS A DEMONSTRAR O PERICULUM LIBERTATIS. GRAVIDADE ABSTRATA DOS DELITOS. FUNDAMENTO INSUFICIENTE. MEDIDAS CAUTELARES DIVERSAS. OBSERVÂNCIA INTEGRAL. AUSÊNCIA DE DESCUMPRIMENTO. ANTECEDENTES REMOTOS E SEM RELAÇÃO COM OS FATOS APURADOS. FALTA DE CONTEMPORANEIDADE. INEXISTÊNCIA DE FATOS NOVOS SUPERVENIENTES.
+  > 1. A prisão preventiva exige demonstração concreta e individualizada da presença dos requisitos previstos no art. 312 do Código de Processo Penal, não sendo suficiente a mera referência à gravidade dos delitos imputados ou à repercussão natural dos fatos investigados.
+  > 2. Hipótese em que o Tribunal de origem reformou decisão de primeiro grau que havia indeferido a custódia cautelar e imposto medidas cautelares diversas da prisão, sem apontar fatos novos ou circunstâncias supervenientes aptos a evidenciar a inadequação das medidas anteriormente estabelecidas.
+  > 3. Comparecimento espontâneo do investigado à autoridade policial, existência de residência fixa, vínculos familiares e laborais, inexistência de indícios de fuga, de interferência na instrução criminal ou de descumprimento das cautelares impostas.
+  > 4. Antecedentes criminais relativos a condenações antigas, com penas integralmente cumpridas, e ação penal em curso por delito sem vínculo com os fatos investigados, circunstâncias insuficientes, no caso concreto, para demonstrar risco atual de reiteração delitiva ou periculosidade acentuada.
+  > 5. Ausência de elementos contemporâneos reveladores de risco efetivo à ordem pública, à instrução criminal ou à aplicação da lei penal, enfraquecendo a premissa de urgência indispensável à decretação da medida extrema.
+  > 6. Custódia preventiva fundada, substancialmente, na gravidade do fato e em juízos abstratos de periculosidade, sem demonstração concreta do periculum libertatis, em desconformidade com a jurisprudência consolidada do Superior Tribunal de Justiça.
+  > 7. Ordem concedida nos termos do dispositivo.
+  > (HC n. 1.119.724/PR, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 17/11/2026, DJEN de 24/11/2026.)
+
+## 357. AgRg no HC nº 1097297 / SP (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Roubo · Reconhecimento de pessoa
+- Resumo: Reconhecimento feito sem as cautelas do art. 226 do CPP não nulifica por si, mas não sustenta sozinho a condenação; sem prova independente de autoria (a moto e a chave ligavam só o corréu), agravo provido para absolver o paciente (art. 386, VII), apesar do trânsito em julgado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1097297.pdf
+- Ementa oficial:
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL EM HABEAS CORPUS. ROUBO MAJORADO. CONDENAÇÃO TRANSITADA EM JULGADO. WRIT INDEFERIDO LIMINARMENTE. POSTERIOR JUNTADA DE DOCUMENTO FALTANTE. SUPERAÇÃO DA DEFICIÊNCIA DE INSTRUÇÃO. VIOLAÇÃO DO ART. 226 DO CPP. OCORRÊNCIA. AUSÊNCIA DE PROVA INDEPENDENTE DE AUTORIA. ELEMENTOS CORROBORADORES RELACIONADOS EXCLUSIVAMENTE AO CORRÉU. EXISTÊNCIA DE FLAGRANTE CONSTRANGIMENTO ILEGAL.
+  > 1. A juntada posterior da sentença condenatória permite o reexame dos fundamentos da decisão monocrática e a aferição da existência de flagrante ilegalidade, apta a justificar o conhecimento excepcional do habeas corpus, não obstante o trânsito em julgado da condenação.
+  > 2. O reconhecimento realizado sem observância das cautelas previstas no art. 226 do Código de Processo Penal não autoriza, por si só, a condenação, exigindo-se provas independentes de corroboração da autoria. Hipótese em que as vítimas afirmaram que o autor dos roubos utilizava máscara e boné ou capuz, com identificação por fotografias, amparada em características genéricas, como o olhar, a cor da pele e o porte físico.
+  > 3. Os elementos apontados pelas instâncias antecedentes como corroboradores da imputação limitam-se à localização da motocicleta utilizada nos delitos, posteriormente vinculada ao corréu, e à apreensão da respectiva chave em seu poder, circunstâncias que não constituem prova independente apta a identificar o agravante como o executor dos roubos.
+  > 4. Agravo regimental provido.
+  > (AgRg no HC n. 1.097.297/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
+
+## 358. HC nº 1133637 / RS (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Tráfico privilegiado
+- Resumo: A condenação por associação para o tráfico exige prova concreta de vínculo estável e permanente (art. 35 da Lei 11.343/2006); sem delimitação temporal nem reiteração além de 18 a 22/9/2023, absolvidos os quatro pacientes desse crime, com redutor de 2/3 a três deles; condenações por tráfico mantidas e Alexandre sem redutor.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1133637.pdf
+
+## 359. HC nº 1140701 / RJ (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Tráfico privilegiado · Dosimetria
+- Resumo: Sem vínculo estável e permanente não há associação para o tráfico (art. 35 da Lei 11.343/2006); absolvidos os pacientes desse crime, cai o único fundamento que negava o tráfico privilegiado (art. 33, § 4º), aplicado em 2/3, e a pena-base volta ao mínimo (art. 617 do CPP, Tema 1.214/STJ); busca veicular mantida como lícita.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1140701.pdf
+
+## 360. REsp nº 2283200 / AL (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Estupro de vulnerável · Dosimetria
+- Resumo: A fração da majorante pela gravidez exige fundamentação concreta que exceda as elementares e circunstâncias já valoradas (art. 234-A, III, do CP); reduzida ao mínimo legal.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2283200.pdf

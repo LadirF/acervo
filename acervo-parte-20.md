@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 20 de 124 (decisões 191 a 200)
+# Acervo de Jurisprudência — Cury Advogados — parte 20 de 128 (decisões 191 a 200)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1118 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1163 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,88 +8,62 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 191. HC nº 280.734 / MG (STF)
-- Decisão monocrática. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 03/12/2026.
-- Crime / Tema: Furto · Dosimetria
-- Resumo: Afastada a insignificância pela reiteração em crimes patrimoniais, a reincidência em furto simples de pequeno valor não justifica o regime fechado nem impede a substituição da pena; HC denegado, concedido de ofício para regime aberto e restritivas de direitos.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-280734.pdf
-
-## 192. AgRg no REsp nº 2263927 / MG (STJ)
-- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 02/12/2026.
-- Crime / Tema: Execução penal
-- Resumo: A mera notícia de falta grave, sem reconhecimento regular, não impede nem suspende o indulto (arts. 6º e 8º do Decreto 12.338/2024): o juiz não pode ampliar as causas impeditivas. Em retratação, negado o REsp do MP; o juízo da execução examina os demais requisitos.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2263927.pdf
-
-## 193. HC nº 1135345 / AL (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 02/12/2026.
-- Crime / Tema: Homicídio qualificado · Justa causa · Testemunho indireto
-- Resumo: Depoimentos que só repetem comentários de terceiros e a anotação policial de que o suspeito estaria foragido não bastaram para a justa causa da denúncia por homicídio (art. 395, III, do CPP); o in dubio pro societate não supre a falta de lastro. Restabelecida a rejeição da denúncia.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1135345.pdf
-
-## 194. REsp nº 2265943 / CE (STJ)
-- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 02/12/2026.
-- Crime / Tema: Tráfico de drogas · Associação para o tráfico
-- Resumo: Sem apreensão de droga nem laudo toxicológico, interceptações não provam a materialidade do tráfico (art. 33 da Lei 11.343/2006); absolvição, com extensão aos corréus (art. 580 do CPP), mantida a associação.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2265943.pdf
-
-## 195. REsp nº 2288352 / MT (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 02/12/2026.
-- Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Inviolabilidade de domicílio
-- Resumo: Cumprir mandado de prisão civil não autoriza busca domiciliar por outros ilícitos, e admissão verbal sem consentimento comprovado não legitima a entrada; provas ilícitas e absolvição da posse de arma (art. 12 da Lei 10.826/2003).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2288352.pdf
-
-## 196. AREsp nº 3283787 / PE (STJ)
-- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 02/12/2026.
-- Crime / Tema: Roubo · Reconhecimento de pessoa
-- Resumo: Reconhecimento viciado só ratificado em juízo continua contaminado (art. 226 do CPP; Tema 1.258/STJ), e a posse do celular de uma das vítimas, por si só, não prova a participação no roubo; absolvição restabelecida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3283787.pdf
-
-## 197. AREsp nº 3315758 / SP (STJ)
-- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 02/12/2026.
-- Crime / Tema: Crimes de falso · Reconhecimento de pessoa
-- Resumo: Reconhecimento fotográfico sem as cautelas do art. 226 do CPP e desmentido em juízo, confissão do corréu no ANPP sem contraditório (art. 155 do CPP) e laudos inconclusivos não sustentam a condenação; agravo não conhecido, mas HC de ofício restabelece a absolvição por falsidade ideológica.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3315758.pdf
-
-## 198. REsp nº 2289524 / MG (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 02/12/2026.
-- Crime / Tema: Armas de fogo (Estatuto do Desarmamento)
-- Resumo: A falta de apreensão da arma não é desaparecimento dos vestígios do disparo: sem exame de corpo de delito e sem demonstrar a impossibilidade da perícia (art. 167 do CPP), a prova testemunhal não prova a materialidade do art. 15 da Lei 10.826/2003; absolvição, mantidas as condenações por furto e ameaça.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2289524.pdf
-
-## 199. RE nº 1.624.719 / SP (STF)
-- Decisão colegiada. Relator: Min. André Mendonça; redator do acórdão: Min. Luiz Fux. Segunda Turma. Publicado em 02/12/2026.
+## 191. HC nº 277.721 / SP (STF)
+- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 10/12/2026.
 - Crime / Tema: Roubo · Execução penal
-- Resumo: A hediondez do crime, para excluir benefício executório como a comutação, é aferida pela lei vigente na data do fato (art. 5º, XL, da CF); TJSP deve reexaminar o pedido de comutação.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1624719.pdf
-- Ementa oficial:
-  > RECURSO EXTRAORDINÁRIO. EXECUÇÃO PENAL. CRIME DE ROUBO MAJORADO. PLEITO DE COMUTAÇÃO DE PENA. DECRETO PRESIDENCIAL Nº 11.846/2023. SUPERVENIÊNCIA DO CARÁTER HEDIONDO DO CRIME. IRRETROATIVIDADE DA LEI PENAL MAIS GRAVOSA. RECURSO PROVIDO.
-  > I. CASO EM EXAME
-  > 1. Recurso extraordinário manejado, com arrimo na alínea a do permissivo constitucional, contra acórdão que deu provimento a agravo em execução penal interposto pelo Ministério Público do Estado de São Paulo, assentando que “a hediondez do crime, para efeito de análise da concessão de indulto ou comutação, deve ser aferida no momento da edição da norma que institui o benefício e não na data da prática do delito.”
-  > II. QUESTÃO EM DISCUSSÃO
-  > 2. A questão em discussão consiste em saber se a aferição do caráter hediondo do crime deve ser realizada com base na data da edição do decreto presidencial ou na legislação vigente na data do crime.
-  > III. RAZÕES DE DECIDIR
-  > 3. No julgamento do HC 267.297-AgR, a Segunda Turma deste Supremo Tribunal Federal sufragou entendimento no sentido de que “a vedação à comutação de pena, prevista em decreto presidencial, não pode alcançar delitos que não eram classificados como hediondos à época de sua prática, sob pena de retroatividade in malam partem”, definindo, ainda, que “a hediondez do crime, para fins de exclusão de benefícios executórios, deve ser aferida conforme a legislação vigente no momento do fato”.
-  > 4. In casu, o acórdão recorrido, quanto ao momento de aferição do caráter hediondo do crime, assentou que “a hediondez do crime, para efeito de análise da concessão de indulto ou comutação, deve ser aferida no momento da edição da norma que institui o benefício e não na data da prática do delito.”
-  > 5. A leitura dos fundamentos da decisão ora impugnada revela que o Tribunal de origem divergiu da orientação recentemente firmada sobre a matéria.
-  > IV. DISPOSITIVO
-  > 6. Recurso provido.
-  > (STF, RE n. 1.624.719/SP, relator Ministro André Mendonça, redator do acórdão Ministro Luiz Fux, Segunda Turma, julgado em 3/11/2026, DJe de 2/12/2026.)
+- Resumo: Para indulto e comutação, a hediondez se afere pela lei vigente na data do crime. O roubo com arma de fogo de 2016, que a Lei 13.964/2019 tornou hediondo, não pode ser excluído da comutação do Decreto 12.338/2024 (art. 5º, XL, da CF). Ordem concedida para o juízo da execução apreciar os demais requisitos.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-277721.pdf
 
-## 200. AgR no ARE nº 1.623.946 / MG (STF)
-- Decisão colegiada. Relator: Min. Luiz Fux. Segunda Turma. Publicado em 02/12/2026.
-- Crime / Tema: ANPP
-- Resumo: Mantido o acórdão que, após reclassificar a conduta na apelação, mandou os autos ao MP para avaliar o ANPP (art. 28-A do CPP); matéria infraconstitucional e art. 227, § 4º, da CF não prequestionado; agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1623946.pdf
-- Ementa oficial:
-  > AGRAVO INTERNO NO RECURSO EXTRAORDINÁRIO COM AGRAVO. PENAL E PROCESSUAL PENAL. ALEGAÇÃO DE VIOLAÇÃO AO ARTIGO 227, §4º, DA CONSTITUIÇÃO FEDERAL. AUSÊNCIA DE PREQUESTIONAMENTO DA NORMA CONSTITUCIONAL TIDA POR VIOLADA. INCIDÊNCIA DA SÚMULA 282 DO SUPREMO TRIBUNAL FEDERAL. ANÁLISE DO ART. 28-A DO CPP, CÓDIGO PENAL E ESTATUTO DA CRIANÇA E DO ADOLESCENTE. MATÉRIA INFRACONSTITUCIONAL. APELAÇÃO. RECLASSIFICAÇÃO DA CONDUTA ACÓRDÃO RECORRIDO QUE DETERMINA REMESSA DOS AUTOS AO MINISTÉRIO PÚBLICO. ACORDO DE NÃO PERSECUÇÃO PENAL. NÃO IMPOSIÇÃO DO ACORDO PELO PODER JUDICIÁRIO. CONSONÂNCIA COM A JURISPRUDÊNCIA DO SUPREMO TRIBUNAL FEDERAL. AGRAVO INTERNO DESPROVIDO.
-  > I. CASO EM EXAME
-  > 1. Agravo interno interposto em face de decisão que negou provimento ao agravo em recurso extraordinário, assentando a ausência de prequestionamento do dispositivo constitucional tido por violado; a índole infraconstitucional da controvérsia pertinente à análise do art. 28-A, do Código de Processo Penal, e do Estatuto da Criança e do Adolescente; e a consonância do acórdão recorrido com a jurisprudência desta Corte na matéria referente ao oferecimento de acordo de não persecução penal - ANPP - pelo Ministério Público.
-  > II. QUESTÃO EM DISCUSSÃO
-  > 2. Há três questões em discussão: (i) saber se é admissível o recurso extraordinário em que o dispositivo constitucional apontado como violado não foi debatido pelas instâncias de origem; (ii), saber se as alegações relacionadas ao oferecimento de acordo de não persecução penal, fundadas no art. 28-A, do Código de Processo Penal, e no Estatuto da Criança e do Adolescente, revelam ofensa direta à Constituição Federal; e (iii), saber se o entendimento adotado pela Corte de origem, acerca da não imposição ao Ministério Público o oferecimento de acordo de não persecução penal, está de acordo com a jurisprudência desta Corte na matéria.
-  > III. RAZÕES DE DECIDIR
-  > 3. O art.227, §4º, da Constituição Federal, tido por violado, não foi debatido no acórdão recorrido. Além disso, os embargos de declaração opostos não sanaram tal omissão, faltando, ao caso, o necessário prequestionamento da matéria constitucional, o que inviabiliza a pretensão de exame do recurso extraordinário. Incide, portanto, o óbice da Súmula 282 do Supremo Tribunal Federal: “É inadmissível o recurso extraordinário, quando não ventilada, na decisão recorrida, a questão federal suscitada”.
-  > 4. Para divergir do entendimento adotado pela Corte de origem a respeito do cabimento, em tese, do acordo de não persecução penal, seria necessária a análise da legislação infraconstitucional aplicável à espécie (Código de Processo Penal, Código Penal e Lei nº 8.069/90), o que se mostra inviável em sede de recurso extraordinário.
-  > 5. O entendimento adotado pelo acórdão recorrido se mostra em consonância com a jurisprudência desta Corte quanto à matéria, no sentido de que no sentido de que “não cabe ao Poder Judiciário impor ao Ministério Público obrigação de ofertar acordo em âmbito penal” (HC 194.677, Rel. Min. Gilmar Mendes, Segunda Turma, DJe de 13/09/2021).
-  > IV. DISPOSITIVO
-  > 6. Agravo interno desprovido.
-  > (STF, AgR no ARE n. 1.623.946/MG, relator Ministro Luiz Fux, Segunda Turma, julgado em 30/11/2026, DJe de 2/12/2026.)
+## 192. HC nº 280.151 / PE (STF)
+- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 10/12/2026.
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares · Cabimento do HC
+- Resumo: Com regime semiaberto fixado na sentença, manter a preventiva é, em regra, incompatível, salvo em crime com violência ou grave ameaça. "Compatibilizar" a prisão com o regime sem fundamento concreto é ilegal. Ordem concedida de ofício, superada a dupla supressão de instância pela patente ilegalidade, para trocar a preventiva por cautelares do art. 319 do CPP.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-280151.pdf
+
+## 193. HC nº 280.855 / MG (STF)
+- Decisão monocrática. Relatora: Min.ª Cármen Lúcia. Primeira Turma. Publicado em 10/12/2026.
+- Crime / Tema: Furto · Dosimetria
+- Resumo: Em furto simples, com reincidência específica e maus antecedentes, o regime inicial fechado é desproporcional quando os bens foram restituídos e a pena não chegou a 2 anos. Ordem concedida para fixar o regime aberto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-280855.pdf
+
+## 194. RHC nº 280.522 / PR (STF)
+- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 10/12/2026.
+- Crime / Tema: Apropriação indébita · Execução penal
+- Resumo: No indulto do art. 9º, XV, do Decreto 12.790/2025, a representação pela Defensoria Pública dispensa a reparação do dano (art. 12, § 2º, I), porque cabe ao Presidente da República definir os requisitos do indulto. Recurso provido para restabelecer o indulto concedido em 1º grau.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-280522.pdf
+
+## 195. RHC nº 279.721 / SP (STF)
+- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 10/12/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
+- Resumo: No tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006), pouca droga (cerca de 15 g), a admissão de que o dinheiro vinha da venda e denúncias anteriores não provam dedicação a atividades criminosas, e o ônus é da acusação. Recurso parcialmente provido para aplicar o redutor.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-279721.pdf
+
+## 196. HC nº 280.327 / SC (STF)
+- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 10/12/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado
+- Resumo: A prática anterior de ato infracional não basta para caracterizar dedicação a atividades criminosas e afastar o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006). Ordem parcialmente concedida para determinar a aplicação do redutor.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-280327.pdf
+
+## 197. RHC nº 280.431 / SP (STF)
+- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 10/12/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado
+- Resumo: A falta de ocupação lícita, a quantidade e variedade de droga (cerca de 1,15 kg de maconha e 91 g de cocaína) e o recebimento de valores pela guarda de droga de terceiro não bastam, por si sós, para provar dedicação a atividades criminosas (art. 33, § 4º, da Lei 11.343/2006). Ordem parcialmente concedida para determinar a aplicação do redutor.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-280431.pdf
+
+## 198. HC nº 280.618 / SP (STF)
+- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 10/12/2026.
+- Crime / Tema: Tráfico de drogas · Dosimetria
+- Resumo: Com pena de 4 anos, 10 meses e 10 dias, circunstâncias judiciais normais e crime sem violência ou grave ameaça, a quantidade de droga apreendida não justifica o regime inicial fechado (art. 33, § 2º, b, do CP; Súmula 719/STF). Ordem concedida de ofício para o regime semiaberto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-280618.pdf
+
+## 199. HC nº 280.736 / PR (STF)
+- Decisão monocrática. Relatora: Min.ª Cármen Lúcia. Primeira Turma. Publicado em 10/12/2026.
+- Crime / Tema: Estupro de vulnerável · Cabimento do HC · Execução penal
+- Resumo: Segundo a compreensão hoje dominante no STF, a unirrecorribilidade não se aplica ao habeas corpus: o STJ não pode indeferir o HC só porque a defesa também interpôs agravo em execução. Ordem concedida de ofício, embora incabível a impetração contra decisão monocrática, para o STJ examinar o HC, que pede detração do recolhimento domiciliar noturno.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-280736.pdf
+
+## 200. RHC nº 254891 / RN (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 09/12/2026.
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: Preventiva fundada na natureza, quantidade e variedade da droga, sem pesagem e só com a contagem de porções, apoia-se na gravidade abstrata e não afasta as cautelares do art. 319 do CPP. Prisão revogada, com cautelares a fixar.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-254891.pdf
