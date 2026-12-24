@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 12 de 128 (decisões 111 a 120)
+# Acervo de Jurisprudência — Cury Advogados — parte 12 de 132 (decisões 111 a 120)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1163 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1198 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,72 +8,62 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 111. HC nº 1151445 / SC (STJ)
+## 111. AgRg no HC nº 1126054 / SP (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/12/2026.
+- Crime / Tema: Receptação · Organização criminosa · Dosimetria
+- Resumo: A pena-base da receptação qualificada (art. 180, § 1º, do CP) não pode subir pelos verbos do tipo, pela atividade comercial que já a qualifica, por circunstância pessoal de corréu nem pelo vínculo com a organização criminosa já punido em concurso material (bis in idem). De ofício, pena-base no mínimo e pena total reduzida para 8 anos e 4 meses; mantido o regime fechado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1126054.pdf
+
+## 112. HC nº 1140295 / SP (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/12/2026.
+- Crime / Tema: Organização criminosa · Prisão e medidas cautelares
+- Resumo: Preventiva decretada contra vários acusados exige indicar o risco de cada um (arts. 312 e 315 do CPP); nem o tribunal, em HC da defesa, nem as informações do juízo podem completar a motivação do decreto, e as cautelares são o primeiro instrumento a considerar (art. 282, § 6º, do CPP). Ordem de ofício revogou a prisão.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1140295.pdf
+
+## 113. RHC nº 251163 / RS (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/12/2026.
+- Crime / Tema: Organização criminosa · Prisão e medidas cautelares
+- Resumo: As hipóteses do art. 313, V, e os critérios do art. 312, § 3º, do CPP não dispensam demonstrar o risco individual do preso; não basta descrever a violência da facção, e o tribunal não pode acrescentar a reincidência ausente do decreto. Recurso provido em parte: preventiva substituída por cautelares, já cumpridas antes por mais de um ano sem notícia de descumprimento.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-251163.pdf
+
+## 114. HC nº 1151724 / RJ (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 16/12/2026.
+- Crime / Tema: Roubo · Furto · Execução penal
+- Resumo: O trabalho externo (art. 37 da LEP) não pode ser negado apenas pela gravidade abstrata dos crimes, pela longa pena a cumprir e por faltas graves muito antigas (de 2006 e 2007). Ordem concedida em parte: trabalho externo restabelecido; prisão domiciliar a ser reapreciada pelo juízo da execução (Tema 423/STF).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1151724.pdf
+
+## 115. HC nº 1152531 / RJ (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 16/12/2026.
+- Crime / Tema: Receptação · Prisão e medidas cautelares
+- Resumo: Reincidência e anotações criminais podem justificar a preventiva, mas não afastam, por si sós, a prisão domiciliar da mãe de criança menor de 12 anos (art. 318-A do CPP), que só se nega em situação excepcionalíssima e com motivação própria. Ordem parcial: preventiva mantida, a ser cumprida em prisão domiciliar.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1152531.pdf
+
+## 116. HC nº 1151445 / SC (STJ)
 - Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 16/12/2026.
 - Crime / Tema: Roubo · Dosimetria · Revisão criminal
 - Resumo: Atos infracionais praticados na adolescência não servem para negativar antecedentes, personalidade ou conduta social na pena-base (art. 59 do CP), vício corrigível de ofício mesmo após o trânsito em julgado e a revisão criminal. Ordem de ofício fixou a pena-base no mínimo e o regime aberto.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1151445.pdf
 
-## 112. HC nº 1061605 / MT (STJ)
+## 117. HC nº 1061605 / MT (STJ)
 - Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 16/12/2026.
 - Crime / Tema: Execução penal · Extinção da punibilidade
 - Resumo: O indulto do art. 9º, XV, do Decreto 12.338/2024 (crime patrimonial sem violência) é hipótese autônoma, sem os limites de pena dos incisos I a III, e dispensa reparação do dano e arrependimento quando documentada hipótese do art. 12, § 2º, cuja presunção é relativa. Ordem de ofício para novo exame do pedido; indulto ainda não concedido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1061605.pdf
 
-## 113. HC nº 1142521 / RO (STJ)
+## 118. HC nº 1142521 / RO (STJ)
 - Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 16/12/2026.
 - Crime / Tema: Homicídio qualificado · Crimes de falso · Dosimetria
 - Resumo: Afastadas quatro das cinco circunstâncias judiciais em recurso só da defesa, a pena-base tem de cair na mesma proporção (Tema 1.214/STJ); o tribunal não pode mantê-la sob o argumento de que a fração usual de 1/6 para a vetorial restante daria pena maior. Ordem de ofício reduziu a pena do homicídio qualificado.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1142521.pdf
 
-## 114. RHC nº 280.517 / PR (STF)
-- Decisão monocrática. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 15/12/2026.
-- Crime / Tema: Receptação · Execução penal · Extinção da punibilidade
-- Resumo: No indulto do art. 9º, XV, do Decreto 12.338/2024, a representação pela Defensoria Pública presume a incapacidade econômica (art. 12, § 2º, I), na linha do RHC 280.148/PR. Reformado o acórdão do STJ que exigia arrependimento ou vontade de reparar o dano; indulto restabelecido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-280517.pdf
+## 119. REsp nº 2307446 / SC (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 15/12/2026.
+- Crime / Tema: Homicídio qualificado · Revisão criminal · Dosimetria
+- Resumo: Condenações anteriores não servem para negativar a conduta social (art. 59 do CP), ilegalidade corrigível em revisão criminal; no caso, revisão anterior não conhecida, sem exame do mérito, não impediu a nova (art. 622, parágrafo único, do CPP). Recurso do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2307446.pdf
 
-## 115. ARE nº 1.635.150 / RS (STF)
-- Decisão monocrática. Relatora: Min.ª Cármen Lúcia. Primeira Turma. Publicado em 15/12/2026.
-- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia
-- Resumo: Rever a despronúncia por falta de indícios de autoria exigiria reexame de provas (Súmula 279/STF), e a ofensa à Constituição seria indireta. Recurso do MP com seguimento negado: mantida a despronúncia do TJRS, que considerou insuficientes dados de celular e elementos do inquérito não confirmados em juízo (art. 155 do CPP).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1635150.pdf
-
-## 116. ARE nº 1.636.518 / GO (STF)
-- Decisão monocrática. Relator: Min. Flávio Dino. Primeira Turma. Publicado em 15/12/2026.
-- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia
-- Resumo: A orientação de que a pronúncia não pode se apoiar só em elementos do inquérito, sem respaldo em prova judicial (art. 155 do CPP), alinha-se à jurisprudência do STF (Tema 154); rever a impronúncia exigiria reexame de provas (Súmula 279/STF). Recurso do MP com seguimento negado, impronúncia mantida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1636518.pdf
-
-## 117. HC nº 280.958 / CE (STF)
-- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 15/12/2026.
-- Crime / Tema: Tráfico de drogas · Porte de drogas para consumo pessoal
-- Resumo: A apreensão de 58 g de maconha em 6 porções, em local conhecido por tráfico e sem prova de venda, não conduz necessariamente à conclusão de mercancia. Conduta desclassificada para o art. 28 da Lei 11.343/2006 (Tema 506/STF).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-280958.pdf
-
-## 118. RHC nº 280.781 / SP (STF)
-- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 15/12/2026.
-- Crime / Tema: Tráfico de drogas · Receptação · Tráfico privilegiado · Cabimento do HC
-- Resumo: A quantidade e a natureza da droga, por si sós, não provam dedicação ao crime nem afastam o redutor do art. 33, § 4º, da Lei 11.343/2006; e o recurso especial pendente não impede o habeas corpus contra o mesmo acórdão. Recurso provido para aplicar o redutor; fração e regime ficam para o juízo de origem.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-280781.pdf
-
-## 119. HC nº 280.881 / SC (STF)
-- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 15/12/2026.
-- Crime / Tema: Furto · Dosimetria · Cabimento do HC
-- Resumo: Reincidência e maus antecedentes não justificam o regime fechado quando a pena não passa de 4 anos e o crime não teve violência ou grave ameaça (art. 33 do CP). Ordem de ofício para fixar o semiaberto em furto qualificado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-280881.pdf
-
-## 120. AgRg no HC nº 1114739 / MG (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/12/2026.
-- Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio · Justa causa
-- Resumo: Havendo controvérsia sobre o consentimento do morador, cabe ao Estado provar sua voluntariedade; denúncia anônima sem elementos objetivos prévios não autoriza o ingresso, e a apreensão posterior não o convalida (Tema 280/STF). Provas ilícitas e ação penal trancada.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1114739.pdf
-- Ementa oficial:
-  > AGRAVO REGIMENTAL EM HABEAS CORPUS. TRÁFICO DE DROGAS. BUSCA DOMICILIAR. DENÚNCIA ANÔNIMA. AUSÊNCIA DE ELEMENTOS OBJETIVOS PRÉVIOS A CORROBORAR A NOTÍCIA. CONSENTIMENTO CONTROVERTIDO. ÔNUS ESTATAL DE DEMONSTRAR A VOLUNTARIEDADE DA AUTORIZAÇÃO. MORADORA QUE AFIRMA ESTAR AUSENTE NO MOMENTO DO INGRESSO. RELATOS POLICIAIS. VALIDADE PROBATÓRIA QUE NÃO AFASTA O ÔNUS DO ESTADO. TEMA 280 DO STF. INEXIGÊNCIA DE DILIGÊNCIAS PRÉVIAS COMO REQUISITO AUTÔNOMO. AUSÊNCIA, NO CASO, DE FUNDADAS RAZÕES ANTERIORES AO INGRESSO. APREENSÃO POSTERIOR QUE NÃO CONVALIDA A MEDIDA. PROVAS ILÍCITAS. ESVAZIAMENTO DO SUPORTE PROBATÓRIO DA ACUSAÇÃO. TRANCAMENTO.
-  > 1. A utilização do habeas corpus em substituição ao recurso ordinário não impede o reconhecimento de constrangimento ilegal manifesto, aferível mediante prova pré-constituída.
-  > 2. A ausência de diligências prévias não foi erigida a requisito autônomo para o ingresso domiciliar. O que se verifica é a inexistência, antes da entrada no imóvel, de elementos objetivos independentes aptos a corroborar a denúncia anônima e a indicar situação de flagrante delito no interior da residência.
-  > 3. Embora a Constituição não imponha forma escrita ou registro audiovisual como condição absoluta de validade do consentimento, havendo controvérsia concreta sobre a própria existência da autorização, incumbe ao Estado demonstrar sua voluntariedade de modo idôneo.
-  > 4. Os depoimentos policiais constituem meio de prova válido, mas não dispensam a demonstração da regularidade do ingresso quando a moradora afirma que sequer estava presente no início da diligência. A incerteza acerca do consentimento não pode ser resolvida em desfavor da garantia constitucional da inviolabilidade domiciliar.
-  > 5. A apreensão de drogas e balança de precisão, por constituir resultado da busca, não fornece fundamento retrospectivo para legitimar o ingresso.
-  > 6. Excluídas as provas obtidas na diligência e aquelas delas derivadas, e inexistindo fonte probatória independente indicada nos autos, subsiste ausência de justa causa para a persecução penal.
-  > 7. Agravo regimental improvido.
-  > (AgRg no HC n. 1.114.739/MG, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 10/12/2026, DJEN de 15/12/2026.)
+## 120. RHC nº 254740 / PR (STJ)
+- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 15/12/2026.
+- Crime / Tema: Associação para o tráfico · Prisão e medidas cautelares
+- Resumo: Após 399 dias de monitoração sem descumprimento, abrandada a pedido do próprio MP, a prisão restabelecida exige demonstração atual do risco, sem transferir ao acusado o ônus de provar que não há perigo; preventiva substituída por cautelares.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-254740.pdf

@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 25 de 128 (decisões 241 a 250)
+# Acervo de Jurisprudência — Cury Advogados — parte 25 de 132 (decisões 241 a 250)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1163 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1198 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,112 +8,178 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 241. AREsp nº 3283787 / PE (STJ)
-- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 02/12/2026.
-- Crime / Tema: Roubo · Reconhecimento de pessoa
-- Resumo: Reconhecimento viciado só ratificado em juízo continua contaminado (art. 226 do CPP; Tema 1.258/STJ), e a posse do celular de uma das vítimas, por si só, não prova a participação no roubo; absolvição restabelecida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3283787.pdf
-
-## 242. AREsp nº 3315758 / SP (STJ)
-- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 02/12/2026.
-- Crime / Tema: Crimes de falso · Reconhecimento de pessoa
-- Resumo: Reconhecimento fotográfico sem as cautelas do art. 226 do CPP e desmentido em juízo, confissão do corréu no ANPP sem contraditório (art. 155 do CPP) e laudos inconclusivos não sustentam a condenação; agravo não conhecido, mas HC de ofício restabelece a absolvição por falsidade ideológica.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3315758.pdf
-
-## 243. REsp nº 2289524 / MG (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 02/12/2026.
-- Crime / Tema: Armas de fogo (Estatuto do Desarmamento)
-- Resumo: A falta de apreensão da arma não é desaparecimento dos vestígios do disparo: sem exame de corpo de delito e sem demonstrar a impossibilidade da perícia (art. 167 do CPP), a prova testemunhal não prova a materialidade do art. 15 da Lei 10.826/2003; absolvição, mantidas as condenações por furto e ameaça.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2289524.pdf
-
-## 244. RE nº 1.624.719 / SP (STF)
-- Decisão colegiada. Relator: Min. André Mendonça; redator do acórdão: Min. Luiz Fux. Segunda Turma. Publicado em 02/12/2026.
-- Crime / Tema: Roubo · Execução penal
-- Resumo: A hediondez do crime, para excluir benefício executório como a comutação, é aferida pela lei vigente na data do fato (art. 5º, XL, da CF); TJSP deve reexaminar o pedido de comutação.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1624719.pdf
+## 241. AREsp nº 3342253 / SP (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado
+- Resumo: Quantidade apreendida (cerca de 495 g de cocaína e maconha), único fundamento do afastamento do redutor e sem dedicação criminosa reconhecida na origem, não afasta o tráfico privilegiado; natureza e quantidade só modulam a fração (Temas 1.154 e 1.241/STJ); agravo não conhecido, HC de ofício e retorno à origem para fixar fração, regime e substituição.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3342253.pdf
 - Ementa oficial:
-  > RECURSO EXTRAORDINÁRIO. EXECUÇÃO PENAL. CRIME DE ROUBO MAJORADO. PLEITO DE COMUTAÇÃO DE PENA. DECRETO PRESIDENCIAL Nº 11.846/2023. SUPERVENIÊNCIA DO CARÁTER HEDIONDO DO CRIME. IRRETROATIVIDADE DA LEI PENAL MAIS GRAVOSA. RECURSO PROVIDO.
-  > I. CASO EM EXAME
-  > 1. Recurso extraordinário manejado, com arrimo na alínea a do permissivo constitucional, contra acórdão que deu provimento a agravo em execução penal interposto pelo Ministério Público do Estado de São Paulo, assentando que “a hediondez do crime, para efeito de análise da concessão de indulto ou comutação, deve ser aferida no momento da edição da norma que institui o benefício e não na data da prática do delito.”
-  > II. QUESTÃO EM DISCUSSÃO
-  > 2. A questão em discussão consiste em saber se a aferição do caráter hediondo do crime deve ser realizada com base na data da edição do decreto presidencial ou na legislação vigente na data do crime.
-  > III. RAZÕES DE DECIDIR
-  > 3. No julgamento do HC 267.297-AgR, a Segunda Turma deste Supremo Tribunal Federal sufragou entendimento no sentido de que “a vedação à comutação de pena, prevista em decreto presidencial, não pode alcançar delitos que não eram classificados como hediondos à época de sua prática, sob pena de retroatividade in malam partem”, definindo, ainda, que “a hediondez do crime, para fins de exclusão de benefícios executórios, deve ser aferida conforme a legislação vigente no momento do fato”.
-  > 4. In casu, o acórdão recorrido, quanto ao momento de aferição do caráter hediondo do crime, assentou que “a hediondez do crime, para efeito de análise da concessão de indulto ou comutação, deve ser aferida no momento da edição da norma que institui o benefício e não na data da prática do delito.”
-  > 5. A leitura dos fundamentos da decisão ora impugnada revela que o Tribunal de origem divergiu da orientação recentemente firmada sobre a matéria.
-  > IV. DISPOSITIVO
-  > 6. Recurso provido.
-  > (STF, RE n. 1.624.719/SP, relator Ministro André Mendonça, redator do acórdão Ministro Luiz Fux, Segunda Turma, julgado em 3/11/2026, DJe de 2/12/2026.)
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. TRÁFICO DE DROGAS. APREENSÃO DE 100G DE COCAÍNA E 395G DE MACONHA EM 733 PORÇÕES. ÓBICE DA SÚMULA N. 7/STJ ATACADO DE FORMA GENÉRICA. MERO APELO À REVALORAÇÃO JURÍDICA SEM INDICAÇÃO DE PREMISSAS FÁTICAS INCONTROVERSAS. INCIDÊNCIA DA SÚMULA N. 182/STJ. MINORANTE DO TRÁFICO PRIVILEGIADO AFASTADA APENAS PELO VOLUME APREENDIDO. DEDICAÇÃO A ATIVIDADES CRIMINOSAS REJEITADA PELO PRÓPRIO ACÓRDÃO. ILEGALIDADE FLAGRANTE. DADO ISOLADO INAPTO A IMPEDIR O REDUTOR. BINÔMIO NATUREZA E QUANTIDADE RESERVADO À ESCOLHA DA FRAÇÃO. VALORAÇÃO NA TERCEIRA FASE IMPOSTA PELOS TEMAS N. 1.154 E 1.241/STJ. RETORNO À ORIGEM PARA NOVA DOSIMETRIA. NÃO CONHECIMENTO. ORDEM CONCEDIDA DE OFÍCIO.
+  > I. Caso em exame
+  > 1. Agravo em recurso especial interposto pelo réu contra decisão que inadmitiu o recurso especial pela incidência da Súmula n. 7/STJ. O réu foi condenado pelo crime de tráfico de drogas por guardar e manter em depósito 398 porções de cocaína, com peso líquido de 100 g, e 335 porções de maconha, com peso líquido de 395,4 g. A sentença aplicou a minorante do art. 33, § 4º, da Lei n. 11.343/2006 na fração de 2/3 e fixou a pena de 1 (um) ano e 8 (oito) meses de reclusão, em regime aberto, substituída por restritivas de direitos. O Tribunal de origem deu parcial provimento à apelação do Ministério Público para afastar a minorante. A pena foi redimensionada para 5 (cinco) anos de reclusão, em regime semiaberto, e 500 (quinhentos) dias-multa, sem substituição.
+  > II. Questão em discussão
+  > 2. A questão em discussão consiste em saber se o agravo impugnou de forma específica o óbice da Súmula n. 7/STJ e se o afastamento do tráfico privilegiado fundado apenas na quantidade de drogas configura ilegalidade flagrante apta à concessão de habeas corpus de ofício.
+  > III. Razões de decidir
+  > 3. A afirmação genérica de que o recurso especial busca a revaloração jurídica dos fatos, sem a indicação das premissas fáticas incontroversas do acórdão recorrido e sem relação com a tese do apelo nobre, não impugna de forma específica a Súmula n. 7/STJ. Incide a Súmula n. 182/STJ.
+  > 4. A Terceira Seção assentou que a natureza e a quantidade da droga, isoladamente, não afastam a minorante do tráfico privilegiado e podem servir à modulação da fração de redução. Nos Temas n. 1.154 e 1.241/ STJ, fixou-se que o binômio deve ser valorado preferencialmente na terceira fase da dosimetria, para modular a fração de diminuição.
+  > 5. O Tribunal de origem afastou o redutor exclusivamente pela quantidade de drogas e registrou que não ficou comprovado que o réu fizesse do crime seu meio de vida. A ilegalidade é flagrante e se extrai das premissas do próprio acórdão. Em recurso exclusivo da defesa, não cabe agregar fundamento que a origem não adotou.
+  > 6. Reconhecida a minorante, a escolha da fração, à luz do binômio natureza e quantidade, também impugnada na apelação ministerial, cabe ao Tribunal de origem, que deverá, em seguida, fixar o regime inicial e examinar a substituição da pena privativa de liberdade por restritivas de direitos.
+  > IV. Dispositivo
+  > 7. Agravo em recurso especial não conhecido. Ordem concedida de ofício para reconhecer o tráfico privilegiado.
+  > (AREsp n. 3.342.253/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
 
-## 245. AgR no ARE nº 1.623.946 / MG (STF)
-- Decisão colegiada. Relator: Min. Luiz Fux. Segunda Turma. Publicado em 02/12/2026.
-- Crime / Tema: ANPP
-- Resumo: Mantido o acórdão que, após reclassificar a conduta na apelação, mandou os autos ao MP para avaliar o ANPP (art. 28-A do CPP); matéria infraconstitucional e art. 227, § 4º, da CF não prequestionado; agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1623946.pdf
+## 242. AgRg no AREsp nº 3368071 / SP (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
+- Resumo: Ações penais em curso, inclusive por fatos posteriores, não afastam o tráfico privilegiado (Tema 1.139/STJ), e o fato posterior não prova dedicação ao crime ao tempo do delito; agravo regimental desprovido, mas HC de ofício restabelece o redutor de 2/3 (pena de 1 ano e 8 meses, semiaberto, sem substituição).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3368071.pdf
 - Ementa oficial:
-  > AGRAVO INTERNO NO RECURSO EXTRAORDINÁRIO COM AGRAVO. PENAL E PROCESSUAL PENAL. ALEGAÇÃO DE VIOLAÇÃO AO ARTIGO 227, §4º, DA CONSTITUIÇÃO FEDERAL. AUSÊNCIA DE PREQUESTIONAMENTO DA NORMA CONSTITUCIONAL TIDA POR VIOLADA. INCIDÊNCIA DA SÚMULA 282 DO SUPREMO TRIBUNAL FEDERAL. ANÁLISE DO ART. 28-A DO CPP, CÓDIGO PENAL E ESTATUTO DA CRIANÇA E DO ADOLESCENTE. MATÉRIA INFRACONSTITUCIONAL. APELAÇÃO. RECLASSIFICAÇÃO DA CONDUTA ACÓRDÃO RECORRIDO QUE DETERMINA REMESSA DOS AUTOS AO MINISTÉRIO PÚBLICO. ACORDO DE NÃO PERSECUÇÃO PENAL. NÃO IMPOSIÇÃO DO ACORDO PELO PODER JUDICIÁRIO. CONSONÂNCIA COM A JURISPRUDÊNCIA DO SUPREMO TRIBUNAL FEDERAL. AGRAVO INTERNO DESPROVIDO.
-  > I. CASO EM EXAME
-  > 1. Agravo interno interposto em face de decisão que negou provimento ao agravo em recurso extraordinário, assentando a ausência de prequestionamento do dispositivo constitucional tido por violado; a índole infraconstitucional da controvérsia pertinente à análise do art. 28-A, do Código de Processo Penal, e do Estatuto da Criança e do Adolescente; e a consonância do acórdão recorrido com a jurisprudência desta Corte na matéria referente ao oferecimento de acordo de não persecução penal - ANPP - pelo Ministério Público.
-  > II. QUESTÃO EM DISCUSSÃO
-  > 2. Há três questões em discussão: (i) saber se é admissível o recurso extraordinário em que o dispositivo constitucional apontado como violado não foi debatido pelas instâncias de origem; (ii), saber se as alegações relacionadas ao oferecimento de acordo de não persecução penal, fundadas no art. 28-A, do Código de Processo Penal, e no Estatuto da Criança e do Adolescente, revelam ofensa direta à Constituição Federal; e (iii), saber se o entendimento adotado pela Corte de origem, acerca da não imposição ao Ministério Público o oferecimento de acordo de não persecução penal, está de acordo com a jurisprudência desta Corte na matéria.
-  > III. RAZÕES DE DECIDIR
-  > 3. O art.227, §4º, da Constituição Federal, tido por violado, não foi debatido no acórdão recorrido. Além disso, os embargos de declaração opostos não sanaram tal omissão, faltando, ao caso, o necessário prequestionamento da matéria constitucional, o que inviabiliza a pretensão de exame do recurso extraordinário. Incide, portanto, o óbice da Súmula 282 do Supremo Tribunal Federal: “É inadmissível o recurso extraordinário, quando não ventilada, na decisão recorrida, a questão federal suscitada”.
-  > 4. Para divergir do entendimento adotado pela Corte de origem a respeito do cabimento, em tese, do acordo de não persecução penal, seria necessária a análise da legislação infraconstitucional aplicável à espécie (Código de Processo Penal, Código Penal e Lei nº 8.069/90), o que se mostra inviável em sede de recurso extraordinário.
-  > 5. O entendimento adotado pelo acórdão recorrido se mostra em consonância com a jurisprudência desta Corte quanto à matéria, no sentido de que no sentido de que “não cabe ao Poder Judiciário impor ao Ministério Público obrigação de ofertar acordo em âmbito penal” (HC 194.677, Rel. Min. Gilmar Mendes, Segunda Turma, DJe de 13/09/2021).
-  > IV. DISPOSITIVO
-  > 6. Agravo interno desprovido.
-  > (STF, AgR no ARE n. 1.623.946/MG, relator Ministro Luiz Fux, Segunda Turma, julgado em 30/11/2026, DJe de 2/12/2026.)
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. TRÁFICO DE DROGAS. 290G DE MACONHA E 65G DE COCAÍNA EM PORÇÕES INDIVIDUAIS. FUNDAMENTO DA DECISÃO DE INADMISSÃO NÃO IMPUGNADO. INCIDÊNCIA DA SÚMULA N. 182/STJ. ÓBICE DA SÚMULA N. 7/STJ ATACADO DE FORMA GENÉRICA. MERO APELO À REVALORAÇÃO JURÍDICA SEM INDICAÇÃO DE PREMISSAS FÁTICAS INCONTROVERSAS. MINORANTE DO TRÁFICO PRIVILEGIADO NEGADA APENAS POR AÇÕES PENAIS EM CURSO POR FATOS POSTERIORES. ILEGALIDADE FLAGRANTE. TESE VINCULANTE DO TEMA N. 1.139/STJ. FRAÇÃO DE 2/3. REGIME SEMIABERTO PELA PENA-BASE ACIMA DO MÍNIMO LEGAL. DESPROVIMENTO. ORDEM CONCEDIDA DE OFÍCIO.
+  > I. Caso em exame
+  > 1. Agravo regimental interposto pela defesa contra decisão da Presidência do Superior Tribunal de Justiça que não conheceu do agravo em recurso especial por ausência de impugnação específica da Súmula n. 7/STJ, um dos fundamentos da decisão que inadmitiu o recurso especial.
+  > 2. O réu foi condenado pela prática do crime de tráfico de drogas, pela apreensão de 108 porções de maconha (290 g), 49 pinos de cocaína (65 g) e 4 porções de skunk (0,4 g). A sentença aplicou a minorante do art. 33, § 4º, da Lei n. 11.343/2006 na fração de 2/3 e fixou a pena de 1 (um) ano e 8 (oito) meses de reclusão, em regime aberto, substituída por restritivas de direitos. O Tribunal de origem, em apelação do Ministério Público, afastou a minorante pelo envolvimento posterior do réu em outros delitos, inclusive roubo pelo qual estaria preso provisoriamente, e fixou a pena de 5 (cinco) anos de reclusão, em regime fechado.
+  > II. Questão em discussão
+  > 3. A questão em discussão consiste em saber (i) se o agravo em recurso especial impugnou especificamente a Súmula n. 7/STJ; e (ii) se o afastamento da minorante do tráfico privilegiado, fundado em ações penais em curso por fatos posteriores, configura ilegalidade flagrante apta à concessão de habeas corpus de ofício.
+  > III. Razões de decidir
+  > 4. A impugnação da Súmula n. 7/STJ não se satisfaz com a afirmação genérica de que o recurso especial busca a correta aplicação da lei federal à luz da moldura fática fixada na origem. O agravo não relacionou o argumento a nenhuma das teses do recurso especial nem indicou as premissas incontroversas do acórdão que, revaloradas, conduziriam ao resultado pretendido. A aplicação do óbice sem individualizar as teses não dispensava esse ônus mínimo, e a decisão de inadmissão, incindível, deve ser impugnada em sua integralidade.
+  > 5. É vedada a utilização de inquéritos e ações penais em curso para impedir a aplicação do art. 33, § 4º, da Lei n. 11.343/2006 (Tema n. 1.139/STJ). O fato posterior tampouco demonstra dedicação a atividades criminosas ao tempo do crime, e a natureza e a quantidade das drogas, já valoradas na pena-base, não sustentam, por si, o afastamento do redutor. Restabelece-se a fração de 2/3 da sentença, e a pena definitiva passa a 1 (um) ano e 8 (oito) meses de reclusão e 166 (cento e sessenta e seis) dias-multa.
+  > 6. A circunstância judicial desfavorável que elevou a pena-base autoriza o regime semiaberto e impede a substituição da pena (arts. 33, § 3º, e 44, III, do Código Penal), mas não o regime fechado, dois graus acima do previsto para a pena aplicada a réu primário.
+  > IV. Dispositivo
+  > 7. Agravo regimental desprovido. Ordem concedida de ofício para restabelecer a minorante do tráfico privilegiado e redimensionar a pena.
+  > (AgRg no AREsp n. 3.368.071/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
 
-## 246. RHC nº 280.590 / PE (STF)
-- Decisão monocrática. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 02/12/2026.
-- Crime / Tema: Crimes militares · Estelionato · Crimes de falso · ANPP
-- Resumo: O ANPP (art. 28-A do CPP) é aplicável na Justiça Militar da União, contra a Súmula 18 do STM; concedida em parte a ordem, em favor da investigada civil, para o MPM verificar os requisitos no caso concreto e se manifestar motivadamente sobre o acordo.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-280590.pdf
-
-## 247. RHC nº 280.525 / MS (STF)
-- Decisão monocrática. Relator: Min. Luiz Fux. Segunda Turma. Publicado em 02/12/2026.
-- Crime / Tema: Roubo · Execução penal
-- Resumo: Hediondez superveniente do roubo com arma de fogo não impede a comutação do Decreto 12.790/2025: a hediondez se afere pela lei da data do fato; RHC provido para nova análise do pedido pelo tribunal de origem.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-280525.pdf
-
-## 248. REsp nº 2263416 / SP (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 01/12/2026.
-- Crime / Tema: Roubo · Reconhecimento de pessoa
-- Resumo: Reconhecimento fotográfico em que só o suspeito tinha a tatuagem descrita pela vítima é inválido (art. 226 do CPP; Tema 1.258/STJ), e confissão informal relatada por policiais não prova a autoria; absolvição por roubo majorado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2263416.pdf
+## 243. AREsp nº 3361660 / MT (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Revisão criminal
+- Resumo: O Tema 1.139/STJ (ações em curso não afastam o tráfico privilegiado) é o entendimento pacífico e relevante que, excepcionalmente, autoriza a revisão criminal, e o trânsito em julgado não impede sua aplicação; agravo não conhecido, HC de ofício: redutor de 2/3, regime aberto e penas restritivas.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3361660.pdf
 - Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. RECURSO ESPECIAL. ROUBO MAJORADO. ART. 157, § 2º, II, E § 2º-A, I, DO CP. RECONHECIMENTO FOTOGRÁFICO. ART. 226 DO CPP. NÃO OBSERVÂNCIA DAS FORMALIDADES LEGAIS. VÍTIMA QUE IDENTIFICOU O SUSPEITO EM PAINEL FOTOGRÁFICO NO QUAL APENAS ELE OSTENTAVA A CARACTERÍSTICA FÍSICA DESCRITA. TATUAGEM SOB OS OLHOS. PROCEDIMENTO DESPROVIDO DE CONFIABILIDADE. TEMA N. 1.258/ STJ. PRECEDENTES. CONFISSÃO INFORMAL. RELATO INDIRETO DE POLICIAIS. INADMISSIBILIDADE. AUSÊNCIA DE PROVAS AUTÔNOMAS E INDEPENDENTES DE AUTORIA. ABSOLVIÇÃO. ART. 386, VII, DO CPP.
-  > 1. A controvérsia restringe-se à validade do reconhecimento fotográfico realizado em desconformidade com o art. 226 do Código de Processo Penal, à possibilidade de valoração de alegada confissão informal reportada por policiais e à suficiência das provas remanescentes para sustentar a condenação pela prática do crime de roubo majorado.
-  > 2. Não incide o óbice da Súmula 7/STJ quando a controvérsia demanda apenas a revaloração jurídica de fatos expressamente reconhecidos pelas instâncias ordinárias.
-  > 3. A Terceira Seção desta Corte, ao julgar o Tema n. 1.258/STJ, reafirmou o entendimento firmado no HC n. 598.886/RS de que as formalidades previstas no art. 226 do Código de Processo Penal constituem garantia de confiabilidade do reconhecimento de pessoas, não podendo o ato produzido em desconformidade com o modelo legal servir, isoladamente ou de modo determinante, de fundamento para a condenação.
-  > 4. Hipótese em que a própria moldura fática delineada no acórdão recorrido evidencia que a vítima identificou o recorrente em conjunto fotográfico no qual apenas ele apresentava a característica física distintiva anteriormente descrita, consistente em tatuagem sob os olhos, circunstância apta a comprometer a higidez e a confiabilidade do reconhecimento.
-  > 5. Conforme assentado pela Sexta Turma no HC n. 742.112/SP, a existência de traço físico singular exige especial cautela na composição do alinhamento fotográfico, a fim de evitar direcionamentos indevidos e reduzir o risco de reconhecimentos equivocados.
-  > 6. A Terceira Seção, no julgamento do AREsp n. 2.123.334/MG, firmou orientação no sentido de que declarações autoincriminatórias extrajudiciais somente podem ser validamente valoradas quando formalmente documentadas e produzidas com observância das garantias constitucionais e processuais pertinentes, não se equiparando a confissão regularmente colhida o relato judicial de policiais acerca de suposta admissão informal da prática delitiva.
-  > 7. Afastados o reconhecimento fotográfico inválido e a alegada confissão informal, remanescem elementos insuficientes para a comprovação da autoria, uma vez que a vítima não realizou reconhecimento pessoal em juízo, os policiais não presenciaram os fatos e não houve prisão em flagrante, recuperação da res furtiva ou apreensão da arma supostamente empregada no crime.
-  > 8. Ausentes provas autônomas e judicializadas aptas a demonstrar a autoria delitiva para além de dúvida razoável, impõe-se a absolvição do recorrente, nos termos do art. 386, VII, do Código de Processo Penal.
-  > 9. Prejudicado o exame das teses subsidiárias relativas à dosimetria da pena e ao regime inicial de cumprimento da pena.
-  > 10. Recurso especial provido para absolver o recorrente da imputação prevista no art. 157, § 2º, II, e § 2º-A, I, do Código Penal, com fundamento no art. 386, VII, do Código de Processo Penal.
-  > (REsp n. 2.263.416/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 26/11/2026, DJEN de 1/12/2026.)
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. CONDENAÇÃO DEFINITIVA POR TRÁFICO DE DROGAS. APREENSÃO DE 9 PORÇÕES DE PASTA-BASE DE COCAÍNA. IMPROCEDÊNCIA DA REVISÃO CRIMINAL. ÓBICE DA SÚMULA N. 7/STJ ATACADO DE FORMA GENÉRICA. RAZÕES APOIADAS EM MOLDURA FÁTICA DIVERSA DAQUELA FIXADA NA ORIGEM. MINORANTE DO TRÁFICO PRIVILEGIADO NEGADA APENAS POR AÇÕES PENAIS EM CURSO. ILEGALIDADE FLAGRANTE. TESE VINCULANTE DO TEMA N. 1.139/STJ. COISA JULGADA QUE NÃO IMPEDE SUA APLICAÇÃO. PEQUENA QUANTIDADE DE DROGA. FRAÇÃO DE 2/3. REGIME ABERTO E SUBSTITUIÇÃO POR RESTRITIVAS DE DIREITOS. NÃO CONHECIMENTO. ORDEM CONCEDIDA DE OFÍCIO.
+  > I. Caso em exame
+  > 1. Agravo em recurso especial interposto pelo réu contra decisão que inadmitiu o recurso especial pela incidência da Súmula n. 7/STJ. O recurso especial impugna acórdão que julgou improcedente revisão criminal ajuizada contra condenação definitiva por tráfico de drogas, à pena de 5 (cinco) anos de reclusão, em regime inicial semiaberto, e 500 (quinhentos) dias-multa, pela apreensão de 9 (nove) porções de pasta-base de cocaína, com massa líquida de 19,5951g, em que a minorante do art. 33, § 4º, da Lei n. 11.343/2006 foi negada porque o réu respondia a outras ações penais.
+  > II. Questão em discussão
+  > 2. Há duas questões em discussão: (i) saber se o agravo impugnou de forma específica o óbice da Súmula n. 7/STJ; e (ii) saber se há ilegalidade flagrante, apta à concessão da ordem de ofício, no afastamento do tráfico privilegiado com fundamento apenas em ações penais em curso, mantido na revisão criminal sob o argumento de que o Tema n. 1.139/STJ não alcançaria a condenação transitada em julgado.
+  > III. Razões de decidir
+  > 3. Não se conhece do agravo que deixa de impugnar, de forma específica, todos os fundamentos da decisão de inadmissão (art. 932, III, do CPC; art. 253, parágrafo único, I, do RISTJ; Súmula n. 182/STJ).
+  > 4. O agravo limitou-se a afirmar que se buscaria a revaloração jurídica de fatos incontroversos e partiu de moldura fática diversa daquela fixada na origem, ao atribuir o afastamento do redutor à apreensão de 500g de cocaína e de balança de precisão, quando a sentença o negou apenas em razão de ações penais em curso.
+  > 5. É vedada a utilização de inquéritos e de ações penais em curso para impedir a aplicação do art. 33, § 4º, da Lei n. 11.343/2006 (Tema n. 1.139/STJ). A tese repetitiva constitui o entendimento pacífico e relevante que, excepcionalmente, autoriza a revisão criminal fundada em mudança de jurisprudência, e o trânsito em julgado da condenação não impede sua aplicação.
+  > 6. Ao réu primário, sem antecedentes e com todas as circunstâncias judiciais favoráveis, flagrado com pequena quantidade de droga, aplica-se a fração máxima de 2/3, com fixação do regime inicial aberto e substituição da pena privativa de liberdade por restritivas de direitos (art. 33, § 2º, alínea "c", e art. 44 do CP; Súmula Vinculante n. 59/STF).
+  > IV. Dispositivo
+  > 7. Agravo em recurso especial não conhecido. Ordem concedida de ofício para redimensionar a pena para 1 (um) ano e 8 (oito) meses de reclusão, em regime inicial aberto, e 166 (cento e sessenta e seis) dias-multa, substituída por duas restritivas de direitos.
+  > (AREsp n. 3.361.660/MT, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
 
-## 249. REsp nº 2270553 / MG (STJ)
-- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 01/12/2026.
-- Crime / Tema: Roubo · Reconhecimento de pessoa
-- Resumo: Ratificar em juízo reconhecimento fotográfico feito sem o art. 226 do CPP não cria prova autônoma (Tema 1.258/STJ); absolvição por roubo majorado tentado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2270553.pdf
+## 244. AgRg no AREsp nº 3348759 / RS (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
+- Crime / Tema: Execução penal
+- Resumo: Não há previsão legal para impor ao apenado o custeio da monitoração eletrônica (art. 39, VIII, da LEP); obrigação afastada.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3348759.pdf
 - Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. RECURSO ESPECIAL. ROUBO MAJORADO TENTADO. RECONHECIMENTO FOTOGRÁFICO. ART. 226 DO CPP. TEMA REPETITIVO N. 1.258/STJ. NÃO OBSERVÂNCIA DAS FORMALIDADES LEGAIS. INVALIDADE DO RECONHECIMENTO INICIAL. CONFIRMAÇÃO EM JUÍZO PELA VÍTIMA. AUSÊNCIA DE AUTONOMIA PROBATÓRIA. CONTAMINAÇÃO DA MEMÓRIA DO RECONHECEDOR. TESE 3.3. DEPOIMENTOS POLICIAIS MERAMENTE CORROBORATIVOS DO ATO VICIADO. EXCEÇÃO DA TESE 3.6 NÃO CONFIGURADA. VÍTIMA QUE APENAS HAVIA VISTO O ACUSADO "DE VISTA". INEXISTÊNCIA DE PROVAS INDEPENDENTES DE AUTORIA. ABSOLVIÇÃO. ART. 386, VII, DO CPP.
-  > 1. A Terceira Seção do Superior Tribunal de Justiça, no julgamento do Tema Repetitivo n. 1.258, firmou orientação no sentido de que as formalidades previstas no art. 226 do Código de Processo Penal possuem observância obrigatória tanto na fase inquisitorial quanto em juízo, sendo inválido o reconhecimento realizado em desconformidade com o procedimento legal.
-  > 2. Hipótese em que o recorrente foi apontado como autor do delito por meio de reconhecimento fotográfico realizado na delegacia, mediante exibição de fotografias de suspeitos à vítima, sem observância das cautelas estabelecidas no art. 226 do Código de Processo Penal.
-  > 3. A mera ratificação, em juízo, da identificação anteriormente realizada em procedimento de reconhecimento inválido não constitui prova autônoma apta a sustentar a condenação, porquanto subsiste relação de dependência causal entre o ato originariamente viciado e a posterior afirmação de autoria, incidindo a Tese 3.3 do Tema n. 1.258/STJ.
-  > 4. Os depoimentos dos policiais militares que se limitam a relatar o reconhecimento realizado pela vítima e as providências adotadas no atendimento da ocorrência não configuram elemento probatório independente capaz de corroborar a autoria delitiva.
-  > 5. Inaplicável a exceção prevista na Tese 3.6 do Tema n. 1.258/STJ quando a vítima afirma apenas conhecer o acusado "de vista", sem demonstrar prévio e efetivo conhecimento pessoal apto a dispensar a realização do procedimento formal de reconhecimento.
-  > 6. Inexistindo apreensão de objetos relacionados ao crime, testemunhas independentes, registros audiovisuais ou quaisquer outras provas autônomas desvinculadas do reconhecimento fotográfico irregular, revela-se insuficiente o conjunto probatório para amparar o édito condenatório.
-  > 7. Reconhecida a invalidade do reconhecimento e ausentes elementos independentes de demonstração da autoria, impõe-se a absolvição do acusado, nos termos do art. 386, VII, do Código de Processo Penal.
-  > 8. Recurso especial provido para declarar inválido o reconhecimento fotográfico realizado em desacordo com o art. 226 do Código de Processo Penal e absolver o recorrente por insuficiência probatória.
-  > (REsp n. 2.270.553/MG, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 26/11/2026, DJEN de 1/12/2026.)
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. EXECUÇÃO PENAL. PENAS RESTRITIVAS DE DIREITOS CONVERTIDAS EM PRIVATIVA DE LIBERDADE. REGIME ABERTO COM MONITORAÇÃO ELETRÔNICA. CUSTEIO DA TORNOZELEIRA IMPOSTO AO APENADO. ÓBICE DA SÚMULA N. 284/STF AFASTADO. RAZÕES QUE EXPLICITAM A CONTRARIEDADE APONTADA AO ART. 39, VIII, DA LEP. REPASSE DO CUSTO DO MONITORAMENTO AO CONDENADO. AUSÊNCIA DE PREVISÃO LEGAL. DISPOSITIVO RESTRITO À INDENIZAÇÃO DAS DESPESAS DE MANUTENÇÃO DO PRESO. PROVIMENTO.
+  > I. Caso em exame
+  > 1. Agravo regimental interposto contra decisão da Presidência do Superior Tribunal de Justiça que não conheceu do agravo em recurso especial pela Súmula n. 284/STF, ao fundamento de que o recurso especial não indicou o dispositivo de lei federal tido por violado.
+  > 2. O juízo da execução converteu as penas restritivas de direitos em privativa de liberdade, com saldo de 1 (um) ano, 9 (nove) meses e 2 (dois) dias a cumprir em regime aberto, na modalidade domiciliar e sob monitoração eletrônica. Impôs ao apenado, ainda, o custeio mensal da tornozeleira, de R$ 259,00. O Tribunal Regional Federal da 4ª Região manteve a obrigação com fundamento no art. 39, VIII, da Lei de Execução Penal e no art. 12 do Provimento n. 46/2016 da Corregedoria Regional.
+  > II. Questão em discussão
+  > 3. A questão em discussão consiste em saber (i) se o recurso especial indicou o dispositivo de lei federal tido por violado e (ii) se é possível impor ao condenado o custeio do equipamento de monitoração eletrônica.
+  > III. Razões de decidir
+  > 4. O recurso especial reproduziu o fundamento do acórdão recorrido, transcreveu o art. 39, VIII, da LEP e expôs por que o dispositivo não autorizaria a cobrança. A controvérsia é compreensível, o que afasta a Súmula n. 284/STF.
+  > 5. O agravo em recurso especial impugnou a Súmula n. 83/STJ. Apontou julgados desta Corte Superior que vedam o repasse do custo do monitoramento ao réu ou ao apenado, questão diversa daquela tratada nos precedentes da decisão de inadmissão, relativos à compatibilidade da tornozeleira com o regime aberto.
+  > 6. O art. 39, VIII, da LEP prevê a indenização ao Estado, quando possível, das despesas de manutenção do condenado, mediante desconto proporcional da remuneração do trabalho. A norma não autoriza a cobrança de valor mensal fixo pelo equipamento de monitoração, e nenhuma lei atribui esse encargo ao apenado. Provimento de Corregedoria não supre a ausência de previsão legal.
+  > 7. A alegada ofensa a dispositivos constitucionais não comporta exame em recurso especial.
+  > IV. Dispositivo
+  > 8. Agravo regimental provido para conhecer do agravo e dar provimento ao recurso especial.
+  > (AgRg no AREsp n. 3.348.759/RS, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
 
-## 250. RE nº 1.627.425 / SC (STF)
-- Decisão monocrática. Relator: Min. Alexandre de Moraes. Primeira Turma. Publicado em 01/12/2026.
-- Crime / Tema: Crimes ambientais · Crimes contra a Administração Pública · Corrupção passiva · Quebra de sigilo · Competência · Nulidade processual
-- Resumo: Súmula 279 e ofensa reflexa ao art. 125, § 1º, da CF barram o RE do MP contra acórdão que anulou interceptações autorizadas por juízo de 1º grau, havendo indícios concretos de envolvimento de deputado estadual (foro no TJ), e as provas derivadas (art. 157, § 1º, do CPP); mantida a absolvição.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1627425.pdf
+## 245. AgRg no AREsp nº 3186095 / SP (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
+- Crime / Tema: Execução penal · Extinção da punibilidade
+- Resumo: O inadimplemento da multa não alcançada pelo indulto não impede o indulto da pena restritiva de direitos cumulada (art. 4º, parágrafo único, do Decreto 12.338/2024); a multa continua exigível e o juízo da execução examina os demais requisitos.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3186095.pdf
+- Ementa oficial:
+  > EXECUÇÃO PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. INDULTO NATALINO DO DECRETO N. 12.338/2024. PENAS RESTRITIVAS DE DIREITOS CUMULADAS COM MULTA DE R$ 263,9 MIL. BENEFÍCIO NEGADO PELO INADIMPLEMENTO. MARCO TEMPORAL RECONHECIDO PELO JUÍZO DA EXECUÇÃO. CONTRARIEDADE AO ART. 4º, PARÁGRAFO ÚNICO, DO DECRETO N. 12.338/2024 CONFIGURADA. ART. 12 DO DECRETO N. 12.338/2024 RESTRITO AO PERDÃO DA SANÇÃO PECUNIÁRIA. DÉBITO PENDENTE QUE NÃO OBSTA A CLEMÊNCIA QUANTO ÀS DEMAIS REPRIMENDAS. CONDIÇÃO NÃO PREVISTA NO ATO PRESIDENCIAL. COBRANÇA DO VALOR PRESERVADA. PROVIMENTO.
+  > I. Caso em exame
+  > 1. Agravo regimental interposto contra decisão que conheceu do agravo para negar provimento ao recurso especial e manteve o indeferimento do indulto natalino do Decreto n. 12.338/2024 a condenado à pena de 2 (dois) anos e 6 (seis) meses de reclusão, substituída por duas penas restritivas de direitos, e a 25 (vinte e cinco) dias-multa, em razão do inadimplemento da multa, de R$ 263.940,37.
+  > 2. O juízo da execução reconheceu atingido o marco temporal do benefício, mas o indeferiu porque pendente o pagamento da multa, não enquadrada no art. 12 do decreto. O Tribunal de origem manteve a decisão.
+  > II. Questão em discussão
+  > 3. A questão em discussão consiste em saber se o inadimplemento da pena de multa não alcançada pelo indulto impede o indulto da pena restritiva de direitos com ela cumulada, à luz do art. 4º, parágrafo único, do Decreto n. 12.338/2024.
+  > III. Razões de decidir
+  > 4. O caput do art. 4º do Decreto n. 12.338/2024 condiciona a extensão do indulto à pena de multa às hipóteses do art. 12. O parágrafo único, a seu turno, dispõe que a inadimplência da multa cumulada com pena privativa de liberdade ou restritiva de direitos não impede a declaração do indulto, regra que diz respeito às demais penas.
+  > 5. Restringir o parágrafo único às multas enquadradas no art. 12 esvazia-o, pois essas multas já são indultadas ainda que não quitadas (art. 12, § 1º). A exigência de pagamento ou de prova da incapacidade econômica concerne somente ao indulto da própria multa, como reconheceu a Quinta Turma ao interpretar disposição análoga do Decreto n. 11.846/2023.
+  > 6. Condicionar o indulto da pena restritiva de direitos ao pagamento da multa acrescenta ao benefício requisito que o decreto não prevê. A orientação do Tema n. 931/STJ e da ADI n. 7.032/DF diz respeito à extinção da punibilidade pelo cumprimento da pena, e não ao indulto, causa extintiva autônoma, que não alcança a multa excluída do benefício.
+  > 7. Afastado o óbice, cabe ao juízo da execução prosseguir no exame do pedido à luz dos demais requisitos do decreto, mantida a execução da pena de multa.
+  > IV. Dispositivo
+  > 8. Agravo regimental provido para conhecer do agravo e dar provimento ao recurso especial.
+  > (AgRg no AREsp n. 3.186.095/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
+
+## 246. AREsp nº 3398619 / AP (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
+- Crime / Tema: Execução penal
+- Resumo: Prisão preventiva em outra ação, por fato anterior ao início da execução, não é falta grave nem hipótese do art. 118 da LEP: não autoriza regressão, nova data-base nem suspensão da execução; REsp do MP desprovido, com a progressão mantida e o gozo suspenso enquanto durar a preventiva.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3398619.pdf
+- Ementa oficial:
+  > EXECUÇÃO PENAL. AGRAVO EM RECURSO ESPECIAL. PROGRESSÃO AO REGIME ABERTO. PRISÃO PREVENTIVA DO APENADO EM OUTRA AÇÃO PENAL. IMPUTAÇÃO DE DELITO ANTERIOR AO INÍCIO DO CUMPRIMENTO DA PENA. REVOGAÇÃO EM PRIMEIRO GRAU. RETORNO AO SEMIABERTO E ALTERAÇÃO DA DATA-BASE. ACÓRDÃO QUE RESTABELECEU O BENEFÍCIO COM SUSPENSÃO DO GOZO. REVALORAÇÃO DE PREMISSAS FÁTICAS INCONTROVERSAS. ALEGADA VIOLAÇÃO DOS ARTS. 66, III, "A" E "B", E 112 DA LEP. REGRESSÃO SEM AMPARO NAS HIPÓTESES DO ART. 118 DA LEP. CONDUTA PRETÉRITA QUE NÃO CONFIGURA FALTA GRAVE. SEGREGAÇÃO CAUTELAR ESTRANHA AOS REQUISITOS DO ART. 112 DA LEP. PARALISAÇÃO DA EXECUÇÃO E NOVO MARCO TEMPORAL SEM PREVISÃO LEGAL. INCOMPATIBILIDADE PRÁTICA COM A CUSTÓDIA JÁ EQUACIONADA NA ORIGEM. DESPROVIMENTO.
+  > I. Caso em exame
+  > 1. Agravo em recurso especial interposto pelo Ministério Público estadual contra decisão que inadmitiu o recurso especial com fundamento na Súmula n. 7/STJ. O recurso especial impugna acórdão que, em agravo em execução da defesa, restabeleceu a progressão do apenado ao regime aberto, com a suspensão do gozo do benefício enquanto perdurar a prisão preventiva decretada em outra ação penal, pela suposta prática de homicídio qualificado em 20/2/2022, antes do início da execução. O juízo da execução havia revogado a progressão e determinado o retorno ao regime semiaberto, a expedição de mandado de prisão, a alteração da data-base para 1º/8/2023 e a suspensão da execução.
+  > II. Questão em discussão
+  > 2. A questão em discussão consiste em saber (i) se a pretensão recursal esbarra na Súmula n. 7/STJ; e (ii) se a prisão preventiva decretada em outra ação penal, por fato anterior ao início da execução, autoriza a revogação da progressão já deferida, a regressão ao regime semiaberto, a alteração da data-base e a suspensão da execução, à luz dos arts. 66, III, "a" e "b", e 112 da Lei de Execução Penal.
+  > III. Razões de decidir
+  > 3. O agravo demonstrou que os fatos foram fixados pelas instâncias ordinárias e que a controvérsia se limita à sua consequência jurídica. São incontroversos o deferimento da progressão, o preenchimento dos requisitos do art. 112 da LEP, a prisão preventiva por fato anterior e a inexistência de falta grave. A revaloração jurídica dessas premissas afasta a Súmula n. 7/STJ.
+  > 4. A progressão depende dos requisitos objetivo e subjetivo do art. 112 da LEP, reconhecidos na origem e não questionados pelo recorrente. A custódia cautelar decretada em outro processo não integra esses requisitos.
+  > 5. A regressão de regime está sujeita às hipóteses do art. 118 da LEP. O próprio juízo da execução afastou a falta grave, por se tratar de fato anterior ao início do cumprimento da pena, e a prisão preventiva não é condenação apta à soma de penas. A competência do juízo da execução prevista no art. 66, III, "a" e "b", da LEP exerce-se nos limites da lei e não cria hipótese de regressão nela não prevista.
+  > 6. A alteração da data-base e a suspensão da execução não têm previsão legal. Se nem a condenação por crime anterior altera a data-base, nos termos do Tema n. 1.006/STJ, a simples prisão preventiva por fato pretérito tampouco o faz. A suspensão da execução, a seu turno, prejudica o apenado, por impedir que o tempo de custódia seja computado no cumprimento da pena.
+  > 7. A incompatibilidade prática entre o regime aberto e a custódia cautelar foi resolvida pelo acórdão recorrido com a suspensão do gozo do benefício, que mantém o apenado custodiado enquanto subsistir a prisão preventiva.
+  > IV. Dispositivo
+  > 8. Agravo conhecido para negar provimento ao recurso especial.
+  > (AREsp n. 3.398.619/AP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
+
+## 247. AREsp nº 3025322 / PE (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
+- Crime / Tema: Corrupção passiva · Corrupção ativa · Prescrição · Extinção da punibilidade
+- Resumo: Com trânsito em julgado para a acusação antes de 12/11/2020, a prescrição executória corre desse marco (art. 112, I, do CP; modulação do Tema 788/STF), sem o acréscimo da continuidade (Súmula 497/STF); HC de ofício declara extinta a punibilidade.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3025322.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVOS EM RECURSO ESPECIAL. CORRUPÇÃO PASSIVA E ATIVA MAJORADAS. POLICIAIS RODOVIÁRIOS FEDERAIS QUE RECEBIAM VANTAGENS INDEVIDAS PARA DISPENSAR A FISCALIZAÇÃO DE VEÍCULOS. ÓBICE DA SÚMULA N. 7/STJ ATACADO DE FORMA GENÉRICA. RAZÕES APOIADAS EM MOLDURA FÁTICA DIVERSA DAQUELA FIXADA NA ORIGEM. DEFICIÊNCIA DE FUNDAMENTAÇÃO DO RECURSO ESPECIAL NÃO INFIRMADA. FUNDAMENTO DA DECISÃO DE INADMISSÃO NÃO IMPUGNADO. INCIDÊNCIA DA SÚMULA N. 182/STJ. PRESCRIÇÃO DA PRETENSÃO EXECUTÓRIA. TRÂNSITO EM JULGADO PARA A ACUSAÇÃO EM 2014. TERMO INICIAL FIXADO PELA MODULAÇÃO DO TEMA N. 788/STF. ACRÉSCIMO DA CONTINUIDADE DELITIVA DESCONSIDERADO NOS TERMOS DA SÚMULA N. 497/STF. PRAZO DE 8 ANOS SUPERADO. NÃO CONHECIMENTO. ORDEM CONCEDIDA DE OFÍCIO. EXTINÇÃO DA PUNIBILIDADE.
+  > I. Caso em exame
+  > 1. Agravos em recurso especial interpostos por GERALDO, LEONILDO e ADELMO contra decisão que inadmitiu os recursos especiais pela incidência da Súmula n. 284/STF, quanto a GERALDO, e da Súmula n. 7/STJ, quanto a LEONILDO e ADELMO.
+  > 2. GERALDO e ADELMO, policiais rodoviários federais, foram condenados por corrupção passiva majorada, e LEONILDO, por corrupção ativa majorada. As penas definitivas ficaram em 4 (quatro) anos e 8 (oito) meses de reclusão para GERALDO e em 2 (dois) anos e 8 (oito) meses de reclusão para ADELMO e LEONILDO. O Ministério Público Federal não recorreu da sentença, proferida em 25/8/2014.
+  > II. Questão em discussão
+  > 3. A questão em discussão consiste em saber se os agravos impugnaram especificamente os fundamentos da decisão de inadmissão e se está prescrita a pretensão executória.
+  > III. Razões de decidir
+  > 4. Não se conhece do agravo que deixa de impugnar, de forma específica, todos os fundamentos da decisão de inadmissão (art. 932, III, do CPC; art. 253, parágrafo único, I, do RISTJ; Súmula n. 182/STJ).
+  > 5. LEONILDO e ADELMO atacaram a Súmula n. 7/STJ de forma genérica e partiram de moldura fática diversa daquela fixada na origem, sem indicar premissas incontroversas do acórdão que, revaloradas, conduzissem à absolvição ou à desclassificação. GERALDO não infirmou a deficiência de fundamentação reconhecida com base na Súmula n. 284/STF nem a ausência de demonstração do dissídio jurisprudencial.
+  > 6. A prescrição é matéria de ordem pública e deve ser declarada de ofício (art. 61 do CPP). Ocorrido o trânsito em julgado para a acusação em setembro de 2014, antes de 12/11/2020, essa é a data de início da prescrição da pretensão executória (art. 112, I, do CP), nos termos da modulação dos efeitos do Tema n. 788/STF.
+  > 7. Desconsiderado o acréscimo da continuidade delitiva (Súmula n. 497/STF), as penas prescrevem em 8 (oito) anos (art. 109, IV, do CP). Os acórdãos posteriores ao trânsito em julgado para a acusação não interrompem a pretensão executória (art. 117, IV, do CP), e não há notícia de início do cumprimento das penas. O prazo consumou-se em setembro de 2022.
+  > IV. Dispositivo
+  > 8. Agravos em recurso especial não conhecidos. Ordem concedida de ofício para declarar extinta a punibilidade dos agravantes pela prescrição da pretensão executória.
+  > (AREsp n. 3.025.322/PE, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
+
+## 248. AREsp nº 3361030 / PI (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 09/12/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Prescrição
+- Resumo: Pequena quantidade de droga e petrechos comuns não demonstram dedicação a atividades criminosas de ré primária; mantido o tráfico privilegiado em 2/3; REsp do MP desprovido e prescrição declarada de ofício.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3361030.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. TRÁFICO DE DROGAS. APREENSÃO DE 5,4G DE COCAÍNA E 25,2G DE CRACK EM RESIDÊNCIA. SACOS PLÁSTICOS E INSTRUMENTOS CORTANTES. PRETENSÃO MINISTERIAL DE AFASTAR O REDUTOR DO ART. 33, § 4º, DA LEI N. 11.343/2006. REVALORAÇÃO DE PREMISSAS INCONTROVERSAS. RÉ PRIMÁRIA SEM ELEMENTOS CONCRETOS DE DEDICAÇÃO A ATIVIDADES CRIMINOSAS. PEQUENA QUANTIDADE E PETRECHOS COMUNS À MERCANCIA. PENA DE 1 (UM) ANO E 8 (OITO) MESES DE RECLUSÃO MANTIDA. PRESCRIÇÃO RETROATIVA. MAIS DE 4 ANOS ENTRE O RECEBIMENTO DA DENÚNCIA E A SENTENÇA. DESPROVIMENTO. EXTINÇÃO DA PUNIBILIDADE.
+  > I. Caso em exame
+  > 1. Agravo em recurso especial interposto pelo Ministério Público estadual contra decisão que inadmitiu o recurso especial fundado no art. 105, III, “a”, da Constituição Federal. O acórdão recorrido deu parcial provimento à apelação da defesa para afastar a valoração negativa da natureza e da quantidade da droga e aplicar a minorante do art. 33, § 4º, da Lei n. 11.343/2006 na fração de 2/3, com redução da pena de 6 (seis) anos e 6 (seis) meses de reclusão e 750 (setecentos e cinquenta) dias-multa para 1 (um) ano e 8 (oito) meses de reclusão e 167 (cento e sessenta e sete) dias-multa.
+  > 2. Na residência da ré foram apreendidos 5,4g de cocaína em 17 invólucros e 25,2g de crack em 1 invólucro, além de sacos plásticos, tesouras, faca e estilete. A denúncia foi recebida em 27/6/2017, e a sentença condenatória foi proferida em 23/1/2025.
+  > II. Questão em discussão
+  > 3. A questão em discussão consiste em saber (i) se a pequena quantidade de droga e a apreensão de sacos plásticos e de instrumentos cortantes demonstram dedicação da ré a atividades criminosas, apta a afastar a minorante do tráfico privilegiado; e (ii) se, mantida a pena fixada no acórdão, ocorreu a prescrição da pretensão punitiva na modalidade retroativa.
+  > III. Razões de decidir
+  > 4. O agravo impugnou o único fundamento da decisão de inadmissão. A controvérsia admite exame na via especial, porque se limita à revaloração jurídica dos fatos fixados no acórdão recorrido, e as razões do recurso especial indicam o dispositivo tido por violado e demonstram a alegada contrariedade, o que afasta a Súmula n. 7/STJ e a Súmula n. 284/STF.
+  > 5. A apreensão de petrechos para a traficância pode afastar a minorante, a depender das circunstâncias do caso concreto. No caso, a ré é primária e de bons antecedentes, a quantidade de droga é pequena e os objetos apreendidos são de uso comum, sem balança de precisão, anotações da traficância ou quantia expressiva em dinheiro. Esses elementos não demonstram dedicação a atividades criminosas.
+  > 6. A acusação não recorreu da sentença e teve o recurso especial desprovido, de modo que a prescrição se regula pela pena aplicada (art. 110, § 1º, do CP). A pena de 1 (um) ano e 8 (oito) meses de reclusão prescreve em 4 anos (art. 109, V, do CP), prazo superado entre o recebimento da denúncia e a sentença condenatória, sem marco interruptivo intermediário.
+  > IV. Dispositivo
+  > 7. Agravo conhecido para negar provimento ao recurso especial. Punibilidade extinta, de ofício, pela prescrição da pretensão punitiva, na modalidade retroativa.
+  > (AREsp n. 3.361.030/PI, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 1/12/2026, DJEN de 9/12/2026.)
+
+## 249. AgRg no HC nº 1143655 / SC (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 04/12/2026.
+- Crime / Tema: Organização criminosa · Lavagem de dinheiro · Prisão e medidas cautelares
+- Resumo: Em crime econômico com bens já bloqueados, a preventiva exige apontar concretamente o risco patrimonial que subsiste e por que cautelares não bastam (arts. 282, § 6º, e 312 do CPP); prisão substituída por cautelares.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1143655.pdf
+
+## 250. HC nº 1149627 / PR (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 04/12/2026.
+- Crime / Tema: Homicídio qualificado · Corrupção de menores · Tribunal do Júri · Dosimetria
+- Resumo: No Júri, agravante não alegada nos debates não entra na pena, ainda que objetiva, como a da vítima maior de 60 anos (art. 492, I, "b", do CPP); agravante afastada e pena reduzida para 16 anos e 6 meses.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1149627.pdf

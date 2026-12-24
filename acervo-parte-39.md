@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 39 de 128 (decisões 381 a 390)
+# Acervo de Jurisprudência — Cury Advogados — parte 39 de 132 (decisões 381 a 390)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1163 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1198 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,62 +8,83 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 381. AREsp nº 3427391 / TO (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Estupro de vulnerável · Dosimetria · Violência psicológica contra a mulher
-- Resumo: Culpabilidade lastreada no ambiente doméstico duplica a agravante do art. 61, II, "f", do CP, e consequências genéricas não elevam a pena-base (art. 59); HC de ofício reduziu a pena de 30 anos, 6 meses e 20 dias para 27 anos, 8 meses e 20 dias (AREsp não conhecido; condenação e regime fechado mantidos).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3427391.pdf
+## 381. REsp nº 2268392 / AM (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Crimes de falso
+- Resumo: Por maioria, é materialmente atípico usar certificado de ensino médio falso para curso de vigilante, pois a lei exige só a 4ª série do ensino fundamental e o documento não tem potencialidade lesiva à fé pública (arts. 304 e 297 do CP); recurso do MP desprovido e absolvição sumária mantida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2268392.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. RECURSO ESPECIAL. USO DE DOCUMENTO FALSO. ART. 304, C/C O ART. 297 DO CP. APRESENTAÇÃO DE CERTIFICADO DE CONCLUSÃO DO ENSINO MÉDIO FALSO PARA MATRÍCULA EM CURSO DE FORMAÇÃO DE VIGILANTE. EXIGÊNCIA LEGAL DE ESCOLARIDADE LIMITADA AO ENSINO FUNDAMENTAL. LEI N. 7.102/1983. AUSÊNCIA DE POTENCIALIDADE LESIVA DO DOCUMENTO. INEXISTÊNCIA DE OFENSA AO BEM JURÍDICO TUTELADO. ATIPICIDADE MATERIAL DA CONDUTA. ABSOLVIÇÃO SUMÁRIA MANTIDA. ART. 397, III, DO CPP. ACÓRDÃO RECORRIDO EM CONSONÂNCIA COM A JURISPRUDÊNCIA DO SUPERIOR TRIBUNAL DE JUSTIÇA.
+  > 1. A configuração do crime de uso de documento falso exige, além da adequação típica formal, a demonstração de efetiva lesão ou potencialidade lesiva ao bem jurídico tutelado, consistente na fé pública.
+  > 2. A apresentação de documento ideologicamente inócuo, incapaz de influenciar a atuação da Administração Pública ou de produzir efeitos juridicamente relevantes, afasta a tipicidade material da conduta.
+  > 3. Hipótese em que o recorrido apresentou certificado de conclusão do Ensino Médio falso perante a Polícia Federal para fins de homologação de curso de formação de vigilante.
+  > 4. Nos termos do art. 16, III, da Lei n. 7.102/1983, o exercício da atividade de vigilante exige apenas a conclusão da 4ª série do Ensino Fundamental, sendo juridicamente irrelevante a comprovação de escolaridade em Nível Médio.
+  > 5. Inexistente aptidão concreta do documento para induzir em erro o órgão fiscalizador ou comprometer a fé pública, revela-se correta a absolvição sumária fundada no art. 397, III, do Código de Processo Penal.
+  > 6. Recurso especial improvido.
+  > (REsp n. 2.268.392/AM, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 19/11/2026, DJEN de 24/11/2026.)
 
-## 382. HC nº 1144299 / SP (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Furto · Princípio da insignificância · Cabimento do HC
-- Resumo: Em caráter excepcional, o furto de duas peças de alambrado, de valor não significativo e restituídas à vítima, é materialmente atípico (insignificância), ainda que a regra seja não aplicá-la com reiteração ou valor acima de 10% do salário mínimo; HC não conhecido, ordem concedida de ofício e paciente absolvido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144299.pdf
+## 382. AREsp nº 3298908 / RJ (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Roubo · Reconhecimento de pessoa · Revisão criminal
+- Resumo: Reconhecimentos fotográficos feitos sem observar o art. 226 do CPP não sustentam condenação sem prova independente de autoria (art. 155 do CPP; Tema 1.258/STJ); agravo não conhecido, mas HC concedido de ofício para anular o julgamento da revisão criminal e determinar novo julgamento.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3298908.pdf
 
-## 383. AgRg no HC nº 1095772 / SE (STJ)
+## 383. AgRg no REsp nº 2295135 / PA (STJ)
 - Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Quebra de sigilo
-- Resumo: A quebra de sigilos bancário e fiscal exige fundamentação concreta sobre a pertinência e a necessidade em relação a cada pessoa atingida, e não pode ser suprida retrospectivamente por dado conhecido só na execução (função de tesoureira); nulidade só quanto à paciente, sem prejuízo de novo pedido fundamentado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1095772.pdf
+- Crime / Tema: Roubo · Reconhecimento de pessoa
+- Resumo: Reconhecimento pessoal feito sem as formalidades do art. 226 do CPP e apenas ratificado em juízo, sem prova independente de autoria, não sustenta condenação por roubo majorado; reconsiderada a decisão agravada e absolvido o réu (art. 386, VII, do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2295135.pdf
 
-## 384. HC nº 1144826 / PB (STJ)
-- Decisão monocrática. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Tráfico de drogas · Dosimetria
-- Resumo: Natureza da droga (cocaína) sem quantidade expressiva (25,10 g de maconha e 7,10 g de cocaína) não justifica negativar a culpabilidade nem elevar a pena-base (art. 42 da Lei 11.343/2006); pena reduzida de ofício para 8 anos e 9 meses, mantido o regime fechado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144826.pdf
-
-## 385. HC nº 1146154 / MG (STJ)
-- Decisão monocrática. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Estelionato · Dosimetria
-- Resumo: Afastados vetores negativos da pena-base em recurso exclusivo da defesa, a pena-base deve ser reduzida proporcionalmente (Tema 1.214/STJ), mesmo em habeas corpus após o trânsito em julgado; pena reduzida de ofício para 8 anos, 1 mês e 6 dias, mantido o regime fechado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1146154.pdf
-
-## 386. HC nº 1145060 / PI (STJ)
+## 384. AREsp nº 3221014 / BA (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Homicídio qualificado · Prisão e medidas cautelares
-- Resumo: Pronúncia e “efetividade do controle estatal” não bastam, sem fatos novos, para acrescentar monitoração eletrônica a cautelares cumpridas por anos (arts. 282, § 5º, e 319, IX, do CPP).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145060.pdf
+- Crime / Tema: Homicídio qualificado · Dosimetria
+- Resumo: A aplicação da causa de diminuição da tentativa (art. 14, II, do CP) exige fundamentação concreta da fração; anulada parcialmente a dosimetria e determinado novo cálculo pelo Tribunal de origem.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3221014.pdf
 
-## 387. HC nº 1127760 / SP (STJ)
-- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Homicídio qualificado · Dosimetria · Confissão espontânea
-- Resumo: Confissão parcial, acompanhada de versão defensiva, não afasta a atenuante do art. 65, III, "d", do CP (Tema 1.194/STJ), aplicada na fração de 1/12; ordem parcialmente concedida, mantidas a pena-base e as qualificadoras.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1127760.pdf
-
-## 388. HC nº 1140244 / RJ (STJ)
-- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Associação para o tráfico · Tráfico de drogas · Prova digital
-- Resumo: O acesso policial aos dados do celular apreendido em flagrante, sem autorização judicial, torna ilícita a prova e os atos dela decorrentes; a ilicitude, porém, não trancou o processo nem afastou a preventiva, mantida por elementos independentes.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1140244.pdf
-
-## 389. HC nº 1123875 / SP (STJ)
-- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Tráfico de drogas · Confissão espontânea · Dosimetria · Colaboração premiada
-- Resumo: Colaboração do réu essencial para localizar as drogas ocultas enseja a causa de diminuição do art. 41 da Lei 11.343/2006, cumulável com a atenuante da confissão (compensada proporcionalmente com a multirreincidência); pena reduzida para 5 anos, 5 meses e 10 dias.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1123875.pdf
-
-## 390. HC nº 1125545 / SP (STJ)
+## 385. AREsp nº 3401804 / SP (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Crimes contra a dignidade sexual · Dosimetria · Confissão espontânea
-- Resumo: Menoridade relativa (a ressalva da Lei 15.160/2025 não retroage) e confissão usada na condenação são atenuantes obrigatórias, limitadas ao mínimo legal (Súmula 231/STJ); pena reduzida de ofício para 1 ano e 2 meses, mantida a condenação por importunação sexual.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1125545.pdf
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Dosimetria
+- Resumo: Pena-base não pode ser elevada pela natureza da droga quando a quantidade é ínfima (6,21 g de cocaína; art. 42 da Lei 11.343/2006; Tema 1.262/STJ); ordem de ofício afasta a vetorial, corrige a multa e fixa o regime semiaberto, mantida a condenação por associação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3401804.pdf
+
+## 386. AREsp nº 3369383 / RS (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
+- Resumo: Quantidade e variedade de droga, já valoradas na pena-base, e o concurso de agentes com adolescente, sem dado de habitualidade ou organização, não afastam o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006); agravo não conhecido, com ordem de ofício e redutor de 2/3.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3369383.pdf
+
+## 387. AREsp nº 3219429 / SC (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Corrupção ativa
+- Resumo: Na corrupção ativa, o "ato de ofício" é elementar expressa do art. 333 do CP e deve estar na competência funcional do servidor visado; réu absolvido por atipicidade (decisão monocrática, com precedente da Sexta Turma em sentido contrário).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3219429.pdf
+
+## 388. AREsp nº 3054753 / AL (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tribunal do Júri · Pronúncia
+- Resumo: O Tribunal deve enfrentar a alegação defensiva de que a pronúncia se baseou em suposições e testemunho indireto (art. 619 do CPP); anulado o acórdão dos embargos para novo julgamento.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3054753.pdf
+
+## 389. REsp nº 2292951 / TO (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Dano
+- Resumo: No dano simples a ação é privada (art. 167 do CP): o comparecimento da vítima à polícia não substitui a queixa nem legitima a denúncia do MP, e a falta de queixa em seis meses extingue a punibilidade (arts. 103 do CP e 38 do CPP); sentença anulada e decadência reconhecida de ofício.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2292951.pdf
+
+## 390. EDcl nos RHC nº 202138 / MS (STJ)
+- Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Quebra de sigilo · Acesso da defesa às provas
+- Resumo: Se a validade da prova depende de decisão judicial anterior cujo teor não foi franqueado à defesa, esta tem direito de acessá-la (SV 14); embargos acolhidos com efeitos infringentes para dar parcial provimento ao RHC e determinar a juntada, sem declarar a ilicitude da prova.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-202138.pdf
+- Ementa oficial:
+  > EMBARGOS DE DECLARAÇÃO NO RECURSO ORDINÁRIO EM HABEAS CORPUS. OPERAÇÃO LAMA ASFÁLTICA. ACESSO A DADOS FISCAIS E BANCÁRIOS. REDISCUSSÃO DO JULGADO QUANTO À ILICITUDE DA PROVA. INVIABILIDADE. DILIGÊNCIAS DA DEFESA PARA OBTER A DECISÃO JUDICIAL AUTORIZADORA. DIREITO DE ACESSO AOS ELEMENTOS DOCUMENTADOS. OMISSÃO RECONHECIDA. EMBARGOS PARCIALMENTE ACOLHIDOS, COM EFEITOS INFRINGENTES, PARA DAR PARCIAL PROVIMENTO AO RECURSO E CONCEDER PARCIALMENTE A ORDEM.
+  > 1. Os embargos de declaração destinam-se a sanar ambiguidade, obscuridade, contradição, omissão ou erro material, não constituindo meio adequado para rediscutir a causa.
+  > 2. Não há contradição ou omissão no acórdão que reconhece a ausência de decisão autorizadora em um dos processos examinados, mas afasta a conclusão de inexistência de ordem judicial em outros autos, diante da complexidade da cadeia processual e da ausência de prova pré-constituída suficiente.
+  > 3. A cronologia documental e os procedimentos relacionados foram considerados, não sendo possível o exame exauriente da controvérsia diante da existência de processos conexos, derivados, desmembrados, apensos, sigilosos e dotados de remissões cruzadas, o que demandaria dilação probatória, inviável na via estreita do habeas corpus.
+  > 4. As alegações relativas a erro de premissa fática, ao conteúdo da informação fiscal, às informações prestadas pela Receita Federal e à suposta inversão do ônus da prova não alteram a conclusão adotada, fundada na insuficiência do acervo documental para demonstrar, de plano, a ilicitude da prova.
+  > 5. A discussão das normas invocadas foi realizada de modo suficiente nas instâncias ordinárias e consideradas no julgamento do recurso ordinário, não cabendo ao órgão julgador examinar aspectos desnecessários para a conclusão final.
+  > 6. O pedido subsidiário formulado pela defesa não visa à produção de prova nova, mas à exibição de decisão judicial cuja existência é afirmada pelos próprios órgãos estatais e cujo teor não foi franqueado à defesa. Essa circunstância, relevante para a solução da controvérsia, não foi enfrentada de modo suficiente no acórdão embargado, devendo-se reconhecer a existência de omissão.
+  > 7. Se a validade do elemento informativo é sustentada pela existência de decisão judicial anterior, cujo teor não foi disponibilizado à defesa, o devido processo legal, o contraditório e o direito de acesso aos elementos já documentados (Súmula Vinculante n. 14) é cabível a exibição deste ato, providência que não implica pronunciamento, nesta via, sobre a ilicitude da prova, a ser reapreciada pelo Juízo de origem.
+  > 8. Ausentes os vícios do art. 619 do CPP quanto às demais alegações, são incabíveis os efeitos infringentes para o reconhecimento da ilicitude da prova, não se justificando o acolhimento dos embargos apenas para fins de prequestionamento.
+  > 9. Embargos de declaração parcialmente acolhidos, com efeitos infringentes, para dar parcial provimento ao recurso em habeas corpus e conceder a ordem em menor extensão, a fim de determinar a adoção, pelas instâncias de origem, das providências necessárias para promover para fazer juntar aos autos da ação penal originária a decisão que teria autorizado o acesso aos dados fiscais e bancários de Rodolfo Pinheiro Holsback e Jodascil da Silva Lopes.
+  > (EDcl nos RHC n. 202.138/MS, relator Ministro Og Fernandes, Sexta Turma, julgado em 10/11/2026, DJEN de 24/11/2026.)

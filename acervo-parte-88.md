@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 88 de 128 (decisões 871 a 880)
+# Acervo de Jurisprudência — Cury Advogados — parte 88 de 132 (decisões 871 a 880)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1163 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1198 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,98 +8,96 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 871. AREsp nº 3274597 / TO (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 19/10/2026.
-- Crime / Tema: Ameaça · Violência doméstica · Testemunho indireto
-- Resumo: A declaração da vítima só na delegacia e o testemunho de quem apenas a repete em juízo vêm da mesma fonte e não se corroboram (art. 155 do CPP). Sem prova judicial autônoma, réu absolvido da ameaça (art. 386, VII).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3274597.pdf
-
-## 872. HC nº 1137700 / SP (STJ)
-- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 19/10/2026.
-- Crime / Tema: Tráfico de drogas · Busca e apreensão
-- Resumo: Mandado de busca deferido apenas 'considerando os documentos' e o parecer do MP, sem fundamentação própria, é nulo; não se trata nem de fundamentação per relationem. A droga achada depois não convalida a busca. Provas ilícitas, preventiva revogada e justa causa a reexaminar na origem.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1137700.pdf
-
-## 873. HC nº 1115285 / SP (STJ)
-- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 19/10/2026.
-- Crime / Tema: Prova digital · Busca e apreensão
-- Resumo: Celulares apreendidos durante o cumprimento de mandado de prisão contra outra pessoa, sem mandado de busca, flagrante ou consentimento, são prova ilícita; a autorização posterior para extrair os dados não corrige a apreensão. O juízo delimita as provas derivadas e reavalia a preventiva.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1115285.pdf
-
-## 874. HC nº 1111126 / RS (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 19/10/2026.
-- Crime / Tema: Homicídio qualificado · Excesso de prazo · Prisão e medidas cautelares
-- Resumo: Preso preventivamente desde 2021 e pronunciado em 2023, sem previsão de Júri: o excesso de prazo na formação da culpa torna a prisão ilegal. Preventiva relaxada, com cautelares do art. 319 do CPP.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1111126.pdf
-
-## 875. AgRg no RHC nº 210983 / DF (STJ)
-- Decisão colegiada. Relator: Min. Og Fernandes; redator do acórdão: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 16/10/2026.
-- Crime / Tema: Organização criminosa · Acesso da defesa às provas
-- Resumo: A defesa tem direito de acessar todo o procedimento investigatório do MP já documentado, mesmo antes de a investigação terminar (Súmula Vinculante 14). Só as diligências em curso podem ser restringidas, e o risco de 'frustrar o trabalho' não justifica negar o acesso.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-210983.pdf
+## 871. Ext nº 1.995 / DF (STF)
+- Decisão colegiada. Relator: Min. Flávio Dino. Primeira Turma. Publicado em 23/10/2026.
+- Resumo: A extradição exige que o pedido descreva, para cada crime, a conduta do extraditando; imputação genérica não atende o art. 82, II, da Lei 13.445/2017. Extradição indeferida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-ext-1995.pdf
 - Ementa oficial:
-  > AGRAVO REGIMENTAL. RECURSO EM HABEAS CORPUS. INVESTIGAÇÃO REALIZADA PELO MINISTÉRIO PÚBLICO (GAECO/ MPDFT). OPERAÇÃO "MARÉ ALTA". APURAÇÃO DE CRIMES DE PARTICIPAÇÃO EM ORGANIZAÇÃO CRIMINOSA, FRAUDE EM LICITAÇÃO, CORRUPÇÃO ATIVA E PASSIVA E LAVAGEM DE DINHEIRO. NEGATIVA DE ACESSO A TODO O PROCEDIMENTO INVESTIGATÓRIO, E NÃO APENAS ÀS DILIGÊNCIAS EM CURSO. OFENSA À SÚMULA VINCULANTE N. 14/STF. CONSTRANGIMENTO ILEGAL EVIDENCIADO.
-  > 1. Agravo regimental interposto contra a decisão monocrática por meio da qual se negou provimento ao recurso ordinário, interposto contra a decisão do Juízo de primeiro grau que negou o acesso da defesa aos autos de procedimento investigatório criminal.
-  > 2. Hipótese em que foi indeferido o acesso a todo o procedimento investigatório, e não apenas às diligências em curso, o que constitui clara ofensa ao verbete da Súmula Vinculante 14, que não deixa dúvidas de que o acesso à defesa só pode ser restringido em relação às diligências em curso, vale dizer, não documentadas, não havendo que se falar na possibilidade de obstar o acesso enquanto o procedimento investigatório não for totalmente concluído.
-  > 3. A justificativa apresentada, consistente na possibilidade de se "frustrar o trabalho realizado" não se mostra idônea a ponto de relativizar a garantia constitucional da ampla defesa. Precedente.
-  > 4. Agravo regimental provido para dar provimento ao recurso em habeas corpus, a fim de determinar que o Juízo de Direito da 1ª Vara Criminal de Brasília/DF permita o acesso da defesa do recorrente às diligências já documentadas no Procedimento n. 0721056-73.2023.8.07.0001.
-  > (AgRg no RHC n. 210.983/DF, relator Ministro Og Fernandes, relator para acórdão Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 1/10/2026, DJEN de 16/10/2026.)
+  > EXTRADIÇÃO INSTRUTÓRIA. DESCRIÇÃO ESPECÍFICA DA EXTRADIÇÃO INDEFERIDA. AUSÊNCIA DE IMPUTAÇÃO.
+  > 1. Pedido de extradição formulado pelo Governo da Rússia, com base no Tratado de Extradição entre a República Federativa do Brasil e a Federação da Rússia, promulgado pelo Decreto nº 6.056/2007.
+  > 2. A Procuradoria-Geral da República manifestou-se pelo indeferimento do pedido de extradição formulado pelo Governo da Rússia em desfavor do nacional russo Mikhail Verbitsky, dado o não preenchimento do requisito disposto no art. 82, II, da Lei 13.445/2017.
+  > 3. Os fatos imputados ao extraditando são marcados por abstração e generalidade, sem especificar a forma de participação ou colaboração na empreitada criminosa.
+  > 4. A jurisprudência do Supremo Tribunal Federal exige que a documentação instrutória do pedido precise, em relação a cada um dos crimes, a conduta do extraditando, sendo que a descrição precária ou insuficiente inviabiliza o acolhimento do pedido.
+  > 5. Extradição indeferida. Pedido de prisão preventiva julgado prejudicado.
+  > (STF, Ext n. 1.995/DF, relator Ministro Flávio Dino, Primeira Turma, julgado em 19/10/2026, DJe de 23/10/2026.)
 
-## 876. AgRg no RHC nº 238817 / MG (STJ)
-- Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 16/10/2026.
-- Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Inviolabilidade de domicílio · Prisão e medidas cautelares
-- Resumo: Notícia de disparos, fama de envolvimento em brigas, nervosismo e fuga na área externa não são fundadas razões para entrar na casa (Tema 280/STF). Consentimento e confissão informal apoiados só no relato policial não provam a legalidade da entrada: o ônus é do Estado. Provas ilícitas e preventiva revogada; agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-238817.pdf
+## 872. Rcl nº 59.431 / DF (STF)
+- Decisão monocrática. Relator: Min. André Mendonça. Segunda Turma. Publicado em 23/10/2026.
+- Crime / Tema: Crimes contra a honra · Competência
+- Resumo: Cabe ao STF decidir se a manifestação do parlamentar tem relação com o mandato, para definir o foro. Reclamação procedente: competência do STF para a queixa-crime contra senador.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-59431.pdf
+
+## 873. REsp nº 2286601 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 22/10/2026.
+- Crime / Tema: Dano · Execução penal
+- Resumo: Romper a tornozeleira para fugir não configura dano qualificado (art. 163, par. único, III, do CP) sem a intenção de causar prejuízo ao patrimônio (animus nocendi). REsp provido; réu absolvido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2286601.pdf
+
+## 874. RHC nº 250052 / GO (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 21/10/2026.
+- Crime / Tema: Crimes de falso · Justa causa · Revisão criminal
+- Resumo: Retratação da vítima por escritura pública, sem eficácia probatória própria, não tem potencial lesivo para configurar falsidade ideológica (art. 299 do CP). RHC parcialmente provido: investigação trancada.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-250052.pdf
+
+## 875. AgRg no AREsp nº 3298877 / PI (STJ)
+- Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 21/10/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri
+- Resumo: A absolvição pelo quesito genérico pode acolher a clemência sustentada em plenário e registrada em ata, com apoio nas circunstâncias do caso. Veredito mantido; agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3298877.pdf
 - Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL NO RECURSO ORDINÁRIO EM HABEAS CORPUS. POSSE IRREGULAR DE ARMA DE FOGO. INGRESSO DOMICILIAR SEM MANDADO. TEMA 280 DA REPERCUSSÃO GERAL. INFORMAÇÃO SOBRE DISPAROS EM PROPRIEDADE RURAL. REFERÊNCIA GENÉRICA A ENVOLVIMENTO EM BRIGAS E PORTE DE ARMAS. NERVOSISMO E TENTATIVA DE FUGA EM ÁREA EXTERNA. AUSÊNCIA DE ELEMENTOS OBJETIVOS INDICATIVOS DE FLAGRANTE NO INTERIOR DO IMÓVEL. CONFISSÃO INFORMAL E CONSENTIMENTO SUSTENTADOS EXCLUSIVAMENTE NO RELATO POLICIAL. AUSÊNCIA DE COMPROVAÇÃO INDEPENDENTE. ÔNUS PROBATÓRIO DO ESTADO. PRISÃO PREVENTIVA. FUNDAMENTO AUTÔNOMO RELATIVO AO ART. 313 DO CPP. AGRAVO REGIMENTAL DESPROVIDO.
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NO RECURSO ESPECIAL. HOMICÍDIO SIMPLES. TRIBUNAL DO JÚRI. ABSOLVIÇÃO POR QUESITO GENÉRICO. TESE DE CLEMÊNCIA. DECISÃO MANIFESTAMENTE CONTRÁRIA À PROVA DOS AUTOS. REEXAME DE PROVAS. INCIDÊNCIA DA SÚMULA N. 7/STJ. AGRAVO REGIMENTAL DESPROVIDO.
   > I. CASO EM EXAME
-  > 1. Agravo regimental interposto pelo Ministério Público do Estado de Minas Gerais contra decisão monocrática que deu provimento ao recurso ordinário em habeas corpus para reconhecer a ilicitude do ingresso policial no domicílio do agravado e das provas obtidas a partir da diligência, ressalvada a demonstração de fonte independente, e para revogar a prisão preventiva.
-  > 2. O agravante sustenta que a informação recebida acerca de disparos de arma de fogo, associada à referência de que os envolvidos seriam conhecidos por envolvimento em brigas e por portar armas de fogo, ao nervosismo e à tentativa de fuga do agravado, à alegada confissão informal e à natureza permanente do delito, configuraria fundadas razões para o ingresso no imóvel. Afirma, ainda, ser desnecessária forma específica para a comprovação do consentimento e invoca o RE n. 1.447.045 AgR. Requer o restabelecimento da prisão preventiva.
+  > 1. Agravo regimental interposto pelo Ministério Público Federal contra decisão monocrática que não conheceu do recurso especial, em razão do óbice da Súmula n. 7/STJ.
   > II. QUESTÃO EM DISCUSSÃO
-  > 3. A controvérsia consiste em definir se as circunstâncias anteriores ao ingresso policial configuravam fundadas razões, nos termos do Tema 280 da repercussão geral, para indicar situação de flagrante delito no interior da residência e, inexistindo tais razões autônomas, se o consentimento e a alegada confissão informal foram comprovados de modo idôneo. Discute-se, ainda, a possibilidade de restabelecimento da prisão preventiva.
+  > 2. A questão em discussão consiste em saber se a incidência da Súmula 7/STJ impede o exame, em recurso especial, da alegação de decisão do júri manifestamente contrária à prova dos autos, quando a absolvição decorre de quesito genérico, acolhendo tese de clemência.
   > III. RAZÕES DE DECIDIR
-  > 4. A notícia de disparos em propriedade rural e a referência genérica de que os envolvidos seriam conhecidos por envolvimento em brigas e por portar armas de fogo, somadas ao nervosismo, à tentativa de fuga e ao arremesso de objetos em área externa, não demonstram, objetivamente, a existência de situação de flagrante delito no interior da residência. A natureza permanente do crime imputado não dispensa a existência de fundadas razões anteriores ao ingresso.
-  > 5. A alegada autorização para entrada e a suposta confissão informal de que havia arma sob o colchão decorrem exclusivamente do relato dos agentes policiais. Ausente elemento independente apto a confirmar a voluntariedade do consentimento, o Estado não se desincumbe do ônus de demonstrar a legalidade da entrada.
-  > 6. A moldura fática distingue os objetos apreendidos na residência do agravado daqueles localizados no imóvel anexo atribuído ao irmão. A menção a apreensões posteriores não pode retroagir para constituir justa causa inexistente no momento da entrada na residência do agravado.
-  > 7. A decisão agravada assentou, ainda, como fundamento autônomo para revogar a prisão preventiva, a inexistência das hipóteses de admissibilidade previstas no art. 313 do Código de Processo Penal. A ausência de impugnação específica desse capítulo impede o restabelecimento da custódia, sem obstar o exame das questões probatórias efetivamente impugnadas no agravo.
+  > 3. O acórdão de origem registrou a apresentação em ata da tese de clemência e a sua compatibilidade com a Constituição Federal, com o Tema 1.087/STF e com as circunstâncias fáticas do caso, relativas a homicídio simples.
+  > 4. O Tribunal de origem reconheceu a existência de vertente probatória e de circunstâncias fáticas e pessoais mínimas que justificam a tese de clemência, registrada em ata de julgamento, em harmonia com os limites estabelecidos pelo Supremo Tribunal Federal.
+  > 5. A pretensão de anular o julgamento do Tribunal do Júri sob o argumento de decisão contrária à prova dos autos demanda o reavaliação do acervo fático-probatório, providência vedada pela Súmula 7/STJ.
   > IV. DISPOSITIVO
-  > 8. Agravo regimental desprovido.
-  > (AgRg no RHC n. 238.817/MG, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 8/10/2026, DJEN de 16/10/2026.)
+  > 6. Agravo regimental desprovido.
+  > (AgRg no AREsp n. 3.298.877/PI, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 15/10/2026, DJEN de 21/10/2026.)
 
-## 877. AgRg no REsp nº 2052674 / MG (STJ)
-- Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 16/10/2026.
-- Crime / Tema: Crimes de falso
-- Resumo: Absolvição pelo art. 313-A do CP mantida: o TJ reconheceu a falta de dolo específico e a fragilidade da prova, e rever isso exige reexame de provas (Súmula 7). Perda da função pública não prequestionada; agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2052674.pdf
+## 876. RHC nº 278.575 / DF (STF)
+- Decisão monocrática. Relator: Min. Dias Toffoli. Segunda Turma. Publicado em 21/10/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado
+- Resumo: Ato infracional anterior, sozinho, não afasta o tráfico privilegiado. RHC parcialmente provido para nova dosimetria.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-278575.pdf
+
+## 877. RHC nº 278.498 / PR (STF)
+- Decisão monocrática. Relator: Min. André Mendonça. Segunda Turma. Publicado em 21/10/2026.
+- Crime / Tema: Execução penal
+- Resumo: Comutação anterior não impede nova comutação pelo Decreto 11.846/2023: os arts. 3º e 4º tratam de hipóteses distintas. RHC provido para reexame do pedido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-278498.pdf
+
+## 878. HC nº 1138222 / MS (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 21/10/2026.
+- Crime / Tema: Organização criminosa · Prisão e medidas cautelares · Cabimento do HC
+- Resumo: Prisão temporária por crime fora do rol legal e com as diligências já cumpridas é ilegal. Custódia relaxada de ofício, superada a Súmula 691/STF.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1138222.pdf
+
+## 879. RE nº 1.623.966 / SC (STF)
+- Decisão monocrática. Relator: Min. Luiz Fux. Segunda Turma. Publicado em 21/10/2026.
+- Crime / Tema: Crimes contra a saúde pública e as relações de consumo · ANPP
+- Resumo: O ANPP cabe em processo sem trânsito em julgado, mesmo com denúncia recebida antes da Lei 13.964/2019 e condenação já em grau de recurso (HC 185.913/STF). RE da defesa provido: autos ao MP para avaliar o acordo.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1623966.pdf
+
+## 880. HC nº 955630 / SP (STJ)
+- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 20/10/2026.
+- Crime / Tema: Estupro de vulnerável
+- Resumo: Acórdão que reforma absolvição sem enfrentar os estudos psicossociais oficiais favoráveis à defesa viola o dever de motivação e o in dubio pro reo; absolvição por estupro de vulnerável restabelecida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-955630.pdf
 - Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NO RECURSO ESPECIAL. INSERÇÃO DE DADOS FALSOS EM SISTEMA DE INFORMAÇÕES. ATIPICIDADE DA CONDUTA. AUSÊNCIA DE DOLO. SÚMULA N. 7/STJ. PERDA DA FUNÇÃO PÚBLICA. SÚMULA N. 211/STJ. IMPOSSIBILIDADE DO PREQUESTIONAMENTO FICTO, NO CASO. AGRAVO REGIMENTAL NÃO PROVIDO.
-  > I. Caso em exame
-  > 1. Agravo regimental interposto pelo Ministério Público do Estado de Minas Gerais contra decisão que conheceu em parte de recurso especial e, no mérito, negou-lhe provimento, mantendo a absolvição de um dos recorridos quanto à imputação do delito do art. 313-A do Código Penal e não acolhendo a pretensão de decretação da perda da função pública do agente condenado.
-  > II. Questão em discussão
-  > 2. A controvérsia consiste em saber se (i) a condenação do recorrido Diogo pela prática do crime de inserção de dados falsos em sistema de informações é viável, considerando a ausência de comprovação do dolo específico e a fragilidade do conjunto probatório reconhecidas no acórdão proferido pelo Tribunal local; e se (ii) é possível a aplicação da perda da função pública ao(s) condenado(s).
-  > III. Razões de decidir
-  > 3. A Corte de origem reconheceu a atipicidade da conduta imputada ao recorrido, em razão da ausência de comprovação do dolo específico e da fragilidade do conjunto probatório, aplicando o princípio do in dubio pro reo.
-  > 4. A pretensão ministerial de condenação do recorrido pelo crime de inserção de dados falsos em sistema de informações demanda revolvimento fático-probatório, providência vedada no âmbito do recurso especial, conforme a Súmula n. 7/STJ.
-  > 5. O pleito de decretação da perda da função pública conforme o art. 92, inciso I, do Código Penal, não foi especificamente tratado pelo Tribunal a quo, mesmo com a oposição de aclaratórios, o que impede o exame do mérito da tese suscitada no recurso especial, por ausência de prequestionamento, conforme a orientação da Súmula n. 211/STJ.
-  > 6. Para que se configure o prequestionamento ficto previsto no art. 1.025 do Código de Processo Civil, aplicado por analogia ao processo penal, é indispensável que o recorrente, nas razões do apelo nobre, aponte a ofensa ao art. 619 do Código de Processo Penal, abrangendo a tese alegada, providência que não foi efetivada na hipótese.
-  > IV. Dispositivo
-  > 7. Agravo regimental não provido.
-  > (AgRg no REsp n. 2.052.674/MG, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 8/10/2026, DJEN de 16/10/2026.)
-
-## 878. AREsp nº 3317207 / SP (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 16/10/2026.
-- Crime / Tema: Receptação · Fundada suspeita
-- Resumo: Abordagem do motorista só pelo nervosismo, sem elemento objetivo, é ilegal (art. 244 do CPP). A descoberta posterior do veículo adulterado não convalida a busca, e as provas derivadas são ilícitas. Réu absolvido da receptação (art. 386, II, do CPP).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3317207.pdf
-
-## 879. RHC nº 237625 / PA (STJ)
-- Decisão monocrática. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 16/10/2026.
-- Crime / Tema: Crimes contra a Administração Pública · Inépcia da denúncia
-- Resumo: Denúncia inepta quanto aos crimes da Lei 8.176/1991 (ouro e combustível), por não descrever a conduta. E ordem de desocupação não é 'suspensão de direito': enquadrá-la no art. 359 do CP seria interpretação extensiva contra o réu. Ação penal trancada nesses pontos; segue quanto aos demais crimes.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-237625.pdf
-
-## 880. PExt no AREsp nº 2714514 / SP (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 16/10/2026.
-- Crime / Tema: Quebra de sigilo
-- Resumo: A nulidade das interceptações reconhecida para corréus se estende a quem está na mesma situação (art. 580 do CPP), mesmo em processo desmembrado e com recurso extraordinário pendente contra o acórdão-paradigma. Provas desentranhadas; o juízo de origem verifica as fontes independentes (Operação Materello).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2714514.pdf
+  > HABEAS CORPUS. ESTUPRO DE VULNERÁVEL. SENTENÇA ABSOLUTÓRIA REFORMADA EM APELAÇÃO DO MINISTÉRIO PÚBLICO. VALORAÇÃO DA PROVA. DEVER DE MOTIVAÇÃO. AUSÊNCIA DE ENFRENTAMENTO DAS PROVAS FAVORÁVEIS À DEFESA. ESTUDOS PSICOSSOCIAIS OFICIAIS DOS JUÍZOS CRIMINAL E DE FAMÍLIA. STANDARD PROBATÓRIO. PRESUNÇÃO DE INOCÊNCIA. IN DUBIO PRO REO. DÚVIDA RAZOÁVEL. RESTABELECIMENTO DA SENTENÇA ABSOLUTÓRIA. ORDEM CONCEDIDA.
+  > 1. O raciocínio probatório utilizado pelo julgador se sujeita a um juízo posterior quanto à sua correção lógica. Essa revaloração – ou metavaloração, isto é, valoração da valoração – pode mostrar-se necessária e não se confunde com o reexame de provas.
+  > 2. Para cumprir seu dever institucional de motivar a decisão judicial, o julgador deve explicitar suas razões de convencimento não apenas quanto ao porquê de haver acolhido como relevantes e credíveis as provas e alegações trazidas pela acusação, como também deve indicar os motivos pelos quais refutou as provas e alegações aportadas pela defesa.
+  > 3. A atividade de análise probatória deve focar tanto na valoração individual de cada elemento de prova quanto na valoração de todos esses elementos em conjunto, sem prévia tomada de posição sobre uma ou outra das versões. É preciso também que o julgador explicite os motivos pelos quais considerou determinada prova – em análise comparativa com as demais – mais credível e robusta do ponto de vista epistêmico.
+  > 4. Nos crimes contra a dignidade sexual cometidos sem violência real, a ausência de vestígios da ação delitiva não prejudica a prova da materialidade do crime. A despeito dessa compreensão, é de se exigir, para a condenação, que as provas produzidas durante a instrução criminal conduzam a inferências positivas e induvidosas quanto aos fatos articulados na peça acusatória.
+  > 5. A presunção de inocência, ao funcionar como regra que disciplina a atividade probatória, impõe integralmente ao órgão acusador o ônus de comprovar as afirmações de responsabilidade penal feitas ao acusado, de maneira a não restar dúvida "além do razoável" sobre os fatos atribuídos ao imputado. Quanto mais se avança na persecução penal e mais invasiva, restritiva e severa se torna a decisão a ser adotada, menos tolerável é o risco de atingir um inocente e, portanto, maior deve ser o ônus probatório da acusação para minimizar o risco desse erro.
+  > 6. Da mesma forma, impõe-se reforçar que não mais se legitima, sob o império de um direito probatório sedimentado sobre a racionalidade do processo decisório, que um julgador emita decisões com lastro apenas em sua percepção subjetiva, em seu convencimento pessoal ou em sua experiência de vida. É mister que explique e justifique tais decisões, à luz de critérios objetivos e sujeitos ao controle intersubjetivo das partes. Para tanto, deve atentar para a necessidade de verificação do grau de suficiência probatória exigido, na legislação, para ter-se uma hipótese como efetivamente demonstrada. É dizer, precisa observar se houve o atendimento aos standards probatórios correspondentes ao tipo de decisão a ser tomada.
+  > 7. Não se desconhece a frequência com que, em crimes que envolvem filhos de pais separados ou em conflito, mães que denunciam abusos passam a ser acusadas de "alienadoras", fenômeno sempre oportuno de ser considerado, na linha do Protocolo para Julgamento com Perspectiva de Gênero do Conselho Nacional de Justiça.
+  > 8. Na espécie, contudo, não há como se reconhecer como suficientemente comprovadas, com o necessário grau de certeza, quer a alegada instrumentalização da criança, quer a efetiva ocorrência do fato principal objeto da ação penal. A Juíza de primeiro grau absolveu o réu da imputação de haver praticado atos libidinosos contra o filho, então com 4 anos, por não haver a necessária certeza quanto à ocorrência do abuso sexual relatado na denúncia. O Tribunal de origem, em recurso do Ministério Público, reformou a sentença para condená-lo, sob a afirmação de que os fatos seriam incontroversos e a autoria absolutamente indisputável, apoiado nos depoimentos da criança, de sua mãe e do padrasto (indiretos) e em laudo de psicóloga contratada pela genitora da vítima.
+  > 9. Não houve, por parte do Tribunal de origem – ainda que para refutar –, avaliação suficiente sobre as conclusões a que chegaram os estudos psicossociais realizados por profissionais oficiais, dos juízos de família e criminal, os quais colocaram a hipótese acusatória como não demonstrada, ou sob razoável dúvida de haver efetivamente ocorrido. Há evidências probatórias que amparam a hipótese acusatória, mas há, igualmente, outras – aparentemente de igual peso e credibilidade – que suportam a versão defensiva.
+  > 10. O Tribunal de origem tomou a versão acusatória como verídica, sem, contudo, afastar as incertezas que surgiram ao longo da instrução criminal e que levaram a Juíza de primeiro grau a absolver o réu. Não se trata de realizar reexame de provas, para demonstrar qual das duas versões trazidas aos autos deve prevalecer, mas de fazer valer regra probatória, de natureza jurídico-axiológica, segundo a qual, ante a dúvida razoável sobre os fatos ou a sua autoria, o réu deve ser absolvido.
+  > 11. Ordem concedida para restabelecer a sentença absolutória de primeiro grau. Determinada a imediata expedição de alvará de soltura em favor do paciente, se por outro motivo não estiver preso.
+  > (HC n. 955.630/SP, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 13/10/2026, DJEN de 20/10/2026.)

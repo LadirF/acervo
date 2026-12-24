@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 93 de 128 (decisões 921 a 930)
+# Acervo de Jurisprudência — Cury Advogados — parte 93 de 132 (decisões 921 a 930)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1163 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1198 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,129 +8,113 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 921. HC nº 1128832 / CE (STJ)
-- Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 13/10/2026.
-- Crime / Tema: Homicídio qualificado · Tribunal do Júri
-- Resumo: Errar a alínea do art. 593, III, do CPP no termo da apelação contra o Júri é mera irregularidade se as razões delimitam os pedidos. Recusar-se a julgar a apelação por isso é negativa de prestação jurisdicional. Ordem de ofício para o TJ julgar.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1128832.pdf
+## 921. AREsp nº 3352144 / SP (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/10/2026.
+- Crime / Tema: Porte de drogas para consumo pessoal
+- Resumo: Porte de 0,9 g de cocaína para consumo pessoal, sem ofensividade penalmente relevante, é materialmente atípico (art. 28 da Lei 11.343/2006). Agravo não conhecido, mas HC de ofício: restabelecida a rejeição da denúncia (art. 395, II, do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3352144.pdf
+
+## 922. RHC nº 277.819 / SC (STF)
+- Decisão monocrática. Relator: Min. André Mendonça. Segunda Turma. Publicado em 15/10/2026.
+- Crime / Tema: Roubo · Dosimetria
+- Resumo: Frações sucessivas sobre resultados parciais na primeira fase da dosimetria geram efeito cascata: devem incidir sobre a pena mínima. Ordem parcialmente concedida para redimensionar a pena.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-277819.pdf
+
+## 923. ARE nº 1.627.640 / RJ (STF)
+- Decisão monocrática. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 15/10/2026.
+- Crime / Tema: Extorsão · Execução penal
+- Resumo: A hediondez que impede indulto ou comutação é aferida pela lei vigente na data dos fatos (irretroatividade da lei penal mais gravosa). RE da defesa provido para reexame do benefício.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1627640.pdf
+
+## 924. RE nº 1.621.705 / MG (STF)
+- Decisão colegiada. Relator: Min. André Mendonça. Segunda Turma. Publicado em 15/10/2026.
+- Crime / Tema: Tráfico de drogas
+- Resumo: Absolvição por tráfico sem apreensão nem perícia da droga, só com interceptações sobre a negociação, mantida: a Segunda Turma negou seguimento ao RE do MP, porque a suficiência da prova da materialidade é questão infraconstitucional (Súmulas 282 e 356/STF).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1621705.pdf
 - Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. HABEAS CORPUS. TRIBUNAL DO JÚRI. APELAÇÃO CRIMINAL. INDICAÇÃO EQUIVOCADA DO DISPOSITIVO LEGAL NO TERMO DE INTERPOSIÇÃO. DELIMITAÇÃO DOS PEDIDOS NAS RAZÕES RECURSAIS. MERA IRREGULARIDADE. NEGATIVA DE PRESTAÇÃO JURISDICIONAL. HABEAS CORPUS NÃO CONHECIDO. CONCESSÃO DA ORDEM DE OFÍCIO.
-  > 1. O Superior Tribunal de Justiça não conhece de habeas corpus utilizado como sucedâneo de recurso próprio, ressalvada a possibilidade de concessão da ordem de ofício diante de flagrante ilegalidade.
-  > 2. A falta ou a indicação incorreta das alíneas do art. 593, III, do CPP constitui mera irregularidade quando as razões recursais apresentam os fundamentos do recurso e delimitam adequadamente as pretensões da defesa.
-  > 3. A recusa de apreciação da apelação criminal, nas circunstâncias em que o vício formal não impede a identificação dos fundamentos e pedidos recursais, configura indevida negativa de prestação jurisdicional.
-  > 4. Impetração não conhecida. Ordem concedida de ofício.
-  > (HC n. 1.128.832/CE, relator Ministro Og Fernandes, Sexta Turma, julgado em 6/10/2026, DJEN de 13/10/2026.)
-
-## 922. ARE nº 1.627.894 / SP (STF)
-- Decisão monocrática. Relator: Min. Dias Toffoli. Segunda Turma. Publicado em 09/10/2026.
-- Crime / Tema: Tráfico de drogas · Tráfico privilegiado
-- Resumo: Quantidade e natureza da droga, sozinhas, não afastam o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006). Recurso da defesa parcialmente provido para o TJSP aplicar o redutor e fundamentar a fração (cultivo de cerca de 480 pés de maconha).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1627894.pdf
-
-## 923. RHC nº 248906 / BA (STJ)
-- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 09/10/2026.
-- Crime / Tema: Tráfico de drogas · Dosimetria
-- Resumo: A detração do art. 387, § 2º, do CPP tem de ser feita já na sentença para fixar o regime inicial; não pode ser deixada para a Vara de Execuções. Descontada a prisão provisória, a pena de 9 anos caía abaixo de 8, e o tribunal se recusou a examinar isso. Autos devolvidos ao TJBA para refazer o regime, com reflexo na preventiva.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-248906.pdf
-
-## 924. ARE nº 1.600.294 / RJ (STF)
-- Decisão colegiada (repercussão geral). Relator: Ministro Presidente. Plenário. Publicado em 08/10/2026.
-- Crime / Tema: Estupro de vulnerável · Precedente vinculante (tema repetitivo ou repercussão geral)
-- Resumo: Tema 1.485/STF (repercussão geral reconhecida, mérito pendente). Vai decidir se é constitucional absolver por estupro de vulnerável (art. 217-A do CP), contra vítima menor de 14 anos, por erro de tipo baseado no consentimento ou comportamento da vítima e na declaração do réu de que desconhecia a idade, e qual o padrão de prova para reconhecer esse erro.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1600294.pdf
-- Ementa oficial:
-  > EMENTA SOBRE REPERCUSSÃO GERAL: DIREITO CONSTITUCIONAL E PENAL. CRIME DE ESTUPRO DE VULNERÁVEL CONTRA MENOR DE 14 ANOS. ERRO DE TIPO INVENCÍVEL FUNDAMENTADO NO CONSENTIMENTO DA VÍTIMA E NA DECLARAÇÃO UNILATERAL DO OFENSOR SOBRE O DESCONHECIMENTO DA IDADE REAL DA OFENDIDA. PRESUNÇÃO DA VIOLÊNCIA. PRINCÍPIO DA PROTEÇÃO INTEGRAL DA CRIANÇA E DO ADOLESCENTE. TRATADOS INTERNACIONAIS SOBRE DIREITOS HUMANOS. QUESTÃO RELEVANTE DO PONTO DE VISTA SOCIAL E JURÍDICO. REPERCUSSÃO GERAL RECONHECIDA.
+  > DIREITO PENAL E PROCESSUAL PENAL. RECURSO EXTRAORDINÁRIO. TRÁFICO DE DROGAS. MATERIALIDADE DELITIVA. AUSÊNCIA DE APREENSÃO E PERÍCIA DA SUBSTÂNCIA ENTORPECENTE. INTERCEPTAÇÕES TELEFÔNICAS E OUTROS ELEMENTOS PROBATÓRIOS. CONTROVÉRSIA INFRACONSTITUCIONAL. OFENSA CONSTITUCIONAL INDIRETA OU REFLEXA. AUSÊNCIA DE PREQUESTIONAMENTO. SÚMULAS Nº 282 E 356 DO STF. NEGATIVA DE SEGUIMENTO.
   > I. CASO EM EXAME
-  > 1. Recurso extraordinário em que se discute a possibilidade de afastamento da condenação penal por crime de estupro de vulnerável contra vítima menor de 14 anos mediante o reconhecimento de erro de tipo fundamentado no consentimento da ofendida e no desconhecimento do ofensor acerca da real dela.
+  > 1.Recurso extraordinário interposto pelo Ministério Público do Estado de Minas Gerais contra acórdão do Tribunal de Justiça que, ao dar parcial provimento à apelação defensiva, absolveu a recorrida da imputação do crime de tráfico de drogas, previsto no art. 33, caput, da Lei nº 11.343/2006, por considerar indispensáveis a apreensão da substância entorpecente e a realização de perícia para comprovar a materialidade delitiva, embora interceptações telefônicas evidenciassem a intermediação de negociação de elevado volume de entorpecentes. O recorrente sustenta que a materialidade pode ser demonstrada por outros meios de prova idôneos e requer a reforma do acórdão absolutório e o retorno dos autos ao Tribunal de origem para prosseguimento do julgamento da apelação defensiva.
   > II. QUESTÃO EM DISCUSSÃO
-  > 2. A questão em discussão consiste em analisar se, no crime previsto no art. 217-A do Código Penal praticado contra vítima menor de 14 anos, a absolvição por erro de tipo fundamentado no consentimento e comportamento da vítima e no desconhecimento do ofensor acerca da idade real da ofendida viola os arts. 1º, III, 1º, III, 5º, LIV e LV, 93, IX e 227, da Constituição Federal.
+  > 2. Há duas questões em discussão: (i) definir se a controvérsia relativa à suficiência dos elementos probatórios para demonstrar a materialidade do crime de tráfico de drogas configura questão constitucional direta ou depende da interpretação da legislação infraconstitucional; e (ii) determinar se as questões constitucionais suscitadas no recurso extraordinário foram devidamente prequestionadas.
   > III. RAZÕES DE DECIDIR
-  > 3. Constitui questão constitucional relevante decidir, nos termos dos princípios mencionados, se é constitucional admitir absolvição pelo crime de estupro de vulnerável praticado contra vítima menor de 14 anos mediante mecanismo dogmático fundamentado no consentimento da vítima e na declaração do ofensor de desconhecimento acerca da idade real da ofendida, à luz do princípio da proteção integral da criança e do adolescente e dos deveres de prevenção, punição e erradicação da violência sexual contra crianças e adolescentes.
-  > IV. DISPOSITIVO E TESE
-  > 4. Repercussão geral reconhecida para as seguintes questões constitucionais: (i) a possibilidade de afastamento da condenação penal no crime previsto no art. 217-A do Código Penal mediante o reconhecimento de erro de tipo invencível fundamentado no consentimento da vítima e na declaração do ofensor de desconhecimento da idade real da ofendida; (ii) o padrão probatório exigido para o reconhecimento de erro de tipo sobre a idade da vítima no crime de estupro de vulnerável.
-  > (STF, ARE n. 1.600.294 RG/RJ, relator Ministro Presidente, Tribunal Pleno, julgado em 25/9/2026, DJe de 8/10/2026.)
+  > 3. A controvérsia acerca da suficiência dos elementos probatórios para comprovar a materialidade do crime de tráfico de drogas demanda a interpretação do art. 33 da Lei nº 11.343/2006 e das normas processuais relativas à demonstração da materialidade delitiva, de modo que eventual ofensa à Constituição ocorre apenas de forma indireta ou reflexa.
+  > 4. A ofensa indireta ou reflexa a dispositivos constitucionais, cujo reconhecimento dependa do exame prévio da legislação infraconstitucional, não viabiliza a abertura da via extraordinária.
+  > 5. As questões suscitadas no recurso extraordinário não foram expressamente debatidas pelo Tribunal de origem sob o enfoque constitucional indicado pelo recorrente, circunstância que atrai a incidência das Súmulas nº 282 e 356 do STF.
+  > 6. O prequestionamento exige que a questão constitucional seja efetivamente examinada pelo Tribunal de origem e que sua solução integre as razões determinantes do acórdão recorrido, requisitos não verificados no caso.
+  > IV. DISPOSITIVO
+  > 7. Recurso com seguimento negado.
+  > (STF, RE n. 1.621.705/MG, relator Ministro André Mendonça, Segunda Turma, julgado em 2/10/2026, DJe de 15/10/2026.)
 
-## 925. AgRg no RHC nº 218928 / GO (STJ)
-- Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas; redator do acórdão: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 08/10/2026.
-- Crime / Tema: Tráfico de drogas · Corrupção de menores · Fundada suspeita · Inviolabilidade de domicílio · Justa causa
-- Resumo: Ficar numa praça não é fundada suspeita para revistar adolescente (art. 244 do CPP). As provas derivadas, inclusive as do ingresso na casa do réu, sem fundadas razões e sem consentimento documentado, são ilícitas. O tráfico ser crime permanente não basta. Sem justa causa restante, ação penal trancada. Vencidos a relatora e o Min. Messod Azulay Neto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-218928.pdf
+## 925. ARE nº 1.621.303 / GO (STF)
+- Decisão monocrática. Relator: Min. Flávio Dino. Primeira Turma. Publicado em 15/10/2026.
+- Crime / Tema: Homicídio · Excesso de prazo · Justa causa
+- Resumo: Mantido o trancamento de ofício de inquérito por homicídio, pela demora excessiva do MP em denunciar e pela falta de indícios mínimos de autoria; a investigação pode ser reaberta com prova nova. ARE do MP com seguimento negado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1621303.pdf
+
+## 926. REsp nº 2246666 / SP (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/10/2026.
+- Crime / Tema: Violência doméstica
+- Resumo: Há controvérsia séria sobre o recurso cabível contra decisão sobre medidas protetivas de urgência (agravo de instrumento ou RESE). Por isso, usar o recurso 'errado' não é erro grosseiro, e ele deve ser aproveitado pela fungibilidade recursal (art. 579 do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2246666.pdf
 - Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL EM RECURSO ORDINÁRIO EM HABEAS CORPUS. BUSCA PESSOAL SEM FUNDADA SUSPEITA. INGRESSO DOMICILIAR SEM MANDADO E SEM CONSENTIMENTO VÁLIDO. PROVAS ILÍCITAS E DERIVADAS. TRANCAMENTO DA AÇÃO PENAL. AGRAVO PROVIDO; RECURSO ORDINÁRIO PROVIDO.
-  > I. Caso em exame
-  > 1. O recurso. Agravo regimental interposto contra decisão monocrática que negou provimento ao recurso ordinário em habeas corpus.
-  > 2. Fato relevante. Denúncia pela suposta prática dos crimes do art. 244-B da Lei n. 8.069/1990 e do art. 33, caput, da Lei n. 11.343/2006, após abordagem de adolescente em praça pública, apreensão de drogas em sua posse, indicação de endereço e ingresso em residência do Recorrente, onde foram apreendidas balança de precisão e porções de cocaína.
-  > 3. As decisões anteriores. Prisão em flagrante convertida em prisão preventiva, posteriormente substituída por medida cautelar de recolhimento domiciliar noturno com monitoração eletrônica (CPP, art. 319, V). Parecer do Ministério Público Federal pelo provimento do recurso. Voto divergente para reconhecer nulidade das buscas e determinar o trancamento da ação penal.
-  > II. Questão em discussão
-  > 2. Há três questões em discussão: (i) saber se a abordagem e a busca pessoal realizadas contra o adolescente são ilegais por ausência de fundada suspeita (CPP, art. 244), aferível de plano a partir das premissas fáticas fixadas na origem; (ii) saber se o ingresso domiciliar sem mandado é ilícito por ausência de fundadas razões prévias e de consentimento válido, bem como se as provas obtidas no domicílio estão contaminadas pela prova ilícita precedente (CF/1988, art. 5º, LVI; CPP, art. 157, § 1º); e (iii) saber se é cabível o trancamento da ação penal, por habeas corpus, diante da nulidade das provas e da ausência de justa causa remanescente, sem revolvimento do conjunto fático-probatório.
-  > III. Razões de decidir
-  > 4. A busca pessoal sem mandado exige fundada suspeita concreta e objetivamente demonstrável de posse de corpo de delito (CPP, art. 244). A abordagem do adolescente baseou-se apenas em sua permanência em praça pública, sem elementos objetivos mínimos, o que torna ilícita a revista e o resultado probatório dela decorrente, conclusão possível na via do habeas corpus por qualificação jurídica das premissas fáticas já fixadas.
-  > 5. As provas subsequentes derivam diretamente da busca pessoal ilegal, incidindo a teoria dos frutos da árvore envenenada (CF/1988, art. 5º, LVI; CPP, art. 157, § 1º), com necessidade de desentranhamento dos elementos probatórios obtidos por derivação.
-  > 6. O ingresso domiciliar sem mandado demanda fundadas razões prévias e objetivas de flagrante delito, aferidas antes da diligência, e eventual consentimento deve ser voluntário e documentado, com ônus do Estado de comprovar sua higidez; inexistentes elementos independentes e documentação do consentimento, é nulo o ingresso.
-  > 7. A natureza permanente do tráfico não autoriza, por si só, o ingresso domiciliar sem mandado; exige-se demonstração de circunstâncias concretas que indiquem flagrante no momento e local do ingresso, o que não ocorreu.
-  > 8. A nulidade das buscas e a inadmissibilidade das provas ilícitas e derivadas suprimem a justa causa, configurando constrangimento ilegal sanável por habeas corpus, sendo cabível o trancamento imediato da ação penal.
-  > IV. Dispositivo e tese
-  > 6. Resultado do Julgamento: Agravo regimental provido para dar provimento ao recurso ordinário em habeas corpus, declarar a nulidade da abordagem e da busca pessoal contra o adolescente, reconhecer a ilicitude das provas derivadas, inclusive as obtidas no ingresso domiciliar, determinar o desentranhamento e decretar o trancamento da ação penal.
-  > Tese de julgamento:
-  > 1. A busca pessoal sem mandado exige fundada suspeita concreta e objetivamente demonstrável, não se legitimando por percepções subjetivas.
-  > 2. O ingresso domiciliar sem mandado somente é válido quando amparado em fundadas razões prévias de flagrante e em consentimento voluntário e documentado, cujo ônus probatório incumbe ao Estado.
-  > 3. São inadmissíveis as provas obtidas por busca pessoal ilegal e as delas derivadas, devendo ser desentranhadas dos autos.
-  > 4. Removidas as provas ilícitas e derivadas, ausente justa causa, impõe-se o trancamento da ação penal.
-  > (AgRg no RHC n. 218.928/GO, relatora Ministra Maria Marluce Caldas, relator para acórdão Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 8/9/2026, DJEN de 8/10/2026.)
+  > RECURSO ESPECIAL. DIREITO PROCESSUAL PENAL. VIOLÊNCIA DOMÉSTICA E FAMILIAR. VIOLAÇÃO DOS ARTS. 1.015, I, PARÁGRAFO ÚNICO, DO CPC; 13 DA LEI N. 11.340/2006; E 579 DO CPP. MEDIDAS PROTETIVAS DE URGÊNCIA. REVOGAÇÃO. DECISÃO INTERLOCUTÓRIA. RECURSO CABÍVEL. AGRAVO DE INSTRUMENTO. RECURSO EM SENTIDO ESTRITO. CONTROVÉRSIA DOUTRINÁRIA E JURISPRUDENCIAL. FUNGIBILIDADE RECURSAL. SUPERAÇÃO DO FUNDAMENTO DE ERRO GROSSEIRO QUE SE IMPÕE. APLICAÇÃO SUBSIDIÁRIA DO PROCESSO CIVIL.
+  > 1. A impugnação de medidas protetivas de urgência, pela sua natureza inibitória e repercussão penal, insere-se no sistema recursal penal, cabendo exame dentro das vias próprias desse subsistema.
+  > 2. O acórdão recorrido assentou a inadequação do agravo de instrumento para atacar decisão que manteve medidas protetivas, qualificando a via como erro grosseiro e indicando o recurso em sentido estrito como meio próprio.
+  > 3. O princípio da fungibilidade recursal autoriza, em situações de controvérsia objetiva sobre o recurso cabível e ausência de má-fé, o aproveitamento do recurso interposto, desde que observados os pressupostos de admissibilidade, sem transposição indevida entre sistemas recursais distintos.
+  > 4. O conjunto argumentativo revelou debate centrado na natureza penal das medidas, na delimitação da fungibilidade e na compatibilidade da via eleita, culminando na adoção da orientação favorável ao aproveitamento do recurso diante da controvérsia estabelecida.
+  > 5. Recurso especial provido nos termos do dispositivo.
+  > (REsp n. 2.246.666/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 8/10/2026, DJEN de 15/10/2026.)
 
-## 926. HC nº 277.922 / MG (STF)
-- Decisão monocrática. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 07/10/2026.
-- Crime / Tema: Furto · Prisão e medidas cautelares
-- Resumo: Preventiva por furto de bens de cerca de R$ 100 exige risco concreto (art. 312 do CPP). Prisão revogada, com possibilidade de cautelares diversas.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-277922.pdf
-
-## 927. REsp nº 2220958 / RS (STJ)
-- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 07/10/2026.
-- Crime / Tema: Estelionato
-- Resumo: O “estelionato judicial” (enganar o juiz no processo) é atípico; afastadas essas condenações, fica só a do fato 2, com pena reduzida. REsp parcialmente provido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2220958.pdf
-
-## 928. HC nº 1111235 / DF (STJ)
-- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 07/10/2026.
-- Crime / Tema: Revisão criminal · Cabimento do HC
-- Resumo: Negar a justificação criminal para ouvir testemunhas que podem ser prova nova impede preparar a revisão criminal. HC não conhecido, mas ordem concedida de ofício para realizá-la.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1111235.pdf
-
-## 929. HC nº 275.289 / SP (STF)
-- Decisão colegiada. Relator: Min. Luiz Fux. Segunda Turma. Publicado em 07/10/2026.
-- Crime / Tema: Crimes contra a ordem tributária · Dosimetria
-- Resumo: Pena reduzida abaixo de 4 anos sem fundamentação para regime mais grave impõe o regime aberto. Ordem concedida de ofício (sonegação de contribuição previdenciária, art. 337-A do CP), com análise da substituição por restritivas de direitos e extensão ao corréu.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-275289.pdf
+## 927. HC nº 1111206 / RJ (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/10/2026.
+- Crime / Tema: Furto · Princípio da insignificância
+- Resumo: Reincidência e habitualidade não impedem, por si sós, a insignificância quando o caso é excepcional: desodorante de R$ 17,99, restituído, e réu tecnicamente primário. Ação penal trancada.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1111206.pdf
 - Ementa oficial:
-  > HABEAS CORPUS. EXECUÇÃO PENAL. CRIME DE SONEGAÇÃO DE CONTRIBUIÇÃO PREVIDENCIÁRIA. ARTIGO 337-A, III, DO CÓDIGO PENAL. PARCELAMENTO DE DÉBITO TRIBUTÁRIO. PLEITO DE SUSPENSÃO DA PRETENSÃO EXECUTÓRIA. PENA PRIVATIVA DE LIBERDADE INFERIOR A 4 (QUATRO) ANOS. REGIME INICIAL MAIS GRAVOSO. AUSÊNCIA DE FUNDAMENTAÇÃO IDÔNEA. DEFERIMENTO DE LIMINAR PELA PRESIDÊNCIA DURANTE O RECESSO FORENSE, PARA FIXAR O REGIME INICIAL ABERTO. PARECER DO MINISTÉRIO PÚBLICO FEDERAL PELA CONFIRMAÇÃO DA LIMINAR.
-  > 1. A fixação do regime inicial de cumprimento da pena deve observar o quantum da reprimenda e as circunstâncias concretas do caso, exigindo-se motivação idônea para a imposição de regime mais gravoso. Precedentes: HC 92.274, Primeira Turma, Rel. Min. Ricardo Lewandowski, DJe de 7/3/2008; AP 565-ED-ED, Tribunal Pleno, Red. p/ acórdão Min. Dias Toffoli, DJe de 12/4/2018; HC 131.129-AgR, Segunda Turma, Rel. Min. Ricardo Lewandowski, DJe de 03/8/2017.
-  > 2. A redução da reprimenda para patamar inferior a 04 (quatro) anos, sem a correspondente adequação do regime prisional ou fundamentação específica para a manutenção do regime semiaberto, autoriza a fixação do regime aberto, nos termos da manifestação do Ministério Público Federal.
-  > 3. In casu, o paciente foi condenado à pena de 3 (três) anos, 1 (um) mês e 15 (quinze) dias de reclusão, em regime inicial semiaberto, bem como ao pagamento de 15 (quinze) dias-multa, pela prática do crime previsto no artigo 337-A, III, do Código Penal.
-  > 4. A supressão de instância impede o conhecimento de habeas corpus quando ausente o exame do mérito da matéria posta sob exame da Corte Superior. Precedentes: HC nº 210.524-AgR, Segunda Turma, Rel. Min. Edson Fachin, DJe de 20/7/2022; HC nº 216.782-AgR, Primeira Turma, Rel. Min. Roberto Barroso, DJe de 31/8/2022.
-  > 5. O mandamus é ação inadequada para impugnação de decisum monocrático proferido pelo Superior Tribunal de Justiça. Precedentes: HC nº 218.896-AgR, Primeira Turma, Rel. Min. Alexandre de Moraes, DJe de 16/9/2022; e HC nº 216.856-AgR, Segunda Turma, Rel. Min. Nunes Marques, DJe de 15/9/2022.
-  > 6. O writ é impassível de ser manejado como sucedâneo de recurso ou revisão criminal.
-  > 7. Habeas corpus não conhecido. Ordem concedida de ofício, nos termos da manifestação do Ministério Público Federal, para confirmar a medida liminar anteriormente deferida pela Presidência desta Corte, fixando o regime inicial aberto e determinando ao Juízo da Execução que analise a possibilidade de substituição da pena privativa de liberdade por penas restritivas de direitos, estendendo-se os efeitos da decisão ao corréu.
-  > (STF, HC n. 275.289/SP, relator Ministro Luiz Fux, Segunda Turma, julgado em 2/10/2026, DJe de 7/10/2026.)
+  > DIREITO PENAL. HABEAS CORPUS. FURTO SIMPLES. PRETENSÃO DE TRANCAMENTO DA AÇÃO PENAL. INEXPRESSIVIDADE DA LESÃO JURÍDICA. PEQUENO VALOR DO BEM SUBTRAÍDO. PRINCÍPIO DA INSIGNIFICÂNCIA. APLICABILIDADE.
+  > 1. Ainda que se reconheça a inadmissibilidade do habeas corpus substitutivo de recurso especial, é possível a concessão da ordem para sanar constrangimento ilegal manifesto.
+  > 2. A reincidência e a habitualidade delitiva constituem óbices iniciais à incidência do princípio da insignificância, mas não impedem seu reconhecimento diante de peculiaridades excepcionais do caso concreto. Precedentes.
+  > 3. Na espécie, embora conste que o paciente tenha sido preso em flagrante ao menos três vezes, no mesmo ano, por subtrações patrimoniais, as demais circunstâncias objetivas – pequeno valor do bem (frasco de desodorante avaliado em R$ 17,99 – dezessete reais e noventa e nove centavos), restituição da res furtiva e primariedade técnica – revelam reduzido desvalor da conduta e tornam desproporcional o prosseguimento da ação penal.
+  > 4. Ordem concedida para determinar o trancamento da ação penal.
+  > (HC n. 1.111.206/RJ, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 8/10/2026, DJEN de 15/10/2026.)
 
-## 930. AgRg no REsp nº 2271906 / RS (STJ)
-- Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 07/10/2026.
-- Crime / Tema: Tráfico de drogas · Fundada suspeita
-- Resumo: Denúncia anônima com descrição que bate com o abordado, somada à mera presença em ponto de venda de drogas, sem elemento objetivo verificável na hora, não é fundada suspeita (arts. 240, § 2º, e 244 do CPP). Provas nulas e absolvição mantida; agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2271906.pdf
+## 928. AgRg no REsp nº 2257004 / AL (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 15/10/2026.
+- Crime / Tema: Furto · Dosimetria
+- Resumo: No furto de cabos, a referência genérica a 'prejuízo à coletividade' e o laudo que só mede a res furtiva não elevam a pena-base pelas consequências do crime: é preciso demonstrar impacto concreto e extraordinário ao serviço público. Agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2257004.pdf
 - Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL NO RECURSO ESPECIAL. BUSCA PESSOAL FUNDADA EXCLUSIVAMENTE EM DENÚNCIA ANÔNIMA. AUSÊNCIA DE FUNDADA SUSPEITA. NULIDADE DAS PROVAS. ABSOLVIÇÃO MANTIDA. AGRAVO DESPROVIDO.
-  > I. Caso em exame
-  > 1. O recurso. Agravo regimental interposto pelo Ministério Público estadual contra decisão que deu provimento ao recurso especial defensivo, reconheceu a nulidade das provas colhidas em busca pessoal e absolveu o acusado.
-  > 2. Fato relevante. Denúncia anônima sobre comércio de drogas nas redondezas de escola motivou diligência policial e abordagem do agravado, cuja descrição correspondia às informações recebidas; na busca pessoal, foram apreendidas porções de maconha e crack, além de balança de precisão.
-  > 3. As decisões anteriores. Instâncias ordinárias consignaram ausência de justificativa objetiva para a abordagem, realizada apenas pela presença do agravado em local apontado como ponto de venda de entorpecentes; a decisão agravada concluiu pela nulidade da diligência e das provas dela derivadas e pela absolvição por falta de provas válidas.
-  > II. Questão em discussão
-  > 4. A questão em discussão consiste em saber se a denúncia anônima, ainda que qualificada, aliada à mera presença do abordado em local apontado como ponto de venda de drogas, sem elementos objetivos imediatamente verificáveis, configura fundada suspeita apta a autorizar busca pessoal (CPP, arts. 240, § 2º, e 244).
-  > 5. A questão em discussão consiste em saber se, reconhecida a ilicitude da busca pessoal, as provas dela derivadas devem ser excluídas e se a absolvição é medida impositiva por ausência de provas remanescentes válidas (CPP, art. 157, caput e § 1º).
-  > III. Razões de decidir
-  > 6. A busca pessoal exige fundada suspeita, nos termos do § 2º do art. 240 do Código de Processo Penal, não sendo suficiente a denúncia anônima desacompanhada de elementos objetivos imediatamente constatáveis para legitimar medida invasiva.
-  > 7. A mera presença do abordado em local conhecido pelo tráfico de drogas e a compatibilidade de características com as informações recebidas configuram juízo subjetivo, insuficiente para autorizar a revista sem indicação concreta de corpo de delito ou de posse de arma proibida.
-  > 8. Reconhecida a ilicitude da busca pessoal, aplicam-se as regras de exclusão probatória e de contaminação dos elementos dela derivados (CPP, art. 157, caput e § 1º), o que invalida as apreensões e demais elementos informativos subsequentes.
-  > 9. Inexistindo provas válidas suficientes, impõe-se manter a absolvição, não sendo os argumentos de eficiência administrativa ou de segurança pública aptos a dispensar as garantias legais para a realização de busca pessoal.
-  > IV. Dispositivo e tese
-  > 10. Resultado do Julgamento: Agravo regimental desprovido.
-  > (AgRg no REsp n. 2.271.906/RS, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 1/10/2026, DJEN de 7/10/2026.)
+  > PROCESSO PENAL. AGRAVO REGIMENTAL NO RECURSO ESPECIAL. DOSIMETRIA. CONSEQUÊNCIAS DO CRIME. FUNDAMENTAÇÃO GENÉRICA. AUSÊNCIA DE SUPORTE PROBATÓRIO CONCRETO DE IMPACTO EXTRAORDINÁRIO AO SERVIÇO PÚBLICO. LAUDO PERICIAL QUE APENAS QUANTIFICA A RES FURTIVA. DECISÃO MONOCRÁTICA EM CONFORMIDADE COM A JURISPRUDÊNCIA. AGRAVO REGIMENTAL NÃO PROVIDO.
+  > 1. A valoração negativa das consequências do crime exige motivação concreta que demonstre resultado que extrapole os efeitos inerentes ao tipo penal, não sendo suficiente a referência genérica a “prejuízo à coletividade”.
+  > 2. O laudo pericial que apenas quantifica a extensão da res furtiva, desacompanhado de elementos objetivos que evidenciem impacto extraordinário ao serviço público (como interrupções efetivas ou danos específicos), não autoriza a exasperação da pena-base pela vetorial “consequências do crime”.
+  > 3. Não fere o princípio da colegialidade a decisão monocrática proferida em conformidade com a jurisprudência desta Corte, preservada a apreciação colegiada mediante agravo regimental (AgRg no AREsp n. 2.271.242/SP, relator Ministro Messod Azulay Neto, Quinta Turma, DJe de 27/8/2024).
+  > 4. Agravo regimental não provido.
+  > (AgRg no REsp n. 2.257.004/AL, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 6/10/2026, DJEN de 15/10/2026.)
+
+## 929. AgRg no HC nº 1077013 / RS (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 15/10/2026.
+- Crime / Tema: Violência psicológica contra a mulher · Prisão e medidas cautelares
+- Resumo: A preventiva decretada em grau de recurso exige risco concreto e atual. O réu ficou mais de 4 meses solto cumprindo cautelares rigorosas, sem descumprimento: gravidade das imputações, repercussão social e posição acadêmica e profissional não bastam. Medidas do art. 319 do CPP mantidas; agravo do MP desprovido, por maioria.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1077013.pdf
+- Ementa oficial:
+  > AGRAVO REGIMENTAL NO HABEAS CORPUS. PRISÃO PREVENTIVA DECRETADA EM SEDE RECURSAL. CRIMES CONTRA A DIGNIDADE SEXUAL, CÁRCERE PRIVADO E VIOLÊNCIA PSICOLÓGICA. GARANTIA DA ORDEM PÚBLICA E CONVENIÊNCIA DA INSTRUÇÃO CRIMINAL. AUSÊNCIA DE ELEMENTOS CONCRETOS E CONTEMPORÂNEOS. PERÍODO SUPERIOR A QUATRO MESES EM LIBERDADE. CUMPRIMENTO REGULAR DE RIGOROSAS MEDIDAS CAUTELARES. GRAVIDADE DAS IMPUTAÇÕES, REPERCUSSÃO SOCIAL E POSIÇÃO ACADÊMICA E PROFISSIONAL DO ACUSADO. FUNDAMENTOS INSUFICIENTES, ISOLADAMENTE, PARA A SEGREGAÇÃO CAUTELAR. MEDIDAS ALTERNATIVAS ADEQUADAS E PROPORCIONAIS. AGRAVO REGIMENTAL NÃO PROVIDO.
+  > 1. A prisão preventiva, por constituir medida excepcional, exige demonstração concreta da prova da materialidade, de indícios suficientes de autoria e do perigo gerado pelo estado de liberdade do imputado, além da presença de fundamento previsto no art. 312 do Código de Processo Penal.
+  > 2. No caso, entre 21/10/2025 e 2/3/2026, o agravado permaneceu em liberdade por período superior a quatro meses, submetido a medidas cautelares rigorosas e sem notícia de descumprimento ou de reiteração delitiva. A exigência de contemporaneidade não se satisfaz com a mera gravidade das imputações ou com a repercussão social do caso.
+  > 3. A correlação temporal entre o aumento de relatos durante a prisão temporária e a interrupção de novas denúncias após a liberdade não autoriza, por si só, a decretação da prisão preventiva, ausente demonstração empírica de risco atual. A segregação cautelar não pode apoiar-se em causalidade presumida.
+  > 4. A influência acadêmico-profissional do agravado, desacompanhada de atos concretos contemporâneos de ameaça, contato indevido ou interferência na colheita da prova, não basta para legitimar a custódia extrema, sobretudo quando já impostas medidas do art. 319 do CPP voltadas a mitigar tais riscos.
+  > 5. As medidas cautelares diversas se mostraram adequadas e suficientes no período em liberdade, podendo ser readequadas pelo Juízo competente, sem prejuízo de nova decretação da prisão caso sobrevenham fatos concretos e contemporâneos.
+  > 6. Agravo regimental não provido.
+  > (AgRg no HC n. 1.077.013/RS, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 8/9/2026, DJEN de 15/10/2026.)
+
+## 930. AgRg no HC nº 1121609 / RS (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/10/2026.
+- Crime / Tema: Execução penal
+- Resumo: A exigência de exame criminológico para toda progressão, trazida pela Lei 14.843/2024 ao art. 112, § 1º, da LEP, é norma mais gravosa e não retroage (art. 5º, XL, da CF, e art. 2º do CP). Agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1121609.pdf
+- Ementa oficial:
+  > AGRAVO REGIMENTAL EM HABEAS CORPUS. EXECUÇÃO PENAL. PROGRESSÃO DE REGIME. IMPOSIÇÃO DE EXAME CRIMINOLÓGICO. LEI N. 14.843/2024. NOVATIO LEGIS IN PEJUS. IMPOSSIBILIDADE DE APLICAÇÃO RETROATIVA. CONSTRANGIMENTO ILEGAL EVIDENCIADO.
+  > 1. A exigência de realização de exame criminológico para toda e qualquer progressão de regime, nos termos da Lei n. 14.843/2024, constitui novatio legis in pejus, pois incrementa requisito, tornando mais difícil alcançar regimes prisionais menos gravosos à liberdade. A retroatividade dessa norma se mostra inconstitucional, diante do art. 5º, XL, da Constituição Federal, e ilegal, nos termos do art. 2º do Código Penal.
+  > 2. A jurisprudência consolidada desta Corte Superior de Justiça entende que a alteração do § 1º do art. 112 da LEP, trazida pela Lei n. 14.843/2024, possui natureza material, porquanto estabelece nova exigência para a obtenção do direito à progressão de regime. Precedentes.
+  > 3. Agravo regimental improvido.
+  > (AgRg no HC n. 1.121.609/RS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 8/10/2026, DJEN de 15/10/2026.)

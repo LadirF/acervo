@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 56 de 128 (decisões 551 a 560)
+# Acervo de Jurisprudência — Cury Advogados — parte 56 de 132 (decisões 551 a 560)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1163 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1198 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,62 +8,61 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 551. HC nº 1145121 / SP (STJ)
-- Decisão monocrática. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: O exame criminológico exige fatos concretos ocorridos na execução; reincidência, gravidade abstrata e longo saldo de pena não bastam; ordem de ofício cassou o acórdão e restabeleceu a progressão ao semiaberto, sem exame.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145121.pdf
+## 551. HC nº 1136223 / DF (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Execução penal · Roubo · Corrupção de menores
+- Resumo: Quando a sentença fixou a pena de cada crime antes de aplicar o concurso formal (art. 70 do CP), a pena "correspondente ao crime impeditivo" (art. 7º, parágrafo único, do Decreto 12.790/2025) é a individual, e não a unificada; ordem para o juízo da execução refazer o cálculo da comutação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1136223.pdf
 
-## 552. HC nº 1145385 / SP (STJ)
-- Decisão monocrática. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Adulteração de sinal identificador de veículo · Execução penal
-- Resumo: O art. 42 do CP e o Tema 1.155/STJ permitem detração das horas de recolhimento domiciliar noturno, convertidas em dias; ordem determinou refazer os cálculos.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145385.pdf
-
-## 553. HC nº 1111949 / SP (STJ)
-- Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Peculato · Execução penal
-- Resumo: A ressalva do art. 1º, XII, do Decreto 12.790/2025 (pena não superior a quatro anos) vale também para o crime correspondente do CPM (art. 1º, XIX); ordem de ofício cassou o acórdão e determinou novo exame do indulto, sem reconhecê-lo desde logo.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1111949.pdf
-
-## 554. HC nº 1143361 / SP (STJ)
-- Decisão monocrática. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: A vedação ao livramento condicional do art. 112, VI, "a", da LEP atinge só o lapso da progressão: ao reincidente genérico condenado por crime hediondo com resultado morte aplica-se a fração de 50% e o livramento pode ser requerido depois, com base no art. 83, V, do CP (Tema 1.196/STJ); ordem de ofício restabeleceu o cálculo da execução.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1143361.pdf
-
-## 555. HC nº 1144476 / SP (STJ)
-- Decisão monocrática (liminar). Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Cannabis medicinal
-- Resumo: O cultivo de Cannabis para tratamento médico comprovado (laudo médico, cadastro na Anvisa, laudo agronômico) pode ser amparado por salvo-conduto em habeas corpus preventivo; concedida liminar para 65 plantas por ano e importação de até 98 sementes por ano, enquanto durar o tratamento, vedada a comercialização.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144476.pdf
-
-## 556. HC nº 1144384 / RS (STJ)
-- Decisão monocrática (liminar). Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: A falta de vaga em estabelecimento adequado ao regime aberto não autoriza mantê-lo em regime mais gravoso (SV 56), e a ausência de mérito não muda isso; liminar parcial restabeleceu a prisão domiciliar monitorada até nova deliberação do juízo, que pode impor condições de proteção à vítima e decidir a regressão.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144384.pdf
-
-## 557. HC nº 1140480 / SP (STJ)
+## 552. HC nº 1114128 / ES (STJ)
 - Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: Cumprido o requisito objetivo, é ilegal exigir maior vivência no regime semiaberto para progredir ao aberto, e a reincidência já foi considerada nos percentuais do art. 112 da LEP; ordem parcial determinou que o juízo reavalie a progressão.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1140480.pdf
+- Crime / Tema: Homicídio qualificado · Associação para o tráfico · Dosimetria
+- Resumo: Envolvimento com o tráfico, elemento do tipo, não pode negativar a conduta social na associação para o tráfico (art. 35 da Lei 11.343/2006); HC não conhecido, ordem de ofício para reduzir a pena desse crime, mantidas as vetoriais dos homicídios tentados.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1114128.pdf
 
-## 558. HC nº 1145595 / SP (STJ)
+## 553. HC nº 1145797 / SP (STJ)
 - Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: A Lei 14.843/2024 não retroage e exame criminológico exige elementos concretos da execução; ordem restabeleceu a progressão ao semiaberto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145595.pdf
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Execução penal
+- Resumo: O recolhimento domiciliar noturno e nos dias de folga, imposto como cautelar, é detraído da pena (art. 42 do CP; Tema 1.155/STJ), mas não vale para fins de benefícios; ordem concedida em parte só para retificar o cálculo, em regime fechado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145797.pdf
 
-## 559. HC nº 1145495 / SP (STJ)
-- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: Não se pode exigir passagem ou permanência em regime intermediário para o livramento condicional (art. 83 do CP); ordem concedida em parte para o Juízo da execução reavaliar o pedido, sem conceder o benefício.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145495.pdf
+## 554. AgRg no HC nº 1133425 / SC (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
+- Resumo: Contatos com terceiros, ocultação, fracionamento e conhecimento policial prévio não formalizado, em monitoramento de um dia e com 2,08 g de crack, não provam dedicação criminosa (art. 33, § 4º, da Lei 11.343/2006), e condenação por fato posterior não é maus antecedentes (Súm. 444/STJ); HC não conhecido, ordem de ofício para aplicar o redutor de 2/3 (1 ano, 11 meses e 10 dias, regime aberto).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1133425.pdf
 
-## 560. HC nº 1145379 / SP (STJ)
-- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: O período de recolhimento domiciliar noturno deve ser detraído da pena, com conversão das horas em dias, mesmo sem monitoramento eletrônico (Tema 1.155/STJ); ordem concedida liminarmente para retificar os cálculos.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145379.pdf
+## 555. HC nº 1135042 / BA (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
+- Resumo: Intimação feita em nome do advogado substabelecente, sem considerar o substabelecimento sem reservas aos patronos que apresentaram as razões da apelação, é nulidade com prejuízo à defesa; ordem concedida para anular o trânsito em julgado e o julgamento, com nova intimação da defesa constituída.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1135042.pdf
+
+## 556. HC nº 1145862 / SC (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: No tráfico sem violência, a diversidade da droga e o local da abordagem, sem elemento concreto de risco atual e sem exame individualizado das cautelares do art. 319 do CPP, não sustentam a preventiva, sobretudo com réu primário de 18 anos; HC não conhecido, ordem de ofício para substituí-la por cautelares.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145862.pdf
+
+## 557. HC nº 1145783 / MG (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Prisão e medidas cautelares
+- Resumo: A gestante e mãe de criança de 9 anos, no tráfico sem violência, tem direito à prisão domiciliar (CPP, arts. 318-A e 318-B; HC coletivo 143.641/SP); entregar sacola de drogas à filha adolescente para escapar do flagrante, sem prova de participação dela, não é situação excepcionalíssima, e a presença de outro familiar não afasta o benefício; HC não conhecido, ordem de ofício.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145783.pdf
+
+## 558. HC nº 1134512 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Furto · Confissão espontânea · Dosimetria
+- Resumo: A confissão espontânea compensa integralmente a reincidência na segunda fase da dosimetria, específica ou não, salvo multirreincidência (Tema 585/STJ); HC não conhecido, ordem de ofício para reduzir a pena de furto de 1 ano e 2 meses para 1 ano.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1134512.pdf
+
+## 559. HC nº 1100706 / MT (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Lavagem de dinheiro · Organização criminosa · Execução penal
+- Resumo: A guia de execução definitiva deve ser expedida independentemente do cumprimento do mandado de prisão, para a defesa pedir ao juízo da execução o cálculo e a detração (precedentes do STF); HC não conhecido, ordem de ofício apenas para isso, sem suspender o mandado de prisão.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1100706.pdf
+
+## 560. HC nº 1142142 / DF (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Outros crimes · Dosimetria
+- Resumo: A reincidência, sem dado concreto além da sua constatação, não justifica aumento superior a 1/6 na segunda fase (Tema 1.172/STJ); HC não conhecido, ordem de ofício para reduzir a pena de 1 ano e 6 meses para 1 ano e 2 meses, mantida a negativa de substituição por restritivas de direitos.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1142142.pdf

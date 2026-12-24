@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 52 de 128 (decisões 511 a 520)
+# Acervo de Jurisprudência — Cury Advogados — parte 52 de 132 (decisões 511 a 520)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1163 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1198 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,61 +8,62 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 511. AgRg no HC nº 1134651 / SP (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: O art. 118, § 2º, da LEP exige oitiva judicial prévia para a regressão definitiva, e a oitiva administrativa não basta; anulada a homologação da falta grave e restabelecido o semiaberto, ressalvada a regressão cautelar fundamentada.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1134651.pdf
-
-## 512. REsp nº 2299730 / MG (STJ)
+## 511. HC nº 1129004 / CE (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Furto
-- Resumo: O art. 155, § 2º, do CP reconhece o furto privilegiado quando o réu é primário e o valor não supera o salário mínimo da época; redução de 2/3 aplicada.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2299730.pdf
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
+- Resumo: Testemunho de ouvir dizer cuja fonte originária não foi identificada nem ouvida, somado a confissão extrajudicial de corréu não ratificada em juízo, não alcança o standard da pronúncia (arts. 155 e 414 do CPP); paciente despronunciado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1129004.pdf
 
-## 513. RHC nº 248833 / SP (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Organização criminosa · Lavagem de dinheiro · Prisão e medidas cautelares
-- Resumo: O art. 312 do CPP exige perigo atual demonstrado; neutralizado o aparato empresarial, a posição de comando e o prognóstico abstrato de recomposição não sustentam a preventiva, substituída por cautelares diversas (arts. 319 e 320 do CPP).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-248833.pdf
+## 512. HC nº 1095765 / RS (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia
+- Resumo: Nas infrações que deixam vestígios, a falta de exame de corpo de delito, quando possível, impede a pronúncia: a materialidade deve estar demonstrada antes (art. 413 do CPP) e não se supre por promessa de prova na fase do art. 422; paciente impronunciado, sem restabelecer a condenação por lesão corporal.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1095765.pdf
 
-## 514. RHC nº 253452 / SP (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+## 513. HC nº 1144798 / TO (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
 - Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
-- Resumo: O art. 312 do CPP exige risco concreto; a gravidade abstrata do tráfico, menos de 4 g de crack e atos infracionais já extintos de réu primário não sustentam a preventiva, revogada com cautelares diversas.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-253452.pdf
+- Resumo: A variedade de drogas e o material de acondicionamento, em apreensão de cerca de 13 g, sem arma, balança, compradores ou reiteração, não fundamentam a preventiva por garantia da ordem pública, pois traduzem gravidade abstrata (arts. 313, § 2º, e 315, § 2º, III, do CPP); prisão revogada, sem exame do ingresso domiciliar e da cadeia de custódia.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144798.pdf
 
-## 515. HC nº 1144956 / PR (STJ)
+## 514. HC nº 1144169 / RJ (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Lavagem de dinheiro · Organização criminosa · Prisão e medidas cautelares
-- Resumo: A mãe de criança de até 12 anos, acusada sem violência ou grave ameaça, tem direito à prisão domiciliar (art. 318, V, do CPP) sem prova da imprescindibilidade dos cuidados maternos, que é presumida, salvo situação excepcionalíssima concretamente fundamentada; preventiva mantida como idônea, substituída por domiciliar com cautelares e monitoração.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144956.pdf
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Dosimetria
+- Resumo: Domínio territorial por facção, fama do imóvel e apreensão de drogas e arma não demonstram vínculo estável e permanente para a associação (art. 35 da Lei 11.343/2006), e as majorantes do art. 40 acima de 1/6 exigem motivação concreta, não bastando o número de incisos; absolvição restabelecida e pena do tráfico reduzida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144169.pdf
 
-## 516. HC nº 1136223 / DF (STJ)
+## 515. HC nº 1036474 / ES (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Execução penal · Roubo · Corrupção de menores
-- Resumo: Quando a sentença fixou a pena de cada crime antes de aplicar o concurso formal (art. 70 do CP), a pena "correspondente ao crime impeditivo" (art. 7º, parágrafo único, do Decreto 12.790/2025) é a individual, e não a unificada; ordem para o juízo da execução refazer o cálculo da comutação.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1136223.pdf
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
+- Resumo: Testemunho indireto de fonte desconhecida não sustenta pronúncia mesmo quando a testemunha que o prestou faleceu (art. 413 do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1036474.pdf
 
-## 517. HC nº 1114128 / ES (STJ)
-- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Homicídio qualificado · Associação para o tráfico · Dosimetria
-- Resumo: Envolvimento com o tráfico, elemento do tipo, não pode negativar a conduta social na associação para o tráfico (art. 35 da Lei 11.343/2006); HC não conhecido, ordem de ofício para reduzir a pena desse crime, mantidas as vetoriais dos homicídios tentados.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1114128.pdf
+## 516. HC nº 1125480 / SP (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Organização criminosa · Quebra de sigilo · Prova digital
+- Resumo: Condenação que usou quebra de sigilo telemático já declarada ilegal pelo STJ e o depoimento de agente da promotoria é anulada quando demonstrado o prejuízo, com desentranhamento das provas e verificação de prova autônoma; efeitos estendidos a quatro corréus em situação idêntica (art. 580 do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1125480.pdf
 
-## 518. HC nº 1145797 / SP (STJ)
-- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Execução penal
-- Resumo: O recolhimento domiciliar noturno e nos dias de folga, imposto como cautelar, é detraído da pena (art. 42 do CP; Tema 1.155/STJ), mas não vale para fins de benefícios; ordem concedida em parte só para retificar o cálculo, em regime fechado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145797.pdf
+## 517. HC nº 1135398 / CE (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Homicídio qualificado · Organização criminosa · Tribunal do Júri · Pronúncia · Testemunho indireto
+- Resumo: Pronúncia apoiada em testemunhos indiretos de policiais, em vítima retratada em juízo e em depoimento só do inquérito não atinge o standard do art. 413 do CPP; impronunciado o paciente (apontado como mandante), cessa a competência do Júri para o crime conexo de organização criminosa, remetido ao juízo singular, que reavalia a preventiva (arts. 155, 414 e 81, parágrafo único, do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1135398.pdf
 
-## 519. AgRg no HC nº 1133425 / SC (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
-- Resumo: Contatos com terceiros, ocultação, fracionamento e conhecimento policial prévio não formalizado, em monitoramento de um dia e com 2,08 g de crack, não provam dedicação criminosa (art. 33, § 4º, da Lei 11.343/2006), e condenação por fato posterior não é maus antecedentes (Súm. 444/STJ); HC não conhecido, ordem de ofício para aplicar o redutor de 2/3 (1 ano, 11 meses e 10 dias, regime aberto).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1133425.pdf
+## 518. HC nº 1097932 / PE (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Reconhecimento de pessoa · Pronúncia · Testemunho indireto
+- Resumo: Reconhecimento fotográfico inválido e relatos indiretos sem fonte identificada não sustentam pronúncia (arts. 155 e 413 do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1097932.pdf
 
-## 520. HC nº 1135042 / BA (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
-- Resumo: Intimação feita em nome do advogado substabelecente, sem considerar o substabelecimento sem reservas aos patronos que apresentaram as razões da apelação, é nulidade com prejuízo à defesa; ordem concedida para anular o trânsito em julgado e o julgamento, com nova intimação da defesa constituída.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1135042.pdf
+## 519. HC nº 1124590 / CE (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
+- Resumo: Pronúncia não se sustenta em delação de corréu colhida só no inquérito e sem corroboração quanto ao paciente (arts. 155 e 413 do CPP); o acerto do delator sobre um executor não transfere credibilidade à parte que atribui ao paciente a ordem do crime; despronunciado, sem prejuízo de nova denúncia com prova nova.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1124590.pdf
+
+## 520. HC nº 1106782 / RS (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
+- Resumo: Pronúncia de suposto mandante fundada em relato policial de segundo grau, em delação de coautora não ratificada em juízo e na fama de chefe de facção não atinge o standard do art. 413 (arts. 155 e 413 do CPP; Tema 1.260/STJ); despronunciado, sem extensão aos corréus.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1106782.pdf

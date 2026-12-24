@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 14 de 128 (decisões 131 a 140)
+# Acervo de Jurisprudência — Cury Advogados — parte 14 de 132 (decisões 131 a 140)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1163 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1198 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,88 +8,105 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 131. HC nº 1151394 / RJ (STJ)
+## 131. AgRg no REsp nº 2286749 / MG (STJ)
+- Decisão colegiada. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 15/12/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Confissão espontânea · Dosimetria
+- Resumo: A confissão qualificada (com alegação de excludente) atrai a atenuante do art. 65, III, d, do CP, em menor proporção e sem preponderância (Tema 1.194/STJ); agravo regimental não serve para controle de constitucionalidade de tese repetitiva. Agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2286749.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL EM RECURSO ESPECIAL. ATENUANTE DA CONFISSÃO ESPONTÂNEA QUALIFICADA. TEMA REPETITIVO 1.194/STJ. AGRAVO REGIMENTAL DESPROVIDO.
+  > I. Caso em exame
+  > 1. Agravo regimental interposto contra decisão monocrática que deu provimento a recurso especial para reconhecer a atenuante da confissão espontânea, na forma qualificada, e readequar a pena do recorrente.
+  > 2. Condenação pelo Tribunal do Júri por homicídio qualificado consumado e tentado, com pena inicialmente fixada em 22 anos e 4 meses de reclusão, posteriormente redimensionada, em apelação, para 20 anos e 4 meses de reclusão mediante aplicação da fração máxima de 2/3 pela tentativa.
+  > 3. Reconhecimento da atenuante da confissão espontânea com fundamento no Tema Repetitivo 1.194/STJ e na Súmula 545 do STJ, inclusive nas hipóteses de confissão qualificada, com aplicação em menor proporção e sem preponderância.
+  > 4. Alegação de divergência do Tema 1.194/STJ em relação à orientação do Supremo Tribunal Federal sobre confissão qualificada; invocação dos princípios da individualização da pena e da proporcionalidade (CF/1988, art. 5º, XLVI e LIV); pedido de afastamento da atenuante quanto ao homicídio consumado e de restabelecimento da pena total, com prequestionamento constitucional.
+  > II. Questão em discussão
+  > 5. Há duas questões em discussão: (i) saber se a atenuante da confissão espontânea incide quando a confissão é qualificada, com invocação de excludente de ilicitude ou culpabilidade, e independentemente de sua utilização para formar o convencimento; e (ii) saber se o agravo regimental é via adequada para afastar, por controle de constitucionalidade, tese fixada em recurso repetitivo pelo Superior Tribunal de Justiça.
+  > III. Razões de decidir
+  > 6. A Terceira Seção, no julgamento do REsp 2.001.973/RS (Tema 1.194), firmou tese vinculante de que a confissão espontânea, prevista no art. 65, III, d, do Código Penal, é apta a abrandar a pena independentemente de ter sido utilizada na formação do convencimento, desde que não haja retratação ou, havendo, que a confissão tenha servido à apuração dos fatos.
+  > 7. A confissão qualificada, em que o agente admite os fatos e invoca excludente, está abrangida pela atenuante, a qual deve ser aplicada em menor proporção e sem preponderância no concurso com agravantes quando o fato confessado for tipificado com menor pena ou caracterizar excludentes.
+  > 8. A modulação da intensidade da atenuante na confissão qualificada concretiza a individualização da pena e respeita a proporcionalidade, ao permitir a valoração do efetivo grau de colaboração do acusado para a elucidação dos fatos.
+  > 9. O agravo regimental não se presta ao controle de constitucionalidade de tese fixada em recurso repetitivo; eventual contrariedade com precedentes do Supremo Tribunal Federal deve ser suscitada pelas vias próprias, notadamente por meio de recurso extraordinário.
+  > 10. Inexistem argumentos novos aptos a infirmar os fundamentos da decisão agravada, que permanece hígida.
+  > IV. Dispositivo
+  > 11. Resultado do Julgamento: Agravo regimental desprovido.
+  > (AgRg no REsp n. 2.286.749/MG, relator Ministro Messod Azulay Neto, Quinta Turma, julgado em 10/12/2026, DJEN de 15/12/2026.)
+
+## 132. AREsp nº 3268443 / PR (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 15/12/2026.
+- Crime / Tema: Estupro de vulnerável
+- Resumo: A condenação da mãe por estupro de vulnerável por omissão (arts. 217-A e 13, § 2º, a, do CP) exige prova da omissão dolosa e da possibilidade concreta de evitar o resultado; a posição de garante e a ciência do relacionamento não bastam. Ré absolvida por HC de ofício (art. 386, VII, do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3268443.pdf
+
+## 133. REsp nº 2219640 / SC (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/12/2026.
+- Crime / Tema: Crimes ambientais
+- Resumo: A reparação mínima do art. 387, IV, do CPP exige pedido expresso com indicação do valor na denúncia, salvo na violência doméstica contra a mulher (REsp 1.986.672/SC, Terceira Seção). Excluída a reparação por dano ambiental; condenação mantida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2219640.pdf
+- Ementa oficial:
+  > RECURSO ESPECIAL. CRIME AMBIENTAL. ART. 387, IV, DO CPP. FIXAÇÃO DE VALOR MÍNIMO PARA REPARAÇÃO DOS DANOS AMBIENTAIS. PEDIDO EXPRESSO NA DENÚNCIA SEM INDICAÇÃO DO MONTANTE PRETENDIDO. IMPOSSIBILIDADE. ENTENDIMENTO DA TERCEIRA SEÇÃO NO RESP N. 1.986.672/SC. NECESSIDADE DE PRÉVIA INDICAÇÃO DO QUANTUM INDENIZATÓRIO PARA ASSEGURAR O CONTRADITÓRIO E A AMPLA DEFESA. VALOR ARBITRADO COM BASE EM LAUDO PERICIAL PRODUZIDO NO CURSO DA AÇÃO PENAL. IRREGULARIDADE. EXCLUSÃO DA REPARAÇÃO MÍNIMA QUE SE IMPÕE.
+  > 1. A fixação do valor mínimo para reparação dos danos prevista no art. 387, IV, do CPP exige, ressalvada a hipótese de violência doméstica e familiar contra a mulher, pedido expresso e indicação do montante pretendido na denúncia.
+  > 2. Não supre tal exigência a formulação de pedido genérico com remissão à futura produção de prova pericial para quantificação do dano.
+  > 3. Hipótese em que o próprio acórdão recorrido reconheceu a inexistência de valor determinado na denúncia, tendo a indenização sido arbitrada posteriormente com fundamento em laudo técnico.
+  > 4. Aplicação da orientação firmada pela Terceira Seção no REsp n. 1.986.672/SC.
+  > 5. Recurso especial provido para excluir da condenação a fixação do valor mínimo de reparação dos danos ambientais, mantidos os demais termos do acórdão recorrido.
+  > (REsp n. 2.219.640/SC, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 10/12/2026, DJEN de 15/12/2026.)
+
+## 134. REsp nº 2288255 / PR (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/12/2026.
+- Crime / Tema: Tráfico de drogas · Dosimetria · Revisão criminal
+- Resumo: Quantidade ínfima de droga (24 g de maconha em 114 invólucros) não autoriza elevar a pena-base (art. 42 da Lei 11.343/2006; Tema 1.262/STJ). Pena-base no mínimo; mantida a fração maior pela multirreincidência.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2288255.pdf
+- Ementa oficial:
+  > RECURSO ESPECIAL. REVISÃO CRIMINAL. TRÁFICO DE DROGAS. DOSIMETRIA DA PENA. ART. 42 DA LEI N. 11.343/2006. APREENSÃO DE 24 G DE MACONHA FRACIONADOS EM 114 INVÓLUCROS. QUANTIDADE ÍNFIMA DE ENTORPECENTE. TEMA 1.262/STJ. EXASPERAÇÃO DA PENA-BASE. FUNDAMENTAÇÃO INIDÔNEA. AFASTAMENTO DA VETORIAL. REINCIDÊNCIA. MULTIRREINCIDÊNCIA ESPECÍFICA. FRAÇÃO SUPERIOR A 1/6. FUNDAMENTAÇÃO CONCRETA. LEGALIDADE. REDIMENSIONAMENTO DAS PENAS PRIVATIVA DE LIBERDADE E PECUNIÁRIA DO RECORRENTE QUE SE IMPÕE.
+  > 1. Não há violação dos arts. 621, I, e 626 do CPP quando a Corte de origem admite e examina a revisão criminal, concluindo pela inexistência de ilegalidade apta a desconstituir a condenação.
+  > 2. A apreensão de apenas 24 g de maconha, ainda que fracionados em 114 invólucros, não autoriza a exasperação da pena-base, em observância à orientação firmada no Tema Repetitivo n. 1.262/STJ.
+  > 3. O fracionamento da droga constitui elemento revelador da mercancia, mas não basta, por si só, para justificar o recrudescimento da pena-base diante da ínfima quantidade apreendida.
+  > 4. É legítima a adoção de fração superior a 1/6 para a agravante da reincidência quando concretamente fundamentada na multirreincidência do agente.
+  > 5. Recurso especial parcialmente provido para afastar a valoração negativa das circunstâncias do crime e redimensionar a reprimenda.
+  > (REsp n. 2.288.255/PR, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 10/12/2026, DJEN de 15/12/2026.)
+
+## 135. AREsp nº 3341302 / SP (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 15/12/2026.
+- Crime / Tema: Execução penal
+- Resumo: Se a detração (art. 387, § 2º, do CPP) não foi feita na sentença, o juízo da execução pode aplicá-la e fixar regime mais brando: com a pena detraída abaixo de 8 anos, réu não reincidente e circunstâncias favoráveis, cabe o semiaberto. Recurso provido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3341302.pdf
+
+## 136. AREsp nº 3228603 / MG (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 15/12/2026.
+- Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
+- Resumo: Denúncia anônima sem diligências prévias, busca pessoal infrutífera e autorização verbal não comprovada não legitimam o ingresso em domicílio sem mandado; provas ilícitas e derivadas (art. 157 do CPP). Réu absolvido do tráfico.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3228603.pdf
+
+## 137. AgRg no HC nº 1124847 / SP (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/12/2026.
+- Crime / Tema: Roubo · Extorsão · Execução penal
+- Resumo: Para crimes anteriores à Lei 14.843/2024, o exame criminológico exige fundamentação concreta (Súmula 439/STJ; SV 26); gravidade abstrata, pena longa, reincidência ou falta já reabilitada não bastam, e a exigência geral do novo art. 112, § 1º, da LEP não retroage. Agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1124847.pdf
+- Ementa oficial:
+  > AGRAVO REGIMENTAL EM HABEAS CORPUS. EXECUÇÃO PENAL. PROGRESSÃO DE REGIME. IMPOSIÇÃO DO EXAME CRIMINOLÓGICO. CRIMES PRATICADOS ANTES DA LEI N. 14.843/2024. NECESSIDADE DE FUNDAMENTAÇÃO IDÔNEA. GRAVIDADE ABSTRATA DOS DELITOS, REINCIDÊNCIA OU LONGA PENA A CUMPRIR. FUNDAMENTAÇÃO INIDÔNEA. PRECEDENTES. FALTA MÉDIA REABILITADA. NOVATIO LEGIS IN PEJUS. IMPOSSIBILIDADE DE APLICAÇÃO RETROATIVA.
+  > 1. Para os crimes praticados antes da vigência da Lei n. 14.843/2024, permanece aplicável o entendimento consolidado na Súmula n. 439 do Superior Tribunal de Justiça - STJ, segundo a qual se admite o exame criminológico pelas peculiaridades do caso, desde que em decisão motivada, e na Súmula Vinculante n. 26 do Supremo Tribunal Federal - STF, que assegura ao Juízo da execução a faculdade de determinar, de modo fundamentado, a realização de exame criminológico. A exigência do exame baseada exclusivamente na gravidade abstrata do delito ou no tempo de pena remanescente não constitui fundamento idôneo; é indispensável a indicação de elementos concretos da execução penal (AgRg no HC n. 1.016.107/GO, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 12/8/2026, DJEN de 17/8/2026).
+  > 2. A gravidade abstrata do delito, a longa pena a cumprir e a reincidência não são fundamentos idôneos para exigir exame criminológico, ausentes elementos concretos e contemporâneos da execução.
+  > 3. Não justifica a imposição do exame a referência à prática de falta média já reabilitada ou de faltas graves antigas já reabilitadas.
+  > 4. Em relação ao § 1º do art. 112 da Lei de Execução Penal, com redação dada pela Lei n. 14.843/2024, a Sexta Turma desta Corte decidiu que a exigência de realização do exame criminológico para qualquer progressão de regime constitui novatio legis in pejus, pois incrementa requisito, tornando mais difícil alcançar regimes prisionais menos gravosos à liberdade. A retroatividade dessa norma se mostra inconstitucional, diante do art. 5º, XL, da Constituição Federal, e ilegal, nos termos do art. 2º do Código Penal.
+  > 5. No caso, o Tribunal não indicou elementos idôneos da execução para impor a realização do exame criminológico, mas a gravidade em abstrato do delito, o saldo de pena a cumprir e a prática de falta média reabilitada em 31/1/2024, fundamentos que não encontram aporte na jurisprudência.
+  > 6. Agravo regimental improvido.
+  > (AgRg no HC n. 1.124.847/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 10/12/2026, DJEN de 15/12/2026.)
+
+## 138. HC nº 1151394 / RJ (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 15/12/2026.
 - Crime / Tema: Roubo · Reconhecimento de pessoa
 - Resumo: O reconhecimento feito só com os dois suspeitos (show-up) é vício que pode contaminar a memória da vítima (art. 226 do CPP; Tema 1.258/STJ); sem prova independente, impõe-se a absolvição, e condenar com vítima não ouvida em juízo viola o art. 155 do CPP. Sentença absolutória restabelecida, com extensão ao corréu.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1151394.pdf
 
-## 132. HC nº 1114777 / MS (STJ)
+## 139. HC nº 1114777 / MS (STJ)
 - Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/12/2026.
 - Crime / Tema: Tráfico de drogas · Porte de drogas para consumo pessoal
 - Resumo: Quantidade ínfima (3 g de maconha e 3,9 g de cocaína), sem atos de mercancia e com réu usuário, não sustenta o tráfico; exigir da defesa a prova do consumo inverte o ônus da prova. Desclassificação para o art. 28 da Lei 11.343/2006.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1114777.pdf
 
-## 133. HC nº 1142848 / AL (STJ)
+## 140. HC nº 1142848 / AL (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 15/12/2026.
 - Crime / Tema: Tráfico de drogas · Ato infracional (ECA)
 - Resumo: Sem laudo definitivo, o auto de constatação feito por "peritos ad hoc" nomeados na delegacia, sem qualificação técnica comprovada (art. 159, § 1º, do CPP) e sem descrição de procedimento técnico, não prova a materialidade do tráfico, e outras provas não suprem o exame. Ordem concedida de ofício para absolver adolescentes do ato infracional análogo ao art. 33 da Lei 11.343/2006 (art. 386, II, do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1142848.pdf
-
-## 134. REsp nº 2217232 / SP (STJ)
-- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 15/12/2026.
-- Crime / Tema: Cannabis medicinal
-- Resumo: Laudo e receita médicos, autorização da Anvisa para importar canabidiol e curso de extração bastam para demonstrar a finalidade medicinal do cultivo de Cannabis; não se exigem os requisitos do Tema 106/STJ. Salvo-conduto restabelecido, vedadas a comercialização, a doação e a transferência a terceiros.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2217232.pdf
-
-## 135. AREsp nº 2965770 / PE (STJ)
-- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 14/12/2026.
-- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
-- Resumo: A pronúncia não pode se apoiar só em elementos do inquérito não confirmados em juízo e em testemunhos de "ouvir dizer" sem corroboração da fonte (arts. 155 e 413 do CPP; Tema 1.260/STJ), nem resolver a dúvida pelo in dubio pro societate. Réu despronunciado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2965770.pdf
-
-## 136. AREsp nº 2889508 / PB (STJ)
-- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 14/12/2026.
-- Crime / Tema: Homicídio · Tribunal do Júri · Assistente de acusação · Dosimetria
-- Resumo: No recurso da acusação, inclusive do assistente, o tribunal não pode reconhecer contra o réu o que não foi pedido (Súmula 713/STF e, por analogia, 160/STF). De ofício, afastadas as balizas do homicídio qualificado aplicadas sem pedido; pena reduzida de 10 para 5 anos, regime semiaberto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2889508.pdf
-
-## 137. AgRg no HC nº 1137259 / RJ (STJ)
-- Decisão colegiada. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 14/12/2026.
-- Crime / Tema: Roubo · Execução penal
-- Resumo: A vedação de saídas temporárias trazida pela Lei 14.843/2024 (art. 122, § 2º, da LEP) é novatio legis in pejus e não retroage; gravidade abstrata, pena longa e "prematuridade" no semiaberto não justificam negar a visita periódica ao lar (art. 123 da LEP). Agravo do MPF desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1137259.pdf
-- Ementa oficial:
-  > DIREITO PENAL E EXECUÇÃO PENAL. AGRAVO REGIMENTAL EM HABEAS CORPUS. SAÍDAS TEMPORÁRIAS. LEI N. 14.843/2024. NOVATIO LEGIS IN PEJUS. IRRETROATIVIDADE. FUNDAMENTAÇÃO IDÔNEA PARA INDEFERIMENTO. BENEFÍCIO RESTABELECIDO. AGRAVO REGIMENTAL DESPROVIDO.
-  > I. Caso em exame
-  > 1. Agravo regimental interposto pelo Ministério Público Federal contra decisão que, em habeas corpus, restabeleceu o benefício de saídas temporárias ao apenado.
-  > 2. O Juízo da execução deferiu visita periódica ao lar com base no art. 123 da LEP, registrando cumprimento de pena em regime semiaberto, lapso superior a 12 anos de execução de reprimenda total de 33 anos, inexistência de faltas disciplinares recentes, remição de dias e manutenção de vínculos familiares.
-  > 3. O Tribunal de origem deu provimento a agravo em execução ministerial e cassou a benesse, apontando longa pena remanescente, prematuridade no regime semiaberto e gravidade dos delitos; decisão concessiva de habeas corpus restabeleceu o benefício; o Ministério Público Federal agravou.
-  > II. Questão em discussão
-  > 4. As questões em discussão consistem em saber: i) se as alterações introduzidas pela Lei n. 14.843/2024 ao regime de saídas temporárias, por configurarem novatio legis in pejus, podem ser aplicadas retroativamente a fatos anteriores à sua vigência; ii) se a gravidade abstrata dos delitos, a longa pena a cumprir e a prematuridade da concessão, sem apoio em elementos concretos da execução, constituem fundamentação idônea para indeferir a visita periódica ao lar; e (ii) se, na apreciação do benefício, deve prevalecer a análise dos requisitos do art. 123 da LEP à luz dos objetivos da pena.
-  > III. Razões de decidir
-  > 5. A Lei n. 14.843/2024, ao vedar saídas temporárias a condenados por crime hediondo ou com violência ou grave ameaça contra pessoa (art. 122, § 2º, da LEP), introduz novatio legis in pejus e, por sua natureza penal, não pode retroagir para alcançar crimes praticados antes de sua vigência (CP, art. 2º, parágrafo único).
-  > 6. Benefícios da execução penal devem observar legalidade estrita e os objetivos da pena, impondo-se a análise de requisitos objetivos e subjetivos previstos no art. 123 da LEP, com base em elementos concretos da execução e no comportamento carcerário.
-  > 7. A gravidade em abstrato dos delitos, o longo tempo de pena remanescente e a alegada prematuridade no regime semiaberto não constituem fundamentos idôneos para indeferir a visita periódica ao lar, ausentes elementos concretos que indiquem incompatibilidade com os objetivos da pena.
-  > 8. No caso, o registro de inexistência de faltas disciplinares, o cumprimento contínuo da pena em regime intermediário sem intercorrências e a existência de vínculos familiares corroboram a compatibilidade do benefício com a finalidade de reinserção social.
-  > IV. Dispositivo
-  > 9. Agravo regimental desprovido.
-  > (AgRg no HC n. 1.137.259/RJ, relatora Ministra Nilsoni de Freitas (Desembargadora Convocada do TJDFT), Sexta Turma, julgado em 10/12/2026, DJEN de 14/12/2026.)
-
-## 138. AREsp nº 2972361 / SP (STJ)
-- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 14/12/2026.
-- Crime / Tema: Roubo · Dosimetria
-- Resumo: Réu primário, com pena-base no mínimo e pena inferior a 8 anos, só recebe regime mais gravoso com gravidade concreta (art. 33, § 3º, do CP; Súmulas 440/STJ e 719/STF); liberdade provisória em outros autos e presença de crianças, não valorada na dosimetria, não bastam. De ofício, afastada a cumulação das majorantes do roubo sem fundamentação concreta. Regime semiaberto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2972361.pdf
-
-## 139. AgRg no HC nº 1130947 / SP (STJ)
-- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 14/12/2026.
-- Crime / Tema: Tráfico de drogas · Armas de fogo (Estatuto do Desarmamento) · Inviolabilidade de domicílio
-- Resumo: A droga achada na busca pessoal em via pública não autoriza, por si só, entrar na casa (art. 5º, XI, da CF; Tema 280/STF); sem prova do consentimento do morador, as provas da busca domiciliar são ilícitas. Agravo do MP desprovido; mantida a apreensão da busca pessoal, sem trancamento.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1130947.pdf
-- Ementa oficial:
-  > AGRAVO REGIMENTAL NO HABEAS CORPUS. TRÁFICO DE DROGAS E POSSE IRREGULAR DE MUNIÇÃO. BUSCA DOMICILIAR. INGRESSO SEM MANDADO JUDICIAL. APREENSÃO DE DROGA EM BUSCA PESSOAL REALIZADA EM VIA PÚBLICA. CONFISSÃO INFORMAL E CONSENTIMENTO DO MORADOR NÃO COMPROVADOS. AUSÊNCIA DE FUNDADAS RAZÕES. ILICITUDE DAS PROVAS. RESSALVA DA APREENSÃO DECORRENTE DA BUSCA PESSOAL. AGRAVO REGIMENTAL NÃO PROVIDO.
-  > 1. O Plenário do Supremo Tribunal Federal, por ocasião do julgamento do RE n. 603.616/RO, com repercussão geral previamente reconhecida (Tema n. 280), assentou que "a entrada forçada em domicílio sem mandado judicial só é lícita, mesmo em período noturno, quando amparada em fundadas razões, devidamente justificadas a posteriori, que indiquem que dentro da casa ocorre situação de flagrante delito, sob pena de responsabilidade disciplinar, civil e penal do agente ou da autoridade e de nulidade dos atos praticados" (Rel. Ministro Gilmar Mendes, DJe 10/5/2016). É necessário, portanto, que as fundadas razões quanto à existência de situação flagrancial sejam anteriores à entrada na casa, ainda que essas justificativas sejam exteriorizadas posteriormente no processo.
-  > 2. Por ocasião do julgamento do HC n. 598.051/SP (Rel. Ministro Rogerio Schietti), ocorrido em 2/3/2021, a Sexta Turma desta Corte Superior, à unanimidade, propôs nova e criteriosa abordagem sobre o controle do alegado consentimento do morador para o ingresso em seu domicílio por agentes estatais. Na ocasião, decidiu-se, entre outros pontos, que o consentimento do morador, para validar o ingresso de agentes estatais em sua casa e a busca e apreensão de objetos relacionados a crime, precisa ser voluntário e livre de qualquer tipo de constrangimento ou coação, e que a prova da legalidade e da voluntariedade do consentimento incumbe, em caso de dúvida, ao Estado.
-  > 3. A mera apreensão de drogas com o paciente em via pública não autoriza, por si só, a realização de busca no interior da residência dele, porque não permite presumir a existência de mais objetos ilícitos dentro do lar, salvo quando há algum indicativo concreto de que a casa está sendo usada de base para a prática do tráfico em via pública naquele momento.
-  > 4. No caso concreto, depois de busca pessoal na qual foi encontrada certa quantidade de drogas com o acusado, ele haveria confessado aos policiais que havia mais substâncias entorpecentes em sua residência, levado os agentes até o local e autorizado o ingresso deles no imóvel. Não há, contudo, comprovação da referida confissão informal, tampouco do consentimento do acusado para a entrada dos agentes policiais na sua casa. Soa inverossímil a versão policial, ao narrar que o paciente haveria franqueado a entrada em seu domicílio, e não houve preocupação em documentar esse consentimento, quer por escrito, quer por testemunhas, quer, ainda e especialmente, por registro de áudio-vídeo.
-  > 5. Essa relevante dúvida não pode, dadas as circunstâncias concretas, ser dirimida a favor do Estado, mas a favor do titular do direito atingido (in dubio libertas). Caberia aos agentes que atuam em nome do Estado demonstrar, de modo inequívoco, que o consentimento do morador foi livremente prestado, ou que, na espécie, havia em curso na residência clara situação de comércio espúrio de droga, a autorizar o ingresso domiciliar mesmo sem consentimento válido do morador.
-  > 6. A despeito do reconhecimento da ilegalidade do ingresso na casa do paciente, tal circunstância não conduz ao imediato trancamento do processo, porquanto antes da busca domiciliar foi apreendida uma porção de dry, além de uma tesoura com vestígios da droga, na busca pessoal, a qual não foi questionada pela defesa.
-  > 7. Agravo regimental não provido.
-  > (AgRg no HC n. 1.130.947/SP, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 10/12/2026, DJEN de 14/12/2026.)
-
-## 140. AgRg no HC nº 1050592 / SP (STJ)
-- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 14/12/2026.
-- Crime / Tema: Tráfico de drogas · Busca e apreensão · Inviolabilidade de domicílio
-- Resumo: É nula a decisão que autoriza busca e apreensão domiciliar remetendo só aos "argumentos trazidos pela autoridade policial", sem indicar diligências ou elementos concretos (arts. 5º, XI, e 93, IX, da CF; art. 240, § 1º, do CPP); a droga achada depois não convalida a medida. Em reconsideração, ordem concedida de ofício: provas ilícitas e absolvição pelo tráfico.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1050592.pdf

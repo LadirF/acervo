@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 127 de 128 (decisões 1261 a 1270)
+# Acervo de Jurisprudência — Cury Advogados — parte 127 de 132 (decisões 1261 a 1270)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1163 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1198 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,102 +8,102 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 1261. Súmula nº 104 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 19/05/1994. Publicado em 26/05/1994.
-- Crime / Tema: Crimes de falso · Competência
-- Resumo: Falsificação e uso de documento falso de escola particular são da Justiça Estadual.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-104.pdf
-- Ementa oficial:
-  > Compete à Justiça Estadual o processo e julgamento dos crimes de falsificação e uso de documento falso relativo a estabelecimento particular de ensino.
-  > (Súmula n. 104, Terceira Seção, julgado em 19/5/1994, DJ de 26/5/1994.)
-
-## 1262. Súmula nº 96 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 03/03/1994. Publicado em 10/03/1994.
-- Crime / Tema: Extorsão
-- Resumo: A extorsão se consuma independentemente da obtenção da vantagem indevida (crime formal).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-96.pdf
-- Ementa oficial:
-  > O crime de extorsão consuma-se independentemente da obtenção da vantagem indevida.
-  > (Súmula n. 96, Terceira Seção, julgado em 3/3/1994, DJ de 10/3/1994.)
-
-## 1263. Súmula nº 90 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 21/10/1993. Publicado em 26/10/1993.
-- Crime / Tema: Competência
-- Resumo: Crime militar do PM vai à Justiça Militar estadual; o crime comum simultâneo, à Justiça Comum.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-90.pdf
-- Ementa oficial:
-  > Compete à Justiça Estadual Militar processar e julgar o policial militar pela prática do crime militar, e à Comum pela prática do crime comum simultâneo àquele.
-  > (Súmula n. 90, Terceira Seção, julgado em 21/10/1993, DJ de 26/10/1993.)
-
-## 1264. Súmula nº 78 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 08/06/1993. Publicado em 16/06/1993.
-- Crime / Tema: Competência
-- Resumo: Policial militar estadual é julgado pela Justiça Militar da sua corporação, ainda que o crime ocorra em outro Estado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-78.pdf
-- Ementa oficial:
-  > Compete à Justiça Militar processar e julgar policial de corporação estadual, ainda que o delito tenha sido praticado em outra unidade federativa.
-  > (Súmula n. 78, Terceira Seção, julgado em 8/6/1993, DJ de 16/6/1993.)
-
-## 1265. Súmula nº 73 (STJ)
+## 1261. Súmula nº 443 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 15/04/1993. Publicado em 20/04/1993.
-- Crime / Tema: Estelionato · Competência
-- Resumo: Moeda grosseiramente falsificada configura, em tese, estelionato, da competência da Justiça Estadual (não moeda falsa).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-73.pdf
+- Súmula aprovada pela Terceira Seção em 28/04/2010. Publicado em 13/05/2010.
+- Crime / Tema: Roubo · Dosimetria
+- Resumo: Aumento no roubo circunstanciado exige fundamentação concreta; não basta contar as majorantes.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-443.pdf
 - Ementa oficial:
-  > A utilização de papel moeda grosseiramente falsificado configura, em tese, o crime de estelionato, da competência da Justiça Estadual.
-  > (Súmula n. 73, Terceira Seção, julgado em 15/4/1993, DJ de 20/4/1993.)
+  > O aumento na terceira fase de aplicação da pena no crime de roubo circunstanciado exige fundamentação concreta, não sendo suficiente para a sua exasperação a mera indicação do número de majorantes.
+  > (Súmula n. 443, Terceira Seção, julgado em 28/4/2010, DJe de 13/5/2010.)
 
-## 1266. Súmula nº 74 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 15/04/1993. Publicado em 20/04/1993.
-- Crime / Tema: Dosimetria · Prescrição
-- Resumo: Menoridade do réu, para efeitos penais, exige prova por documento hábil.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-74.pdf
+## 1262. Súmula nº 444 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 28/04/2010. Publicado em 13/05/2010.
+- Crime / Tema: Dosimetria
+- Resumo: Inquéritos e ações penais em curso não podem agravar a pena-base.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-444.pdf
 - Ementa oficial:
-  > Para efeitos penais, o reconhecimento da menoridade do réu requer prova por documento hábil.
-  > (Súmula n. 74, Terceira Seção, julgado em 15/4/1993, DJ de 20/4/1993.)
+  > É vedada a utilização de inquéritos policiais e ações penais em curso para agravar a pena-base.
+  > (Súmula n. 444, Terceira Seção, julgado em 28/4/2010, DJe de 13/5/2010.)
 
-## 1267. Súmula nº 64 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 03/12/1992. Publicado em 09/12/1992.
-- Crime / Tema: Excesso de prazo · Prisão e medidas cautelares
-- Resumo: Excesso de prazo na instrução provocado pela defesa não é constrangimento ilegal.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-64.pdf
+## 1263. Súmula Vinculante nº 26 (STF)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula vinculante aprovada pelo Plenário em 16/12/2009. Publicado em 23/12/2009.
+- Crime / Tema: Execução penal
+- Resumo: Progressão em crime hediondo observa a inconstitucionalidade do art. 2º da Lei 8.072/1990; exame criminológico só fundamentado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sv-26.pdf
 - Ementa oficial:
-  > Não constitui constrangimento ilegal o excesso de prazo na instrução, provocado pela defesa.
-  > (Súmula n. 64, Terceira Seção, julgado em 3/12/1992, DJ de 9/12/1992.)
+  > Para efeito de progressão de regime no cumprimento de pena por crime hediondo, ou equiparado, o juízo da execução observará a inconstitucionalidade do art. 2º da Lei 8.072, de 25 de julho de 1990, sem prejuízo de avaliar se o condenado preenche, ou não, os requisitos objetivos e subjetivos do benefício, podendo determinar, para tal fim, de modo fundamentado, a realização de exame criminológico.
+  > (STF, Súmula Vinculante n. 26, Tribunal Pleno, aprovada em 16/12/2009, DJe de 23/12/2009.)
 
-## 1268. Súmula nº 62 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 19/11/1992. Publicado em 26/11/1992.
-- Crime / Tema: Competência · Crimes de falso
-- Resumo: Falsa anotação em CTPS atribuída a empresa privada é crime da Justiça Estadual.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-62.pdf
+## 1264. Súmula nº 415 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 09/12/2009. Publicado em 16/12/2009.
+- Crime / Tema: Prescrição
+- Resumo: O período de suspensão do prazo prescricional é regulado pelo máximo da pena cominada.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-415.pdf
 - Ementa oficial:
-  > Compete à Justiça Estadual processar e julgar o crime de falsa anotação na carteira de trabalho e previdência social, atribuído a empresa privada.
-  > (Súmula n. 62, Terceira Seção, julgado em 19/11/1992, DJ de 26/11/1992.)
+  > O período de suspensão do prazo prescricional é regulado pelo máximo da pena cominada.
+  > (Súmula n. 415, Terceira Seção, julgado em 9/12/2009, DJe de 16/12/2009.)
 
-## 1269. Súmula nº 59 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Corte Especial em 08/10/1992. Publicado em 14/10/1992.
-- Crime / Tema: Competência
-- Resumo: Não há conflito de competência se um dos juízos já proferiu sentença transitada em julgado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-59.pdf
+## 1265. Súmula Vinculante nº 24 (STF)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula vinculante aprovada pelo Plenário em 02/12/2009. Publicado em 11/12/2009.
+- Crime / Tema: Crimes contra a ordem tributária · Justa causa
+- Resumo: Crime material contra a ordem tributária (art. 1º, I a IV, da Lei 8.137/1990) só se tipifica após o lançamento definitivo do tributo.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sv-24.pdf
 - Ementa oficial:
-  > Não há conflito de competência se já existe sentença com trânsito em julgado, proferida por um dos juízos conflitantes.
-  > (Súmula n. 59, Corte Especial, julgado em 8/10/1992, DJ de 14/10/1992.)
+  > Não se tipifica crime material contra a ordem tributária, previsto no art. 1º, incisos I a IV, da Lei 8.137/1990, antes do lançamento definitivo do tributo.
+  > (STF, Súmula Vinculante n. 24, Tribunal Pleno, aprovada em 2/12/2009, DJe de 11/12/2009.)
 
-## 1270. Súmula nº 51 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 17/09/1992. Publicado em 24/09/1992.
-- Crime / Tema: Contravenções penais
-- Resumo: No jogo do bicho, a punição do intermediador independe de identificar apostador ou banqueiro.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-51.pdf
+## 1266. Súmula Vinculante nº 14 (STF)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula vinculante aprovada pelo Plenário em 02/02/2009. Publicado em 09/02/2009.
+- Crime / Tema: Acesso da defesa às provas
+- Resumo: A defesa tem direito de acesso amplo aos elementos de prova já documentados na investigação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sv-14.pdf
 - Ementa oficial:
-  > A punição do intermediador, no jogo do bicho, independe da identificação do "apostador" ou do "banqueiro".
-  > (Súmula n. 51, Terceira Seção, julgado em 17/9/1992, DJ de 24/9/1992.)
+  > É direito do defensor, no interesse do representado, ter acesso amplo aos elementos de prova que, já documentados em procedimento investigatório realizado por órgão com competência de polícia judiciária, digam respeito ao exercício do direito de defesa.
+  > (STF, Súmula Vinculante n. 14, Tribunal Pleno, aprovada em 2/2/2009, DJe de 9/2/2009.)
+
+## 1267. Súmula Vinculante nº 11 (STF)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula vinculante aprovada pelo Plenário em 13/08/2008. Publicado em 22/08/2008.
+- Crime / Tema: Prisão e medidas cautelares · Nulidade processual
+- Resumo: Algemas só com resistência, receio de fuga ou perigo, justificados por escrito, sob pena de nulidade da prisão ou do ato.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sv-11.pdf
+- Ementa oficial:
+  > Só é lícito o uso de algemas em casos de resistência e de fundado receio de fuga ou de perigo à integridade física própria ou alheia, por parte do preso ou de terceiros, justificada a excepcionalidade por escrito, sob pena de responsabilidade disciplinar, civil e penal do agente ou da autoridade e de nulidade da prisão ou do ato processual a que se refere, sem prejuízo da responsabilidade civil do Estado.
+  > (STF, Súmula Vinculante n. 11, Tribunal Pleno, aprovada em 13/8/2008, DJe de 22/8/2008.)
+
+## 1268. Súmula nº 347 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 23/04/2008. Publicado em 29/04/2008.
+- Crime / Tema: Prisão e medidas cautelares
+- Resumo: O conhecimento da apelação do réu independe de sua prisão.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-347.pdf
+- Ementa oficial:
+  > O conhecimento de recurso de apelação do réu independe de sua prisão.
+  > (Súmula n. 347, Terceira Seção, julgado em 23/4/2008, DJe de 29/4/2008.)
+
+## 1269. Súmula nº 341 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 27/06/2007. Publicado em 13/08/2007.
+- Crime / Tema: Execução penal
+- Resumo: Frequência a curso de ensino formal dá remição de pena no regime fechado ou semiaberto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-341.pdf
+- Ementa oficial:
+  > A freqüência a curso de ensino formal é causa de remição de parte do tempo de execução de pena sob regime fechado ou semi-aberto.
+  > (Súmula n. 341, Terceira Seção, julgado em 27/6/2007, DJ de 13/8/2007.)
+
+## 1270. Súmula nº 342 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 27/06/2007. Publicado em 13/08/2007.
+- Crime / Tema: Ato infracional (ECA)
+- Resumo: No procedimento socioeducativo, é nula a desistência de outras provas diante da confissão do adolescente.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-342.pdf
+- Ementa oficial:
+  > No procedimento para aplicação de medida sócio-educativa, é nula a desistência de outras provas em face da confissão do adolescente.
+  > (Súmula n. 342, Terceira Seção, julgado em 27/6/2007, DJ de 13/8/2007.)

@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 65 de 128 (decisões 641 a 650)
+# Acervo de Jurisprudência — Cury Advogados — parte 65 de 132 (decisões 641 a 650)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1163 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1198 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,62 +8,81 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 641. HC nº 1144287 / SC (STJ)
-- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 18/11/2026.
+## 641. AREsp nº 3101127 / DF (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Abuso de autoridade e tortura · Reconhecimento de pessoa
+- Resumo: A inobservância do art. 226 do CPP invalida o reconhecimento como prova da autoria (Tema 1.258/STJ); cassada a condenação do recorrente, para o Tribunal reexaminar se há prova independente.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3101127.pdf
+
+## 642. REsp nº 2236562 / RS (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Tráfico de drogas · Armas de fogo (Estatuto do Desarmamento) · Fundada suspeita · Busca e apreensão
+- Resumo: Infração administrativa de trânsito, sem comportamento suspeito prévio, não constitui fundada suspeita para busca pessoal e veicular (arts. 240, § 2º, e 244 do CPP); mantida a absolvição.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2236562.pdf
+- Ementa oficial:
+  > RECURSO ESPECIAL. PENAL. PROCESSO PENAL. TRÁFICO DE DROGAS. PORTE ILEGAL DE ARMA DE FOGO. BUSCA PESSOAL E VEICULAR. AUSÊNCIA DE FUNDADA SUSPEITA. ILICITUDE DAS PROVAS. ABSOLVIÇÃO MANTIDA.
+  > 1. Trata-se de recurso especial interposto contra acórdão que absolveu o réu, de ofício, em razão da nulidade da busca pessoal e veicular por ausência de fundada suspeita.
+  > 2. A questão controvertida consiste em definir se a abordagem motivada unicamente por infração administrativa de trânsito (placa de identificação dobrada), sem comportamento suspeito prévio do agente, autoriza a busca pessoal e a subsequente revista no baú da motocicleta sob alegada confissão informal.
+  > 3. Nos termos do art. 240, § 2º, e do art. 244, ambos do Código de Processo Penal, a busca pessoal sem mandado judicial exige fundada suspeita de que o indivíduo oculte consigo armas ou objetos ilícitos, não bastando a mera constatação de irregularidade administrativa de trânsito.
+  > 4. A suposta confissão informal do réu sobre a posse de drogas e arma no baú do veículo, logo após busca pessoal infrutífera, carece de verossimilhança e de comprovação idônea por meio de registro audiovisual, cujo ônus probatório incumbe ao Estado.
+  > 5. Recurso especial improvido.
+  > (REsp n. 2.236.562/RS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
+
+## 643. REsp nº 2185167 / GO (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Estupro de vulnerável
+- Resumo: Recurso do MP não conhecido por falta de impugnação específica e reexame de prova; mantida a extinção da ação penal por coisa julgada (segunda denúncia sobre fato já julgado, sem aditamento).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2185167.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. RECURSO ESPECIAL. ESTUPRO DE VULNERÁVEL. AÇÃO PENAL EXTINTA NO JULGAMENTO DA APELAÇÃO. COISA JULGADA MATERIAL RECONHECIDA PELO TRIBUNAL DE ORIGEM. DUPLA PERSECUÇÃO PELOS MESMOS FATOS. SEGUNDA DENÚNCIA ALCANÇANDO O MESMO EVENTO JÁ ABRANGIDO NA PRIMEIRA AÇÃO PENAL. EXTENSÃO TEMPORAL DOS ABUSOS APURADA NA PRIMEIRA INSTRUÇÃO. NECESSIDADE DE ADITAMENTO DA DENÚNCIA. IMPUGNAÇÃO RECURSAL GENÉRICA. INOBSERVÂNCIA DA DIALETICIDADE RECURSAL. INCIDÊNCIA DA SÚMULA 283/STF. PRETENSÃO QUE DEMANDA REVOLVIMENTO DA MOLDURA FÁTICO-PROBATÓRIA. INCIDÊNCIA DA SÚMULA 7/STJ. Recurso especial não conhecido.
+  > (REsp n. 2.185.167/GO, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
+
+## 644. REsp nº 2256155 / MG (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Violência doméstica
+- Resumo: Segundo a premissa fixada pelo TJMG, o consentimento da vítima para contato sobre a guarda da filha, sem dolo de perturbá-la, afasta a tipicidade do art. 24-A da Lei 11.340/2006; recurso do MP desprovido por maioria (Súmula 7/STJ) e mantida a absolvição.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2256155.pdf
+- Ementa oficial:
+  > RECURSO ESPECIAL. DIREITO PENAL E PROCESSUAL PENAL. AMEAÇA E DESCUMPRIMENTO DE MEDIDAS PROTETIVAS. VIOLAÇÃO DO ART. 24-A DA LEI N. 11.340/2006. CONSENTIMENTO DA VÍTIMA. CONTATOS PARA TRATAR DA GUARDA DA FILHA. ANUÊNCIA RECONHECIDA PELO ACÓRDÃO. AUSÊNCIA DE DOLO DE PERTURBAR A INTEGRIDADE. ATIPICIDADE DA CONDUTA. ABSOLVIÇÃO COM FUNDAMENTO NO ART. 386, III, DO CPP. PRECEDENTES DO STJ. TESE DE RESTABELECIMENTO DA CONDENAÇÃO. ÓBICE DA SÚMULA 7/STJ. NECESSIDADE DE REEXAME FÁTICO-PROBATÓRIO.
+  > 1. No que se refere à tese recursal sobre o consentimento da vítima e a tipicidade do art. 24-A da Lei n. 11.340/2006, o voto condutor absolveu o recorrido com base em duas premissas essenciais: (i) anuência da vítima no contato mantido com o recorrido, exclusivamente para decidirem sobre questões atinentes à guarda da filha que possuem em comum; e (ii) ausência de dolo de perturbar a integridade física ou psíquica da ofendida, pois ele queria, tão somente, buscar a filha para passear e, assim que o fez, logo saiu do local.
+  > 2. Nos termos da jurisprudência desta Corte Superior, o consentimento da vítima para aproximação afasta ameaça ou lesão ao bem jurídico tutelado pelo art. 24-A, o que impõe o reconhecimento da atipicidade da conduta e absolvição com fundamento no art. 386, III, do Código de Processo Penal. Precedente.
+  > 3. Embora o recurso pretenda afastar a premissa de anuência da vítima no contato fixada no acórdão, à luz do voto vencido que registrou a não autorização para aproximação à residência; e redefinir o dolo do art. 24-A a partir do conhecimento e da voluntariedade do descumprimento. O acórdão recorrido, idoneamente, firmou a absolvição com base em consentimento para contatos strictu sensu ligados à guarda da filha e na ausência de intenção de importunar – qualificando a conduta como atípica –, em consonância com precedentes desta Corte que afastam a tipicidade do art. 24-A quando comprovado o consentimento da vítima.
+  > 4. O acórdão recorrido fixou, como premissa fática, que houve anuência da vítima para contatos exclusivamente atinentes à guarda da filha comum, bem como que a aproximação do recorrido teve a finalidade de buscar a criança e, após, se retirar. A tese recursal – de que o consentimento não pode ser presumido e de que jamais houve autorização para aproximação à residência – pretende afastar essa premissa, apoiando-se inclusive em trechos do voto vencido, o que demandaria reavaliação do conjunto fático-probatório para redefinir o alcance e a extensão do alegado consentimento, providência vedada na via especial.
+  > 5. Recurso especial improvido.
+  > (REsp n. 2.256.155/MG, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 12/11/2026, DJEN de 18/11/2026.)
+
+## 645. AREsp nº 3402258 / SP (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Direito ao silêncio · Dosimetria
+- Resumo: A ausência de confissão não restringe a minorante do tráfico privilegiado, sob pena de punir o exercício da não autoincriminação, e natureza e quantidade não expressivas, sem fundamentação concreta adicional, não justificam fração inferior a 2/3 (art. 33, § 4º, da Lei 11.343/2006); agravo não conhecido, mas concedido habeas corpus de ofício para aplicar 2/3.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3402258.pdf
+
+## 646. AREsp nº 3367964 / MT (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Tráfico de drogas · Testemunho indireto · Dosimetria
+- Resumo: A majorante do art. 40, VI, da Lei 11.343/2006 não se sustenta apenas em declarações extrajudiciais do adolescente, não confirmadas em juízo, e no testemunho policial que as repete (art. 155 do CPP); afastado o aumento e restabelecida a pena da sentença.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3367964.pdf
+
+## 647. REsp nº 2289287 / SC (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
-- Resumo: Natureza e quantidade da droga devem ser vistas em conjunto ao modular a minorante do art. 33, § 4º, e 8,1 g de cocaína é montante inerente ao tipo; fração elevada a 2/3 de ofício, mantida a condenação por tráfico.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144287.pdf
+- Resumo: Quantidade de droga não exacerbada (14,5 g de MDMA e 5,1 g de cocaína), ainda que de natureza altamente deletéria, não justifica limitar a minorante a 1/3; aplicada a fração de 2/3 (art. 33, § 4º, da Lei 11.343/2006).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2289287.pdf
 
-## 642. HC nº 1134947 / CE (STJ)
+## 648. AREsp nº 3397208 / ES (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
+- Crime / Tema: Tráfico de drogas · Dosimetria
+- Resumo: Natureza da droga e quantia apreendida, usadas para afastar o tráfico privilegiado, não podem exasperar também a pena-base como circunstâncias do crime; decotada a vetorial, pena reduzida para 5 anos e 1 mês, mantidos o regime fechado e a condenação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3397208.pdf
+
+## 649. REsp nº 2289854 / SP (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
-- Resumo: A pronúncia não se sustenta só em elementos do inquérito e em testemunho indireto, mesmo ratificado em juízo (CPP, arts. 155 e 413; Tema 1.260/STJ); paciente impronunciado de ofício.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1134947.pdf
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria · Ato infracional (ECA)
+- Resumo: Registro de ato infracional análogo ao tráfico, sem contextualização temporal nem das circunstâncias, não evidencia dedicação a atividades criminosas; reconhecido o tráfico privilegiado em 2/3 (15,94 g de crack), com regime aberto e restritivas (SV 59); mantida a majorante do art. 40, III.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2289854.pdf
 
-## 643. HC nº 1130211 / SP (STJ)
+## 650. AREsp nº 3428403 / SC (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Organização criminosa · Crimes contra a saúde pública e as relações de consumo · Prisão e medidas cautelares · Excesso de prazo
-- Resumo: A demora estatal em citar o réu preso (CPP, art. 360), sem relação com a complexidade da causa, configura excesso de prazo (CF, art. 5º, LXXVIII); preventiva relaxada e substituída por cautelares.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1130211.pdf
-
-## 644. RHC nº 231846 / SP (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Corrupção passiva
-- Resumo: A sustentação oral é assegurada por lei federal (Lei 8.906/1994, art. 7º, § 2º-B, VI) no agravo contra decisão monocrática que não conhece de habeas corpus, e o regimento local não a afasta; anulado o julgamento do agravo para novo, com intimação da defesa.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-231846.pdf
-
-## 645. HC nº 1145096 / SP (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Furto · Prisão e medidas cautelares
-- Resumo: A preventiva não se sustenta em escalada (qualificadora do furto), antecedentes remotos, fuga imediata ao flagrante e situação de rua e dependência química (arts. 312, § 4º, e 282, § 6º, do CPP); revogada de ofício, com cautelares diversas.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145096.pdf
-
-## 646. HC nº 1144312 / SP (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Furto · Execução penal
-- Resumo: Se o tribunal não determina a guia de execução provisória, a defesa fica impedida de pedir detração e benefícios ao juízo da execução; HC não conhecido, mas concedida ordem de ofício para expedi-la com urgência (detração e regime não apreciados).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144312.pdf
-
-## 647. HC nº 1132979 / SP (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Roubo · Associação criminosa · Corrupção de menores · Reconhecimento de pessoa · Revisão criminal
-- Resumo: Reconhecimento viciado (art. 226 do CPP) e sua repetição em juízo não bastam como prova independente da autoria sem exame de regularidade (Tema 1.258/STJ); cassado o acórdão que indeferiu a revisão criminal, para novo julgamento, sem absolvição imediata.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1132979.pdf
-
-## 648. HC nº 1131542 / SP (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
-- Resumo: A pronúncia não pode se apoiar só em elementos do inquérito e em testemunho indireto (art. 155 do CPP), e motivo ou relacionamento não indicam autoria; cassado o acórdão do RESE e impronunciado o paciente.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1131542.pdf
-
-## 649. HC nº 1107987 / AM (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Organização criminosa · Cabimento do HC · Prisão e medidas cautelares
-- Resumo: O tribunal deve examinar habeas corpus contra decreto preventivo sem exigir pedido prévio de revogação ao juízo que o expediu; determinada análise do mérito.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1107987.pdf
-
-## 650. HC nº 1127658 / SP (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 18/11/2026.
-- Crime / Tema: Organização criminosa · Lavagem de dinheiro · Prisão e medidas cautelares
-- Resumo: Trocar cautelares diversas já cumpridas por prisão exige fato superveniente (art. 282, §§ 5º e 6º, do CPP), e não releitura de fatos anteriores; revogada de ofício a preventiva, com cautelares diversas, pois o risco ligado a cargo extinto foi neutralizado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1127658.pdf
+- Crime / Tema: Homicídio · Outros crimes · Dosimetria
+- Resumo: Concurso de crimes não motiva a culpabilidade negativa em outro delito, pois o réu já responde pelo concurso material; excluída a vetorial, a pena do incêndio cai para 4 anos (art. 59 do CP), mantida a dosimetria do homicídio.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3428403.pdf
