@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 76 de 132 (decisões 751 a 760)
+# Acervo de Jurisprudência — Cury Advogados — parte 76 de 138 (decisões 751 a 760)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1198 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1257 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,87 +8,62 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 751. ARE nº 1.628.737 / SP (STF)
-- Decisão monocrática. Relator: Min. Nunes Marques. Segunda Turma. Publicado em 12/11/2026.
-- Resumo: Agravo do MP em RE negado por falta de prequestionamento (Súmulas 282 e 356/STF); mantido o acórdão do STJ que restabeleceu a absolvição pelo júri.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1628737.pdf
+## 751. REsp nº 2298966 / CE (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 16/11/2026.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Prova digital
+- Resumo: Sem prova de atos de traficância do próprio réu, impõe-se a absolvição do tráfico, ainda que mantida a condenação por associação. Recurso parcialmente provido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2298966.pdf
 
-## 752. ARE nº 1.630.299 / PR (STF)
-- Decisão monocrática. Relator: Min. Nunes Marques. Segunda Turma. Publicado em 12/11/2026.
-- Crime / Tema: Peculato
-- Resumo: Agravo do MP em RE negado por falta de prequestionamento (Súmula 282/STF); mantido o acórdão do TJPR que cassou a sentença por se basear em interceptação e quebra de sigilo declaradas ilícitas em HC de corréu, com nova sentença sem essa prova.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1630299.pdf
+## 752. REsp nº 2090913 / RN (STJ)
+- Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 16/11/2026.
+- Crime / Tema: Crimes contra a Administração Pública
+- Resumo: Os crimes do art. 1º, IV e V, do Decreto-Lei 201/1967 exigem dolo específico; reconhecido só o dolo genérico na origem, o ex-prefeito é absolvido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2090913.pdf
 
-## 753. ARE nº 1.630.300 / RS (STF)
-- Decisão monocrática. Relator: Min. Nunes Marques. Segunda Turma. Publicado em 12/11/2026.
+## 753. RE nº 1.621.808 / CE (STF)
+- Decisão monocrática. Relator: Min. Alexandre de Moraes. Primeira Turma. Publicado em 16/11/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia
+- Resumo: RE do MP sem seguimento (repercussão geral não demonstrada, ofensa reflexa e Súmula 279/STF): fica a impronúncia concedida pelo STJ em HC, por falta de indícios de participação de quem só emprestou a caçamba usada na emboscada.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1621808.pdf
+
+## 754. ARE nº 1.632.960 / RO (STF)
+- Decisão monocrática. Relator: Min. Luiz Fux. Segunda Turma. Publicado em 16/11/2026.
+- Crime / Tema: Crimes contra a Administração Pública · Prescrição
+- Resumo: Agravo do MPF desprovido: saber se houve abolitio criminis da majorante do art. 84, § 2º, da Lei 8.666/1993, revogada pela Lei 14.133/2021, é matéria infraconstitucional. O STF não decide a tese; fica o acórdão do STJ que decotou a majorante e declarou a prescrição retroativa.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1632960.pdf
+
+## 755. Rcl nº 102.180 / SP (STF)
+- Decisão monocrática. Relator: Min. Dias Toffoli. Segunda Turma. Publicado em 16/11/2026.
 - Crime / Tema: Execução penal
-- Resumo: Recurso do MP contra a progressão em prisão domiciliar sem monitoramento eletrônico desprovido, por falta de prequestionamento e reexame de fatos (Súmulas 282 e 279/STF); mantido o acórdão do TJRS.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1630300.pdf
+- Resumo: Reclamação do MP sem seguimento: o STJ não afronta a SV 26 ao dispensar o exame criminológico exigido só por gravidade abstrata, pena longa e falta antiga já reabilitada. O relator segue a Segunda Turma, com ressalva pessoal. Mantida a progressão de regime.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-102180.pdf
 
-## 754. HC nº 1142147 / RS (STJ)
-- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 11/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: Na unificação de penas, a prestação pecuniária só deixa de ser mantida se for incompatível com o cumprimento simultâneo da pena de prisão, e é compatível até com o regime semiaberto; HC não conhecido, mas ordem concedida de ofício para afastar a reconversão.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1142147.pdf
+## 756. HC nº 277.901 / SP (STF)
+- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 16/11/2026.
+- Crime / Tema: Tráfico de drogas · Execução penal
+- Resumo: Em caso excepcional, a mãe condenada ao semiaberto, com quatro filhos menores de 12 anos (um bebê em amamentação, com acompanhamento médico) e sem outra pessoa apta a cuidar deles, pode cumprir a pena em domiciliar humanitária, por extensão das razões dos arts. 318 e 318-A do CPP. Ordem concedida de ofício, superado o óbice da decisão monocrática do STJ.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-277901.pdf
 
-## 755. AgRg no HC nº 1127688 / SP (STJ)
-- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 11/11/2026.
-- Crime / Tema: Estupro de vulnerável · Revisão criminal · Testemunho indireto
-- Resumo: Retratação judicial da vítima, coerente com boletim de ocorrência da época, e falta de prova independente (os demais depoimentos só repetiam o relato dela) geram dúvida razoável. Condenado a 13 anos e 4 meses por estupro de vulnerável absolvido por HC de ofício.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1127688.pdf
+## 757. HC nº 278.535 / RJ (STF)
+- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 16/11/2026.
+- Crime / Tema: Crimes contra a ordem tributária · Dosimetria
+- Resumo: A reincidência não leva, por si, ao regime fechado (Súmula 719/STF): com a pena de 4 anos, 6 meses e 13 dias fixada pelo STJ, o regime mais grave exige motivação concreta; fixado o semiaberto. Rejeitada a reformatio in pejus: o STJ só deslocou circunstância já valorada, sem agravar a pena. Ordem parcialmente concedida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-278535.pdf
 
-## 756. HC nº 1136349 / SC (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 11/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: Automutilação e recusa de alimentação, sem incitação dos demais presos a movimento de indisciplina, não configuram a falta grave do art. 50, I, da LEP, ainda que causem agitação. Restabelecida a decisão que não homologou a falta.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1136349.pdf
+## 758. SL nº 1.967 / RS (STF)
+- Decisão monocrática. Relator: Ministro Presidente. Presidência. Publicado em 16/11/2026.
+- Crime / Tema: Homicídio qualificado · Prisão e medidas cautelares
+- Resumo: Suspensão de liminar é, em regra, incabível contra decisão em habeas corpus penal; só em caso excepcionalíssimo, e nunca como sucedâneo recursal do MP. Pedido sem seguimento; mantida a prisão domiciliar de réu pronunciado, cuja revisão exigiria reexame de fatos.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sl-1967.pdf
 
-## 757. EREsp nº 2211037 / SP (STJ)
-- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Terceira Seção. Publicado em 11/11/2026.
-- Resumo: Em recurso especial criminal, alegar negativa de prestação jurisdicional com base nos arts. 489, § 1º, e 1.022 do CPC não atrai, por si só, a Súmula 284/STF: o primeiro tem comando idêntico ao do art. 315, § 2º, do CPP e o segundo se aplica supletivamente ao art. 619 do CPP. Embargos providos; autos voltam à Sexta Turma, sem reconhecer omissão.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-eresp-2211037.pdf
-- Ementa oficial:
-  > PENAL E PROCESSO PENAL. EMBARGOS DE DIVERGÊNCIA EM RECURSO ESPECIAL. 1. DIVERGÊNCIA SOBRE INTERPRETAÇÃO ABSTRATA DE NORMA PROCESSUAL. ART. 1.043, III E § 2º, DO CPC. DISTINÇÃO EM RELAÇÃO AO EXAME CASUÍSTICO DE OMISSÃO. 2. ART. 489, § 1º, DO CPC. IDENTIDADE DE COMANDO COM O ART. 315, § 2º, DO CPP. ART. 1.022 DO CPC. APLICAÇÃO SUPLETIVA. ARTS. 3º E 619 DO CPP. 3. SÚMULA 284/STF. INAPLICABILIDADE. RETORNO DOS AUTOS À TURMA DE ORIGEM. 4. EMBARGOS DE DIVERGÊNCIA PROVIDOS.
-  > 1. O acórdão embargado não conheceu do capítulo do recurso especial relativo à negativa de prestação jurisdicional por entender que os arts. 489, § 1º, e 1.022 do CPC não incidem no processo penal, ante a disciplina específica dos arts. 315, § 2º, 381, III, e 619 do CPP, a atrair a Súmula 284/STF. Embora os embargos de divergência não se prestem a rediscutir a aplicação de regra técnica de admissibilidade nem a verificar, caso a caso, a ocorrência de omissão, a controvérsia, no caso, antecede o juízo concreto de admissibilidade e versa sobre a interpretação de normas processuais federais abstratamente consideradas, hipótese contemplada pelo art. 1.043, III e § 2º, do CPC.
-  > - A Corte Especial admite embargos de divergência quando o dissenso recai sobre a própria interpretação da regra processual, e não sobre sua aplicação ao caso concreto (AgInt nos EREsp n. 1.424.404/SP, relator Ministro Luis Felipe Salomão, relator para acórdão Ministro Herman Benjamin, Corte Especial, julgado em 4/3/2020, DJe de 17/9/2020), tendo dado provimento, em matéria criminal, a embargos opostos contra acórdão da Sexta Turma que não conhecera de agravo em recurso especial por intempestividade, para reconhecer justa causa nos termos do art. 223, § 1º, do CPC (EAREsp n. 2.068.662/DF, relator Ministro João Otávio de Noronha, Corte Especial, julgado em 20/5/2026, DJEN de 26/5/2026).
-  > - Divergência demonstrada com acórdãos da Quinta Turma que aplicam os arts. 489, § 1º, e 1.022 do CPC, em conjunto com os arts. 315 e 619 do CPP e por força do art. 3º deste diploma, para examinar no mérito alegações de negativa de prestação jurisdicional em recursos criminais (AgRg no AREsp n. 2.680.396/MG, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 5/5/2026, DJEN de 12/5/2026; AgRg no REsp n. 2.268.972/MG, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 4/8/2026, DJEN de 13/8/2026). Inaplicabilidade da Súmula 168/STJ, ante a atualidade do dissenso e a existência de julgados da própria Sexta Turma no mesmo sentido dos paradigmas.
-  > 2. A Terceira Seção assentou que se aplica o Código de Processo Civil ao processo penal quando este for omisso sobre determinada matéria (REsp n. 1.568.445/PR, relator Ministro Rogerio Schietti Cruz, relator para acórdão Ministro Ribeiro Dantas, Terceira Seção, julgado em 24/6/2020, DJe de 20/8/2020). Diversamente do que ocorre com a contagem dos prazos, exaustivamente disciplinada pelo art. 798 do CPP, a existência de dispositivo processual penal sobre o mesmo tema não afasta, por si só, o suplemento do CPC quando aquele não esgota a disciplina da matéria. Entre os dispositivos do CPP invocados pelo acórdão embargado e os do CPC, não há relação de exclusão, mas de complementaridade, que se manifesta de modo distinto em relação a cada um deles.
-  > - Quanto ao art. 489, § 1º, do CPC, não há lacuna a suprir, pois o art. 315, § 2º, do CPP reproduz-lhe o conteúdo inciso por inciso, embora situado no capítulo da prisão preventiva. Trata-se de enunciados distintos que veiculam o mesmo comando normativo, de modo que a indicação de um ou de outro não altera a substância da tese recursal. "[O] regramento inserido de forma expressa no CPP já era observado na seara criminal, com fundamento no art. 489, § 1º, do CPC c/c o art. 3º do CPP" (AgRg nos EDcl no AREsp n. 1.361.814/RJ, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 19/5/2020, DJe de 27/5/2020).
-  > - Quanto ao art. 1.022 do CPC, a aplicação é supletiva: o art. 619 do CPP enumera os vícios que autorizam os aclaratórios, mas não define quando a decisão deve ser considerada omissa, conceito densificado pelo art. 1.022, parágrafo único, II, do CPC, por remissão ao art. 489, § 1º.
-  > 3. A Súmula 284/STF não sanciona a escolha do diploma em que se localiza o enunciado normativo, mas a deficiência que impeça a exata compreensão da controvérsia. Quando o dispositivo indicado veicula o mesmo comando do preceito processual penal correspondente, ou o complementa, a tese recursal é plenamente inteligível, tanto que a própria Sexta Turma a compreendeu e a ela respondeu, ainda que sob a forma de juízo de admissibilidade. A indicação dos dispositivos do CPP constitui técnica mais adequada ao recurso de fundamentação vinculada, mas sua ausência não pode obstar o exame da pretensão, sob pena de "privilegiar a forma, em detrimento do conteúdo", exigência de instrumentalidade que assume relevo ainda maior no processo penal, em que está em jogo a liberdade.
-  > - O acolhimento da tese não implica reconhecimento de omissão no acórdão de origem, juízo casuístico que escapa ao âmbito dos embargos de divergência e compete ao órgão fracionário. Afastado o fundamento do não conhecimento, os autos devem retornar à Sexta Turma para prosseguimento do julgamento da matéria, ficando prejudicado o pedido subsidiário de aplicação do direito à espécie. O pedido de preservação da cláusula que condiciona a execução da pena ao trânsito em julgado não integra a divergência submetida à Seção.
-  > 4. Embargos de divergência providos para afastar o óbice da Súmula 284/STF no capítulo relativo à negativa de prestação jurisdicional e determinar o retorno dos autos à Sexta Turma, com a fixação da seguinte tese: "Em recurso especial criminal, a alegação de negativa de prestação jurisdicional fundada nos arts. 489, § 1º, e 1.022 do Código de Processo Civil não atrai, por si só, o óbice da Súmula 284/STF, porquanto o primeiro veicula comando idêntico ao do art. 315, § 2º, do Código de Processo Penal, e o segundo aplica-se supletivamente ao processo penal, por força do art. 3º deste diploma, para densificar o conceito de omissão previsto em seu art. 619".
-  > (EREsp n. 2.211.037/SP, relator Ministro Reynaldo Soares da Fonseca, Terceira Seção, julgado em 5/11/2026, DJEN de 11/11/2026.)
+## 759. Rcl nº 100.846 / SP (STF)
+- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 16/11/2026.
+- Crime / Tema: Organização criminosa · Furto · Prisão e medidas cautelares
+- Resumo: Gestante presa preventivamente por crime sem violência ou grave ameaça: a regra é a prisão domiciliar (HC coletivo 143.641/STF), afastada só por situação excepcional fundamentada; gestação sem alto risco e pré-natal no presídio não bastam. Reclamação procedente.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-100846.pdf
 
-## 758. AgRg no AREsp nº 3331551 / SP (STJ)
-- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 11/11/2026.
-- Crime / Tema: Estelionato · Prescrição
-- Resumo: Esgotado o limite da suspensão do prazo prescricional pelo art. 366 do CPP (máximo da pena cominada, Súmula 415/STJ), a prescrição volta a correr e, pela pena em concreto, consumou-se antes da sentença. Agravo intempestivo; punibilidade extinta de ofício.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3331551.pdf
-- Ementa oficial:
-  > PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NO AGRAVO EM RECURSO ESPECIAL. ESTELIONATO. AGRAVO EM RECURSO ESPECIAL INTEMPESTIVO. PRAZO DE 15 DIAS CORRIDOS. ART. 798 DO CPP. INTEMPESTIVIDADE RECONHECIDA PELA PRÓPRIA DEFESA. PRESCRIÇÃO DA PRETENSÃO PUNITIVA. CITAÇÃO POR EDITAL. SUSPENSÃO DO PRAZO PRESCRICIONAL (ART. 366 DO CPP). LIMITE MÁXIMO. SÚMULA 415/STJ. PENA EM CONCRETO. PRAZO DE QUATRO ANOS. LAPSO CONSUMADO ANTES DA SENTENÇA CONDENATÓRIA. ILEGALIDADE FLAGRANTE. AGRAVO REGIMENTAL NÃO PROVIDO. HABEAS CORPUS CONCEDIDO DE OFÍCIO.
-  > 1. Intimada a defesa da decisão de inadmissão do recurso especial em 4/5/2026, o agravo em recurso especial foi interposto apenas em 21/5/2026, fora do prazo de 15 dias corridos previsto no art. 994, VIII, c/ c os arts. 1.003, § 5º, e 1.042 do CPC, e no art. 798 do CPP. A intempestividade é reconhecida pelo próprio agravante e não foi comprovada causa de suspensão ou prorrogação do prazo, de modo que se mantém o não conhecimento do recurso.
-  > 2. A intempestividade do recurso não impede o exame, de ofício, de ilegalidade flagrante. Nos termos da Súmula 415/STJ, o período de suspensão do prazo prescricional decorrente do art. 366 do CPP é regulado pelo máximo da pena cominada, segundo as regras do art. 109 do Código Penal.
-  > 3. No caso, o recebimento da denúncia por estelionato (art. 171, caput, do CP, pena máxima de 5 anos) ocorreu em 5/11/2007, e o processo e o prazo prescricional foram suspensos em 10/7/2008, com fundamento no art. 366 do CPP. A suspensão do prazo prescricional estava limitada a 12 anos (art. 109, III, do CP), esgotando-se em 10/7/2020, data a partir da qual a prescrição voltou a correr, ainda que o processo tenha permanecido formalmente suspenso até 24/3/2023.
-  > 4. Fixada a pena definitiva em 1 ano, 4 meses e 10 dias de reclusão, com trânsito em julgado para a acusação, o prazo prescricional é de 4 anos (art. 109, V, c/c o art. 110, § 1º, do CP), não influindo a reincidência no prazo da prescrição da pretensão punitiva (Súmula 220/STJ). Entre 10/7/2020 e a publicação da sentença condenatória, em 19/8/2025, transcorreram mais de 4 anos, consumando-se a prescrição da pretensão punitiva, na modalidade retroativa.
-  > 5. Agravo regimental não provido. Habeas corpus concedido de ofício para declarar extinta a punibilidade do agravante, pela prescrição da pretensão punitiva, nos termos do art. 107, IV, do Código Penal.
-  > (AgRg no AREsp n. 3.331.551/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 3/11/2026, DJEN de 11/11/2026.)
-
-## 759. RE nº 1.612.829 / SP (STF)
-- Decisão colegiada. Relator: Min. André Mendonça. Segunda Turma. Publicado em 11/11/2026.
-- Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
-- Resumo: Denúncia anônima isolada, sem investigação prévia, e autorização de ingresso negada pela mãe do réu não configuram fundadas razões (Tema 280/STF). Absolvição mantida por maioria; recurso do MPF desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1612829.pdf
-- Ementa oficial:
-  > DIREITO CONSTITUCIONAL E PROCESSUAL PENAL. RECURSO EXTRAORDINÁRIO. CONDENAÇÃO POR CRIME DE TRÁFICO DE DROGAS. AUSÊNCIA DE FUNDADAS RAZÕES PARA O INGRESSO NO DOMICÍLIO. DENÚNCIA ANÔNIMA E AUTORIZAÇÃO DESMENTIDA. RECURSO DESPROVIDO.
-  > I. CASO EM EXAME Trata-se de recurso extraordinário contra acórdão do STJ que manteve negou agravo regimental e manteve a absolvição do recorrido, acusado de tráfico de drogas, tendo em vista a entrada domiciliar dos policiais não precedida de mandado e desprovida de fundadas razões.
-  > II. QUESTÕES EM DISCUSSÃO Verificar se estão presentes os óbices ao conhecimento e eventual provimento do recurso e se, de fato, o acórdão recorrido violou frontalmente os dispositivos constitucionais invocados.
-  > III. RAZÕES DE DECIDIR Consoante entendimento do Plenário desta Suprema Corte, assentado no julgamento do Tema nº 280 do ementário da Repercussão Geral, nos crimes de natureza permanente — como neste caso, o tráfico de drogas, cuja consumação e consequente flagrância se prolongam no tempo —, é dispensável o mandado judicial para o ingresso forçado na residência do acusado, desde que presentes fundadas razões, as quais devem ser justificadas a posteriori. Assim, afora a controversa autorização de entrada na residência pela mãe do recorrido, rechaçada pelo STJ, constata-se que, de fato, não houve investigação prévia, campana, visualização prévia do réu, atitude suspeita, tentativa de fuga. A denúncia anônima restou isolada. A mãe do réu negou a autorização de entrada, restando isoladas as palavras dos policiais, sem qualquer elemento de corroboração.
-  > IV. DISPOSITIVO E TESE Recurso extraordinário ao qual se nega provimento.
-  > (STF, RE n. 1.612.829/SP, relator Ministro André Mendonça, Segunda Turma, julgado em 19/10/2026, DJe de 11/11/2026.)
-
-## 760. ARE nº 1.607.672 / CE (STF)
-- Decisão monocrática. Relator: Min. André Mendonça. Segunda Turma. Publicado em 11/11/2026.
-- Crime / Tema: Homicídio qualificado · Prisão e medidas cautelares · Excesso de prazo
-- Resumo: Recurso do MP contra a substituição da preventiva por cautelares, após cerca de 7 anos e meio sem júri, sem seguimento: matéria infraconstitucional e Súmula 279/STF.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1607672.pdf
+## 760. RHC nº 279.704 / SP (STF)
+- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 16/11/2026.
+- Crime / Tema: Organização criminosa · Associação para o tráfico · Cabimento do HC
+- Resumo: HC de próprio punho do preso, levado à DPU pelo acordo de cooperação com o STJ, deve ter o mérito examinado pelo STJ, ainda que funcione como substitutivo de revisão criminal, para não esvaziar o acordo. RHC parcialmente provido; o STF não examinou o mérito e a condenação segue.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-279704.pdf

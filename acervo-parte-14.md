@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 14 de 132 (decisões 131 a 140)
+# Acervo de Jurisprudência — Cury Advogados — parte 14 de 138 (decisões 131 a 140)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1198 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1257 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,7 +8,48 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 131. AgRg no REsp nº 2286749 / MG (STJ)
+## 131. HC nº 1112047 / RS (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/12/2026.
+- Crime / Tema: Tráfico de drogas · Fundada suspeita
+- Resumo: A fundada suspeita do art. 244 do CPP exige elementos concretos anteriores à busca. No caso, o acórdão que reformou a absolvição não superou o que a sentença extraiu das imagens da abordagem, e o local de traficância não supriu a suspeita. Busca pessoal ilícita; absolvição restabelecida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1112047.pdf
+- Ementa oficial:
+  > PENAL E PROCESSUAL PENAL. HABEAS CORPUS. TRÁFICO DE DROGAS. BUSCA PESSOAL. AUSÊNCIA DE FUNDADA SUSPEITA. ART. 244 DO CÓDIGO DE PROCESSO PENAL. SENTENÇA ABSOLUTÓRIA. ANÁLISE DAS IMAGENS DA ABORDAGEM. ACÓRDÃO QUE CONSIDEROU LEGÍTIMA A BUSCA A PARTIR DA ALTERAÇÃO DE DIREÇÃO E DA SIMULAÇÃO DE CONVERSA COM PESSOA EM SACADA. CIRCUNSTÂNCIAS NÃO CONFIRMADAS PELAS IMAGENS, CONFORME CONSIGNADO NA SENTENÇA. LOCAL DE INTENSA TRAFICÂNCIA. ELEMENTO QUE, NAS CIRCUNSTÂNCIAS DO CASO, NÃO SUPRE A AUSÊNCIA DE FUNDADA SUSPEITA INDIVIDUALIZADA. ILICITUDE DA BUSCA PESSOAL. PROVAS DELA DECORRENTES. RESTABELECIMENTO DA SENTENÇA ABSOLUTÓRIA.
+  > 1. A fundada suspeita exigida pelo art. 244 do Código de Processo Penal deve decorrer de elementos concretos existentes antes da realização da busca pessoal.
+  > 2. A sentença, após examinar os registros audiovisuais apresentados pela defesa, concluiu que o paciente não havia alterado sua direção ao avistar a guarnição, mas apenas parado na via, sendo imediatamente abordado pelos policiais que se aproximavam em sentido contrário. Também consignou que as imagens não confirmavam a alegada simulação de conversa com pessoa em uma sacada e que somente um dos policiais mencionara a existência de volume na região da cintura.
+  > 3. O acórdão, ao reformar a absolvição, considerou que a alteração da dinâmica de deslocamento do paciente e a simulação de conversa, somadas à circunstância de a abordagem ter ocorrido em local de intensa traficância, caracterizariam fundada suspeita. Todavia, não afastou as constatações extraídas das imagens pelo Juízo de primeiro grau, conferindo-lhes interpretação diversa.
+  > 4. Ausente fundada suspeita, são ilícitas a busca pessoal e as provas dela decorrentes, impondo-se o restabelecimento da sentença absolutória.
+  > 5. Ordem concedida.
+  > (HC n. 1.112.047/RS, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 10/12/2026, DJEN de 15/12/2026.)
+
+## 132. REsp nº 2282706 / PR (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/12/2026.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
+- Resumo: Usar a quantidade da droga para elevar a pena-base e de novo para fixar o tráfico privilegiado no mínimo é bis in idem (art. 33, § 4º, da Lei 11.343/2006; Temas 1.154 e 1.241/STJ). Recurso provido para nova dosimetria.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2282706.pdf
+- Ementa oficial:
+  > RECURSO ESPECIAL. TRÁFICO INTERESTADUAL DE DROGAS. ART. 33, CAPUT, C/C O ART. 40, V, DA LEI N. 11.343/2006. TRÁFICO PRIVILEGIADO. ART. 33, § 4º. APREENSÃO DE 2,192 KG DE MACONHA. QUANTIDADE DO ENTORPECENTE UTILIZADA PARA EXASPERAR A PENA-BASE E, NOVAMENTE, PARA FIXAR A MINORANTE NO PATAMAR MÍNIMO. BIS IN IDEM. TEMAS 1.154 E 1.241/STJ. NECESSIDADE DE NOVA DOSIMETRIA.
+  > 1. Configura bis in idem a utilização da quantidade da droga apreendida para elevar a pena-base e, posteriormente, para fixar a causa especial de diminuição prevista no art. 33, § 4º, da Lei n. 11.343/2006 em seu patamar mínimo.
+  > 2. A natureza e a quantidade do entorpecente devem ser valoradas em apenas uma etapa da dosimetria da pena, nos termos da jurisprudência consolidada do STF e do STJ.
+  > 3. A controvérsia envolve mera revaloração jurídica dos fatos expressamente reconhecidos pelas instâncias ordinárias, dispensando revolvimento do conjunto probatório.
+  > 4. Recurso especial provido para determinar o retorno dos autos ao Tribunal de origem, a fim de que proceda à nova dosimetria da pena, utilizando a quantidade da droga apreendida em apenas uma das fases da individualização da reprimenda.
+  > (REsp n. 2.282.706/PR, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 10/12/2026, DJEN de 15/12/2026.)
+
+## 133. REsp nº 2268372 / SP (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/12/2026.
+- Crime / Tema: Execução penal · Prisão e medidas cautelares
+- Resumo: O recolhimento domiciliar noturno e nos dias de folga imposto como cautelar conta para a detração (art. 42 do CP; Tema 1.155/STJ), sem exigir equivalência com o regime da condenação. Recurso provido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2268372.pdf
+- Ementa oficial:
+  > RECURSO ESPECIAL. EXECUÇÃO PENAL. DETRAÇÃO PENAL. RECOLHIMENTO DOMICILIAR NOTURNO E NOS DIAS DE FOLGA IMPOSTO COMO MEDIDA CAUTELAR. TEMA REPETITIVO N. 1.155/STJ. COMPROMETIMENTO DO STATUS LIBERTATIS. DESNECESSIDADE DE HOMOGENEIDADE ENTRE A MEDIDA CAUTELAR E O REGIME PRISIONAL FIXADO NA CONDENAÇÃO. ACÓRDÃO RECORRIDO EM DESCONFORMIDADE COM A JURISPRUDÊNCIA DO STJ.
+  > 1. A Terceira Seção do Superior Tribunal de Justiça, no julgamento do Tema Repetitivo n. 1.155, firmou compreensão de que o período de recolhimento domiciliar noturno e nos dias de folga imposto como medida cautelar diversa da prisão deve ser computado para fins de detração penal, em observância aos princípios da proporcionalidade e do non bis in idem.
+  > 2. A restrição à liberdade de locomoção decorrente da submissão ao recolhimento domiciliar noturno e nos dias de folga caracteriza efetivo comprometimento do status libertatis, justificando o cômputo do período correspondente na pena privativa de liberdade.
+  > 3. A jurisprudência desta Corte consolidou-se no sentido de que a aplicação da detração não está condicionada à homogeneidade entre a natureza da medida cautelar cumprida e o regime prisional fixado na sentença condenatória.
+  > 4. Hipótese em que o Tribunal de origem afastou a detração do período de recolhimento domiciliar noturno e nos dias de folga por entender inexistente equivalência com a pena executada em regime semiaberto, em desacordo com a orientação firmada no Tema Repetitivo n. 1.155/STJ.
+  > 5. Recurso especial provido nos termos do dispositivo.
+  > (REsp n. 2.268.372/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 10/12/2026, DJEN de 15/12/2026.)
+
+## 134. AgRg no REsp nº 2286749 / MG (STJ)
 - Decisão colegiada. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 15/12/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri · Confissão espontânea · Dosimetria
 - Resumo: A confissão qualificada (com alegação de excludente) atrai a atenuante do art. 65, III, d, do CP, em menor proporção e sem preponderância (Tema 1.194/STJ); agravo regimental não serve para controle de constitucionalidade de tese repetitiva. Agravo do MP desprovido.
@@ -32,13 +73,13 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 11. Resultado do Julgamento: Agravo regimental desprovido.
   > (AgRg no REsp n. 2.286.749/MG, relator Ministro Messod Azulay Neto, Quinta Turma, julgado em 10/12/2026, DJEN de 15/12/2026.)
 
-## 132. AREsp nº 3268443 / PR (STJ)
+## 135. AREsp nº 3268443 / PR (STJ)
 - Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 15/12/2026.
 - Crime / Tema: Estupro de vulnerável
 - Resumo: A condenação da mãe por estupro de vulnerável por omissão (arts. 217-A e 13, § 2º, a, do CP) exige prova da omissão dolosa e da possibilidade concreta de evitar o resultado; a posição de garante e a ciência do relacionamento não bastam. Ré absolvida por HC de ofício (art. 386, VII, do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3268443.pdf
 
-## 133. REsp nº 2219640 / SC (STJ)
+## 136. REsp nº 2219640 / SC (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/12/2026.
 - Crime / Tema: Crimes ambientais
 - Resumo: A reparação mínima do art. 387, IV, do CPP exige pedido expresso com indicação do valor na denúncia, salvo na violência doméstica contra a mulher (REsp 1.986.672/SC, Terceira Seção). Excluída a reparação por dano ambiental; condenação mantida.
@@ -52,7 +93,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Recurso especial provido para excluir da condenação a fixação do valor mínimo de reparação dos danos ambientais, mantidos os demais termos do acórdão recorrido.
   > (REsp n. 2.219.640/SC, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 10/12/2026, DJEN de 15/12/2026.)
 
-## 134. REsp nº 2288255 / PR (STJ)
+## 137. REsp nº 2288255 / PR (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/12/2026.
 - Crime / Tema: Tráfico de drogas · Dosimetria · Revisão criminal
 - Resumo: Quantidade ínfima de droga (24 g de maconha em 114 invólucros) não autoriza elevar a pena-base (art. 42 da Lei 11.343/2006; Tema 1.262/STJ). Pena-base no mínimo; mantida a fração maior pela multirreincidência.
@@ -66,19 +107,19 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Recurso especial parcialmente provido para afastar a valoração negativa das circunstâncias do crime e redimensionar a reprimenda.
   > (REsp n. 2.288.255/PR, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 10/12/2026, DJEN de 15/12/2026.)
 
-## 135. AREsp nº 3341302 / SP (STJ)
+## 138. AREsp nº 3341302 / SP (STJ)
 - Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 15/12/2026.
 - Crime / Tema: Execução penal
 - Resumo: Se a detração (art. 387, § 2º, do CPP) não foi feita na sentença, o juízo da execução pode aplicá-la e fixar regime mais brando: com a pena detraída abaixo de 8 anos, réu não reincidente e circunstâncias favoráveis, cabe o semiaberto. Recurso provido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3341302.pdf
 
-## 136. AREsp nº 3228603 / MG (STJ)
+## 139. AREsp nº 3228603 / MG (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 15/12/2026.
 - Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
 - Resumo: Denúncia anônima sem diligências prévias, busca pessoal infrutífera e autorização verbal não comprovada não legitimam o ingresso em domicílio sem mandado; provas ilícitas e derivadas (art. 157 do CPP). Réu absolvido do tráfico.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3228603.pdf
 
-## 137. AgRg no HC nº 1124847 / SP (STJ)
+## 140. AgRg no HC nº 1124847 / SP (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/12/2026.
 - Crime / Tema: Roubo · Extorsão · Execução penal
 - Resumo: Para crimes anteriores à Lei 14.843/2024, o exame criminológico exige fundamentação concreta (Súmula 439/STJ; SV 26); gravidade abstrata, pena longa, reincidência ou falta já reabilitada não bastam, e a exigência geral do novo art. 112, § 1º, da LEP não retroage. Agravo do MP desprovido.
@@ -92,21 +133,3 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. No caso, o Tribunal não indicou elementos idôneos da execução para impor a realização do exame criminológico, mas a gravidade em abstrato do delito, o saldo de pena a cumprir e a prática de falta média reabilitada em 31/1/2024, fundamentos que não encontram aporte na jurisprudência.
   > 6. Agravo regimental improvido.
   > (AgRg no HC n. 1.124.847/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 10/12/2026, DJEN de 15/12/2026.)
-
-## 138. HC nº 1151394 / RJ (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 15/12/2026.
-- Crime / Tema: Roubo · Reconhecimento de pessoa
-- Resumo: O reconhecimento feito só com os dois suspeitos (show-up) é vício que pode contaminar a memória da vítima (art. 226 do CPP; Tema 1.258/STJ); sem prova independente, impõe-se a absolvição, e condenar com vítima não ouvida em juízo viola o art. 155 do CPP. Sentença absolutória restabelecida, com extensão ao corréu.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1151394.pdf
-
-## 139. HC nº 1114777 / MS (STJ)
-- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 15/12/2026.
-- Crime / Tema: Tráfico de drogas · Porte de drogas para consumo pessoal
-- Resumo: Quantidade ínfima (3 g de maconha e 3,9 g de cocaína), sem atos de mercancia e com réu usuário, não sustenta o tráfico; exigir da defesa a prova do consumo inverte o ônus da prova. Desclassificação para o art. 28 da Lei 11.343/2006.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1114777.pdf
-
-## 140. HC nº 1142848 / AL (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 15/12/2026.
-- Crime / Tema: Tráfico de drogas · Ato infracional (ECA)
-- Resumo: Sem laudo definitivo, o auto de constatação feito por "peritos ad hoc" nomeados na delegacia, sem qualificação técnica comprovada (art. 159, § 1º, do CPP) e sem descrição de procedimento técnico, não prova a materialidade do tráfico, e outras provas não suprem o exame. Ordem concedida de ofício para absolver adolescentes do ato infracional análogo ao art. 33 da Lei 11.343/2006 (art. 386, II, do CPP).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1142848.pdf

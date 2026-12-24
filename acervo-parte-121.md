@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 121 de 132 (decisões 1201 a 1210)
+# Acervo de Jurisprudência — Cury Advogados — parte 121 de 138 (decisões 1201 a 1210)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1198 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1257 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,124 +8,112 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 1201. Súmula nº 636 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 26/06/2019. Publicado em 27/06/2019.
-- Crime / Tema: Dosimetria
-- Resumo: A folha de antecedentes basta para provar maus antecedentes e reincidência.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-636.pdf
-- Ementa oficial:
-  > A folha de antecedentes criminais é documento suficiente a comprovar os maus antecedentes e a reincidência.
-  > (Súmula n. 636, Terceira Seção, julgado em 26/6/2019, DJe de 27/6/2019.)
-
-## 1202. HC nº 496533 / DF (STJ)
-- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 18/06/2019.
-- Crime / Tema: Organização criminosa · Corrupção passiva · Lavagem de dinheiro · Crimes contra o sistema financeiro e o mercado de capitais · Prisão e medidas cautelares
-- Resumo: Organização criminosa desmontada, diretoria do banco trocada e cinco meses de prisão: os riscos de reiteração seguem presentes, mas diminuídos, e as cautelares do art. 319 do CPP bastam no lugar da preventiva, mesmo para o apontado como líder do grupo. O voto ressalva que a contemporaneidade pode ser relativizada no pertencimento a organização criminosa, salvo evidência em contrário. Ordem concedida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-496533.pdf
-- Ementa oficial:
-  > HABEAS CORPUS. ORGANIZAÇÃO CRIMINOSA. CORRUPÇÃO PASSIVA. GESTÃO FRAUDULENTA. DESVIO DE RECURSO DE INSTITUIÇÃO FINANCEIRA. LAVAGEM DE DINHEIRO. CUSTÓDIA PREVENTIVA. ART. 312 DO CPP. PERICULUM LIBERTATIS. NECESSIDADE EVIDENCIADA NO MOMENTO DA PRISÃO. FATOS PASSADOS. ORGANIZAÇÃO CRIMINOSA DESARTICULADA. RISCOS DE REITERAÇÃO DELITIVA PRESENTES, MAS DIMINUÍDOS. FINALIDADE DAS CAUTELAS PESSOAIS. FUNÇÃO NÃO PUNITIVA. ADEQUAÇÃO E SUFICIÊNCIA DE CAUTELARES MENOS GRAVOSAS. ORDEM CONCEDIDA.
-  > 1. A prisão preventiva possui natureza excepcional, sempre sujeita a reavaliação, de modo que a decisão judicial que a impõe ou a mantém, para compatibilizar-se com a presunção de não culpabilidade e com o Estado Democrático de Direito – o qual se ocupa de proteger tanto a liberdade individual quanto a segurança e a paz públicas –, deve ser suficientemente motivada, com indicação concreta das razões fáticas e jurídicas que justificam a cautela, nos termos dos arts. 312, 313 e 282, I e II, do Código de Processo Penal.
-  > 2. A decisão que impôs prisão preventiva ao paciente não possui vício de fundamentação, uma vez que, além da indicação de indícios razoáveis de cometimento de inúmeros crimes, justificou a necessidade de proteção da ordem pública ao salientar, em relação ao paciente, a existência de "indícios fortes de montagem e estruturação da organização criminosa e sua total liderança no grupo do conglomerado bancário Banco de Brasília".
-  > 3. O decreto de prisão preventiva, apoiado em representação do Ministério Público Federal, indica a prática de atos de corrupção (ativa e passiva), lavagem de dinheiro, gestão fraudulenta, em contexto de organização criminosa, da qual participariam ex-dirigentes do Banco Regional de Brasília, que promoviam o aporte de volumosos recursos de RPPS, fundos de pensão e fundos privados administrados pela BRB DTVM - braço do banco responsável pela gestão de recursos, distribuição de títulos e valores mobiliários e administração de ativos - em investimentos e empreendimentos promovidos por terceiros, de quem recolhiam propinas em vultosas quantias, como contrapartida ilícita por suas decisões.
-  > 4. Noticiam os autos que os fatos ilícitos ocorreram há cerca de 3 anos, permanecendo, todavia, a suspeita de continuidade da organização criminosa quando decretadas as cautelas. Entretanto, o grupo criminoso foi identificado e desmontado com a deflagração da Operação Circus Máximus, que culminou na prisão e bloqueio de bens dos suspeitos e o oferecimento de denúncia pelo Ministério Público Federal.
-  > 5. Passados cinco meses desde então, com a troca da diretoria e dos conselheiros por meio de quem as ilicitudes teriam sido cometidas, e com a ausência de sinais de possível interferência do paciente nas decisões políticas do atual governo do Distrito Federal, não mais se apresenta a prisão cautelar como único meio adequado e necessário para a tutela dos interesses que, no momento da prisão, se encontravam sob risco de lesão (sobretudo a evitação da prática de novos crimes), sendo suficiente, para eliminar tal risco, a imposição de medidas cautelares pessoais com igual idoneidade para preservar esses interesses, em juízo de estrita proporcionalidade, na forma dos artigos 282, I e II c/c 319, ambos do Código de Processo Penal.
-  > 6. Habeas corpus concedido para substituir a prisão preventiva por cautelares descritas no voto, sem prejuízo de imposição de outras que o prudente arbítrio do Juiz natural da causa entender cabíveis e adequadas.
-  > (HC n. 496.533/DF, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 11/6/2019, DJe de 18/6/2019.)
-
-## 1203. HC nº 495894 / DF (STJ)
-- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 17/06/2019.
-- Crime / Tema: Organização criminosa · Lavagem de dinheiro · Prisão e medidas cautelares
-- Resumo: Organização criminosa desarticulada e paciente sem maior protagonismo: os riscos de reiteração seguem presentes, mas diminuídos, e as cautelares do art. 319 do CPP bastam no lugar da preventiva. O voto ressalva que a contemporaneidade pode ser relativizada no pertencimento a organização criminosa, salvo evidência em contrário. Ordem concedida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-495894.pdf
-- Ementa oficial:
-  > HABEAS CORPUS. ORGANIZAÇÃO CRIMINOSA. LAVAGEM DE DINHEIRO. CUSTÓDIA PREVENTIVA. ART. 312 DO CPP. PERICULUM LIBERTATIS. NECESSIDADE EVIDENCIADA NO MOMENTO DA PRISÃO. FATOS PASSADOS. ORGANIZAÇÃO CRIMINOSA DESARTICULADA. RISCOS DE REITERAÇÃO DELITIVA PRESENTES, MAS DIMINUÍDOS. FINALIDADE DAS CAUTELAS PESSOAIS. FUNÇÃO NÃO PUNITIVA. ADEQUAÇÃO E SUFICIÊNCIA DE CAUTELARES MENOS GRAVOSAS. ORDEM CONCEDIDA.
-  > 1. A prisão preventiva possui natureza excepcional, sempre sujeita a reavaliação, de modo que a decisão judicial que a impõe ou a mantém, para compatibilizar-se com a presunção de não culpabilidade e com o Estado Democrático de Direito – o qual se ocupa de proteger tanto a liberdade individual quanto a segurança e a paz públicas –, deve ser suficientemente motivada, com indicação concreta das razões fáticas e jurídicas que justificam a cautela, nos termos dos arts. 312, 313 e 282, I e II, do Código de Processo Penal.
-  > 2. A decisão que impôs prisão preventiva ao paciente não possui vício de fundamentação, uma vez justificada a necessidade de proteção da ordem pública ao salientar o "risco concreto de reiteração delitiva, com indícios fortes de que as ilicitudes poderiam ocorrer em outras operações, ante o modus operandi adotado".
-  > 3. Tendo sido responsável pela emissão de notas fiscais falsas para dar aparência de legalidade aos negócios relacionados ao FIP LSH/BARRA DA TIJUCA/RJ, sem, todavia, maior protagonismo na estrutura do grupo criminoso, e já tendo sido desarticulada a organização delitiva, não mais se apresenta a prisão cautelar como único meio adequado e necessário para a tutela dos interesses que, no momento da prisão, se encontravam sob risco de lesão (sobretudo a evitação da prática de novos crimes), sendo suficiente, para eliminar tal risco, a imposição de medidas cautelares pessoais com igual idoneidade para preservar esses interesses, em juízo de estrita proporcionalidade, na forma dos artigos 282, I e II c/c 319, ambos do Código de Processo Penal.
-  > 4. Habeas corpus concedido para substituir a prisão preventiva por cautelares descritas no voto, sem prejuízo de imposição de outras que o prudente arbítrio do Juiz natural da causa entender cabíveis e adequadas.
-  > (HC n. 495.894/DF, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 11/6/2019, DJe de 17/6/2019.)
-
-## 1204. REsp nº 1795341 / RS (STJ)
-- Decisão colegiada. Relator: Min. Nefi Cordeiro. Sexta Turma. Publicado em 14/05/2019.
-- Crime / Tema: Crimes militares · Quebra de sigilo · Quebra da cadeia de custódia · Acesso da defesa às provas · Prescrição
-- Resumo: A defesa tem direito de acessar todos os áudios da interceptação; a seleção dos trechos só pela acusação quebra a cadeia de custódia e viola a paridade de armas (art. 9º da Lei 9.296/96). Prova anulada e prescrição reconhecida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-1795341.pdf
-- Ementa oficial:
-  > RECURSO ESPECIAL. ART. 305 DO CPM. NULIDADE. INTERCEPTAÇÃO TELEFÔNICA. PROVA EMPRESTADA. QUEBRA DA CADEIA DE CUSTÓDIA DA PROVA. FALTA DE ACESSO À INTEGRALIDADE DAS CONVERSAS. EVIDENCIADO PELO TRIBUNAL DE ORIGEM A EXISTÊNCIA DE ÁUDIOS DESCONTINUADOS, SEM ORDENAÇÃO, SEQUENCIAL LÓGICA E COM OMISSÃO DE TRECHOS DA DEGRAVAÇÃO. FILTRAGEM ESTABELECIDA SEM A PRESENÇA DO DEFENSOR. NULIDADE RECONHECIDA. PRESCRIÇÃO CONFIGURADA. RECURSOS PROVIDOS. DECRETADA A EXTINÇÃO DA PUNIBILIDADE.
-  > 1. A quebra da cadeia de custódia tem como objetivo garantir a todos os acusados o devido processo legal e os recursos a ele inerentes, como a ampla defesa, o contraditório e principalmente o direito à prova lícita. O instituto abrange todo o caminho que deve ser percorrido pela prova até sua análise pelo magistrado, sendo certo que qualquer interferência durante o trâmite processual pode resultar na sua imprestabilidade (RHC 77.836/PA, Rel. Ministro RIBEIRO DANTAS, QUINTA TURMA, julgado em 05/02/2019, DJe 12/02/2019).
-  > 2. É dever o Estado a disponibilização da integralidade das conversas advindas nos autos de forma emprestada, sendo inadmissível a seleção pelas autoridades de persecução de partes dos áudios interceptados.
-  > 3. A apresentação de parcela do produto extraído dos áudios, cuja filtragem foi estabelecida sem a presença do defensor, acarreta ofensa ao princípio da paridade de armas e ao direito à prova, porquanto a pertinência do acervo probatório não pode ser realizado apenas pela acusação, na medida em que gera vantagem desarrazoada em detrimento da defesa.
-  > 4. Reconhecida a nulidade, inegável a superveniência da prescrição, com fundamento no art. 61 do CPP.
-  > 5. Recursos especiais providos para declarar a nulidade da interceptação telefônica e das provas dela decorrentes, reconhecendo, por consequência, a superveniência da prescrição da pretensão punitiva do Estado, de ofício.
-  > (REsp n. 1.795.341/RS, relator Ministro Nefi Cordeiro, Sexta Turma, julgado em 7/5/2019, DJe de 14/5/2019.)
-
-## 1205. Súmula nº 631 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 24/04/2019. Publicado em 29/04/2019.
-- Crime / Tema: Execução penal
-- Resumo: O indulto extingue só os efeitos primários da condenação, não os secundários.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-631.pdf
-- Ementa oficial:
-  > O indulto extingue os efeitos primários da condenação (pretensão executória), mas não atinge os efeitos secundários, penais ou extrapenais.
-  > (Súmula n. 631, Terceira Seção, julgado em 24/4/2019, DJe de 29/4/2019.)
-
-## 1206. Súmula nº 617 (STJ)
+## 1201. Súmula nº 670 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 26/09/2018. Publicado em 01/10/2018.
-- Crime / Tema: Execução penal · Extinção da punibilidade
-- Resumo: Sem suspensão ou revogação do livramento condicional antes do fim do período de prova, extingue-se a punibilidade.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-617.pdf
+- Súmula aprovada pela Terceira Seção em 20/06/2024. Publicado em 24/06/2024.
+- Crime / Tema: Estupro de vulnerável · Ação penal
+- Resumo: Vulnerabilidade temporária da vítima: ação condicionada à representação para fatos na vigência da Lei 12.015/2009.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-670.pdf
 - Ementa oficial:
-  > A ausência de suspensão ou revogação do livramento condicional antes do término do período de prova enseja a extinção da punibilidade pelo integral cumprimento da pena.
-  > (Súmula n. 617, Terceira Seção, julgado em 26/9/2018, DJe de 1/10/2018.)
+  > Nos crimes sexuais cometidos contra a vítima em situação de vulnerabilidade temporária, em que ela recupera suas capacidades físicas e mentais e o pleno discernimento para decidir acerca da persecução penal de seu ofensor, a ação penal é pública condicionada à representação se o fato houver sido praticado na vigência da redação conferida ao art. 225 do Código Penal pela Lei n. 12.015, de 2009.
+  > (Súmula n. 670, Terceira Seção, julgado em 20/6/2024, DJe de 24/6/2024.)
 
-## 1207. Súmula nº 606 (STJ)
+## 1202. Súmula nº 669 (STJ)
 - **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 11/04/2018. Publicado em 17/04/2018.
-- Crime / Tema: Princípio da insignificância
-- Resumo: Não se aplica a insignificância à transmissão clandestina de internet via radiofrequência (art. 183 da Lei 9.472/1997).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-606.pdf
+- Súmula aprovada pela Terceira Seção em 12/06/2024. Publicado em 17/06/2024.
+- Crime / Tema: Crimes do ECA
+- Resumo: Fornecer bebida alcoólica a criança ou adolescente, após a Lei 13.106/2015, é crime do art. 243 do ECA.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-669.pdf
 - Ementa oficial:
-  > Não se aplica o princípio da insignificância a casos de transmissão clandestina de sinal de internet via radiofrequência, que caracteriza o fato típico previsto no art. 183 da Lei n. 9.472/1997.
-  > (Súmula n. 606, Terceira Seção, julgado em 11/4/2018, DJe de 17/4/2018.)
+  > O fornecimento de bebida alcoólica a criança ou adolescente, após o advento da Lei n. 13.106, de 17 de março de 2015, configura o crime previsto no art. 243 do ECA.
+  > (Súmula n. 669, Terceira Seção, julgado em 12/6/2024, DJe de 17/6/2024.)
 
-## 1208. Súmula nº 607 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 11/04/2018. Publicado em 17/04/2018.
-- Crime / Tema: Tráfico de drogas · Dosimetria
-- Resumo: Majorante do tráfico transnacional se configura com a prova da destinação internacional, sem transpor a fronteira.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-607.pdf
+## 1203. AgRg no HC nº 828054 / RN (STJ)
+- Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 29/04/2024.
+- Crime / Tema: Tráfico de drogas · Quebra da cadeia de custódia · Prova digital
+- Resumo: Extração de dados de celular sem metodologia que garanta a integridade (hash, software certificado; só prints de tela): a quebra da cadeia de custódia torna a prova digital inadmissível, e o ônus é do Estado. Ordem concedida de ofício.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-828054.pdf
+- Pedido de extensão: https://ladirf.github.io/acervo/pdfs/ext-hc-828054.pdf
 - Ementa oficial:
-  > A majorante do tráfico transnacional de drogas (art. 40, I, da Lei n. 11.343/2006) configura-se com a prova da destinação internacional das drogas, ainda que não consumada a transposição de fronteiras.
-  > (Súmula n. 607, Terceira Seção, julgado em 11/4/2018, DJe de 17/4/2018.)
+  > PROCESSUAL PENAL. AGRAVO REGIMENTAL NO HABEAS CORPUS. TRÁFICO DE DROGAS. APREENSÃO DE CELULAR. EXTRAÇÃO DE DADOS. CAPTURA DE TELAS. QUEBRA DA CADEIA DE CUSTÓDIA. INADMISSIBILIDADE DA PROVA DIGITAL. AGRAVO REGIMENTAL PROVIDO.
+  > 1. O instituto da cadeia de custódia visa a garantir que o tratamento dos elementos probatórios, desde sua arrecadação até a análise pela autoridade judicial, seja idôneo e livre de qualquer interferência que possa macular a confiabilidade da prova.
+  > 2. Diante da volatilidade dos dados telemáticos e da maior suscetibilidade a alterações, imprescindível se faz a adoção de mecanismos que assegurem a preservação integral dos vestígios probatórios, de forma que seja possível a constatação de eventuais alterações, intencionais ou não, dos elementos inicialmente coletados, demonstrando-se a higidez do caminho percorrido pelo material.
+  > 3. A auditabilidade, a repetibilidade, a reprodutibilidade e a justificabilidade são quatro aspectos essenciais das evidências digitais, os quais buscam ser garantidos pela utilização de metodologias e procedimentos certificados, como, e.g., os recomendados pela ABNT.
+  > 4. A observação do princípio da mesmidade visa a assegurar a confiabilidade da prova, a fim de que seja possível se verificar a correspondência entre aquilo que foi colhido e o que resultou de todo o processo de extração da prova de seu substrato digital. Uma forma de se garantir a mesmidade dos elementos digitais é a utilização da técnica de algoritmo hash, a qual deve vir acompanhada da utilização de um software confiável, auditável e amplamente certificado, que possibilite o acesso, a interpretação e a extração dos dados do arquivo digital.
+  > 5. De relevo trazer à baila o entendimento majoritário desta Quinta Turma no sentido de que “é ônus do Estado comprovar a integridade e confiabilidade das fontes de prova por ele apresentadas. É incabível, aqui, simplesmente presumir a veracidade das alegações estatais, quando descumpridos os procedimentos referentes à cadeia de custódia" (AgRg no RHC n. 143.169/RJ, relator Ministro Messod Azulay Neto, relator para acórdão Ministro Ribeiro Dantas, Quinta Turma, DJe de 2/3/2023).
+  > 6. Neste caso, não houve a adoção de procedimentos que assegurassem a idoneidade e a integridade dos elementos obtidos pela extração dos dados do celular apreendido. Logo, evidentes o prejuízo causado pela quebra da cadeia de custódia e a imprestabilidade da prova digital.
+  > 7. Agravo regimental provido a fim de conceder a ordem de ofício para que sejam declaradas inadmissíveis as provas decorrentes da extração de dados do celular do corréu, bem como as delas decorrentes, devendo o Juízo singular avaliar a existência de demais elementos probatórios que sustentem a manutenção da condenação.
+  > (AgRg no HC n. 828.054/RN, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 23/4/2024, DJe de 29/4/2024.)
 
-## 1209. Inq nº 3.994 / DF (STF)
-- Decisão colegiada. Relator: Min. Edson Fachin; redator do acórdão: Min. Dias Toffoli. Segunda Turma. Publicado em 06/04/2018.
-- Crime / Tema: Corrupção passiva · Lavagem de dinheiro · Colaboração premiada · Justa causa
-- Resumo: Palavra do colaborador sem corroboração não basta nem para receber a denúncia (art. 4º, § 16, da Lei 12.850/13); anotação feita pelo próprio colaborador não serve de corroboração. Denúncia rejeitada por falta de justa causa (art. 395, III, do CPP).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-inq-3994.pdf
+## 1204. Súmula nº 667 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 18/04/2024. Publicado em 22/04/2024.
+- Crime / Tema: Justa causa · Cabimento do HC · Suspensão condicional do processo
+- Resumo: Aceitar o sursis processual não prejudica o pedido de trancamento da ação penal.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-667.pdf
 - Ementa oficial:
-  > Inquérito. Corrupção passiva e lavagem de dinheiro (art. 317, § 1º, e art. 1º, § 4º, da Lei nº 9.613/98, c/c os arts. 29 e 69 do CP). Denúncia. Parlamentares federais. Suposto envolvimento em esquema de corrupção de agentes públicos relacionado à Diretoria de Abastecimento da Petrobras. Vantagens indevidas. Supostos recebimentos na forma de doações eleitorais oficiais, por intermédio de empresas de fachada e também em espécie. Imputações calcadas em depoimentos de réus colaboradores. Ausência de provas minimamente consistentes de corroboração. Fumus commissi delicti não demonstrado. Inexistência de justa causa para a ação penal. Denúncia rejeitada (art. 395, III, CPP) com relação aos parlamentares federais, com determinação de baixa dos autos ao primeiro grau quanto ao não detentor de prerrogativa de foro.
-  > 1. A justa causa para a ação penal consiste na exigência de suporte probatório mínimo a indicar a legitimidade da imputação e se traduz na existência, no inquérito policial ou nas peças de informação que instruem a denúncia, de elementos sérios e idôneos que demonstrem a materialidade do crime e de indícios razoáveis de autoria (Inq nº 3.719/DF, Segunda Turma, de minha relatoria, DJe de 29/10/14).
-  > 2. Na espécie, encontra-se ausente esse substrato probatório mínimo que autoriza a deflagração da ação penal.
-  > 3. Se os depoimentos do réu colaborador, sem outras provas minimamente consistentes de corroboração, não podem conduzir à condenação, também não podem autorizar a instauração da ação penal, por padecerem da presunção relativa de falta de fidedignidade.
-  > 4. A colaboração premiada, como meio de obtenção de prova, tem aptidão para autorizar a deflagração da investigação preliminar, visando adquirir coisas materiais, traços ou declarações dotadas de força probatória. Essa, em verdade, constitui sua verdadeira vocação probatória.
-  > 5. Todavia, os depoimentos do colaborador premiado, sem outras provas idôneas de corroboração, não se revestem de densidade suficiente para lastrear um juízo positivo de admissibilidade da acusação, o qual exige a presença do fumus commissi delicti.
-  > 6. O fumus commissi delicti, que se funda em um juízo de probabilidade de condenação, traduz-se, em nosso ordenamento, na prova da existência do crime e na presença de indícios suficientes de autoria.
-  > 7. Se “nenhuma sentença condenatória será proferida com fundamento apenas nas declarações de agente colaborador” (art. 4º, § 16, da Lei nº 12.850/13), é lícito concluir que essas declarações, por si sós, não autorizam a formulação de um juízo de probabilidade de condenação e, por via de consequência, não permitem um juízo positivo de admissibilidade da acusação.
-  > 8. Como não há prova do conhecimento da suposta origem ilícita dos valores, não subsiste a imputação de corrupção passiva e fenece, por arrastamento, a de lavagem de capitais.
-  > 9. Não obstante, em sua contabilidade paralela, os colaboradores premiados tenham feito anotações pessoais que supostamente traduziriam pagamentos indevidos aos parlamentares federais, uma anotação unilateralmente feita em manuscrito particular não tem o condão de corroborar, por si só, o depoimento do colaborador, ainda que para fins de recebimento da denúncia.
-  > 10. Se o depoimento do colaborador necessita ser corroborado por fontes diversas de prova, evidente que uma anotação particular dele próprio emanada não pode servir, por si só, de instrumento de validação.
-  > 11. Denúncia rejeitada quanto aos parlamentares federais, nos termos do art. 395, III, do Código de Processo Penal, com determinação de baixa dos autos ao primeiro grau para as providências que se reputarem pertinentes em relação ao denunciado sem prerrogativa de foro.
-  > (STF, Inq n. 3.994/DF, relator Ministro Edson Fachin, redator do acórdão Ministro Dias Toffoli, Segunda Turma, julgado em 18/12/2017, DJe de 6/4/2018.)
+  > Eventual aceitação de proposta de suspensão condicional do processo não prejudica a análise do pedido de trancamento de ação penal.
+  > (Súmula n. 667, Terceira Seção, julgado em 18/4/2024, DJe de 22/4/2024.)
 
-## 1210. Súmula nº 605 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 14/03/2018. Publicado em 19/03/2018.
-- Crime / Tema: Ato infracional (ECA)
-- Resumo: Maioridade superveniente não impede a apuração do ato infracional nem a medida socioeducativa em curso (até 21 anos).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-605.pdf
+## 1205. Súmula nº 668 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 18/04/2024. Publicado em 22/04/2024.
+- Crime / Tema: Armas de fogo (Estatuto do Desarmamento)
+- Resumo: Porte ou posse de arma de uso permitido com numeração raspada não é crime hediondo.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-668.pdf
 - Ementa oficial:
-  > A superveniência da maioridade penal não interfere na apuração de ato infracional nem na aplicabilidade de medida socioeducativa em curso, inclusive na liberdade assistida, enquanto não atingida a idade de 21 anos.
-  > (Súmula n. 605, Terceira Seção, julgado em 14/3/2018, DJe de 19/3/2018.)
+  > Não é hediondo o delito de porte ou posse de arma de fogo de uso permitido, ainda que com numeração, marca ou qualquer outro sinal de identificação raspado, suprimido ou adulterado.
+  > (Súmula n. 668, Terceira Seção, julgado em 18/4/2024, DJe de 22/4/2024.)
+
+## 1206. ApCrim nº 1500766-76.2020.8.26.0228 (TJSP)
+- Decisão colegiada. Relator: Des. Leme Garcia. 16ª Câmara de Direito Criminal. Publicado em 16/04/2024.
+- Crime / Tema: Tráfico de drogas
+- Resumo: Nenhuma droga foi encontrada com o réu nem houve venda presenciada; as drogas foram apreendidas em via pública e uma testemunha presencial confirmou a versão dele. Na dúvida sobre a autoria, mantida a absolvição (in dubio pro reo).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-apcrim-1500766-76-2020.pdf
+- Ementa oficial:
+  > APELAÇÃO. Tráfico de drogas. Recurso ministerial. Apelado que foi absolvido pelo d. juízo a quo. Pleito de condenação do acusado nos termos exatos propostos na inicial acusatória. Inviabilidade. Nenhuma droga foi encontrada diretamente em poder do acusado, bem como nenhum ato de comercialização foi presenciado pelos policiais militares, de tal modo que não há elementos seguros que indiquem o seu envolvimento na prática da traficância. Substâncias ilícitas apreendidas em via pública. Testemunha presencial que confirmou a versão apresentada pelo acusado. Existência de dúvidas sobre a autoria do delito. Aplicação do princípio do in dubio pro reo. Sentença de primeiro grau mantida. Negado provimento ao recurso.
+  > (TJSP, Apelação Criminal n. 1500766-76.2020.8.26.0228, relator Desembargador Leme Garcia, 16ª Câmara de Direito Criminal, julgado em 9/4/2024, publicado em 16/4/2024.)
+
+## 1207. RvCr nº 0063421-56.2023.8.19.0000 (TJRJ)
+- Decisão colegiada. Relator: Des. Alcides da Fonseca Neto. 3º Grupo de Câmaras Criminais. Publicado em 08/03/2024.
+- Crime / Tema: Roubo · Reconhecimento de pessoa · Revisão criminal
+- Resumo: Revisão deferida porque a condenação por roubo se apoiou só em reconhecimento fotográfico que não atendeu a nenhuma formalidade do art. 226 do CPP (prova isolada, nula). Rescindido o acórdão e réu absolvido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rvcr-0063421-56-2023.pdf
+- Ementa oficial:
+  > REVISÃO CRIMINAL. ROUBO. CONCURSO FORMAL DE DELITOS. CONDENÇÃO. PRONUNCIAMENTO MANTIDO POR UNANIMIDADE, PELA COLENDA 2ª CÂMARA CRIMINAL. INSURGÊNCIA DEFENSIVA BUSCA A DESCONSTITUIÇÃO DA CONDENAÇÃO, COM FULCRO NO ARTIGO 621, I, DO CÓDIGO DE PROCESSO PENAL, PARA ABSOLVER O REQUERENTE DO CRIME DE ROUBO, AO ARGUMENTO DE QUE HOUVE RECONHECIMENTO EXCLUSIVAMENTE FOTOGRÁFICO E EM DESCOMPASSO COM O DETERMINADO NO ARTIGO 226, DO CÓDIGO DE PROCESSO PENAL. PROCEDÊNCIA DO PEDIDO. PROVA SOLTEIRA NOS AUTOS. AUTORIA DELITIVA ANCORADA, EXCLUSIVAMENTE, EM RECONHECIMENTO DO ACUSADO QUE EM NADA ATENDEU ÀS FORMALIDADES LEGAIS, DE MODO QUE DEVE SER CONSIDERADO NULO. HIPÓTESE DOS AUTOS QUE AUTORIZA A EXCEPCIONAL DESCONSTITUIÇÃO DO ACÓRDÃO RESCINDENDO. PRECEDENTES DO STJ. CONHECIMENTO E PROVIMENTO DO PEDIDO REVISIONAL.
+  > (TJRJ, Revisão Criminal n. 0063421-56.2023.8.19.0000, relator Desembargador Alcides da Fonseca Neto, 3º Grupo de Câmaras Criminais, julgado em 8/3/2024, publicado em 8/3/2024.)
+
+## 1208. RMS nº 38.983 / DF (STF)
+- Decisão colegiada. Relator: Min. André Mendonça; redator do acórdão: Min. Gilmar Mendes. Segunda Turma. Publicado em 28/02/2024.
+- Crime / Tema: PAD (administrativo)
+- Resumo: PAD: é ilegal a demissão por abandono de cargo sem prova da intenção de abandonar (art. 138 da Lei 8.112/90). Os motivos e pressupostos de fato da penalidade podem ser controlados pelo Judiciário, pois não são juízo de conveniência da Administração. Segurança concedida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rms-38983.pdf
+- Ementa oficial:
+  > RECURSO ORDINÁRIO EM MANDADO DE SEGURANÇA. DIREITO ADMINISTRATIVO. SERVIDOR PÚBLICO. PROCESSO ADMINISTRATIVO-DISCIPLINAR (PAD). SERVIDOR PUNIDO COM PENA DE DEMISSÃO. RECURSO PROVIDO PARA CONCEDER A SEGURANÇA.
+  > 1. A aplicação das penalidades previstas no art. 127 da Lei 8.112/1990 vincula-se ao cumprimento de prerrequisitos estritos previstos na legislação de regência, apurados mediante a apreciação das características particulares de cada caso concreto em sede de processo administrativo disciplinar. A caracterização de tais requisitos não se sujeita a juízos de conveniência ou oportunidade da Administração e, portanto, é sindicável pela via judicial.
+  > 2. No controle judicial dos atos administrativos de demissão de servidor público estável, “a legalidade do ato administrativo compreende, não só a competência para a prática do ato e as suas formalidades extrínsecas, como também os seus requisitos substanciais, os seus motivos, os seus pressupostos de direito e de fato”, sendo certo que “a inconformidade do ato com os fatos que a lei declara pressupostos dêle constitui ilegalidade, do mesmo modo que o constitui a forma inadequada que o ato porventura apresente” (LEAL, Victor Nunes. Atos administrativos - Exame da sua validade pelo poder judiciário. Revista de Direito Administrativo, v. 3, p. 69–98, 1946).
+  > 3. Caso em que a penalidade de demissão aplicada pela Administração se deu sem devida caracterização do elemento subjetivo referente ao intuito de abandonar o cargo ocupado (Lei 8.112/1990, art. 138). Na espécie, a aplicação da penalidade de demissão violou direito líquido e certo do impetrante, uma vez que, valendo-se de fundamentação inconsistente e contraditória, calcada em presunções não corroboradas pelo acervo fático-probatório dos autos do PAD, a União aplicou-lhe a penalidade de demissão deixando de considerar a data em que efetivamente se deu o término de sua cessão informal ao Senado.
+  > 4. Recurso ordinário provido para reformar o acórdão recorrido e conceder a segurança.
+  > (STF, RMS n. 38.983/DF, relator Ministro André Mendonça, redator do acórdão Ministro Gilmar Mendes, Segunda Turma, julgado em 13/11/2023, DJe de 28/2/2024.)
+
+## 1209. ApCrim nº 5001797-60.2023.8.24.0135 (TJSC)
+- Decisão colegiada. Relator: Des. Leopoldo Augusto Brüggemann. 3ª Câmara Criminal. Publicado em 06/02/2024.
+- Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
+- Resumo: Os policiais foram à casa apurar denúncia anônima de violência doméstica, não a confirmaram e, sem autorização, arrombaram a porta. A droga encontrada depois não legitima o ingresso, porque a flagrância foi constatada só a posteriori. Provas ilícitas e réu absolvido (art. 386, II, do CPP). A entrada na casa do corréu, derivada da primeira, também é ilícita, e a absolvição dele foi mantida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-apcrim-5001797-60-2023.pdf
+- Ementa oficial:
+  > APELAÇÃO CRIMINAL. CRIME CONTRA A SAÚDE PÚBLICA. TRÁFICO DE DROGAS (ART. 33, CAPUT, DA LEI N. 11.343/2006). SENTENÇA DE PARCIAL PROCEDÊNCIA, COM A CONDENAÇÃO DE UM ACUSADO E ABSOLVIÇÃO DE OUTRO. RECURSOS DA DEFESA E DO MINISTÉRIO PÚBLICO.
+  > RECURSO DEFENSIVO. PRETENSO RECONHECIMENTO DA NULIDADE DA PROVA FACE À VIOLAÇÃO DE DOMICÍLIO. SUBSISTÊNCIA. NÃO OBSERVÂNCIA DO DISPOSTO NO ART. 240 E SEGUINTES DO CÓDIGO DE PROCESSO PENAL E EM AFRONTA AO DISPOSTO NO ART. 5º, XI, DA CONSTITUIÇÃO DA REPÚBLICA FEDERATIVA DO BRASIL. INGRESSO REALIZADO COM BASE EM DENÚNCIA ANÔNIMA ACERCA DE HIPOTÉTICO COMETIMENTO DE CRIME RELACIONADO À VIOLÊNCIA DOMÉSTICA. AGENTES PÚBLICOS QUE, AO CHEGAREM AO LOCAL, NÃO CONFIRMARAM O RELATADO. AUSÊNCIA DE AUTORIZAÇÃO PARA O INGRESSO NO LOCAL. LEGITIMAÇÃO POSTERIOR DA CONDUTA QUE NÃO TORNA LEGAL O FLAGRANTE. INOCORRÊNCIA DO ESTADO DE FLAGRÂNCIA PREVISTO NOS ARTS. 302 E 303 DO CPP. VERIFICAÇÃO DO CRIME PERMANENTE A POSTERIORI. INGRESSO ILEGAL, MEDIANTE ARROMBAMENTO DA PORTA DE ENTRADA DA CASA. AUSÊNCIA DE FUNDADAS RAZÕES (JUSTA CAUSA) A ENSEJAR A PRISÃO. PROVA VICIADA. ILEGALIDADE MANIFESTA. ENTENDIMENTO PACIFICADO PELO SUPREMO TRIBUNAL FEDERAL EM REPERCUSSÃO GERAL. PRECEDENTES DESTA E DA COLENDA CORTE. ILEGALIDADE MANIFESTA. PROVA ILÍCITA. AUSÊNCIA DE MATERIALIDADE DELITIVA. PARECER DA PGJ EM IGUAL SENTIDO. ABSOLVIÇÃO DECRETADA.
+  > APELO ACUSATÓRIO. PRETENSA CONDENAÇÃO DO ACUSADO REMANESCENTE. INVIABILIDADE. NULIDADE DA PROVA OBTIDA. INGRESSO FORÇADO NA RESIDÊNCIA DO APELADO QUE DEU-SE POR DERIVAÇÃO DE PROVA ILÍCITA (VIOLAÇÃO DO DOMICÍLIO DO CODENUNCIADO). VERSÕES DOS POLICIAIS, ADEMAIS, QUE NÃO ENCONTRAM AMPARO NOS AUTOS. ACUSADOS QUE, A TODO MOMENTO, NEGARAM A TRAFICÂNCIA DO APELADO. AUSÊNCIA DE QUALQUER OUTRO ELEMENTO DE PROVA, ALÉM DA DROGA ENCONTRADA NA RESIDÊNCIA, APTA A CORROBORAR A VERSÃO ACUSATÓRIA. PARECER DA PGJ EM IGUAL SENTIDO. ABSOLVIÇÃO MANTIDA.
+  > RECURSO DEFENSIVO CONHECIDO E PROVIDO. RECLAMO ACUSATÓRIO CONHECIDO E DESPROVIDO.
+  > (TJSC, Apelação Criminal n. 5001797-60.2023.8.24.0135, relator Desembargador Leopoldo Augusto Brüggemann, 3ª Câmara Criminal, julgado em 6/2/2024, publicado em 6/2/2024.)
+
+## 1210. Súmula nº 665 (STJ)
+- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
+- Súmula aprovada pela Primeira Seção em 13/12/2023. Publicado em 14/12/2023.
+- Crime / Tema: PAD (administrativo)
+- Resumo: Controle judicial do PAD restringe-se à regularidade do procedimento e à legalidade do ato; mérito administrativo só em flagrante ilegalidade, teratologia ou sanção manifestamente desproporcional.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-665.pdf
+- Ementa oficial:
+  > O controle jurisdicional do processo administrativo disciplinar restringe-se ao exame da regularidade do procedimento e da legalidade do ato, à luz dos princípios do contraditório, da ampla defesa e do devido processo legal, não sendo possível incursão no mérito administrativo, ressalvadas as hipóteses de flagrante ilegalidade, teratologia ou manifesta desproporcionalidade da sanção aplicada.
+  > (Súmula n. 665, Primeira Seção, julgado em 13/12/2023, DJe de 14/12/2023.)

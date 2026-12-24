@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 116 de 132 (decisões 1151 a 1160)
+# Acervo de Jurisprudência — Cury Advogados — parte 116 de 138 (decisões 1151 a 1160)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1198 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1257 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,119 +8,147 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 1151. Súmula nº 665 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Primeira Seção em 13/12/2023. Publicado em 14/12/2023.
-- Crime / Tema: PAD (administrativo)
-- Resumo: Controle judicial do PAD restringe-se à regularidade do procedimento e à legalidade do ato; mérito administrativo só em flagrante ilegalidade, teratologia ou sanção manifestamente desproporcional.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-665.pdf
+## 1151. AgRg no AREsp nº 2583516 / TO (STJ)
+- Decisão colegiada. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 12/02/2026.
+- Crime / Tema: Lavagem de dinheiro
+- Resumo: Mantida absolvição por lavagem de dinheiro: depósito fracionado em conta própria/terceiros, sem dolo específico de ocultar/dissimular origem ilícita nem nexo causal com o crime antecedente, não configura o delito. Reexame vedado pelas Súmulas 7 e 83/STJ.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2583516.pdf
 - Ementa oficial:
-  > O controle jurisdicional do processo administrativo disciplinar restringe-se ao exame da regularidade do procedimento e da legalidade do ato, à luz dos princípios do contraditório, da ampla defesa e do devido processo legal, não sendo possível incursão no mérito administrativo, ressalvadas as hipóteses de flagrante ilegalidade, teratologia ou manifesta desproporcionalidade da sanção aplicada.
-  > (Súmula n. 665, Primeira Seção, julgado em 13/12/2023, DJe de 14/12/2023.)
+  > DIREITO PENAL. AGRAVO REGIMENTAL. LAVAGEM DE DINHEIRO. AUSÊNCIA DE DOLO ESPECÍFICO. SÚMULAS 7 E 83 DO STJ. AGRAVO REGIMENTAL NÃO PROVIDO.
+  > I. CASO EM EXAME
+  > 1. Agravo regimental interposto pelo Ministério Público Federal contra decisão monocrática que, conhecendo do agravo, não conheceu do recurso especial, com fundamento nas Súmulas 7 e 83 do Superior Tribunal de Justiça, mantendo o acórdão do Tribunal Regional Federal da 1ª Região que absolveu os acusados quanto ao crime de lavagem de dinheiro (art. 1º da Lei nº 9.613/1998).
+  > 2. O agravante sustenta que os depósitos fracionados realizados em curto espaço de tempo, inclusive em contas de terceiros, logo após os crimes patrimoniais praticados contra agências dos Correios, seriam suficientes para caracterizar a conduta típica de ocultação ou dissimulação, configurando o delito de lavagem de capitais. Argumenta que a controvérsia envolveria mera revaloração jurídica das premissas fáticas, não incidindo o óbice da Súmula 7 do STJ, e que o acórdão recorrido não estaria em consonância com a jurisprudência desta Corte, afastando a aplicação da Súmula 83.
+  > II. QUESTÃO EM DISCUSSÃO
+  > 3. A questão em discussão consiste em saber se os depósitos fracionados realizados em curto espaço de tempo, inclusive em contas de terceiros, logo após os crimes patrimoniais praticados contra agências dos Correios, configuram o delito de lavagem de capitais, considerando a necessidade de demonstração do dolo específico e do nexo causal entre o delito antecedente e os valores depositados.
+  > III. RAZÕES DE DECIDIR
+  > 4. O acórdão do Tribunal Regional Federal da 1ª Região concluiu pela ausência de demonstração do elemento subjetivo específico do tipo penal, consistente na finalidade de ocultar ou dissimular a origem ilícita dos valores, e pela inexistência de sofisticação, dissimulação ou desvinculação apta a emprestar aparência de licitude ao produto do crime.
+  > 5. O entendimento do Tribunal de origem está alinhado à jurisprudência consolidada do Superior Tribunal de Justiça, que estabelece que o simples depósito de valores ilícitos em conta própria não configura, por si só, o crime de lavagem de dinheiro.
+  > 6. Quanto aos depósitos realizados em contas de terceiros, o Tribunal de origem concluiu que não ficou suficientemente demonstrado o nexo entre o delito antecedente e os valores depositados, sendo inviável o revolvimento do conjunto fático-probatório na via do recurso especial, conforme Súmula 7 do STJ.
+  > 7. A pretensão ministerial de revaloração jurídica das circunstâncias concretas do caso exige nova apreciação de elementos já valorados pelas instâncias ordinárias, o que extrapola os limites da cognição excepcional.
+  > 8. O acórdão recorrido está em consonância com a orientação jurisprudencial do Superior Tribunal de Justiça, que distingue o mero depósito de valores ou sua utilização da efetiva estruturação voltada à ocultação ou dissimulação, atraindo corretamente a incidência da Súmula 83 do STJ.
+  > IV. DISPOSITIVO E TESE
+  > 9. Resultado do Julgamento: Agravo regimental não provido.
+  > Tese de julgamento:
+  > 1. O simples depósito de valores ilícitos em conta própria não configura, por si só, o crime de lavagem de dinheiro.
+  > 2. A pretensão de revaloração jurídica que exige nova apreciação de elementos já valorados pelas instâncias ordinárias extrapola os limites da cognição excepcional do recurso especial.
+  > 3. A Súmula 7 do STJ impede o revolvimento do conjunto fático-probatório na via do recurso especial.
+  > 4. A Súmula 83 do STJ é aplicável quando o acórdão recorrido está em consonância com a jurisprudência consolidada do Superior Tribunal de Justiça.
+  > (AgRg no AREsp n. 2.583.516/TO, relator Ministro Messod Azulay Neto, Quinta Turma, julgado em 3/2/2026, DJEN de 12/2/2026.)
 
-## 1152. AREsp nº 2236994 / SP (STJ)
-- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 28/11/2023.
-- Crime / Tema: Homicídio qualificado · Tribunal do Júri
-- Resumo: A pronúncia exige autoria corroborada com alto grau de probabilidade (arts. 155, 413 e 414 do CPP); a palavra dos policiais, contrariada por cinco laudos periciais, não basta. Impronúncia restabelecida, com comunicação à Corregedoria da PM.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2236994.pdf
+## 1152. AgRg no AREsp nº 3070500 / SC (STJ)
+- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 10/02/2026.
+- Crime / Tema: Crimes contra a ordem tributária
+- Resumo: Em crime contra a ordem tributária não cabe fixar valor mínimo de reparação (art. 387, IV, do CPP): o crédito já está constituído, e a Fazenda tem meios próprios de cobrança; agravo do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3070500.pdf
 - Ementa oficial:
-  > PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. HOMICÍDIO TENTADO. PRONÚNCIA. INEXISTÊNCIA, NO CASO CONCRETO, DE INDÍCIOS MÍNIMOS PARA CORROBORAR COM ALTO GRAU DE PROBABILIDADE A HIPÓTESE DA ACUSAÇÃO SOBRE A AUTORIA. INTELIGÊNCIA DOS ARTS. 155, 156, 413 E 414 DO CPP. AGRAVO CONHECIDO PARA DAR PROVIMENTO AO RECURSO ESPECIAL, A FIM DE RESTABELECER A DECISÃO DE IMPRONÚNCIA, COM COMUNICAÇÃO DOS FATOS À CORREGEDORIA DA POLÍCIA.
-  > 1. Pelo entendimento deste colegiado, vale na etapa da pronúncia o brocardo in dubio pro societate. Em minha visão pessoal, a rigor, o in dubio pro societate não existe. Quando nos referimos a ele como "princípio", o utilizamos na verdade como uma simples metáfora ou um atalho argumentativo, para expressar, em poucas palavras, que a pronúncia tem standards probatórios próprios, não se confundindo com uma sentença condenatória.
-  > 2. De todo modo, não proponho alterarmos o entendimento da Turma sobre a aplicação do in dubio pro societate. Apenas registro aqui minha visão particular a seu respeito, alinhada à nova orientação da Sexta Turma firmada no julgamento do REsp 2.091.647/DF, finalizado em 26/9/2023, quando aquele colegiado baniu de seu léxico o in dubio pro societate.
-  > 3. Não obstante essa breve ressalva, permanece na fase de pronúncia o ônus da acusação (art. 156 do CPP) de comprovar, com provas produzidas sob o crivo do contraditório (art. 155 do CPP), a hipótese por ela vertida na denúncia, com um nível de corroboração suficiente para aquela etapa processual (art. 413 do CPP).
-  > 4. Quanto à materialidade, o art. 413 do CPP exige da pronúncia e da sentença o mesmo nível de segurança, de modo que ambas devem seguir, nesse ponto, o mais alto standard do processo penal. A incerteza quanto à existência do fato em si torna inviável o julgamento popular, como decidiu esta Turma no recente julgamento do AgRg no AgRg no REsp n. 1.991.574/SP, relator Ministro João Batista Moreira, DJe de 8/11/2023, em que recebeu a adesão da maioria do colegiado a fundamentação do voto-vista do Ministro Joel Ilan Paciornik.
-  > 5. Em relação à autoria, o que diferencia pronúncia e sentença é o standard probatório exigido para se ter como provada a hipótese acusatória e a profundidade da cognição judicial a ser exercida em cada etapa processual.
-  > 6. A pronúncia é uma garantia do réu contra o risco de ocorrência de erros judiciários. Para que o acusado seja pronunciado, então, não basta à hipótese acusatória sobre a autoria ser possível, coerente ou a melhor; além de tudo isso, a pronúncia exige que a imputação esteja fortemente corroborada, com alto grau de probabilidade, por provas claras e convincentes, e que o conjunto probatório seja completo, sem a omissão de provas importantes para a elucidação dos fatos. Suspeitas, boatos e a mera possibilidade de que o réu tenha sido o autor do crime não bastam para a pronúncia. Inteligência dos arts. 155, 156, 413 e 414 do CPP.
-  > 7. Segundo a denúncia, os policiais militares supostamente seguiram dois indivíduos "suspeitos" em patrulhamento de rotina e foram surpreendidos com disparos de arma de fogo efetuados pelo réu, mas conseguiram antes disso alvejá-lo. Já o acusado conta que esteve no local dos fatos para comprar maconha e foi pego no tiroteio entre policiais e traficantes.
-  > 8. O réu foi baleado com um fuzil da polícia pelas costas – o que já torna em alguma medida inverossímeis as alegações dos policiais –, e nenhum dos cinco exames periciais realizados na origem conseguiu confirmar a hipótese acusatória. Não havia impressões digitais do acusado na suposta arma do crime, suas mãos não tinham resíduos de pólvora, não era sua a grafia das "anotações de tráfico" cuja autoria o MP/SP lhe imputa e não se sabe, até agora, como transcorreu o tiroteio, pois o laudo no local dos fatos foi inconclusivo.
-  > 9. Este colegiado entende que a palavra dos policiais pode, ainda que seja o único dado probatório de determinado fato, fundamentar o proferimento de decisões desfavoráveis ao réu. Fica ressalvada a compreensão pessoal deste relator, para quem a palavra da polícia exige sempre a corroboração por outros meios de prova, notadamente a gravação audiovisual por câmeras corporais. Compreensão firmada no julgamento do AREsp 1.936.393/RJ, em que fiquei parcialmente vencido.
-  > 10. De todo modo, esta Turma decidiu, naquela ocasião, que o testemunho do policial não é superior a outras provas, sendo dever do juiz confrontá-las (quando existentes) com a palavra do agente estatal, para aferir a compatibilidade entre elas. Foi exatamente isso que fez aqui o juízo de primeiro grau, ao detectar as profundas contradições entre o testemunho dos policiais (que, reitero, balearam o réu pelas costas) e as cinco provas periciais e, por isso, impronunciar o acusado.
-  > 11. O Tribunal local não examinou minimamente os dados probatórios técnicos valorados pelo juiz singular, nem explicou o porquê de estar equivocada sua valoração. Na verdade, a Corte estadual apenas invocou genericamente o in dubio pro societate para pronunciar o recorrente, mas não dedicou uma linha sequer à análise das provas periciais, tampouco às contradições entre elas e o testemunho dos policiais.
-  > 12. Agravo conhecido e recurso especial provido, a fim de restabelecer a decisão de impronúncia, com determinação de comunicação dos fatos à Corregedoria da PM/SP.
-  > (AREsp n. 2.236.994/SP, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 21/11/2023, DJe de 28/11/2023.)
+  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL. CRIME CONTRA A ORDEM TRIBUTÁRIA. FIXAÇÃO DE VALOR INDENIZATÓRIO MÍNIMO. INVIABILIDADE. AGRAVO REGIMENTAL IMPROVIDO.
+  > I. CASO EM EXAME
+  > 1. Agravo regimental interposto pelo Ministério Público contra decisão monocrática que deu provimento ao recurso especial defensivo, excluindo da sentença a fixação de valor indenizatório mínimo, correspondente ao montante do tributo suprimido.
+  > II. QUESTÃO EM DISCUSSÃO
+  > 2. A questão em discussão consiste em saber se, em casos de crimes contra a ordem tributária, é cabível a fixação de valor indenizatório mínimo, nos termos do art. 387, IV, do Código de Processo Penal, considerando que o crédito tributário já está regularmente constituído e que a Fazenda Pública possui meios próprios para sua cobrança.
+  > III. RAZÕES DE DECIDIR
+  > 3. A finalidade do art. 387, IV, do Código de Processo Penal é a liquidação parcial do dano, medida desnecessária em casos de crimes contra a ordem tributária, pois o crédito tributário já está constituído, sendo condição de procedibilidade da ação penal.
+  > 4. A Fazenda Pública possui meios próprios para buscar o adimplemento do crédito tributário, não sendo competência do juízo criminal arbitrar indenização mínima para tal fim. Precedentes.
+  > 5. A exclusão da fixação de valor indenizatório mínimo não implica dispensa do pagamento do tributo, mas apenas reconhece que o adimplemento do crédito deve ser buscado nas vias cabíveis.
+  > IV. DISPOSITIVO E TESE
+  > 6. Resultado do Julgamento: Agravo regimental improvido.
+  > Tese de julgamento:
+  > 1. Não é cabível a fixação de valor indenizatório mínimo (correspondente ao montante do crédito tributário), nos termos do art. 387, IV, do Código de Processo Penal, em casos de crimes contra a ordem tributária.
+  > 2. A Fazenda Pública possui meios próprios, cíveis e administrativos, para buscar o adimplemento do crédito tributário, não sendo competência do juízo criminal arbitrar indenização mínima para tal fim.
+  > (AgRg no AREsp n. 3.070.500/SC, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 3/2/2026, DJEN de 10/2/2026.)
 
-## 1153. Súmula nº 664 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 08/11/2023. Publicado em 13/11/2023.
-- Crime / Tema: Crimes de trânsito
-- Resumo: Não há consunção entre embriaguez ao volante e direção sem habilitação.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-664.pdf
+## 1153. RHC nº 226065 / PA (STJ)
+- Decisão monocrática. Relator: Min. Antonio Saldanha Palheiro. Sexta Turma. Publicado em 05/02/2026.
+- Crime / Tema: Homicídio · Tribunal do Júri · Acesso da defesa às provas
+- Resumo: Provas das medidas cautelares sigilosas (interceptações, quebras de sigilo e buscas) acessadas só tardiamente: anulados os atos desde a citação, com reabertura do prazo da resposta à acusação e acesso integral aos apensos antes de qualquer novo ato.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-226065.pdf
+
+## 1154. HC nº 1062443 / SP (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 04/02/2026.
+- Crime / Tema: Roubo · Acesso da defesa às provas · Prisão e medidas cautelares
+- Resumo: A defesa do investigado com prisão temporária decretada tem direito de acessar o decreto e as provas já documentadas no inquérito (Súmula Vinculante 14), mantido o sigilo das diligências em andamento; ordem concedida de ofício.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1062443.pdf
+
+## 1155. ARE nº 1.585.074 / SP — sob segredo de justiça (STF)
+- Decisão monocrática. Relator: Min. Edson Fachin (Presidente). Publicado em 02/02/2026.
+- Crime / Tema: Dosimetria
+- Resumo: Devolução do processo ao fluxo regular após pacificação do Tema 150/STF (RE 593818): maus antecedentes não prescrevem em 5 anos como a reincidência, mas o julgador pode deixar de valorá-los se irrelevantes ou muito distantes no tempo.
+- Ver andamento no STF: https://portal.stf.jus.br/processos/detalhe.asp?incidente=7467927
+
+## 1156. HC nº 1047527 / TO (STJ)
+- Decisão monocrática. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 22/12/2025.
+- Crime / Tema: Organização criminosa · Peculato · Quebra de sigilo · Acesso da defesa às provas
+- Resumo: Sem acesso à totalidade das provas que embasaram a denúncia (dados bancários da quebra de sigilo e conteúdo dos aparelhos), a defesa não pode responder à acusação. Anulados os atos a partir da resposta, com novo prazo.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1047527.pdf
+
+## 1157. AREsp nº 2967413 / RS (STJ)
+- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/12/2025.
+- Crime / Tema: Organização criminosa · Quebra da cadeia de custódia · Prova digital
+- Resumo: A cadeia de custódia condiciona a confiabilidade da prova digital. Prints de aplicativo extraídos do celular de um corréu exigem documentação verificável da coleta e preservação, e o ônus de provar integridade e autenticidade é da acusação. O acórdão que só disse que a defesa não provou prejuízo inverteu esse ônus e foi anulado para novo julgamento.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2967413.pdf
 - Ementa oficial:
-  > É inaplicável a consunção entre o delito de embriaguez ao volante e o de condução de veículo automotor sem habilitação.
-  > (Súmula n. 664, Terceira Seção, julgado em 8/11/2023, DJe de 13/11/2023.)
+  > DIREITO PROCESSUAL PENAL E PENAL. AGRAVO EM RECURSO ESPECIAL. ORGANIZAÇÃO CRIMINOSA ARMADA (ART. 2º, § 2º, DA LEI 12.850/2013). PREQUESTIONAMENTO. AUSÊNCIA QUANTO AO ART. 7 º DA LEI 12.965/2014. APLICAÇÃO DAS SÚMULAS 282 E 356/STF. PROVA DIGITAL EXTRAÍDA DE CELULAR. CAPTURAS DE TELA DE APLICATIVO DE MENSAGENS. CADEIA DE CUSTÓDIA. ÔNUS DO ESTADO DE DEMONSTRAR A INTEGRIDADE E A AUTENTICIDADE DOS DADOS. NECESSIDADE DE DOCUMENTAÇÃO DO PROCEDIMENTO TÉCNICO DE OBTENÇÃO DA PROVA. ANULAÇÃO DO ACÓRDÃO DE APELAÇÃO PARA NOVO JULGAMENTO, À LUZ DOS PARÂMETROS DA CADEIA DE CUSTÓDIA DA PROVA DIGITAL. AGRAVO CONHECIDO. RECURSO ESPECIAL PARCIALMENTE PROVIDO.
+  > I. CASO EM EXAME
+  > 1. Agravo em recurso especial interposto contra decisão que inadmitiu recurso especial fundado na alínea “a” do art. 105, III, da Constituição, em processo de organização criminosa armada voltada ao tráfico de drogas e emprego de armas de fogo, no qual o agravante foi condenado, com base, entre outros elementos, em dados telemáticos (capturas de tela de aplicativo de mensagens) extraídos do celular de corréu, aparelho entregue espontaneamente por sua mãe e tia após tentativa de homicídio, sendo central a discussão sobre a validade da prova digital produzida, a observância da cadeia de custódia e a suficiência de sua documentação para fins de condenação.
+  > II. QUESTÃO EM DISCUSSÃO
+  > 2. Há três questões em discussão: (i) definir se é possível conhecer da alegada violação ao art. 7º, I, II e III, da Lei 12.965/2014 sem que o tema tenha sido objeto de debate e decisão pelo Tribunal de origem; (ii) estabelecer se as capturas de tela de conversas em aplicativo de mensagens, obtidas de celular apreendido e juntadas aos autos sem descrição e documentação dos procedimentos técnicos de extração e preservação, atendem às exigências de cadeia de custódia previstas no CPP para que sejam consideradas prova digital confiável; e (iii) determinar quais são as consequências processuais da ausência de demonstração, pelo Estado, da integridade e autenticidade da prova digital, notadamente quanto à necessidade de novo julgamento da apelação à luz de parâmetros claros sobre a cadeia de custódia.
+  > III. RAZÕES DE DECIDIR
+  > 3. Reconhece-se que o recurso especial preenche os requisitos gerais de admissibilidade, inclusive quanto à demonstração da relevância da matéria, por se tratar de ação penal abrangida pela presunção do art. 105, § 3º, I, da Constituição da República, incluído pela EC 125/2022.
+  > 4. Afirma-se a impossibilidade de exame da alegada violação ao art. 7º, I, II e III, da Lei 12.965/2014 (Marco Civil da Internet), porque a matéria não foi apreciada pelo acórdão recorrido, tampouco foram opostos embargos de declaração para provocar manifestação da Corte local, incidindo, quanto a esse ponto, os óbices das Súmulas 282 e 356 do STF, aplicáveis inclusive às matérias de ordem pública, que também exigem prequestionamento (AgRg nos EDcl no AREsp n. 1.721.960/SC).
+  > 5. Assenta-se que a cadeia de custódia constitui desdobramento lógico do conceito de corpo de delito (CPP, art. 158), sendo destinada a garantir a correspondência entre os vestígios originalmente arrecadados e o material efetivamente apresentado ao juiz, de modo a afastar dúvidas sobre identidade e integridade da prova, em linha com os arts. 158-A a 158-F do CPP, ainda que sua positivação tenha sido posterior aos fatos.
+  > 6. Exige-se, ao menos, que o processo de coleta, preservação e análise seja documentado de forma compreensível, verificável, auditável e repetível, de modo a viabilizar o controle pelas partes e eventual perícia independente.
+  > 7. Destaca-se que capturas de tela (printscreens) de conversas em aplicativos de mensagens, quando produzidas sem protocolo padronizado, sem descrição do dispositivo, do aplicativo utilizado e da sequência de extração, consistem em recortes visuais descontextualizados, altamente suscetíveis a manipulações (cortes, supressões, inserções) que não deixam rastro imediatamente perceptíveis, razão pela qual tais arquivos, isoladamente, configuram prova intrinsecamente frágil e dependente de documentação adequada para alcançar grau mínimo de confiabilidade.
+  > 8. Atribui-se ao Estado-acusação o ônus de demonstrar positivamente a integridade e a confiabilidade da prova digital que apresenta, não sendo admissível presumir a higidez de elementos obtidos à margem dos protocolos de cadeia de custódia, conforme já assentado por esta Corte (AgRg no RHC n. 143.169/RJ e AgRg no HC n. 828.054/RN), de modo que a ausência de documentação do percurso probatório e de garantias mínimas de “mesmidade” conduz à inadmissibilidade da prova ou, ao menos, à necessidade de reavaliação de sua validade em instância ordinária.
+  > 9. Assinala-se que a falta de documentação precisa sobre a forma de obtenção das capturas de tela, aliada à ausência de descrição das etapas de arrecadação, armazenamento e análise do conteúdo digital, torna inviável à defesa comprovar eventual adulteração, caracterizando verdadeira “prova diabólica”, pois inexiste parâmetro objetivo que permita cotejar o material juntado aos autos com o conteúdo originalmente existente no dispositivo, o que compromete o contraditório substancial e inviabiliza o controle epistêmico da prova.
+  > 10. Reconhece-se que o Tribunal de origem, ao afastar genericamente a alegação de quebra da cadeia de custódia sob o argumento de que a defesa não demonstrou prejuízo nem apontou qual etapa do procedimento teria sido violada, deixou de explicitar, com base nos elementos concretos dos autos, como se deu a coleta e preservação das capturas de tela, quais atos foram praticados pela polícia, que registros existem e em que medida tais registros asseguram a correspondência entre o material apreendido e o exibido em juízo, configurando déficit de fundamentação que impede o controle desta Corte sobre a admissão da prova digital.
+  > IV. DISPOSITIVO E TESE
+  > 11. Agravo conhecido para dar parcial provimento ao recurso especial, a fim de anular o acórdão de apelação e determinar o retorno dos autos ao Tribunal de origem para novo julgamento, diante da insuficiência de motivação quanto à observância da cadeia de custódia da prova digital – elemento decisivo para a condenação por organização criminosa. No novo exame, deverá o Tribunal: (a) descrever, com base no que efetivamente consta dos autos, o procedimento de arrecadação e extração da captura de tela do celular; (b) avaliar, à luz dos arts. 157, § 1º, 158 e 158-A a 158-F do CPP, se foram preservadas a integridade e a autenticidade dos printscreens; e (c) definir, com motivação adequada, a admissibilidade ou não da prova digital e as consequências de eventual imprestabilidade para o conjunto probatório.
+  > Tese de julgamento:
+  > 1. A apreciação de alegada violação ao art. 7º da Lei 12.965/2014, ainda que a matéria seja de ordem pública, exige prévio exame pela instância ordinária, sendo indispensável o prequestionamento, sob pena de incidência das Súmulas 282 e 356/STF.
+  > 2. A cadeia de custódia constitui condição de confiabilidade da prova digital e impõe ao Estado o dever de documentar, de forma minimamente verificável, os procedimentos de coleta, preservação e análise dos dados, notadamente quando se tratar de capturas de tela de aplicativo de mensagens extraídas de aparelho celular apreendido.
+  > 3. É ônus exclusivo da acusação demonstrar a integridade e a autenticidade da prova digital apresentada, não sendo admissível presumir sua higidez quando inexistem registros técnicos e documentação da cadeia de custódia, circunstância que pode conduzir à inadmissibilidade da prova ou à necessidade de novo julgamento em instância ordinária.
+  > 4. A ausência, no acórdão de apelação, de fundamentação específica sobre a forma de obtenção e preservação de capturas de tela utilizadas como prova central em condenação penal enseja a anulação do julgamento e a devolução dos autos ao Tribunal de origem para novo exame, com motivação expressa à luz dos arts. 157, § 1º, 158 e 158-A a 158-F do CPP.
+  > (AREsp n. 2.967.413/RS, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 9/12/2025, DJEN de 16/12/2025.)
 
-## 1154. Súmula Vinculante nº 59 (STF)
+## 1158. Súmula nº 545 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
-- Súmula vinculante aprovada pelo Plenário em 19/10/2023. Publicado em 27/10/2023.
-- Crime / Tema: Tráfico privilegiado · Dosimetria
-- Resumo: Tráfico privilegiado sem vetores negativos na 1ª fase impõe regime aberto e pena restritiva de direitos.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sv-59.pdf
+- Súmula aprovada pela Terceira Seção em 14/10/2015; redação revisada em 10/09/2025 (REsp 2.001.973/RS, Tema repetitivo 1194). Publicado em 02/12/2025.
+- Crime / Tema: Confissão espontânea · Dosimetria
+- Resumo: A confissão atenua a pena mesmo que não seja usada para formar o convencimento do juiz (redação revisada em 2025, Tema 1194).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-545.pdf
 - Ementa oficial:
-  > É impositiva a fixação do regime aberto e a substituição da pena privativa de liberdade por restritiva de direitos quando reconhecida a figura do tráfico privilegiado (art. 33, § 4º, da Lei 11.343/06) e ausentes vetores negativos na primeira fase da dosimetria (art. 59 do CP), observados os requisitos do art. 33, § 2º, alínea c, e do art. 44, ambos do Código Penal.
-  > (STF, Súmula Vinculante n. 59, Tribunal Pleno, aprovada em 19/10/2023, DJe de 27/10/2023.)
+  > A confissão do autor possibilita a atenuação da pena prevista no art. 65, III, d, do Código Penal, independentemente de ser utilizada na formação do convencimento do julgador.
+  > (Súmula n. 545, Terceira Seção, julgado em 10/9/2025, DJEN de 2/12/2025.)
 
-## 1155. Súmula nº 660 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 13/09/2023. Publicado em 18/09/2023.
-- Crime / Tema: Execução penal
-- Resumo: Posse de celular ou de seus componentes essenciais pelo preso é falta grave.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-660.pdf
+## 1159. Súmula nº 630 (STJ)
+- **Posição: FAVORÁVEL à defesa.**
+- Súmula aprovada pela Terceira Seção em 24/04/2019; redação revisada em 10/09/2025 (REsp 2.001.973/RS, Tema repetitivo 1194). Publicado em 02/12/2025.
+- Crime / Tema: Confissão espontânea · Tráfico de drogas · Dosimetria
+- Resumo: Quem admite posse para uso próprio e nega o tráfico tem a atenuante da confissão, em fração menor que a da confissão plena (redação revisada em 2025).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-630.pdf
 - Ementa oficial:
-  > A posse, pelo apenado, de aparelho celular ou de seus componentes essenciais constitui falta grave.
-  > (Súmula n. 660, Terceira Seção, julgado em 13/9/2023, DJe de 18/9/2023.)
+  > A incidência da atenuante da confissão espontânea no crime de tráfico ilícito de entorpecentes quando o acusado admitir a posse ou a propriedade para uso próprio, negando a prática do tráfico de drogas, deve ocorrer em proporção inferior à que seria devida no caso de confissão plena.
+  > (Súmula n. 630, Terceira Seção, julgado em 10/9/2025, DJEN de 2/12/2025.)
 
-## 1156. Súmula nº 661 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 13/09/2023. Publicado em 18/09/2023.
-- Crime / Tema: Execução penal
-- Resumo: A falta grave pelo celular dispensa perícia no aparelho.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-661.pdf
+## 1160. REsp nº 2166900 / SP (STJ)
+- Decisão colegiada. Relator: Min. Og Fernandes. Terceira Seção. Publicado em 18/11/2025.
+- **Resultado desfavorável à defesa:** Recurso desprovido (vale pela tese)
+- Crime / Tema: Execução penal · Precedente vinculante (tema repetitivo ou repercussão geral)
+- Resumo: Tema 1.347/STJ — A regressão cautelar de regime é provisória e cabe no poder geral de cautela do juízo da execução, sem prévia oitiva do apenado, que o art. 118, § 2º, da LEP exige só na regressão definitiva. Exige fundamentação idônea e vale até a apuração definitiva da falta, com contraditório no procedimento próprio.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2166900.pdf
 - Ementa oficial:
-  > A falta grave prescinde da perícia do celular apreendido ou de seus componentes essenciais.
-  > (Súmula n. 661, Terceira Seção, julgado em 13/9/2023, DJe de 18/9/2023.)
-
-## 1157. Súmula nº 662 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 13/09/2023. Publicado em 18/09/2023.
-- Crime / Tema: Execução penal
-- Resumo: Prorrogação no presídio federal dispensa fato novo; basta decisão fundamentada sobre a persistência dos motivos.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-662.pdf
-- Ementa oficial:
-  > Para a prorrogação do prazo de permanência no sistema penitenciário federal, é prescindível a ocorrência de fato novo; basta constar, em decisão fundamentada, a persistência dos motivos que ensejaram a transferência inicial do preso.
-  > (Súmula n. 662, Terceira Seção, julgado em 13/9/2023, DJe de 18/9/2023.)
-
-## 1158. Súmula nº 659 (STJ)
-- **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula aprovada pela Terceira Seção em 13/09/2023. Publicado em 08/09/2023 (data como consta da fonte oficial do STJ, anterior ao julgamento; provável erro material).
-- Crime / Tema: Continuidade delitiva · Dosimetria
-- Resumo: Crime continuado: aumento conforme o número de delitos, de 1/6 (dois) a 2/3 (sete ou mais).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-659.pdf
-- Ementa oficial:
-  > A fração de aumento em razão da prática de crime continuado deve ser fixada de acordo com o número de delitos cometidos, aplicando-se 1/6 pela prática de duas infrações, 1/5 para três, 1/4 para quatro, 1/3 para cinco, 1/2 para seis e 2/3 para sete ou mais infrações.
-  > (Súmula n. 659, Terceira Seção, julgado em 13/9/2023, DJe de 8/9/2023.)
-
-## 1159. REsp nº 2004051 / SC (STJ)
-- Decisão colegiada. Relatora: Min.ª Laurita Vaz. Sexta Turma. Publicado em 22/08/2023.
-- Crime / Tema: Homicídio no trânsito · Tribunal do Júri
-- Resumo: Laudos periciais produzidos unilateralmente pelo MP e pela polícia, durante a instrução e sem controle judicial, são nulos e devem ser desentranhados, assim como o ofício do DNIT juntado após a pronúncia. A pronúncia foi mantida, porque não se baseou neles: embriaguez e direção perigosa indicam dolo eventual, que é compatível com a tentativa.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2004051.pdf
-- Ementa oficial:
-  > RECURSO ESPECIAL. PROCESSUAL PENAL. OFENSA. DISPOSITIVOS CONSTITUCIONAIS. ANÁLISE. INVIABILIDADE. HOMICÍDIO NA DIREÇÃO DE VEÍCULO AUTOMOTOR. PRODUÇÃO UNILATERAL DE LAUDOS PERICIAIS PELA AUTORIDADE POLICIAL E PELO MINISTÉRIO PÚBLICO SEM CONHECIMENTO DO JUÍZO. INSTRUÇÃO CRIMINAL INICIADA. NULIDADE DOS EXAMES CONFIGURADA. JUNTADA NA FASE RECURSAL. INEXISTÊNCIA DE NULIDADE DA SENTENÇA DE PRONÚNCIA. AUSÊNCIA DE MENÇÃO AOS EXAMES NULOS. OFÍCIO DO DNIT. JUNTADA POSTERIOR À PRONÚNCIA. NULIDADE. FALTA DE PREQUESTIONAMENTO. SÚMULA N. 211 DO STJ. ILEGALIDADE MANIFESTA NESSE PONTO. CORREÇÃO DE OFÍCIO. OFENSA AO CONTRADITÓRIO E À AMPLA DEFESA EVIDENCIADOS. EMBRIAGUEZ COMPROVADA POR EXAME DE ALCOOLEMIA. DEPOIMENTOS E VÍDEOS. DIREÇÃO PERIGOSA. INVASÃO DA CONTRAMÃO DE DIREÇÃO. DOLO EVENTUAL. INDÍCIOS CONFIGURADOS. COMPETÊNCIA DO TRIBUNAL DO JÚRI ESTABELECIDA. AGRAVO EM RECURSO ESPECIAL. DOLO EVENTUAL E FORMA TENTADA DO DELITO. INCOMPATIBILIDADE. INEXISTÊNCIA. AGRAVO CONHECIDO PARA NEGAR PROVIMENTO AO RECURSO ESPECIAL. RECURSO ESPECIAL PARCIALMENTE CONHECIDO E, NESSA EXTENSÃO, PROVIDO EM PARTE. HABEAS CORPUS CONCEDIDO, DE OFÍCIO.
-  > 1. A análise da alegação de ofensa a dispositivos constitucionais é inviável em recurso especial, destinada à uniformização da interpretação da lei federal.
-  > 2. É evidente a nulidade dos laudos periciais produzidos unilateralmente pelo Ministério Público e pela autoridade policial, quando já estava em curso a instrução criminal, e dos quais tomou conhecimento do Juízo quando já havia sido proferida a sentença de pronúncia, pois juntados aos autos tão-somente na fase em que a Defesa iria apresentar as razões ao seu recurso em sentido estrito dirigido contra a pronúncia.
-  > 3. Não houve controle judicial da produção das referidas perícias, e tampouco seguiram elas o regramento previsto no Código de Processo Penal, que inclui a nomeação do perito oficial ou compromissado, a possibilidade de indicação de assistentes técnicos e a formulação de quesitos, os quais são submetidos ao prévio exame judicial. Se cuida de ilegalidade na própria produção da prova. Devem tais perícias serem anuladas e desentranhadas dos autos.
-  > 4. A alegação de que também teria havido nulidade na juntada do "Ofício nº 55223/2019, enviado pelo DNIT em decorrência de diligência realizada secretamente pelo MP", após a pronúncia, não foi objeto de análise no acórdão recorrido, sem que tenha sido objeto dos embargos de declaração defensivos. Carece do necessário prequestionamento, nos termos da Súmula n. 356 do Supremo Tribunal Federal.
-  > 5. Constatação de ilegalidade manifesta nesse ponto, a ser reparada por força do art. 654, § 2.º, do Código de Processo Penal, pois a data em que foi assinado o referido Ofício é posterior à pronúncia, sendo ele juntado aos autos, a pedido do Parquet estadual, quando o feito estava em fase de recurso em sentido estrito. Ofensa ao contraditório e à ampla defesa evidenciados, nos termos da fundamentação que levou ao reconhecimento da nulidade da juntada dos laudos periciais.
-  > 6. Os referidos laudos periciais, produzidos unilateralmente pelo Ministério Público e pela autoridade policial, bem como os dados constantes do Ofício n. 55223/2019, do DNIT, não foram utilizados pelo Magistrado singular para fundamentar a pronúncia, mesmo porque foram juntados aos autos em momento a ela posterior. Assim, inexiste nulidade a ser reconhecida na pronúncia, que não se fundamentou na prova produzida unilateralmente e não submetida ao contraditório.
-  > 7. O fato de que a pronúncia mencionou imagens que já constavam dos autos, mas que também acabaram por ser analisadas nos referidos exames unilaterais, não configura nulidade ou cerceamento de defesa. Haveria nulidade da pronúncia se as conclusões contidas nesse laudos tivessem lastreado a pronúncia, o que não foi o caso. Tampouco o acórdão confirmatório da pronúncia deles lançou mão para justificar a remessa do julgamento ao Tribunal do Júri. As imagens já constavam dos autos antes da pronúncia, tendo sido colhidas ao longo da investigação policial e da instrução criminal.
-  > 8. Afirmaram as instâncias ordinárias que o Recorrente dirigia embriagado, segundo comprovado por exame de alcoolemia. E, ainda, trafegava em velocidade superior à permitida para a via, conduzindo em zigue-zague pela rodovia e invadindo a contramão de direção, por várias vezes, em uma das quais ocorreu a colisão, conforme apurado por vídeos e depoimentos de testemunhas e vítimas sobreviventes. O conjunto dessas circunstâncias configura extrapolação do dever de cuidado, próprio do crime culposo, e constitui indício de dolo eventual, de maneira a justificar a submissão do Acusado ao Tribunal do Júri.
-  > 9. Para rever as premissas fáticas apontadas como incontroversas no acórdão recorrido, bem assim verificar se haveria outros elementos probatórios que levariam a conclusão diversa, seria necessário o reexame de provas, o que se mostra inviável em recurso especial, nos termos da Súmula n. 7 do Superior Tribunal de Justiça.
-  > 10. O acórdão recorrido está em consonância com o entendimento desta Corte Superior, firmando no sentido de não haver incompatibilidade entre o dolo eventual e a forma tentada do delito de homicídio.
-  > 11. Agravo conhecido para negar provimento ao recurso especial interposto contra o acórdão proferido nos Embargos Infringentes. Recurso especial dirigido contra o acórdão proferido no Recurso em Sentido Estrito parcialmente conhecido e, nessa extensão, provido em parte, a fim de anular os exames periciais realizados pela autoridade policial e pelo Ministério Público e que foram juntados após a pronúncia, determinando que sejam desentranhados dos autos. Habeas corpus concedido, de ofício, para anular a prova produzida por meio da requisição de diligências feita pelo Ministério Público do Estado de Santa Catarina ao Departamento Nacional de Infraestrutura e Transportes - DNIT, determinando o desentranhamento do Ofício n. 55223/2019, do referido Órgão.
-  > (REsp n. 2.004.051/SC, relatora Ministra Laurita Vaz, Sexta Turma, julgado em 15/8/2023, DJe de 22/8/2023.)
-
-## 1160. HC nº 229.168 / SP (STF)
-- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 04/08/2023.
-- Crime / Tema: Crimes contra a Administração Pública · Quebra da cadeia de custódia · Prova digital
-- Resumo: Gravação com indícios de edição, sem a íntegra do arquivo nem o equipamento usado, deve sair dos autos por cautela (arts. 157, § 1º, e 158-A do CPP), cabendo à origem verificar as provas contaminadas. Ordem parcial para o desentranhamento; a investigação segue.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-229168.pdf
+  > DIREITO PENAL. EXECUÇÃO PENAL. RECURSO ESPECIAL REPETITIVO. TEMA N. 1.347 DO STJ. REGRESSÃO CAUTELAR DE REGIME PRISIONAL. DESNECESSIDADE DE PRÉVIA OITIVA DO APENADO. RECURSO IMPROVIDO. TESE FIXADA.
+  > I. CASO EM EXAME
+  > 1. Recurso especial interposto contra acórdão da Oitava Câmara Criminal do Tribunal de Justiça do Estado de São Paulo que concluiu pela desnecessidade de prévia oitiva do apenado para a regressão cautelar de regime prisional determinada em caráter provisório quando constatado o cometimento de falta grave.
+  > 2. O acórdão recorrido entendeu que a regressão cautelar de regime prisional sem prévia oitiva do apenado determinada não viola o regramento da execução pena.
+  > 3. Afetação como Recurso Especial Repetitivo dos paradigmas REsps n. 2.166.900/SP, 2.153.215/RJ e 2.167.128/RJ, nos termos dos arts. 1.036 e 1.037 do Código de Processo Civil, como Tema n. 1.347 do STJ, para formação de precedente vinculante (CPC, art. 927, III).
+  > II. QUESTÃO EM DISCUSSÃO
+  > 4. A questão em discussão, afetada no tema repetitivo, consiste em: "Definir se é necessária a prévia oitiva da pessoa apenada para que lhe seja imposta a suspensão cautelar (regressão provisória) do regime prisional mais favorável quando constatado o possível cometimento de falta disciplinar grave ou de fato definido como crime doloso."
+  > III. RAZÕES DE DECIDIR
+  > 5. A regressão cautelar de regime prisional é medida de caráter provisório e está autorizada pelo poder geral de cautela do juízo da execução, razão pela qual se mostra possível sua decretação sem a necessidade de prévia oitiva do apenado.
+  > 6. A decisão que determina a regressão cautelar deve ser devidamente fundamentada, observando os elementos de interesse do caso, aplicando-se a exigência de prévia oitiva do apenado, prevista no art. 118, § 2º, da Lei de Execução Penal, apenas à regressão definitiva de regime.
+  > 7. A regressão cautelar é válida até a apuração definitiva da falta, devendo ser instaurado o procedimento cabível para apuração do fato, com observância dos princípios do contraditório, da ampla defesa e do devido processo legal.
+  > IV. DISPOSITIVO E TESE
+  > 8. Resultado do Julgamento: Recurso improvido.
+  > Tese de julgamento e de solução do Tema n. 1.347 do STJ: "A regressão cautelar de regime prisional é medida de caráter provisório e está autorizada pelo poder geral de cautela do juízo da execução, podendo ser aplicada, mediante fundamentação idônea, até a apuração definitiva da falta."
+  > (REsp n. 2.166.900/SP, relator Ministro Og Fernandes, Terceira Seção, julgado em 12/11/2025, DJEN de 18/11/2025.)

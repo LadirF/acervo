@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 63 de 132 (decisões 621 a 630)
+# Acervo de Jurisprudência — Cury Advogados — parte 63 de 138 (decisões 621 a 630)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1198 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1257 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,62 +8,94 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 621. RHC nº 250482 / PR (STJ)
+## 621. HC nº 1126090 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Execução penal
+- Resumo: A Lei 14.843/2024, que tornou obrigatório o exame criminológico, não retroage a quem já cumpria pena por fatos anteriores, e faltas graves muito antigas, reincidência e gravidade abstrata não justificam o exame; HC não conhecido, ordem de ofício restabeleceu a progressão ao regime aberto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1126090.pdf
+
+## 622. RHC nº 242948 / SE (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Peculato · Lavagem de dinheiro · Execução penal
+- Resumo: Em situação excepcional, a jurisprudência do STJ admite expedir a guia de execução antes do recolhimento ao cárcere quando a exigência impede o acesso ao Juízo da execução, sem antecipar o mérito da prisão domiciliar humanitária; recurso provido, mantido o mandado de prisão.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-242948.pdf
+
+## 623. AgR no HC nº 275.985 / PI (STF)
+- Decisão colegiada. Relator: Min. Flávio Dino; redatora do acórdão: Min.ª Cármen Lúcia. Primeira Turma. Publicado em 19/11/2026.
+- Crime / Tema: Tráfico de drogas · Cabimento do HC
+- Resumo: A unirrecorribilidade não se aplica ao habeas corpus: recurso especial simultâneo contra o mesmo acórdão não impede o exame da impetração; ordem de ofício, por empate, para o STJ analisar o HC.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-275985.pdf
+- Ementa oficial:
+  > AGRAVO REGIMENTAL NO HABEAS CORPUS. PROCESSUAL PENAL. DESCABIMENTO DE IMPETRAÇÃO CONTRA DECISÃO MONOCRÁTICA DO SUPERIOR TRIBUNAL DE JUSTIÇA. ILEGALIDADE FLAGRANTE. POSSIBILIDADE DE IMPETRAÇÃO DE HABEAS CORPUS APÓS INTERPOSIÇÃO DE RECURSO ESPECIAL CONTRA O MESMO ACÓRDÃO. INAPLICABILIDADE DO PRINCÍPIO DA UNIRRECORRIBILIDADE AO HABEAS CORPUS. PRECEDENTES. AGRAVO REGIMENTAL DESPROVIDO. ORDEM CONCEDIDA DE OFÍCIO, EM RAZÃO DO EMPATE NA VOTAÇÃO.
+  > (STF, AgR no HC n. 275.985/PI, relator Ministro Flávio Dino, redatora do acórdão Ministra Cármen Lúcia, Primeira Turma, julgado em 14/9/2026, DJe de 19/11/2026.)
+
+## 624. AREsp nº 3207348 / ES (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 19/11/2026.
-- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
-- Resumo: Mesmo presentes os requisitos da preventiva, cautelares do art. 319 do CPP podem ser suficientes e adequadas, por proporcionalidade, quando a droga apreendida é pouca (8 g de cocaína) e o réu é primário; recurso provido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-250482.pdf
+- Crime / Tema: Homicídio qualificado · Corrupção de menores · Tribunal do Júri · Pronúncia · Testemunho indireto
+- Resumo: A intimidação que dá maior peso ao testemunho indireto (Tema 1.260/STJ, item 3) exige dado concreto e não se deduz só da retratação da testemunha; relatos vindos das mesmas fontes anônimas não se confirmam entre si. Réus despronunciados.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3207348.pdf
 
-## 622. HC nº 1144599 / CE (STJ)
-- Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 19/11/2026.
-- Crime / Tema: Tráfico de drogas · Dosimetria
-- Resumo: Pequena quantidade de droga (40 g de maconha e 7 pinos de cocaína), mesmo com variedade, não justifica elevar a pena-base do art. 33 com base no art. 42 da Lei 11.343/2006; HC não conhecido, ordem de ofício fixou a pena-base no mínimo legal e determinou o redimensionamento, mantidos os demais termos.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144599.pdf
+## 625. AgRg no REsp nº 2064836 / PA (STJ)
+- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Roubo · Dosimetria
+- Resumo: Em recurso exclusivo da defesa, é vedado substituir fundamentos da pena-base por novas razões mais gravosas, ainda que o quantum não mude (art. 617 do CPP); pena-base reduzida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2064836.pdf
+- Ementa oficial:
+  > AGRAVO REGIMENTAL NO RECURSO ESPECIAL. ROUBO MAJORADO TENTADO. DOSIMETRIA. PENA-BASE. REFORMATIO IN PEJUS QUALITATIVA. INOVAÇÃO DE FUNDAMENTOS DOSIMÉTRICOS EM RECURSO EXCLUSIVO DA DEFESA. VEDAÇÃO. CONFIGURAÇÃO. FUNDAMENTOS GENÉRICOS. USO DE ARMA BRANCA E PRÁTICA EM PRAÇA PÚBLICA. INSUFICIÊNCIA. REDUÇÃO DA PENA-BASE AO MÍNIMO LEGAL. FRAÇÃO DE REDUÇÃO PELA TENTATIVA. MANUTENÇÃO DA FRAÇÃO MÍNIMA DE 1/3. REEXAME DO QUADRO FÁTICO-PROBATÓRIO. INVIABILIDADE. SÚMULA N. 7 DO STJ. AGRAVO REGIMENTAL PARCIALMENTE PROVIDO.
+  > 1. A jurisprudência do Supremo Tribunal Federal, acolhida por esta Corte, é firme de que a vedação da reformatio in pejus não se restringe ao aspecto quantitativo da pena, alcança também sua dimensão qualitativa. O Tribunal ad quem, em recurso exclusivo da defesa, não pode inovar os fundamentos dosimétricos em desfavor do réu, ainda que o resultado numérico final permaneça inalterado. Ao fazê-lo, o órgão recursal cria nova e mais gravosa censura judicial sobre a conduta do condenado, compromete seu interesse recursal e seu direito à ampla defesa.
+  > 2. Esta Corte admite a revisão dos fundamentos dosimétricos em apelo exclusivo da defesa, desde que o resultado numérico não seja agravado. Cuida-se, pois, de orientação que autoriza a correção de fundamentos inidôneos, como a substituição de motivação abstrata por motivação concreta, mas não a inovação qualitativa que introduza novos elementos de censura não contemplados na sentença.
+  > 3.Embora o Tema n. 1.110 dos Recursos Repetitivos desta Corte (REsp n. 1.921.190/MG) autorize, após a Lei n. 13.654/2018, a utilização do emprego de arma branca como circunstância judicial na primeira fase, o julgador continua obrigado a apresentar fundamentação concreta e individualizada para tanto. A mera menção ao instrumento empregado, sem análise de sua especificidade no caso concreto, configura motivação genérica insuficiente a amparar a exasperação da pena-base. No que concerne à prática em praça pública em horário de grande movimentação, essa circunstância não revela, por si só, elemento de especial reprovabilidade que transcenda o tipo penal. O crime de roubo, por sua própria natureza, tende a ser praticado em espaços de acesso coletivo; a referência ao local público e ao horário de movimento, sem demonstração de que isso gerou efetivo dano adicional ou criou risco especialmente elevado às vítimas ou a terceiros, constitui valoração genérica vedada pela jurisprudência pacífica desta Corte Superior (HC n. 345.010/PE, rel. Ministro Sebastião Reis Júnior, 6ª T., DJe 4/11/2016).
+  > 4. No caso concreto, os agravantes foram condenados pela prática do crime do art. 157, § 2°, I e II, do CP, e a pena final foi fixada, após parcial provimento de suas apelações, em 4 anos, 10 meses e 20 dias de reclusão, em regime inicial semiaberto, mais multa. A defesa insurgiu-se contra dois pontos da decisão agravada: a manutenção da pena-base acima do mínimo legal, sob o argumento de que o Tribunal de origem incorreu em reformatio in pejus qualitativa ao substituir os fundamentos da sentença por novos vetores desfavoráveis — uso de arma branca e prática em praça pública —, além de ter se valido de fundamentos genéricos e inerentes ao próprio tipo penal; e a manutenção da fração de redução pela tentativa no patamar mínimo de 1/3, quando a execução do delito teria sido interrompida em fase inicial, a justificar a aplicação da fração máxima de 2/3.
+  > 5. No que toca à pena-base, o Tribunal de origem foi além da mera correção: reconheceu os erros da sentença e, em lugar de reduzi-la ao mínimo ou de corrigir os vetores já utilizados, substituiu os fundamentos por outros mais gravosos (uso de arma branca e local público), e manteve artificialmente o mesmo quantum. Isso configura, a um só tempo, violação do art. 617 do CPP e desrespeito ao dever de motivação das decisões judiciais (art. 93, IX, da CF). Afastados os novos fundamentos introduzidos pelo acórdão em grau de apelação, e reconhecida a inidoneidade dos fundamentos remanescentes da sentença que, como expressamente admitido pelo próprio Tribunal de origem, continham "equívocos", impõe-se a redução da pena-base ao mínimo legal de 4 anos de reclusão e 10 dias-multa.
+  > 6. No que toca à fração de redução pela tentativa, o acórdão não reconheceu sua interrupção em fase inicial do iter criminis. Ao contrário, concluiu que houve consumação plena e que a fração de 1/3 somente foi mantida em razão da vedação de reformatio in pejus. Rever essa conclusão, para fixar a tentativa em 2/3, demandaria necessariamente o reexame do quadro fático-probatório, providência vedada em recurso especial por força da Súmula n. 7 deste Superior Tribunal.
+  > 7. Agravo regimental parcialmente provido. Determinada a redução da pena dos agravantes para 3 anos, 6 meses e 20 dias de reclusão, em regime inicial aberto, e 9 dias-multa, fixados no mínimo legal de 1/30 do salário-mínimo vigente à época do delito, mantidos os demais termos da condenação.
+  > (AgRg no REsp n. 2.064.836/PA, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 12/11/2026, DJEN de 19/11/2026.)
 
-## 623. HC nº 1089050 / SP (STJ)
-- Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 19/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: A aprovação parcelada em vários exames do ENCCEJA gera remição (Res. CNJ 391/2021 e EREsp 1.979.591/SP, Terceira Seção), na base de 1.600 horas do ensino fundamental, 1 dia a cada 12 horas, com acréscimo de 1/3 pela conclusão; ordem de ofício determinou a remição de 177 dias, sujeita à conferência das notas pelo juízo.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1089050.pdf
+## 626. AREsp nº 3338643 / SP (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Furto · Princípio da insignificância
+- Resumo: A reincidência não afasta, por si só, a insignificância em furto qualificado de produtos de limpeza de R$ 120,00 restituídos de imediato; recurso provido para absolver (art. 386, III, do CPP).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3338643.pdf
 
-## 624. HC nº 1131723 / MA (STJ)
-- Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 19/11/2026.
-- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Execução penal
-- Resumo: O art. 7º, VI, do Decreto 11.302/2022 excepciona o tráfico privilegiado da vedação ao indulto, sem que a pena abstrata do tráfico simples impeça o benefício; ordem de ofício afastou esse óbice para exame dos demais requisitos.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1131723.pdf
-
-## 625. HC nº 1125328 / SP (STJ)
-- Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 19/11/2026.
-- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Execução penal
-- Resumo: O art. 112, § 3º, V, da LEP exige condenação por organização criminosa (Lei 12.850/2013) e não alcança associação para o tráfico (Tema 1.374/STJ, aplicado); ordem de ofício afastou o óbice e remeteu ao juízo da execução os demais requisitos, mantido o indeferimento da prisão domiciliar.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1125328.pdf
-
-## 626. HC nº 1145338 / RJ (STJ)
+## 627. AgRg no AREsp nº 3346194 / PA (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
-- Crime / Tema: Homicídio qualificado · Tráfico de drogas · Execução penal
-- Resumo: A negativa de progressão apoiada em evasão remota (2011) exige motivação individualizada que enfrente a evolução posterior (comportamento excepcional, trabalho), embora o histórico integral possa ser considerado e o requisito objetivo não gere direito automático; ordem de ofício cassou o acórdão e mandou o juízo reapreciar, sem conceder a progressão.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145338.pdf
+- Crime / Tema: Associação criminosa · Justa causa
+- Resumo: O crime do art. 288 do CP exige demonstração mínima de estabilidade e permanência do vínculo, que não decorre de pluralidade de agentes nem de episódio isolado; restabelecida a rejeição da denúncia só quanto à associação criminosa, com a ação seguindo pelo roubo.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3346194.pdf
 
-## 627. HC nº 1145879 / DF (STJ)
+## 628. AREsp nº 3291314 / ES (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
-- Crime / Tema: Cannabis medicinal
-- Resumo: O cultivo artesanal de Cannabis para fins medicinais não preenche a tipicidade material da Lei 11.343/2006 quando comprovada a necessidade médica; HC não conhecido, salvo-conduto concedido de ofício nos limites da prescrição médica.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145879.pdf
+- Crime / Tema: Tráfico de drogas · Armas de fogo (Estatuto do Desarmamento) · Dosimetria · Tráfico privilegiado
+- Resumo: Reconhecida a majorante do art. 40, IV, da Lei 11.343/2006, a condenação autônoma pela mesma arma (art. 16, § 1º, I, da Lei 10.826/2003) é indevida (Tema 1.259/STJ), e o tráfico privilegiado sem elementos concretos vai à fração de 2/3; REsp não conhecido, ordem concedida de ofício e pena reduzida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3291314.pdf
 
-## 628. HC nº 1114313 / SP (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: Gravidade abstrata dos crimes, reincidência, longa pena e falta grave antiga (2018) não bastam para negar o livramento condicional, ainda que se considere todo o histórico prisional (Tema 1.161/STJ); ordem de ofício cassou o acórdão e mandou o juízo da execução conceder o livramento, salvo novos impedimentos.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1114313.pdf
+## 629. HC nº 1140142 / SP (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Receptação · Fundada suspeita · Busca e apreensão
+- Resumo: Nervosismo ou "atitude suspeita" genérica, sem descrever como se manifestou nem sua ligação com crime em curso, não configura fundada suspeita para a busca pessoal (arts. 240, § 2º, e 244 do CPP); provas ilícitas e ação penal trancada.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1140142.pdf
 
-## 629. HC nº 1114288 / SP (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
-- Crime / Tema: Furto · Execução penal
-- Resumo: O art. 12, § 2º, do Decreto 12.790/2025 presume hipossuficiência do assistido pela Defensoria e dispensa reparação do dano para o indulto; ordem determinou novo exame dos demais requisitos.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1114288.pdf
-
-## 630. HC nº 1115617 / PR (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 19/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: A portaria que regula a inserção do atestado de trabalho no sistema não pode impedir o exame da remição (art. 126 da LEP) quando a própria administração descumpre o art. 129; HC não conhecido, ordem de ofício para o juízo da execução verificar a autenticidade do atestado e examinar o pedido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1115617.pdf
+## 630. AgRg no HC nº 981452 / MG (STJ)
+- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 19/11/2026.
+- Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
+- Resumo: A apreensão de droga na via pública, sem indício concreto de uso da casa para o tráfico, não autoriza o ingresso domiciliar (art. 5º, XI, da CF; Tema 280/STF); anuladas as provas da residência e as derivadas, ressalvada a apreensão na via, e desprovido o agravo do MP.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-981452.pdf
+- Ementa oficial:
+  > AGRAVO REGIMENTAL NO HABEAS CORPUS. TRÁFICO DE DROGAS. DIREÇÃO PERIGOSA. RESISTÊNCIA. DESOBEDIÊNCIA. POSSE DE MUNIÇÕES. BUSCA PESSOAL E/ OU VEICULAR. INVASÃO DOMICILIAR. JUSTA CAUSA (ART. 244 DO CPP). INVIOLABILIDADE DE DOMICÍLIO (ART. 5º, XI, CF; RE 603.616/RO). LICITUDE DA BUSCA PESSOAL/VEICULAR. ILICITUDE DO INGRESSO DOMICILIAR E DAS PROVAS DERIVADAS. AUSÊNCIA DE ELEMENTOS PRÉVIOS CONCRETOS SOBRE USO DA RESIDÊNCIA PARA O TRÁFICO. FUNDADAS RAZÕES NÃO CONFIGURADAS. AGRAVO REGIMENTAL NÃO PROVIDO.
+  > 1. A Constituição da República, em seu art. 5º, LVI, repudia as provas originalmente ilícitas, bem como as que delas derivarem, como parte de uma política criminal inibidora do uso, pelo Estado, de meios ilegais para a obtenção de provas incriminatórias.
+  > 2. Diante de flagrante ilegalidade, é possível a concessão de habeas corpus de ofício, de modo que não se sustenta a alegação de que o trânsito em julgado impediria a análise da impetração.
+  > 3. Segundo o disposto no art. 244 do CPP, “A busca pessoal independerá de mandado, no caso de prisão ou quando houver fundada suspeita de que a pessoa esteja na posse de arma proibida ou de objetos ou papéis que constituam corpo de delito, ou quando a medida for determinada no curso de busca domiciliar”. Em julgamento sobre o tema, a Sexta Turma do STJ estabeleceu critérios para a medida: “1. Exige-se, em termos de standard probatório para busca pessoal ou veicular sem mandado judicial, a existência de fundada suspeita (justa causa) […]
+  > 2. Entretanto, a normativa constante do art. 244 do CPP não se limita a exigir que a suspeita seja fundada. É preciso, também, que esteja relacionada à ‘posse de arma proibida ou de objetos ou papéis que constituam corpo de delito’ […]
+  > 3. Não satisfazem a exigência legal, por si sós, meras informações de fonte não identificada […]
+  > 4. O fato de haverem sido encontrados objetos ilícitos […] após a revista não convalida a ilegalidade prévia […]
+  > 5. A violação dessas regras e condições legais para busca pessoal resulta na ilicitude das provas obtidas […]” (RHC n. 158.580/BA, Rel. Ministro Rogerio Schietti, 6ª T., DJe 25/4/2022).
+  > 4. Com relação à busca veicular, a Corte equipara-a à busca pessoal, reafirmando que o art. 244 do CPP rege a atuação: “[…] com relação à busca veicular, sabe-se que esta Corte Superior a equipara à busca pessoal, e o art. 244 do CPP assevera que ‘a busca pessoal independerá de mandado, no caso de prisão ou quando houver fundada suspeita […]’” (HC n. 691.441/SP, Rel. Ministro Antonio Saldanha Palheiro, 6ª T., DJe 26/4/2022).
+  > 5. No caso concreto, o Ministério Público narrou que, em 12/3/2020, o denunciado desobedeceu ordem de parada, empreendeu fuga em alta velocidade, arremessou objeto posteriormente identificado como pino de cocaína, foi contido após perseguição e busca pessoal sem apreensão de ilícitos, tendo os policiais se dirigido à residência “por haver suspeitas de que pudesse haver mais substância entorpecente”, onde localizaram expressiva quantidade de drogas, munições e apetrechos.
+  > 6. A abordagem não decorreu de subjetivismo policial: os elementos indicaram fundadas suspeitas de posse de objeto que constitui corpo de delito, notadamente a desobediência à ordem de parada, a direção perigosa e a ausência de habilitação, o que evidencia justa causa para a busca pessoal e veicular.
+  > 7. Quanto à inviolabilidade de domicílio, o STF, no RE n. 603.616/RO (Tema 280), fixou que “a entrada forçada em domicílio sem mandado judicial só é lícita, mesmo em período noturno, quando amparada em fundadas razões, devidamente justificadas a posteriori, que indiquem que dentro da casa ocorre situação de flagrante delito […]” (Rel. Ministro Gilmar Mendes, DJe 10/5/2016). As fundadas razões devem ser anteriores ao ingresso, não se admitindo que a constatação posterior de flagrância justifique a medida.
+  > 8. O STJ, ao dar concretude às “fundadas razões” extraídas do art. 240, § 1º, do CPP, tem exigido elementos prévios e concretos que indiquem crime no interior do imóvel (REsp n. 1.574.681/RS, Rel. Ministro Rogerio Schietti, DJe 30/5/2017).
+  > 9. No caso, a mera apreensão de um pino de cocaína em via pública não autoriza, por si, busca no interior da residência, ausentes indicativos concretos de que a casa estivesse sendo usada como base para o tráfico naquele momento.
+  > 10. Diante disso, verifica-se que a descoberta a posteriori de situação de flagrante decorreu de ingresso ilícito na moradia, em violação ao direito fundamental à inviolabilidade de domicílio, o que torna imprestáveis as provas obtidas e as delas derivadas.
+  > 11. No agravo regimental, a acusação não trouxe elementos concretos adicionais capazes de alterar os fundamentos, sendo assente que o agravo deve apresentar novos argumentos aptos a modificar o entendimento.
+  > 12. Agravo regimental não provido.
+  > (AgRg no HC n. 981.452/MG, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 12/11/2026, DJEN de 19/11/2026.)

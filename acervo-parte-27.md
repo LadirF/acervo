@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 27 de 132 (decisões 261 a 270)
+# Acervo de Jurisprudência — Cury Advogados — parte 27 de 138 (decisões 261 a 270)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1198 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1257 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,25 +8,49 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 261. REsp nº 2286150 / SP (STJ)
+## 261. HC nº 1148794 / MG (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 03/12/2026.
+- Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio
+- Resumo: A indicação de um único abordado, que depois a negou, somada a menções genéricas a denúncias de tráfico, não autoriza o ingresso em domicílio sem mandado, e consentimento sem documentação idônea não o valida; busca anulada e réu absolvido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1148794.pdf
+
+## 262. AREsp nº 3342911 / RJ (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 03/12/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto · Revisão criminal
+- Resumo: Policial que repete em juízo a confissão ouvida na delegacia, depois retratada, não a converte em prova judicializada (arts. 155 e 197 do CPP); em revisão criminal, condenação do Júri desconstituída e réu impronunciado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3342911.pdf
+
+## 263. REsp nº 2269018 / AL (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 03/12/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
+- Resumo: Qualificadora apoiada só em boatos e afirmada em termos hipotéticos não vai aos jurados: exige o mesmo lastro probatório mínimo da pronúncia (art. 413 do CPP); afastados o motivo torpe e a dissimulação, mantida a pronúncia.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2269018.pdf
+
+## 264. RHC nº 246793 / BA (STJ)
+- Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 03/12/2026.
+- Crime / Tema: Homicídio qualificado · Ato infracional (ECA)
+- Resumo: A gravidade do ato infracional não basta para internar adolescente indígena: o juiz deve demonstrar por que a semiliberdade seria insuficiente (Resolução CNJ 524/2023); internação substituída por semiliberdade.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-246793.pdf
+
+## 265. REsp nº 2286150 / SP (STJ)
 - Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 03/12/2026.
 - Crime / Tema: Execução penal
 - Resumo: A aprovação no Encceja do ensino fundamental gera remição (art. 126 da LEP; Tema 1.357/STJ) mesmo depois da remição pelo ensino médio, sem o acréscimo de 1/3; reconhecidos 133 dias.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2286150.pdf
 
-## 262. HC nº 1148307 / SP (STJ)
+## 266. HC nº 1148307 / SP (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 03/12/2026.
 - Crime / Tema: Execução penal
 - Resumo: A audiência de justificação é dispensável para homologar falta grave apurada em PAD, mas indispensável para regredir o regime (art. 118, § 2º, da LEP); a oitiva administrativa não a supre. Anulada a decisão, com outra a ser proferida após a audiência; nulidade do PAD afastada.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1148307.pdf
 
-## 263. HC nº 1148760 / RJ (STJ)
+## 267. HC nº 1148760 / RJ (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 03/12/2026.
 - Crime / Tema: Associação para o tráfico · Excesso de prazo · Prisão e medidas cautelares
 - Resumo: Réu preso há mais de 8 anos e 9 meses, mais da metade da pena, sem julgamento da apelação: a complexidade e o número de réus não bastam para justificar a demora, atribuída ao Estado. Excesso de prazo reconhecido; preventiva substituída por cautelares, com monitoração eletrônica.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1148760.pdf
 
-## 264. AgRg no RHC nº 239036 / SP (STJ)
+## 268. AgRg no RHC nº 239036 / SP (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 03/12/2026.
 - Crime / Tema: Lavagem de dinheiro · Quebra da cadeia de custódia · Prova digital · Acesso da defesa às provas
 - Resumo: Cabe ao Estado demonstrar a integridade da prova digital: havendo impugnação individualizada e mecanismos de verificação insuficientes, não se rejeita a quebra da cadeia de custódia por falta de prova de adulteração; acórdão cassado nesse capítulo para novo julgamento, com acesso da defesa ao material, sem trancamento nem revogação da prisão.
@@ -56,50 +80,14 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. A análise dos efeitos da exclusão de elementos digitais sobre provas derivadas deve observar, por analogia, o art. 157, §§ 1º e 2º, do CPP, e o art. 563 do CPP.
   > (AgRg no RHC n. 239.036/SP, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 17/11/2026, DJEN de 3/12/2026.)
 
-## 265. AREsp nº 3330020 / SP (STJ)
+## 269. AREsp nº 3330020 / SP (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 03/12/2026.
 - Crime / Tema: Roubo · Reconhecimento de pessoa · Revisão criminal
 - Resumo: Revisão criminal contra condenação apoiada em reconhecimento pessoal viciado (art. 226 do CPP) deve ser julgada de novo à luz do Tema 1.258/STJ, que não inovou e vale mesmo para condenação anterior transitada em julgado; acórdão da revisão anulado, sem absolvição.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3330020.pdf
 
-## 266. ARE nº 1.634.454 / GO (STF)
+## 270. ARE nº 1.634.454 / GO (STF)
 - Decisão monocrática. Relator: Min. Flávio Dino. Primeira Turma. Publicado em 03/12/2026.
 - Crime / Tema: Homicídio qualificado · Ocultação de cadáver · Crimes contra a administração da justiça · Pronúncia · Tribunal do Júri · Testemunho indireto
 - Resumo: Súmula 279 e ofensa reflexa impedem o ARE do MP contra acórdão que despronunciou o réu por insuficiência de indícios de autoria (testemunhos indiretos, perícia inconclusiva e confissão informal não confirmada); mantida a despronúncia.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1634454.pdf
-
-## 267. AgR no HC nº 277.414 / SP (STF)
-- Decisão colegiada. Relator: Min. Flávio Dino; redator do acórdão: Min. Cristiano Zanin. Primeira Turma. Publicado em 03/12/2026.
-- Crime / Tema: Estupro de vulnerável · Violência psicológica contra a mulher · Violência doméstica · Cabimento do HC
-- Resumo: A unirrecorribilidade recursal não se aplica ao HC impetrado junto com o REsp, e o REsp não é pressuposto do HC; por empate, concedida em parte a ordem para o STJ conhecer do HC 1.110.451/SP e, não havendo outro óbice, julgar o mérito.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-277414.pdf
-- Ementa oficial:
-  > AGRAVO REGIMENTAL. HABEAS CORPUS. INAPLICABILIDADE DO PRINCÍPIO DA UNIRRECORRIBILIDADE RECURSAL À AÇÃO CONSTITUCIONAL DO HABEAS CORPUS IMPETRADO EM CONCOMITÂNCIA COM RECURSO ESPECIAL NO SUPERIOR TRIBUNAL DE JUSTIÇA. AGRAVO PARCIALMENTE PROVIDO.
-  > I. CASO EM EXAME
-  > 1. Paciente “[...] condenado às penas de 30 anos, 10 meses e 15 dias de reclusão em regime inicial fechado e de pagamento de 17 dias-multa, como incurso nas sanções dos arts. 217-A, caput, c/c os arts. 226, II, e 71, e do art. 147-B, caput, c/c o art. 61, II, f, todos do Código Penal, na forma da Lei n. 11.340/2006”.
-  > II. QUESTÃO EM DISCUSSÃO
-  > 2. Pretende-se, subsidiariamente, a inaplicabilidade do princípio da unirrecorribilidade recursal ao habeas corpus impetrado em concomitância com recurso especial no Superior Tribunal de Justiça.
-  > III. RAZÕES DE DECIDIR
-  > 3. A orientação jurisprudencial do Supremo Tribunal Federal, sob uma perspectiva garantista do processo penal, é firme no sentido de que “[a] aplicação da regra da unirrecorribilidade recursal não se aplica em caso de habeas corpus pela nobreza e peculiaridade constitucional dessa garantia fundamental”. (HC 228.330/SP, Rel. Min. Cármen Lúcia, decisão monocrática, DJe 25/5/2023, transitada em julgado em 31/5/2023).
-  > 4. Do mesmo modo, “[o] recurso especial não é pressuposto necessário ou critério para admissibilidade de habeas corpus” (HC 110.947/RS, Rel. Min. Cármen Lúcia, Primeira Turma, DJe 21/6/2012).
-  > IV. DISPOSITIVO
-  > 5. Agravo regimental parcialmente provido.
-  > (STF, AgR no HC n. 277.414/SP, relator Ministro Flávio Dino, redator do acórdão Ministro Cristiano Zanin, Primeira Turma, julgado em 19/10/2026, DJe de 3/12/2026.)
-
-## 268. HC nº 280.735 / MG (STF)
-- Decisão monocrática. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 03/12/2026.
-- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria · Ato infracional (ECA)
-- Resumo: Atos infracionais anteriores, como fundamento único, não afastam o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006); nova dosimetria com a minorante.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-280735.pdf
-
-## 269. HC nº 280.734 / MG (STF)
-- Decisão monocrática. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 03/12/2026.
-- Crime / Tema: Furto · Dosimetria
-- Resumo: Afastada a insignificância pela reiteração em crimes patrimoniais, a reincidência em furto simples de pequeno valor não justifica o regime fechado nem impede a substituição da pena; HC denegado, concedido de ofício para regime aberto e restritivas de direitos.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-280734.pdf
-
-## 270. AgRg no HC nº 1118791 / SP (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 02/12/2026.
-- Crime / Tema: Execução penal · Cabimento do HC
-- Resumo: Exame criminológico exigido com base na Lei 14.843/2024 para crimes anteriores não pode fixar a data-base da progressão, e a progressão concedida depois dele não prejudica o HC; ordem de ofício para restabelecer a primeira progressão, com data-base no requisito objetivo.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1118791.pdf

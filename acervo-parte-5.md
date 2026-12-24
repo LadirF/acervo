@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 5 de 132 (decisões 41 a 50)
+# Acervo de Jurisprudência — Cury Advogados — parte 5 de 138 (decisões 41 a 50)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1198 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1257 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,25 +8,37 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 41. REsp nº 2310704 / GO (STJ)
+## 41. HC nº 1138217 / SC (STJ)
+- Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 21/12/2026.
+- Crime / Tema: Homicídio qualificado · Execução penal · Cabimento do HC
+- Resumo: A fração para progressão de regime incide sobre a pena total, e só depois se abate a detração, como pena já cumprida (arts. 42 do CP e 112 da LEP); ordem de ofício para refazer o cálculo.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1138217.pdf
+
+## 42. AgRg no HC nº 1150796 / MG (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 21/12/2026.
+- Crime / Tema: Apropriação indébita · Crimes contra a ordem tributária · Prescrição
+- Resumo: Se o trânsito em julgado para a acusação ocorreu antes de 12/11/2020, a prescrição da pretensão executória corre desse trânsito (art. 112, I, do CP; modulação do Tema 788/STF), sem interrupção pelo acórdão confirmatório; punibilidade extinta de ofício.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1150796.pdf
+
+## 43. REsp nº 2310704 / GO (STJ)
 - Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 21/12/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri · Dosimetria
 - Resumo: No Júri, a pena-base não pode subir por fato que corresponde a qualificadora não descrita na denúncia, não admitida na pronúncia nem submetida aos jurados (art. 59 do CP); recurso do MP desprovido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2310704.pdf
 
-## 42. AREsp nº 3431699 / TO (STJ)
+## 44. AREsp nº 3431699 / TO (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 21/12/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
 - Resumo: Encomendar a droga e usar terceiro para recebê-la não mostra, sem outro dado concreto, dedicação ao crime; e natureza e variedade já valoradas na pena-base não reduzem a fração do tráfico privilegiado (Temas 1.154 e 1.241/STJ); minorante em 2/3 e pena de 1 ano e 10 meses, mantido o semiaberto.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3431699.pdf
 
-## 43. HC nº 1154075 / SP (STJ)
+## 45. HC nº 1154075 / SP (STJ)
 - Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 21/12/2026.
 - Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
 - Resumo: O tribunal não pode acrescentar, no julgamento do HC, fundamentos que o juiz não usou na preventiva; réu aparentemente primário, crime sem violência e pouca droga autorizam trocar a prisão por cautelares.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1154075.pdf
 
-## 44. REsp nº 2279067 / SC (STJ)
+## 46. REsp nº 2279067 / SC (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 21/12/2026.
 - Crime / Tema: Tráfico de drogas · Associação para o tráfico · Fundada suspeita · Inviolabilidade de domicílio
 - Resumo: A abordagem baseada só no fato de o réu sair de residência supostamente associada ao tráfico não satisfaz a fundada suspeita do art. 244 do CPP, e o ingresso domiciliar sem mandado exige fundadas razões prévias e objetivas; ilícitas a busca e as provas derivadas (art. 157 do CPP), restabeleceu-se a sentença absolutória, com extensão aos corréus (art. 580 do CPP).
@@ -42,7 +54,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 7. Recurso especial de Vilmar Matheus Farias de Jesus provido para absolvê-lo da imputação do art. 33, caput (manter em depósito, guardar), c/c o art. 40, caput, inciso III (imediações de local de trabalho coletivo) e art. 35, caput, todos da Lei n. 11.343/2006, com extensão dos efeitos aos corréus, nos termos do art. 580 do CPP. Prejudicado o agravo em recurso especial dos corréus Bruno da Rosa de Mattos Silva, Jeferson Vieira de Aquino e Maria Eduarda de Oliveira Kretzer em razão da extensão dos efeitos desta decisão.
   > (REsp n. 2.279.067/SC, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 17/12/2026, DJEN de 21/12/2026.)
 
-## 45. REsp nº 2269708 / MG (STJ)
+## 47. REsp nº 2269708 / MG (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 21/12/2026.
 - Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Fundada suspeita
 - Resumo: A busca veicular do art. 244 do CPP exige fundada suspeita baseada em indícios objetivos contemporâneos; passagens policiais, sem conduta concreta que justifique a revista, não validam a diligência nem suas provas derivadas, e o recurso do MP foi improvido.
@@ -55,7 +67,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. Recurso especial improvido.
   > (REsp n. 2.269.708/MG, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 15/12/2026, DJEN de 21/12/2026.)
 
-## 46. AgRg no HC nº 1057519 / SP (STJ)
+## 48. AgRg no HC nº 1057519 / SP (STJ)
 - Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 21/12/2026.
 - Crime / Tema: Roubo · Confissão espontânea · Dosimetria
 - Resumo: A confissão, ainda que parcial ou qualificada, atenua a pena quando o acusado admite fato integrante do tipo; sem multirreincidência e com fato anterior à publicação do acórdão do Tema 1.194/STJ, a atenuante compensa integralmente a reincidência; mantida a pena reduzida para 5 anos e 3 meses de reclusão, em regime fechado.
@@ -74,26 +86,14 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 6. Agravo regimental não provido.
   > (AgRg no HC n. 1.057.519/SP, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 17/12/2026, DJEN de 21/12/2026.)
 
-## 47. HC nº 1152763 / SP (STJ)
+## 49. HC nº 1152763 / SP (STJ)
 - Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 21/12/2026.
 - Crime / Tema: Tráfico de drogas · Porte de drogas para consumo pessoal · Testemunho indireto
 - Resumo: Confissão extrajudicial e relato inquisitorial de suposto comprador não sustentam, por si sós, condenação por tráfico (art. 155 do CPP); com 4,53 g de crack e R$ 29,00 e sem prova judicial da mercancia, desclassifica-se para o art. 28 da Lei 11.343/2006, em HC concedido de ofício.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1152763.pdf
 
-## 48. AREsp nº 3444261 / MS (STJ)
+## 50. AREsp nº 3444261 / MS (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 21/12/2026.
 - Crime / Tema: Tráfico de drogas · Ato infracional (ECA)
 - Resumo: Representações em andamento não configuram a reiteração do art. 122, II, do ECA; a internação de adolescente primário por ato análogo a tráfico, sem violência ou grave ameaça, não pode se fundar na gravidade abstrata (Súmula 492/STJ); cassada a internação, outra medida deve ser fixada.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3444261.pdf
-
-## 49. AREsp nº 3382085 / MS (STJ)
-- Decisão monocrática. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 18/12/2026.
-- Crime / Tema: Violência doméstica · Dosimetria
-- Resumo: A agravante do art. 61, II, "f", do CP não se soma à lesão corporal do art. 129, § 13, sem fundamento autônomo: a referência genérica ao contexto doméstico é bis in idem; recurso do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3382085.pdf
-
-## 50. RHC nº 250381 / BA (STJ)
-- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 18/12/2026.
-- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
-- Resumo: Tentar levar droga a presídio não é, por si só, situação excepcionalíssima que afaste a prisão domiciliar da mãe de menores de 12 anos (art. 318-A do CPP), nem a existência de filha adulta que ajuda nos cuidados; recurso provido em parte, com monitoramento eletrônico.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-250381.pdf

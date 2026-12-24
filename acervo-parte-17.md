@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 17 de 132 (decisões 161 a 170)
+# Acervo de Jurisprudência — Cury Advogados — parte 17 de 138 (decisões 161 a 170)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1198 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1257 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,19 +8,37 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 161. HC nº 1151276 / SP (STJ)
+## 161. REsp nº 2296659 / MG (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 11/12/2026.
+- Crime / Tema: Execução penal
+- Resumo: O tempo em que o apenado ficou solto por alvará expedido por erro exclusivo do Estado, sem fuga, participação ou ciência do equívoco, conta como pena cumprida, sob pena de excesso de execução; recurso do MP desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2296659.pdf
+
+## 162. HC nº 1149963 / SC (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 11/12/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Dosimetria · Revisão criminal
+- Resumo: No Júri, a reincidência só agrava a pena se debatida em plenário (art. 492, I, "b", do CPP), não bastando pedir condenação nos termos da denúncia; o erro pode ser corrigido em revisão criminal, e a pena foi reduzida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1149963.pdf
+
+## 163. AREsp nº 3418028 / GO (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 11/12/2026.
+- Crime / Tema: Crimes de falso
+- Resumo: Apresentar documento falso e, na mesma abordagem policial, declarar outro nome falso é um só contexto: o uso de documento falso (art. 304 do CP) absorve a falsa identidade (art. 307 do CP), mesmo com nomes diferentes; mantida a condenação pelo art. 304.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3418028.pdf
+
+## 164. HC nº 1151276 / SP (STJ)
 - Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 11/12/2026.
 - Crime / Tema: Abuso de autoridade e tortura · Crimes militares · Dosimetria
 - Resumo: Somar a agravante de estar em serviço (art. 70, II, "l", do CPM) à majorante da Lei de Tortura ligada à condição funcional (art. 1º, § 4º, I), sem fundamento distinto, é bis in idem; pena reduzida, mantido o regime fechado.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1151276.pdf
 
-## 162. AREsp nº 3302591 / MG (STJ)
+## 165. AREsp nº 3302591 / MG (STJ)
 - Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 11/12/2026.
 - Crime / Tema: Tráfico de drogas · Execução penal
 - Resumo: Transportar droga na companhia da filha (majorante do art. 40, VI, da Lei 11.343/2006) não é crime cometido contra o filho e não impede a progressão especial de 1/8 da mãe que preenche os demais requisitos (art. 112, § 3º, da LEP); fração restabelecida.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3302591.pdf
 
-## 163. APn nº 1080 / DF (STJ)
+## 166. APn nº 1080 / DF (STJ)
 - Decisão colegiada. Relator: Min. Antonio Carlos Ferreira. Corte Especial. Publicado em 11/12/2026.
 - Crime / Tema: Crimes contra a honra · Ação penal
 - Resumo: Na dúvida razoável sobre o fato ou a autoria, o réu é absolvido (art. 386, VII, do CPP): elementos do inquérito não confirmados em juízo e em confronto com perícia e vídeo não bastam para condenar. Réu absolvido de injúria majorada contra funcionária pública; rejeitado o pedido de homologação do perdão, que só cabe em ação penal privada.
@@ -52,7 +70,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Na fase de julgamento do mérito da ação penal, prevalece o princípio in dubio pro reo, de modo que a dúvida razoável quanto à existência dos fatos, à autoria ou à culpabilidade impede a condenação e conduz à improcedência da pretensão punitiva estatal, impondo-se a absolvição do réu com base no art. 386, VII, CPP.
   > (APn n. 1.080/DF, relator Ministro Antonio Carlos Ferreira, Corte Especial, julgado em 2/12/2026, DJEN de 11/12/2026.)
 
-## 164. HC nº 1058493 / BA (STJ)
+## 167. HC nº 1058493 / BA (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 11/12/2026.
 - Crime / Tema: Organização criminosa · Lavagem de dinheiro · RIF · Acesso da defesa às provas · Prisão e medidas cautelares
 - Resumo: A falta de juntada dos RIFs do Coaf e dos ofícios de requisição compromete o controle judicial (Tema 990/STF) e a Súmula Vinculante 14. De ofício, o juízo deve juntá-los em 15 dias e decidir sobre a licitude e a contaminação das provas. HC denegado quanto à preventiva e ao trancamento.
@@ -65,55 +83,20 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. Writ denegado. Ordem concedida de ofício, nos termos do dispositivo.
   > (HC n. 1.058.493/BA, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 1/12/2026, DJEN de 11/12/2026.)
 
-## 165. HC nº 253.137 / SP (STF)
+## 168. HC nº 253.137 / SP (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 11/12/2026.
 - Crime / Tema: Crimes contra a Administração Pública · Peculato · Competência · Nulidade processual
 - Resumo: Cabe à Justiça Eleitoral a ação penal cuja narrativa liga contribuição de campanha às fraudes em licitações, ainda que a denúncia não impute crime eleitoral. Ordem concedida para anular os atos decisórios e remeter a ação à Justiça Eleitoral (art. 567 do CPP).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-253137.pdf
 
-## 166. Rcl nº 103.361 / SC (STF)
+## 169. Rcl nº 103.361 / SC (STF)
 - Decisão monocrática. Relator: Min. Dias Toffoli. Segunda Turma. Publicado em 11/12/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
 - Resumo: Ato infracional pretérito não revela dedicação a atividades criminosas e não justifica a fração mínima do tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006). Reclamação procedente para refazer a dosimetria com o redutor de 2/3.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-103361.pdf
 
-## 167. AgR na Rcl nº 101.717 / RN (STF)
+## 170. AgR na Rcl nº 101.717 / RN (STF)
 - Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 11/12/2026.
 - Crime / Tema: Crimes contra a administração da justiça · Dosimetria · Prescrição
 - Resumo: A pena mínima maior do falso testemunho (art. 342 do CP, Lei 12.850/2013) não retroage. Por HC de ofício, refeita a dosimetria, a pena de um dos réus cai para 1 ano e 2 meses e prescreve (art. 110 anterior à Lei 12.234/2010). Reclamação sem seguimento.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-101717.pdf
-
-## 168. HC nº 280.709 / SP (STF)
-- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 11/12/2026.
-- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Prisão e medidas cautelares
-- Resumo: A sentença condenatória deve decidir fundamentadamente sobre a manutenção da preventiva (art. 387, § 1º, do CPP); se não o faz, a custódia fica sem título fundamentado; ordem parcialmente concedida para o juiz reavaliar a prisão. Sem revogação imediata da prisão.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-280709.pdf
-
-## 169. Rcl nº 103.402 / SP (STF)
-- Decisão monocrática. Relator: Min. Gilmar Mendes. Segunda Turma. Publicado em 11/12/2026.
-- Crime / Tema: Roubo · Furto · Execução penal
-- Resumo: Reincidência, gravidade abstrata e longo saldo de pena, isoladamente, não bastam para exigir exame criminológico na progressão (SV 26), sobretudo com bom comportamento. Reclamação do MP improcedente.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-103402.pdf
-
-## 170. AgR na Rcl nº 97.886 / RN (STF)
-- Decisão colegiada. Relator: Min. Cristiano Zanin. Primeira Turma. Publicado em 11/12/2026.
-- Crime / Tema: Execução penal
-- Resumo: A reclamação do MP não serve para cassar a progressão antecipada ao semiaberto deferida por superlotação carcerária (SV 56; Tema 423/STF), sem aderência estrita nem teratologia. Agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rcl-97886.pdf
-- Ementa oficial:
-  > DIREITO CONSTITUCIONAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NA RECLAMAÇÃO. PROGRESSÃO ANTECIPADA DE REGIME PRISIONAL. RECLAMAÇÃO PROPOSTA PARA GARANTIR A AUTORIDADE DA DECISÃO PROFERIDA SOB A SISTEMÁTICA DA REPERCUSSÃO GERAL. RE 641.320/RS. TEMA 423. AUSÊNCIA DE TERATOLOGIA DA DECISÃO RECLAMADA. SÚMULA VINCULANTE 56. APENADO QUE NÃO CUMPRE PENA EM REGIME PRISIONAL MAIS GRAVOSO DO QUE AQUELE QUE LHE FOI IMPOSTO. AUSÊNCIA DE ESTRITA ADERÊNCIA TEMÁTICA. AGRAVO REGIMENTAL A QUE SE NEGA PROVIMENTO.
-  > I. CASO EM EXAME
-  > 1. O juízo da execução penal determinou a progressão antecipada do apenado, do regime fechado para o regime semiaberto, diante da conjugação dos seguintes fatores: superlotação prisional na Região Oeste do Estado do Rio Grande do Norte, reconhecimento do estado de coisas inconstitucional na ADPF 347/DF, preenchimento do requisito subjetivo, proximidade do implemento do requisito objetivo (11/1/2026) e submissão do apenado ao uso de tornozeleira eletrônica.
-  > II. QUESTÃO EM DISCUSSÃO
-  > 2. A questão em discussão consiste em saber se a progressão antecipada do apenado viola a Súmula Vinculante 56 e o Tema 423 da Repercussão Geral.
-  > III. RAZÕES DE DECIDIR
-  > 3. No julgamento do RE 641.320/RS, recurso extraordinário que deu lastro à edição da Súmula Vinculante 56, os Ministros do Supremo Tribunal Federal assentaram que a falta de estabelecimento penal adequado não autoriza a manutenção do condenado em regime prisional mais gravoso.
-  > 4. Consignou-se, então, que, havendo déficit de vagas, caberia ao juízo da execução penal determinar as seguintes medidas alternativas: (i) a saída antecipada de sentenciado no regime com falta de vagas; (ii) a liberdade eletronicamente monitorada ao sentenciado que sai antecipadamente ou é posto em prisão domiciliar por falta de vagas; (iii) o cumprimento de penas restritivas de direito e/ou estudo ao sentenciado que progride ao regime aberto.
-  > 5. Ponderou-se, também, que tais medidas não pretendiam esgotar alternativas a ser adotadas pelos juízos da execução penal para equacionar o déficit de vagas nos regimes de cumprimento de pena, confiando às instâncias ordinárias margem para complementação e execução das medidas, destacando que o fundamental seria afastar o excesso de execução.
-  > 6. No caso dos autos, é impróprio ao Supremo Tribunal Federal, substituindo-se ao juízo de origem, cassar a decisão reclamada diante do que apontam os autos: superlotação carcerária e apenado que não cumpre pena em regime prisional mais gravoso do que aquele que lhe foi imposto por falta de estabelecimento penal adequado.
-  > 7. O beneficiário da decisão reclamada já cumpriu a quantidade de pena necessária para progressão ao regime semiaberto. Logo, não há estrita aderência temática entre a manifestação do autoridade reclamada e a Súmula Vinculante 56 e nem mesmo teratologia na subsunção do caso concreto aos fundamentos do RE 641.320/RS, de modo que é impróprio falar-se em equívoco na implementação da sistemática da repercussão geral.
-  > 8. A jurisprudência firme do Supremo Tribunal Federal exige, para o cabimento da reclamação, que fique demonstrada a aderência estrita entre o ato reclamado e o conteúdo do paradigma apontado como violado. Julgados no mesmo sentido.
-  > 9. De igual modo, apenas se admite a reclamação proposta com a específica finalidade de corrigir eventuais equívocos na aplicação pelos tribunais do instituto da repercussão geral em casos de manifesta teratologia. Julgados no mesmo sentido.
-  > IV. DISPOSITIVO
-  > 10. Agravo regimental a que se nega provimento.
-  > (STF, AgR na Rcl n. 97.886/RN, relator Ministro Cristiano Zanin, Primeira Turma, julgado em 4/12/2026, DJe de 11/12/2026.)

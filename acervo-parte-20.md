@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 20 de 132 (decisões 191 a 200)
+# Acervo de Jurisprudência — Cury Advogados — parte 20 de 138 (decisões 191 a 200)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1198 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1257 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,7 +8,45 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 191. AREsp nº 3358335 / SP (STJ)
+## 191. AREsp nº 3014456 / BA (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 10/12/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
+- Resumo: Confissão extrajudicial não renovada em juízo e relato indireto de policial não bastam para a pronúncia (arts. 155 e 413 do CPP; Tema 1.260/STJ), nem os suprem o achado de arma sem perícia ou a revelia; réus despronunciados.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3014456.pdf
+
+## 192. RHC nº 249672 / MS (STJ)
+- Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 10/12/2026.
+- Crime / Tema: Organização criminosa · Corrupção passiva · Prisão e medidas cautelares
+- Resumo: Individualizar a função de cada investigado não basta: o risco e a insuficiência das cautelares também devem ser individualizados (art. 282, § 6º, do CPP); sem contemporaneidade demonstrada, preventiva de servidor já afastado da função substituída por cautelares.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-249672.pdf
+
+## 193. AREsp nº 2920057 / RS (STJ)
+- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 10/12/2026.
+- Crime / Tema: Crimes contra a ordem tributária
+- Resumo: Os crimes dos arts. 337-A, I, do CP e 1º, I, da Lei 8.137/1990 exigem dolo de fraudar o Fisco, que não se presume de administração comum, vínculos familiares e estrutura compartilhada, nem da posição societária (fato penalmente neutro); o contexto admitia explicação empresarial não criminosa. Restabelecida a absolvição.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2920057.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. CRIME CONTRA A ORDEM TRIBUTÁRIA E SONEGAÇÃO DE CONTRIBUIÇÃO PREVIDENCIÁRIA. ELEMENTO SUBJETIVO (DOLO). REVALORAÇÃO JURÍDICA DA MOLDURA FÁTICA. SÚMULA 7/STJ AFASTADA. RECURSO ESPECIAL PROVIDO PARA RESTABELECER A SENTENÇA ABSOLUTÓRIA.
+  > I. Caso em exame
+  > 1. O recurso. Agravo interposto contra decisão que inadmitiu recurso especial manejado em face de acórdão que deu provimento à apelação da acusação para condenar os recorrentes pelos delitos dos arts. 337-A, I, do Código Penal, e 1º, I, da Lei nº 8.137/1990, em continuidade delitiva (art. 71 do CP) e em concurso formal (art. 70 do CP).
+  > 2. Fato relevante. A sentença de primeiro grau absolveu os agravantes, com fundamento no art. 386, VI, do CPP combinado com o art. 21 do CP, por ausência de atuação conscientemente voltada à sonegação.
+  > 3. As decisões anteriores. O Tribunal de origem reformou a absolvição e impôs pena de reclusão em regime inicial semiaberto, além de multa. O Ministério Público Federal, no Superior Tribunal de Justiça, opinou pelo provimento do recurso.
+  > II. Questão em discussão
+  > 4. A questão em discussão consiste em saber se, a partir dos fatos incontroversos delimitados pelas instâncias ordinárias, é possível revalorar juridicamente a moldura fática, sem nova incursão probatória, para concluir pela ausência de prova do dolo exigido pelos tipos dos arts. 337-A, I, do Código Penal, e 1º, I, da Lei nº 8.137/1990, de modo a restabelecer a sentença absolutória.
+  > 5. A questão em discussão também consiste em saber se circunstâncias objetivas de organização empresarial (transferência de empregados, utilização de GFIPs, vínculos operacionais e opção por regime tributário diferenciado) bastam, por si sós, para demonstrar a consciência e vontade de fraudar o Fisco exigidas pelos tipos penais em exame.
+  > III. Razões de decidir
+  > 6. O agravo atende aos requisitos de admissibilidade e impugna adequadamente os fundamentos da decisão agravada, devendo ser conhecido.
+  > 7. A Súmula 7/STJ não incide quando se realiza revaloração jurídica de fatos incontroversos delineados pelas instâncias ordinárias, sem reexame do acervo probatório, especialmente para aferir a suficiência dos elementos reconhecidos no próprio acórdão condenatório quanto ao dolo.
+  > 8. Os delitos do art. 337-A, I, do Código Penal, e do art. 1º, I, da Lei nº 8.137/1990 não se aperfeiçoam com a mera inadimplência, exigindo conduta fraudulenta e demonstração de dolo (consciência e vontade de suprimir ou reduzir contribuições/tributos).
+  > 9. A conclusão condenatória do acórdão recorrido apoiou-se em circunstâncias objetivas (administração comum, vínculos familiares, utilização compartilhada de estrutura e exclusividade na prestação de serviços), convertendo-as em presunção de conhecimento da ilicitude.
+  > 10. A posição societária ou o exercício de administração constitui fato penalmente neutro e não autoriza responsabilização penal objetiva; cabe à acusação demonstrar condutas concretas e o conhecimento sobre a prática ilícita, o que não se evidenciou na moldura fática assentada.
+  > 11. O contexto reconhecido nas instâncias ordinárias admite explicação empresarial não criminosa (terceirização disseminada no setor, existência e funcionamento autônomo das pessoas jurídicas e assessoramento técnico), não bastando para afirmar o dolo em matéria penal.
+  > 12. Ausente a demonstração idônea do elemento subjetivo, impõe-se o restabelecimento da sentença absolutória, nos termos do art. 386, VI, do CPP.
+  > IV. Dispositivo
+  > 13. Resultado do Julgamento: Agravo conhecido; recurso especial provido, para restabelecer a sentença absolutória.
+  > (AREsp n. 2.920.057/RS, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 1/12/2026, DJEN de 10/12/2026.)
+
+## 194. AREsp nº 3358335 / SP (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 10/12/2026.
 - Crime / Tema: Roubo
 - Resumo: Estar no carro da vítima na manhã seguinte não basta para condenar por latrocínio; perícia genética requerida por todas as partes, deferida e não feita por omissão estatal configura perda da chance probatória, e o ônus da prova é da acusação (art. 156 do CPP). Réu absolvido.
@@ -31,7 +69,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 10. Resultado do Julgamento: Agravo conhecido e recurso especial provido para absolver o recorrente, nos termos do art. 386, V, do CPP, com revogação da prisão preventiva.
   > (AREsp n. 3.358.335/SP, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 1/12/2026, DJEN de 10/12/2026.)
 
-## 192. AgRg no AREsp nº 3103257 / RR (STJ)
+## 195. AgRg no AREsp nº 3103257 / RR (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 10/12/2026.
 - Crime / Tema: Homicídio qualificado · Pronúncia · Tribunal do Júri
 - Resumo: A pronúncia por homicídio com dolo eventual exige suporte probatório idôneo do elemento subjetivo (art. 413 do CPP); a mera impossibilidade de excluir a hipótese acusatória e o in dubio pro societate não bastam. Restabelecida a desclassificação para policiais acusados por morte em operação.
@@ -60,7 +98,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. Ausente demonstração suficiente do dolo, impõe-se a desclassificação para infração da competência do juízo singular, conforme o art. 419 do CPP.
   > (AgRg no AREsp n. 3.103.257/RR, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 1/12/2026, DJEN de 10/12/2026.)
 
-## 193. RHC nº 229330 / SP (STJ)
+## 196. RHC nº 229330 / SP (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 10/12/2026.
 - Crime / Tema: Lavagem de dinheiro · Justa causa
 - Resumo: A autonomia da lavagem (art. 2º, II, da Lei 9.613/1998) não dispensa indícios mínimos da infração antecedente; operação imobiliária atípica não sustenta investigação indefinida. Inquérito trancado, após cerca de sete anos e relatório policial sem linha investigativa, por falta de justa causa, e levantada a constrição mantida desde 2019.
@@ -81,7 +119,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 11. Recurso ordinário em habeas corpus provido para determinar o trancamento do Inquérito Policial n. 5001703-16.2020.4.03.6124 e o levantamento da constrição incidente sobre o valor de R$ 10.500.000,00, ressalvada a possibilidade de instauração de nova investigação fundada em elementos concretos novos.
   > (RHC n. 229.330/SP, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 1/12/2026, DJEN de 10/12/2026.)
 
-## 194. REsp nº 2247668 / MA (STJ)
+## 197. REsp nº 2247668 / MA (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 10/12/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri · Nulidade processual
 - Resumo: No Júri, reconhecer a materialidade e negar a autoria não é contradição (art. 483, I e II, do CPP); negada a autoria, encerra-se a votação e absolve-se (art. 483, § 1º), sem aplicar o art. 490. Afastada a nulidade, mas o TJ ainda examinará se a absolvição foi manifestamente contrária à prova.
@@ -107,13 +145,13 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 13. Resultado do Julgamento: Recurso parcialmente provido para afastar a nulidade reconhecida na origem e determinar o retorno dos autos ao tribunal de origem, a fim de que prossiga no julgamento da apelação ministerial, com exame do mérito quanto à alegação de decisão manifestamente contrária à prova dos autos.
   > (REsp n. 2.247.668/MA, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 1/12/2026, DJEN de 10/12/2026.)
 
-## 195. REsp nº 2305568 / SP (STJ)
+## 198. REsp nº 2305568 / SP (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 10/12/2026.
 - Crime / Tema: Tráfico de drogas · Fundada suspeita · Inviolabilidade de domicílio
 - Resumo: Sem fundada suspeita individualizada nem fuga, a busca e o ingresso no domicílio sem mandado são ilegais (art. 244 do CPP e art. 5º, XI, da CF); a droga achada depois não convalida a diligência. Réu absolvido de tráfico.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2305568.pdf
 
-## 196. AgRg no REsp nº 2257104 / AP (STJ)
+## 199. AgRg no REsp nº 2257104 / AP (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 10/12/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado
 - Resumo: Inquéritos e ações penais em curso não afastam o tráfico privilegiado (Tema 1.139/STJ); reparação mínima por danos morais coletivos no tráfico (art. 387, IV, do CPP) exige instrução probatória específica. Agravo do MP desprovido.
@@ -134,7 +172,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 8. Resultado do Julgamento: Agravo regimental desprovido, mantida a decisão monocrática que negou provimento ao recurso especial.
   > (AgRg no REsp n. 2.257.104/AP, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 1/12/2026, DJEN de 10/12/2026.)
 
-## 197. AgRg no AREsp nº 3144817 / AP (STJ)
+## 200. AgRg no AREsp nº 3144817 / AP (STJ)
 - Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 10/12/2026.
 - Crime / Tema: Roubo · Dosimetria
 - Resumo: A aplicação cumulativa das majorantes do roubo (art. 157, § 2º, II, e § 2º-A, I, do CP) exige fundamentação concreta (art. 68, parágrafo único, do CP). Mantido o decote da majorante da arma de fogo e a pena redimensionada.
@@ -157,45 +195,3 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 1. A cumulação de causas de aumento na terceira fase da dosimetria somente se admite mediante fundamentação concreta, nos termos do art. 68, parágrafo único, do Código Penal.
   > 2. Ausente fundamentação concreta para a majoração cumulativa das causas do art. 157, § 2º, II, e § 2º-A, I, deve-se decotar a segunda majorante, aplicar apenas uma fração de aumento sobre a pena intermediária e redimensionar a pena, sem reflexos nos regimes fixados por reincidência e circunstâncias judiciais.
   > (AgRg no AREsp n. 3.144.817/AP, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 1/12/2026, DJEN de 10/12/2026.)
-
-## 198. AgRg no AREsp nº 3197507 / PB (STJ)
-- Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 10/12/2026.
-- Crime / Tema: Crimes contra a dignidade sexual · Contravenções penais
-- Resumo: O art. 215-A do CP (Lei 13.718/2018) não retroage a fato anterior, sem violência ou grave ameaça contra maior de 14 anos, que se enquadrava na contravenção do art. 61 da LCP. Mantida a desclassificação.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3197507.pdf
-- Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL. IMPORTUNAÇÃO SEXUAL. FATO ANTERIOR À LEI N. 13.718/2018. IRRETROATIVIDADE DA LEI PENAL MAIS GRAVOSA. DESCLASSIFICAÇÃO PARA CONTRAVENÇÃO PENAL. AGRAVO DESPROVIDO.
-  > I. Caso em exame
-  > 1. O recurso. Agravo regimental interposto pelo Agravante contra decisão monocrática que conheceu do agravo, conheceu do recurso especial e deu-lhe parcial provimento para desclassificar a conduta imputada ao Recorrente para a contravenção penal de importunação ofensiva ao pudor (art. 61 da Lei das Contravenções Penais).
-  > 2. Fato relevante. Fatos ocorridos em 13/12/2017, envolvendo conduta sem violência ou grave ameaça, praticada contra pessoa maior de 14 anos, consistente em tocar o corpo por cima das roupas e encostar o órgão genital nas nádegas por cima da roupa.
-  > 3. Fundamentos do agravo. O Agravante sustenta: (i) a aplicação retroativa benéfica do art. 215-A do Código Penal por se tratar de novatio legis in mellius em face do art. 213 do Código Penal; e (ii) a necessidade de preservação da integridade e uniformidade da jurisprudência (art. 926 do CPC).
-  > 4. As decisões anteriores. O Tribunal de origem manteve a condenação por importunação sexual (art. 215-A do Código Penal). A decisão monocrática no recurso especial desclassificou a conduta para a contravenção penal do art. 61 da Lei das Contravenções Penais.
-  > II. Questão em discussão
-  > 5. Há duas questões em discussão: (i) saber se é possível aplicar retroativamente o art. 215-A do Código Penal a fato ocorrido em 13/12/2017, como novatio legis in mellius, ou se deve prevalecer a tipificação vigente à época no art. 61 da Lei das Contravenções Penais; e (ii) saber se a ausência de violência ou grave ameaça impede a subsunção da conduta ao art. 213 do Código Penal, afastando a tese de retroatividade benéfica.
-  > III. Razões de decidir
-  > 6. O agravo regimental é conhecido por tempestividade e impugnação específica aos fundamentos da decisão agravada, nos limites da controvérsia do recurso especial.
-  > 7. Os elementos fáticos são incontroversos: fato anterior à Lei nº 13.718/2018, vítima maior de 14 anos e conduta sem violência ou grave ameaça, o que afasta a incidência do art. 213 do Código Penal.
-  > 8. À época dos fatos, a conduta amoldava-se ao art. 61 da Lei das Contravenções Penais (importunação ofensiva ao pudor). A figura do art. 215-A do Código Penal inexistia e, por ser mais gravosa do que a contravenção então vigente, não pode retroagir (CF/1988, art. 5º, XL; CP, art. 2º).
-  > 9. A retroatividade benéfica do art. 215-A do Código Penal pressupõe que o fato estivesse originalmente subsumido a tipo mais severo, como o art. 213 do Código Penal, o que não ocorre diante da ausência de violência ou grave ameaça.
-  > 10. A readequação jurídica dos fatos, com desclassificação para contravenção penal, observa o princípio de que o processo penal se volta contra os fatos e não contra a capitulação, sendo admitida emendatio libelli (CPP, art. 383), sem necessidade de revolvimento probatório.
-  > 11. Inexiste violação ao dever de integridade e uniformidade jurisprudencial (CPC, art. 926), pois a solução adotada harmoniza-se com os princípios de irretroatividade da lei penal mais gravosa e com a definição típica vigente ao tempo do fato.
-  > IV. Dispositivo e tese
-  > 12. Resultado do Julgamento: Agravo regimental desprovido, mantida a desclassificação da conduta para a contravenção penal de importunação ofensiva ao pudor (art. 61 da Lei das Contravenções Penais).
-  > Tese de julgamento:
-  > 1. O art. 215-A do Código Penal, introduzido pela Lei nº 13.718/2018, não retroage para alcançar fatos anteriores quando a aplicação se revela mais gravosa em relação à contravenção penal vigente à época.
-  > 2. A conduta sem violência ou grave ameaça, praticada antes da Lei nº 13.718/2018 e contra pessoa maior de 14 anos, subsume-se ao art. 61 da Lei das Contravenções Penais.
-  > 3. A novatio legis in mellius do art. 215-A do Código Penal somente é admissível quando o fato originalmente se subsumir a tipo penal mais severo, como o art. 213 do Código Penal.
-  > 4. A readequação jurídica dos fatos pode ser realizada sem revolvimento probatório quando os elementos fáticos são incontroversos, nos termos do art. 383 do Código de Processo Penal.
-  > (AgRg no AREsp n. 3.197.507/PB, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 1/12/2026, DJEN de 10/12/2026.)
-
-## 199. REsp nº 2306495 / MG (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 10/12/2026.
-- Crime / Tema: Tráfico de drogas
-- Resumo: Droga achada em imóvel alheio e nada com o acusado: proximidade não é posse, e denúncias, investigação prévia e reputação dos acusados legitimam a diligência, mas não provam a mercancia. Na dúvida, restabelece-se a absolvição (art. 386, VII, do CPP), e não a desclassificação para o art. 28.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2306495.pdf
-
-## 200. AREsp nº 3403074 / PA (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 10/12/2026.
-- Crime / Tema: Reconhecimento de pessoa
-- Resumo: Reconhecimento fotográfico a partir de imagem de câmera, sem as formalidades do art. 226 do CPP, não sustenta condenação, e a confirmação em juízo não sana o vício. Era a única prova de autoria; réu absolvido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3403074.pdf

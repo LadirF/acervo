@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 51 de 132 (decisões 501 a 510)
+# Acervo de Jurisprudência — Cury Advogados — parte 51 de 138 (decisões 501 a 510)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1198 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1257 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,91 +8,94 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 501. REsp nº 2294268 / PA (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria · ANPP
-- Resumo: Ação penal em curso não afasta o tráfico privilegiado (Tema 1.139/STJ); aplicada a fração de 2/3 (art. 33, § 4º, da Lei 11.343/2006) e remetidos os autos ao MP para avaliar ANPP, sem exigir confissão no inquérito (Tema 1.303/STJ); condenação mantida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2294268.pdf
+## 501. HC nº 1145031 / ES (STJ)
+- Decisão monocrática (liminar). Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Cannabis medicinal
+- Resumo: O cultivo de Cannabis para fins medicinais pode ser protegido por salvo-conduto quando laudos médicos e laudo agronômico comprovam a necessidade; ordem concedida liminarmente para até 116 plantas e 232 sementes por ano, enquanto durar o tratamento, vedada a comercialização.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145031.pdf
 
-## 502. AREsp nº 3232176 / SP (STJ)
-- Decisão monocrática. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Homicídio qualificado · Dosimetria · Confissão espontânea · Violência doméstica
-- Resumo: Fração de aumento por agravante acima de 1/6 exige fundamentação concreta e não pode reutilizar elementos já valorados, e a confissão compensa integralmente uma agravante (arts. 61, 65, III, "d", e 67 do CP); recurso especial improvido quanto à pena-base, mas pena reduzida de 27 para 24 anos por habeas corpus de ofício.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3232176.pdf
-
-## 503. HC nº 1145717 / SP (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Tráfico de drogas · Fundada suspeita · Busca e apreensão
-- Resumo: Local conhecido como ponto de tráfico e pessoa sentada em escada com uma bolsa não configuram fundada suspeita para busca pessoal (art. 244 do CPP); provas ilícitas, sem fonte independente, e paciente absolvida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145717.pdf
-
-## 504. REsp nº 2191924 / PR (STJ)
-- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
-- Resumo: A fração do tráfico privilegiado inferior a 2/3 exige fundamentação concreta; a referência genérica a "local e condições da ação", num caso de 22 g de cocaína, não basta (art. 33, § 4º, da Lei 11.343/2006); aplicada a fração de 2/3, pena de 1 ano e 8 meses.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2191924.pdf
-
-## 505. AgRg no HC nº 1128972 / SP (STJ)
-- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Estelionato · Associação criminosa · Execução penal
-- Resumo: Na execução definitiva, a mãe de criança de 10 anos, condenada sem violência ou grave ameaça, pode cumprir a pena em prisão domiciliar humanitária (art. 117, III, da LEP, e art. 318, V, do CPP), sem que isso seja progressão per saltum (Súmula 491/STJ); agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1128972.pdf
-- Ementa oficial:
-  > PROCESSO PENAL. AGRAVO REGIMENTAL DO MINISTÉRIO PÚBLICO NO HABEAS CORPUS. WRIT SUBSTITUTIVO DE RECURSO PRÓPRIO. NÃO CONHECIMENTO. CONSTRANGIMENTO ILEGAL CONFIGURADO. ORDEM CONCEDIDA DE OFÍCIO. PRISÃO DOMICILIAR HUMANITÁRIA. MÃE DE CRIANÇA DE 10 ANOS. CRIMES SEM VIOLÊNCIA OU GRAVE AMEAÇA. EXECUÇÃO DEFINITIVA. PROGRESSÃO PER SALTUM. INOCORRÊNCIA. AGRAVO REGIMENTAL NÃO PROVIDO.
-  > 1. O habeas corpus impetrado como sucedâneo de recurso próprio não comporta conhecimento. Contudo, evidenciada a flagrante ilegalidade, é possível a concessão de ordem de ofício, a fim de resguardar a liberdade de locomoção.
-  > 2. Ordem concedida de ofício. A condição de mãe de criança de 10 anos, aliada à ausência de excepcionalidade impeditiva e à condenação por delitos sem violência ou grave ameaça, autoriza, em caráter humanitário, a substituição do encarceramento por prisão domiciliar, com base nos arts. 117, III, da Lei de Execução Penal, e 318, V, do Código de Processo Penal, sem confundir-se com progressão de regime. A Súmula 491/STJ não incide na hipótese.
-  > 3. A decisão agravada está devidamente fundamentada na proteção integral da criança e no exame individualizado das circunstâncias do caso, inclusive com referência à documentação comprobatória da maternidade, sendo certo que eventual indeferimento do benefício exigiria motivação excepcional específica.
-  > 4. Agravo regimental não provido.
-  > (AgRg no HC n. 1.128.972/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
-
-## 506. AgRg no HC nº 1115441 / SC (STJ)
-- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Execução penal · Tráfico de drogas
-- Resumo: A aprovação no ENCCEJA em nível distinto do já remido (médio e depois fundamental) gera nova remição, pois não reitera o fato gerador já utilizado (Tema 1.357/STJ); agravo do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1115441.pdf
-- Ementa oficial:
-  > EXECUÇÃO PENAL. AGRAVO REGIMENTAL NO HABEAS CORPUS. REMIÇÃO DE PENA POR ESTUDO. APROVAÇÃO NO ENCCEJA/2024 (ENSINO MÉDIO) E NO ENCCEJA/2025 (ENSINO FUNDAMENTAL). NÍVEIS DE ENSINO DISTINTOS. FATO GERADOR NÃO UTILIZADO EM REMIÇÃO ANTERIOR. BIS IN IDEM NÃO CONFIGURADO. TEMA 1.357/STJ. MATÉRIA CONSTITUCIONAL. EXAME INVIÁVEL, AINDA QUE PARA FINS DE PREQUESTIONAMENTO. AGRAVO REGIMENTAL NÃO PROVIDO.
-  > 1. No julgamento do REsp n. 2.072.985/DF, sob o rito dos recursos repetitivos (Tema 1.357), a Terceira Seção fixou a tese de que "[n]ão é cabível nova remição de pena quando o fato gerador educacional - aprovação em exame ou conclusão de nível de ensino - já tiver sido integralmente utilizado para remição anteriormente concedida na mesma execução penal, configurando-se, na hipótese, indevido bis in idem", e assentou que configura duplicidade a reiteração do mesmo exame, no mesmo nível de ensino e nas mesmas áreas de conhecimento.
-  > 2. Em hipótese idêntica à dos autos - aprovação no ENCCEJA de nível fundamental por apenado que já possuía certificação do ensino médio obtida pelo mesmo exame -, esta Quinta Turma, aplicando o Tema 1.357, afastou a alegada duplicidade, por corresponderem os exames a níveis distintos de ensino, incidindo a vedação ao bis in idem apenas quando o mesmo fato gerador educacional já tiver sido integralmente utilizado para remição anteriormente concedida (AgRg no RHC n. 233.930/SC). No caso, a remição pelo ENCCEJA/2025 (ensino fundamental) não recai sobre o fato gerador já utilizado na remição pelo ENCCEJA/2024 (ensino médio).
-  > 3. A alegada ausência de lei que ampare a remição é superada pela interpretação extensiva e in bonam partem do art. 126 da Lei de Execução Penal, conjugada com o art. 3º, parágrafo único, da Resolução CNJ n. 391/2021, que prevê a remição pela aprovação nos exames nacionais que certificam a conclusão do ensino fundamental ou médio, nos termos do Tema 1.357.
-  > 4. É inviável a apreciação de matéria constitucional por esta Corte Superior, ainda que para fins de prequestionamento, por se tratar de competência reservada ao Supremo Tribunal Federal (art. 102, III, da CF).
-  > 5. Agravo regimental não provido.
-  > (AgRg no HC n. 1.115.441/SC, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
-
-## 507. AgRg no HC nº 1127129 / SP (STJ)
-- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Furto · Execução penal
-- Resumo: A assistência pela Defensoria presume hipossuficiência para o indulto e dispensa a reparação do dano nos termos do Decreto 12.790/2025, cabendo ao MP afastar essa presunção.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1127129.pdf
-- Ementa oficial:
-  > PROCESSO PENAL. AGRAVO REGIMENTAL NO HABEAS CORPUS. INDULTO COLETIVO. CRIME CONTRA O PATRIMÔNIO SEM VIOLÊNCIA OU GRAVE AMEAÇA. PRESUNÇÃO LEGAL DE HIPOSSUFICIÊNCIA ECONÔMICA (ART. 12, § 2º, DO DECRETO N. 12.790/2025). DISPENSA DA REPARAÇÃO DO DANO. TEMA 931/STJ INAPLICÁVEL PARA CRIAR REQUISITOS NÃO PREVISTOS NO DECRETO. ÔNUS PROBATÓRIO DO MINISTÉRIO PÚBLICO PARA INFIRMAR A PRESUNÇÃO LEGAL. AGRAVO REGIMENTAL NÃO PROVIDO.
-  > 1. O Decreto n. 12.790/2025, em seu art. 9º, XV, excepciona, de forma expressa, a exigência de reparação do dano como condição para o indulto quando configurada qualquer das hipóteses do art. 12, § 2º, inclusive a assistência pela Defensoria Pública, dispensando comprovação adicional de hipossuficiência.
-  > 2. Verificada a assistência pela Defensoria Pública e ausentes elementos concretos a indicar capacidade econômica do condenado, não se admite recriar requisito não previsto no decreto para restringir a graça coletiva; incumbe ao Ministério Público demonstrar, de modo específico, elementos que infirmem a presunção legal.
-  > 3. A utilização do Tema n. 931/STJ é compatível apenas para orientar a distribuição do ônus probatório em situações de hipossuficiência afirmada ou presumida, não se prestando a alterar o regime jurídico do indulto coletivo previsto no decreto presidencial.
-  > 4. Agravo regimental não provido.
-  > (AgRg no HC n. 1.127.129/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
-
-## 508. AgRg no HC nº 1096599 / DF (STJ)
-- Decisão colegiada. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 23/11/2026.
+## 502. HC nº 1145604 / RS (STJ)
+- Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Execução penal
-- Resumo: O impedimento ao indulto por falta grave exige suporte fático mínimo e não pode ser presumido sem indícios de falta disciplinar.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1096599.pdf
+- Resumo: Na execução de penas unificadas de reclusão, vale a ordem cronológica das condenações e não a gravidade da pena, hedionda ou comum (art. 76 do CP é irrelevante); HC não conhecido, ordem concedida de ofício para o juízo da execução reexaminar indulto/comutação (Decreto 12.790/2025).
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145604.pdf
+
+## 503. HC nº 1146100 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Execução penal
+- Resumo: A Lei 14.843/2024 (exame criminológico obrigatório) não retroage a fatos anteriores, e reincidência, gravidade abstrata e saldo de pena não justificam o exame; ordem de ofício determinou nova análise da progressão, sem o exame.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1146100.pdf
+
+## 504. HC nº 1146629 / RJ (STJ)
+- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Extorsão · Associação criminosa · Execução penal
+- Resumo: Gravidade abstrata e longa pena não bastam para cassar progressão ao aberto ou livramento condicional; ordem de ofício restabeleceu ambos os benefícios.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1146629.pdf
+
+## 505. AREsp nº 3401530 / PR (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Crimes contra a Administração Pública · Dosimetria
+- Resumo: Prestação de serviços à comunidade só substitui pena superior a 6 meses (art. 46 do CP) e não cabe em condenação de exatos 6 meses; autos ao tribunal para fixar outra restritiva de direitos.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3401530.pdf
+
+## 506. AREsp nº 3339545 / AM (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Homicídio · Tribunal do Júri · Dosimetria
+- Resumo: Reconhecido pelos jurados o homicídio privilegiado (art. 121, § 1º, do CP), o juiz não pode tratar o motivo como fútil para elevar a pena-base; pena reduzida, mantida a culpabilidade negativa.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3339545.pdf
+
+## 507. AREsp nº 3141223 / MG (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Crimes ambientais · Ação penal
+- Resumo: Há litispendência quando o fato da nova ação está contido em imputação mais ampla de outro processo e já serviu para condenar ou elevar a pena dos mesmos réus; recurso do MP desprovido e ação extinta.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3141223.pdf
+
+## 508. AREsp nº 3047366 / MG (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico · Receptação · Adulteração de sinal identificador de veículo · Dosimetria
+- Resumo: Em apelação exclusiva da defesa, o tribunal não pode elevar a multa do tráfico, ainda que reduza a reclusão (art. 617 do CPP); agravo não conhecido, ordem de ofício só para restabelecer 689 dias-multa, mantida a pena de 14 anos em regime fechado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3047366.pdf
 - Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL. EXECUÇÃO PENAL. INDULTO. FALTA GRAVE. TEMA N. 1.195 DO STJ. CRITÉRIO FINALÍSTICO E DE EFICIÊNCIA. AUSÊNCIA DE INDÍCIOS DE FALTA DISCIPLINAR. AGRAVO REGIMENTAL IMPROVIDO.
-  > 1. A redefinição do Tema n. 1.195 do STJ estabelece critério finalístico e de eficiência, segundo o qual a falta grave obsta à concessão do benefício independentemente da data de sua apuração, desde que inexistente inércia ou mora injustificada estatal. Tal orientação não autoriza presumir falta disciplinar sem suporte fático mínimo.
-  > 2. Os elementos concretos afastam a configuração de falta disciplinar no interstício: os descumprimentos não atingiram 60 dias de atraso, parâmetro administrativo utilizado para certificação do descumprimento e marcação de audiência de advertência, e houve pagamento compensatório, inexistindo sanção disciplinar no período de 12 meses.
-  > 3. Inexistentes indícios de falta grave e ausente inércia ou mora estatal, mostra-se impertinente a exigência de apuração prévia para obstar o indulto.
-  > 4. Agravo regimental improvido.
-  > (AgRg no HC n. 1.096.599/DF, relator Ministro Og Fernandes, Sexta Turma, julgado em 12/11/2026, DJEN de 23/11/2026.)
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. TRÁFICO DE DROGAS, ASSOCIAÇÃO PARA O TRÁFICO, RECEPTAÇÃO E ADULTERAÇÃO DE SINAL IDENTIFICADOR DE VEÍCULO AUTOMOTOR. SÍTIO DO CASAL UTILIZADO COMO LABORATÓRIO CLANDESTINO. APREENSÃO DE MAIS DE 1,8KG DE ENTORPECENTES. ÓBICE DA SÚMULA N. 7/STJ IMPUGNADO DE FORMA GENÉRICA. ALEGAÇÃO DE MERA REVALORAÇÃO SEM INDICAÇÃO DE PREMISSAS FÁTICAS INCONTROVERSAS. INCIDÊNCIA DA SÚMULA N. 182/STJ. PETIÇÃO AVULSA DE AGRAVANTE ESTRANGEIRA. ARGUIDA NULIDADE POR AUSÊNCIA DE NOTIFICAÇÃO CONSULAR. MATÉRIA INÉDITA NAS INSTÂNCIAS ORDINÁRIAS E NO RECURSO ESPECIAL. PEDIDO DA INTERESSADA EXIGIDO PELO ART. 36 DA CONVENÇÃO DE VIENA SOBRE RELAÇÕES CONSULARES. PREJUÍZO NÃO DEMONSTRADO. APELAÇÃO EXCLUSIVA DA DEFESA. SANÇÃO PECUNIÁRIA DO TRÁFICO ELEVADA DE 689 PARA 700 DIAS-MULTA. REFORMATIO IN PEJUS VEDADA PELO ART. 617 DO CPP. NÃO CONHECIMENTO. ORDEM CONCEDIDA DE OFÍCIO.
+  > I. Caso em exame
+  > 1. Agravo em recurso especial interposto pelos réus contra decisão que inadmitiu o recurso especial pela incidência da Súmula n. 7/STJ. Os agravantes, casal que mantinha laboratório de preparo de drogas em sítio no Município de Coração de Jesus/MG, foram condenados pelos crimes de tráfico de drogas, associação para o tráfico, receptação e adulteração de sinal identificador de veículo automotor. A sentença fixou a pena de cada um em 16 (dezesseis) anos, 7 (sete) meses e 15 (quinze) dias de reclusão e 1.496 (mil quatrocentos e noventa e seis) dias-multa. Em apelação exclusiva da defesa, o Tribunal de origem redimensionou-a para 14 (quatorze) anos de reclusão e 1.420 (mil quatrocentos e vinte) dias-multa.
+  > 2. Depois da interposição do agravo, a agravante, de nacionalidade tcheca, requereu a declaração de nulidade do processo por ausência de notificação consular e a expedição de alvará de soltura.
+  > II. Questão em discussão
+  > 3. A questão em discussão consiste em saber se (i) o agravo impugnou especificamente o fundamento da decisão de inadmissão; (ii) a ausência de notificação consular, alegada em petição avulsa, acarreta a nulidade do processo; e (iii) há ilegalidade flagrante que autorize a concessão de habeas corpus de ofício.
+  > III. Razões de decidir
+  > 4. Não se conhece do agravo que deixa de impugnar especificamente todos os fundamentos da decisão de inadmissão (art. 932, III, do CPC; art. 253, parágrafo único, I, do RISTJ; Súmula n. 182/STJ). A impugnação da Súmula n. 7/STJ exige a demonstração, tese a tese, de que a solução prescinde do reexame de provas, com a indicação das premissas fáticas incontroversas do acórdão recorrido.
+  > 5. O agravo limitou-se a afirmar que as teses do recurso especial seriam jurídicas e buscariam apenas o enquadramento jurídico dos fatos, sem relacionar esse argumento a nenhuma premissa fática do acórdão recorrido.
+  > 6. A nulidade por ausência de notificação consular não foi suscitada nas instâncias ordinárias nem no recurso especial, e o prequestionamento é exigido mesmo nas matérias de ordem pública. Tampouco há ilegalidade flagrante. O art. 36, 1, "b", da Convenção de Viena sobre Relações Consulares condiciona a comunicação à repartição consular ao pedido do interessado, que não consta dos autos. A agravante esteve assistida por advogado e por intérprete, sem demonstração de prejuízo (art. 563 do CPP).
+  > 7. Em apelação exclusiva da defesa, o Tribunal de origem reduziu a pena privativa de liberdade do crime de tráfico de drogas, mas elevou a multa desse crime de 689 (seiscentos e oitenta e nove) para 700 (setecentos) dias-multa. O agravamento viola o art. 617 do CPP e não se compensa com a redução da multa de outro crime, pois, no concurso material, as penas de cada delito são aplicadas isoladamente.
+  > IV. Dispositivo
+  > 8. Agravo em recurso especial não conhecido. Ordem concedida de ofício. Pedido de declaração de nulidade e de expedição de alvará de soltura indeferido.
+  > (AREsp n. 3.047.366/MG, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
 
-## 509. AREsp nº 3390208 / AM (STJ)
-- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
-- Resumo: A condenação transitada em julgado por fato posterior, como único fundamento, não basta para afastar o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006); minorante aplicada em 2/3, com regime aberto e restritivas.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3390208.pdf
+## 509. AREsp nº 2598964 / RS (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 23/11/2026.
+- Crime / Tema: Dosimetria
+- Resumo: Anulada a sentença em recurso exclusivo da defesa e transitada em julgado para a acusação, o novo julgamento não pode dar peso maior ao mesmo fato em cada fase da dosimetria (art. 617 do CPP); pena-base reduzida, mantida a condenação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2598964.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. ATENTADO VIOLENTO AO PUDOR TENTADO. VÍTIMA COLOCADA À FORÇA EM VEÍCULO E SEGURADA PELO CORRÉU. ARGUIDA ILEGITIMIDADE DO MINISTÉRIO PÚBLICO. VIOLÊNCIA REAL. AÇÃO PENAL PÚBLICA INCONDICIONADA NOS TERMOS DA SÚMULA N. 608/STF. HIPOSSUFICIÊNCIA DA OFENDIDA AFERIDA PELAS PROVAS. SUPOSTA OMISSÃO QUANTO A PRECEDENTES NÃO VINCULANTES. PEDIDO DE DESCLASSIFICAÇÃO PARA IMPORTUNAÇÃO SEXUAL. TIPO SUBSIDIÁRIO DO ART. 215-A DO CP INAPLICÁVEL AO ATO LIBIDINOSO MEDIANTE CONSTRANGIMENTO FÍSICO. CONCURSO DE AGENTES COMO CIRCUNSTÂNCIA JUDICIAL NEGATIVA. FUNDAMENTO CONCRETO. SENTENÇA ANULADA EM RECURSO EXCLUSIVO DA DEFESA. PENA-BASE ELEVADA NO NOVO JULGAMENTO PELO MESMO FATO. REFORMATIO IN PEJUS INDIRETA CONFIGURADA. PARCIAL PROVIMENTO.
+  > I. Caso em exame
+  > 1. Agravo em recurso especial interposto pelo réu contra decisão que inadmitiu o recurso especial fundado no art. 105, III, "a", da Constituição Federal. O agravante foi condenado como incurso no art. 214 do Código Penal, na redação anterior à Lei n. 12.015/2009, c/c o art. 14, II, do mesmo Código, porque, em 9/7/2005, com o corréu, forçou a vítima a ingressar em seu veículo e, enquanto o comparsa a segurava, passou-lhe as mãos por todo o corpo e tentou despi-la, ação que somente cessou com a chegada da polícia.
+  > 2. A primeira sentença, que o condenara pelo crime consumado à pena de 6 (seis) anos e 6 (seis) meses de reclusão, com a pena-base elevada em 6 (seis) meses pelo concurso de agentes, foi anulada no julgamento de apelação exclusiva da defesa e transitou em julgado para a acusação. A nova sentença fixou a pena de 2 (dois) anos e 4 (quatro) meses de reclusão, a partir do mínimo legal equivocado de 2 (dois) anos, e o Tribunal de origem, ao prover a apelação do Ministério Público, fixou a pena-base em 8 (oito) anos pelo concurso de agentes e a pena definitiva em 5 (cinco) anos e 4 (quatro) meses de reclusão, em regime semiaberto.
+  > II. Questão em discussão
+  > 3. A questão em discussão consiste em saber se (i) o Ministério Público tinha legitimidade para a ação penal; (ii) o acórdão deixou de enfrentar precedentes invocados pela defesa e se a conduta deve ser desclassificada para o crime do art. 215-A do Código Penal; (iii) o concurso de agentes autoriza a valoração negativa da culpabilidade; e (iv) o novo julgamento podia fixar a pena-base acima daquela estabelecida na sentença anulada em recurso exclusivo da defesa.
+  > III. Razões de decidir
+  > 4. A violência real empregada contra a vítima, fixada pelas instâncias ordinárias, torna pública incondicionada a ação penal por atentado violento ao pudor praticado antes da Lei n. 12.015/2009 (Súmula n. 608/STF), o que basta para afirmar a legitimidade do Ministério Público. Ademais, a hipossuficiência da ofendida foi aferida a partir de elementos concretos, e sua revisão exigiria o reexame de provas (Súmula n. 7/STJ).
+  > 5. O Tribunal de origem afastou a desclassificação de forma fundamentada no julgamento dos embargos de declaração, e o dever de demonstrar distinção ou superação alcança somente os precedentes vinculantes. Os julgados invocados pela defesa, ademais, tratam de ato libidinoso praticado sem violência ou grave ameaça.
+  > 6. O crime de importunação sexual é subsidiário e pressupõe ato libidinoso sem violência ou grave ameaça. Colocada a vítima à força no veículo e segurada pelo corréu enquanto o agravante a tocava, a conduta não se amolda ao art. 215-A do Código Penal.
+  > 7. A atuação conjunta, em que o corréu imobilizava a vítima enquanto o agravante praticava os atos libidinosos, é dado concreto que eleva a reprovação da conduta e autoriza a valoração negativa da culpabilidade.
+  > 8. Anulada a sentença em recurso exclusivo da defesa e transitada em julgado para a acusação, a pena nela fixada limita o novo julgamento em cada fase da dosimetria, ainda que a pena final resulte inferior, e o recurso do Ministério Público contra a nova sentença não supera esse limite. O deslocamento do concurso de agentes das circunstâncias do crime para a culpabilidade não agrava a situação do réu, nos termos do Tema n. 1.214/STJ, mas o aumento de 2 (dois) anos atribuído ao mesmo fato excede os 6 (seis) meses da sentença anulada. Pena-base reduzida para 6 (seis) anos e 6 (seis) meses e pena definitiva, com a fração de 1/3 da tentativa, redimensionada para 4 (quatro) anos e 4 (quatro) meses de reclusão, mantido o regime semiaberto. Ficam prejudicadas as teses de reformatio in pejus direta e de desproporção do aumento.
+  > 9. Para a pena redimensionada, o prazo prescricional é de 12 (doze) anos (art. 109, III, do Código Penal). Entre o recebimento da denúncia e a publicação da sentença, descontada a suspensão do art. 366 do Código de Processo Penal, decorreram 11 (onze) anos, 6 (seis) meses e 21 (vinte e um) dias, e o acórdão condenatório interrompeu o prazo, sem que tenha havido prescrição.
+  > IV. Dispositivo
+  > 10. Agravo conhecido para dar parcial provimento ao recurso especial.
+  > (AREsp n. 2.598.964/RS, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 17/11/2026, DJEN de 23/11/2026.)
 
-## 510. HC nº 1092083 / ES (STJ)
+## 510. AREsp nº 3388565 / CE (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 23/11/2026.
-- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
-- Resumo: A pronúncia exige vínculo concreto entre o acusado e o homicídio: a posição na hierarquia da facção e testemunhos indiretos, sem corroboração da fonte ou colhidos só no inquérito, não bastam (arts. 155 e 413 do CPP); impronúncia restabelecida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1092083.pdf
+- Crime / Tema: Roubo · Reconhecimento de pessoa
+- Resumo: Reconhecimento realizado em desconformidade com o art. 226 do CPP, sem prova independente de autoria, não sustenta condenação; réu absolvido, com extensão ao corréu.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3388565.pdf

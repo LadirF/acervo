@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 48 de 132 (decisões 471 a 480)
+# Acervo de Jurisprudência — Cury Advogados — parte 48 de 138 (decisões 471 a 480)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1198 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1257 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,62 +8,62 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 471. HC nº 1145298 / PA (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Furto · Prisão e medidas cautelares
-- Resumo: É flagrantemente desproporcional a preventiva por furto simples de alimentos (5 pacotes de charque), sem violência, apoiada em uma anotação anterior por furto ainda sem condenação, bastando cautelares; HC não conhecido, ordem de ofício para restabelecer a liberdade provisória.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145298.pdf
-
-## 472. HC nº 1132856 / PR (STJ)
+## 471. HC nº 1108037 / PB (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Homicídio qualificado · Dosimetria
+- Resumo: Conduta social e personalidade não podem ser negativadas com o rótulo genérico de "índole violenta", extraído das declarações da vítima e do próprio crime, quando esses mesmos fatos já foram tidos por inidôneos para a culpabilidade e os motivos; HC não conhecido, ordem de ofício para reduzir a pena a 8 anos e fixar o semiaberto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1108037.pdf
+
+## 472. HC nº 1146104 / SP (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Revisão criminal · Cabimento do HC · Roubo
+- Resumo: A rejeição liminar de revisão criminal, mantida em agravo interno sem enfrentar especificamente as teses defensivas, é negativa de prestação jurisdicional; HC não conhecido, ordem de ofício para anular o acórdão e determinar novo exame fundamentado, sem antecipar o mérito.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1146104.pdf
+
+## 473. HC nº 1107912 / SP (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Dosimetria
-- Resumo: Droga em quantidade ínfima (4,7 g de cocaína) não autoriza elevar a pena-base pelo art. 42 da Lei 11.343/2006, nem pela natureza (Tema 1.262/STJ); HC não conhecido, ordem de ofício para reduzir a pena do tráfico (total 14a6m27d, regime fechado mantido).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1132856.pdf
+- Resumo: A reincidência específica como único fundamento só justifica aumento superior a 1/6 em caso excepcional e com fundamentação concreta detalhada (Tema 1.172/STJ, aplicado, não fixado aqui); HC não conhecido, ordem de ofício para reduzir a agravante a 1/6, mantido o regime fechado e afastada a tese de bis in idem.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1107912.pdf
 
-## 473. HC nº 1134095 / PE (STJ)
-- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: A prisão por novo crime cometido durante o livramento condicional não desloca a data-base dos benefícios da execução (Tema 1.006/STJ; art. 88 do CP e art. 142 da LEP); HC não conhecido, ordem de ofício para refazer o cálculo.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1134095.pdf
-
-## 474. HC nº 1145618 / SP (STJ)
-- Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Roubo · Dosimetria
-- Resumo: Reincidência específica, sem fundamentação concreta, não justifica fração superior a 1/6 (Tema 1.172/STJ), e o mero número de majorantes não autoriza aumento acima do mínimo (Súmula 443/STJ); HC não conhecido, ordem de ofício, pena refeita para 7a3m3d.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1145618.pdf
-
-## 475. RHC nº 253657 / BA (STJ)
-- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
-- Resumo: A sentença condenatória proferida mais de dois anos depois da liberdade provisória não justifica, sem fato contemporâneo, decretar preventiva; recurso provido para restabelecer liberdade com cautelares.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-253657.pdf
-
-## 476. RHC nº 235783 / MT (STJ)
-- Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Organização criminosa · Crimes de falso · Crimes contra a ordem tributária · Prisão e medidas cautelares
-- Resumo: A prisão mantida só pelo não pagamento de fiança é desproporcional quando outras cautelares do art. 319 bastam; recurso provido para aguardar em liberdade, sem pagamento prévio da fiança.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-235783.pdf
-
-## 477. RHC nº 250239 / RJ (STJ)
-- Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
-- Resumo: Sem elementos concretos de risco de fuga, reiteração ou obstrução, a prisão preventiva é desproporcional para réu primário e cautelares bastam; recurso provido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-250239.pdf
-
-## 478. RHC nº 253163 / MG (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Ameaça · Crimes de falso · Contravenções penais · Violência doméstica · Prisão e medidas cautelares
-- Resumo: Em crimes de pena máxima somada até 4 anos, a preventiva do art. 313, III, do CPP, em regra, exige descumprimento prévio de medida protetiva; prisão revogada, com cautelares e medidas protetivas.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-253163.pdf
-
-## 479. RHC nº 253214 / CE (STJ)
+## 474. HC nº 1092218 / RJ (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Organização criminosa · Prisão e medidas cautelares
-- Resumo: A mera falta de sala de Estado-Maior não impõe prisão domiciliar ao advogado, mas a acomodação deve ser condigna; recurso parcialmente provido para o juízo verificar a cela em 15 dias, com transferência ou, sem vaga, domiciliar se inadequada, mantida a preventiva.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-253214.pdf
+- Crime / Tema: Homicídio qualificado · Dosimetria
+- Resumo: O mesmo fato (entrada na casa da vítima de madrugada) não pode negativar as circunstâncias do crime e ainda agravar pela qualificadora do recurso que dificultou a defesa (bis in idem); HC não conhecido, ordem de ofício só para afastar essa vetorial e reduzir a pena a 32 anos, mantidas culpabilidade, consequências e regime fechado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1092218.pdf
 
-## 480. HC nº 1144936 / MG (STJ)
-- Decisão monocrática (liminar). Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Execução penal
-- Resumo: A negativa de comutação baseada só na "Linha do Tempo" do SEEU exige memória de cálculo e critérios explícitos, sendo vedada a segmentação das penas da mesma execução; ordem concedida em parte, liminarmente, para novo exame fundamentado (Decreto 11.846/2023).
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144936.pdf
+## 475. HC nº 1146332 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Roubo · Corrupção de menores
+- Resumo: Roubo e corrupção de menores praticados numa só abordagem, sem desígnios autônomos demonstrados, configuram concurso formal próprio (art. 70, 1ª parte, do CP), e não material; mesmo havendo desígnios autônomos, seria formal impróprio. HC não conhecido, ordem de ofício para reduzir a pena a 7 anos, 6 meses e 21 dias.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1146332.pdf
+
+## 476. HC nº 1122159 / ES (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Homicídio qualificado · Dosimetria
+- Resumo: A elevação da pena-base por circunstância desfavorável acima de 1/8 do intervalo da pena (ou 1/6 da mínima) exige fundamentação concreta e específica; HC não conhecido, ordem de ofício para fixar as penas-base em 16 anos e 6 meses, mantidas as valorações negativas, com extensão ao corréu.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1122159.pdf
+
+## 477. HC nº 1144253 / MS (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Revisão criminal · Cabimento do HC · Crimes de falso · Corrupção passiva
+- Resumo: O tribunal que não conhece da revisão criminal sem apreciar o pedido incorre em negativa de prestação jurisdicional; HC indeferido liminarmente, ordem de ofício para que o TJMS aprecie o mérito da revisão.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144253.pdf
+
+## 478. HC nº 1146251 / SP (STJ)
+- Decisão monocrática (liminar). Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
+- Resumo: A preventiva não pode ser decretada de ofício pelo juiz quando o Ministério Público pediu só medidas cautelares diversas (arts. 311 e 282, § 4º, do CPP); liminar para revogar a prisão, cabendo ao juiz de origem fixar cautelares.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1146251.pdf
+
+## 479. HC nº 1144246 / MG (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Corrupção passiva · Continuidade delitiva · Dosimetria
+- Resumo: A continuidade delitiva específica do art. 71, parágrafo único, do CP exige violência ou grave ameaça à pessoa e não alcança a corrupção passiva; ordem concedida em parte para aplicar a continuidade comum, refazer a dosimetria com fundamento concreto e suspender a execução até lá.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144246.pdf
+
+## 480. HC nº 1136599 / RJ (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Receptação · Adulteração de sinal identificador de veículo · Prisão e medidas cautelares
+- Resumo: O risco de reiteração extraído de processo em andamento, embora fundamento idôneo, não basta em juízo de proporcionalidade para manter a preventiva quando o delito não envolve violência ou grave ameaça e há cautelares suficientes; ordem concedida para substituí-la por cautelares, inclusive monitoração eletrônica.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1136599.pdf

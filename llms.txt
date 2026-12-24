@@ -3,19 +3,20 @@
 > Acervo de decisões (STJ, STF, TRFs e tribunais estaduais), principalmente de Direito Penal e Processual Penal, com resumo, ementa oficial, referência para citação e PDF. Uso principal: diante de um caso concreto, achar as teses e decisões mais compatíveis com ele e avaliar a compatibilidade.
 
 - [Início](https://ladirf.github.io/acervo/acervo.md): instruções para analisar um caso e lista dos arquivos; comece por aqui.
-- [Índice STJ e STF (1 de 13)](https://ladirf.github.io/acervo/acervo-indice-stj-stf.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
-- [Índice STJ e STF (2 de 13)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-2.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
-- [Índice STJ e STF (3 de 13)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-3.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
-- [Índice STJ e STF (4 de 13)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-4.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
-- [Índice STJ e STF (5 de 13)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-5.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
-- [Índice STJ e STF (6 de 13)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-6.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
-- [Índice STJ e STF (7 de 13)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-7.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
-- [Índice STJ e STF (8 de 13)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-8.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
-- [Índice STJ e STF (9 de 13)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-9.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
-- [Índice STJ e STF (10 de 13)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-10.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
-- [Índice STJ e STF (11 de 13)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-11.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
-- [Índice STJ e STF (12 de 13)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-12.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
-- [Índice STJ e STF (13 de 13)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-13.md): 90 decisões com tipo de decisão, data, relator, crime / tema e resumo.
+- [Índice STJ e STF (1 de 14)](https://ladirf.github.io/acervo/acervo-indice-stj-stf.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
+- [Índice STJ e STF (2 de 14)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-2.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
+- [Índice STJ e STF (3 de 14)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-3.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
+- [Índice STJ e STF (4 de 14)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-4.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
+- [Índice STJ e STF (5 de 14)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-5.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
+- [Índice STJ e STF (6 de 14)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-6.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
+- [Índice STJ e STF (7 de 14)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-7.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
+- [Índice STJ e STF (8 de 14)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-8.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
+- [Índice STJ e STF (9 de 14)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-9.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
+- [Índice STJ e STF (10 de 14)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-10.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
+- [Índice STJ e STF (11 de 14)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-11.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
+- [Índice STJ e STF (12 de 14)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-12.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
+- [Índice STJ e STF (13 de 14)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-13.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
+- [Índice STJ e STF (14 de 14)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-14.md): 49 decisões com tipo de decisão, data, relator, crime / tema e resumo.
 - [Índice TRFs e tribunais estaduais](https://ladirf.github.io/acervo/acervo-indice-tribunais.md): 22 decisões com tipo de decisão, data, relator, crime / tema e resumo.
 - [Parte 1](https://ladirf.github.io/acervo/acervo-parte-1.md): ementas oficiais, referências e PDFs das decisões 1 a 10.
 - [Parte 2](https://ladirf.github.io/acervo/acervo-parte-2.md): ementas oficiais, referências e PDFs das decisões 11 a 20.
@@ -148,6 +149,12 @@
 - [Parte 129](https://ladirf.github.io/acervo/acervo-parte-129.md): ementas oficiais, referências e PDFs das decisões 1281 a 1290.
 - [Parte 130](https://ladirf.github.io/acervo/acervo-parte-130.md): ementas oficiais, referências e PDFs das decisões 1291 a 1300.
 - [Parte 131](https://ladirf.github.io/acervo/acervo-parte-131.md): ementas oficiais, referências e PDFs das decisões 1301 a 1310.
-- [Parte 132](https://ladirf.github.io/acervo/acervo-parte-132.md): ementas oficiais, referências e PDFs das decisões 1311 a 1312.
+- [Parte 132](https://ladirf.github.io/acervo/acervo-parte-132.md): ementas oficiais, referências e PDFs das decisões 1311 a 1320.
+- [Parte 133](https://ladirf.github.io/acervo/acervo-parte-133.md): ementas oficiais, referências e PDFs das decisões 1321 a 1330.
+- [Parte 134](https://ladirf.github.io/acervo/acervo-parte-134.md): ementas oficiais, referências e PDFs das decisões 1331 a 1340.
+- [Parte 135](https://ladirf.github.io/acervo/acervo-parte-135.md): ementas oficiais, referências e PDFs das decisões 1341 a 1350.
+- [Parte 136](https://ladirf.github.io/acervo/acervo-parte-136.md): ementas oficiais, referências e PDFs das decisões 1351 a 1360.
+- [Parte 137](https://ladirf.github.io/acervo/acervo-parte-137.md): ementas oficiais, referências e PDFs das decisões 1361 a 1370.
+- [Parte 138](https://ladirf.github.io/acervo/acervo-parte-138.md): ementas oficiais, referências e PDFs das decisões 1371 a 1371.
 - [Arquivo único](https://ladirf.github.io/acervo/acervo-completo.md): tudo junto (grande; para enviar a projetos).
 - [Página do acervo](https://ladirf.github.io/acervo/): busca e filtros (interface para pessoas).

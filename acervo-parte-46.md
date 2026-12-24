@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 46 de 132 (decisões 451 a 460)
+# Acervo de Jurisprudência — Cury Advogados — parte 46 de 138 (decisões 451 a 460)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1198 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1257 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,62 +8,62 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 451. HC nº 1138744 / SP (STJ)
-- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 24/11/2026.
+## 451. HC nº 1146211 / MS (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Organização criminosa · Peculato · Continuidade delitiva · Dosimetria
+- Resumo: O aumento da continuidade delitiva acompanha o número de infrações (de 1/6 para 2 até 2/3 para 7 ou mais); reduzida a fração aplicada ao peculato de cinco crimes (1/2), a pena total cai de 13 anos, 4 meses e 26 dias para 10 anos, 8 meses e 11 dias de reclusão.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1146211.pdf
+
+## 452. HC nº 1110292 / PE (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Crimes contra a dignidade sexual · Dosimetria
+- Resumo: O mesmo dado concreto não pode negativar mais de uma circunstância judicial, nem circunstância judicial e causa de aumento, sob pena de bis in idem; afastadas as vetoriais de dois crimes, a pena cai de 24 anos e 9 meses para 23 anos e 3 meses de reclusão, mantido o regime fechado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1110292.pdf
+
+## 453. HC nº 1111302 / SP (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Estelionato · Apropriação indébita · Lavagem de dinheiro · Prescrição · Continuidade delitiva · Dosimetria
+- Resumo: A majorante da lavagem (art. 1º, § 4º, da Lei 9.613/1998) não se cumula com a continuidade delitiva quando ambas valoram a mesma reiteração (bis in idem), e a hipótese de ativo virtual não retroage a fatos anteriores à Lei 14.478/2022; afastada a majorante, penas reduzidas e extinta a punibilidade de sete estelionatos por prescrição.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1111302.pdf
+
+## 454. HC nº 1119854 / PR (STJ)
+- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Roubo · Dosimetria
-- Resumo: O simulacro é inerente à grave ameaça do roubo e não eleva pena-base nem regime; a reincidência específica, sem fundamentação excepcional, não passa de 1/6 (Tema 1.172/STJ); ordem de ofício reduz as penas e fixa o semiaberto para um paciente, mantido o fechado ao outro.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1138744.pdf
+- Resumo: Lei posterior mais gravosa não retroage: a majorante do emprego de arma de fogo do art. 157, § 2º-A, I (2/3, Lei 13.654/2018) não se aplica a roubo de 2017; mantida a arma de fogo pelo § 2º, I, antigo, com aumento único de 1/2 (art. 68, parágrafo único, do CP), a pena cai de 13 anos e 9 meses para 9 anos de reclusão.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1119854.pdf
 
-## 452. HC nº 1099186 / PB (STJ)
+## 455. HC nº 1128793 / RS (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Receptação · Dosimetria
-- Resumo: A culpabilidade não se eleva pela ciência da origem ilícita (elementar da receptação, art. 180, caput, do CP), pela natureza pública do bem nem por prejuízo desmentido pela recuperação do equipamento; pena-base ao mínimo de ofício, mantidos o regime aberto e a substituição.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1099186.pdf
+- Crime / Tema: Lavagem de dinheiro · Organização criminosa · Acesso da defesa às provas · Prova digital
+- Resumo: A seleção do material pela polícia delimita o que sustenta a acusação, mas não o que a defesa pode conhecer: assegurado o acesso à integralidade do material apreendido e dos dados extraídos e analisados, inclusive mídias sem relatório, sob cautelas fixadas pelo juízo, com reabertura do prazo da resposta à acusação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1128793.pdf
 
-## 453. HC nº 1108037 / PB (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Homicídio qualificado · Dosimetria
-- Resumo: Conduta social e personalidade não podem ser negativadas com o rótulo genérico de "índole violenta", extraído das declarações da vítima e do próprio crime, quando esses mesmos fatos já foram tidos por inidôneos para a culpabilidade e os motivos; HC não conhecido, ordem de ofício para reduzir a pena a 8 anos e fixar o semiaberto.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1108037.pdf
-
-## 454. HC nº 1146104 / SP (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Revisão criminal · Cabimento do HC · Roubo
-- Resumo: A rejeição liminar de revisão criminal, mantida em agravo interno sem enfrentar especificamente as teses defensivas, é negativa de prestação jurisdicional; HC não conhecido, ordem de ofício para anular o acórdão e determinar novo exame fundamentado, sem antecipar o mérito.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1146104.pdf
-
-## 455. HC nº 1107912 / SP (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Tráfico de drogas · Dosimetria
-- Resumo: A reincidência específica como único fundamento só justifica aumento superior a 1/6 em caso excepcional e com fundamentação concreta detalhada (Tema 1.172/STJ, aplicado, não fixado aqui); HC não conhecido, ordem de ofício para reduzir a agravante a 1/6, mantido o regime fechado e afastada a tese de bis in idem.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1107912.pdf
-
-## 456. HC nº 1092218 / RJ (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Homicídio qualificado · Dosimetria
-- Resumo: O mesmo fato (entrada na casa da vítima de madrugada) não pode negativar as circunstâncias do crime e ainda agravar pela qualificadora do recurso que dificultou a defesa (bis in idem); HC não conhecido, ordem de ofício só para afastar essa vetorial e reduzir a pena a 32 anos, mantidas culpabilidade, consequências e regime fechado.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1092218.pdf
-
-## 457. HC nº 1146332 / SP (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Roubo · Corrupção de menores
-- Resumo: Roubo e corrupção de menores praticados numa só abordagem, sem desígnios autônomos demonstrados, configuram concurso formal próprio (art. 70, 1ª parte, do CP), e não material; mesmo havendo desígnios autônomos, seria formal impróprio. HC não conhecido, ordem de ofício para reduzir a pena a 7 anos, 6 meses e 21 dias.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1146332.pdf
-
-## 458. HC nº 1122159 / ES (STJ)
-- Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Homicídio qualificado · Dosimetria
-- Resumo: A elevação da pena-base por circunstância desfavorável acima de 1/8 do intervalo da pena (ou 1/6 da mínima) exige fundamentação concreta e específica; HC não conhecido, ordem de ofício para fixar as penas-base em 16 anos e 6 meses, mantidas as valorações negativas, com extensão ao corréu.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1122159.pdf
-
-## 459. HC nº 1144253 / MS (STJ)
+## 456. RHC nº 253346 / MG (STJ)
 - Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 24/11/2026.
-- Crime / Tema: Revisão criminal · Cabimento do HC · Crimes de falso · Corrupção passiva
-- Resumo: O tribunal que não conhece da revisão criminal sem apreciar o pedido incorre em negativa de prestação jurisdicional; HC indeferido liminarmente, ordem de ofício para que o TJMS aprecie o mérito da revisão.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1144253.pdf
+- Crime / Tema: Adulteração de sinal identificador de veículo · Prisão e medidas cautelares
+- Resumo: A preventiva exige fundamentação concreta e não se sustenta em gravidade abstrata nem em ação penal anterior encerrada por ANPP; recurso provido para responder solto, sem prejuízo de nova prisão com fundamento concreto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-253346.pdf
 
-## 460. HC nº 1146251 / SP (STJ)
-- Decisão monocrática (liminar). Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 24/11/2026.
+## 457. REsp nº 2264263 / SP (STJ)
+- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Organização criminosa · Lavagem de dinheiro · Dosimetria · Continuidade delitiva
+- Resumo: A continuidade delitiva (art. 71 do CP) não se cumula com a majorante do art. 1º, § 4º, da Lei 9.613/1998 quando ambas se apoiam nos mesmos fatos de lavagem, prevalecendo a majorante; penas a redimensionar, mantida a condenação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2264263.pdf
+
+## 458. REsp nº 2304992 / SP (STJ)
+- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Adulteração de sinal identificador de veículo · Dosimetria
+- Resumo: Prisão em flagrante por fato posterior, em outro processo ainda sem desfecho, não é fundamento idôneo para negar a substituição da pena por restritivas de direitos (art. 44 do CP); recurso provido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2304992.pdf
+
+## 459. REsp nº 2296586 / PA (STJ)
+- Decisão monocrática. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 24/11/2026.
+- Crime / Tema: Furto
+- Resumo: O furto não se consuma quando o agente é detido ainda no interior do estabelecimento, antes de o bem sair da esfera de vigilância da vítima: falta a inversão da posse (arts. 14, II, e 155 do CP; distinguishing do Tema 934/STJ); tentativa reconhecida, pena de 8 meses.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2296586.pdf
+
+## 460. RHC nº 253096 / SC (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 24/11/2026.
 - Crime / Tema: Tráfico de drogas · Prisão e medidas cautelares
-- Resumo: A preventiva não pode ser decretada de ofício pelo juiz quando o Ministério Público pediu só medidas cautelares diversas (arts. 311 e 282, § 4º, do CPP); liminar para revogar a prisão, cabendo ao juiz de origem fixar cautelares.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1146251.pdf
+- Resumo: Ainda que fundada em reiteração delitiva (reincidência específica), a preventiva por tráfico pode ser substituída por cautelares do art. 319 do CPP quando a conduta é de baixa gravidade (16 g de maconha), sem violência ou grave ameaça e sem envolvimento atual com grupo criminoso; recurso parcialmente provido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-rhc-253096.pdf

@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 21 de 132 (decisões 201 a 210)
+# Acervo de Jurisprudência — Cury Advogados — parte 21 de 138 (decisões 201 a 210)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1198 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1257 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,13 +8,55 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 201. AgRg no AREsp nº 2973333 / RS (STJ)
+## 201. AgRg no AREsp nº 3197507 / PB (STJ)
+- Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 10/12/2026.
+- Crime / Tema: Crimes contra a dignidade sexual · Contravenções penais
+- Resumo: O art. 215-A do CP (Lei 13.718/2018) não retroage a fato anterior, sem violência ou grave ameaça contra maior de 14 anos, que se enquadrava na contravenção do art. 61 da LCP. Mantida a desclassificação.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3197507.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL. IMPORTUNAÇÃO SEXUAL. FATO ANTERIOR À LEI N. 13.718/2018. IRRETROATIVIDADE DA LEI PENAL MAIS GRAVOSA. DESCLASSIFICAÇÃO PARA CONTRAVENÇÃO PENAL. AGRAVO DESPROVIDO.
+  > I. Caso em exame
+  > 1. O recurso. Agravo regimental interposto pelo Agravante contra decisão monocrática que conheceu do agravo, conheceu do recurso especial e deu-lhe parcial provimento para desclassificar a conduta imputada ao Recorrente para a contravenção penal de importunação ofensiva ao pudor (art. 61 da Lei das Contravenções Penais).
+  > 2. Fato relevante. Fatos ocorridos em 13/12/2017, envolvendo conduta sem violência ou grave ameaça, praticada contra pessoa maior de 14 anos, consistente em tocar o corpo por cima das roupas e encostar o órgão genital nas nádegas por cima da roupa.
+  > 3. Fundamentos do agravo. O Agravante sustenta: (i) a aplicação retroativa benéfica do art. 215-A do Código Penal por se tratar de novatio legis in mellius em face do art. 213 do Código Penal; e (ii) a necessidade de preservação da integridade e uniformidade da jurisprudência (art. 926 do CPC).
+  > 4. As decisões anteriores. O Tribunal de origem manteve a condenação por importunação sexual (art. 215-A do Código Penal). A decisão monocrática no recurso especial desclassificou a conduta para a contravenção penal do art. 61 da Lei das Contravenções Penais.
+  > II. Questão em discussão
+  > 5. Há duas questões em discussão: (i) saber se é possível aplicar retroativamente o art. 215-A do Código Penal a fato ocorrido em 13/12/2017, como novatio legis in mellius, ou se deve prevalecer a tipificação vigente à época no art. 61 da Lei das Contravenções Penais; e (ii) saber se a ausência de violência ou grave ameaça impede a subsunção da conduta ao art. 213 do Código Penal, afastando a tese de retroatividade benéfica.
+  > III. Razões de decidir
+  > 6. O agravo regimental é conhecido por tempestividade e impugnação específica aos fundamentos da decisão agravada, nos limites da controvérsia do recurso especial.
+  > 7. Os elementos fáticos são incontroversos: fato anterior à Lei nº 13.718/2018, vítima maior de 14 anos e conduta sem violência ou grave ameaça, o que afasta a incidência do art. 213 do Código Penal.
+  > 8. À época dos fatos, a conduta amoldava-se ao art. 61 da Lei das Contravenções Penais (importunação ofensiva ao pudor). A figura do art. 215-A do Código Penal inexistia e, por ser mais gravosa do que a contravenção então vigente, não pode retroagir (CF/1988, art. 5º, XL; CP, art. 2º).
+  > 9. A retroatividade benéfica do art. 215-A do Código Penal pressupõe que o fato estivesse originalmente subsumido a tipo mais severo, como o art. 213 do Código Penal, o que não ocorre diante da ausência de violência ou grave ameaça.
+  > 10. A readequação jurídica dos fatos, com desclassificação para contravenção penal, observa o princípio de que o processo penal se volta contra os fatos e não contra a capitulação, sendo admitida emendatio libelli (CPP, art. 383), sem necessidade de revolvimento probatório.
+  > 11. Inexiste violação ao dever de integridade e uniformidade jurisprudencial (CPC, art. 926), pois a solução adotada harmoniza-se com os princípios de irretroatividade da lei penal mais gravosa e com a definição típica vigente ao tempo do fato.
+  > IV. Dispositivo e tese
+  > 12. Resultado do Julgamento: Agravo regimental desprovido, mantida a desclassificação da conduta para a contravenção penal de importunação ofensiva ao pudor (art. 61 da Lei das Contravenções Penais).
+  > Tese de julgamento:
+  > 1. O art. 215-A do Código Penal, introduzido pela Lei nº 13.718/2018, não retroage para alcançar fatos anteriores quando a aplicação se revela mais gravosa em relação à contravenção penal vigente à época.
+  > 2. A conduta sem violência ou grave ameaça, praticada antes da Lei nº 13.718/2018 e contra pessoa maior de 14 anos, subsume-se ao art. 61 da Lei das Contravenções Penais.
+  > 3. A novatio legis in mellius do art. 215-A do Código Penal somente é admissível quando o fato originalmente se subsumir a tipo penal mais severo, como o art. 213 do Código Penal.
+  > 4. A readequação jurídica dos fatos pode ser realizada sem revolvimento probatório quando os elementos fáticos são incontroversos, nos termos do art. 383 do Código de Processo Penal.
+  > (AgRg no AREsp n. 3.197.507/PB, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 1/12/2026, DJEN de 10/12/2026.)
+
+## 202. REsp nº 2306495 / MG (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 10/12/2026.
+- Crime / Tema: Tráfico de drogas
+- Resumo: Droga achada em imóvel alheio e nada com o acusado: proximidade não é posse, e denúncias, investigação prévia e reputação dos acusados legitimam a diligência, mas não provam a mercancia. Na dúvida, restabelece-se a absolvição (art. 386, VII, do CPP), e não a desclassificação para o art. 28.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2306495.pdf
+
+## 203. AREsp nº 3403074 / PA (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 10/12/2026.
+- Crime / Tema: Reconhecimento de pessoa
+- Resumo: Reconhecimento fotográfico a partir de imagem de câmera, sem as formalidades do art. 226 do CPP, não sustenta condenação, e a confirmação em juízo não sana o vício. Era a única prova de autoria; réu absolvido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3403074.pdf
+
+## 204. AgRg no AREsp nº 2973333 / RS (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 10/12/2026.
 - Crime / Tema: Roubo · Reconhecimento de pessoa
 - Resumo: Reconhecimento feito na delegacia sem observar o art. 226 do CPP (réus exibidos sozinhos, após o policial dizer que já haviam sido reconhecidos por outras vítimas) é nulo e não serve nem como reforço (Tema 1.258/STJ). Sem outra prova válida, um réu é absolvido de roubo majorado; quanto ao outro, apanhado com a moto, a apelação do MP será julgada de novo sem os reconhecimentos.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2973333.pdf
 
-## 202. AgRg no AREsp nº 3174411 / CE (STJ)
+## 205. AgRg no AREsp nº 3174411 / CE (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 10/12/2026.
 - Crime / Tema: Tráfico de drogas · Ato infracional (ECA)
 - Resumo: Um único procedimento anterior em andamento, sem pronunciamento judicial, não configura reiteração para internação (art. 122, II, do ECA); indisciplina na internação provisória e falta de arrependimento não estão no rol do art. 122, e o ato análogo ao tráfico (10 g de maconha) não a impõe por si (Súmula 492/STJ). Mantida a liberdade assistida.
@@ -37,19 +79,19 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 10. Agravo regimental desprovido.
   > (AgRg no AREsp n. 3.174.411/CE, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 1/12/2026, DJEN de 10/12/2026.)
 
-## 203. REsp nº 2302303 / SP (STJ)
+## 206. REsp nº 2302303 / SP (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 10/12/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · ANPP
 - Resumo: Presumir a dedicação a atividades criminosas só porque a ré tentou entrar com droga em presídio (quantidade não exorbitante), fato já usado como majorante (art. 40, III, da Lei 11.343/2006), não afasta o tráfico privilegiado. Redutor de 2/3 aplicado e autos remetidos para análise de ANPP.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2302303.pdf
 
-## 204. REsp nº 2306512 / MG (STJ)
+## 207. REsp nº 2306512 / MG (STJ)
 - Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 10/12/2026.
 - Crime / Tema: Tráfico de drogas · ANPP
 - Resumo: A confissão para o ANPP pode ser formalizada na assinatura do acordo (Tema 1.303/STJ), e o tribunal não pode negar a proposta por falta de confissão; presentes, em tese, os requisitos do art. 28-A do CPP, os autos vão ao MP para avaliar o ANPP, mesmo após a condenação.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2306512.pdf
 
-## 205. EDcl no RE no AREsp nº 3139541 / DF (STJ)
+## 208. EDcl no RE no AREsp nº 3139541 / DF (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 10/12/2026.
 - Crime / Tema: Crimes contra a Administração Pública · ANPP
 - Resumo: Em processo sem trânsito em julgado, a falta de manifestação individualizada do MP sobre o ANPP é ilegalidade corrigível de ofício (art. 647-A do CPP), mesmo quando o tema chega como inovação em embargos. HC de ofício para o MPF se manifestar sobre o acordo.
@@ -69,7 +111,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 7. Embargos de declaração rejeitados. Ordem de habeas corpus concedida de ofício.
   > (EDcl no RE no AREsp n. 3.139.541/DF, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 1/12/2026, DJEN de 10/12/2026.)
 
-## 206. AgRg no AREsp nº 3278390 / SP (STJ)
+## 209. AgRg no AREsp nº 3278390 / SP (STJ)
 - Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 10/12/2026.
 - Crime / Tema: Execução penal
 - Resumo: A aprovação no ENEM PPL dá direito à remição por estudo (art. 126 da LEP; Resolução CNJ 391/2021), mesmo para quem já tinha concluído o ensino médio. Mantidos 100 dias remidos.
@@ -97,7 +139,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 3. A escolaridade prévia do apenado não constitui restrição não prevista em lei ao reconhecimento da remição por estudo.
   > (AgRg no AREsp n. 3.278.390/SP, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 1/12/2026, DJEN de 10/12/2026.)
 
-## 207. AgRg no REsp nº 2272840 / RN (STJ)
+## 210. AgRg no REsp nº 2272840 / RN (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 10/12/2026.
 - Crime / Tema: Execução penal
 - Resumo: A remição por aprovação no ENCCEJA (nível fundamental) cabe mesmo após remição anterior pela conclusão do ensino médio no ENCCEJA: são fatos geradores distintos, sem bis in idem, pela razão de decidir do Tema 1.357/STJ. Agravo do MP desprovido; mantidos 177 dias remidos.
@@ -118,40 +160,3 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > IV. Dispositivo e tese
   > 9. Resultado do Julgamento: Negado provimento ao agravo regimental.
   > (AgRg no REsp n. 2.272.840/RN, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 1/12/2026, DJEN de 10/12/2026.)
-
-## 208. AREsp nº 3356659 / DF (STJ)
-- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 10/12/2026.
-- Crime / Tema: Crimes ambientais · Outros crimes · Busca e apreensão
-- Resumo: A apreensão só se mantém enquanto houver interesse no processo (art. 118 do CPP); comprovada a propriedade (art. 120) e sem vínculo concreto entre o bem e o ilícito apurado, nesta fase, o bem deve ser restituído, sem prejuízo de reavaliação futura. Retroescavadeira apreendida em inquérito ambiental devolvida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3356659.pdf
-- Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. RELEVÂNCIA NO CASO CONCRETO (ART. 255-AE, II, DO RISTJ). RESTITUIÇÃO DE BEM APREENDIDO EM INVESTIGAÇÃO DE CRIME AMBIENTAL. REQUISITOS DO ART. 120 DO CPP. AUSÊNCIA DE INTERESSE PROCESSUAL NA MANUTENÇÃO DA APREENSÃO. AGRAVO CONHECIDO. RECURSO ESPECIAL PROVIDO.
-  > I. Caso em exame
-  > 1. O recurso. Agravo em recurso especial contra decisão que inadmitiu recurso especial interposto contra acórdão que manteve a apreensão de retroescavadeira, indeferindo pedido de restituição, no âmbito de inquérito policial instaurado para apurar supostos crimes ambientais e parcelamento irregular do solo.
-  > 2. Fato relevante. Propriedade do bem incontroversa, com registro em nome do recorrente. Apreensão amparada em relato de servidores de fiscalização sobre uso do equipamento no local, sem constatação direta, por agentes de segurança, de conduta ilícita. Ausência, até então, de laudo técnico nos autos do inquérito. Parecer do MPF favorável ao provimento do recurso.
-  > 3. As decisões anteriores. Tribunal local negou a restituição, com fundamento nos arts. 118 e 120 do Código de Processo Penal e no art. 25 da Lei 9.605/1998, em razão de interesse processual na manutenção da apreensão e eventual perdimento ao término da instrução.
-  > II. Questão em discussão
-  > 4. Saber se é devida ou não a restituição do bem ao terceiro sem envolvimento na prática do crime.
-  > III. Razões de decidir
-  > 5. A propriedade do bem está comprovada e não há controvérsia quanto ao domínio, atendendo-se ao requisito do art. 120 do CPP quanto à inexistência de dúvida sobre o direito do reclamante.
-  > 6. Inexiste demonstração concreta de interesse processual na manutenção da apreensão: não houve constatação direta, pelos policiais civis, de conduta ilícita vinculada ao uso do equipamento, e os relatos administrativos não estabelecem vínculo suficientemente específico entre o proprietário do bem e a prática delitiva em apuração.
-  > 7. O art. 118 do CPP autoriza a manutenção da apreensão apenas enquanto houver interesse no processo; ausente necessidade probatória atual que justifique a constrição, a medida mostra-se desprovida de lastro idôneo.
-  > 8. Não há, no momento, hipótese legal de perdimento apta a afastar a restituição; a aplicação do art. 25, § 5º, da Lei 9.605/1998 pressupõe a verificação da infração e a utilização do bem como instrumento do ilícito, o que não se evidencia pelos elementos constantes dos autos nesta fase investigativa - até porque não foram apontados indícios de participação do recorrente na conduta.
-  > 9. A restituição não impede reavaliação futura da medida, caso sobrevenham elementos probatórios adicionais.
-  > IV. Dispositivo e tese
-  > 10. Resultado do Julgamento: Agravo conhecido para dar provimento ao recurso especial, em sintonia com o parecer do MPF, determinando-se a restituição do bem apreendido ao recorrente.
-  > Tese de julgamento:
-  > 1. A restituição de coisa apreendida deve ser deferida quando comprovada a propriedade e ausente demonstração concreta de interesse processual na sua manutenção, nos termos do art. 120 do CPP.
-  > (AREsp n. 3.356.659/DF, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 1/12/2026, DJEN de 10/12/2026.)
-
-## 209. RE nº 1.635.749 / RS (STF)
-- Decisão monocrática. Relatora: Min.ª Cármen Lúcia. Primeira Turma. Publicado em 10/12/2026.
-- Crime / Tema: Crimes militares · ANPP
-- Resumo: Segundo precedentes do STF, ainda sem decisão definitiva da Corte, o ANPP (art. 28-A do CPP) é aplicável ao processo penal militar, e a Súmula 18 do STM não o veda em abstrato. Acórdão do STM cassado; o juízo militar deve reapreciar a homologação do acordo quanto aos requisitos legais.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1635749.pdf
-
-## 210. ARE nº 1.632.959 / SC (STF)
-- Decisão monocrática. Relator: Min. Alexandre de Moraes. Primeira Turma. Publicado em 10/12/2026.
-- Crime / Tema: Execução penal
-- Resumo: Segundo o STJ, o descumprimento do monitoramento eletrônico na prisão domiciliar (falta grave) gera só as consequências do art. 146-C, parágrafo único, da LEP, sem base legal para interromper a pena um dia por violação. O STF negou seguimento ao ARE do MP (sem repercussão geral demonstrada, ofensa reflexa, Súmula 279), sem julgar o mérito.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-are-1632959.pdf

@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 16 de 132 (decisões 151 a 160)
+# Acervo de Jurisprudência — Cury Advogados — parte 16 de 138 (decisões 151 a 160)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1198 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1257 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,13 +8,57 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 151. AgRg no HC nº 1050592 / SP (STJ)
+## 151. AgRg no HC nº 1137259 / RJ (STJ)
+- Decisão colegiada. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 14/12/2026.
+- Crime / Tema: Roubo · Execução penal
+- Resumo: A vedação de saídas temporárias trazida pela Lei 14.843/2024 (art. 122, § 2º, da LEP) é novatio legis in pejus e não retroage; gravidade abstrata, pena longa e "prematuridade" no semiaberto não justificam negar a visita periódica ao lar (art. 123 da LEP). Agravo do MPF desprovido.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1137259.pdf
+- Ementa oficial:
+  > DIREITO PENAL E EXECUÇÃO PENAL. AGRAVO REGIMENTAL EM HABEAS CORPUS. SAÍDAS TEMPORÁRIAS. LEI N. 14.843/2024. NOVATIO LEGIS IN PEJUS. IRRETROATIVIDADE. FUNDAMENTAÇÃO IDÔNEA PARA INDEFERIMENTO. BENEFÍCIO RESTABELECIDO. AGRAVO REGIMENTAL DESPROVIDO.
+  > I. Caso em exame
+  > 1. Agravo regimental interposto pelo Ministério Público Federal contra decisão que, em habeas corpus, restabeleceu o benefício de saídas temporárias ao apenado.
+  > 2. O Juízo da execução deferiu visita periódica ao lar com base no art. 123 da LEP, registrando cumprimento de pena em regime semiaberto, lapso superior a 12 anos de execução de reprimenda total de 33 anos, inexistência de faltas disciplinares recentes, remição de dias e manutenção de vínculos familiares.
+  > 3. O Tribunal de origem deu provimento a agravo em execução ministerial e cassou a benesse, apontando longa pena remanescente, prematuridade no regime semiaberto e gravidade dos delitos; decisão concessiva de habeas corpus restabeleceu o benefício; o Ministério Público Federal agravou.
+  > II. Questão em discussão
+  > 4. As questões em discussão consistem em saber: i) se as alterações introduzidas pela Lei n. 14.843/2024 ao regime de saídas temporárias, por configurarem novatio legis in pejus, podem ser aplicadas retroativamente a fatos anteriores à sua vigência; ii) se a gravidade abstrata dos delitos, a longa pena a cumprir e a prematuridade da concessão, sem apoio em elementos concretos da execução, constituem fundamentação idônea para indeferir a visita periódica ao lar; e (ii) se, na apreciação do benefício, deve prevalecer a análise dos requisitos do art. 123 da LEP à luz dos objetivos da pena.
+  > III. Razões de decidir
+  > 5. A Lei n. 14.843/2024, ao vedar saídas temporárias a condenados por crime hediondo ou com violência ou grave ameaça contra pessoa (art. 122, § 2º, da LEP), introduz novatio legis in pejus e, por sua natureza penal, não pode retroagir para alcançar crimes praticados antes de sua vigência (CP, art. 2º, parágrafo único).
+  > 6. Benefícios da execução penal devem observar legalidade estrita e os objetivos da pena, impondo-se a análise de requisitos objetivos e subjetivos previstos no art. 123 da LEP, com base em elementos concretos da execução e no comportamento carcerário.
+  > 7. A gravidade em abstrato dos delitos, o longo tempo de pena remanescente e a alegada prematuridade no regime semiaberto não constituem fundamentos idôneos para indeferir a visita periódica ao lar, ausentes elementos concretos que indiquem incompatibilidade com os objetivos da pena.
+  > 8. No caso, o registro de inexistência de faltas disciplinares, o cumprimento contínuo da pena em regime intermediário sem intercorrências e a existência de vínculos familiares corroboram a compatibilidade do benefício com a finalidade de reinserção social.
+  > IV. Dispositivo
+  > 9. Agravo regimental desprovido.
+  > (AgRg no HC n. 1.137.259/RJ, relatora Ministra Nilsoni de Freitas (Desembargadora Convocada do TJDFT), Sexta Turma, julgado em 10/12/2026, DJEN de 14/12/2026.)
+
+## 152. AREsp nº 2972361 / SP (STJ)
+- Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 14/12/2026.
+- Crime / Tema: Roubo · Dosimetria
+- Resumo: Réu primário, com pena-base no mínimo e pena inferior a 8 anos, só recebe regime mais gravoso com gravidade concreta (art. 33, § 3º, do CP; Súmulas 440/STJ e 719/STF); liberdade provisória em outros autos e presença de crianças, não valorada na dosimetria, não bastam. De ofício, afastada a cumulação das majorantes do roubo sem fundamentação concreta. Regime semiaberto.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-2972361.pdf
+
+## 153. AgRg no HC nº 1130947 / SP (STJ)
+- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 14/12/2026.
+- Crime / Tema: Tráfico de drogas · Armas de fogo (Estatuto do Desarmamento) · Inviolabilidade de domicílio
+- Resumo: A droga achada na busca pessoal em via pública não autoriza, por si só, entrar na casa (art. 5º, XI, da CF; Tema 280/STF); sem prova do consentimento do morador, as provas da busca domiciliar são ilícitas. Agravo do MP desprovido; mantida a apreensão da busca pessoal, sem trancamento.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1130947.pdf
+- Ementa oficial:
+  > AGRAVO REGIMENTAL NO HABEAS CORPUS. TRÁFICO DE DROGAS E POSSE IRREGULAR DE MUNIÇÃO. BUSCA DOMICILIAR. INGRESSO SEM MANDADO JUDICIAL. APREENSÃO DE DROGA EM BUSCA PESSOAL REALIZADA EM VIA PÚBLICA. CONFISSÃO INFORMAL E CONSENTIMENTO DO MORADOR NÃO COMPROVADOS. AUSÊNCIA DE FUNDADAS RAZÕES. ILICITUDE DAS PROVAS. RESSALVA DA APREENSÃO DECORRENTE DA BUSCA PESSOAL. AGRAVO REGIMENTAL NÃO PROVIDO.
+  > 1. O Plenário do Supremo Tribunal Federal, por ocasião do julgamento do RE n. 603.616/RO, com repercussão geral previamente reconhecida (Tema n. 280), assentou que "a entrada forçada em domicílio sem mandado judicial só é lícita, mesmo em período noturno, quando amparada em fundadas razões, devidamente justificadas a posteriori, que indiquem que dentro da casa ocorre situação de flagrante delito, sob pena de responsabilidade disciplinar, civil e penal do agente ou da autoridade e de nulidade dos atos praticados" (Rel. Ministro Gilmar Mendes, DJe 10/5/2016). É necessário, portanto, que as fundadas razões quanto à existência de situação flagrancial sejam anteriores à entrada na casa, ainda que essas justificativas sejam exteriorizadas posteriormente no processo.
+  > 2. Por ocasião do julgamento do HC n. 598.051/SP (Rel. Ministro Rogerio Schietti), ocorrido em 2/3/2021, a Sexta Turma desta Corte Superior, à unanimidade, propôs nova e criteriosa abordagem sobre o controle do alegado consentimento do morador para o ingresso em seu domicílio por agentes estatais. Na ocasião, decidiu-se, entre outros pontos, que o consentimento do morador, para validar o ingresso de agentes estatais em sua casa e a busca e apreensão de objetos relacionados a crime, precisa ser voluntário e livre de qualquer tipo de constrangimento ou coação, e que a prova da legalidade e da voluntariedade do consentimento incumbe, em caso de dúvida, ao Estado.
+  > 3. A mera apreensão de drogas com o paciente em via pública não autoriza, por si só, a realização de busca no interior da residência dele, porque não permite presumir a existência de mais objetos ilícitos dentro do lar, salvo quando há algum indicativo concreto de que a casa está sendo usada de base para a prática do tráfico em via pública naquele momento.
+  > 4. No caso concreto, depois de busca pessoal na qual foi encontrada certa quantidade de drogas com o acusado, ele haveria confessado aos policiais que havia mais substâncias entorpecentes em sua residência, levado os agentes até o local e autorizado o ingresso deles no imóvel. Não há, contudo, comprovação da referida confissão informal, tampouco do consentimento do acusado para a entrada dos agentes policiais na sua casa. Soa inverossímil a versão policial, ao narrar que o paciente haveria franqueado a entrada em seu domicílio, e não houve preocupação em documentar esse consentimento, quer por escrito, quer por testemunhas, quer, ainda e especialmente, por registro de áudio-vídeo.
+  > 5. Essa relevante dúvida não pode, dadas as circunstâncias concretas, ser dirimida a favor do Estado, mas a favor do titular do direito atingido (in dubio libertas). Caberia aos agentes que atuam em nome do Estado demonstrar, de modo inequívoco, que o consentimento do morador foi livremente prestado, ou que, na espécie, havia em curso na residência clara situação de comércio espúrio de droga, a autorizar o ingresso domiciliar mesmo sem consentimento válido do morador.
+  > 6. A despeito do reconhecimento da ilegalidade do ingresso na casa do paciente, tal circunstância não conduz ao imediato trancamento do processo, porquanto antes da busca domiciliar foi apreendida uma porção de dry, além de uma tesoura com vestígios da droga, na busca pessoal, a qual não foi questionada pela defesa.
+  > 7. Agravo regimental não provido.
+  > (AgRg no HC n. 1.130.947/SP, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 10/12/2026, DJEN de 14/12/2026.)
+
+## 154. AgRg no HC nº 1050592 / SP (STJ)
 - Decisão monocrática. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 14/12/2026.
 - Crime / Tema: Tráfico de drogas · Busca e apreensão · Inviolabilidade de domicílio
 - Resumo: É nula a decisão que autoriza busca e apreensão domiciliar remetendo só aos "argumentos trazidos pela autoridade policial", sem indicar diligências ou elementos concretos (arts. 5º, XI, e 93, IX, da CF; art. 240, § 1º, do CPP); a droga achada depois não convalida a medida. Em reconsideração, ordem concedida de ofício: provas ilícitas e absolvição pelo tráfico.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1050592.pdf
 
-## 152. AgRg no HC nº 1124301 / SP (STJ)
+## 155. AgRg no HC nº 1124301 / SP (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 14/12/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
 - Resumo: Ação penal em curso, falta de prova de atividade lícita, local de tráfico e pouca droga não bastam, por si sós, para afastar o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006). Agravo do MP desprovido: mantidos a minorante, o regime aberto e a substituição.
@@ -29,31 +73,31 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 6. Agravo regimental não provido.
   > (AgRg no HC n. 1.124.301/SP, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 10/12/2026, DJEN de 14/12/2026.)
 
-## 153. REsp nº 2299948 / SP (STJ)
+## 156. REsp nº 2299948 / SP (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 14/12/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
 - Resumo: Apreensão pontual e não expressiva (100 ml de citrato de fentanila, 20 ml de propofol, 10 litros de éter e 12 embalagens de pó branco), sem outros elementos de dedicação ao crime, não afasta o tráfico privilegiado (Temas 1.154 e 1.241/STJ). REsp provido: minorante de 2/3, pena de 1 ano, 10 meses e 6 dias, regime aberto e substituição por restritivas de direitos.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2299948.pdf
 
-## 154. AgRg no AREsp nº 3335846 / SC (STJ)
+## 157. AgRg no AREsp nº 3335846 / SC (STJ)
 - Decisão monocrática. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 14/12/2026.
 - Crime / Tema: Crimes contra a ordem tributária · Prazos processuais
 - Resumo: Embargos de declaração tempestivos que apontam vício próprio de embargabilidade interrompem o prazo recursal, ainda que rejeitados ou não conhecidos na origem (art. 1.026 do CPC c/c art. 3º do CPP; EAREsp 2.691.422/RJ). Em reconsideração, REsp provido: apelação defensiva tempestiva e retorno ao TJSC para julgá-la.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3335846.pdf
 
-## 155. REsp nº 2295822 / RJ (STJ)
+## 158. REsp nº 2295822 / RJ (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 14/12/2026.
 - Crime / Tema: Furto · Dosimetria
 - Resumo: A reincidência não específica (anterior por receptação) não impede, por si só, a substituição da pena (art. 44, § 3º, do CP): as instâncias precisam mostrar, com dados concretos, por que ela não é socialmente recomendável. REsp parcialmente provido para substituir a pena; de ofício, corrigido erro material na pena-base (furto simples tentado: 4 meses e 20 dias). Regime semiaberto mantido.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2295822.pdf
 
-## 156. REsp nº 2299676 / TO (STJ)
+## 159. REsp nº 2299676 / TO (STJ)
 - Decisão monocrática. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 14/12/2026.
 - Crime / Tema: Furto · Dosimetria
 - Resumo: Réu primário e coisa de pequeno valor (R$ 650,00, abaixo do salário mínimo da época) bastam para o furto privilegiado (art. 155, § 2º, do CP). REsp provido: privilégio reconhecido, redução de 2/3 e pena de 4 meses de reclusão.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2299676.pdf
 
-## 157. AgR no RE nº 1.629.802 / SP (STF)
+## 160. AgR no RE nº 1.629.802 / SP (STF)
 - Decisão colegiada. Relator: Min. Luiz Fux. Segunda Turma. Publicado em 14/12/2026.
 - Crime / Tema: Roubo · Execução penal
 - Resumo: Para o indulto, a hediondez é aferida pela lei vigente na data do fato, e não pela do decreto (Segunda Turma, HC 267.297-AgR): roubo majorado de 2018, anterior à Lei 13.964/2019, não fica excluído. Agravo do MPF desprovido; indulto mantido.
@@ -70,21 +114,3 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > IV. DISPOSITIVO
   > 5. Agravo interno desprovido.
   > (STF, AgR no RE n. 1.629.802/SP, relator Ministro Luiz Fux, Segunda Turma, julgado em 4/12/2026, DJe de 14/12/2026.)
-
-## 158. REsp nº 2296659 / MG (STJ)
-- Decisão monocrática. Relatora: Des.ª convocada Nilsoni de Freitas (TJDFT). Sexta Turma. Publicado em 11/12/2026.
-- Crime / Tema: Execução penal
-- Resumo: O tempo em que o apenado ficou solto por alvará expedido por erro exclusivo do Estado, sem fuga, participação ou ciência do equívoco, conta como pena cumprida, sob pena de excesso de execução; recurso do MP desprovido.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2296659.pdf
-
-## 159. HC nº 1149963 / SC (STJ)
-- Decisão monocrática. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 11/12/2026.
-- Crime / Tema: Homicídio qualificado · Tribunal do Júri · Dosimetria · Revisão criminal
-- Resumo: No Júri, a reincidência só agrava a pena se debatida em plenário (art. 492, I, "b", do CPP), não bastando pedir condenação nos termos da denúncia; o erro pode ser corrigido em revisão criminal, e a pena foi reduzida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1149963.pdf
-
-## 160. AREsp nº 3418028 / GO (STJ)
-- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 11/12/2026.
-- Crime / Tema: Crimes de falso
-- Resumo: Apresentar documento falso e, na mesma abordagem policial, declarar outro nome falso é um só contexto: o uso de documento falso (art. 304 do CP) absorve a falsa identidade (art. 307 do CP), mesmo com nomes diferentes; mantida a condenação pelo art. 304.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3418028.pdf

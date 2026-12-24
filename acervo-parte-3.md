@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 3 de 132 (decisões 21 a 30)
+# Acervo de Jurisprudência — Cury Advogados — parte 3 de 138 (decisões 21 a 30)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1198 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1257 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,7 +8,53 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 21. AgRg no REsp nº 2279895 / SP (STJ)
+## 21. AREsp nº 3436429 / SP (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 22/12/2026.
+- Crime / Tema: Homicídio no trânsito · Crimes de trânsito · Tribunal do Júri · Pronúncia · Prescrição
+- Resumo: Excesso de velocidade isolado não demonstra dolo eventual (art. 419 do CPP); desclassificada a imputação para os crimes dos arts. 302 e 303 do CTB, reconheceu-se a prescrição da pretensão punitiva.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3436429.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. PRONÚNCIA POR HOMICÍDIO SIMPLES E LESÃO CORPORAL. ACIDENTE DE TRÂNSITO EM VIA URBANA. COLISÃO COM MOTOCICLETA E CAPOTAMENTO DO AUTOMÓVEL. MORTE DE DUAS PASSAGEIRAS DO VEÍCULO DO RÉU. DOLO EVENTUAL INFERIDO DO EXCESSO DE VELOCIDADE. ÓBICE DA SÚMULA N. 7/STJ AFASTADO. REVALORAÇÃO JURÍDICA DE PREMISSAS INCONTROVERSAS. AUSÊNCIA DE CIRCUNSTÂNCIA QUE ULTRAPASSE A MERA VIOLAÇÃO DO DEVER DE CUIDADO. DESCLASSIFICAÇÃO PARA OS CRIMES DOS ARTS. 302 E 303 DO CTB QUE SE IMPÕE. PRAZOS PRESCRICIONAIS SUPERADOS DESDE O RECEBIMENTO DA DENÚNCIA EM 2009. ADITAMENTO SEM FATO NOVO. PROVIMENTO. EXTINÇÃO DA PUNIBILIDADE.
+  > I. Caso em exame
+  > 1. Agravo em recurso especial interposto pelo réu contra decisão que inadmitiu o recurso especial pela Súmula n. 7/STJ. O recurso impugna acórdão que manteve a pronúncia por homicídio simples, por duas vezes, e lesão corporal, em concurso material. Segundo o aditamento da denúncia, em 9/11/2008, o réu teria conduzido automóvel em velocidade muito superior ao limite de 60 km/h de via urbana de Santos/SP. Teria colidido com a motocicleta que seguia à sua frente, capotado e atingido um poste. Duas passageiras do automóvel morreram, e a garupa da motocicleta sofreu lesões leves.
+  > 2. A denúncia original, pelos crimes dos arts. 302 e 303 do CTB, foi recebida em 2/12/2009. Declinada a competência para a Vara do Júri, o aditamento que passou a imputar os crimes dolosos foi recebido em 2/8/2024. A pronúncia sobreveio em 13/11/2025, apesar do pedido ministerial de desclassificação.
+  > II. Questão em discussão
+  > 3. Há duas questões em discussão: (i) saber se o excesso de velocidade, inferido das consequências do acidente, basta como indício de dolo eventual para a pronúncia; e (ii) saber se, desclassificadas as condutas, está prescrita a pretensão punitiva.
+  > III. Razões de decidir
+  > 4. O agravo atacou o único fundamento da decisão de inadmissão e indicou as premissas do acórdão em que se apoia. Rejeita-se a preliminar de ausência de impugnação específica.
+  > 5. A Súmula n. 7/STJ não incide. A defesa aceita a moldura fática do acórdão recorrido, inclusive a velocidade incompatível com a via, e discute apenas a sua qualificação jurídica.
+  > 6. O próprio acórdão reconheceu que o excesso de velocidade, isoladamente, não caracteriza dolo eventual. As consequências do acidente serviram apenas para demonstrar a velocidade elevada. A ultrapassagem de motocicleta em via urbana não vai além da violação do dever objetivo de cuidado. Nenhuma outra circunstância concreta indica a aceitação do resultado, que atingiu as passageiras do próprio veículo.
+  > 7. A jurisprudência das duas Turmas que compõem a Terceira Seção exige, para indicar o dolo eventual no homicídio na direção de veículo automotor, circunstâncias concretas além do excesso de velocidade. Impõe-se a desclassificação para os crimes do art. 302, por duas vezes, e do art. 303 do CTB, nos termos do art. 419 do CPP.
+  > 8. Os prazos prescricionais de 8 e 4 anos, contados do recebimento da denúncia em 2/12/2009, consumaram-se em 2017 e em 2013. O aditamento, que não descreveu fato novo, e a pronúncia são posteriores à extinção da pretensão punitiva.
+  > IV. Dispositivo
+  > 9. Agravo conhecido para dar provimento ao recurso especial e desclassificar as condutas. Punibilidade extinta de ofício pela prescrição da pretensão punitiva.
+  > (AREsp n. 3.436.429/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 15/12/2026, DJEN de 22/12/2026.)
+
+## 22. AgRg no AREsp nº 3271540 / PB (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 22/12/2026.
+- Crime / Tema: Tráfico de drogas · Associação para o tráfico
+- Resumo: A materialidade do tráfico (art. 33 da Lei 11.343/2006) exige apreensão e perícia da droga (art. 158 do CPP), que interceptações e depoimentos não suprem; sem entorpecente ligado aos fatos julgados, cabe a absolvição desse crime (art. 386, II), mantida a condenação por associação para o tráfico (art. 35), que dispensa apreensão.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-3271540.pdf
+- Ementa oficial:
+  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVOS REGIMENTAIS NO AGRAVO EM RECURSO ESPECIAL. CONDENAÇÃO POR TRÁFICO DE DROGAS E CRIME DO ART. 35 DA LEI N. 11.343/2006. OPERAÇÃO POLICIAL COM CISÃO DE NÚCLEOS E AÇÕES PENAIS AUTÔNOMAS. ALEGADA OMISSÃO. QUESTÕES ENFRENTADAS NA ORIGEM. SUPOSTA ILICITUDE DE INVESTIGAÇÃO INICIADA EM DENÚNCIA ANÔNIMA. DILIGÊNCIAS PRÉVIAS REALIZADAS. ÓBICE DAS SÚMULAS N. 83 E 7/STJ MANTIDO. MATERIALIDADE DO DELITO DO ART. 33 DA LEI N. 11.343/2006 NÃO COMPROVADA. EXIGÊNCIA DE APREENSÃO DE ENTORPECENTE E PERÍCIA PELO ART. 158 DO CPP. ABSOLVIÇÃO. ASSOCIAÇÃO PARA O TRÁFICO. CRIME FORMAL. REVISÃO PROBATÓRIA INVIÁVEL. READEQUAÇÃO DAS PENAS E DO REGIME INICIAL. AGRAVOS REGIMENTAIS PARCIALMENTE PROVIDOS. RECURSOS ESPECIAIS CONHECIDOS EM PARTE E PARCIALMENTE PROVIDOS. EXTENSÃO DE OFÍCIO AO CORRÉU.
+  > I. Caso em exame
+  > 1. Agravos regimentais interpostos por MARGARETH e FERNANDO, sob o mesmo número de petição eletrônica, contra decisões monocráticas que conheceram dos agravos para não conhecer dos recursos especiais. Na origem, FERNANDO foi condenado por quatro delitos do art. 33, caput, da Lei n. 11.343/2006, em continuidade delitiva, e pelo art. 35, caput, da mesma lei, à pena de 16 (dezesseis) anos de reclusão, em regime inicial fechado, e 1.900 (mil e novecentos) dias-multa; MARGARETH foi condenada pelos arts. 33, caput, e 35, caput, da referida lei, à pena de 8 (oito) anos de reclusão, em regime inicial fechado, e 1.200 (mil e duzentos) dias-multa; e o corréu RENATO foi condenado exclusivamente pelo art. 33, caput, à pena de 5 (cinco) anos de reclusão, em regime inicial semiaberto, e 500 (quinhentos) dias-multa, sem recurso especial. O contexto fático apurado na denominada Operação De Cujus envolve o Núcleo 2, sem apreensão de entorpecentes nos eventos julgados nesta ação penal, registrando-se a utilização de estabelecimento comercial administrado por MARGARETH como ponto de apoio e diálogos interceptados com ordem de retirada de ilícitos após a prisão de FERNANDO.
+  > II. Questão em discussão
+  > 2. A questão em discussão consiste em saber: (i) se é cabível a inclusão do feito em pauta presencial com intimação para sustentação oral; (ii) se houve negativa de prestação jurisdicional no acórdão recorrido; (iii) se a investigação iniciada a partir de denúncia anônima é nula; (iv) se é possível reconhecer a materialidade do crime de tráfico de drogas sem apreensão e perícia de entorpecente vinculadas aos fatos desta ação penal, com eventual extensão ao corréu; e (v) se subsiste a condenação pelo crime de associação para o tráfico, com a consequente readequação das penas, do regime inicial e da substituição da reprimenda.
+  > III. Razões de decidir
+  > 3. Em matéria penal, o agravo em recurso especial e o respectivo agravo regimental são julgados em mesa na sessão presencial, não havendo previsão legal ou regimental de sustentação oral nem após a Lei n. 14.365/2022 (art. 159, IV, do RISTJ), o que afasta o pedido de intimação prévia e o prejuízo alegado.
+  > 4. Não se configura violação dos arts. 315, § 2º, IV, 619 e 620 do Código de Processo Penal, pois o Tribunal de origem enfrentou de modo expresso as teses sobre a ausência de apreensão de drogas e o vínculo associativo, não sendo o julgador obrigado a responder a todas as alegações quando expõe fundamentação suficiente, configurando eventual equívoco jurídico erro de julgamento reformável no mérito.
+  > 5. É legítima a deflagração da persecução penal a partir de denúncia anônima quando corroborada por diligências preliminares de campo que confirmam a plausibilidade das informações antes da instauração do inquérito policial (Súmula n. 83/STJ), demandando o reexame do conjunto probatório — vedado pela Súmula n. 7/STJ — a pretensão de infirmar a idoneidade dessas averiguações.
+  > 6. A Terceira Seção e a Quinta Turma desta Corte Superior consolidaram o entendimento de que o tráfico de drogas constitui crime que deixa vestígios (art. 158 do CPP) e norma penal em branco heterogênea, cuja materialidade exige a efetiva apreensão e a perícia da substância entorpecente, não podendo ser suprida por interceptações telefônicas ou depoimentos.
+  > 7. No caso, a sentença e o acórdão recorrido registraram de modo incontroverso que nenhuma droga foi apreendida quanto aos fatos do Núcleo 2 objeto desta ação penal — tendo as apreensões ocorridas em outros contextos gerado ações penais autônomas —, impondo-se, por mera revaloração jurídica, a absolvição de FERNANDO e MARGARETH quanto ao art. 33, caput, da Lei n. 11.343/2006 (art. 386, II, do CPP), com extensão de ofício ao corréu RENATO (art. 580 do CPP), condenado exclusivamente por esse delito, ainda que certificado o trânsito em julgado para ele na origem.
+  > 8. A absolvição pelo tráfico não alcança o delito do art. 35, caput, da Lei n. 11.343/2006, por tratar-se de crime formal que prescinde da apreensão de entorpecentes, tendo as instâncias ordinárias reconhecido a estabilidade e a permanência do vínculo com base em depoimentos policiais e diálogos interceptados — que evidenciaram a liderança de FERNANDO, o uso do estabelecimento de MARGARETH e o acionamento de comparsas para retirada de ilícitos —, conclusão insuscetível de revisão na via especial ante a Súmula n. 7/STJ, o que também obsta o exame do dissídio jurisprudencial nesse ponto.
+  > 9. Decotada a pena do tráfico, subsiste para FERNANDO a sanção de 6 (seis) anos de reclusão e 900 (novecentos) dias-multa pelo art. 35, caput, da Lei n. 11.343/2006, fixando-se o regime inicial semiaberto ante o desconto da prisão cautelar de 2 (dois) anos, 1 (um) mês e 15 (quinze) dias e a presença de três circunstâncias judiciais desfavoráveis (art. 33, § 2º, alíneas "b" e "c", e § 3º, do Código Penal e art. 387, § 2º, do CPP), vedada a substituição da reprimenda.
+  > 10. Para MARGARETH, remanesce a pena mínima de 3 (três) anos de reclusão e 700 (setecentos) dias-multa pelo delito do art. 35, caput, da Lei n. 11.343/2006, fixando-se o regime inicial aberto em razão da primariedade, da favorabilidade das vetoriais e da ausência de hediondez do crime (art. 33, § 2º, alínea "c", do Código Penal e Súmulas n. 440/STJ e 718 e 719/STF), com substituição da pena privativa de liberdade por duas restritivas de direitos a serem definidas pelo juízo das execuções penais.
+  > IV. Dispositivo
+  > 11. Agravos regimentais parcialmente providos para conhecer em parte dos recursos especiais e, nessa extensão, dar-lhes parcial provimento, absolvendo FERNANDO e MARGARETH do crime de tráfico de drogas e readequando suas penas, estendida de ofício a absolvição ao corréu RENATO.
+  > (AgRg no AREsp n. 3.271.540/PB, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 15/12/2026, DJEN de 22/12/2026.)
+
+## 23. AgRg no REsp nº 2279895 / SP (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 22/12/2026.
 - Crime / Tema: Organização criminosa · Execução penal
 - Resumo: O percentual de 50% do art. 112, VI, "b", da LEP exige condenação por exercer o comando da organização criminosa, requisito que nem a condenação concomitante por associação para o tráfico supre; sem liderança reconhecida, aplica-se ao primário o percentual de 40% do inciso V (fatos anteriores à Lei 15.358/2026).
@@ -31,7 +77,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 10. Agravo regimental provido. Recurso especial provido para determinar a retificação do cálculo de pena, aplicando-se o percentual de 40% previsto no art. 112, V, da Lei de Execução Penal para progressão de regime quanto ao crime de organização criminosa.
   > (AgRg no REsp n. 2.279.895/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 15/12/2026, DJEN de 22/12/2026.)
 
-## 22. AgRg no REsp nº 1969681 / PE (STJ)
+## 24. AgRg no REsp nº 1969681 / PE (STJ)
 - Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 22/12/2026.
 - Crime / Tema: Roubo · Reconhecimento de pessoa
 - Resumo: Declarações de corréus, ainda que fora do rito do art. 226 do CPP, não bastam por si sós para condenar quando prestadas em contexto investigativo já contaminado pelos reconhecimentos nulos e sem prova material autônoma; por maioria, mantida a absolvição e desprovido o agravo do MP.
@@ -45,7 +91,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. Agravo regimental não provido.
   > (AgRg no REsp n. 1.969.681/PE, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 15/12/2026, DJEN de 22/12/2026.)
 
-## 23. AgRg no AREsp nº 3378312 / CE (STJ)
+## 25. AgRg no AREsp nº 3378312 / CE (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 22/12/2026.
 - Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Inviolabilidade de domicílio
 - Resumo: Sem mandado, o ingresso domiciliar só se legitima por fundadas razões de flagrante (art. 5º, XI, da CF; Tema 280/STF) ou por consentimento livre do morador, cujo ônus de prova é do Estado e que exige documentação escrita e registro audiovisual, não bastando depoimentos policiais se há controvérsia; ilícitas as provas e as derivadas, mantida a absolvição (agravo do MP desprovido).
@@ -66,7 +112,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 8. Resultado do Julgamento: Agravo regimental improvido.
   > (AgRg no AREsp n. 3.378.312/CE, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 15/12/2026, DJEN de 22/12/2026.)
 
-## 24. AgRg no AREsp nº 3209366 / MG (STJ)
+## 26. AgRg no AREsp nº 3209366 / MG (STJ)
 - Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 22/12/2026.
 - Crime / Tema: Homicídio qualificado · Tribunal do Júri · Pronúncia · Testemunho indireto
 - Resumo: A pronúncia exige indícios suficientes de autoria produzidos sob contraditório, nos termos dos arts. 155, 413 e 414 do CPP; testemunho indireto e invocação do in dubio pro societate não suprem a falta de suporte judicializado, mantida a despronúncia.
@@ -95,7 +141,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 5. O standard probatório da pronúncia demanda elevada probabilidade de autoria, sob pena de impronúncia (art. 414 do CPP).
   > (AgRg no AREsp n. 3.209.366/MG, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 15/12/2026, DJEN de 22/12/2026.)
 
-## 25. AgRg no REsp nº 2274114 / MG (STJ)
+## 27. AgRg no REsp nº 2274114 / MG (STJ)
 - Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 22/12/2026.
 - Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
 - Resumo: Inquéritos, ações penais em curso e condenações por fatos posteriores não afastam o tráfico privilegiado (Tema 1.139/STJ); a quantidade da droga, que não afasta a minorante por si só, não pode ser valorada de novo na terceira fase se já exasperou a pena-base (bis in idem); mantida a fração de 2/3.
@@ -114,7 +160,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 6. Resultado do Julgamento: Agravo regimental não provido, mantida a decisão monocrática que reconheceu a incidência da minorante do art. 33, § 4º, da Lei n. 11.343/2006, na fração de 2/3, com redimensionamento da pena e do regime inicial.
   > (AgRg no REsp n. 2.274.114/MG, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 17/12/2026, DJEN de 22/12/2026.)
 
-## 26. AgRg no AREsp nº 3305108 / GO (STJ)
+## 28. AgRg no AREsp nº 3305108 / GO (STJ)
 - Decisão colegiada. Relator: Min. Joel Ilan Paciornik. Quinta Turma. Publicado em 22/12/2026.
 - Crime / Tema: Crimes contra a ordem tributária · Direito ao silêncio
 - Resumo: A condição de sócio-administrador não prova, por si, a participação consciente e voluntária no crime tributário; o art. 156 do CPP não transfere à defesa o ônus de provar o alheamento da gestão, e o silêncio não pode ser valorado contra a acusada; restabelecida a absolvição.
@@ -142,13 +188,13 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 15. Resultado do Julgamento: Agravo regimental desprovido Teses de julgamento:
   > (AgRg no AREsp n. 3.305.108/GO, relator Ministro Joel Ilan Paciornik, Quinta Turma, julgado em 15/12/2026, DJEN de 22/12/2026.)
 
-## 27. REsp nº 2284429 / SC (STJ)
+## 29. REsp nº 2284429 / SC (STJ)
 - Decisão monocrática. Relator: Min. Messod Azulay Neto. Quinta Turma. Publicado em 22/12/2026.
 - Crime / Tema: Lesão corporal grave · Tribunal do Júri · Nulidade processual
 - Resumo: Havendo tese defensiva mais ampla (absolvição) e requerimento tempestivo da defesa, o quesito da absolvição deve preceder o desclassificatório (art. 483, § 4º, do CPP); REsp provido para anular o júri e determinar novo julgamento.
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2284429.pdf
 
-## 28. AgRg no HC nº 1146219 / MS (STJ)
+## 30. AgRg no HC nº 1146219 / MS (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 22/12/2026.
 - Crime / Tema: Tráfico de drogas · Fundada suspeita · Revisão criminal
 - Resumo: A infração de trânsito consistente em conduzir motocicleta com o farol apagado autoriza a parada, mas não constitui fundada suspeita para busca pessoal probatória (arts. 244 e 157, § 1º, do CPP); reconhecida a contaminação das provas derivadas, o paciente foi absolvido.
@@ -171,45 +217,3 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > IV. Dispositivo
   > 11. Agravo regimental provido. Habeas corpus não conhecido. Ordem concedida de ofício para reconhecer a ilicitude das provas e absolver o paciente.
   > (AgRg no HC n. 1.146.219/MS, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 15/12/2026, DJEN de 22/12/2026.)
-
-## 29. AgRg no HC nº 1147703 / ES (STJ)
-- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 22/12/2026.
-- Crime / Tema: Homicídio qualificado · Prisão e medidas cautelares
-- Resumo: Restabelecer a prisão preventiva exige fatos novos ou contemporâneos e demonstração individualizada da insuficiência das cautelares (arts. 282, § 6º, 312, § 2º, e 315, § 1º, do CPP); mantida a substituição da prisão por cautelares diante da instrução encerrada e do cumprimento regular.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1147703.pdf
-- Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL EM HABEAS CORPUS. IMPUTAÇÃO DE HOMICÍDIO QUALIFICADO TENTADO. SUPOSTO MANDANTE E FINANCIADOR DE ATENTADO POR VINGANÇA. PRISÃO PREVENTIVA SUBSTITUÍDA POR CAUTELARES EM PRIMEIRO GRAU. DECISÃO AGRAVADA QUE CASSOU O RESTABELECIMENTO DA CUSTÓDIA. INSURGÊNCIA MINISTERIAL. AUSÊNCIA DE FATOS NOVOS OU CONTEMPORÂNEOS. INTELIGÊNCIA DO ART. 312, § 2º, DO CPP. INSUFICIÊNCIA DAS MEDIDAS NÃO DEMONSTRADA NOS TERMOS DO ART. 282, § 6º, DO CPP. INSTRUÇÃO ENCERRADA SEM DESCUMPRIMENTO. DESPROVIMENTO.
-  > I. Caso em exame
-  > 1. Agravo regimental interposto pelo Ministério Público Federal contra decisão monocrática que não conheceu do habeas corpus substitutivo de recurso especial, mas concedeu a ordem de ofício, por ausência de fatos novos e de demonstração concreta da insuficiência das medidas vigentes, para cassar acórdão estadual e restabelecer a substituição da prisão preventiva do paciente por medidas cautelares diversas, deferida em primeiro grau após quase onze meses de custódia. Imputa-se ao paciente a suposta condição de mandante e financiador de homicídio qualificado tentado (art. 121, § 2º, I e IV, c/c o art. 14, II, do Código Penal), por alegada promessa de paga de R$ 60.000,00 — com adiantamento de R$ 30.000,00 — e motivação vingativa, em emboscada com seis disparos contra a vítima sobrevivente.
-  > 2. O agravante impugna a concessão da ordem de ofício sustentando a presença de indícios de autoria intelectual, a gravidade concreta do modo de execução, a ineficácia das medidas do art. 319 do CPP para conter atuação à distância por terceiros e a contemporaneidade do risco à vítima.
-  > II. Questão em discussão
-  > 3. A questão em discussão consiste em saber se subsistem os fundamentos da decisão agravada que cassou o restabelecimento da prisão preventiva pelo Tribunal de origem, mantendo as medidas cautelares diversas fixadas pelo juízo de primeiro grau.
-  > III. Razões de decidir
-  > 4. Embora o art. 312, § 3º, I, do CPP, incluído pela Lei n. 15.272/2025, autorize considerar o modo de execução e a premeditação na aferição da periculosidade, o restabelecimento da prisão preventiva revogada pelo juízo natural exige fundamentação concreta baseada em fatos novos ou contemporâneos e demonstração individualizada da insuficiência das cautelares diversas (arts. 282, § 6º, 312, § 2º, e 315, § 1º, do CPP).
-  > 5. O acórdão estadual apoiou-se exclusivamente em elementos de maio de 2025 já conhecidos pelo juízo de primeiro grau ao substituir a prisão do paciente, tecnicamente primário e com vínculos no distrito da culpa. O Tribunal de origem não enfrentou a proibição vigente de contato com a vítima e seus familiares inclusive por intermédio de terceiros, não avaliou medidas mais rigorosas como a monitoração eletrônica, não indicou risco concreto de fuga nem apontou intercorrência nos cerca de três meses de liberdade sob cautelares até o julgamento do recurso em sentido estrito.
-  > 6. As informações prestadas pelo juízo de primeiro grau confirmam o encerramento regular da instrução probatória, com o feito na fase de alegações finais e sem notícia de descumprimento das obrigações impostas. Conforme a jurisprudência da Quinta Turma, o cumprimento regular das medidas cautelares diversas demonstra sua eficácia e afasta a necessidade da prisão preventiva (AgRg no RHC n. 206.641/SC, relatora Ministra Daniela Teixeira, julgado em 26/2/2025, DJEN de 5/3/2025).
-  > 7. Preserva-se a faculdade de o juízo processante impor novas medidas cautelares, inclusive monitoração eletrônica, ou decretar nova prisão preventiva em caso de descumprimento ou de fato superveniente concreto que a justifique (arts. 282, § 4º, 312, § 1º, e 316, caput, do CPP).
-  > IV. Dispositivo
-  > 8. Agravo regimental desprovido.
-  > (AgRg no HC n. 1.147.703/ES, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 15/12/2026, DJEN de 22/12/2026.)
-
-## 30. AgRg no HC nº 1140426 / BA (STJ)
-- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 22/12/2026.
-- Crime / Tema: Homicídio qualificado · Tribunal do Júri
-- Resumo: A cassação de absolvição do Júri por contrariedade à prova (art. 593, III, "d", do CPP) exige ausência total de suporte probatório; o tribunal togado não pode substituir os jurados na ponderação de versões apoiadas em provas judiciais, sem hierarquia tarifada entre perícia e testemunhos; restabelecida a absolvição.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1140426.pdf
-- Ementa oficial:
-  > DIREITO PROCESSUAL PENAL. AGRAVO REGIMENTAL EM HABEAS CORPUS. IMPUTAÇÃO DE DOIS HOMICÍDIOS QUALIFICADOS. ABSOLVIÇÃO PELO JÚRI POR NEGATIVA DE AUTORIA. CASSAÇÃO NA ORIGEM PELO ART. 593, III, "D", DO CPP. DESCRÉDITO DE DEPOIMENTOS DEFENSIVOS FRENTE A LAUDO BALÍSTICO. ORDEM CONCEDIDA DE OFÍCIO NA DECISÃO AGRAVADA. RECURSO MINISTERIAL. INVOCAÇÃO DO TEMA N. 1.087/STF. ALCANCE RESTRITO AO QUESITO GENÉRICO DO ART. 483, III, DO CPP. ALEGADA PREVALÊNCIA DO EXAME PERICIAL. INEXISTÊNCIA DE HIERARQUIA TARIFADA DE PROVAS. ÁLIBI AMPARADO EM TRÊS TESTEMUNHOS JUDICIAIS. SOBERANIA DOS VEREDICTOS ASSEGURADA PELO ART. 5º, XXXVIII, DA CONSTITUIÇÃO FEDERAL. DESPROVIMENTO.
-  > I. Caso em exame
-  > 1. Agravo regimental interposto pelo Ministério Público Federal contra decisão monocrática que não conheceu do habeas corpus, mas concedeu a ordem de ofício para cassar acórdão estadual e restabelecer a sentença absolutória proferida pelo Tribunal do Júri da Comarca de Juazeiro/BA em 3/12/2024.
-  > 2. O paciente foi absolvido da imputação de dois homicídios qualificados mediante negativa de autoria no segundo quesito, decisão anulada pelo Tribunal de origem com fundamento no art. 593, III, "d", do CPP, ao contrapor a apreensão de espingarda calibre 12 registrada em nome do acusado e laudo positivo de microcomparação balística com três estojos do local do crime à credibilidade de três testemunhas defensivas que o situaram em uma barbearia no horário dos fatos. O agravante sustenta o cabimento da cassação do veredicto à luz do Tema n. 1.087/STF, por alegada ausência de racionalidade da negativa de autoria, e a insuficiência dos relatos de álibi — compatíveis com eventual saída momentânea do estabelecimento — para infirmar a prova pericial objetiva diante da ausência de explicação sobre o emprego da arma.
-  > II. Questão em discussão
-  > 3. A questão em discussão consiste em saber se, à luz do art. 593, III, "d", do CPP e do Tema n. 1.087/STF, o Tribunal de origem poderia anular a absolvição pelo Conselho de Sentença mediante ponderação da verossimilhança das testemunhas defensivas frente à prova pericial balística e à ausência de justificativa sobre o uso do armamento.
-  > III. Razões de decidir
-  > 4. A tese firmada no Tema n. 1.087/STF refere-se ao cabimento da apelação fundada no art. 593, III, "d", do CPP contra absolvição proferida no quesito genérico (art. 483, III, do CPP), o qual não foi sequer votado na espécie, porquanto os jurados negaram diretamente a autoria no segundo quesito.
-  > 5. A referida tese vinculante não alterou o entendimento consolidado no sentido de que a cassação de veredicto absolutório exige absoluta ausência de suporte probatório nos autos, sendo defeso ao juízo togado substituir o Conselho de Sentença na avaliação da credibilidade de versões contrapostas amparadas em provas produzidas sob o contraditório judicial, sob pena de violação da soberania dos veredictos (art. 5º, XXXVIII, "c", da Constituição Federal).
-  > 6. No sistema constitucional do Tribunal do Júri, inexiste hierarquia tarifada de provas que obrigue os jurados a acolher a versão acusatória amparada em exame pericial diante da negativa de autoria e de três depoimentos testemunhais judiciais que situaram o acusado em local diverso no horário dos delitos.
-  > 7. Suposições sobre eventual saída momentânea da barbearia ou a exigência de explicação sobre como terceiro teria acesso à espingarda — hipótese de empréstimo cogitada em tese pelo próprio acórdão estadual — constituem juízos de ponderação sobre a verossimilhança das versões em confronto, reservados exclusivamente ao Conselho de Sentença, impondo-se a manutenção da decisão agravada.
-  > IV. Dispositivo
-  > 8. Agravo regimental desprovido.
-  > (AgRg no HC n. 1.140.426/BA, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 15/12/2026, DJEN de 22/12/2026.)

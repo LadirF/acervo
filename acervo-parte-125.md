@@ -1,6 +1,6 @@
-# Acervo de Jurisprudência — Cury Advogados — parte 125 de 132 (decisões 1241 a 1250)
+# Acervo de Jurisprudência — Cury Advogados — parte 125 de 138 (decisões 1241 a 1250)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1198 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1257 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,109 +8,144 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 1241. Súmula Vinculante nº 45 (STF)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula vinculante aprovada pelo Plenário em 08/04/2015. Publicado em 17/04/2015.
-- Crime / Tema: Tribunal do Júri · Competência
-- Resumo: A competência do Júri prevalece sobre foro por prerrogativa previsto só na Constituição estadual.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sv-45.pdf
+## 1241. AREsp nº 1940381 / AL (STJ)
+- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 16/12/2021.
+- Crime / Tema: Homicídio · Ato infracional (ECA) · Testemunho indireto
+- Resumo: Testemunho indireto não serve para fundamentar condenação, e a omissão da acusação em produzir provas possíveis e essenciais (perda da chance probatória) a inviabiliza. Adolescente absolvido de ato infracional análogo a homicídio tentado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-aresp-1940381.pdf
 - Ementa oficial:
-  > A competência constitucional do Tribunal do Júri prevalece sobre o foro por prerrogativa de função estabelecido exclusivamente pela Constituição Estadual.
-  > (STF, Súmula Vinculante n. 45, Tribunal Pleno, aprovada em 8/4/2015, DJe de 17/4/2015.)
+  > PENAL E PROCESSUAL PENAL. AGRAVO EM RECURSO ESPECIAL. ATO INFRACIONAL ANÁLOGO A HOMICÍDIO TENTADO. TESE DE LEGÍTIMA DEFESA. AUSÊNCIA DE MOTIVAÇÃO IDÔNEA PARA SUA REJEIÇÃO PELAS INSTÂNCIAS ORDINÁRIAS. TESTEMUNHO INDIRETO (HEARSAY TESTIMONY) QUE NÃO SERVE PARA FUNDAMENTAR A CONDENAÇÃO. OFENSA AO ART. 212 DO CPP. AUSÊNCIA DE IDENTIFICAÇÃO, PELA POLÍCIA, DAS TESTEMUNHAS OCULARES DO DELITO, IMPOSSIBILITANDO SUA OUVIDA EM JUÍZO. FALTA TAMBÉM DO EXAME DE CORPO DE DELITO. VIOLAÇÃO DOS ARTS. 6º, III E VII, E 158 DO CPP. DESISTÊNCIA, PELO PARQUET, DA OUVIDA DE DUAS TESTEMUNHAS IDENTIFICADAS E DA VÍTIMA. GRAVES OMISSÕES DA POLÍCIA E DO MINISTÉRIO PÚBLICO QUE RESULTARAM NA FALTA DE PRODUÇÃO DE PROVAS RELEVANTES. TEORIA DA PERDA DA CHANCE PROBATÓRIA. DESCONSIDERAÇÃO DO DEPOIMENTO DO REPRESENTADO. EVIDENTE INJUSTIÇA EPISTÊMICA. AGRAVO CONHECIDO PARA DAR PROVIMENTO AO RECURSO ESPECIAL, A FIM DE ABSOLVER O RECORRENTE.
+  > 1. O representado foi condenado em primeira e segunda instâncias pela prática de ato infracional análogo a homicídio tentado.
+  > 2. Como relataram a sentença e o acórdão, a namorada grávida e um amigo do recorrente foram agredidos por J F DA S A após este ter consumido bebida alcoólica, ao que o representado reagiu, golpeando o agressor com um paralelepípedo. Segundo as instâncias ordinárias, constatou-se excesso na legítima defesa, com base nos depoimentos indiretos do bombeiro e da policial militar que atenderam a ocorrência quando a briga já havia acabado. Esses depoentes, por sua vez, relataram o que lhes foi informado por "populares", testemunhas oculares da discussão que não chegaram a ser identificadas ou ouvidas formalmente pela polícia, tampouco em juízo.
+  > 3. O testemunho indireto (hearsay testimony) não se reveste da segurança necessária para demonstrar a ocorrência de nenhum elemento do crime, mormente porque retira das partes a prerrogativa legal de inquirir a testemunha ocular dos fatos (art. 212 do CPP).
+  > 4. A imprestabilidade do testemunho indireto no presente caso é reforçada pelo fato de que a polícia, em violação do art. 6º, III, do CPP, nem identificou as testemunhas oculares que lhes repassaram as informações posteriormente relatadas pela policial militar em juízo. Por outro lado, a vítima, a namorada do recorrente e seu amigo – todos conhecidos da polícia e do Parquet – não foram ouvidos em juízo, tendo o MP/AL desistido de sua inquirição.
+  > 5. Para além da falta de identificação e ouvida das testemunhas oculares, a vítima não foi submetida a exame de corpo de delito, por inércia da autoridade policial e sem a apresentação de justificativa válida para tanto (na forma do art. 167 do CPP), o que ofende os arts. 6º, VII, e 158 do CPP. Perda da chance probatória configurada.
+  > 6. "Nas hipóteses em que o Estado se omite e deixa de produzir provas que estavam ao seu alcance, julgando suficientes aqueles elementos que já estão à sua disposição, o acusado perde a chance – com a não produção (desistência, não requerimento, inviabilidade, ausência de produção no momento do fato etc.) –, de que a sua inocência seja afastada (ou não) de boa-fé. Ou seja, sua expectativa foi destruída" (ROSA, Alexandre Morais da; RUDOLFO, Fernanda Mambrini. A teoria da perda de uma chance probatória aplicada ao processo penal. Revista Brasileira de Direito, v. 13, n. 3, 2017, p. 462).
+  > 7. Mesmo sem a produção de nenhuma prova direta sobre os fatos por parte da acusação, a tese de legítima defesa apresentada pelo réu foi ignorada. Evidente injustiça epistêmica – cometida contra um jovem pobre, em situação de rua, sem educação formal e que se tornou pai na adolescência –, pela simples desconsideração da narrativa do representado.
+  > 8. Agravo conhecido para dar provimento ao recurso especial e absolver o recorrente, com a adoção das seguintes teses:
+  > 8.1: o testemunho indireto (também conhecido como testemunho de "ouvir dizer" ou hearsay testimony) não é apto para comprovar a ocorrência de nenhum elemento do crime e, por conseguinte, não serve para fundamentar a condenação do réu. Sua utilidade deve se restringir a apenas indicar ao juízo testemunhas referidas para posterior ouvida na instrução processual, na forma do art. 209, § 1º, do CPP.
+  > 8.2: quando a acusação não produzir todas as provas possíveis e essenciais para a elucidação dos fatos, capazes de, em tese, levar à absolvição do réu ou confirmar a narrativa acusatória caso produzidas, a condenação será inviável, não podendo o magistrado condenar com fundamento nas provas remanescentes.
+  > (AREsp n. 1.940.381/AL, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 14/12/2021, DJe de 16/12/2021.)
 
-## 1242. Súmula nº 520 (STJ)
+## 1242. HC nº 660930 / SP (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 21/09/2021.
+- Crime / Tema: Tráfico de drogas · Tráfico privilegiado · Dosimetria
+- Resumo: Quantidade ínfima (1,53 g de cocaína) prevalece sobre a reincidência: cabe o tráfico privilegiado na fração intermediária (1/2), com regime aberto e substituição da pena. Condenações anteriores não podem negativar a personalidade. Ordem concedida. Vencido, em parte, o relator, que anulava as provas da busca pessoal (motivada, a seu ver, pela cor da pele) e absolvia o paciente.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-660930.pdf
+- Ementa oficial:
+  > HABEAS CORPUS. TRÁFICO. 1,53 GRAMAS DE COCAÍNA. SENTENÇA CONDENATÓRIA. DOSIMETRIA. DESPROPORCIONALIDADE. VALORAÇÃO NEGATIVA DA PERSONALIDADE COM FUNDAMENTO EM ANTECEDENTES CRIMINAIS. IMPOSSIBILIDADE. FLAGRANTE ILEGALIDADE. QUANTIDADE DE DROGA QUE NÃO JUSTIFICA AFASTAR A CAUSA DE DIMINUIÇÃO DO ART. 33, § 4º, DA LEI N. 11.343/2006. ÍNFIMA QUANTIDADE QUE DEVE PREVALECER SOBRE A REINCIDÊNCIA, PERMITINDO FIXAR REGIME MAIS BRANDO E SUBSTITUIR A REPRIMENDA. FLAGRANTE ILEGALIDADE. ORDEM CONCEDIDA À UNANIMIDADE. AUTO DE PRISÃO EM FLAGRANTE EIVADO DE NULIDADE. BUSCA PESSOAL. FUNDADA SUSPEITA ORIGINADA EM ELEMENTO INIDÔNEO. COR DA PELE NÃO PODE CONFIGURAR ELEMENTO CONCRETO INDICIÁRIO DE DESCONFIANÇA DO AGENTE DE SEGURANÇA PÚBLICA. ILICITUDE DOS ELEMENTOS DE PROVA QUE EMBASARAM A CONDENAÇÃO. CONSTRANGIMENTO ILEGAL EVIDENCIADO. CONVICÇÃO DO RELATOR NÃO ACOMPANHADA NA SEXTA TURMA.
+  > 1. A valoração negativa da personalidade com fundamento nas condenações transitadas em julgado não encontra respaldo na atual jurisprudência do Superior Tribunal de Justiça, consolidada no sentido de que eventuais condenações criminais do réu transitadas em julgado e não utilizadas para caracterizar a reincidência somente podem ser valoradas, na primeira fase da dosimetria, a título de antecedentes criminais, não se admitindo sua utilização também para desvalorar a personalidade ou a conduta social do agente. Precedentes da Quinta e da Sexta Turmas desta Corte (EAREsp n. 1.311.636/MS, Ministro Reynaldo Soares da Fonseca, Terceira Seção, DJe 26/4/2019 - grifo nosso).
+  > 2. A ínfima quantidade da droga apreendida não justifica o afastamento da causa de diminuição do art. 33, § 4º, da Lei n. 11.343/2006, sendo perfeitamente cabível a sua aplicação em patamar intermediário (1/2), diante da reincidência.
+  > 3. Ordem concedida para redimensionar a pena, com modificação do regime e reconhecida a possibilidade de substituição da pena por duas restritivas de direito a serem fixadas pelo Juízo das Execuções Criminais.
+  > 4. Busca pessoal do paciente feita em razão de o mesmo ser negro conforme depoimento dos responsáveis pelo flagrante: “QUE AO PASSAR PELA RUA SANTA TERESA, QUADRA 4, AVISTOU AO LONGE UM INDIVÍDUO DE COR NEGRA QUE ESTAVA EM CENA TÍPICA DE TRÁFICO DE DROGAS, UMA VEZ QUE ELE ESTAVA EM PÉ JUNTO O MEIO FIO DA VIA PÚBLICA E UM VEÍCULO ESTAVA PARADO JUNTO A ELE COMO SE ESTIVESSE VENDENDO/COMPRANDO ALGO” e “QUE AO SE APROXIMAREM DA RUA SANTA TERESA VIRAM UM INDIVÍDUO NEGRO QUE "SERVIA" ALGUM USUÁRIO DE DROGA EM UM CARRO DE COR CLARA”.
+  > 5. A cor da pele do paciente foi o que, considerando o depoimento dos policiais responsáveis pelo flagrante, despertou a suspeita que justificou a busca pessoal no paciente. Ainda que não tenha sido somente a cor da pele, mas, sim, todo o contexto, como estar o indivíduo ao lado de veículo, em atitude de mercancia, em área de tráfico, pela experiência dos policiais, a meu ver, a cor da pele foi o fator que primeiramente despertou a atenção do agente de segurança pública, o que não pode ser admitido.
+  > 6. Este Superior Tribunal de Justiça por diversas vezes constatou abusos praticados pelas forças policiais na execução das buscas pessoal e domiciliar, concedendo a ordem para reconhecer a nulidade das provas obtidas nessas buscas irregulares, com a consequente absolvição dos acusados.
+  > 7. Não se pode ter como elemento ensejador da fundada suspeita a convicção do agente policial despertada a partir da cor da pele, como descrito no Auto de Prisão em Flagrante constante dos autos, sob o risco de ratificação de condutas tirânicas violadoras de direitos e garantias individuais, a configurar tanto o abuso de poder, quanto o racismo.
+  > 8. Nula a abordagem realizada pelos policiais militares, diante da manifesta ausência de fundada suspeita de o paciente estar portando drogas no momento da abordagem, acarretando a ilicitude das provas obtidas por meio da busca pessoal.
+  > 9. Ausentes os elementos probatórios que ensejaram a condenação, a sentença deverá ser anulada, absolvendo-se o paciente por ausência de provas da materialidade do delito.
+  > 10. Na sessão de julgamento de 14/9/2021, a Sexta Turma não acompanhou o Relator na concessão da ordem de ofício, quanto à ilegalidade da busca pessoal, à mingua de fundada suspeita.
+  > 9. Ordem concedida, à unanimidade, nos termos da impetração, a fim de redimensionar a pena para 2 anos e 11 meses de reclusão, além de 250 dias-multa, no valor mínimo legal, e, de ofício, para estabelecer o regime aberto e determinar a substituição da pena privativa de liberdade por duas medidas restritivas de direitos a serem fixadas pelo Juízo das Execuções Criminais.
+  > (HC n. 660.930/SP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 14/9/2021, DJe de 21/9/2021.)
+
+## 1243. REsp nº 1932774 / AM (STJ)
+- Decisão colegiada. Relator: Min. Rogerio Schietti Cruz. Sexta Turma. Publicado em 30/08/2021.
+- Crime / Tema: Homicídio · Pronúncia · Tribunal do Júri
+- Resumo: Não se admite pronúncia fundada só em elementos do inquérito não confirmados em juízo. Réu já condenado pelo Júri: processo anulado desde a pronúncia e acusado impronunciado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-1932774.pdf
+- Ementa oficial:
+  > RECURSO ESPECIAL. HOMICÍDIO. SÚMULA N. 284 DO STF. DISPOSITIVO APONTADO COMO VIOLADO DISSOCIADO DAS RAZÕES RECURSAIS. TRIBUNAL DO JÚRI. ART. 593, III, "D", e § 3º, DO CPP. AUSÊNCIA DE PROVAS JUDICIALIZADAS PARA SUSTENTAR A AUTORIA. ELEMENTOS DE INFORMAÇÃO EXCLUSIVAMENTE PRODUZIDOS NO INQUÉRITO POLICIAL. ART. 155 DO CPP VIOLADO. PRONÚNCIA INCABÍVEL. RECURSO ESPECIAL PARCIALMENTE CONHECIDO E PROVIDO.
+  > 1. Não há como conhecer do especial em que a parte aponta como violado dispositivo legal com conteúdo normativo dissociado da tese formulada nas razões recursais, por desdobramento da Súmula n. 284 do STF. Na espécie, a defesa indicou a infringência do art. 3º-A do CPP – o qual reforça o princípio acusatório no processo penal –, mas sustentou que a decisão dos jurados não encontra respaldo nos autos, ante a ausência de prova judicializada que comprove a versão do Ministério Público, matéria que não se relaciona à afronta do referido preceito legal. Assim, não há como conhecer integralmente do recurso.
+  > 2. O recente entendimento adotado pela Sexta Turma do STJ, firmado com observância da atual orientação do Supremo Tribunal Federal, é de que não se pode admitir a pronúncia do réu, dada a sua carga decisória, sem qualquer lastro probatório produzido em juízo, fundamentada exclusivamente em elementos informativos colhidos na fase inquisitorial.
+  > 3. Na hipótese, o ora recorrente foi pronunciado e condenado por homicídio, mas o único elemento dos autos que corrobora a tese acusatória acerca da autoria é um depoimento colhido na fase de inquérito. Em juízo, tanto na primeira quanto na segunda fase do procedimento do Tribunal do Júri, essa testemunha não foi ouvida e nenhum outro depoimento se produziu. Além disso, o acusado, em seu interrogatório, negou as imputações feitas a ele.
+  > 4. A constatação de evidente vulneração ao devido processo legal, a incidir na inobservância dos direitos e das garantias fundamentais, habilita o reconhecimento judicial da patente ilegalidade, sobretudo quando ela enseja reflexos no próprio título condenatório. A decisão de pronúncia foi manifestamente despida de legitimidade, sobretudo porque, na espécie, o réu foi submetido a julgamento perante o Tribunal do Júri com base exclusivamente em elementos informativos produzidos no inquérito e não confirmados em juízo.
+  > 5. A solução mais acertada para o presente caso é não apenas desconstituir o julgamento pelo Conselho de Sentença, como também anular o processo desde a decisão de pronúncia – pois não havia como submeter o recorrente ao Tribunal do Júri com base em uma declaração colhida no inquérito policial e não corroborada em juízo – e impronunciar o acusado.
+  > 6. Recurso especial parcialmente conhecido e provido, a fim de anular o processo desde a decisão de pronúncia e impronunciar o recorrente.
+  > (REsp n. 1.932.774/AM, relator Ministro Rogerio Schietti Cruz, Sexta Turma, julgado em 24/8/2021, DJe de 30/8/2021.)
+
+## 1244. RE nº 1.301.250 / RJ (STF)
+- Decisão colegiada (repercussão geral). Relatora: Min.ª Rosa Weber. Plenário. Publicado em 08/06/2021.
+- Crime / Tema: Quebra de sigilo · Prova digital · Precedente vinculante (tema repetitivo ou repercussão geral)
+- Resumo: Tema 1.148/STF (repercussão geral reconhecida, mérito pendente). Discute os limites da quebra de sigilo de dados telemáticos contra pessoas indeterminadas: busca reversa no Google de quem pesquisou termos ligados a Marielle Franco nos dias anteriores ao crime. Até 25/9/2025, 5 a 2 pela divergência (Min. Alexandre de Moraes), que admite a medida contra pessoas indeterminadas, mas determináveis, com requisitos. Julgamento não concluído até 8/10/2026.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-re-1301250.pdf
+- Voto da relatora: https://ladirf.github.io/acervo/pdfs/voto-re-1301250.pdf
+- Ementa oficial:
+  > DIREITO CONSTITUCIONAL. DIREITO PROCESSUAL PENAL. QUEBRA DE SIGILO DE DADOS PESSOAIS. REGISTROS DE ACESSO À INTERNET E FORNECIMENTO DE IP. DECISÃO GENÉRICA. NÃO INDICAÇÃO DE PARÂMETROS MÍNIMOS PARA IDENTIFICAÇÃO DOS USUÁRIOS. NÃO DELIMITAÇÃO, ADEMAIS, DO ESPAÇO TERRITORIAL EM QUE VEICULADA A ORDEM. PROTEÇÃO À INTIMIDADE E AO SIGILO DE DADOS (ART. 5º, X e XII, CF). QUESTÃO CONSTITUCIONAL. POTENCIAL MULTIPLICADOR DA CONTROVÉRSIA. REPERCUSSÃO GERAL RECONHECIDA.
+  > 1. Possui índole constitucional e repercussão geral a controvérsia relativa aos limites e ao alcance de decisões judiciais de quebra de sigilo de dados pessoais, nas quais determinado o fornecimento de registros de acesso à internet e de IPs (internet protocol address), circunscritos a um lapso temporal demarcado, sem, contudo, a indicação de qualquer elemento concreto apto a identificar os usuários.
+  > 2. Repercussão geral reconhecida.
+  > (STF, RE n. 1.301.250 RG/RJ, relatora Ministra Rosa Weber, Tribunal Pleno, julgado em 27/5/2021, DJe de 8/6/2021.)
+
+## 1245. Súmula nº 648 (STJ)
+- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
+- Súmula aprovada pela Terceira Seção em 14/04/2021. Publicado em 19/04/2021.
+- Crime / Tema: Cabimento do HC · Justa causa
+- Resumo: A sentença condenatória superveniente prejudica o HC que pedia trancamento por falta de justa causa.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-648.pdf
+- Ementa oficial:
+  > A superveniência da sentença condenatória prejudica o pedido de trancamento da ação penal por falta de justa causa feito em habeas corpus.
+  > (Súmula n. 648, Terceira Seção, julgado em 14/4/2021, DJe de 19/4/2021.)
+
+## 1246. AgRg no HC nº 644971 / RS (STJ)
+- Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 29/03/2021.
+- Crime / Tema: Homicídio qualificado · Pronúncia · Testemunho indireto · Tribunal do Júri
+- Resumo: É ilegal a pronúncia baseada apenas em depoimentos da fase policial e em relatos de ouvir dizer colhidos em juízo. Agravo do MPF improvido; despronúncia mantida.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-644971.pdf
+- Ementa oficial:
+  > AGRAVO REGIMENTAL NO HABEAS CORPUS. WRIT NÃO CONHECIDO. ORDEM CONCEDIDA, DE OFÍCIO. PRONÚNCIA BASEADA, APENAS, EM DEPOIMENTOS COLHIDOS NA FASE POLICIAL. ILEGALIDADE. DEPOIMENTO EM JUÍZO DE "OUVI DIZER". RELATOS INDIRETOS. FUNDAMENTO INIDÔNEO PARA SUBMISSÃO DO ACUSADO AO JÚRI. AGRAVO IMPROVIDO.
+  > 1. A sentença de pronúncia encerra a primeira etapa do procedimento de crimes de competência do Tribunal do Júri e constitui juízo positivo de admissibilidade da acusação, a dispensar, nesse momento processual, prova incontroversa de autoria do delito em toda sua complexidade normativa.
+  > 2. Não obstante, consoante recente orientação jurisprudencial desta Corte Superior, é ilegal a sentença de pronúncia baseada, exclusivamente, em informações coletadas na fase extrajudicial.
+  > 3. Ademais, "muito embora a análise aprofundada dos elementos probatórios seja feita somente pelo Tribunal Popular, não se pode admitir, em um Estado Democrático de Direito, a pronúncia baseada, exclusivamente, em testemunho indireto (por ouvir dizer) como prova idônea, de per si, para submeter alguém a julgamento pelo Tribunal Popular" (REsp 1.674.198/MG, Rel. Ministro ROGERIO SCHIETTI CRUZ, Sexta Turma, DJe 12/12/2017).
+  > 4. Na hipótese, a despronúncia dos acusados é medida que se impõe, tendo em vista que, desconsiderando os depoimentos colhidos ainda na fase investigativa, os quais não foram repetidos em Juízo, as únicas provas submetidas ao crivo do Juízo de primeiro grau são relatos de duas testemunhas que teriam “ouvido dizer” de outras pessoas sobre a suposta autoria delitiva, inexistindo fundamentos idôneos para a submissão dos acusados ao Tribunal do Júri.
+  > 5. Agravo regimental do Ministério Público Federal improvido.
+  > (AgRg no HC n. 644.971/RS, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 23/3/2021, DJe de 29/3/2021.)
+
+## 1247. HC nº 589270 / GO (STJ)
+- Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 22/03/2021.
+- Crime / Tema: Homicídio qualificado · Pronúncia · Tribunal do Júri · Prisão e medidas cautelares
+- Resumo: É ilegal a pronúncia baseada exclusivamente em provas do inquérito (art. 155 do CPP). Ordem concedida para despronunciar e revogar a preventiva, sem prejuízo de nova denúncia.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-589270.pdf
+- Ementa oficial:
+  > HABEAS CORPUS. HOMICÍDIO QUALIFICADO. NULIDADE. PRONÚNCIA FUNDAMENTADA EXCLUSIVAMENTE EM ELEMENTOS DE INFORMAÇÃO COLETADAS NA FASE EXTRAJUDICIAL. OFENSA AO ART. 155 DO CPP. IMPOSSIBILIDADE. NOVA ORIENTAÇAO DO STF.
+  > 1. A atual posição do Superior Tribunal de Justiça sobre o tema admite a pronúncia do acusado com base em indícios derivados do inquérito policial, sem que isso represente afronta ao art. 155 do Código de Processo Penal.
+  > 2. Nova orientação do Supremo Tribunal Federal (HC n. 180144, Ministro Celso de Mello, Segunda Turma, DJe 22/10/2020). A primeira fase do procedimento do júri constitui filtro processual com a função de evitar julgamento pelo plenário sem a existência de prova de materialidade e indícios de autoria.
+  > 3. É ilegal a sentença de pronúncia com base exclusiva em provas produzidas no inquérito, sob pena de igualar em densidade a sentença que encera o jus accusationis à decisão de recebimento de denúncia. Todo o procedimento delineado entre os arts. 406 e 421 do Código de Processo Penal disciplina a produção probatória destinada a embasar o deslinde da primeira fase do procedimento do Tribunal do Júri. Trata-se de arranjo legal, que busca evitar a submissão dos acusados ao Conselho de Sentença de forma temerária, não havendo razão de ser em tais exigências legais, fosse admissível a atividade inquisitorial como suficiente.
+  > 4. Ordem de habeas corpus concedida para despronunciar o paciente e revogar sua prisão preventiva, sem prejuízo de formulação de nova denúncia, nos termos do art. 414, parágrafo único, do Código de Processo Penal.
+  > (HC n. 589.270/GO, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 23/2/2021, DJe de 22/3/2021.)
+
+## 1248. HC nº 560552 / RS (STJ)
+- Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 26/02/2021.
+- Crime / Tema: Homicídio qualificado · Pronúncia · Tribunal do Júri
+- Resumo: Pronúncia exige padrão probatório mais elevado e não pode se apoiar só em elementos extrajudiciais (arts. 155 e 413 do CPP). HC não conhecido; ordem concedida de ofício para despronunciar.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-560552.pdf
+- Ementa oficial:
+  > PROCESSO PENAL. HABEAS CORPUS SUBSTITUTIVO DE RECURSO PRÓPRIO. HOMICÍDIO QUALIFICADO E TENTATIVA DE HOMICÍDIO QUALIFICADO. ALEGADA OFENSA AO ART. 155 DO CÓDIGO DE PROCESSO PENAL. PRONÚNCIA FUNDADA EM ELEMENTOS EXCLUSIVAMENTE EXTRAJUDICIAIS. INSUFICIÊNCIA. PRECEDENTES. PADRÃO PROBATÓRIO ELEVADO. COGNIÇÃO APROFUNDADA. VIOLAÇÃO AOS PRINCÍPIOS DO CONTRADITÓRIO E DA PLENITUDE DE DEFESA. INVOCAÇÃO DO IN DUBIO PRO SOCIETATE PARA JUSTIFICAR A DECISÃO DE PRONÚNCIA. IMPOSSIBILIDADE. HABEAS CORPUS NÃO CONHECIDO. ORDEM CONCEDIDA DE OFÍCIO.
+  > 1. Esta Corte ― HC 535.063, Terceira Seção, Rel. Ministro Sebastião Reis Junior, julgado em 10/6/2020 ― e o Supremo Tribunal Federal ― AgRg no HC 180.365, Primeira Turma, Rel. Min. Rosa Weber, julgado em 27/3/2020; AgRg no HC 147.210, Segunda Turma, Rel. Min. Edson Fachin, julgado em 30/10/2018 ― , pacificaram orientação no sentido de que não cabe habeas corpus substitutivo do recurso legalmente previsto para a hipótese, impondo-se o não conhecimento da impetração, salvo quando constatada a existência de flagrante ilegalidade no ato judicial impugnado.
+  > 2. In casu, o Tribunal local manteve a decisão que pronunciou os réus, com base em dois depoimentos extrajudiciais, o da testemunha Kauã de Machado Machado, que não foi confirmado na fase processual e o da testemunha Welington Alves dos Santos, que assumiu caráter não repetível, em razão de seu desaparecimento durante a instrução.
+  > 3. Note-se a ausência de indícios suficientes de autoria delitiva (art. 413 do CPP) submetidos ao devido processo legal, carecendo, portanto, a referenciada prova, de judicialização apta a embasar a pronúncia.
+  > 4. Força argumentativa das convicções dos magistrados. Provas submetidas ao contraditório e à ampla defesa. No Estado Democrático de Direito, o mínimo flerte com decisões despóticas não é tolerado, e a liberdade do cidadão só pode ser restringida após a superação do princípio da presunção de inocência, medida que se dá por meio de procedimento realizado sob o crivo do devido processo legal.
+  > 5. Art. 155 do CPP. Prova produzida extrajudicialmente. Elemento cognitivo formado sem o devido processo legal, princípio garantidor das liberdades públicas e limitador do arbítrio estatal.
+  > 6. Na hipótese, optar pela pronúncia implica considerar suficiente a existência de prova inquisitorial para submeter o réu ao Tribunal do Júri sem que se precisasse, em última análise, de nenhum elemento de prova a ser produzido judicialmente. Ou seja, significa inverter a ordem de relevância das fases da persecução penal, conferindo maior juridicidade a um procedimento administrativo realizado sem as garantias do devido processo legal em detrimento do processo penal, o qual é regido por princípios democráticos e por garantias fundamentais.
+  > 7. Opção legislativa. Procedimento escalonado. Diante da possibilidade da perda de um dos bens mais caros ao cidadão ― a liberdade ― , o Código de Processo Penal submeteu o início dos trabalhos do Tribunal do Júri a uma cognição judicial antecedente. Perfunctória, é verdade, mas munida de estrutura mínima a proteger o cidadão do arbítrio e do uso do aparelho repressor do Estado para satisfação da sanha popular por vingança cega, desproporcional e injusta.
+  > 8. O standard probatório relativo à pronúncia é mais alto que o de uma decisão qualquer (exceto condenação de meritis). A cognição, nela, é ― transpondo para o processo penal as lições de Kazuo Watanabe (Cognição no Processo Civil, São Paulo: Saraiva, 2012) para o processo civil ― muito mais profunda. Por isso, a pronúncia, exigindo um padrão de prova mais elevado, dado que requer cognição mais aprofundada, não pode se contentar unicamente com elementos probatórios que não foram submetidos ao contraditório.
+  > 9. Impossibilidade de se admitir a pronúncia de acusado com base em indícios derivados do inquérito policial. Precedentes.
+  > 10. Habeas corpus não conhecido. Ordem concedida de ofício para cassar o acórdão atacado e despronunciar os pacientes.
+  > (HC n. 560.552/RS, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 23/2/2021, DJe de 26/2/2021.)
+
+## 1249. Súmula nº 643 (STJ)
 - **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 25/03/2015. Publicado em 06/04/2015.
+- Súmula aprovada pela Terceira Seção em 10/02/2021. Publicado em 17/02/2021.
 - Crime / Tema: Execução penal
-- Resumo: Saída temporária é ato jurisdicional; não pode ser delegada ao diretor do presídio.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-520.pdf
+- Resumo: A pena restritiva de direitos só se executa após o trânsito em julgado.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-643.pdf
 - Ementa oficial:
-  > O benefício de saída temporária no âmbito da execução penal é ato jurisdicional insuscetível de delegação à autoridade administrativa do estabelecimento prisional.
-  > (Súmula n. 520, Terceira Seção, julgado em 25/3/2015, DJe de 6/4/2015.)
+  > A execução da pena restritiva de direitos depende do trânsito em julgado da condenação.
+  > (Súmula n. 643, Terceira Seção, julgado em 10/2/2021, DJe de 17/2/2021.)
 
-## 1243. Súmula nº 522 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 25/03/2015. Publicado em 06/04/2015.
-- Crime / Tema: Crimes de falso
-- Resumo: Atribuir-se falsa identidade perante a polícia é crime, mesmo em alegada autodefesa.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-522.pdf
-- Ementa oficial:
-  > A conduta de atribuir-se falsa identidade perante autoridade policial é típica, ainda que em situação de alegada autodefesa.
-  > (Súmula n. 522, Terceira Seção, julgado em 25/3/2015, DJe de 6/4/2015.)
-
-## 1244. REsp nº 1388440 / ES (STJ)
-- Decisão colegiada. Relator: Min. Nefi Cordeiro. Sexta Turma. Publicado em 17/03/2015.
-- Crime / Tema: Crimes contra a saúde pública e as relações de consumo · Prescrição
-- Resumo: Mutatio libelli: se a denúncia imputa dolo, condenar por culpa exige aditamento do MP (art. 384 do CPP), mesmo com pena menor. Sentença anulada e prescrição reconhecida.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-1388440.pdf
-- Ementa oficial:
-  > RECURSO ESPECIAL. CRIME CONTRA AS RELAÇÕES DE CONSUMO. EXPOR À VENDA MERCADORIAS IMPRÓPRIAS AO CONSUMO. VIOLAÇÃO AO ART. 619 DO CPP. NEGATIVA DE PRESTAÇÃO JURISDICIONAL. INEXISTÊNCIA. FUNDAMENTAÇÃO SUFICIENTE AO DESLINDE DA CONTROVÉRSIA. SENTENÇA. DESCLASSIFICAÇÃO DA CONDUTA DOLOSA PARA CULPOSA. INOBSERVÂNCIA DO ART. 384, CAPUT, DO CPP. MUTATIO LIBELLI. VIOLAÇÃO AO PRINCÍPIO DA CORRELAÇÃO ENTRE A ACUSAÇÃO E A SENTENÇA. ANULAÇÃO DA SENTENÇA. SUPERVENIÊNCIA DA PRESCRIÇÃO DA PRETENSÃO PUNITIVA. EXTINÇÃO DA PUNIBILIDADE.
-  > 1. Não importa negativa de prestação jurisdicional o acórdão que adota fundamentação contrária aos interesses da parte, mas suficiente ao deslinde da controvérsia.
-  > 2. O fato imputado aos réus na inicial acusatória, em especial a forma de cometimento do delito, da qual se infere o elemento subjetivo, deve guardar correspondência com aquele reconhecido na sentença, a teor do princípio da correlação entre a acusação e a sentença.
-  > 3. Encerrada a instrução criminal, concluindo-se que as condutas dos recorrentes subsumem-se à modalidade culposa do tipo penal e ausente a descrição de circunstância elementar, atinente ao elemento subjetivo do injusto na denúncia, imperativa a observância da regra inserta no art. 384, caput, do CPP, ainda que a nova modalidade de delito comine pena inferior, baixando-se os autos ao Ministério Público para aditar a inicial, sob pena violação ao princípio da ampla defesa e contraditório.
-  > 4. Transcorrido o prazo prescricional de 4 anos (art. 109, V, c/c 110, § 1º, do CP), desde o recebimento da denúncia até a presente data, considerando-se a inexistência de outro marco interruptivo em face da anulação da sentença condenatória, verifica-se a prescrição da pretensão punitiva do Estado.
-  > 5. Recurso parcialmente provido para anular a sentença condenatória e julgar extinta a punibilidade dos recorrentes.
-  > (REsp n. 1.388.440/ES, relator Ministro Nefi Cordeiro, Sexta Turma, julgado em 5/3/2015, DJe de 17/3/2015.)
-
-## 1245. ApCrim nº 1.0522.13.000319-0/001 (TJMG)
-- Decisão colegiada. Relator: Juiz convocado Amauri Pinto Ferreira; redator do acórdão: Des. Doorgal Andrada. 4ª Câmara Criminal. Publicado em 27/01/2015.
-- Crime / Tema: Armas de fogo (Estatuto do Desarmamento) · Acesso da defesa às provas
-- Resumo: Documentos juntados pela acusação nas contrarrazões, sem vista à defesa, causam nulidade absoluta por cerceamento de defesa. Processo anulado desde a remessa ao Tribunal, para a defesa se manifestar sobre eles. Decisão por maioria, vencido o relator.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-apcrim-1-0522-13-000319.pdf
-- Ementa oficial:
-  > APELAÇÃO CRIMINAL. DOCUMENTOS JUNTADOS EM CONTRARRAZÕES, SEM VISTA À DEFESA. VIOLAÇÃO AOS PRINCÍPIOS CONSTITUCIONAIS DO CONTRADITÓRIO E DA AMPLA DEFESA. NULIDADE ABSOLUTA. PRELIMINAR ACOLHIDA.
-  > - A juntada de documentos pela acusação, nas contrarrazões, sem vista à defesa sobre tais documentos, ocasiona cerceamento de defesa, ensejando a nulidade absoluta do feito, por violação aos princípios constitucionais do contraditório e da ampla defesa.
-  > - Preliminar de nulidade acolhida.
-  > V.V.
-  > APELAÇÃO CRIMINAL - CRIME PREVISTO NO ART. 12 DA LEI Nº 10.826/03 - PRELIMINARES - NULIDADE DO PROCESSO - DESRESPEITO ÀS REGRAS DE CONEXÃO E VIOLAÇÃO AOS PRINCÍPIOS DO CONTRADITÓRIO E DA AMPLA DEFESA - INOCORRÊNCIA - ABSOLVIÇÃO - IMPOSSIBILIDADE - ESTADO DE NECESSIDADE E ERRO DE PROIBIÇÃO - CAUSAS EXCLUDENTES DE ILICITUDE E DE CULPABILIDADE NÃO CARACTERIZADAS - REDUÇÃO DO VALOR DA MULTA E DA PRESTAÇÃO PECUNIÁRIA - INVIABILIDADE - PRELIMINARES REJEITADAS E RECURSO DESPROVIDO - ERRO MATERIAL NA SENTENÇA - CORREÇÃO DE OFÍCIO. - Uma vez proferida sentença definitiva em um dos feitos, não há falar em conexão, pois, nesse caso, a unidade dos processos somente ocorrerá em sede de execução, nos termos do disposto no art. 82 do CPP. - Para que haja a configuração do estado de necessidade, é mister que haja uma situação de perigo atual, o que não ocorreu no caso em comento. - É pouco crível que uma pessoa de diligência normal desconheça a proibição de se portar arma de fogo sem a devida autorização legal, mormente após a grande repercussão gerada em torno da campanha pelo desarmamento. - A redução, nesta seara recursal, do valor da prestação pecuniária imposta ao apelante na sentença afigura-se francamente inoportuna, nada impedindo, contudo, que o acusado formule o pedido que entender conveniente perante o Juízo da Execução. - Constatado erro material na fixação da pena, deve-se proceder à sua correção de ofício.
-  > (TJMG, Apelação Criminal n. 1.0522.13.000319-0/001, relator Juiz de Direito Convocado Amauri Pinto Ferreira, relator para o acórdão Desembargador Doorgal Andrada, 4ª Câmara Criminal, julgado em 16/1/2014, publicado em 27/1/2015.)
-
-## 1246. Súmula Vinculante nº 35 (STF)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula vinculante aprovada pelo Plenário em 16/10/2014. Publicado em 24/10/2014.
-- Crime / Tema: Suspensão condicional do processo
-- Resumo: Homologação da transação penal não faz coisa julgada; descumprida, o MP pode retomar a persecução.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sv-35.pdf
-- Ementa oficial:
-  > A homologação da transação penal prevista no artigo 76 da Lei 9.099/1995 não faz coisa julgada material e, descumpridas suas cláusulas, retoma-se a situação anterior, possibilitando-se ao Ministério Público a continuidade da persecução penal mediante oferecimento de denúncia ou requisição de inquérito policial.
-  > (STF, Súmula Vinculante n. 35, Tribunal Pleno, aprovada em 16/10/2014, DJe de 24/10/2014.)
-
-## 1247. Súmula Vinculante nº 36 (STF)
+## 1250. Súmula nº 644 (STJ)
 - **Posição: NEUTRA — regra de competência ou de procedimento; não é tese favorável à defesa.**
-- Súmula vinculante aprovada pelo Plenário em 16/10/2014. Publicado em 24/10/2014.
-- Crime / Tema: Competência · Crimes de falso
-- Resumo: Falsificação e uso de CIR ou CHA da Marinha por civil são da Justiça Federal comum.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sv-36.pdf
+- Súmula aprovada pela Terceira Seção em 10/02/2021. Publicado em 17/02/2021.
+- Crime / Tema: Nulidade processual
+- Resumo: Núcleo de prática jurídica constituído pelo réu precisa juntar procuração, salvo se nomeado pelo juízo.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-644.pdf
 - Ementa oficial:
-  > Compete à Justiça Federal comum processar e julgar civil denunciado pelos crimes de falsificação e de uso de documento falso quando se tratar de falsificação da Caderneta de Inscrição e Registro (CIR) ou de Carteira de Habilitação de Amador (CHA), ainda que expedidas pela Marinha do Brasil.
-  > (STF, Súmula Vinculante n. 36, Tribunal Pleno, aprovada em 16/10/2014, DJe de 24/10/2014.)
-
-## 1248. Súmula nº 511 (STJ)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 11/06/2014. Publicado em 16/06/2014.
-- Crime / Tema: Furto
-- Resumo: Furto privilegiado é possível no furto qualificado, se a qualificadora for objetiva e houver primariedade e pequeno valor.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-511.pdf
-- Ementa oficial:
-  > É possível o reconhecimento do privilégio previsto no § 2º do art. 155 do CP nos casos de crime de furto qualificado, se estiverem presentes a primariedade do agente, o pequeno valor da coisa e a qualificadora for de ordem objetiva.
-  > (Súmula n. 511, Terceira Seção, julgado em 11/6/2014, DJe de 16/6/2014.)
-
-## 1249. Súmula nº 513 (STJ)
-- **Posição: FAVORÁVEL à defesa.**
-- Súmula aprovada pela Terceira Seção em 11/06/2014. Publicado em 16/06/2014.
-- Crime / Tema: Armas de fogo (Estatuto do Desarmamento)
-- Resumo: A abolitio criminis temporária do Estatuto alcança a posse de arma com numeração raspada, até 23/10/2005.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-513.pdf
-- Ementa oficial:
-  > A 'abolitio criminis' temporária prevista na Lei n. 10.826/2003 aplica-se ao crime de posse de arma de fogo de uso permitido com numeração, marca ou qualquer outro sinal de identificação raspado, suprimido ou adulterado, praticado somente até 23/10/2005.
-  > (Súmula n. 513, Terceira Seção, julgado em 11/6/2014, DJe de 16/6/2014.)
-
-## 1250. Súmula nº 500 (STJ)
-- **Posição: CONTRÁRIA à defesa — consta do acervo para ser enfrentada; NUNCA usar como fundamento a favor da defesa.**
-- Súmula aprovada pela Terceira Seção em 23/10/2013. Publicado em 28/10/2013.
-- Crime / Tema: Corrupção de menores
-- Resumo: Corrupção de menores (art. 244-B do ECA) é crime formal: dispensa prova da efetiva corrupção.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-sumula-500.pdf
-- Ementa oficial:
-  > A configuração do crime do art. 244-B do ECA independe da prova da efetiva corrupção do menor, por se tratar de delito formal.
-  > (Súmula n. 500, Terceira Seção, julgado em 23/10/2013, DJe de 28/10/2013.)
+  > O núcleo de prática jurídica deve apresentar o instrumento de mandato quando constituído pelo réu hipossuficiente, salvo nas hipóteses em que é nomeado pelo juízo.
+  > (Súmula n. 644, Terceira Seção, julgado em 10/2/2021, DJe de 17/2/2021.)
