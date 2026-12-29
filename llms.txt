@@ -16,7 +16,7 @@
 - [Índice STJ e STF (11 de 14)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-11.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
 - [Índice STJ e STF (12 de 14)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-12.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
 - [Índice STJ e STF (13 de 14)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-13.md): 100 decisões com tipo de decisão, data, relator, crime / tema e resumo.
-- [Índice STJ e STF (14 de 14)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-14.md): 49 decisões com tipo de decisão, data, relator, crime / tema e resumo.
+- [Índice STJ e STF (14 de 14)](https://ladirf.github.io/acervo/acervo-indice-stj-stf-14.md): 50 decisões com tipo de decisão, data, relator, crime / tema e resumo.
 - [Índice TRFs e tribunais estaduais](https://ladirf.github.io/acervo/acervo-indice-tribunais.md): 22 decisões com tipo de decisão, data, relator, crime / tema e resumo.
 - [Parte 1](https://ladirf.github.io/acervo/acervo-parte-1.md): ementas oficiais, referências e PDFs das decisões 1 a 10.
 - [Parte 2](https://ladirf.github.io/acervo/acervo-parte-2.md): ementas oficiais, referências e PDFs das decisões 11 a 20.
@@ -155,6 +155,6 @@
 - [Parte 135](https://ladirf.github.io/acervo/acervo-parte-135.md): ementas oficiais, referências e PDFs das decisões 1341 a 1350.
 - [Parte 136](https://ladirf.github.io/acervo/acervo-parte-136.md): ementas oficiais, referências e PDFs das decisões 1351 a 1360.
 - [Parte 137](https://ladirf.github.io/acervo/acervo-parte-137.md): ementas oficiais, referências e PDFs das decisões 1361 a 1370.
-- [Parte 138](https://ladirf.github.io/acervo/acervo-parte-138.md): ementas oficiais, referências e PDFs das decisões 1371 a 1371.
+- [Parte 138](https://ladirf.github.io/acervo/acervo-parte-138.md): ementas oficiais, referências e PDFs das decisões 1371 a 1372.
 - [Arquivo único](https://ladirf.github.io/acervo/acervo-completo.md): tudo junto (grande; para enviar a projetos).
 - [Página do acervo](https://ladirf.github.io/acervo/): busca e filtros (interface para pessoas).

@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados — parte 114 de 138 (decisões 1131 a 1140)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1257 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1258 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -8,7 +8,13 @@ Campos: **Resumo** = síntese da tese e do desfecho (redação do acervo, não �
 
 Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/acervo.md — para analisar um caso, siga as instruções desse arquivo (triagem pelo índice inteiro, filtro pela ementa, leitura do inteiro teor só das que corroboram fortemente o caso, compatibilidade alta/média/baixa).
 
-## 1131. HC nº 1024858 / AP (STJ)
+## 1131. HC nº 1053793 / PE (STJ)
+- Decisão monocrática. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 14/05/2026.
+- Crime / Tema: Homicídio qualificado · Tribunal do Júri
+- Resumo: Absolvição pelo Júri amparada na versão de legítima defesa do réu, ainda que só no interrogatório, não é manifestamente contrária à prova dos autos (art. 593, III, "d", do CPP); ordem de ofício para restabelecer a absolvição.
+- PDF: https://ladirf.github.io/acervo/pdfs/pdf-hc-1053793.pdf
+
+## 1132. HC nº 1024858 / AP (STJ)
 - Decisão colegiada. Relator: Min. Sebastião Reis Júnior. Sexta Turma. Publicado em 13/05/2026.
 - Crime / Tema: Crimes ambientais · ANPP · Justa causa
 - Resumo: Sem oferta do ANPP nem recusa fundamentada do MP, o processo é nulo desde a denúncia. Ordem concedida.
@@ -21,7 +27,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 4. Ordem concedida para anular o processo desde o oferecimento da denúncia.
   > (HC n. 1.024.858/AP, relator Ministro Sebastião Reis Júnior, Sexta Turma, julgado em 6/5/2026, DJEN de 13/5/2026.)
 
-## 1132. AgRg no AREsp nº 2786040 / GO (STJ)
+## 1133. AgRg no AREsp nº 2786040 / GO (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 13/05/2026.
 - Crime / Tema: Tráfico de drogas · Inviolabilidade de domicílio · Fundada suspeita
 - Resumo: A afirmação de corréus presos em flagrante de que compraram a droga na casa do acusado, sem confirmação por nenhum outro elemento, não é fundada razão para entrar sem mandado. O Estado não provou o consentimento do morador. Provas nulas e réu absolvido; a busca veicular dos corréus foi considerada válida.
@@ -43,7 +49,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > Tese de julgamento [na ementa oficial a tese saiu em branco; texto extraído do voto do relator, que reproduz a decisão monocrática, em que o réu era o agravante]: "os policiais se deslocaram até a residência do agravante porque foram informados pelos ocupantes do veículo de que a droga foi adquirida com aquele. Entretanto, nota-se que este fato não foi confirmado previamente por nenhum elemento probatório, mas somente sustentado na narrativa dos corréus. Destarte, a medida deveria ser precedida de mandado judicial, com melhor esclarecimento do vínculo do agravante com a venda das drogas aos corréus." […] "o ônus para comprovar o suposto consentimento do morador para a entrada dos policiais no imóvel é do Estado que o alega."
   > (AgRg no AREsp n. 2.786.040/GO, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 5/5/2026, DJEN de 13/5/2026.)
 
-## 1133. AgRg no REsp nº 2088701 / PR (STJ)
+## 1134. AgRg no REsp nº 2088701 / PR (STJ)
 - Decisão colegiada. Relator: Min. Carlos Pires Brandão. Sexta Turma. Publicado em 29/04/2026.
 - Crime / Tema: Contrabando e descaminho · ANPP
 - Resumo: Recusado o ANPP e pedida a revisão pela defesa, o juiz remete os autos ao órgão superior do MP (art. 28-A, § 14, do CPP), salvo manifesta inadmissibilidade, sem examinar o mérito da recusa por critério subjetivo, como a habitualidade; remessa determinada.
@@ -68,7 +74,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 3. O controle do Poder Judiciário quanto à remessa dos autos ao órgão superior do Ministério Público deve se limitar à verificação dos requisitos objetivos, sendo ilegítimo o exame do mérito da recusa ministerial.
   > (AgRg no REsp n. 2.088.701/PR, relator Ministro Carlos Pires Brandão, Sexta Turma, julgado em 22/4/2026, DJEN de 29/4/2026.)
 
-## 1134. AgRg no AgRg no HC nº 1041340 / RS (STJ)
+## 1135. AgRg no AgRg no HC nº 1041340 / RS (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 23/04/2026.
 - Crime / Tema: Tráfico de drogas · Associação para o tráfico · Quebra da cadeia de custódia · Prova digital · Acesso da defesa às provas
 - Resumo: Havendo requerimento, a defesa deve poder examinar, no órgão oficial e com perito, a cópia forense integral das extrações (UFD, UFDX e UFDR) e a documentação técnica; relatórios em PDF e áudios selecionados não bastam, sobretudo diante de alegação concreta de manipulação (art. 158-A, § 6º, do CPP). Agravo do MP improvido; preliminares a reexaminar na origem.
@@ -94,7 +100,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 3. A ausência de obrigatoriedade de transcrição integral de áudios não dispensa o Estado de franquear à defesa o acesso integral ao material probatório digital subjacente, sobretudo diante de alegações específicas de manipulação ou edição da prova.
   > (AgRg no AgRg no HC n. 1.041.340/RS, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 15/4/2026, DJEN de 23/4/2026.)
 
-## 1135. AgRg no AREsp nº 3164204 / MG (STJ)
+## 1136. AgRg no AREsp nº 3164204 / MG (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 22/04/2026.
 - Crime / Tema: Apropriação indébita · Justa causa · Excesso de prazo
 - Resumo: Demora injustificada de quase seis anos em investigação simples viola a razoável duração do processo e afasta a justa causa, que também exige respeito aos direitos do investigado; agravo do MP desprovido e rejeição da denúncia mantida.
@@ -122,7 +128,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 3. Não se aplica, a situações de inércia estatal prolongada e injustificada, o entendimento de que o oferecimento e o recebimento da denúncia automaticamente superam o excesso de prazo na fase investigativa.
   > (AgRg no AREsp n. 3.164.204/MG, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 14/4/2026, DJEN de 22/4/2026.)
 
-## 1136. HC nº 1059475 / SP (STJ)
+## 1137. HC nº 1059475 / SP (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 14/04/2026.
 - Crime / Tema: Crimes contra a honra · Alucinação de IA · Prova digital
 - Resumo: Relatório policial feito com IA generativa para apontar palavra dita em áudio, contra a perícia oficial, não tem confiabilidade epistêmica mínima para servir de prova; ordem de ofício para excluí-lo e o juiz reexaminar a denúncia sem ele.
@@ -144,13 +150,13 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 8. Habeas corpus não conhecido. Contudo, ordem concedida de ofício para determinar a exclusão do "Relatório Técnico", devendo o Magistrado de origem proferir nova decisão a respeito da admissibilidade da acusação, sem levar em consideração referido relatório.
   > (HC n. 1.059.475/SP, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 7/4/2026, DJEN de 14/4/2026.)
 
-## 1137. REsp nº 2223655 / RS (STJ)
+## 1138. REsp nº 2223655 / RS (STJ)
 - Decisão monocrática. Relator: Min. Og Fernandes. Sexta Turma. Publicado em 14/04/2026.
 - Crime / Tema: Infanticídio · Pronúncia
 - Resumo: Desclassificação para infanticídio (art. 123 do CP) na pronúncia mantida: laudo psicológico e prova testemunhal prevaleceram sobre o laudo do incidente de insanidade. REsp do MP não conhecido (Súmula 126).
 - PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2223655.pdf
 
-## 1138. AgRg no HC nº 1079684 / MG (STJ)
+## 1139. AgRg no HC nº 1079684 / MG (STJ)
 - Decisão colegiada. Relator: Min. Reynaldo Soares da Fonseca. Quinta Turma. Publicado em 14/04/2026.
 - Crime / Tema: Associação criminosa · Crimes contra a Administração Pública · Lavagem de dinheiro · Quebra de sigilo · Busca e apreensão
 - Resumo: Acesso a dados telemáticos armazenados (dados estáticos) não exige prazo, como a interceptação exige, mas precisa guardar pertinência temática e temporal com os fatos investigados. A investigação de fatos de 2009 a 2015 não autoriza vasculhar dados anteriores ou posteriores, o que seria pescaria probatória. Busca e apreensão mantida, com recorte temporal.
@@ -166,7 +172,7 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 3. Agravo regimental a que se dá parcial provimento, para acolher o pedido subsidiário e, de ofício, delimitar as medidas invasivas ao período dos fatos investigados (2009-2015).
   > (AgRg no HC n. 1.079.684/MG, relator Ministro Reynaldo Soares da Fonseca, Quinta Turma, julgado em 7/4/2026, DJEN de 14/4/2026.)
 
-## 1139. AREsp nº 3126435 / MT (STJ)
+## 1140. AREsp nº 3126435 / MT (STJ)
 - Decisão colegiada. Relator: Min. Ribeiro Dantas. Quinta Turma. Publicado em 13/04/2026.
 - Crime / Tema: Crimes contra a honra · Ameaça · Perseguição · Violência psicológica contra a mulher · Prova digital · Quebra da cadeia de custódia
 - Resumo: Prints unilaterais de conversa, sem perícia nem rastreabilidade, são inadmissíveis como prova. Acórdão anulado para novo julgamento.
@@ -195,27 +201,3 @@ Instruções e lista dos arquivos de índice: https://ladirf.github.io/acervo/ac
   > 2. Capturas de tela de conversas em aplicativos de mensagens, obtidas unilateralmente, sem perícia no dispositivo de origem e sem rastreabilidade do percurso probatório, configuram prova digital intrinsecamente frágil e, isoladamente, não são aptas a fundamentar condenação penal.
   > 3. Depoimento isolado da vítima, desacompanhado de outros elementos probatórios idôneos, e confissão extrajudicial não reproduzida em juízo não constituem suporte suficiente para afastar a dúvida razoável e infirmar absolvição fundada no art. 386, VII, do CPP.
   > (AREsp n. 3.126.435/MT, relator Ministro Ribeiro Dantas, Quinta Turma, julgado em 7/4/2026, DJEN de 13/4/2026.)
-
-## 1140. AgRg no REsp nº 2229060 / RS (STJ)
-- Decisão colegiada. Relatora: Min.ª Maria Marluce Caldas. Quinta Turma. Publicado em 30/03/2026.
-- Crime / Tema: Peculato
-- Resumo: Receber vencimentos sem trabalhar ("funcionário fantasma") não é peculato (art. 312 do CP), porque a remuneração pertence ao servidor; a falta pode ser apurada na via administrativa ou cível. Agravo do MP desprovido, mantida a absolvição do servidor.
-- PDF: https://ladirf.github.io/acervo/pdfs/pdf-resp-2229060.pdf
-- Ementa oficial:
-  > DIREITO PENAL E PROCESSUAL PENAL. AGRAVO REGIMENTAL NO RECURSO ESPECIAL. PECULATO. FUNCIONÁRIO FANTASMA. ATIPICIDADE DA CONDUTA. AGRAVO REGIMENTAL DESPROVIDO.
-  > I. CASO EM EXAME
-  > 1. Agravo regimental interposto pelo Ministério Público estadual contra decisão que deu provimento ao recurso especial para restabelecer a sentença absolutória, e absolver o recorrente do crime de peculato, na forma do art. 386, III, do Código de Processo Penal.
-  > 2. O Tribunal de Justiça do Estado do Rio Grande do Sul havia reformado a sentença absolutória, condenando os réus pela prática do crime de peculato, tipificado no art. 312, caput, do Código Penal, e concussão, tipificado no art. 316, caput, do Código Penal, com base em provas que indicavam a prática de "rachadinha" e a nomeação de "servidor fantasma".
-  > 3. O recorrente alegou a atipicidade da conduta, sustentando que o recebimento de remuneração sem contraprestação laboral não se amolda ao tipo penal de peculato, e que a questão deveria ser discutida na esfera administrativa ou cível.
-  > II. QUESTÃO EM DISCUSSÃO
-  > 4. A questão em discussão consiste em saber se a conduta de nomeação e recebimento de vencimentos sem contraprestação laboral, na figura do chamado "funcionário fantasma", configura o crime de peculato ou se é penalmente atípica, devendo ser apurada na esfera administrativa ou cível.
-  > III. RAZÕES DE DECIDIR
-  > 5. A jurisprudência do Superior Tribunal de Justiça consolidou o entendimento de que o pagamento de remuneração a servidores que não executaram suas atividades não configura o delito de peculato, pois se tratava de vencimentos devidos ao servidor.
-  > 6. A conduta de nomeação e recebimento de vencimentos sem contraprestação laboral, mesmo que questionável no âmbito administrativo ou cível, não se amolda ao tipo penal de peculato, sendo considerada penalmente atípica.
-  > 7. A ausência de contraprestação funcional pode justificar apuração no âmbito administrativo e/ou cível, mas não configura ilícito penal, pois os vencimentos efetivamente pertenciam ao servidor.
-  > IV. DISPOSITIVO E TESE
-  > 8. Resultado do Julgamento: Agravo regimental desprovido.
-  > Tese de julgamento:
-  > 1. A conduta de nomeação e recebimento de vencimentos sem contraprestação laboral, na figura do chamado "funcionário fantasma", é penalmente atípica e não configura o crime de peculato.
-  > 2. A ausência de contraprestação funcional pode justificar apuração no âmbito administrativo e/ou cível, mas não configura ilícito penal, pois os vencimentos efetivamente pertenciam ao servidor.
-  > (AgRg no REsp n. 2.229.060/RS, relatora Ministra Maria Marluce Caldas, Quinta Turma, julgado em 25/3/2026, DJEN de 30/3/2026.)

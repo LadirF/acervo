@@ -1,6 +1,6 @@
 # Acervo de Jurisprudência — Cury Advogados (versão em texto para ferramentas de IA)
 
-Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1257 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
+Decisões e súmulas catalogadas em Direito (principalmente Direito Penal e Processual Penal) — STJ, STF, TRFs e tribunais estaduais. Total: 1258 decisões e 114 súmulas, da mais recente para a mais antiga (por data de publicação). Súmula não é decisão de um caso: é o enunciado do tribunal, com a Posição à defesa indicada.
 
 Página para consulta: https://ladirf.github.io/acervo/ — cada decisão tem o PDF original no link indicado.
 
@@ -36,7 +36,7 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 - Índice STJ e STF (11 de 14) (100 itens): https://ladirf.github.io/acervo/acervo-indice-stj-stf-11.md
 - Índice STJ e STF (12 de 14) (100 itens): https://ladirf.github.io/acervo/acervo-indice-stj-stf-12.md
 - Índice STJ e STF (13 de 14) (100 itens): https://ladirf.github.io/acervo/acervo-indice-stj-stf-13.md
-- Índice STJ e STF (14 de 14) (49 itens): https://ladirf.github.io/acervo/acervo-indice-stj-stf-14.md
+- Índice STJ e STF (14 de 14) (50 itens): https://ladirf.github.io/acervo/acervo-indice-stj-stf-14.md
 - Índice TRFs e tribunais estaduais (22 itens): https://ladirf.github.io/acervo/acervo-indice-tribunais.md
 
 **Partes** (ementas oficiais, referências e links de PDF; 10 decisões cada, na mesma numeração do índice):
@@ -177,6 +177,6 @@ Objetivo: quando o usuário apresentar um caso concreto, encontrar neste acervo 
 - Parte 135: decisões 1341 a 1350 — https://ladirf.github.io/acervo/acervo-parte-135.md
 - Parte 136: decisões 1351 a 1360 — https://ladirf.github.io/acervo/acervo-parte-136.md
 - Parte 137: decisões 1361 a 1370 — https://ladirf.github.io/acervo/acervo-parte-137.md
-- Parte 138: decisão 1371 — https://ladirf.github.io/acervo/acervo-parte-138.md
+- Parte 138: decisões 1371 a 1372 — https://ladirf.github.io/acervo/acervo-parte-138.md
 
 Tudo num arquivo só (para enviar a um projeto): https://ladirf.github.io/acervo/acervo-completo.md
